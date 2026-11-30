@@ -9,16 +9,43 @@ window.MediaShelf = {
   animation(series){const englishTitles={'journey-to-the-west':'Journey to the West','three-kingdoms':'Romance of the Three Kingdoms'};return {key:'anim-'+series.seriesId,scope:'animation',id:series.seriesId,title:englishTitles[series.seriesId]||series.titleZh||series.title,cover:series.cover,href:'#/series/'+series.seriesId,level:Number(series.level||0),disabled:['coming','locked'].includes(series.status),landscape:true,totalEpisodes:Number(series.episodeCount||series.readyEpisodes||0)};},
   movieSeries(series){return {key:'film-series-'+series.id,scope:'movies',id:series.id,title:series.titleZh||series.title,search:series.title+' '+series.titleZh,cover:series.cover||window.MovieClassroom.seriesCovers[series.id],href:'#/movie-series/'+series.id,level:series.level};},
   movieFilm(series,film,playable){const [id,title,titleZh]=film;const item=playable.get(id),watchHref=item?.playerMode==='vidmario-external'?item.embedUrl:'';return {key:'film-'+id,scope:'movies',id,title:titleZh||title,courseId:item?.studyCourse?.seriesId,search:[title,titleZh,series.title,series.titleZh].join(' '),cover:item?.cover||window.MovieClassroom.filmCovers[id]||series.cover||window.MovieClassroom.seriesCovers[series.id],href:'#/movie/'+id,watchHref,level:series.level,disabled:!item};},
-  card(app,item,resume='',learning=false){
+  card(app,item,resume='',learning=false,state=null){
     const e=value=>this.e(app,value);
     const learned=learning?new Set(Object.values(app.storage('progress')||{}).filter(row=>row.seriesId===item.id&&Object.values(row.modules||{}).some(Boolean)).map(row=>Number(row.episodeId))).size:0,total=Math.max(item.totalEpisodes||0,learned);
     const cover=item.cover?`<img src="${e(item.cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:`<b>${e(item.title)}</b>`;
     const destination=resume||item.watchHref||item.href,external=!!item.watchHref&&destination===item.watchHref;
+    const note=this.progressLabel(state);
     const link=item.disabled?'<span class="media-unavailable">待上线</span>':`<a href="${e(destination)}"${external?' target="_blank" rel="noopener noreferrer" data-media-watch="true"':''}>${resume?(learning?'继续学习':'继续观看'):item.key.startsWith('film-series-')?'查看系列':item.scope==='animation'?'进入故事':'开始观看'}</a>`;
-    return `<article class="book-card media-card" data-media-key="${e(item.key)}"><div class="book-cover${item.landscape?' media-animation-cover':''}"><button class="book-cover-trigger" type="button" aria-label="${e(item.title)}观看操作">${cover}</button><div class="book-actions">${link}<button type="button" class="book-personal-button media-favorite">收藏 / 分类</button></div></div><div class="book-card-body"><h2>${e(item.title)}</h2>${learning?`<div class="media-study-progress"><span>已学 ${learned} / ${total} 集</span><progress value="${learned}" max="${total||1}" aria-label="学习进度"></progress></div>`:''}</div></article>`;
+    return `<article class="book-card media-card" data-media-key="${e(item.key)}"><div class="book-cover${item.landscape?' media-animation-cover':''}"><button class="book-cover-trigger" type="button" aria-label="${e(item.title)}观看操作">${cover}</button><div class="book-actions">${link}<button type="button" class="book-personal-button media-favorite">收藏 / 分类</button></div></div><div class="book-card-body"><h2>${e(item.title)}</h2>${note?`<a class="media-progress-note" href="${e(destination)}">${e(note)} · 继续${learning?'学习':'观看'}</a>`:''}${learning?`<div class="media-study-progress"><span>已学 ${learned} / ${total} 集</span><progress value="${learned}" max="${total||1}" aria-label="学习进度"></progress></div>`:''}</div></article>`;
   },
-  resumeHref(item,row){if(item.watchHref)return item.watchHref;const meta=this.metadata(row),episode=Number(meta.episodeId),seriesId=item.scope==='animation'?item.id:item.courseId;return seriesId&&Number.isInteger(episode)&&episode>0&&meta.href===`#/lesson/${seriesId}/${episode}`?meta.href:item.href;},
-  cards(app,items,states=new Map(),recent=false,learning=false){if(learning)for(const item of items){if(!this.metadata(states.get(item.key)).episodeId){const last=Object.values(app.storage('progress')||{}).filter(row=>row.seriesId===item.id).sort((a,b)=>String(b.updatedAt).localeCompare(String(a.updatedAt)))[0];if(last)states.set(item.key,{...states.get(item.key),last_cfi:JSON.stringify({episodeId:last.episodeId,href:`#/lesson/${item.id}/${last.episodeId}`})});}}return `<div class="book-grid">${items.map(item=>this.card(app,item,recent?this.resumeHref(item,states.get(item.key)):'',learning)).join('')}</div>`;},
+  resumeHref(item,row){
+    if(item.watchHref)return item.watchHref;
+    const meta=this.metadata(row),episode=Number(meta.episodeId),seriesId=item.scope==='animation'?item.id:item.courseId;
+    if(seriesId&&Number.isInteger(episode)&&episode>0&&meta.href==='#/lesson/'+seriesId+'/'+episode)return meta.href;
+    if(item.key.startsWith('film-series-')&&meta.seriesKey===item.key&&/^#\/movie\/[a-z0-9-]+$/.test(meta.href||''))return meta.href;
+    return item.href;
+  },
+  progressLabel(row){
+    if(!row?.last_read_at)return '';
+    const m=this.metadata(row),s=Math.max(0,Math.floor(Number(m.seconds)||0));
+    const time=s?Math.floor(s/60)+':'+String(s%60).padStart(2,'0'):'';
+    const ep=Number(m.episodeId),season=Number(m.seasonNumber);
+    return [season>0&&ep>0?'第'+season+'季 · 第'+ep+'集':ep>0?'第'+ep+'集':'',m.completed?'已看完':time?'看到 '+time:''].filter(Boolean).join(' · ')||'上次观看';
+  },
+  stateFor(item,states){
+    let best=states.get(item.key);
+    const match=/^film-series-library-tv-(\d+)-([a-z]+)$/.exec(item.key);
+    if(!match)return best;
+    for(const [key,row] of states){
+      const ep=new RegExp('^film-tmdb-tv-'+match[1]+'(?:-s(\\d+)-e(\\d+))?$').exec(key);
+      if(!ep||!row?.last_read_at)continue;
+      const meta=this.metadata(row);
+      if(!/^#\/movie\/[a-z0-9-]+$/.test(meta.href||'')||meta.seriesKey&&meta.seriesKey!==item.key)continue;
+      if(!best?.last_read_at||String(row.last_read_at)>String(best.last_read_at))best={...row,last_cfi:JSON.stringify({...meta,seriesKey:item.key,seasonNumber:Number(meta.seasonNumber||ep[1]||1),episodeId:Number(meta.episodeId||ep[2]||1)})};
+    }
+    return best;
+  },
+  cards(app,items,states=new Map(),recent=false,learning=false){if(learning)for(const item of items){if(!this.metadata(states.get(item.key)).episodeId){const last=Object.values(app.storage('progress')||{}).filter(row=>row.seriesId===item.id).sort((a,b)=>String(b.updatedAt).localeCompare(String(a.updatedAt)))[0];if(last)states.set(item.key,{...states.get(item.key),last_cfi:JSON.stringify({episodeId:last.episodeId,href:`#/lesson/${item.id}/${last.episodeId}`})});}}return `<div class="book-grid">${items.map(item=>{const state=this.stateFor(item,states);return this.card(app,item,state?.last_read_at?this.resumeHref(item,state):'',learning,state);}).join('')}</div>`;},
   bindCards(app,root=app.el()){
     root.querySelectorAll('.media-favorite').forEach(button=>button.onclick=()=>window.BookCommunity.personalDialog(app,button.closest('[data-media-key]').dataset.mediaKey,{media:true,onSave:()=>app.render()}));
     root.querySelectorAll('[data-media-watch]').forEach(link=>link.addEventListener('click',()=>this.record(link.closest('[data-media-key]').dataset.mediaKey,{href:link.href})));
@@ -86,7 +113,7 @@ window.MediaShelf = {
     }
     // A personal bookmarks query failure must never blank the public documentary catalogue.
     let states=new Map();
-    if(!['all','episodes','animated','kids','documentary'].includes(mode)){
+    {
       try{states=await this.states(app);}catch(error){console.warn('Media personal state unavailable',error);states=new Map(Object.entries(this.local()));}
     }
     if(location.hash!==route||window.SFCloud?.user?.id!==uid)return;
@@ -100,7 +127,7 @@ window.MediaShelf = {
     const e=value=>this.e(app,value);
     if(mode==='episodes')items=items;
     if(mode==='favorites')items=allItems.filter(row=>states.get(row.key)?.favorite);
-    if(mode==='recent')items=allItems.filter(row=>!row.disabled&&states.get(row.key)?.last_read_at).sort((a,b)=>String(states.get(b.key).last_read_at).localeCompare(String(states.get(a.key).last_read_at))).slice(0,5);
+    if(mode==='recent')items=allItems.filter(row=>!row.disabled&&this.stateFor(row,states)?.last_read_at).sort((a,b)=>String(this.stateFor(b,states).last_read_at).localeCompare(String(this.stateFor(a,states).last_read_at)));
     let content;
     if(mode==='episodes'||mode==='direct')content=items.length?this.cards(app,items,states):'';
     else if(mode==='favorites'){
@@ -110,14 +137,14 @@ window.MediaShelf = {
     else if(scope==='movies'){
       const needle=query.trim().toLowerCase();
       if(needle)items=allItems.filter(row=>!row.key.startsWith('film-series-')&&`${row.title} ${row.search} ${row.id}`.toLowerCase().includes(needle));
-      content=this.cards(app,items);
+      content=this.cards(app,items,states);
     }else{
       const levelNumber=value=>Number(value);
       const levels=[...new Set(items.map(row=>levelNumber(row.level)).filter(value=>value!==null))].sort((a,b)=>a-b);
       const filters=`<div class="filters media-level-filters" id="levelFilters"><span class="filter-label">动画分级</span>${['all',...levels].map(value=>`<button type="button" class="filter-btn ${String(level)===String(value)?'active':''}" data-media-level="${e(value)}">${value==='all'?'全部等级':'Level '+e(value)}</button>`).join('')}</div>`;
       const needle=query.trim().toLowerCase();
       items=items.filter(row=>(level==='all'||String(levelNumber(row.level))===String(level))&&(!needle||`${row.title} ${row.search||''} ${row.id}`.toLowerCase().includes(needle)));
-      content=filters+levels.filter(value=>level==='all'||String(value)===String(level)).map(value=>{const group=items.filter(row=>levelNumber(row.level)===value);return group.length?`<section class="media-level-group"><h2>Level ${e(value)}</h2>${this.cards(app,group)}</section>`:'';}).join('');
+      content=filters+levels.filter(value=>level==='all'||String(value)===String(level)).map(value=>{const group=items.filter(row=>levelNumber(row.level)===value);return group.length?`<section class="media-level-group"><h2>Level ${e(value)}</h2>${this.cards(app,group,states)}</section>`:'';}).join('');
     }
     app.el().innerHTML=`${this.nav(scope,mode)}<section class="media-catalog">${content||'<div class="empty">暂无内容。</div>'}${mode==='all'&&!items.length?'<div class="empty">没有找到对应内容。</div>':''}</section>`;
     this.bindCards(app);
@@ -126,6 +153,7 @@ window.MediaShelf = {
   },
   record(key,metadata){
     const local=this.local(),row={...local[key],last_read_at:new Date().toISOString(),last_cfi:JSON.stringify(metadata)};local[key]=row;localStorage.setItem(this.localKey(),JSON.stringify(local));
+    if(metadata.seriesKey&&metadata.seriesKey!==key)this.record(metadata.seriesKey,metadata);
     if(!window.SFCloud?.user)return;
     this.pending.set(key,{uid:window.SFCloud.user.id,cfi:row.last_cfi});clearTimeout(this.timers.get(key));this.timers.set(key,setTimeout(()=>this.flush(key),1200));
   },
@@ -137,17 +165,19 @@ window.MediaShelf = {
     if(player.tagName!=='VIDEO')return;
     player._disposeShelf?.();const uid=window.SFCloud?.user?.id;let last=-1,started=false,disposed=false;
     const same=()=>!disposed&&window.SFCloud?.user?.id===uid;
-    const save=()=>{if(!same()||!started)return;const seconds=Math.max(0,Math.floor(player.currentTime||0));last=seconds;this.record(key,{...metadata,seconds});};
+    let restoring=resume;
+    const save=()=>{if(!same()||!started||restoring)return;const seconds=Math.max(0,Math.floor(player.currentTime||0));last=seconds;this.record(key,{...metadata,seconds,duration:Number.isFinite(player.duration)?Math.floor(player.duration):0,completed:!!player.ended});};
     const play=()=>{started=true;save();};const update=()=>{if(Math.abs((player.currentTime||0)-last)>=5)save();};
     player.addEventListener('play',play);player.addEventListener('timeupdate',update);player.addEventListener('pause',save);player.addEventListener('ended',save);
     const restore=async()=>{
       let row=this.local()[key];
       if(uid&&window.SFCloud.client)try{const {data,error}=await window.SFCloud.client.from('book_personal').select('*').eq('user_id',uid).eq('book_id',key).maybeSingle();if(!error&&data&&(!row||Date.parse(data.last_read_at)>Date.parse(row.last_read_at)))row=data;}catch{}
       const saved=this.metadata(row),seconds=Number(saved.seconds||0);
-      if(!resume||!same()||saved.href!==metadata.href||seconds<=0)return;
-      const seek=()=>{if(same()&&player.currentTime<3&&Number.isFinite(player.duration)&&seconds<player.duration-2)player.currentTime=seconds;};
+      const done=()=>{restoring=false;if(started)save();};
+      if(!resume||!same()||saved.href!==metadata.href||seconds<=0||saved.completed){done();return;}
+      const seek=()=>{if(same()&&player.currentTime<3&&Number.isFinite(player.duration)&&seconds<player.duration-2)player.currentTime=seconds;done();};
       if(player.readyState>=1)seek();else player.addEventListener('loadedmetadata',seek,{once:true});
-    };restore();
+    };restore().catch(()=>{restoring=false;});
     player._disposeShelf=()=>{save();disposed=true;player.removeEventListener('play',play);player.removeEventListener('timeupdate',update);player.removeEventListener('pause',save);player.removeEventListener('ended',save);this.flush(key);};
   },
   bindLesson(root,d){

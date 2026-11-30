@@ -57,6 +57,8 @@ window.MobileApp = {
     const last=list.find(row=>row.seriesId===progress?.seriesId);
     const recent=last?'<a class="sf-app-continue" href="#/lesson/'+e(last.seriesId)+'/'+Number(progress.episodeId)+'"><img src="'+e(last.cover)+'" alt=""><div><span class="sf-app-eyebrow">继续上次的学习</span><h3>'+e(last.titleZh||last.title)+'</h3><p>上次学到第 '+Number(progress.episodeId)+' 集</p></div><span class="sf-app-play" aria-hidden="true">▶</span></a>':'<div class="sf-app-welcome"><div><span class="sf-app-eyebrow">WELCOME TO YQXYY</span><h1>今天，发现一个新世界</h1><p>看故事 · 读绘本 · 探索知识</p></div><img src="assets/nav-icons/animation-story.png" alt=""></div>';
     const shelves=[],media=window.MediaShelf;
+    const states=media?await media.states(app).catch(()=>new Map(Object.entries(media.local()))):new Map();
+    if(location.hash!==route||!this.active)return;
     if(media){
       const animationById=new Map(seriesRows.map(row=>[row.seriesId,row]));
       const featuredStories=[
@@ -67,14 +69,14 @@ window.MobileApp = {
         const row=animationById.get(id);
         return row&&!['coming','draft','locked'].includes(row.status)?[{...media.animation(row),title}]:[];
       });
-      shelves.push(this.section('动画故事','#/home/all',media.cards(app,featuredStories)));
+      shelves.push(this.section('动画故事','#/home/all',media.cards(app,featuredStories,states)));
       const groups=movieLibrary?.series||[];
       // Homepage editorial picks are independent of catalogue insertion order.
       const filmsById=new Map(groups.flatMap(group=>group.films.map(film=>[film[0],{group,film}])));
       const featured=picks=>picks.flatMap(([id,title])=>{
         const entry=filmsById.get(id);
         if(!entry||!movieLibrary?.playableById?.has(id))return [];
-        const card=media.movieFilm(entry.group,entry.film,movieLibrary.playableById);
+        const card=entry.group.dynamicTv?media.movieSeries(entry.group):media.movieFilm(entry.group,entry.film,movieLibrary.playableById);
         return [{...card,title:title||card.title}];
       });
       const animatedMovies=featured([
@@ -95,9 +97,9 @@ window.MobileApp = {
         ['汪汪队立大功','PAW Patrol','🐾']
       ];
       const placeholders='<div class="sf-app-kids-placeholders">'+pendingKids.map(([name,en,emoji])=>'<article class="sf-app-kids-placeholder"><div class="sf-app-kids-symbol" aria-hidden="true">'+emoji+'</div><strong>'+name+'</strong><small>'+en+'</small><span>待上架</span></article>').join('')+'</div>';
-      shelves.push(this.section('儿童动画','#/movies/kids',featuredKids.length?media.cards(app,featuredKids):placeholders));
-      shelves.push(this.section('动画大电影','#/movies/animated',animatedMovies.length?media.cards(app,animatedMovies):'<p class="sf-app-empty">精选动画电影即将呈现</p>'));
-      shelves.push(this.section('纪录片','#/movies/documentary',documentaries.length?media.cards(app,documentaries):'<p class="sf-app-empty">精选纪录片即将呈现</p>'));
+      shelves.push(this.section('儿童动画','#/movies/kids',featuredKids.length?media.cards(app,featuredKids,states):placeholders));
+      shelves.push(this.section('动画大电影','#/movies/animated',animatedMovies.length?media.cards(app,animatedMovies,states):'<p class="sf-app-empty">精选动画电影即将呈现</p>'));
+      shelves.push(this.section('纪录片','#/movies/documentary',documentaries.length?media.cards(app,documentaries,states):'<p class="sf-app-empty">精选纪录片即将呈现</p>'));
     }
     if(bookRows){
       if(location.hash!==route||!this.active)return;
@@ -121,7 +123,7 @@ window.MobileApp = {
     const e=value=>app.escapeHtml(String(value||'')),user=window.SFCloud?.user;
     const androidAdminLinks=(/YQXYYAndroid\//i.test(navigator.userAgent||'')&&window.SFCloud?.isAdmin?.())?this.section('管理员工具','',`<div class="sf-app-service-list"><a href="#/movie-source-admin"><span>🎬 全站播放源管理</span>›</a><a href="#/movie-admin"><span>📽️ 影视资源管理</span>›</a></div>`):'';
     const progress=Object.values(app.storage('progress')||{}),series=new Set(progress.map(row=>row.seriesId));
-    app.el().innerHTML=`<div class="sf-app-me"><div class="sf-app-profile"><img src="assets/icons/account.webp" alt=""><div><h1>${e(window.SFCloud?.nickname?.()||(user?'我的学习空间':'你好，小小探索家'))}</h1><p>${user?'每一份努力，都值得被看见':'登录后同步学习进度与收藏'}</p></div><button type="button" data-mobile-account>${user?'账户设置':'登录 / 注册'}</button></div><div class="sf-app-stats"><a href="#/home/recent"><b>${series.size}</b><span>学习系列</span></a><a href="#/home/recent"><b>${progress.length}</b><span>学习记录</span></a><a href="#/rewards"><b>${app.getPoints()}</b><span>我的积分</span></a></div>${this.section('我的学习','',`<div class="sf-app-service-list">${[['#/announcements','📢','网站公告'],['#/homework','📝','学习作业'],['#/wordbank','📘','我的单词表'],['#/writing','✍️','英文写作'],['#/home/favorites','⭐','收藏的动画'],['#/home/recent','◷','观看记录'],['#/reading/mine/recent','📖','阅读记录']].map(([url,icon,title])=>`<a href="${url}"><span>${icon} ${title}</span>›</a>`).join('')}</div>`)}${this.section('成长与奖励','',`<div class="sf-app-mini-tools">${[['#/checkin','checkin','每日签到'],['#/honors','honors','我的荣誉'],['#/rewards','rewards','积分奖励']].map(([url,image,title])=>`<a href="${url}"><img src="assets/icons/${image}.webp" alt=""><span>${title}</span></a>`).join('')}</div>`)}${androidAdminLinks}<section class="sf-app-update-panel" id="sfAppUpdatePanel" aria-label="软件版本与更新"><div class="sf-app-update-top"><strong>一起学英语</strong><span id="sfAppVersion">版本查询中…</span></div><p id="sfAppUpdateStatus" role="status">可检查是否有新的安卓安装包</p><button type="button" id="sfAppUpdateButton">检查更新</button></section><a class="sf-app-extra" href="/source-lab/" ${window.SourceAccess?.allowed?'':'hidden style="display:none"'}>片源探索 ›</a></div>`;
+    app.el().innerHTML=`<div class="sf-app-me"><div class="sf-app-profile"><img src="assets/icons/account.webp" alt=""><div><h1>${e(window.SFCloud?.nickname?.()||(user?'我的学习空间':'你好，小小探索家'))}</h1><p>${user?'每一份努力，都值得被看见':'登录后同步学习进度与收藏'}</p></div><button type="button" data-mobile-account>${user?'账户设置':'登录 / 注册'}</button></div><div class="sf-app-stats"><a href="#/home/recent"><b>${series.size}</b><span>学习系列</span></a><a href="#/home/recent"><b>${progress.length}</b><span>学习记录</span></a><a href="#/rewards"><b>${app.getPoints()}</b><span>我的积分</span></a></div>${this.section('我的学习','',`<div class="sf-app-service-list">${[['#/announcements','📢','网站公告'],['#/homework','📝','学习作业'],['#/wordbank','📘','我的单词表'],['#/writing','✍️','英文写作'],['#/home/favorites','⭐','收藏的动画'],['#/home/recent','◷','动画故事记录'],['#/movies/recent','◷','影视观看记录'],['#/reading/mine/recent','📖','绘本阅读记录'],['#/magazines/mine/recent','📖','期刊阅读记录']].map(([url,icon,title])=>`<a href="${url}"><span>${icon} ${title}</span>›</a>`).join('')}</div>`)}${this.section('成长与奖励','',`<div class="sf-app-mini-tools">${[['#/checkin','checkin','每日签到'],['#/honors','honors','我的荣誉'],['#/rewards','rewards','积分奖励']].map(([url,image,title])=>`<a href="${url}"><img src="assets/icons/${image}.webp" alt=""><span>${title}</span></a>`).join('')}</div>`)}${androidAdminLinks}<section class="sf-app-update-panel" id="sfAppUpdatePanel" aria-label="软件版本与更新"><div class="sf-app-update-top"><strong>一起学英语</strong><span id="sfAppVersion">版本查询中…</span></div><p id="sfAppUpdateStatus" role="status">可检查是否有新的安卓安装包</p><button type="button" id="sfAppUpdateButton">检查更新</button></section><a class="sf-app-extra" href="/source-lab/" ${window.SourceAccess?.allowed?'':'hidden style="display:none"'}>片源探索 ›</a></div>`;
     window.YQXYYUpdates?.attach?.(document.getElementById('sfAppUpdatePanel'));
   }
 };

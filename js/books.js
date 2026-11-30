@@ -126,7 +126,10 @@ window.BookReader = {
       const href = readerBase + item.id + (seriesId ? '/' + e(seriesId) : '');
       const cover = item.coverUrl ? '<img src="' + e(item.coverUrl) + '" alt="" loading="lazy" decoding="async">' : '<b>' + e(item.titleZh || item.title) + '</b>';
       const label = e(item.titleZh || item.title);
-      const primary = '<a href="' + e(href) + '">' + (options.resume ? '继续阅读' : '本站阅读') + '</a>';
+      const local=window.BookCommunity?.localProgress?.(item.id),remote=options.states?.get(item.id);
+      const state=remote?.last_read_at&&Date.parse(remote.last_read_at)>Number(local?.stamp||0)?{page:remote.last_page,cfi:remote.last_cfi}:local;
+      const note=state?(item.format==='epub'&&state.cfi?'上次阅读位置':'上次读到第 '+(Number(state.page||0)+1)+' 页'):'';
+      const primary = '<a href="' + e(href) + '">' + (options.resume||state ? '继续阅读' : '本站阅读') + '</a>';
       let directUrl = '';
       for (const candidate of [item.sourceUrl, item.downloadUrl]) {
         if (!candidate) continue;
@@ -140,7 +143,7 @@ window.BookReader = {
       const readerLink = directUrl ? '<a href="' + e(directUrl) + '" target="_blank" rel="noopener noreferrer">直接打开</a>' : '';
       const author = !options.compact && item.uploaderNickname ? '<a class="book-uploader" href="'+(item.kind==='magazine'?'#/magazines':'#/reading')+'/search/' + encodeURIComponent(item.uploaderNickname) + '">上传者：' + e(item.uploaderNickname) + '</a>' : '';
       const media = options.compact ? '' : (item.audioUrl ? '<a href="' + e(item.audioUrl) + '" target="_blank" rel="noopener noreferrer">配套音频</a>' : '') + (item.videoUrl ? '<a href="' + e(item.videoUrl) + '" target="_blank" rel="noopener noreferrer">配套视频</a>' : '');
-      return '<article class="book-card" data-book-id="' + e(item.id) + '"><div class="book-cover"><button type="button" class="book-cover-trigger" aria-label="选择' + label + '的阅读方式">' + cover + '</button><div class="book-actions" aria-label="' + label + '阅读方式">' + primary + readerLink + '<button class="book-personal-button" type="button">收藏 / 分类</button></div></div><div class="book-card-body"><h2>' + label + '</h2>' + author + '<div class="book-resource-links">' + media + '</div></div></article>';
+      return '<article class="book-card" data-book-id="' + e(item.id) + '"><div class="book-cover"><button type="button" class="book-cover-trigger" aria-label="选择' + label + '的阅读方式">' + cover + '</button><div class="book-actions" aria-label="' + label + '阅读方式">' + primary + readerLink + '<button class="book-personal-button" type="button">收藏 / 分类</button></div></div><div class="book-card-body"><h2>'  + label + '</h2>' + (note?'<a class="media-progress-note" href="'+e(href)+'">'+e(note)+' · 继续阅读</a>':'') + author + '<div class="book-resource-links">' + media + '</div></div></article>';
     }).join('')}</div>`;
   },
 
@@ -433,7 +436,7 @@ window.BookReader = {
       const mobileScale = Math.min(3, Math.sqrt(1600000 / (baseViewport.width * baseViewport.height)) * .999, Math.max(.5, Math.max(240, root.clientWidth) * Math.min(devicePixelRatio || 1, 2) * 1.1 / baseViewport.width));
       const scale = mobile ? mobileScale : desktopScale;
       const savedPage = Number(localStorage.getItem(window.BookCommunity.progressKey(item.id)) || 0);
-      let initialPage = mobile && Number.isInteger(savedPage) && savedPage >= 0 && savedPage < pageCount ? savedPage + 1 : 1;
+      let initialPage = Number.isInteger(savedPage) && savedPage >= 0 && savedPage < pageCount ? savedPage + 1 : 1;
       if (this.pdfPhoneLandscape && initialPage > 1 && initialPage % 2 === 1) initialPage--;
       const placeholder = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${pageWidth}" height="${pageHeight}"><rect width="100%" height="100%" fill="white"/><text x="50%" y="50%" text-anchor="middle" fill="#789" font-size="24">正在加载书页…</text></svg>`);
       const pageUrls = Array(pageCount).fill(placeholder);
@@ -1023,7 +1026,7 @@ window.BookReader = {
       };
       this.rendition.on('relocated', location => {
         localStorage.setItem(progressKey, location.start.cfi);
-        window.BookCommunity.record(item,0,location.start.cfi);reader.dataset.page=String(Number(location.start.index)+1);
+        window.BookCommunity.record(item,Math.max(0,Number(location.start.index)||0),location.start.cfi);reader.dataset.page=String(Number(location.start.index)+1);
         if(location.atEnd)window.SFMedals?.readingFinished(item);
         updatePageIndicator(location);
       });

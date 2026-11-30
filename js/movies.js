@@ -356,6 +356,7 @@ window.MovieClassroom = {
       if(generation!==this.generation)return;
       this.watchReturn='#/movie-series/'+group.id+'/s'+(movie.directRuleMetadata?.season_number||1)+'-p'+Math.max(0,Math.floor((nav?.rows.filter(row=>Number(row.season_number)===Number(movie.directRuleMetadata?.season_number)).findIndex(row=>row.id===id)||0)/40));
     }else this.watchReturn='#/movie-series/'+group.id;
+    const watchMetadata={href:'#/movie/'+id,...(group.dynamicTv?{seriesKey:'film-series-'+group.id,seasonNumber:Number(movie.directRuleMetadata?.season_number||1),episodeId:Number(movie.directRuleMetadata?.episode_number||1)}:{})};
     const pending=this.pendingEpisode?.id===id?this.pendingEpisode:null;
     if(pending)this.pendingEpisode=null;
     const directSources=movie.directSources||[];
@@ -447,7 +448,7 @@ window.MovieClassroom = {
         frameLoaded=true;
         if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
         report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若持续停在获取视频，请使用“播放源”切换线路。`);
-        if(generation===this.generation)window.MediaShelf.record('film-'+id,{href:'#/movie/'+id});
+        if(generation===this.generation)window.MediaShelf.record('film-'+id,watchMetadata);
       });
       frame.addEventListener('error',nextEmbeddedSource);
       report('正在加载本站嵌入播放器…');
@@ -456,7 +457,7 @@ window.MovieClassroom = {
       return;
     }
     this.player = player;
-    window.MediaShelf.bindPlayer(player,'film-'+id,{href:'#/movie/'+id},{resume:!usingBackup});
+    window.MediaShelf.bindPlayer(player,'film-'+id,watchMetadata,{resume:true});
     this.disposeSubtitles = window.MovieSubtitles?.mount(app.el(), player, movie, () => this.hls, app, sourceUrl);
     const fullscreen=this.attachMovieControls(app,player,movie,group,nav);
     if(pending?.fullscreen)void fullscreen?.toggle();

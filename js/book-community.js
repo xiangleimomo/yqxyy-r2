@@ -160,10 +160,11 @@ window.BookCommunity = {
     if (personal.error || requests.error) throw new Error(personal.error?.message || requests.error.message);
     const ownRequests=requests.data.filter(row=>books.some(book=>book.id===row.book_id));
     const states = new Map(personal.data.map(row => [row.book_id, row])), e = value => this.e(app, value);
+    for(const book of books){const local=this.localProgress(book.id),remote=states.get(book.id);if(local&&(!remote?.last_read_at||local.stamp>Date.parse(remote.last_read_at)))states.set(book.id,{...remote,last_read_at:new Date(local.stamp).toISOString(),last_page:local.page,last_cfi:local.cfi});}
     let shown = books.filter(book => mode === 'uploads' ? book.ownerId === uid : mode === 'favorites' ? states.get(book.id)?.favorite : mode === 'recent' ? states.get(book.id)?.last_read_at : book.ownerId === uid || states.has(book.id));
-    if (mode === 'recent') shown=shown.sort((a,b) => String(states.get(b.id).last_read_at).localeCompare(String(states.get(a.id).last_read_at))).slice(0,5);
+    if (mode === 'recent') shown=shown.sort((a,b) => String(states.get(b.id).last_read_at).localeCompare(String(states.get(a.id).last_read_at)));
     if (mode==='favorites'||mode==='recent') {
-      const cards=list=>window.BookReader.bookCards(app,list,'',{compact:true,resume:mode==='recent'});
+      const cards=list=>window.BookReader.bookCards(app,list,'',{compact:true,resume:mode==='recent',states});
       const groups=new Map();
       if(mode==='favorites')for(const book of shown){const name=states.get(book.id)?.category||'未分类';if(!groups.has(name))groups.set(name,[]);groups.get(name).push(book);}
       const shelves=[...groups].sort(([a],[b])=>a.localeCompare(b,'zh-CN')).map(([name,list])=>`<details class="book-category-shelf"><summary><span>${e(name)}</span><small>${list.length} 本</small></summary>${cards(list)}</details>`).join('');
@@ -205,6 +206,7 @@ window.BookCommunity = {
     section.querySelectorAll('[data-approve]').forEach(button => button.onclick = async () => { const article = button.closest('[data-request]'); article.querySelectorAll('button').forEach(node => { node.disabled=true; }); try { await this.rpc('review',{request_id:article.dataset.request,approve:button.dataset.approve==='true',note:article.querySelector('input').value.trim()}); article.replaceChildren(document.createTextNode('审核已完成。')); } catch(error) { article.querySelector('[role=status]').textContent=error.message; article.querySelectorAll('button').forEach(node=>{node.disabled=false;}); } });
   },
   progressKey(id) { const uid = window.SFCloud?.user?.id; return 'storyfox-pdf-progress:' + (uid ? uid + ':' : '') + id; },
+  localProgress(id){const key=this.progressKey(id),stamp=Number(localStorage.getItem(key+':updated')||0);if(!stamp)return null;const uid=window.SFCloud?.user?.id;return {stamp,page:Number(localStorage.getItem(key)||0),cfi:localStorage.getItem('storyfox-book-progress:'+(uid?uid+':':'')+id)||''};},
   async restoreProgress(item) {
     const uid = window.SFCloud?.user?.id; if (!uid || !window.SFCloud.client) return;
     const key=this.progressKey(item.id), cfiKey='storyfox-book-progress:'+uid+':'+item.id;
@@ -222,7 +224,7 @@ window.BookCommunity = {
     localStorage.setItem(this.progressKey(item.id)+':updated',String(Date.now()));
     if (!uid || item.id.startsWith('local-')) return;
     if (this.pendingProgress?.book_id !== item.id) this.flushProgress();
-    this.pendingProgress={ uid, book_id:item.id, changes:cfi?{cfi}:{page:Math.max(0,Math.floor(Number(page)||0))} };
+    this.pendingProgress={ uid, book_id:item.id, changes:cfi?{cfi,page:Math.max(0,Math.floor(Number(page)||0))}:{page:Math.max(0,Math.floor(Number(page)||0))} };
     clearTimeout(this.progressTimer); this.progressTimer=setTimeout(()=>this.flushProgress(),1200);
   },
   flushProgress() {
