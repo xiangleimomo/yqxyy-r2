@@ -50,6 +50,9 @@ public final class PlayerActivity extends Activity {
   private int initialResumeSeconds=0,pendingSeekSeconds=0,lastSavedSecond=-1;
   private TvAccount cloud;
   private final ExecutorService updates=Executors.newSingleThreadExecutor();
+  private final ExecutorService rules=Executors.newSingleThreadExecutor();
+  private int generation=0;
+  private boolean preparing=false,progressReady=false;
   private final List<JSONObject> webSources=new ArrayList<>();
   private TextView webButton;
   private final Runnable progressTick=new Runnable(){
@@ -74,7 +77,15 @@ public final class PlayerActivity extends Activity {
         WindowManager.LayoutParams.FLAG_FULLSCREEN|
         WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
     try {
-      playlist=new JSONArray(getIntent().getStringExtra("playlist"));
+      String file=getIntent().getStringExtra("playlistFile");
+      if(file!=null&&file.matches("tv-playlist-[a-zA-Z0-9-]+[.]json")){
+        java.io.File source=new java.io.File(getCacheDir(),file);
+        try(java.io.InputStream in=new java.io.FileInputStream(source)){
+          java.io.ByteArrayOutputStream out=new java.io.ByteArrayOutputStream();byte[] buf=new byte[8192];int n;
+          while((n=in.read(buf))!=-1){if(out.size()+n>24*1024*1024)throw new java.io.IOException("Playlist too large");out.write(buf,0,n);}
+          playlist=new JSONArray(new String(out.toByteArray(),java.nio.charset.StandardCharsets.UTF_8));
+        }finally{source.delete();}
+      }else playlist=new JSONArray(getIntent().getStringExtra("playlist"));
       if(playlist.length()==0)throw new IllegalArgumentException("Empty episode list");
       currentIndex=Math.min(Math.max(0,getIntent().getIntExtra("index",0)),playlist.length()-1);
     }catch(Exception error){finish();return;}
@@ -108,12 +119,13 @@ public final class PlayerActivity extends Activity {
       }
       @Override public void onPlaybackStateChanged(int state){
         if(state==Player.STATE_READY&&!seekApplied){
+          progressReady=true;
           seekApplied=true;
           if(pendingSeekSeconds>3&&player.getDuration()>0&&
              pendingSeekSeconds*1000L<player.getDuration()-2000)
             player.seekTo(pendingSeekSeconds*1000L);
         }
-        if(state==Player.STATE_ENDED)saveProgress();
+        if(state==Player.STATE_ENDED){saveProgress();if(!isMovie&&currentIndex+1<playlist.length())handler.post(()->{if(player!=null&&player.getPlaybackState()==Player.STATE_ENDED)skip(1);});}
       }
       @Override public void onTracksChanged(Tracks tracks) {updateCaptionButton();}
     });
@@ -158,7 +170,7 @@ public final class PlayerActivity extends Activity {
     addControl("−10秒",()->seek(-10000));
     playButton=addControl("Ⅱ 暂停",this::toggle);
     addControl("+10秒",()->seek(10000));
-    if(!isMovie)addControl("下一集 ⏭",()->skip(1));
+    if(!isMovie){addControl("下一集 ⏭",()->skip(1));addControl("选集",this::chooseEpisode);}
     subtitleButton=addControl("CC 字幕",this::chooseCaptions);
     addControl("字号",this::changeCaptionSize);
     addControl("切换线路",this::chooseSource);
@@ -189,19 +201,29 @@ public final class PlayerActivity extends Activity {
     String media=ep.optString("mediaType",isMovie?"movie":"tv");
     title.setText(isMovie||"movie".equals(media)?seriesTitle+"   ·   电影":
       seriesTitle+"    第 "+season+" 季 · 第 "+number+" 集");
+    final int request=++generation;
+    preparing=true;progressReady=false;player.stop();
+    warning.setText("正在读取最新播放规则…");warning.setVisibility(View.VISIBLE);
+    rules.execute(()->{DirectRule rule=DirectRule.load(getApplicationContext());handler.post(()->{if(isFinishing()||isDestroyed()||request!=generation)return;preparing=false;resolveEpisode(ep,rule);});});
+  }
+  private void resolveEpisode(JSONObject ep,DirectRule rule){
+    int season=ep.optInt("season",1),number=ep.optInt("number",1);
+    String media=ep.optString("mediaType",isMovie?"movie":"tv");
     sourceIndex=0;
     playableSources.clear();webSources.clear();sidecarCaptions.clear();
     pendingSeekSeconds=currentIndex==getIntent().getIntExtra("index",0)?initialResumeSeconds:0;
     seekApplied=false;lastSavedSecond=-1;
     JSONArray sources=ep.optJSONArray("sources");
     HashSet<String> seen=new HashSet<>();
-    ArrayList<JSONObject> automatic=new ArrayList<>();
+    String main=rule.url(media,ep.optInt("tmdbId",0),season,number);
+    if(!main.isEmpty())try{playableSources.add(new JSONObject().put("kind","auto").put("label","直链播放").put("url",main));seen.add(main);}catch(Exception ignored){}
     if(sources!=null)for(int i=0;i<sources.length();i++){
       JSONObject source=sources.optJSONObject(i);
       if(source==null)continue;
       String kind=source.optString("kind","");
       String raw=source.optString("url","");
-      String url=MediaUrls.forSource(kind,media,ep.optInt("tmdbId",0),season,number,raw);
+      if("auto".equals(kind))continue;
+      String url=raw;
       if(!url.startsWith("https://")||url.length()>2000||!seen.add(url))continue;
       if(kind.equals("subtitle")||kind.equals("captions")){
         Uri u=Uri.parse(url);
@@ -214,20 +236,17 @@ public final class PlayerActivity extends Activity {
           fixed.put("kind","embed").put("label",source.optString("label","网页播放器")).put("url",url);
           webSources.add(fixed);
         }catch(Exception ignored){}
-      }else if(kind.equals("auto")||kind.equals("direct")){
+      }else if(kind.equals("direct")&&MediaUrls.validDirect(url)){
         JSONObject fixed=new JSONObject();try{
           fixed.put("kind",kind).put("label",source.optString("label","直链播放")).put("url",url);
-          if(kind.equals("auto"))automatic.add(fixed);else playableSources.add(fixed);
+          playableSources.add(fixed);
         }catch(Exception ignored){}
       }
     }
-    playableSources.addAll(automatic);
-    if(playableSources.isEmpty()){
-      String guessed=MediaUrls.automatic(media,ep.optInt("tmdbId",0),season,number);
-      if(!guessed.isEmpty())try{
-        playableSources.add(new JSONObject().put("kind","auto")
-          .put("label","TMDB 自动直链").put("url",guessed));
-      }catch(Exception ignored){}
+    if(ep.optInt("tmdbId",0)>0)for(int i=0;i<rule.providers.length();i++){
+      JSONObject provider=rule.providers.optJSONObject(i);if(provider==null)continue;
+      String url=provider.optString("tv".equals(media)?"tv_url":"movie_url","").replace("{tmdbId}",Integer.toString(ep.optInt("tmdbId",0))).replace("{seasonNumber}",Integer.toString(season)).replace("{episodeNumber}",Integer.toString(number));
+      try{java.net.URI u=new java.net.URI(url);if("https".equals(u.getScheme())&&u.getHost()!=null&&u.getUserInfo()==null&&url.length()<=4096&&seen.add(url))webSources.add(new JSONObject().put("kind","embed").put("label",provider.optString("name","网页线路")).put("url",url));}catch(Exception ignored){}
     }
     webButton.setVisibility(webSources.isEmpty()?View.GONE:View.VISIBLE);
     if(playableSources.isEmpty()){
@@ -278,7 +297,7 @@ public final class PlayerActivity extends Activity {
     return "film-"+id;
   }
   private void saveProgress(){
-    if(cloud==null||!cloud.hasAccount()||player==null)return;
+    if(cloud==null||!cloud.hasAccount()||player==null||preparing||!progressReady)return;
     int seconds=(int)Math.max(0,player.getCurrentPosition()/1000);
     if(seconds<=0||seconds==lastSavedSecond)return;
     lastSavedSecond=seconds;
@@ -296,18 +315,29 @@ public final class PlayerActivity extends Activity {
         if(id.startsWith("legacy-movie-"))id=id.substring("legacy-movie-".length());
         value.put("href","#/movie/"+id);
       }
-      value.put("seconds",seconds);
+      value.put("seconds",seconds).put("completed",player.getPlaybackState()==Player.STATE_ENDED);
+      String seriesKey=getIntent().getStringExtra("seriesKey");
+      if(seriesKey!=null&&!seriesKey.isEmpty())value.put("seriesKey",seriesKey).put("seasonNumber",ep.optInt("season",1)).put("episodeId",ep.optInt("number",1));
     }catch(Exception ignored){return;}
-    updates.execute(()->{try{cloud.markWatched(key,value);}catch(Exception ignored){}});
+    updates.execute(()->{try{cloud.markWatched(key,value);String seriesKey=value.optString("seriesKey","");if(!seriesKey.isEmpty()&&!seriesKey.equals(key))cloud.markWatched(seriesKey,value);}catch(Exception ignored){}});
   }
 
   private void skip(int direction) {
     int next=currentIndex+direction;
     if(next<0||next>=playlist.length()){
-      Toast.makeText(this,"本季没有更多剧集，请返回选集切换季度",Toast.LENGTH_SHORT).show();
+      Toast.makeText(this,"没有更多剧集",Toast.LENGTH_SHORT).show();
       return;
     }
-    saveProgress();currentIndex=next;startEpisode();
+    saveProgress();currentIndex=next;initialResumeSeconds=0;startEpisode();
+  }
+  private void chooseEpisode(){
+    java.util.TreeSet<Integer> seasons=new java.util.TreeSet<>();for(int i=0;i<playlist.length();i++)seasons.add(playlist.optJSONObject(i).optInt("season",1));
+    Integer[] values=seasons.toArray(new Integer[0]);String[] labels=new String[values.length];for(int i=0;i<values.length;i++)labels[i]="第 "+values[i]+" 季";
+    new AlertDialog.Builder(this).setTitle("选择季数").setItems(labels,(dialog,which)->{
+      List<Integer> positions=new ArrayList<>();List<String> episodes=new ArrayList<>();
+      for(int i=0;i<playlist.length();i++){JSONObject ep=playlist.optJSONObject(i);if(ep.optInt("season",1)==values[which]){positions.add(i);episodes.add("第 "+ep.optInt("number",1)+" 集"+(i==currentIndex?"（当前）":""));}}
+      new AlertDialog.Builder(this).setTitle(labels[which]+" · 选择集数").setItems(episodes.toArray(new String[0]),(d,index)->{int target=positions.get(index);if(target!=currentIndex){saveProgress();currentIndex=target;initialResumeSeconds=0;startEpisode();}}).setNegativeButton("取消",null).show();
+    }).setNegativeButton("取消",null).show();
   }
   private void seek(long millis) {
     if(player==null)return;
@@ -440,7 +470,7 @@ public final class PlayerActivity extends Activity {
   @Override protected void onPause(){saveProgress();if(player!=null)player.pause();super.onPause();}
   @Override protected void onDestroy(){
     handler.removeCallbacksAndMessages(null);
-    saveProgress();updates.shutdown();
+    saveProgress();generation++;rules.shutdownNow();updates.shutdown();
     if(player!=null){video.setPlayer(null);player.release();player=null;}
     super.onDestroy();
   }

@@ -232,20 +232,10 @@ final class LegacyCatalog {
       JSONObject row=new JSONObject();
       row.put("id","legacy-movie-"+id).put("media_type","movie")
         .put("tmdb_id",tmdb).put("season_number",1).put("episode_number",1)
-        .put("playback_sources",autoMovieSource(tmdb));
+        .put("playback_sources",new JSONArray());
       show.add(row);
       map.put("legacy-movie:"+id,show);
     }
-  }
-  private static JSONArray autoMovieSource(int tmdb) throws Exception {
-    JSONArray sources=new JSONArray();
-    if(tmdb>0){
-      JSONObject src=new JSONObject();
-      src.put("kind","auto").put("label","TMDB 自动播放地址")
-        .put("url","https://api.obj2.top/hls/movie/"+tmdb+"/master.m3u8");
-      sources.put(src);
-    }
-    return sources;
   }
   private static void appendAnimation(Map<String,Catalog.Show> map,Context ctx) throws Exception {
     JSONArray list=arr(getIndex(ctx,"series-list.json"));
@@ -333,11 +323,7 @@ final class LegacyCatalog {
         }
         int originalTmdb=show.seasons.isEmpty()?0:show.seasons.firstEntry().getValue().get(0).tmdbId;
         int actualTmdb=picked.optInt("tmdbId",originalTmdb);
-        JSONArray auto=autoMovieSource(actualTmdb);
-        for(int i=0;i<auto.length();i++){
-          JSONObject item=auto.optJSONObject(i);
-          if(item!=null&&!containsUrl(available,item.optString("url")))available.put(item);
-        }
+        JSONArray retained=new JSONArray();for(int i=0;i<available.length();i++){JSONObject item=available.optJSONObject(i);if(item!=null&&!MediaUrls.retired(item.optString("url"),"movie",actualTmdb,1,1))retained.put(item);}available=retained;
         show.seasons.clear();
         JSONObject row=new JSONObject().put("id","legacy-movie-"+show.legacyFilmId)
           .put("media_type","movie").put("tmdb_id",actualTmdb)

@@ -320,6 +320,23 @@ public final class TvActivity extends Activity {
     TextView favorite=TvUi.button(this,isFavorite(show)?"★ 已收藏":"☆ 加入收藏",()->toggleFavorite(show));
     actions.addView(favorite);
     body.addView(actions);
+    int lastSeason=show.seasons.isEmpty()?1:show.seasons.firstKey(),lastIndex=-1;
+    String latest="";int lastSeconds=0;
+    if(account!=null)for(Map.Entry<Integer,List<Catalog.Episode>> entry:show.seasons.entrySet()){
+      for(int i=0;i<entry.getValue().size();i++){
+        Catalog.Episode ep=entry.getValue().get(i);
+        TvAccount.Personal state=account.state(historyKey(show,ep));
+        if(state==null||state.lastReadAt==null||state.lastReadAt.compareTo(latest)<=0)continue;
+        JSONObject pos=state.position();if(pos.optInt("episodeId",ep.number)!=ep.number||pos.optInt("seasonNumber",ep.season)!=ep.season)continue;
+        latest=state.lastReadAt;lastSeason=entry.getKey();lastIndex=i;lastSeconds=pos.optInt("seconds",0);
+      }
+    }
+    if(lastIndex>=0){
+      final int resumeSeason=lastSeason,resumeIndex=lastIndex;
+      int number=show.seasons.get(lastSeason).get(lastIndex).number;
+      String label="继续观看 · "+(show.mediaType.equals("movie")?"":"第 "+lastSeason+" 季 第 "+number+" 集 · ")+(lastSeconds/60)+":"+String.format(java.util.Locale.ROOT,"%02d",lastSeconds%60);
+      body.addView(TvUi.button(this,label,()->startPlayer(show,resumeSeason,resumeIndex)));
+    }
     TvUi.gap(body,this,compact?12:17);
     if(show.mediaType.equals("movie")){
       List<Catalog.Episode> episodes=show.seasons.firstEntry().getValue();
@@ -345,7 +362,7 @@ public final class TvActivity extends Activity {
       lp.setMargins(0,0,TvUi.dp(this,10),0);
       seasons.addView(b,lp);
     }
-    if(!show.seasons.isEmpty())showSeason(show,show.seasons.firstKey(),episodesHost);
+    if(!show.seasons.isEmpty())showSeason(show,lastSeason,episodesHost);
   }
 
   private void showSeason(Catalog.Show show,int season,LinearLayout target) {
@@ -379,15 +396,20 @@ public final class TvActivity extends Activity {
     Catalog.Episode episode=episodes.get(index);
     Intent intent=new Intent(this,PlayerActivity.class);
     intent.putExtra("seriesTitle",show.title);
-    intent.putExtra("playlist",show.playlist(season).toString());
-    intent.putExtra("index",index);
+    try{
+      java.io.File file=java.io.File.createTempFile("tv-playlist-",".json",getCacheDir());
+      try(java.io.FileOutputStream out=new java.io.FileOutputStream(file)){out.write(show.allEpisodes().toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));}
+      intent.putExtra("playlistFile",file.getName());
+    }catch(Exception error){Toast.makeText(this,"剧集目录准备失败",Toast.LENGTH_SHORT).show();return;}
+    intent.putExtra("index",show.globalIndex(season,index));
+    if("tv".equals(show.mediaType)&&show.legacySeriesId.isEmpty())intent.putExtra("seriesKey",favoriteKey(show));
     intent.putExtra("isMovie",show.mediaType.equals("movie"));
     if(!show.legacySeriesId.isEmpty())intent.putExtra("legacySeriesId",show.legacySeriesId);
     TvAccount.Personal state=account==null?null:account.state(historyKey(show,episode));
     if(state!=null){
       JSONObject position=state.position();
       int positionEpisode=position.optInt("episodeId",episode.number);
-      if(positionEpisode==episode.number)intent.putExtra("resumeSeconds",position.optInt("seconds",0));
+      if(positionEpisode==episode.number&&!position.optBoolean("completed",false))intent.putExtra("resumeSeconds",position.optInt("seconds",0));
     }
     startActivity(intent);
   }

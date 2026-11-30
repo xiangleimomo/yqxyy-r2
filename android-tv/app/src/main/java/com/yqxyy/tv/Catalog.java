@@ -94,6 +94,8 @@ final class Catalog {
       return episodesLoaded?n:Math.max(n,declaredCount);
     }
     boolean needsLegacyEpisodes(){return !episodesLoaded&&(!legacySeriesId.isEmpty()||!legacyFilmId.isEmpty());}
+    JSONArray allEpisodes(){JSONArray result=new JSONArray();for(List<Episode> entries:seasons.values())for(Episode ep:entries)result.put(ep.pack());return result;}
+    int globalIndex(int season,int index){int offset=0;for(Map.Entry<Integer,List<Episode>> entry:seasons.entrySet()){if(entry.getKey()==season)return offset+index;offset+=entry.getValue().size();}return -1;}
     JSONArray playlist(int season){
       JSONArray result=new JSONArray();
       List<Episode> episodes=seasons.get(season);

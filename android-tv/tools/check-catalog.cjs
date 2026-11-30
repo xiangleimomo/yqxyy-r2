@@ -14,7 +14,11 @@ const config=JSON.parse(fs.readFileSync(path.join(__dirname,'../app/src/main/ass
       if(!response.ok)throw new Error('Public movie_library HTTP '+response.status);
       const result=await response.json();
       if(!Array.isArray(result)||result.length===0)throw new Error('No published movies accessible to anon');
-      console.log('Public Supabase TV catalogue is accessible');
+      const ruleResponse=await fetch(config.url+'/rest/v1/movie_direct_rule?select=id,enabled,movie_url,tv_url&id=eq.1',{headers:{apikey:config.key,Accept:'application/json'},signal:AbortSignal.timeout(15000)});
+      if(!ruleResponse.ok)throw Error('Public movie_direct_rule HTTP '+ruleResponse.status);
+      const rule=(await ruleResponse.json())[0];
+      if(!rule||!rule.movie_url.includes('{tmdbId}')||!rule.tv_url.includes('{seasonNumber}')||!rule.tv_url.includes('{episodeNumber}'))throw Error('Live rule is missing or malformed');
+      console.log('Public Supabase TV catalogue and shared rule are accessible');
       return;
     }catch(e){lastError=e;await new Promise(resolve=>setTimeout(resolve,1200));}
   }
