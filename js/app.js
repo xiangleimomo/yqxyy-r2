@@ -1145,6 +1145,7 @@ async renderLesson(seriesId, episodeId){
       const position=Number.isFinite(player.currentTime)?player.currentTime:0;
       const nextHls=hlsFallbacks[fallbackIndex++];
       if(nextHls){
+        player.dataset.castUrl=nextHls;
         if(loadStatus)loadStatus.textContent='当前播放源加载失败，正在切换备用播放源。';else if(help)help.textContent='当前播放源加载失败，正在切换备用播放源。';
         player.addEventListener('loadedmetadata',()=>{if(!disposed&&resume)player.play().catch(()=>{});},{once:true});
         if(player._hls){player._hls.loadSource(nextHls);disposeAdSkip=window.DyttAdSkip?.attach(player,nextHls,player._hls);}
@@ -1160,6 +1161,7 @@ async renderLesson(seriesId, episodeId){
         if(position>0 && Number.isFinite(player.duration))player.currentTime=Math.min(position,Math.max(0,player.duration-0.1));
         if(resume)player.play().catch(()=>{});
       },{once:true});
+      player.dataset.castUrl=fallback;
       player.src=fallback;
       player.load();
     };
@@ -1177,6 +1179,7 @@ async renderLesson(seriesId, episodeId){
       // Safari can use native HLS. Desktop Chrome uses the explicit MSE player.
       const native=player.canPlayType('application/vnd.apple.mpegurl');
       const safari=/Safari/i.test(navigator.userAgent) && !/Chrome|Chromium|CriOS|Edg|Android/i.test(navigator.userAgent);
+      player.dataset.castUrl=source;
       if(native && safari){player.src=source;disposeAdSkip=window.DyttAdSkip?.attach(player,source);return;}
       const Hls=await this.loadHlsLibrary();
       if(disposed || switched) return;

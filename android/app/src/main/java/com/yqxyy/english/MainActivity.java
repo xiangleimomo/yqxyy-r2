@@ -39,6 +39,7 @@ public class MainActivity extends Activity {
         "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-app-latest";
 
     public class UpdateBridge {
+        @JavascriptInterface public boolean supportsDlna() { return true; }
         @JavascriptInterface public String getVersionName() {
             return BuildConfig.VERSION_NAME;
         }
@@ -58,6 +59,7 @@ public class MainActivity extends Activity {
     }
     private static final int ASK_MIC = 1202;
     private WebView browser;
+    private DlnaCast dlna;
     private FrameLayout root;
     private TextView errorPanel;
     private View fullScreenView;
@@ -152,6 +154,7 @@ public class MainActivity extends Activity {
 
         root = new FrameLayout(this);
         browser = new WebView(this);
+        dlna = new DlnaCast(this);
         root.addView(browser, new FrameLayout.LayoutParams(-1, -1));
         errorPanel = new TextView(this);
         errorPanel.setText("网络连接失败\n\n点击此处重新加载");
@@ -217,6 +220,16 @@ public class MainActivity extends Activity {
                     if (isTrustedAppPage()) {
                         if ("/enter".equals(url.getPath())) setAppLandscapeFullscreen(true);
                         if ("/exit".equals(url.getPath())) setAppLandscapeFullscreen(false);
+                    }
+                    return true;
+                }
+                if ("yqxyy-app".equalsIgnoreCase(url.getScheme()) && "cast".equalsIgnoreCase(url.getHost())) {
+                    if (isTrustedAppPage() && request.hasGesture() && "/video".equals(url.getPath())) {
+                        String media=url.getQueryParameter("url");
+                        int seconds=0;
+                        try { seconds=Math.max(0,Math.min(86400,Integer.parseInt(url.getQueryParameter("seconds")))); } catch(Exception ignored){}
+                        if(media!=null)dlna.open(media,seconds,()->browser.evaluateJavascript(
+                            "window.dispatchEvent(new CustomEvent('sf-dlna-started',{detail:"+org.json.JSONObject.quote(media)+"}));",null));
                     }
                     return true;
                 }
@@ -423,6 +436,7 @@ public class MainActivity extends Activity {
         if (browser != null) browser.onResume();
     }
     @Override protected void onDestroy() {
+        if(dlna!=null)dlna.close();
         if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
         if (micRequest != null) { micRequest.deny(); micRequest = null; }
         if (fileCallback != null) { fileCallback.onReceiveValue(null); fileCallback = null; }

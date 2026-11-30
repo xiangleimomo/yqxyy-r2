@@ -26,6 +26,7 @@ window.SFDesktopPlayer = {
       quiz: svg('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 9 1 1 2-2M13 9h3m-8 6 1 1 2-2m2 1h3"/>'),
       captions: svg('<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M10 9H6v6h4m8-6h-4v6h4"/>'),
       settings: svg('<path d="m10 3-.6 2.2-2 .9-2-.7L3.5 9l1.6 1.5v3L3.5 15l1.9 3.6 2-.7 2 .9L10 21h4l.6-2.2 2-.9 2 .7 1.9-3.6-1.6-1.5v-3L20.5 9l-1.9-3.6-2 .7-2-.9L14 3z"/><circle cx="12" cy="12" r="3"/>'),
+      cast: svg('<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 12a6 6 0 0 1 6 6M3 15a3 3 0 0 1 3 3M3 18h.01"/>'),
       fullscreen: svg('<path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/>')
     };
     const button = (action, label, icon) => `<button type="button" data-desktop-act="${action}" title="${label}" aria-label="${label}">${icons[icon || action]}</button>`;
@@ -34,6 +35,21 @@ window.SFDesktopPlayer = {
     bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', '视频播放控制');
     bar.innerHTML = `${button('play','播放','play')}${button('back','后退 10 秒')}${button('forward','前进 10 秒')}<div class="sf-desktop-volume">${button('volume','静音','volume')}<input aria-label="音量" type="range" min="0" max="1" step=".05" value="1"></div><output class="sf-desktop-clock">0:00 / 0:00</output><span class="sf-desktop-control-spacer"></span>${button('prev','上一集')}${button('next','下一集')}<button type="button" data-desktop-act="speed" title="播放速度" aria-label="播放速度">1x</button>${button('quiz','本集测验')}${button('captions','显示或隐藏字幕')}${button('settings','字幕设置')}${button('fullscreen','全屏')}`;
     stage.appendChild(bar);
+    const nativeCast=!!window.YQXYYAndroidApp?.supportsDlna?.();
+    const remoteCast=!!player.remote?.prompt||typeof player.webkitShowPlaybackTargetPicker==='function';
+    if(nativeCast||remoteCast){
+      const source=()=>{try{const raw=player.dataset.castUrl||player.dataset.hlsSrc||player.currentSrc||player.src;const url=new URL(raw,location.href);return url.protocol==='https:'&&!url.username&&!url.password&&/\.(m3u8|mp4)$/i.test(url.pathname)?url.href:'';}catch{return '';}};
+      const control=document.createElement('button');control.type='button';control.className='sf-cast-trigger';control.title='投屏';control.setAttribute('aria-label','投屏');control.innerHTML=icons.cast;
+      bar.insertBefore(control,bar.querySelector('[data-desktop-act="fullscreen"]'));
+      control.onclick=()=>{
+        if(nativeCast){
+          const url=source();if(!url){window.alert('当前视频没有可投屏的网络直链。');return;}
+          const link=document.createElement('a');link.href='yqxyy-app://cast/video?url='+encodeURIComponent(url)+'&seconds='+Math.max(0,Math.floor(player.currentTime||0));link.click();
+        }else if(typeof player.webkitShowPlaybackTargetPicker==='function')player.webkitShowPlaybackTargetPicker();
+        else{player.disableRemotePlayback=false;player.removeAttribute('disableRemotePlayback');player.remote.prompt().catch(error=>{if(error.name!=='NotAllowedError'&&error.name!=='AbortError')window.alert('浏览器或当前视频不支持投屏，请使用系统投屏。');});}
+      };
+      if(nativeCast){const onCast=e=>{if(player.isConnected&&source()===e.detail)player.pause();};window.addEventListener('sf-dlna-started',onCast);const observer=new MutationObserver(()=>{if(!player.isConnected){window.removeEventListener('sf-dlna-started',onCast);observer.disconnect();}});observer.observe(document.body,{childList:true,subtree:true});}
+    }
     const progress = document.createElement('div');
     progress.className = 'sf-desktop-seek';
     progress.innerHTML = '<input type="range" min="0" max="1000" step="1" value="0" aria-label="视频播放进度">';

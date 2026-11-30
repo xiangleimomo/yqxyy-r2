@@ -457,6 +457,7 @@ window.MovieClassroom = {
       return;
     }
     this.player = player;
+    player.dataset.castUrl=sourceUrl;
     window.MediaShelf.bindPlayer(player,'film-'+id,watchMetadata,{resume:true});
     this.disposeSubtitles = window.MovieSubtitles?.mount(app.el(), player, movie, () => this.hls, app, sourceUrl);
     const fullscreen=this.attachMovieControls(app,player,movie,group,nav);

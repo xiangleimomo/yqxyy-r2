@@ -134,7 +134,7 @@
     player.setAttribute('webkit-playsinline', '');
     player.setAttribute('x5-playsinline', '');
     player.setAttribute('x5-video-player-type', 'h5');
-    player.setAttribute('controlslist', 'nofullscreen noremoteplayback');
+    player.setAttribute('controlslist', 'nofullscreen');
     player.setAttribute('disablepictureinpicture', '');
     let mobileFullscreenButton = null;
     const movieToolbar = !!player.closest('.sf-movie-lesson-player')?.querySelector('.sf-lesson-toolbar');
