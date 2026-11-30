@@ -19,7 +19,7 @@ async function fetchHls(url){
  return t;
 }
 const rows=catalog.films.map(f=>{
- const movie=movies.get(f.id),tmdbId=Number(f.tmdbId),sourceUrl=Number.isSafeInteger(tmdbId)&&tmdbId>0?'https://api.obj2.top/hls/movie/'+tmdbId+'/master.m3u8':null;
+ const movie=movies.get(f.id),tmdbId=Number(f.tmdbId),sourceUrl=Number.isSafeInteger(tmdbId)&&tmdbId>0?'https://api.obj3.top/hls/movie/'+tmdbId+'/master.m3u8':null;
  const courseId=movie?.studyCourse?.seriesId||null;
  let native=false,episodeCount=0;
  if(courseId){

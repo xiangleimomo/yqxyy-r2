@@ -186,7 +186,7 @@ window.MovieClassroom = {
       const tv=(metadata.media_type||metadata.mediaType)==='tv';
       const season=Number(metadata.season_number||metadata.seasonNumber||1),episode=Number(metadata.episode_number||metadata.episodeNumber||1);
       const apiUrl=Number.isSafeInteger(tmdb)&&tmdb>0&&(!tv||(Number.isSafeInteger(season)&&season>0&&Number.isSafeInteger(episode)&&episode>0))
-        ? `https://api.obj2.top/hls/${tv?`tv/${tmdb}/${season}/${episode}`:`movie/${tmdb}`}/master.m3u8` : '';
+        ? `https://api.obj3.top/hls/${tv?`tv/${tmdb}/${season}/${episode}`:`movie/${tmdb}`}/master.m3u8` : '';
       const savedSources=Array.isArray(metadata.playback_sources)?metadata.playback_sources:[];
       const providerSources=apiUrl?providers.map(provider=>this.providerSource(provider,{tmdb,mediaType:tv?'tv':'movie',season,episode})).filter(Boolean):[];
       movie.tmdbId=tmdb;

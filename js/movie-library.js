@@ -218,7 +218,7 @@ window.MovieLibrary={
     const id=Number(row.tmdb_id??row.tmdbId),tv=(row.media_type??row.mediaType)==='tv';
     const season=Number(row.season_number??row.seasonNumber??1),episode=Number(row.episode_number??row.episodeNumber??1);
     if(!Number.isSafeInteger(id)||id<1||tv&&(!Number.isSafeInteger(season)||season<1||!Number.isSafeInteger(episode)||episode<1))return null;
-    return {kind:'auto',label:'直链播放',url:`https://api.obj2.top/hls/${tv?`tv/${id}/${season}/${episode}`:`movie/${id}`}/master.m3u8`};
+    return {kind:'auto',label:'直链播放',url:`https://api.obj3.top/hls/${tv?`tv/${id}/${season}/${episode}`:`movie/${id}`}/master.m3u8`};
   },
   planTvEpisodes(row,endValue,rawText=''){
     const tmdb=Number(row.tmdb_id),season=Number(row.season_number),start=Number(row.episode_number);
