@@ -6,8 +6,8 @@ test('APK v1.6.12 targets the verified yqxxyy production site, not the legacy or
   const gradle=fs.readFileSync('android/app/build.gradle','utf8');
   assert.match(gradle,/websiteUrl.*https:\/\/yqxxyy\.netlify\.app\//);
   assert.doesNotMatch(gradle,/yqxyy-r2\.netlify\.app/);
-  assert.match(gradle,/versionCode 21/);
-  assert.match(gradle,/versionName '1\.6\.13'/);
+  assert.match(gradle,/versionCode 22/);
+  assert.match(gradle,/versionName '1\.6\.14'/);
   assert.match(gradle,/buildConfigField 'String', 'APP_URL'/);
   assert.match(gradle,/R2_DATA_ORIGIN/);
 });

@@ -214,11 +214,33 @@ window.MovieLibrary={
     return [...movieGroups,...shows.values()];
   },
   info(rows){return new Map(rows.map(row=>[row.id,row]));},
-  automaticSource(row){
+  // A single public setting is read from Supabase, not from R2 or bundled code.
+  async directRule(){
+    const client=window.SFCloud?.client;if(!client)return null;
+    const {data,error}=await client.from('movie_direct_rule').select('id,movie_url,tv_url,enabled,updated_at').eq('id',1).maybeSingle();
+    if(error)throw error;
+    return data||null;
+  },
+  validateDirectTemplate(raw,tv=false){
+    raw=String(raw||'').trim();
+    const fields=tv?['tmdbId','seasonNumber','episodeNumber']:['tmdbId'];
+    const tokens=raw.match(/\{[^}]*\}/g)||[];
+    if(raw.length>2048||/[\x00-\x20]/.test(raw)||!fields.every(f=>tokens.includes('{'+f+'}'))||!tokens.every(t=>fields.includes(t.slice(1,-1))))throw Error('地址模板变量或格式无效');
+    const parsed=new URL(raw);
+    if(parsed.protocol!=='https:'||parsed.username||parsed.password||/[{}%]/.test(parsed.hostname)||!/\.(m3u8|mp4)$/i.test(parsed.pathname))throw Error('请填写 HTTPS 的 m3u8 或 mp4 地址模板');
+    return raw;
+  },
+  automaticSource(row,rule=this.editorDirectRule){
     const id=Number(row.tmdb_id??row.tmdbId),tv=(row.media_type??row.mediaType)==='tv';
     const season=Number(row.season_number??row.seasonNumber??1),episode=Number(row.episode_number??row.episodeNumber??1);
     if(!Number.isSafeInteger(id)||id<1||tv&&(!Number.isSafeInteger(season)||season<1||!Number.isSafeInteger(episode)||episode<1))return null;
-    return {kind:'auto',label:'直链播放',url:`https://api.obj3.top/hls/${tv?`tv/${id}/${season}/${episode}`:`movie/${id}`}/master.m3u8`};
+    if(!rule?.enabled)return null;
+    try{
+      const template=this.validateDirectTemplate(tv?rule.tv_url:rule.movie_url,tv);
+      const raw=template.replaceAll('{tmdbId}',String(id)).replaceAll('{seasonNumber}',String(season)).replaceAll('{episodeNumber}',String(episode));
+      if(/[{}]/.test(raw))return null;
+      return {kind:'auto',label:'直链播放',url:raw};
+    }catch{return null;}
   },
   planTvEpisodes(row,endValue,rawText=''){
     const tmdb=Number(row.tmdb_id),season=Number(row.season_number),start=Number(row.episode_number);
@@ -242,7 +264,7 @@ window.MovieLibrary={
           throw Error('季数或集数无效：'+line.slice(0,50));
         // Reuse the same URL validator as the single-movie source editor.
         const auto=this.automaticSource({...row,season_number:ep.season,episode_number:ep.episode});
-        if(ep.url!==auto.url)this.validateSources({...row,season_number:ep.season,episode_number:ep.episode},
+        if(ep.url!==auto?.url)this.validateSources({...row,season_number:ep.season,episode_number:ep.episode},
           [{kind:'direct',label:'本集播放地址',url:ep.url}]);
         episodes.push(ep);
       }
@@ -267,19 +289,22 @@ window.MovieLibrary={
         sort_order:row.sort_order+index
       };
       const auto=this.automaticSource(entry);
-      entry.playback_sources=this.validateSources(entry,part.url&&part.url!==auto.url?
+      entry.playback_sources=this.validateSources(entry,part.url&&part.url!==auto?.url?
         [{kind:'direct',label:'本集播放地址',url:part.url}]:[]);
       // Re-publishing an automatically generated episode should not silently
       // delete its individually edited alternate playback sources.
-      if(prior&&entry.playback_sources.length===1&&!part.url&&Array.isArray(prior.playback_sources)&&prior.playback_sources.length>1)
+      if(prior&&entry.playback_sources.length===0&&!part.url&&Array.isArray(prior.playback_sources)&&prior.playback_sources.some(src=>src.kind!=='auto'))
         entry.playback_sources=this.validateSources(entry,prior.playback_sources.filter(src=>src.kind!=='auto'));
       return entry;
     });
   },
   validateSources(row,manual){
-    const automatic=this.automaticSource(row);if(!automatic)throw Error('请先选择有效的 TMDB 影片及季、集编号。');
+    const id=Number(row.tmdb_id??row.tmdbId),tv=(row.media_type??row.mediaType)==='tv';
+    const season=Number(row.season_number??row.seasonNumber??1),episode=Number(row.episode_number??row.episodeNumber??1);
+    if(!Number.isSafeInteger(id)||id<1||tv&&(!Number.isSafeInteger(season)||season<1||!Number.isSafeInteger(episode)||episode<1))throw Error('请先选择有效的 TMDB 影片及季、集编号。');
+    const automatic=this.automaticSource(row);
     if(manual.length>20)throw Error('最多添加 20 条手动播放源。');
-    const result=[automatic],seen=new Set([automatic.url]);
+    const result=[],seen=new Set(automatic?[automatic.url]:[]);
     for(const item of manual){
       const label=String(item.label||'').trim(),raw=String(item.url||'').trim(),kind=item.kind;
       if(!label||label.length>80)throw Error('每条播放源需要 1–80 字的名称。');
@@ -292,7 +317,7 @@ window.MovieLibrary={
   },
   sourceEditor(form,initial=[]){
     form.querySelector('.movie-source-editor')?.remove();
-    const box=document.createElement('fieldset');box.className='movie-source-editor';box.innerHTML='<legend>播放源</legend><label>自动直链（随 TMDB、季数、集数更新）<input class="movie-auto-source" readonly aria-label="自动播放地址"></label><div class="movie-manual-sources"></div><button type="button" class="btn secondary movie-add-source">添加播放源</button><p>自动生成一条直链；可另外添加直链或第三方嵌入地址，发布后保存到后台。</p>';
+    const box=document.createElement('fieldset');box.className='movie-source-editor';box.innerHTML='<legend>播放源</legend><label>自动直链（随 TMDB、季数、集数更新）<input class="movie-auto-source" readonly aria-label="自动播放地址"></label><div class="movie-manual-sources"></div><button type="button" class="btn secondary movie-add-source">添加播放源</button><p>主直链由全站规则在播放时生成，不保存完整地址；其他手动直链及第三方嵌入地址仍保存到后台。</p>';
     form.querySelector('#movieLibraryStatus').before(box);
     const update=()=>{const row=Object.fromEntries(['tmdb_id','media_type','season_number','episode_number'].map(key=>[key,form.elements.namedItem(key).value]));box.querySelector('.movie-auto-source').value=this.automaticSource(row)?.url||'选择影片后自动生成';};
     const add=item=>{
@@ -453,6 +478,7 @@ window.MovieLibrary={
   },
   async renderAdmin(app){
     if(!this.admin()){app.el().innerHTML='<section class="empty"><h2>仅管理员可管理影视资源</h2><a href="#/movies">返回光影课堂</a></section>';return;}
+    this.editorDirectRule=await this.directRule().catch(error=>{console.warn('Direct rule unavailable',error);return null;});
     const e=value=>this.e(app,value);let rows=await this.rows(true),selected=null,cover='',tvSeasons=[],tvSummary=null,tvRequest=0,editingExisting=false;
     const formHtml=()=>`<section class="book-admin movie-library-admin"><header><h1>影视资源管理</h1><p><a class="btn secondary" href="#/movie-source-admin">管理全站播放源</a></p><p>先选择电影或电视剧。电影为一张海报对应一个播放地址；电视剧为一张海报对应多集，可按 TMDB 规律生成或一次粘贴整季播放链接。</p></header><div class="movie-admin-search"><input id="movieMetaSearch" maxlength="80" placeholder="输入中英文影片名称"><button class="btn" id="movieMetaSearchButton">搜索影片</button></div><div id="movieMetaResults" class="movie-meta-results"></div><form id="movieLibraryForm"><input name="id" type="hidden"><div class="book-admin-columns"><div><label>发布栏目<select name="category">${Object.entries(this.categories).map(([key,label])=>`<option value="${key}">${label}</option>`).join('')}</select></label><label>影片名称<input name="title" required maxlength="220"></label><label>中文名称<input name="title_zh" maxlength="220"></label><label>上映年份<input name="year" type="number" min="1888" max="2200"></label><label>TMDB ID<input name="tmdb_id" type="number" min="1" required readonly></label><label>影片类型<select name="media_type"><option value="movie">电影</option><option value="tv">电视剧</option></select></label><div class="movie-tv-fields" hidden><label>第几季<input name="season_number" type="number" min="1" value="1"></label><label>起始集<input name="episode_number" type="number" min="1" value="1"></label><label>终止集（自动采集，可修改）<input name="episode_end" type="number" min="1" max="9999" value="1"></label><button type="button" class="btn secondary" id="movieTvLoadCount">自动采集本剧集数</button><p class="movie-tv-auto-info" role="status">选择电视剧后自动查询整剧各季集数；播放地址仍使用 TMDB ID。</p><label>批量播放链接（每行一集，可留空自动生成）<textarea name="tv_episode_urls" rows="6" placeholder="https://example.com/episode1.m3u8&#10;https://example.com/episode2.m3u8&#10;或 S2E1|https://example.com/episode1.m3u8"></textarea></label><p class="muted">按顺序粘贴网址会从起始集连续编号；也支持 S1E1|网址、S2E1|网址，跨季一次导入。留空则按 TMDB 编号和起止集数生成，每批最多 200 集。</p><div class="movie-tv-preview" role="status"></div></div><label>影片简介<textarea name="overview" maxlength="4000"></textarea></label><label>封面地址<input name="poster_url" type="url" maxlength="2048"></label><label>手动上传封面<input name="cover_file" type="file" accept="image/jpeg,image/png,image/webp"></label><label>排序<input name="sort_order" type="number" value="0"></label><label><input name="published" type="checkbox" checked> 立即发布</label></div><aside><h2>封面预览</h2><div id="movieLibraryPreview"></div></aside></div><p id="movieLibraryStatus" role="status" aria-live="polite"></p><button class="btn" type="submit">发布影片</button> <button class="btn secondary" type="button" id="movieLibraryReset">新建</button></form></section><section class="book-admin movie-library-admin"><h2>已发布资源</h2><div class="movie-admin-list">${this.adminListHtml(rows,app)}</div></section>`;
     app.el().innerHTML=formHtml();const form=app.el().querySelector('#movieLibraryForm'),field=name=>form.elements.namedItem(name),status=form.querySelector('#movieLibraryStatus'),publishButton=form.querySelector('button[type="submit"]');form.noValidate=true;const show=(message,kind='')=>{status.textContent=message;status.className='movie-library-status '+kind;};

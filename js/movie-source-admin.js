@@ -59,7 +59,8 @@ window.MovieSourceAdmin = {
     shell.className = 'book-admin movie-source-admin';
     shell.innerHTML = '<header><h1>全站播放源管理</h1><p>添加按 TMDB ID 匹配电影、电视剧的第三方嵌入播放器。保存后网站与使用本站网页的 APK 均可读取，无需每次修改 GitHub。原有线路保持不变。</p></header>'
       + '<p><a class="btn secondary" href="#/movie-admin">返回影视资源管理</a></p>'
-      + '<form id="providerEditor"><input type="hidden" name="id">'
+      + '<section><h2>默认主直链规则</h2><p>应用于全部具有 TMDB 编号的电影和剧集。修改后网站与新版 APK 在打开影片时读取，无需重写历史资源。只填写拥有使用授权的 HTTPS 视频模板。</p><form id="directRuleEditor"><div class="movie-source-fields"><label>电影地址模板<input name="movie_url" required maxlength="2048" placeholder="https://media.example.com/movie/{tmdbId}/master.m3u8"></label><label>电视剧地址模板<input name="tv_url" required maxlength="2048" placeholder="https://media.example.com/tv/{tmdbId}/{seasonNumber}/{episodeNumber}/master.m3u8"></label><label class="movie-provider-check"><input type="checkbox" name="enabled">启用默认主直链</label></div><p id="directRuleStatus" role="status"></p><button class="btn" type="submit" disabled>保存主直链规则</button></form></section>'
+      + '<h2>第三方播放器管理</h2><form id="providerEditor"><input type="hidden" name="id">'
       + '<div class="movie-source-fields"><label>线路名称<input name="name" maxlength="80" required placeholder="例如：AutoEmbed 备用"></label>'
       + '<label>电影嵌入地址模板<input name="movie_url" required placeholder="https://example.com/movie/{tmdbId}"></label>'
       + '<label>电视剧嵌入地址模板（可留空）<input name="tv_url" placeholder="https://example.com/tv/{tmdbId}/{seasonNumber}/{episodeNumber}"></label>'
@@ -76,6 +77,30 @@ window.MovieSourceAdmin = {
       style.textContent = '.movie-source-admin{max-width:900px;margin:20px auto;padding:22px}.movie-source-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.movie-source-fields label{display:grid;gap:6px}.movie-source-fields input{width:100%;min-width:0;box-sizing:border-box}.movie-source-fields .movie-provider-check{display:flex;align-items:center}.movie-source-fields .movie-provider-check input{width:auto}.movie-source-admin #providerList article{border-top:1px solid #ddd;padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.movie-source-admin #providerList article small{display:block;overflow-wrap:anywhere;max-width:610px}.movie-source-admin .provider-actions{display:flex;gap:6px;flex-wrap:wrap}';
       document.head.append(style);
     }
+    const directForm=shell.querySelector('#directRuleEditor');
+    const directStatus=shell.querySelector('#directRuleStatus');
+    const directSave=directForm.querySelector('button');
+    const loadDirect=async()=>{
+      const rule=await window.MovieLibrary.directRule();
+      if(!rule)throw Error('全站主直链规则尚未初始化');
+      directForm.elements.namedItem('movie_url').value=rule.movie_url;
+      directForm.elements.namedItem('tv_url').value=rule.tv_url;
+      directForm.elements.namedItem('enabled').checked=rule.enabled;
+      directSave.disabled=false;
+    };
+    directForm.onsubmit=async event=>{
+      event.preventDefault();if(!this.admin())return;
+      try{
+        const movie=window.MovieLibrary.validateDirectTemplate(directForm.elements.namedItem('movie_url').value,false);
+        const tv=window.MovieLibrary.validateDirectTemplate(directForm.elements.namedItem('tv_url').value,true);
+        if(!window.confirm('保存后所有具有 TMDB 编号的影视资源将采用新主直链规则，其他手动备用线路不变。确认？'))return;
+        directSave.disabled=true;directStatus.textContent='正在保存…';
+        const {data,error}=await window.SFCloud.client.from('movie_direct_rule').update({movie_url:movie,tv_url:tv,enabled:directForm.elements.namedItem('enabled').checked,updated_at:new Date().toISOString()}).eq('id',1).select('id,movie_url,tv_url,enabled').single();
+        if(error)throw error;if(data?.movie_url!==movie||data?.tv_url!==tv||data?.enabled!==directForm.elements.namedItem('enabled').checked)throw Error('数据库未确认保存');
+        window.MovieLibrary.invalidate();directStatus.textContent='已保存。重新打开影片即可使用新规则。';
+      }catch(error){directStatus.textContent='保存失败：'+error.message;}finally{directSave.disabled=false;}
+    };
+    try{await loadDirect();}catch(error){directStatus.textContent='主直链规则加载失败：'+error.message;}
     const form = shell.querySelector('#providerEditor');
     const field = name => form.elements.namedItem(name);
     const status = shell.querySelector('#providerStatus');

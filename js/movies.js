@@ -151,8 +151,9 @@ window.MovieClassroom = {
     return promise;
   },
   async buildLibrary(app,extraRows=[]) {
-    const [staticData,catalogRows]=await Promise.all([
-      this.staticResources(app),window.MovieLibrary?.catalog?.().catch(()=>[])||[]
+    const [staticData,catalogRows,directRule]=await Promise.all([
+      this.staticResources(app),window.MovieLibrary?.catalog?.().catch(()=>[])||[],
+      this.readDirectRule()
     ]);
     const {series,settings,hub,configuredProviders,posters,managedProviders}=staticData;
     // A selected page can enrich the 52-item browse summary without loading
@@ -198,15 +199,36 @@ window.MovieClassroom = {
       movie.backdropUrl=metadata.backdropUrl||metadata.backdrop_url||source.backdropUrl||source.backdrop_url||this.tmdbBackdrops[tmdb]||'';
       movie.embeddedSources=[...savedSources.filter(source=>source.kind==='embed'),...providerSources].filter((source,index,all)=>{try{const url=new URL(source.url);return url.protocol==='https:'&&!url.username&&!url.password&&source.url!==movie.embedUrl&&all.findIndex(item=>item.url===source.url)===index;}catch{return false;}});
       const preferredTvSource=tv?savedSources.filter(source=>source.kind==='direct'&&source.label==='本集播放地址'):[];
-      // The published database is authoritative for generated playback URLs.
-      // Never synthesize a host in the player: a domain change must not require an APK update.
-      const automaticSources=savedSources.filter(source=>source.kind==='auto');
-      const candidates=[...preferredTvSource,...automaticSources,...savedSources.filter(source=>source.kind==='direct'&&!preferredTvSource.includes(source)),{url:source.fullHlsUrl||source.hlsUrl,label:'原有备用直链'},...(source.backupSources||[]),{url:source.backupHlsUrl,label:'备用直链'}];
-      movie.directSources=candidates.filter((item,index)=>{
-        try{const url=new URL(item.url);return /^https?:$/.test(url.protocol)&&!url.username&&!url.password&&/\.(m3u8|mp4)$/i.test(url.pathname)&&candidates.findIndex(other=>other.url===item.url)===index;}catch{return false;}
-      }).map((item,index)=>({...item,label:item.label||`备用直链 ${index}`}));
+      movie.directRuleMetadata={tmdb_id:tmdb,media_type:tv?'tv':'movie',season_number:season,episode_number:episode};
+      const legacyAuto=url=>this.isRetiredAuto(url,movie.directRuleMetadata);
+      // Only the exact retired generated URL is removed from legacy catalogue
+      // fields. Explicit manual backups and all embed providers are retained.
+      const historical=[{url:source.fullHlsUrl||source.hlsUrl,label:'原有备用直链'},...(source.backupSources||[]),{url:source.backupHlsUrl,label:'备用直链'}].filter(item=>!legacyAuto(item.url));
+      for(const field of ['hlsUrl','fullHlsUrl','backupHlsUrl'])if(legacyAuto(movie[field]))movie[field]='';
+      if(Array.isArray(movie.backupSources))movie.backupSources=movie.backupSources.filter(item=>!legacyAuto(item.url));
+      movie.manualDirectSources=[...preferredTvSource,...savedSources.filter(item=>item.kind==='direct'&&!preferredTvSource.includes(item)),...historical];
+      movie.directSources=this.resolveDirectSources(movie,directRule);
     }
     return { series:allSeries, playable, playableById: new Map(playable.map(item => [item.id, item])) };
+  },
+  async readDirectRule(){
+    try{return await window.MovieLibrary?.directRule?.()||null;}
+    catch(error){console.warn('Live direct rule unavailable',error);return null;}
+  },
+  isRetiredAuto(raw,row){
+    try{
+      const url=new URL(raw);
+      if(!['api.obj2.top','api.obj3.top'].includes(url.hostname)||url.port||url.search||url.hash)return false;
+      const path=row.media_type==='tv'?'/hls/tv/'+row.tmdb_id+'/'+row.season_number+'/'+row.episode_number+'/master.m3u8':'/hls/movie/'+row.tmdb_id+'/master.m3u8';
+      return url.pathname===path;
+    }catch{return false;}
+  },
+  resolveDirectSources(movie,rule){
+    const primary=window.MovieLibrary?.automaticSource?.(movie.directRuleMetadata,rule);
+    const candidates=[...(primary?[primary]:[]),...(movie.manualDirectSources||[])];
+    return candidates.filter((item,index)=>{
+      try{const url=new URL(item.url);return /^https?:$/.test(url.protocol)&&!url.username&&!url.password&&/\.(m3u8|mp4)$/i.test(url.pathname)&&candidates.findIndex(other=>other.url===item.url)===index;}catch{return false;}
+    }).map((item,index)=>({...item,label:item.label||'备用直链 '+index}));
   },
   stars(rating) { return '★'.repeat(rating) + '☆'.repeat(5 - rating); },
   backupSources(movie) {
@@ -321,6 +343,13 @@ window.MovieClassroom = {
     let movie = playableById.get(id);
     const group = series.find(item => item.films.some(([filmId]) => filmId === id));
     if (!movie || !group) { app.el().innerHTML = '<div class="empty">这部影片暂未添加授权播放源。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>'; return; }
+    // Re-read the global rule on opening a title, including R2-only legacy titles.
+    if(sourceChoice==='primary'&&movie.directRuleMetadata){
+      const rule=await this.readDirectRule();if(generation!==this.generation)return;
+      movie={...movie,directSources:this.resolveDirectSources(movie,rule)};
+      // Keep the current resolved menu consistent when switching between lines.
+      const stored=playableById.get(id);if(stored)stored.directSources=movie.directSources;
+    }
     const directSources=movie.directSources||[];
     const embeddedAlternatives=movie.embeddedSources||[];
     const providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
