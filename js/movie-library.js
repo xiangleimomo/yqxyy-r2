@@ -102,6 +102,19 @@ window.MovieLibrary={
     this.pagePending.set(key,{client,promise});
     return promise;
   },
+  // Only the selected show's episode numbers, not its playback payloads.
+  async episodeIndex(tmdbId,category){
+    const client=window.SFCloud?.client;if(!client)return [];
+    const rows=[];
+    for(let offset=0;;offset+=500){
+      const {data,error}=await client.from('movie_library').select('id,season_number,episode_number')
+        .eq('published',true).eq('media_type','tv').eq('tmdb_id',tmdbId).eq('category',category)
+        .order('season_number',{ascending:true}).order('episode_number',{ascending:true}).order('id',{ascending:true}).range(offset,offset+499);
+      if(error)throw error;
+      rows.push(...(data||[]));if((data||[]).length<500)break;
+    }
+    return rows;
+  },
   async episode(id,{refresh=false}={}){
     const client=window.SFCloud?.client;if(!client)return null;
     const entry=this.episodeCache.get(id);

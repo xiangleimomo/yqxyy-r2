@@ -398,6 +398,7 @@ public class MainActivity extends Activity {
     private void returnToCurrentLessonOrHistory() {
         browser.evaluateJavascript(
             "(function(){" +
+            "if(window.MovieClassroom&&window.MovieClassroom.exitWatch&&window.MovieClassroom.exitWatch())return true;" +
             "if(!/^#\\/lesson\\/[^/]+\\/\\d+(?:\\/|$)/.test(location.hash||''))return false;" +
             "var panel=document.getElementById('lessonPanel');" +
             "var video=panel&&panel.querySelector('video');" +

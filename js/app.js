@@ -109,6 +109,7 @@ const App = {
   },
   async render(){
     const [page, a, b] = this.route();
+    window.MovieClassroom?.trackRoute?.(location.hash||'#/home');
     window.SFMedals?.cleanup();
     clearTimeout(this.searchTimer);this.hideSearchSuggestions();
     window.MovieClassroom?.cleanup();

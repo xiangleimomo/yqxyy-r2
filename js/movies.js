@@ -350,6 +350,14 @@ window.MovieClassroom = {
       // Keep the current resolved menu consistent when switching between lines.
       const stored=playableById.get(id);if(stored)stored.directSources=movie.directSources;
     }
+    let nav=null;
+    if(group.dynamicTv){
+      try{nav=await this.episodeNavigation(movie,group);}catch(error){console.warn('Episode list unavailable',error);}
+      if(generation!==this.generation)return;
+      this.watchReturn='#/movie-series/'+group.id+'/s'+(movie.directRuleMetadata?.season_number||1)+'-p'+Math.max(0,Math.floor((nav?.rows.filter(row=>Number(row.season_number)===Number(movie.directRuleMetadata?.season_number)).findIndex(row=>row.id===id)||0)/40));
+    }else this.watchReturn='#/movie-series/'+group.id;
+    const pending=this.pendingEpisode?.id===id?this.pendingEpisode:null;
+    if(pending)this.pendingEpisode=null;
     const directSources=movie.directSources||[];
     const embeddedAlternatives=movie.embeddedSources||[];
     const providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
@@ -409,6 +417,7 @@ window.MovieClassroom = {
       const stage=app.el().querySelector('.movie-watch-frame');
       stage.replaceChildren(frame);
       this.attachSourceMenu(stage,lines,true);
+      if(nav){const host=document.createElement('div');host.className='movie-embed-episodes';stage.append(host);for(const [label,target] of [['上一集',nav.prev],['下一集',nav.next]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=!target;b.onclick=()=>this.goEpisode(target?.id);host.append(b);}this.attachEpisodePicker(stage,host,nav,movie);}
       this.frame=frame;
       const nextEmbeddedSource=()=>{
         if(generation!==this.generation)return;
@@ -449,7 +458,9 @@ window.MovieClassroom = {
     this.player = player;
     window.MediaShelf.bindPlayer(player,'film-'+id,{href:'#/movie/'+id},{resume:!usingBackup});
     this.disposeSubtitles = window.MovieSubtitles?.mount(app.el(), player, movie, () => this.hls, app, sourceUrl);
-    this.attachMovieControls(app,player,movie,group);
+    const fullscreen=this.attachMovieControls(app,player,movie,group,nav);
+    if(pending?.fullscreen)void fullscreen?.toggle();
+    if(pending?.autoplay)player.addEventListener('loadedmetadata',()=>{player.play()?.catch(()=>{});},{once:true});
     this.attachSourceMenu(player.closest('.movie-watch-frame'),lines,false);
     this.attachDirectPoster(player,movie);
     const mediaUrl = movie.playerMode==='dulo-direct'?sourceUrl:this.mediaUrl(sourceUrl);
@@ -600,7 +611,50 @@ window.MovieClassroom = {
     if(!existing)this.backdropRequests.set(key,request);
     request.then(url=>{if(url)showArtwork(url);});
   },
-  attachMovieControls(app,player,movie,group){
+  // Keep the entry route stable while switching episodes, including across seasons.
+  watchOrigin:'', lastRoute:'', watchReturn:'', pendingEpisode:null,
+  trackRoute(hash){
+    const previous=this.lastRoute;this.lastRoute=hash;
+    if(hash.startsWith('#/movie/')&&!previous.startsWith('#/movie/'))this.watchOrigin=previous;
+    if(!hash.startsWith('#/movie/')){this.watchOrigin='';this.watchReturn='';this.pendingEpisode=null;}
+  },
+  exitWatch(){
+    if(!location.hash.startsWith('#/movie/'))return false;
+    const target=this.watchOrigin||this.watchReturn||'#/movies';
+    this.pendingEpisode=null;location.replace(target);return true;
+  },
+  goEpisode(id,player,panel){
+    if(!id||location.hash==='#/movie/'+id)return;
+    this.pendingEpisode={id,fullscreen:!!panel?.classList.contains('subtitle-page-fullscreen'),autoplay:true};
+    player?.pause();location.replace('#/movie/'+id);
+  },
+  async episodeNavigation(movie,group){
+    if(!group.dynamicTv)return null;
+    const rows=await window.MovieLibrary.episodeIndex(movie.tmdbId,group.libraryCategory);
+    const index=rows.findIndex(row=>row.id===movie.id);
+    return {rows,index,prev:index>0?rows[index-1]:null,next:index>=0?rows[index+1]||null:null};
+  },
+  attachEpisodePicker(stage,host,nav,movie,player,panel){
+    if(!nav)return;
+    const menu=document.createElement('div');menu.className='movie-episode-picker';menu.hidden=true;
+    const heading=document.createElement('div');heading.className='movie-episode-heading';
+    const title=document.createElement('strong');title.textContent='选集';
+    const close=document.createElement('button');close.type='button';close.textContent='×';close.setAttribute('aria-label','关闭选集');
+    const select=document.createElement('select');select.setAttribute('aria-label','选择季');
+    const grid=document.createElement('div');grid.className='movie-episode-grid';
+    const seasons=[...new Set(nav.rows.map(row=>Number(row.season_number)))];
+    for(const season of seasons){const option=document.createElement('option');option.value=season;option.textContent='第 '+season+' 季';select.append(option);}
+    select.value=String(movie.directRuleMetadata?.season_number||nav.rows[nav.index]?.season_number||seasons[0]);
+    const draw=()=>{grid.replaceChildren();for(const row of nav.rows.filter(row=>Number(row.season_number)===Number(select.value))){
+      const b=document.createElement('button');b.type='button';b.textContent='第 '+row.episode_number+' 集';b.setAttribute('aria-current',row.id===movie.id?'true':'false');b.onclick=()=>this.goEpisode(row.id,player,panel);grid.append(b);
+    }};
+    select.onchange=draw;heading.append(title,select,close);menu.append(heading,grid);stage.append(menu);draw();
+    const trigger=document.createElement('button');trigger.type='button';trigger.className='movie-episode-trigger';trigger.textContent='选集';trigger.setAttribute('aria-label','选集');
+    const hide=()=>{menu.hidden=true;trigger.setAttribute('aria-expanded','false');};
+    close.onclick=hide;trigger.onclick=()=>{menu.hidden=!menu.hidden;trigger.setAttribute('aria-expanded',String(!menu.hidden));stage.classList.add('subtitle-settings-visible');if(!menu.hidden){const active=grid.querySelector('[aria-current=true]');active?.scrollIntoView({block:'nearest'});}};
+    host.append(trigger);
+  },
+  attachMovieControls(app,player,movie,group,nav=null){
     const stage=player.closest('.movie-watch-frame');
     const panel=document.createElement('section');panel.className='direct-video-panel sf-movie-lesson-player sf-full-movie-player';
     stage.before(panel);panel.append(stage);stage.classList.add('video-wrap');
@@ -609,7 +663,10 @@ window.MovieClassroom = {
     bar.innerHTML=actions.map(([act,icon,label])=>`<button type="button" data-act="${act}"><span>${icon}</span><small>${label}</small></button>`).join('');panel.append(bar);
     const button=act=>bar.querySelector(`[data-act="${act}"]`);
     const films=group.films,index=films.findIndex(([id])=>id===movie.id);
-    for(const [act,delta] of [['prev',-1],['next',1]]){const target=films[index+delta];button(act).disabled=!target;button(act).onclick=()=>{if(target){this.cleanup();location.hash='#/movie/'+target[0];}};}
+    for(const [act,delta] of [['prev',-1],['next',1]]){
+      const target=group.dynamicTv?nav?.[act]?.id:films[index+delta]?.[0];
+      button(act).disabled=!target;button(act).onclick=()=>{if(target)this.goEpisode(target,player,panel);};
+    }
     if(group.dynamicTv){
       panel.classList.add('sf-tv-player');
       panel._sfMovieNav={
@@ -626,12 +683,16 @@ window.MovieClassroom = {
     button('captions').onclick=()=>stage.querySelector('.subtitle-settings-trigger,.movie-cc-button')?.click();
     let timer;
     const show=()=>{clearTimeout(timer);stage.classList.add('subtitle-settings-visible');};
-    const hideLater=()=>{clearTimeout(timer);timer=setTimeout(()=>{if(!stage.matches(':focus-within')&&!stage.classList.contains('subtitle-settings-open')&&!stage.querySelector('.movie-source-menu:not([hidden])'))stage.classList.remove('subtitle-settings-visible');},2200);};
+    const hideLater=()=>{clearTimeout(timer);timer=setTimeout(()=>{if(!stage.matches(':focus-within')&&!stage.classList.contains('subtitle-settings-open')&&!stage.querySelector('.movie-source-menu:not([hidden]),.movie-episode-picker:not([hidden])'))stage.classList.remove('subtitle-settings-visible');},2200);};
     for(const event of ['pointerenter','pointermove','pointerdown','keydown'])stage.addEventListener(event,()=>{show();hideLater();});
     stage.addEventListener('pointerleave',hideLater);
-    window.SFCaptionFullscreen?.attach({stage:panel,player,trigger:button('fullscreen'),showControls:show});
+    const fullscreen=window.SFCaptionFullscreen?.attach({stage:panel,player,trigger:button('fullscreen'),showControls:show});
     if(!window.SFCaptionFullscreen)button('fullscreen').onclick=()=>panel.requestFullscreen?.().catch(()=>{});
     window.SFDesktopPlayer?.attach({stage,player,showControls:show,hideControlsLater:hideLater,lesson:{seriesId:'full-movie',ep:{episodeId:1}}});
+    const controls=stage.querySelector('.sf-desktop-player-controls');
+    if(nav&&controls){this.attachEpisodePicker(stage,controls,nav,movie,player,panel);
+      if(nav.next)player.addEventListener('ended',()=>this.goEpisode(nav.next.id,player,panel),{once:true});
+    }
     // Full movies use the in-picture controls on touch devices as well.
     if(stage.querySelector('.sf-desktop-player-controls')){player.controls=false;player.addEventListener('pause',()=>{player.controls=false;});}
     for(const act of ['captions','settings']){const control=stage.querySelector(`[data-desktop-act="${act}"]`);if(control)control.onclick=()=>{if(act==='captions'&&stage.querySelector('.subtitle-toggle'))stage.querySelector('.subtitle-toggle').click();else button('captions').click();};}
@@ -641,6 +702,6 @@ window.MovieClassroom = {
     // Do not leave a lesson toolbar in the full-film DOM: fullscreen styles
     // can reveal hidden lesson controls on both phone orientations.
     bar.remove();
-    this.disposeControls=()=>clearTimeout(timer);update();
+    this.disposeControls=()=>{clearTimeout(timer);void fullscreen?.exit();};update();return fullscreen;
   }
 };
