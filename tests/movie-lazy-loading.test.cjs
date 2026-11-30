@@ -107,7 +107,8 @@ test('TV episodes are fetched 40 per page and reuse cache across page visits',as
 test('a clicked film summary loads its full manual source, not only the TMDB rule',async()=>{
   const queries=[],client=makeClient(queries);window.SFCloud={client};lib.invalidate();
   movies.invalidateLibrary();
-  const staticResource=movies.staticResources;
+  const staticResource=movies.staticResources,originalRule=lib.directRule;
+  let rule={enabled:true,movie_url:'https://media.example.test/hls/movie/{tmdbId}/master.m3u8',tv_url:'https://media.example.test/hls/tv/{tmdbId}/{seasonNumber}/{episodeNumber}/master.m3u8'};lib.directRule=async()=>rule;
   movies.staticResources=async()=>({
     series:[],settings:{mode:'dulo'},hub:{films:[]},configuredProviders:[],
     posters:{},managedProviders:[]
@@ -124,14 +125,15 @@ test('a clicked film summary loads its full manual source, not only the TMDB rul
     const movie=playback.playableById.get('tmdb-movie-9502');
     assert.equal(movie.catalogSummary,false);
     assert(movie.directSources.some(src=>src.url==='https://example.com/custom.m3u8'));
-    assert.equal(movie.directSources[0].url,'https://media.example.test/movie/9502/master.m3u8');
+    assert.equal(movie.directSources[0].url,'https://media.example.test/hls/movie/9502/master.m3u8');
     assert.equal(movie.directSources.length,2,'no synthesized duplicate line');
-    full.playback_sources[0].url='https://replacement.example.test/movie/9502/master.m3u8';
+    rule={...rule,movie_url:'https://replacement.example.test/movie/{tmdbId}/master.m3u8'};
     const next=await lib.episode('tmdb-movie-9502',{refresh:true});
     const refreshed=await movies.buildLibrary(app,[next]);
-    assert.equal(refreshed.playableById.get('tmdb-movie-9502').directSources[0].url,next.playback_sources[0].url);
+    assert.equal(refreshed.playableById.get('tmdb-movie-9502').directSources[0].url,'https://replacement.example.test/movie/9502/master.m3u8');
+    assert.equal(refreshed.playableById.get('tmdb-movie-9502').directSources[1].url,'https://example.com/custom.m3u8');
     assert.equal(queries.filter(q=>q.kind==='one').length,2);
-  }finally{movies.staticResources=staticResource;movies.invalidateLibrary();}
+  }finally{movies.staticResources=staticResource;lib.directRule=originalRule;movies.invalidateLibrary();}
 });
 
 test('source update invalidates season/page/detail snapshots without deleting records',async()=>{
@@ -141,4 +143,18 @@ test('source update invalidates season/page/detail snapshots without deleting re
   lib.invalidate();
   await lib.episodePage(92685,'kids',1,0,40);
   assert.equal(queries.length,count+1);
+});
+
+
+test('legacy R2 title resolves live primary without changing independent backups',async()=>{
+  const originalRule=lib.directRule,originalStatic=movies.staticResources,originalCatalog=lib.catalog;
+  const rule={enabled:true,movie_url:'https://media.example.test/hls/movie/{tmdbId}/master.m3u8',tv_url:'https://media.example.test/hls/tv/{tmdbId}/{seasonNumber}/{episodeNumber}/master.m3u8'};
+  lib.directRule=async()=>rule;lib.catalog=async()=>[];
+  movies.staticResources=async()=>({series:[{id:'legacy',films:[['legacy-film','Test','旧片',2020]],sources:[{id:'legacy-film',hlsUrl:'https://api.obj2.top/hls/movie/123/master.m3u8',backupSources:[{url:'https://backup.example.test/film.m3u8',label:'原备用'}]}]}],settings:{},hub:{films:[{id:'legacy-film',tmdbId:123}]},configuredProviders:[],posters:{},managedProviders:[]});
+  try{const result=await movies.buildLibrary({});const film=result.playableById.get('legacy-film');
+    assert.deepEqual(film.directSources.map(s=>s.url),['https://media.example.test/hls/movie/123/master.m3u8','https://backup.example.test/film.m3u8']);
+    assert.equal(movies.resolveDirectSources(film,{...rule,movie_url:'https://another.example.test/{tmdbId}.m3u8'})[0].url,'https://another.example.test/123.m3u8');
+    assert.equal(movies.resolveDirectSources(film,{...rule,enabled:false})[0].url,'https://backup.example.test/film.m3u8');
+    assert.throws(()=>lib.validateDirectTemplate('https://{tmdbId}.example.test/master.m3u8'));
+  }finally{lib.directRule=originalRule;movies.staticResources=originalStatic;lib.catalog=originalCatalog;}
 });

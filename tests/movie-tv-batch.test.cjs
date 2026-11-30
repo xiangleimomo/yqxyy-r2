@@ -4,6 +4,7 @@ const fs=require('node:fs');
 global.window={};
 require('../js/movie-library.js');
 const library=window.MovieLibrary;
+library.editorDirectRule={enabled:true,movie_url:'https://media.example.test/hls/movie/{tmdbId}/master.m3u8',tv_url:'https://media.example.test/hls/tv/{tmdbId}/{seasonNumber}/{episodeNumber}/master.m3u8'};
 const base={tmdb_id:5678,media_type:'tv',season_number:1,episode_number:1,
   category:'animated',title:'TV',title_zh:'测试剧',poster_url:'https://example.com/cover.jpg',sort_order:0};
 test('auto link range creates numbered episodes',()=>{
@@ -12,13 +13,14 @@ test('auto link range creates numbered episodes',()=>{
   assert.deepEqual(plan.map(x=>x.episode),[1,2,3,4]);
   const rows=library.tvBatchRows(base,plan);
   assert.equal(rows[0].id,'tmdb-tv-5678-s1-e1');
-  assert.equal(rows[3].playback_sources[0].url,'https://api.obj3.top/hls/tv/5678/1/4/master.m3u8');
+  assert.deepEqual(rows[3].playback_sources,[]);
+  assert.equal(library.automaticSource(rows[3]).url,'https://media.example.test/hls/tv/5678/1/4/master.m3u8');
 });
 test('ordered URL list becomes one explicit playback address per episode',()=>{
   const plan=library.planTvEpisodes(base,1,'https://media.example.com/a.m3u8\nhttps://media.example.com/b.mp4');
   const rows=library.tvBatchRows(base,plan);
   assert.deepEqual(rows.map(x=>x.episode_number),[1,2]);
-  assert.deepEqual(rows.map(x=>x.playback_sources[1].url),[
+  assert.deepEqual(rows.map(x=>x.playback_sources[0].url),[
     'https://media.example.com/a.m3u8','https://media.example.com/b.mp4']);
 });
 test('tagged season and episode URLs allow multi-season TV import',()=>{
@@ -43,7 +45,7 @@ test('re-import reuses old IDs and preserves individually edited sources',()=>{
   ])};
   const rows=library.tvBatchRows(base,library.planTvEpisodes(base,2,''),[prior]);
   assert.equal(rows[0].id,'tmdb-tv-5678');
-  assert.equal(rows[0].playback_sources.length,2);
+  assert.equal(rows[0].playback_sources.length,1);
   assert.equal(rows[1].id,'tmdb-tv-5678-s1-e2');
 });
 test('one poster for each TV series, one card per episode inside it',()=>{

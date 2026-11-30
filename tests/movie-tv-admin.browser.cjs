@@ -11,6 +11,7 @@ const assert=require('node:assert/strict');
     await page.addScriptTag({content:fs.readFileSync('js/movies.js','utf8')});
     await page.evaluate(()=>{
       window.savedRows=[];
+      MovieLibrary.directRule=async()=>({enabled:true,movie_url:'https://media.example.test/hls/movie/{tmdbId}/master.m3u8',tv_url:'https://media.example.test/hls/tv/{tmdbId}/{seasonNumber}/{episodeNumber}/master.m3u8'});
       const client={
         from:()=>({
           select(){
@@ -62,13 +63,14 @@ const assert=require('node:assert/strict');
       const data={'data/movie-series.json':[],'data/movie-playback.json':{},'data/movie-hub-catalog.json':{films:[]},'data/movie-hub-providers.json':[],'data/movie-posters.json':{}};
       const library=await MovieClassroom.getLibrary({getJSON:async key=>data[key]});
       return {rows:rows.length,groups:groups.map(g=>({id:g.id,count:g.films.length,cover:g.cover})),
-        episode:library.playableById.get('tmdb-tv-9502-s2-e1')?.directSources[0]?.url};
+        episode:library.playableById.get('tmdb-tv-9502-s2-e1')?.directSources[0]?.url,backup:library.playableById.get('tmdb-tv-9502-s2-e1')?.directSources[1]?.url};
     });
     assert.equal(state.rows,5);
     assert.equal(state.groups.length,1);
     assert.equal(state.groups[0].count,5);
     assert.equal(state.groups[0].cover,'https://example.com/poster.jpg');
-    assert.equal(state.episode,'https://cdn.example.com/season2-1.m3u8');
+    assert.equal(state.episode,'https://media.example.test/hls/tv/9502/2/1/master.m3u8');
+    assert.equal(state.backup,'https://cdn.example.com/season2-1.m3u8');
     console.log('PASS: TV bulk publish, per-show poster, multi-season batch, source precedence.');
   }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

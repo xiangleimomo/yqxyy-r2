@@ -4,9 +4,10 @@ const fs=require('node:fs');
 const code=fs.readFileSync('js/movie-library.js','utf8');
 function library(fetchImpl){
   const window={};
-  return Function('window','fetch','AbortSignal',code+'; return window.MovieLibrary;')(
+  const lib=Function('window','fetch','AbortSignal',code+'; return window.MovieLibrary;')(
     window,fetchImpl,{timeout:()=>undefined}
   );
+  lib.editorDirectRule={enabled:true,movie_url:'https://media.example.test/hls/movie/{tmdbId}/master.m3u8',tv_url:'https://media.example.test/hls/tv/{tmdbId}/{seasonNumber}/{episodeNumber}/master.m3u8'};return lib;
 }
 test('normalizes English and Chinese TV show titles without losing letters',()=>{
   const lib=library(()=>{throw Error('should not fetch')});
@@ -39,16 +40,16 @@ test('auto-fetches per-season episode counts while video URLs retain TMDB IDs',a
   // TVmaze ID 99 is only for metadata. The player must use TMDB ID 387.
   assert.equal(lib.automaticSource({
     tmdb_id:387,media_type:'tv',season_number:2,episode_number:3
-  }).url,'https://api.obj3.top/hls/tv/387/2/3/master.m3u8');
+  }).url,'https://media.example.test/hls/tv/387/2/3/master.m3u8');
   assert.deepEqual(lib.tvBatchRows({
     tmdb_id:387,category:'kids',media_type:'tv',season_number:2,episode_number:1,
     title:'SpongeBob SquarePants',sort_order:0
   },lib.planTvEpisodes({
     tmdb_id:387,season_number:2,episode_number:1
-  },seasons.seasons[1].episode_count)).map(x=>x.playback_sources[0].url),[
-    'https://api.obj3.top/hls/tv/387/2/1/master.m3u8',
-    'https://api.obj3.top/hls/tv/387/2/2/master.m3u8',
-    'https://api.obj3.top/hls/tv/387/2/3/master.m3u8'
+  },seasons.seasons[1].episode_count)).map(x=>{assert.deepEqual(x.playback_sources,[]);return lib.automaticSource(x).url;}),[
+    'https://media.example.test/hls/tv/387/2/1/master.m3u8',
+    'https://media.example.test/hls/tv/387/2/2/master.m3u8',
+    'https://media.example.test/hls/tv/387/2/3/master.m3u8'
   ]);
 });
 test('does not substitute a different program with an inaccurate debut year',async()=>{
@@ -66,7 +67,7 @@ test('an offline verified TMDB season snapshot still prefills SpongeBob S1E41',a
   assert.equal(fallback.seasons[0].season_number,1);
   assert.equal(lib.automaticSource({tmdb_id:387,media_type:'tv',
     season_number:1,episode_number:41}).url,
-    'https://api.obj3.top/hls/tv/387/1/41/master.m3u8');
+    'https://media.example.test/hls/tv/387/1/41/master.m3u8');
   const noTitle=await lib.tvSeasons(387,{});
   assert.equal(noTitle.seasons[0].episode_count,41);
   await assert.rejects(()=>lib.tvSeasons(82728,{title:'Bluey'}),/网络请求失败/);
