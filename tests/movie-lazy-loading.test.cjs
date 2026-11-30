@@ -19,7 +19,7 @@ function makeClient(queries){
     tmdb_id:9502,title:'A Movie',title_zh:'测试电影',year:2008,
     poster_url:'https://example.com/movie.jpg',season_number:1,
     episode_number:1,sort_order:0,published:true,
-    playback_sources:[{kind:'direct',label:'手动主源',url:'https://example.com/custom.m3u8'}]
+    playback_sources:[{kind:'auto',label:'直链播放',url:'https://media.example.test/movie/9502/master.m3u8'},{kind:'direct',label:'手动主源',url:'https://example.com/custom.m3u8'}]
   };
   const list=[
     ...Array.from({length:50},(_,i)=>({...film,id:'tmdb-movie-'+(2000+i),tmdb_id:2000+i})),
@@ -124,8 +124,13 @@ test('a clicked film summary loads its full manual source, not only the TMDB rul
     const movie=playback.playableById.get('tmdb-movie-9502');
     assert.equal(movie.catalogSummary,false);
     assert(movie.directSources.some(src=>src.url==='https://example.com/custom.m3u8'));
-    assert(movie.directSources.some(src=>src.url==='https://api.obj2.top/hls/movie/9502/master.m3u8'));
-    assert.equal(queries.filter(q=>q.kind==='one').length,1);
+    assert.equal(movie.directSources[0].url,'https://media.example.test/movie/9502/master.m3u8');
+    assert.equal(movie.directSources.length,2,'no synthesized duplicate line');
+    full.playback_sources[0].url='https://replacement.example.test/movie/9502/master.m3u8';
+    const next=await lib.episode('tmdb-movie-9502',{refresh:true});
+    const refreshed=await movies.buildLibrary(app,[next]);
+    assert.equal(refreshed.playableById.get('tmdb-movie-9502').directSources[0].url,next.playback_sources[0].url);
+    assert.equal(queries.filter(q=>q.kind==='one').length,2);
   }finally{movies.staticResources=staticResource;movies.invalidateLibrary();}
 });
 

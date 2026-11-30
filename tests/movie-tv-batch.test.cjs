@@ -12,7 +12,7 @@ test('auto link range creates numbered episodes',()=>{
   assert.deepEqual(plan.map(x=>x.episode),[1,2,3,4]);
   const rows=library.tvBatchRows(base,plan);
   assert.equal(rows[0].id,'tmdb-tv-5678-s1-e1');
-  assert.equal(rows[3].playback_sources[0].url,'https://api.obj2.top/hls/tv/5678/1/4/master.m3u8');
+  assert.equal(rows[3].playback_sources[0].url,'https://api.obj3.top/hls/tv/5678/1/4/master.m3u8');
 });
 test('ordered URL list becomes one explicit playback address per episode',()=>{
   const plan=library.planTvEpisodes(base,1,'https://media.example.com/a.m3u8\nhttps://media.example.com/b.mp4');

@@ -102,10 +102,10 @@ window.MovieLibrary={
     this.pagePending.set(key,{client,promise});
     return promise;
   },
-  async episode(id){
+  async episode(id,{refresh=false}={}){
     const client=window.SFCloud?.client;if(!client)return null;
     const entry=this.episodeCache.get(id);
-    if(entry?.client===client&&Date.now()<entry.expiresAt)return entry.row;
+    if(!refresh&&entry?.client===client&&Date.now()<entry.expiresAt)return entry.row;
     const pending=this.episodePending.get(id);
     if(pending?.client===client)return pending.promise;
     const version=this.cacheVersion;

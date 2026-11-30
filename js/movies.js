@@ -185,20 +185,23 @@ window.MovieClassroom = {
       const tmdb=Number(ids.get(movie.id)||metadata.tmdbId||metadata.tmdb_id);
       const tv=(metadata.media_type||metadata.mediaType)==='tv';
       const season=Number(metadata.season_number||metadata.seasonNumber||1),episode=Number(metadata.episode_number||metadata.episodeNumber||1);
-      const apiUrl=Number.isSafeInteger(tmdb)&&tmdb>0&&(!tv||(Number.isSafeInteger(season)&&season>0&&Number.isSafeInteger(episode)&&episode>0))
-        ? `https://api.obj3.top/hls/${tv?`tv/${tmdb}/${season}/${episode}`:`movie/${tmdb}`}/master.m3u8` : '';
+      const validTmdb=Number.isSafeInteger(tmdb)&&tmdb>0&&(!tv||(Number.isSafeInteger(season)&&season>0&&Number.isSafeInteger(episode)&&episode>0));
       const savedSources=Array.isArray(metadata.playback_sources)?metadata.playback_sources:[];
-      const providerSources=apiUrl?providers.map(provider=>this.providerSource(provider,{tmdb,mediaType:tv?'tv':'movie',season,episode})).filter(Boolean):[];
+      const providerSources=validTmdb?providers.map(provider=>this.providerSource(provider,{tmdb,mediaType:tv?'tv':'movie',season,episode})).filter(Boolean):[];
       movie.tmdbId=tmdb;
       movie.mediaType=tv?'tv':'movie';
       // Browse summaries intentionally omit source arrays and descriptions.
       // Fetch the selected movie by primary key before choosing actual sources.
       movie.catalogSummary=catalogIds.has(movie.id)&&!extraIds.has(movie.id);
+      movie.databaseRecord=dynamicInfo.has(movie.id);
       movie.tmdbTitle=String(metadata.title||source.title||movie.title||'').trim();
       movie.backdropUrl=metadata.backdropUrl||metadata.backdrop_url||source.backdropUrl||source.backdrop_url||this.tmdbBackdrops[tmdb]||'';
       movie.embeddedSources=[...savedSources.filter(source=>source.kind==='embed'),...providerSources].filter((source,index,all)=>{try{const url=new URL(source.url);return url.protocol==='https:'&&!url.username&&!url.password&&source.url!==movie.embedUrl&&all.findIndex(item=>item.url===source.url)===index;}catch{return false;}});
       const preferredTvSource=tv?savedSources.filter(source=>source.kind==='direct'&&source.label==='本集播放地址'):[];
-      const candidates=[...preferredTvSource,{url:apiUrl,label:'直链播放'},...savedSources.filter(source=>source.kind==='direct'&&!preferredTvSource.includes(source)),{url:source.fullHlsUrl||source.hlsUrl,label:'原有备用直链'},...(source.backupSources||[]),{url:source.backupHlsUrl,label:'备用直链'}];
+      // The published database is authoritative for generated playback URLs.
+      // Never synthesize a host in the player: a domain change must not require an APK update.
+      const automaticSources=savedSources.filter(source=>source.kind==='auto');
+      const candidates=[...preferredTvSource,...automaticSources,...savedSources.filter(source=>source.kind==='direct'&&!preferredTvSource.includes(source)),{url:source.fullHlsUrl||source.hlsUrl,label:'原有备用直链'},...(source.backupSources||[]),{url:source.backupHlsUrl,label:'备用直链'}];
       movie.directSources=candidates.filter((item,index)=>{
         try{const url=new URL(item.url);return /^https?:$/.test(url.protocol)&&!url.username&&!url.password&&/\.(m3u8|mp4)$/i.test(url.pathname)&&candidates.findIndex(other=>other.url===item.url)===index;}catch{return false;}
       }).map((item,index)=>({...item,label:item.label||`备用直链 ${index}`}));
@@ -306,10 +309,10 @@ window.MovieClassroom = {
     const generation = this.generation;
     let library=await this.getLibrary(app);
     if(generation!==this.generation)return;
-    if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary){
+    if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary||(sourceChoice==='primary'&&library.playableById.get(id)?.databaseRecord)){
       // Both a direct episode link and a clicked movie summary fetch only
       // the selected full row, preserving every manually managed source.
-      const episode=await window.MovieLibrary?.episode?.(id);
+      const episode=await window.MovieLibrary?.episode?.(id,{refresh:sourceChoice==='primary'});
       if(generation!==this.generation)return;
       if(episode)library=await this.buildLibrary(app,[episode]);
     }
