@@ -9,6 +9,85 @@ window.SFCloud = {
   pending: false,
   timer: null,
   loginTask: null,
+  switchingAccount:false,
+  rememberedKey:'sf-remembered-sessions-v1',
+  remembered(){
+    try{const rows=JSON.parse(localStorage.getItem(this.rememberedKey)||'{}');return rows&&typeof rows==='object'&&!Array.isArray(rows)?rows:{};}catch{return {};}
+  },
+  forgetAccount(uid){
+    const rows=this.remembered();delete rows[uid];localStorage.setItem(this.rememberedKey,JSON.stringify(rows));this.renderAccountSwitcher();
+  },
+  rememberSession(session,explicit=false){
+    const u=session?.user;if(!u?.id)return;
+    if(u.app_metadata?.site_admin===true){if(this.remembered()[u.id])this.forgetAccount(u.id);return;}
+    const rows=this.remembered();if(!explicit&&!rows[u.id])return;
+    if(!session.access_token||!session.refresh_token)return;
+    rows[u.id]={id:u.id,email:u.email||'',name:u.user_metadata?.display_name||u.email||'学习账号',access_token:session.access_token,refresh_token:session.refresh_token};
+    localStorage.setItem(this.rememberedKey,JSON.stringify(rows));
+  },
+  async flushBeforeSwitch(){
+    window.MovieClassroom?.cleanup();
+    this.app?.disposeHlsPlayers?.(this.app.el());
+    window.BookReader?.cleanup();
+    await window.BookCommunity?.flushProgress();
+    await window.MediaShelf?.flush();
+    await window.SFFamily?.flush();
+    await this.sync();
+  },
+  async rememberCurrent(){
+    if(!this.user||!this.client||this.switchingAccount)return;
+    if(!window.confirm('仅在你信任的个人或家庭设备上使用。记住后，能够使用本设备的人也可能切换进入该账号。是否继续？'))return;
+    try{
+      const {data:verified,error:verifyError}=await this.client.auth.getUser();
+      if(verifyError||verified.user?.id!==this.user?.id)throw Error('请重新登录后再保存。');
+      if(verified.user.app_metadata?.site_admin===true)throw Error('管理员账号不支持免密切换。');
+      const {data,error}=await this.client.auth.getSession();
+      if(error||data.session?.user?.id!==verified.user.id)throw Error('登录状态已变化，请重试。');
+      this.rememberSession(data.session,true);this.renderAccountSwitcher();this.setMessage('已记住本设备的登录状态。');
+    }catch(error){this.setMessage(error.message,true);}
+  },
+  async switchRemembered(uid){
+    if(this.switchingAccount||!this.client||uid===this.user?.id)return;
+    const target=this.remembered()[uid];if(!target)return;
+    this.switchingAccount=true;this.renderAccountSwitcher();
+    let previous=null;
+    try{
+      await this.flushBeforeSwitch();
+      const old=await this.client.auth.getSession();previous=old.data?.session||null;
+      if(previous)this.rememberSession(previous);
+      this.adminCheckVersion++;this.adminVerified=false;this.adminUserId=null;
+      const {data,error}=await this.client.auth.setSession({access_token:target.access_token,refresh_token:target.refresh_token});
+      if(error||data.session?.user?.id!==uid)throw error||Error('会话身份校验失败');
+      const verified=await this.client.auth.getUser();
+      if(verified.error||verified.data.user?.id!==uid||verified.data.user.app_metadata?.site_admin===true)throw Error('该账号需要重新验证身份。');
+      this.rememberSession(data.session,true);
+      await this.onSession(verified.data.user);
+      this.mode('account');this.setMessage('账号切换成功，已加载该账号的记录。');
+    }catch(error){
+      this.forgetAccount(uid);
+      let restored=false;
+      if(previous){try{const r=await this.client.auth.setSession({access_token:previous.access_token,refresh_token:previous.refresh_token});if(!r.error&&r.data.session?.user?.id===previous.user.id){this.rememberSession(r.data.session);await this.onSession(r.data.session.user);restored=true;}}catch{}}
+      if(!restored){await this.client.auth.signOut({scope:'local'}).catch(()=>{});this.onSignedOut();}
+      this.mode(restored?'account':'login');this.setMessage('该账号会话已失效，请重新登录。',true);
+    }finally{this.switchingAccount=false;this.renderAccountSwitcher();}
+  },
+  renderAccountSwitcher(){
+    const host=document.getElementById('rememberedAccounts');if(!host)return;
+    host.replaceChildren();
+    const add=(label,action,disabled=false)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled||this.switchingAccount;b.onclick=action;return b;};
+    const rows=this.remembered();
+    for(const row of Object.values(rows)){
+      if(!row?.id)continue;
+      const line=document.createElement('div');line.className='remembered-account-row';
+      const label=document.createElement('span');label.textContent=row.name+(row.id===this.user?.id?'（当前）':'');
+      line.append(label,add('切换',()=>this.switchRemembered(row.id),row.id===this.user?.id),add('移除',()=>{if(window.confirm('移除此设备保存的登录状态？'))this.forgetAccount(row.id);}));
+      host.append(line);
+    }
+    if(this.user&&this.authMode==='account'){
+      if(!rows[this.user.id]&&!this.isAdmin())host.append(add('记住当前账号',()=>this.rememberCurrent()));
+      host.append(add('添加其他账号',()=>{this.mode('login');document.getElementById('accountEmail').value='';document.getElementById('accountPassword').value='';}));
+    }
+  },
   adminVerified: false,
   adminUserId: null,
   adminCheckVersion: 0,
@@ -181,11 +260,13 @@ window.SFCloud = {
       const c=window.STORYFOX_SUPABASE;
       this.client=window.supabase.createClient(c.url,c.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
       this.client.auth.onAuthStateChange((event, session)=>{
-        if(event==='SIGNED_OUT') this.onSignedOut();
+        if(event==='SIGNED_OUT'){if(!this.switchingAccount){const uid=this.user?.id;if(uid)this.forgetAccount(uid);this.onSignedOut();}}
+        else if(this.switchingAccount)return;
         else if(event==='PASSWORD_RECOVERY') { this.open();this.mode('newPassword');this.setMessage('请设置一个新密码。'); }
         else if(['SIGNED_IN','INITIAL_SESSION','TOKEN_REFRESHED','USER_UPDATED'].includes(event) && session?.user){
           // Auth calls must run after the callback releases the SDK's session lock.
-          setTimeout(()=>this.onSession(session.user),0);
+          this.rememberSession(session);
+          setTimeout(async()=>{if(this.switchingAccount)return;const current=await this.client.auth.getSession();if(current.data?.session?.user?.id===session.user.id)await this.onSession(current.data.session.user);},0);
         }
       });
       const {data,error}=await this.client.auth.getSession();
@@ -315,16 +396,22 @@ window.SFCloud = {
     document.getElementById('accountLogin').hidden=mode==='account';
     document.getElementById('accountReset').hidden=mode==='account';
     document.getElementById('accountEmailLabel').textContent=this.user?(this.nickname()||'请设置账号昵称'):'';
+    this.renderAccountSwitcher();
     this.setMessage(!this.configured()?'网站管理员尚未配置 Supabase；暂时只能使用游客模式。':'');
   },
   async submit(){
     if(!this.client){this.setMessage('Supabase 尚未配置或连接失败，请联系网站管理员。',true);return;}
+    if(this.switchingAccount)return;
     const email=document.getElementById('accountEmail').value.trim();
     const password=document.getElementById('accountPassword').value;
     const submit=document.getElementById('accountSubmit');
     submit.disabled=true;this.setMessage('正在处理…');
+    const remember=!!document.getElementById('rememberDevice')?.checked;
+    const signingIn=this.authMode==='login'||this.authMode==='signup';
+    if(signingIn)this.switchingAccount=true;
     try{
       let result;
+      if(signingIn&&this.user){await this.flushBeforeSwitch();const old=await this.client.auth.getSession();if(old.data?.session)this.rememberSession(old.data.session);}
       if(this.authMode==='newPassword'){
         if(password.length<8)throw new Error('新密码至少需要 8 位。');
         result=await this.client.auth.updateUser({password});
@@ -346,7 +433,7 @@ window.SFCloud = {
       if(this.authMode==='signup'&&!result.data.session) this.setMessage('请打开注册邮箱，点击确认邮件里的链接，再回来登录。');
       else if(this.authMode==='reset')this.setMessage('如账号存在，密码重置邮件已发送。');
       else if(this.authMode==='newPassword'){this.setMessage('密码已更新。');this.mode('account');}
-      else {this.setMessage('登录成功，正在同步学习记录…');if(result.data?.user)await this.onSession(result.data.user);this.mode('account');}
+      else {this.setMessage('登录成功，正在同步学习记录…');if(result.data?.user)await this.onSession(result.data.user);if(remember&&result.data?.session&&!this.isAdmin())this.rememberSession(result.data.session,true);this.mode('account');document.getElementById('accountPassword').value='';}
     }catch(e){
       const authCode=String(e?.code||'');
       const authMessage=String(e?.message||'');
@@ -357,7 +444,7 @@ window.SFCloud = {
           this.setMessage('邮箱或密码不正确。请检查注册时使用的密码；如果忘记密码，请点击上方「忘记密码」重设。账号和学习记录不会丢失。',true);
         }else this.setMessage('操作失败：'+(authMessage||'请稍后重试。'),true);
       }
-    }finally{submit.disabled=false;}
+    }finally{submit.disabled=false;if(signingIn)this.switchingAccount=false;this.renderAccountSwitcher();}
   },
   async signOut(){
     if(!this.client)return;
@@ -365,7 +452,9 @@ window.SFCloud = {
     await window.MediaShelf?.flush();
     await window.SFFamily?.flush();
     await this.sync();
-    const {error}=await this.client.auth.signOut();
+    const uid=this.user?.id;
+    const {error}=await this.client.auth.signOut({scope:'local'});
+    if(!error&&uid)this.forgetAccount(uid);
     if(error)this.setMessage('退出失败：'+error.message,true);
     else {this.onSignedOut();this.mode('login');}
   },
