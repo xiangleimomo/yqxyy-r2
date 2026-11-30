@@ -3,6 +3,9 @@ name: Deploy yqxxyy to Netlify
 # The access token must belong to hanzhimin60's Netlify account.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/deploy.yml']
 
 permissions:
   contents: read
@@ -13,7 +16,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Deploy latest website to yqxxyy production 2026-11-30')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
