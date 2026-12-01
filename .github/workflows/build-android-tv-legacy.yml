@@ -1,0 +1,119 @@
+name: Build YQXYY TV Legacy APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android-tv/**'
+      - 'js/supabase-config.js'
+      - '.github/workflows/build-android-tv-legacy.yml'
+
+concurrency:
+  group: yqxyy-tv-legacy
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  legacy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare legacy-only build and API 21 shims
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          def patch(name, old, new):
+              p=Path(name)
+              s=p.read_text()
+              if s.count(old)!=1:
+                  raise SystemExit('Legacy patch mismatch: '+name+' '+old[:80])
+              p.write_text(s.replace(old,new,1))
+          patch("android-tv/app/build.gradle","applicationId 'com.yqxyy.tv'","applicationId 'com.yqxyy.tv.legacy'")
+          patch("android-tv/app/build.gradle","minSdk 23","minSdk 21")
+          patch("android-tv/app/build.gradle","targetSdk 34","targetSdk 28")
+          patch("android-tv/app/build.gradle","  compileOptions {","  signingConfigs {\n    debug {\n      enableV1Signing = true\n      enableV2Signing = true\n    }\n  }\n  packagingOptions {\n    jniLibs {\n      useLegacyPackaging = true\n    }\n  }\n  compileOptions {\n    coreLibraryDesugaringEnabled true")
+          patch("android-tv/app/build.gradle","dependencies {","dependencies {\n  coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'")
+          patch("android-tv/app/src/main/res/values/strings.xml","一起学英语 TV</string>","一起学英语 TV 兼容版</string>")
+          patch("android-tv/app/src/main/AndroidManifest.xml","        <category android:name=\"android.intent.category.LEANBACK_LAUNCHER\" />\n        <category android:name=\"android.intent.category.LAUNCHER\" />","        <category android:name=\"android.intent.category.LAUNCHER\" />\n      </intent-filter>\n      <intent-filter>\n        <action android:name=\"android.intent.action.MAIN\" />\n        <category android:name=\"android.intent.category.LEANBACK_LAUNCHER\" />")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvActivity.java","Executors.newFixedThreadPool(5)","Executors.newFixedThreadPool(3)")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvActivity.java","40*1024*1024","12*1024*1024")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvActivity.java","h.setOnScrollChangeListener((v,x,y,oldX,oldY)->{","android.view.ViewTreeObserver.OnScrollChangedListener posterScroll=()->{\n        int x=h.getScrollX();")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvActivity.java","      });\n      body.addView(h);","      };\n      h.getViewTreeObserver().addOnScrollChangedListener(posterScroll);\n      h.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){\n        public void onViewAttachedToWindow(View v){}\n        public void onViewDetachedFromWindow(View v){\n          if(h.getViewTreeObserver().isAlive())\n            h.getViewTreeObserver().removeOnScrollChangedListener(posterScroll);\n        }\n      });\n      body.addView(h);")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","  private String accessToken,refreshMemory,uid=\"\",email=\"\";","  private static volatile String oldRefresh,oldEmail=\"\";\n  private static boolean oldAndroid(){return android.os.Build.VERSION.SDK_INT<23;}\n  private String accessToken,refreshMemory,uid=\"\",email=\"\";")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    email=prefs.getString(\"email\",\"\");","    if(oldAndroid()){\n      email=oldEmail;refreshMemory=oldRefresh;\n      prefs.edit().remove(\"refresh\").remove(\"email\").apply();\n    }else email=prefs.getString(\"email\",\"\");")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    uid=\"\";email=\"\";accessToken=null;refreshMemory=null;expiresAt=0;","    if(oldAndroid()){oldRefresh=null;oldEmail=\"\";}\n    uid=\"\";email=\"\";accessToken=null;refreshMemory=null;expiresAt=0;")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    String refresh=refreshMemory;","    String refresh=oldAndroid()?oldRefresh:refreshMemory;")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    try{\n      prefs.edit().putString(\"refresh\",encrypt(refresh))","    if(oldAndroid()){\n      oldRefresh=refresh;oldEmail=email;\n      prefs.edit().remove(\"refresh\").remove(\"email\").apply();\n      return;\n    }\n    try{\n      prefs.edit().putString(\"refresh\",encrypt(refresh))")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    prefs.edit().putString(\"email\",email).apply();","    if(oldAndroid())oldEmail=email;else prefs.edit().putString(\"email\",email).apply();")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","  private SecretKey key() throws Exception {","  private SecretKey key() throws Exception {\n    if(oldAndroid())throw new IllegalStateException(\"Secure persistent session requires Android 6\");\n    return Api23.key();\n  }\n  @android.annotation.TargetApi(23)\n  private static final class Api23 {\n    static SecretKey key() throws Exception {")
+          patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    return gen.generateKey();\n  }","    return gen.generateKey();\n    }\n  }")
+          PY
+      - name: Generate public-only TV config
+        run: node android-tv/tools/prepare-config.cjs
+      - name: Bundle original movie and animation catalogues
+        run: node android-tv/tools/package-legacy.cjs
+      - name: Verify animation story episode indexes
+        run: node android-tv/tools/check-animation.cjs
+      - name: Verify movie and TV routes
+        run: |
+          mkdir -p /tmp/tv-url-tests
+          javac -d /tmp/tv-url-tests android-tv/app/src/main/java/com/yqxyy/tv/MediaUrls.java android-tv/tests/MediaUrlsTest.java
+          java -cp /tmp/tv-url-tests com.yqxyy.tv.MediaUrlsTest
+      - name: Install Android SDK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Compile legacy TV APK
+        working-directory: android-tv
+        run: gradle --no-daemon --stacktrace :app:assembleDebug
+      - name: Verify legacy APK and package
+        run: |
+          set -euo pipefail
+          APK=android-tv/app/build/outputs/apk/debug/app-debug.apk
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          "$BT/aapt" dump badging "$APK" | tee /tmp/legacy-badging.txt
+          grep -F "sdkVersion:'21'" /tmp/legacy-badging.txt
+          grep -F "targetSdkVersion:'28'" /tmp/legacy-badging.txt
+          grep -F "package: name='com.yqxyy.tv.legacy'" /tmp/legacy-badging.txt
+          "$BT/apksigner" verify --min-sdk-version 21 --verbose "$APK" | tee /tmp/legacy-signature.txt
+          grep -F 'Verified using v1 scheme (JAR signing): true' /tmp/legacy-signature.txt
+          grep -F 'Verified using v2 scheme (APK Signature Scheme v2): true' /tmp/legacy-signature.txt
+          unzip -tq "$APK"
+          unzip -p "$APK" assets/tv-legacy.json > /tmp/tv-legacy-inside-apk.json
+          node -e 'const v=require("/tmp/tv-legacy-inside-apk.json"); if((v["series-list.json"]||[]).length<40)process.exit(1);'
+          cp "$APK" YQXYY-TV-Legacy.apk
+          sha256sum YQXYY-TV-Legacy.apk > YQXYY-TV-Legacy.apk.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YQXYY-TV-Legacy-APK
+          path: |
+            YQXYY-TV-Legacy.apk
+            YQXYY-TV-Legacy.apk.sha256
+          retention-days: 30
+      - name: Publish independent legacy TV release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG=android-tv-legacy-latest
+          NOTES=$(printf 'Android 5.0+ (API 21), target 28, V1/V2 signed, independent package. Android 5.x sessions are memory-only. Native TV UI and Media3 playback. Debug-signed; real YunOS device compatibility is not guaranteed.\nCommit: %s\n' "$GITHUB_SHA")
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" YQXYY-TV-Legacy.apk YQXYY-TV-Legacy.apk.sha256 --clobber
+            gh release edit "$TAG" --title "一起学英语 TV 老设备兼容版" --notes "$NOTES"
+          else
+            gh release create "$TAG" YQXYY-TV-Legacy.apk YQXYY-TV-Legacy.apk.sha256 --title "一起学英语 TV 老设备兼容版" --notes "$NOTES" --prerelease
+          fi
