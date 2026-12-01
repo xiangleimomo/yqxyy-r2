@@ -329,6 +329,9 @@ window.MovieClassroom = {
   },
   async renderWatch(app, id, sourceChoice = 'primary', transportChoice = 'auto') {
     const generation = this.generation;
+    const desktopWeb = !/Android|iPhone|iPad|iPod|Mobile|YQXYYAndroid|YQXYYTV/i.test(navigator.userAgent || '') &&
+      navigator.userAgentData?.mobile !== true &&
+      !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     let library=await this.getLibrary(app);
     if(generation!==this.generation)return;
     if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary||(sourceChoice==='primary'&&library.playableById.get(id)?.databaseRecord)){
@@ -416,9 +419,7 @@ window.MovieClassroom = {
       frame.referrerPolicy = 'no-referrer';
       // Desktop web: deny popups, top-level navigation and downloads by default.
       // Keep native Android/mobile behavior unchanged; some providers reject sandboxed embeds.
-      const desktopWeb = !/Android|iPhone|iPad|iPod|Mobile|YQXYYAndroid|YQXYYTV/i.test(navigator.userAgent || '') &&
-        navigator.userAgentData?.mobile !== true &&
-        !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
       if (desktopWeb) {
         // Never combine allow-scripts and allow-same-origin for a same-origin frame.
         const externalOrigin = new URL(sourceUrl, window.location.href).origin !== window.location.origin;
@@ -431,6 +432,7 @@ window.MovieClassroom = {
       this.frame=frame;
       const nextEmbeddedSource=()=>{
         if(generation!==this.generation)return;
+        if(desktopWeb){report('当前第三方线路暂未就绪，可继续等待或手动选择其他播放源。',true);return;}
         if(hasBackup&&index+1<backups.length){
           const next=index+1,choice=next===0?'backup':`backup-${next}`;
           report(`当前嵌入线路未能加载，正在自动尝试 ${backups[next].label||'下一条备用线路'}…`);
@@ -486,6 +488,7 @@ window.MovieClassroom = {
     };
     const nextAfterDirectFailure = () => {
       if (generation !== this.generation || !player.isConnected) return;
+      if(desktopWeb){report('当前线路暂不可用，请手动选择其他播放源。',true);return;}
       // One bad direct source must not strand the user. Continue through
       // saved direct URLs, then the TMDB iframe providers. Do not loop.
       const nextIndex=directIndex+1;
@@ -501,6 +504,7 @@ window.MovieClassroom = {
     };
     const fallback = () => {
       if (generation !== this.generation || !player.isConnected) return;
+      if(desktopWeb){report('当前直连线路暂未就绪，可继续等待或手动选择其他播放源。',true);return;}
       this.cleanup();
       this.renderWatch(app, id, selectedChoice, 'relay').catch(() => {});
     };
@@ -512,14 +516,14 @@ window.MovieClassroom = {
     player.addEventListener('waiting', () => { if (!player.paused) report(directLink ? '正在缓冲，请稍候；若持续转圈，可点击“直接打开播放”。' : '正在缓冲，请稍候…'); });
     player.addEventListener('error', () => {
       if (directNative) { fallback(); return; }
-      report('当前视频无法加载，尝试备用线路…',true);
+      report(desktopWeb?'当前视频无法加载，请手动选择其他播放源。':'当前视频无法加载，尝试备用线路…',true);
       if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure();
     });
     const useNative = url => { player.src = url; this.disposeAdSkip = window.DyttAdSkip?.attach(player, sourceUrl); };
     if(/\.mp4(?:$|[?#])/i.test(sourceUrl)){useNative(sourceUrl);return;}
     if (directNative) {
       report('正在直连加载影片，请稍候…');
-      this.nativeStartTimer = setTimeout(fallback, 15000);
+      if(!desktopWeb)this.nativeStartTimer = setTimeout(fallback, 15000);
       useNative(sourceUrl);
       return;
     }
@@ -536,7 +540,7 @@ window.MovieClassroom = {
         throw new Error('当前浏览器不支持 HLS 播放');
       }
       const hls = new window.Hls(movie.playerMode==='dulo-direct'?{renderTextTracksNatively:false,xhrSetup:(xhr,url)=>{try{const source=new URL(sourceUrl),target=new URL(url,sourceUrl),token=source.searchParams.get('_rb'),prefix=source.pathname.slice(0,source.pathname.lastIndexOf('/')+1);if(token&&target.origin===source.origin&&target.pathname.startsWith(prefix)){target.searchParams.set('_rb',token);if(target.href!==url)xhr.open('GET',target.href,true);}}catch{}}}:{renderTextTracksNatively:false}); this.hls = hls;
-      hls.on(window.Hls.Events.ERROR, (_event, data) => { if (data.fatal) { hls.stopLoad(); report('当前视频线路加载失败，尝试备用线路…',true); if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure(); } });
+      hls.on(window.Hls.Events.ERROR, (_event, data) => { if (data.fatal) { hls.stopLoad(); report(desktopWeb?'当前视频线路加载失败，请手动选择其他播放源。':'当前视频线路加载失败，尝试备用线路…',true); if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure(); } });
       this.disposeAdSkip = window.DyttAdSkip?.attach(player, sourceUrl, hls);
       hls.loadSource(mediaUrl); hls.attachMedia(player);
     } catch (error) { report(error.message + '，请点击重新加载。', true); }
