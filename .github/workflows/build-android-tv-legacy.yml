@@ -104,30 +104,7 @@ jobs:
           unzip -tq "$APK"
           unzip -p "$APK" assets/tv-legacy.json > /tmp/tv-legacy-inside-apk.json
           node -e 'const v=require("/tmp/tv-legacy-inside-apk.json"); if((v["series-list.json"]||[]).length<40)process.exit(1);'
-          unzip -Z1 "$APK" | grep '^assets/legacy-posters/.*[.]jpg
-          sha256sum YQXYY-TV-Legacy.apk > YQXYY-TV-Legacy.apk.sha256
-      - uses: actions/upload-artifact@v4
-        with:
-          name: YQXYY-TV-Legacy-APK
-          path: |
-            YQXYY-TV-Legacy.apk
-            YQXYY-TV-Legacy.apk.sha256
-          retention-days: 30
-      - name: Publish independent legacy TV release
-        if: github.ref == 'refs/heads/main'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          TAG=android-tv-legacy-latest
-          NOTES=$(printf 'Android 5.0+ (API 21), target 28, V1/V2 signed, independent package. Android 5.x sessions are memory-only. Native TV UI, offline JPEG covers and Android system VideoView playback. Selectable external subtitles temporarily unavailable. Debug-signed; real YunOS device compatibility is not guaranteed.\nCommit: %s\n' "$GITHUB_SHA")
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" YQXYY-TV-Legacy.apk YQXYY-TV-Legacy.apk.sha256 --clobber
-            gh release edit "$TAG" --title "一起学英语 TV 老设备兼容版" --notes "$NOTES"
-          else
-            gh release create "$TAG" YQXYY-TV-Legacy.apk YQXYY-TV-Legacy.apk.sha256 --title "一起学英语 TV 老设备兼容版" --notes "$NOTES" --prerelease
-          fi
- > /tmp/legacy-poster-list
+          unzip -Z1 "$APK" | grep '^assets/legacy-posters/.*[.]jpg$' > /tmp/legacy-poster-list
           wc -l /tmp/legacy-poster-list
           test -s /tmp/legacy-poster-list
           cp "$APK" YQXYY-TV-Legacy.apk
@@ -146,7 +123,7 @@ jobs:
         run: |
           set -euo pipefail
           TAG=android-tv-legacy-latest
-          NOTES=$(printf 'Android 5.0+ (API 21), target 28, V1/V2 signed, independent package. Android 5.x sessions are memory-only. Native TV UI and Media3 playback. Debug-signed; real YunOS device compatibility is not guaranteed.\nCommit: %s\n' "$GITHUB_SHA")
+          NOTES=$(printf 'Android 5.0+ (API 21), target 28, V1/V2 signed, independent package. Android 5.x sessions are memory-only. Native TV UI, offline JPEG covers and Android system VideoView playback. Selectable external subtitles temporarily unavailable. Debug-signed; real YunOS device compatibility is not guaranteed.\nCommit: %s\n' "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-TV-Legacy.apk YQXYY-TV-Legacy.apk.sha256 --clobber
             gh release edit "$TAG" --title "一起学英语 TV 老设备兼容版" --notes "$NOTES"
