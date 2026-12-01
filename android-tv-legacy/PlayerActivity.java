@@ -1,0 +1,157 @@
+package com.yqxyy.tv;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.Intent;
+import android.graphics.Color;
+import android.media.MediaPlayer;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.Gravity;
+import android.view.KeyEvent;
+import android.view.View;
+import android.widget.*;
+import org.json.*;
+import java.util.*;
+import java.util.concurrent.*;
+import java.io.*;
+
+/** Legacy-only player: uses the box's Android MediaPlayer/VideoView implementation. */
+public final class PlayerActivity extends Activity {
+  private final Handler ui=new Handler(Looper.getMainLooper());
+  private final ExecutorService io=Executors.newSingleThreadExecutor();
+  private JSONArray playlist;
+  private int index, generation, line, resumeMs, lastSaved=-1;
+  private String series;
+  private boolean movie,ready;
+  private VideoView video;
+  private TextView title,status,play;
+  private LinearLayout controls;
+  private FrameLayout root;
+  private TvAccount account;
+  private final List<JSONObject> sources=new ArrayList<>(), web=new ArrayList<>();
+  private final Runnable tick=new Runnable(){public void run(){save();ui.postDelayed(this,15000);}};
+  @Override public void onCreate(Bundle state){
+    super.onCreate(state);
+    getWindow().setFlags(1024|128,1024|128);
+    root=new FrameLayout(this);root.setBackgroundColor(Color.BLACK);setContentView(root);
+    title=TvUi.text(this,"正在准备播放",20,Color.WHITE,true);
+    title.setPadding(24,14,24,14);title.setBackgroundColor(0xcc101827);
+    status=TvUi.text(this,"正在读取影片",18,Color.WHITE,true);
+    status.setGravity(Gravity.CENTER);status.setPadding(24,20,24,20);status.setBackgroundColor(0xdd101827);
+    root.addView(title,new FrameLayout.LayoutParams(-1,-2,Gravity.TOP));
+    root.addView(status,new FrameLayout.LayoutParams(-2,-2,Gravity.CENTER));
+    HorizontalScrollView rail=new HorizontalScrollView(this);rail.setBackgroundColor(0xdd101827);
+    controls=TvUi.row(this);rail.addView(controls);root.addView(rail,new FrameLayout.LayoutParams(-1,-2,Gravity.BOTTOM));
+    series=getIntent().getStringExtra("seriesTitle");if(series==null)series="一起学英语";
+    movie=getIntent().getBooleanExtra("isMovie",false);
+    button("上一集",()->skip(-1));button("-10秒",()->seek(-10000));play=button("播放 / 暂停",this::toggle);
+    button("+10秒",()->seek(10000));button("下一集",()->skip(1));button("线路",this::chooseLine);
+    button("返回",this::finish);play.requestFocus();
+    try {
+      String file=getIntent().getStringExtra("playlistFile");
+      if(file!=null&&file.matches("tv-playlist-[a-zA-Z0-9-]+[.]json")){
+        File f=new File(getCacheDir(),file);
+        try(InputStream in=new FileInputStream(f);ByteArrayOutputStream out=new ByteArrayOutputStream()){
+          byte[] b=new byte[8192];int n;while((n=in.read(b))!=-1){if(out.size()+n>24*1024*1024)throw new IOException("Playlist too large");out.write(b,0,n);}
+          playlist=new JSONArray(new String(out.toByteArray(),java.nio.charset.StandardCharsets.UTF_8));
+        }finally{f.delete();}
+      }else playlist=new JSONArray(getIntent().getStringExtra("playlist"));
+      if(playlist.length()==0)throw new IOException("没有剧集");
+      index=Math.max(0,Math.min(playlist.length()-1,getIntent().getIntExtra("index",0)));
+      resumeMs=Math.max(0,getIntent().getIntExtra("resumeSeconds",0))*1000;
+      try{account=new TvAccount(getApplicationContext());}catch(Exception ignored){}
+      load();ui.postDelayed(tick,15000);
+    }catch(Exception|LinkageError e){fail("播放初始化失败："+e.getClass().getSimpleName());}
+  }
+  private TextView button(String label,Runnable action){
+    TextView v=TvUi.button(this,label,()->{try{action.run();}catch(Exception|LinkageError e){fail("操作失败："+e.getClass().getSimpleName());}});
+    LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-2,TvUi.dp(this,48));p.setMargins(4,4,4,4);controls.addView(v,p);return v;
+  }
+  private void fail(String s){status.setText(s);status.setVisibility(View.VISIBLE);android.util.Log.w("YQXYY-TV-Legacy",s);}
+  private void releaseVideo(){ready=false;if(video!=null){try{video.stopPlayback();}catch(Exception|LinkageError ignored){}root.removeView(video);video=null;}}
+  private JSONObject episode(){return playlist==null?null:playlist.optJSONObject(index);}
+  private void load(){
+    releaseVideo();lastSaved=-1;line=0;sources.clear();web.clear();
+    final JSONObject ep=episode();if(ep==null){fail("剧集数据缺失");return;}
+    title.setText(series+(movie?"":"  第 "+ep.optInt("season",1)+" 季 · 第 "+ep.optInt("number",1)+" 集"));
+    fail("正在读取播放线路…");final int token=++generation;
+    io.execute(()->{
+      DirectRule rule=DirectRule.load(getApplicationContext());
+      ui.post(()->{if(isFinishing()||isDestroyed()||token!=generation)return;
+        try{resolve(ep,rule);}catch(Exception|LinkageError e){fail("线路解析失败："+e.getClass().getSimpleName());}
+      });
+    });
+  }
+  private void resolve(JSONObject ep,DirectRule rule)throws Exception{
+    int season=ep.optInt("season",1),number=ep.optInt("number",1),id=ep.optInt("tmdbId",0);
+    String media=ep.optString("mediaType",movie?"movie":"tv");
+    Set<String> seen=new HashSet<>();
+    JSONArray a=ep.optJSONArray("sources");
+    // Explicit direct sources first; shared live rules are a fallback.
+    if(a!=null)for(int i=0;i<a.length();i++){JSONObject s=a.optJSONObject(i);if(s==null)continue;
+      String kind=s.optString("kind"),u=s.optString("url");
+      if("direct".equals(kind)&&MediaUrls.validDirect(u)&&seen.add(u))sources.add(s);
+      else if("embed".equals(kind)&&u.startsWith("https://")&&seen.add(u))web.add(s);
+    }
+    String auto=rule.url(media,id,season,number);
+    if(!auto.isEmpty()&&seen.add(auto))sources.add(new JSONObject().put("label","自动线路").put("url",auto));
+    if(id>0)for(int i=0;i<rule.providers.length();i++){
+      JSONObject p=rule.providers.optJSONObject(i);if(p==null)continue;
+      String u=p.optString("tv".equals(media)?"tv_url":"movie_url").replace("{tmdbId}",Integer.toString(id)).replace("{seasonNumber}",Integer.toString(season)).replace("{episodeNumber}",Integer.toString(number));
+      if(u.startsWith("https://")&&seen.add(u))web.add(new JSONObject().put("url",u).put("label",p.optString("name","网页线路")));
+    }
+    if(sources.isEmpty()){fail("暂无可用直链，可按“线路”尝试网页播放。");return;}
+    startLine(0);
+  }
+  private void startLine(int n){
+    releaseVideo();line=n;final int token=++generation;
+    fail("系统播放器正在连接线路 "+(n+1)+"…");
+    try{
+      VideoView v=new VideoView(this);video=v;
+      root.addView(v,0,new FrameLayout.LayoutParams(-1,-1,Gravity.CENTER));
+      v.setFocusable(false);v.setKeepScreenOn(true);
+      v.setOnPreparedListener(mp->{if(token!=generation)return;ready=true;if(resumeMs>0){v.seekTo(resumeMs);resumeMs=0;}v.start();status.setVisibility(View.GONE);});
+      v.setOnErrorListener((mp,what,extra)->{if(token!=generation)return true;onFailure("系统解码错误 "+what+"/"+extra);return true;});
+      v.setOnCompletionListener(mp->{if(token==generation){save();if(!movie&&index+1<playlist.length())skip(1);else fail("播放结束");}});
+      v.setVideoURI(Uri.parse(sources.get(n).optString("url")));v.start();
+      ui.postDelayed(()->{if(token==generation&&!ready)onFailure("连接超时");},25000);
+    }catch(Exception|LinkageError e){onFailure("播放器初始化失败："+e.getClass().getSimpleName());}
+  }
+  private void onFailure(String reason){
+    int next=line+1;releaseVideo();generation++;
+    if(next<sources.size()){ui.post(()->{if(!isFinishing()&&!isDestroyed())startLine(next);});}
+    else fail(reason+"。所有系统播放线路均失败，可按“线路”尝试网页播放。");
+  }
+  private void chooseLine(){
+    List<String> labels=new ArrayList<>();for(JSONObject s:sources)labels.add("系统 · "+s.optString("label","直链"));for(JSONObject s:web)labels.add("网页 · "+s.optString("label","网页线路"));
+    if(labels.isEmpty()){fail("暂无线路");return;}
+    new AlertDialog.Builder(this).setTitle("选择线路").setItems(labels.toArray(new String[0]),(d,n)->{
+      if(n<sources.size()){save();startLine(n);}
+      else {save();if(video!=null)video.pause();Intent i=new Intent(this,WebPlayerActivity.class);i.putExtra("url",web.get(n-sources.size()).optString("url"));startActivity(i);}
+    }).setNegativeButton("取消",null).show();
+  }
+  private void skip(int step){if(movie||playlist==null)return;int n=index+step;if(n<0||n>=playlist.length())return;save();index=n;resumeMs=0;load();}
+  private void seek(int delta){if(video!=null&&ready)video.seekTo(Math.max(0,video.getCurrentPosition()+delta));}
+  private void toggle(){if(video==null||!ready)return;if(video.isPlaying())video.pause();else video.start();}
+  private void save(){
+    if(account==null||!account.hasAccount()||video==null||!ready)return;
+    try{
+      int sec=video.getCurrentPosition()/1000;if(sec<=0||sec==lastSaved)return;lastSaved=sec;
+      JSONObject ep=episode();String id=ep.optString("id"),story=getIntent().getStringExtra("legacySeriesId");
+      String key;
+      JSONObject data=new JSONObject();
+      if(story!=null&&!story.isEmpty()){key="anim-"+story;data.put("href","#/lesson/"+story+"/"+ep.optInt("number",1)).put("seriesId",story).put("episodeId",ep.optInt("number",1));}
+      else{if(id.startsWith("legacy-movie-"))id=id.substring(13);if(id.isEmpty())return;key="film-"+id;data.put("href","#/movie/"+id);}
+      data.put("seconds",sec).put("completed",video.getDuration()>0&&video.getCurrentPosition()>=video.getDuration()-1000);
+      String seriesKey=getIntent().getStringExtra("seriesKey");
+      if(seriesKey!=null&&!seriesKey.isEmpty())data.put("seriesKey",seriesKey).put("seasonNumber",ep.optInt("season",1)).put("episodeId",ep.optInt("number",1));
+      io.execute(()->{try{account.markWatched(key,data);if(seriesKey!=null&&!seriesKey.isEmpty()&&!seriesKey.equals(key))account.markWatched(seriesKey,data);}catch(Exception ignored){}});
+    }catch(Exception ignored){}
+  }
+  @Override public boolean onKeyDown(int key,KeyEvent e){if(key==KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE){toggle();return true;}return super.onKeyDown(key,e);}
+  @Override protected void onPause(){save();if(video!=null&&ready)try{video.pause();}catch(Exception ignored){}super.onPause();}
+  @Override protected void onDestroy(){save();generation++;ui.removeCallbacksAndMessages(null);releaseVideo();io.shutdown();super.onDestroy();}
+}
