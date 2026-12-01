@@ -414,7 +414,16 @@ window.MovieClassroom = {
       frame.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
       frame.allowFullscreen = true;
       frame.referrerPolicy = 'no-referrer';
-      // Do not sandbox this iframe: the verified 111Movies test player refuses sandboxed embedding.
+      // Desktop web: deny popups, top-level navigation and downloads by default.
+      // Keep native Android/mobile behavior unchanged; some providers reject sandboxed embeds.
+      const desktopWeb = !/Android|iPhone|iPad|iPod|Mobile|YQXYYAndroid|YQXYYTV/i.test(navigator.userAgent || '') &&
+        navigator.userAgentData?.mobile !== true &&
+        !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (desktopWeb) {
+        // Never combine allow-scripts and allow-same-origin for a same-origin frame.
+        const externalOrigin = new URL(sourceUrl, window.location.href).origin !== window.location.origin;
+        frame.setAttribute('sandbox', externalOrigin ? 'allow-scripts allow-same-origin' : 'allow-scripts');
+      }
       const stage=app.el().querySelector('.movie-watch-frame');
       stage.replaceChildren(frame);
       this.attachSourceMenu(stage,lines,true);
@@ -447,7 +456,7 @@ window.MovieClassroom = {
         if(generation!==this.generation)return;
         frameLoaded=true;
         if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
-        report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若持续停在获取视频，请使用“播放源”切换线路。`);
+        report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路（PC端第三方弹窗、外部跳转和下载已受限）。`);
         if(generation===this.generation)window.MediaShelf.record('film-'+id,watchMetadata);
       });
       frame.addEventListener('error',nextEmbeddedSource);
