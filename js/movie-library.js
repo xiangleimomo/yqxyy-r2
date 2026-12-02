@@ -346,7 +346,7 @@ window.MovieLibrary={
       entry.querySelector('.movie-source-label').value=item?.label||'';entry.querySelector('.movie-source-url').value=item?.url||'';entry.querySelector('.movie-source-kind').value=item?.kind||'direct';entry.querySelector('button').onclick=()=>entry.remove();box.querySelector('.movie-manual-sources').append(entry);return entry;
     };
     initial.filter(item=>item.kind!=='auto').forEach(add);box.querySelector('.movie-add-source').onclick=()=>add();update();
-    box._update=update;box._add=add;
+    box._update=update;box._add=add;box._setSources=items=>{box.querySelector('.movie-manual-sources').replaceChildren();items.filter(item=>item.kind!=='auto').forEach(add);};
     window.ReanimeSources?.mount(this,form,box);
   },
   editorSources(form,row){return this.validateSources(row,Array.from(form.querySelectorAll('.movie-source-entry')).map(entry=>({label:entry.querySelector('.movie-source-label').value,url:entry.querySelector('.movie-source-url').value,kind:entry.querySelector('.movie-source-kind').value,...(entry.dataset.sourcePage?{sourcePage:entry.dataset.sourcePage}:{})})));},
@@ -581,7 +581,15 @@ window.MovieLibrary={
     const preview=()=>{const url=field('poster_url').value.trim()||cover;app.el().querySelector('#movieLibraryPreview').innerHTML=url?`<img src="${e(url)}" alt="封面预览" referrerpolicy="no-referrer">`:'<p class="muted">选择影片或上传封面后显示预览。</p>';};
     this.sourceEditor(form);
     syncType();
-    const fill=row=>{selected=row;editingExisting=rows.some(item=>item.id===row.id);tvSeasons=[];tvSummary=null;tvRequest++;cover=row.posterUrl||row.poster_url||'';field('id').value=row.id||`tmdb-${row.mediaType||row.media_type}-${row.tmdbId||row.tmdb_id}`;field('category').value=row.category||'animated';field('title').value=row.title||'';field('title_zh').value=row.titleZh||row.title_zh||'';field('year').value=row.year||'';field('tmdb_id').value=row.tmdbId||row.tmdb_id||'';field('media_type').value=row.mediaType||row.media_type||'movie';field('season_number').value=row.seasonNumber||row.season_number||1;field('episode_number').value=row.episodeNumber||row.episode_number||1;field('episode_end').value=row.episodeNumber||row.episode_number||1;field('tv_episode_urls').value='';field('overview').value=row.overview||'';field('poster_url').value=cover;field('sort_order').value=row.sort_order||0;field('published').checked=row.published!==false;this.sourceEditor(form,row.playback_sources||[]);syncType();preview();if(field('media_type').value==='tv')void loadTvSeasons();};
+    const fill=(row,preserveEditor=false)=>{selected=row;editingExisting=rows.some(item=>item.id===row.id);tvSeasons=[];tvSummary=null;tvRequest++;cover=row.posterUrl||row.poster_url||'';field('id').value=row.id||`tmdb-${row.mediaType||row.media_type}-${row.tmdbId||row.tmdb_id}`;field('category').value=row.category||'animated';field('title').value=row.title||'';field('title_zh').value=row.titleZh||row.title_zh||'';field('year').value=row.year||'';field('tmdb_id').value=row.tmdbId||row.tmdb_id||'';field('media_type').value=row.mediaType||row.media_type||'movie';field('season_number').value=row.seasonNumber||row.season_number||1;field('episode_number').value=row.episodeNumber||row.episode_number||1;field('episode_end').value=row.episodeNumber||row.episode_number||1;field('tv_episode_urls').value='';field('overview').value=row.overview||'';field('poster_url').value=cover;field('sort_order').value=row.sort_order||0;field('published').checked=row.published!==false;if(preserveEditor)form.querySelector('.movie-source-editor')._setSources(row.playback_sources||[]);else this.sourceEditor(form,row.playback_sources||[]);syncType();preview();if(field('media_type').value==='tv'&&!preserveEditor)void loadTvSeasons();};
+    form._applyReanime=(anime,metadata,episode)=>{
+      const type=metadata.mediaType,tmdb=Number(metadata.tmdbId),season=Number(anime.seasonNumber)||1;
+      const existing=rows.find(row=>Number(row.tmdb_id)===tmdb&&row.media_type===type&&
+        (type==='movie'||Number(row.season_number)===season&&Number(row.episode_number)===episode));
+      const row={...metadata,seasonNumber:season,episodeNumber:episode,...existing};
+      // The selected Reanime title becomes the form target; discard unrelated unsaved sources.
+      fill(row,true);
+    };
     const reset=()=>{form.reset();selected=null;editingExisting=false;tvSeasons=[];tvSummary=null;tvRequest++;cover='';field('id').value='';field('published').checked=true;this.sourceEditor(form);syncType();preview();};
     app.el().querySelector('#movieLibraryReset').onclick=reset;form.oninput=()=>{preview();form.querySelector('.movie-source-editor')?._update?.();syncType();};
     field('media_type').addEventListener('change',()=>{syncType();if(field('media_type').value==='tv')void loadTvSeasons();});

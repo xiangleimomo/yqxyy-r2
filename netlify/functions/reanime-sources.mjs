@@ -63,7 +63,7 @@ async function detail(slug) {
   const anime = pageData(body, 'anime'), episodes = pageData(body, 'episodes');
   if (anime?.anime_id !== slug || !summary(anime) || !Array.isArray(episodes)) throw Error('Reanime 影片资料不完整');
   return { ...summary(anime), anilistId: positive(anime.anilist_id), malId: positive(anime.mal_id),
-    tmdbId: positive(anime.themoviedb_id), mediaType: anime.format === 'MOVIE' ? 'movie' : 'tv',
+    tmdbId: positive(anime.themoviedb_id), seasonNumber: positive(anime.external_seasons?.tmdb) || 1, mediaType: anime.format === 'MOVIE' ? 'movie' : 'tv',
     episodes: episodes.filter(row => positive(row.number ?? row.episode_number)).slice(0, 5000).map(row => ({
       number: positive(row.number ?? row.episode_number), title: text(row.title), dub: !!row.dubbed, sub: !!row.subbed
     }))
