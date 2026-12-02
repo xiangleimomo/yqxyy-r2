@@ -22,10 +22,10 @@ final class Catalog {
   static final String[] CATEGORIES = {"kids", "documentary", "animated", "animation"};
   static String categoryName(String id) {
     switch(id) {
-      case "kids": return "儿童动画";
+      case "kids": return "动画片";
       case "documentary": return "纪录片";
       case "animated": return "动画大电影";
-      case "animation": return "动画故事";
+      case "animation": return "Little Fox";
       default: return "其他";
     }
   }
@@ -57,7 +57,7 @@ final class Catalog {
   }
   static final class Show {
     final String key, category, mediaType, title, originalTitle, poster, overview;
-    final int tmdbId, year, declaredCount;
+    final int tmdbId, year, declaredCount, level;
     final String legacySeriesId, legacyFilmId, legacyCollectionId;
     boolean episodesLoaded;
     final TreeMap<Integer,List<Episode>> seasons = new TreeMap<>();
@@ -72,6 +72,7 @@ final class Catalog {
       poster=obj.optString("poster_url","");
       overview=obj.optString("overview","");
       year=obj.optInt("year",0);
+      level=BrowseRules.level(obj.opt("_littlefox_level"));
       legacySeriesId=obj.optString("_legacy_series_id","");
       legacyFilmId=obj.optString("_legacy_film_id","");
       legacyCollectionId=obj.optString("_legacy_collection_id","");

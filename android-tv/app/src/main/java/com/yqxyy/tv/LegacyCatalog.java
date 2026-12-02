@@ -252,7 +252,7 @@ final class LegacyCatalog {
       String poster=resolve(string(m,"cover"));
       if(poster==null)poster=resolve("assets/covers/"+id+".svg");
       Catalog.Show show=new Catalog.Show(makeShow("animation","tv",syntheticId("animation-"+id),
-        title,zh,poster,string(m,"description"),count,id,"",""));
+        title,zh,poster,string(m,"description"),count,id,"","").put("_littlefox_level",m.opt("level")));
       map.put("legacy-story:"+id,show);
     }
   }

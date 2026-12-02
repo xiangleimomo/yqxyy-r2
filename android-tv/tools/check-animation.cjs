@@ -8,6 +8,15 @@ const ready=series.filter(s=>s&&typeof s.seriesId==='string'&&!s.seriesId.starts
   !['retired','draft','locked','coming'].includes(s.status)&&
   Math.max(Number(s.episodeCount)||0,Number(s.readyEpisodes)||0)>0);
 if(ready.length<15)throw Error('Animation story shelf would be empty: '+ready.length);
+const levelCounts={};
+for(const s of ready){
+  const raw=String(s.level??'').trim();
+  const level=/^[0-9]{1,2}$/.test(raw)&&Number(raw)<=9?'Level '+Number(raw):'Unknown';
+  levelCounts[level]=(levelCounts[level]||0)+1;
+}
+console.log('Little Fox level distribution from real index:',JSON.stringify(levelCounts));
+if(Object.keys(levelCounts).filter(k=>k!=='Unknown').length<2)
+  throw Error('Real animation level metadata missing; refusing ungrouped TV release');
 const roots=[cfg.r2DataOrigin,cfg.webUrl];
 async function readEpisodes(id){
   for(const root of roots){

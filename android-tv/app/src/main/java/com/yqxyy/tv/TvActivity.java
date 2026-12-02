@@ -51,6 +51,15 @@ public final class TvActivity extends Activity {
   private boolean compact;
   private TvAccount account;
   private boolean accountRefreshing=false;
+  private int storyLevel=BrowseRules.ALL_LEVELS;
+  private String returnKey="";
+  private int returnScrollY;
+  private final List<PosterCard> gridCards=new ArrayList<>();
+  private final Runnable visiblePosters=this::updateVisiblePosters;
+  private static final class PosterCard {
+    final Catalog.Show show; final View card; final ImageView image;
+    PosterCard(Catalog.Show show,View card,ImageView image){this.show=show;this.card=card;this.image=image;}
+  }
 
   @Override public void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
@@ -72,7 +81,7 @@ public final class TvActivity extends Activity {
     LinearLayout masthead=TvUi.row(this);
     TextView title=TvUi.text(this,"一起学英语  TV",compact?24:30,TvUi.WHITE,true);
     masthead.addView(title,new LinearLayout.LayoutParams(0,TvUi.dp(this,compact?43:60),1f));
-    indicator=TvUi.text(this,"儿童动画 · 纪录片 · 英语影视",compact?11:14,TvUi.DIM,false);
+    indicator=TvUi.text(this,"Little Fox · 动画片 · 英语影视",compact?11:14,TvUi.DIM,false);
     masthead.addView(indicator);
     shell.addView(masthead);
     nav=TvUi.row(this);
@@ -82,11 +91,12 @@ public final class TvActivity extends Activity {
     navScroll.setFillViewport(false);
     navScroll.addView(nav);
     shell.addView(navScroll,new LinearLayout.LayoutParams(-1,-2));
-    String[][] tabs={{"all","全部"},{"kids","儿童动画"},{"documentary","纪录片"},
-      {"animated","动画大电影"},{"animation","动画故事"},
+    String[][] tabs={{"all","首页"},{"animation","Little Fox"},{"kids","动画片"},
+      {"animated","动画大电影"},{"documentary","纪录片"},
       {"favorites","我的收藏"},{"recent","观看记录"},{"account","我的账号"}};
     for(String[] tab:tabs){
-      TextView b=TvUi.button(this,tab[1],()->showHome(tab[0]));
+      TextView b=TvUi.button(this,tab[1],()->navigate(tab[0]));
+      b.setTag(tab[0]);
       if(compact)b.setTextSize(13);
       LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-2,TvUi.dp(this,compact?38:48));
       p.setMargins(0,0,TvUi.dp(this,compact?7:12),0);
@@ -99,6 +109,8 @@ public final class TvActivity extends Activity {
     body=TvUi.column(this);
     body.setPadding(0,TvUi.dp(this,compact?0:6),0,TvUi.dp(this,compact?10:26));
     scroll.addView(body);
+    // ViewTreeObserver works on API 21; no API 23 scroll callbacks.
+    scroll.getViewTreeObserver().addOnScrollChangedListener(this::scheduleVisiblePosters);
     showMessage("正在加载影片目录…",false);
   }
 
@@ -117,8 +129,11 @@ public final class TvActivity extends Activity {
               if("animated".equals(show.category))films++;
               if("animation".equals(show.category))stories++;
             }
-            ((TextView)nav.getChildAt(3)).setText("动画大电影 ("+films+")");
-            ((TextView)nav.getChildAt(4)).setText("动画故事 ("+stories+")");
+            for(int i=0;i<nav.getChildCount();i++){
+              TextView tab=(TextView)nav.getChildAt(i);
+              if("animated".equals(tab.getTag()))tab.setText("动画大电影 ("+films+")");
+              if("animation".equals(tab.getTag()))tab.setText("Little Fox ("+stories+")");
+            }
           }
           if(activeShow==null)showHome(section);
         });
@@ -144,9 +159,72 @@ public final class TvActivity extends Activity {
     }
   }
 
+  private void navigate(String selected){
+    returnKey="";returnScrollY=0;
+    if(!"animation".equals(section)||!"animation".equals(selected))storyLevel=BrowseRules.ALL_LEVELS;
+    showHome(selected);
+  }
+
+  private void returnHome(){
+    final String key=returnKey;final int y=returnScrollY;
+    showHome(section);
+    body.post(()->{
+      if(activeShow!=null)return;
+      scroll.scrollTo(0,y);
+      for(PosterCard item:gridCards)if(item.show.key.equals(key)){
+        item.card.requestFocus();
+        break;
+      }
+      scheduleVisiblePosters();
+    });
+  }
+
+  private void clearGrid(){
+    ui.removeCallbacks(visiblePosters);
+    for(PosterCard item:gridCards){
+      item.image.setTag(null);item.image.setImageDrawable(null);
+    }
+    gridCards.clear();
+  }
+
+  private void scheduleVisiblePosters(){
+    if(gridCards.isEmpty()||isFinishing()||isDestroyed())return;
+    ui.removeCallbacks(visiblePosters);ui.postDelayed(visiblePosters,60);
+  }
+
+  private void updateVisiblePosters(){
+    if(activeShow!=null||isFinishing()||isDestroyed())return;
+    android.graphics.Rect bounds=new android.graphics.Rect();
+    for(PosterCard item:gridCards){
+      if(item.card.hasFocus()||item.card.getGlobalVisibleRect(bounds)){
+        loadPoster(item.image,item.show.poster);
+      }else if(item.image.getTag()!=null){
+        // Keep off-screen images only in the bounded LruCache, not in views.
+        item.image.setTag(null);item.image.setImageDrawable(null);
+      }
+    }
+  }
+
+  private int gridColumns(){
+    float density=getResources().getDisplayMetrics().density;
+    int width=getResources().getDisplayMetrics().widthPixels-shell.getPaddingLeft()-shell.getPaddingRight();
+    return BrowseRules.columns((int)(width/density));
+  }
+
+  private List<Catalog.Show> showsFor(String category){
+    List<Catalog.Show> shows=new ArrayList<>();
+    for(Catalog.Show show:catalogue){
+      if("favorites".equals(category)?isFavorite(show):
+        "recent".equals(category)?!latestRead(show).isEmpty():category.equals(show.category))shows.add(show);
+    }
+    if("recent".equals(category))Collections.sort(shows,(a,b)->latestRead(b).compareTo(latestRead(a)));
+    return shows;
+  }
+
   private void showHome(String selected){
     activeShow=null;
     section=selected;
+    clearGrid();
     nav.setVisibility(View.VISIBLE);
     scroll.scrollTo(0,0);
     body.removeAllViews();
@@ -161,82 +239,117 @@ public final class TvActivity extends Activity {
       showMessage("还没有可显示的影片，或正在加载目录…",false);
       return;
     }
-    String pageTitle=selected.equals("all")?"今晚看什么？":selected.equals("favorites")?"我的收藏":
+    String pageTitle=selected.equals("all")?"首页":selected.equals("favorites")?"我的收藏":
       selected.equals("recent")?"最近观看":Catalog.categoryName(selected);
     TextView heading=TvUi.text(this,pageTitle,compact?21:28,TvUi.WHITE,true);
     heading.setPadding(0,0,0,TvUi.dp(this,compact?4:10));body.addView(heading);
-    TextView note=TvUi.text(this,selected.equals("favorites")?"与网站同一账号的收藏列表":
-      selected.equals("recent")?"显示最近观看过的作品，打开可继续播放":
-      "选择海报查看影片或分集，按确定键打开。",compact?12:14,TvUi.DIM,false);
-    body.addView(note);TvUi.gap(body,this,compact?11:24);
-    int count=0;
-    String[] sections=("favorites".equals(selected)||"recent".equals(selected))
-      ?new String[]{"personal"}:Catalog.CATEGORIES;
-    for(String cat:sections){
-      if(!"personal".equals(cat)&&!selected.equals("all")&&!selected.equals(cat))continue;
-      List<Catalog.Show> shows=new ArrayList<>();
-      for(Catalog.Show show:catalogue){
-        if(!"personal".equals(cat)){
-          if(show.category.equals(cat))shows.add(show);
-        }else if("favorites".equals(selected)?isFavorite(show):!latestRead(show).isEmpty()){
-          shows.add(show);
-        }
+    TextView note=TvUi.text(this,"animation".equals(selected)?"按级别选择故事 · 上下浏览全部海报":
+      "遥控器上下浏览 · 左右选择 · 确定打开",compact?12:14,TvUi.DIM,false);
+    body.addView(note);TvUi.gap(body,this,compact?8:14);
+    int columns=gridColumns();
+    if("all".equals(selected)){
+      List<Catalog.Show> recent=showsFor("recent");
+      if(!recent.isEmpty())appendGrid("继续观看",recent,columns,true,"recent",false);
+      for(String cat:new String[]{"animation","kids","animated","documentary"}){
+        List<Catalog.Show> shows=showsFor(cat);
+        if(!shows.isEmpty())appendGrid(Catalog.categoryName(cat),shows,columns,true,cat,"animation".equals(cat));
       }
-      if("recent".equals(selected)){
-        Collections.sort(shows,(a,b)->latestRead(b).compareTo(latestRead(a)));
-        if(shows.size()>30)shows.subList(30,shows.size()).clear();
+    }else if("animation".equals(selected)){
+      List<Catalog.Show> stories=showsFor("animation");
+      if(stories.isEmpty()){
+        showMessage("Little Fox 目录暂时不可用，请重新加载。",false);
+        body.addView(TvUi.button(this,"重新读取动画故事目录",this::refresh));return;
       }
-      if(shows.isEmpty())continue;
-      count++;
-      String caption="personal".equals(cat)?("favorites".equals(selected)?"我的收藏":"最近观看"):Catalog.categoryName(cat);
-      TextView title=TvUi.text(this,caption+"    "+shows.size()+" 部",compact?18:23,TvUi.WHITE,true);
-      body.addView(title);
-      TvUi.gap(body,this,compact?8:13);
-      HorizontalScrollView h=new HorizontalScrollView(this);
-      h.setHorizontalScrollBarEnabled(false);
-      h.setClipToPadding(false);
-      LinearLayout rail=TvUi.row(this);
-      rail.setPadding(TvUi.dp(this,6),TvUi.dp(this,compact?3:8),TvUi.dp(this,16),TvUi.dp(this,compact?8:18));
-      h.addView(rail);
-      for(int i=0;i<shows.size();i++){
-        Catalog.Show show=shows.get(i);
-        View card=makeCard(show,i<8);
-        LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(
-          TvUi.dp(this,compact?145:188),TvUi.dp(this,compact?223:309));
-        lp.setMargins(0,0,TvUi.dp(this,compact?12:18),0);
-        rail.addView(card,lp);
+      java.util.TreeMap<Integer,List<Catalog.Show>> groups=new java.util.TreeMap<>((a,b)->
+        Integer.compare(a==BrowseRules.UNKNOWN_LEVEL?100:a,b==BrowseRules.UNKNOWN_LEVEL?100:b));
+      for(Catalog.Show show:stories){
+        List<Catalog.Show> group=groups.get(show.level);
+        if(group==null){group=new ArrayList<>();groups.put(show.level,group);}
+        group.add(show);
       }
-      h.setOnScrollChangeListener((v,x,y,oldX,oldY)->{
-        int first=Math.max(0,x/TvUi.dp(this,compact?157:206)-1);
-        int last=Math.min(shows.size(),first+12);
-        for(int i=first;i<last;i++){
-          LinearLayout card=(LinearLayout)rail.getChildAt(i);
-          if(card!=null)loadPoster((ImageView)card.getChildAt(0),shows.get(i).poster);
-        }
-      });
-      body.addView(h);
-      TvUi.gap(body,this,compact?12:20);
+      if(storyLevel!=BrowseRules.ALL_LEVELS&&!groups.containsKey(storyLevel))storyLevel=BrowseRules.ALL_LEVELS;
+      addLevelFilters(groups,columns);
+      for(Map.Entry<Integer,List<Catalog.Show>> entry:groups.entrySet()){
+        if(storyLevel!=BrowseRules.ALL_LEVELS&&storyLevel!=entry.getKey())continue;
+        appendGrid(BrowseRules.label(entry.getKey()),entry.getValue(),columns,false,null,true);
+      }
+    }else{
+      List<Catalog.Show> shows=showsFor(selected);
+      if(shows.isEmpty()){
+        showMessage("favorites".equals(selected)?"目前没有收藏作品":
+          "recent".equals(selected)?"目前没有观看记录":"这个栏目目前还没有影片",false);return;
+      }
+      appendGrid("全部作品",shows,columns,false,null,false);
     }
-    if(count==0){
-      String message="favorites".equals(selected)?"目前没有收藏作品":
-        "recent".equals(selected)?"目前没有观看记录":
-        "animation".equals(selected)?"动画故事目录暂时不可用。请检查网络或重新加载，应用不会隐藏读取错误。":
-        "这个栏目目前还没有影片";
-      showMessage(message,false);
-      if("animation".equals(selected))
-        body.addView(TvUi.button(this,"重新读取动画故事目录",this::refresh));
-    }
+    body.post(this::scheduleVisiblePosters);
   }
 
-  private View makeCard(Catalog.Show show,boolean eagerPoster) {
+  private void addLevelFilters(Map<Integer,List<Catalog.Show>> groups,int columns){
+    List<Integer> levels=new ArrayList<>();levels.add(BrowseRules.ALL_LEVELS);levels.addAll(groups.keySet());
+    int perRow=Math.max(4,columns);
+    for(int i=0;i<levels.size();i+=perRow){
+      LinearLayout row=TvUi.row(this);
+      for(int j=0;j<perRow;j++){
+        if(i+j>=levels.size()){
+          row.addView(new View(this),new LinearLayout.LayoutParams(0,1,1f));continue;
+        }
+        final int level=levels.get(i+j);
+        TextView b=TvUi.button(this,BrowseRules.label(level),()->{
+          storyLevel=level;returnKey="";returnScrollY=0;showHome("animation");
+          body.post(()->{View chosen=body.findViewWithTag("level-filter-"+level);if(chosen!=null)chosen.requestFocus();});
+        });
+        b.setTag("level-filter-"+level);
+        b.setTextSize(compact?12:14);b.setSingleLine(true);
+        b.setPadding(0,0,0,0);
+        if(level==storyLevel)b.setTextColor(TvUi.ACCENT);
+        b.setOnFocusChangeListener((v,focused)->{
+          v.setBackground(TvUi.focused(this,focused));
+          ((TextView)v).setTextColor(level==storyLevel?TvUi.ACCENT:TvUi.WHITE);
+        });
+        LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(0,TvUi.dp(this,compact?36:44),1f);
+        lp.setMargins(TvUi.dp(this,3),0,TvUi.dp(this,3),TvUi.dp(this,6));row.addView(b,lp);
+      }
+      body.addView(row,new LinearLayout.LayoutParams(-1,-2));
+    }
+    TvUi.gap(body,this,compact?9:15);
+  }
+
+  private void appendGrid(String caption,List<Catalog.Show> shows,int columns,boolean preview,String moreSection,boolean landscape){
+    TextView title=TvUi.text(this,caption+"    "+shows.size()+" 部",compact?18:23,TvUi.WHITE,true);
+    body.addView(title);TvUi.gap(body,this,compact?6:10);
+    int count=preview?Math.min(shows.size(),columns*2):shows.size();
+    int gap=TvUi.dp(this,compact?6:9);
+    int available=getResources().getDisplayMetrics().widthPixels-shell.getPaddingLeft()-shell.getPaddingRight();
+    int cardWidth=Math.max(TvUi.dp(this,80),available/columns-2*gap);
+    int posterWidth=Math.max(1,cardWidth-TvUi.dp(this,compact?12:16));
+    int imageHeight=landscape?posterWidth*9/16:posterWidth*3/2;
+    for(int i=0;i<count;i+=columns){
+      LinearLayout row=TvUi.row(this);row.setGravity(Gravity.TOP);
+      row.setClipChildren(false);row.setClipToPadding(false);
+      for(int col=0;col<columns;col++){
+        int index=i+col;
+        LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(0,-2,1f);
+        lp.setMargins(gap,0,gap,TvUi.dp(this,compact?8:13));
+        if(index<count)row.addView(makeCard(shows.get(index),imageHeight),lp);
+        else row.addView(new View(this),lp);
+      }
+      body.addView(row,new LinearLayout.LayoutParams(-1,-2));
+    }
+    if(preview&&count<shows.size()){
+      TextView more=TvUi.button(this,"查看全部 "+shows.size()+" 部",()->navigate(moreSection));
+      body.addView(more,new LinearLayout.LayoutParams(-1,TvUi.dp(this,compact?36:44)));
+    }
+    TvUi.gap(body,this,compact?12:20);
+  }
+
+  private View makeCard(Catalog.Show show,int imageHeight) {
     LinearLayout card=TvUi.column(this);
     card.setPadding(TvUi.dp(this,compact?6:8),TvUi.dp(this,compact?6:8),TvUi.dp(this,compact?6:8),TvUi.dp(this,compact?6:8));
     card.setBackground(TvUi.focused(this,false));
     card.setFocusable(true);card.setClickable(true);
-    card.setOnClickListener(v->showDetail(show));
+    card.setOnClickListener(v->{returnKey=show.key;returnScrollY=scroll.getScrollY();showDetail(show);});
     card.setOnFocusChangeListener((v,focus)->{
       v.setBackground(TvUi.focused(this,focus));
-      v.setScaleX(focus?1.055f:1f);v.setScaleY(focus?1.055f:1f);
       if(focus){
         indicator.setText(show.title+"   ·   "+show.episodeCount()+" 集");
         loadPoster((ImageView)((LinearLayout)v).getChildAt(0),show.poster);
@@ -245,25 +358,29 @@ public final class TvActivity extends Activity {
     ImageView image=new ImageView(this);
     image.setScaleType(ImageView.ScaleType.CENTER_CROP);
     image.setBackground(TvUi.bg(Color.rgb(34,51,75),8,this));
-    card.addView(image,new LinearLayout.LayoutParams(-1,TvUi.dp(this,compact?158:230)));
-    if(eagerPoster)loadPoster(image,show.poster);
+    card.addView(image,new LinearLayout.LayoutParams(-1,imageHeight));
     TextView name=TvUi.text(this,show.title,compact?13:16,TvUi.WHITE,true);
     name.setSingleLine(true);
     name.setEllipsize(android.text.TextUtils.TruncateAt.END);
     name.setPadding(TvUi.dp(this,3),TvUi.dp(this,compact?4:8),TvUi.dp(this,3),0);
     card.addView(name);
-    TextView meta=TvUi.text(this,(show.mediaType.equals("movie")?"电影":(show.seasons.size()>0?show.seasons.size()+" 季 · ":"")+show.episodeCount()+" 集"),compact?11:12,TvUi.DIM,false);
+    String detail="animation".equals(show.category)?BrowseRules.label(show.level)+" · "+show.episodeCount()+" 集":
+      show.mediaType.equals("movie")?"电影":show.episodeCount()+" 集";
+    TextView meta=TvUi.text(this,detail,compact?11:12,TvUi.DIM,false);
+    meta.setSingleLine(true);
     meta.setPadding(TvUi.dp(this,3),TvUi.dp(this,compact?3:5),0,0);
     card.addView(meta);
+    gridCards.add(new PosterCard(show,card,image));
     return card;
   }
 
   private void showDetail(Catalog.Show show){
+    clearGrid();
     activeShow=show;
     if(show.needsLegacyEpisodes()){
       nav.setVisibility(View.GONE);
       body.removeAllViews();
-      body.addView(TvUi.button(this,"← 返回影片目录",()->showHome(section)));
+      body.addView(TvUi.button(this,"← 返回影片目录",this::returnHome));
       TvUi.gap(body,this,20);
       body.addView(TvUi.text(this,"正在读取原网站视频资料…",20,TvUi.DIM,false));
       io.execute(()->{
@@ -279,7 +396,7 @@ public final class TvActivity extends Activity {
               showDetail(show);
             }else{
               body.removeAllViews();
-              body.addView(TvUi.button(this,"← 返回影片目录",()->showHome(section)));
+              body.addView(TvUi.button(this,"← 返回影片目录",this::returnHome));
               body.addView(TvUi.text(this,"动画故事分集读取失败，请检查网络后重试。\\n"+error.getMessage(),18,TvUi.DIM,false));
               body.addView(TvUi.button(this,"重新读取",()->showDetail(show)));
             }
@@ -291,7 +408,7 @@ public final class TvActivity extends Activity {
     nav.setVisibility(View.GONE);
     scroll.scrollTo(0,0);
     body.removeAllViews();
-    TextView back=TvUi.button(this,"← 返回影片目录",()->showHome(section));
+    TextView back=TvUi.button(this,"← 返回影片目录",this::returnHome);
     body.addView(back,new LinearLayout.LayoutParams(TvUi.dp(this,220),TvUi.dp(this,49)));
     TvUi.gap(body,this,compact?10:22);
     LinearLayout hero=TvUi.row(this);
@@ -589,10 +706,10 @@ public final class TvActivity extends Activity {
   }
 
   @Override public void onBackPressed(){
-    if(activeShow!=null)showHome(section); else super.onBackPressed();
+    if(activeShow!=null)returnHome(); else if(!"all".equals(section))navigate("all"); else super.onBackPressed();
   }
   @Override public boolean onKeyDown(int keyCode,KeyEvent event) {
-    if(keyCode==KeyEvent.KEYCODE_BACK&&activeShow!=null){showHome(section);return true;}
+    if(keyCode==KeyEvent.KEYCODE_BACK&&(activeShow!=null||!"all".equals(section))){onBackPressed();return true;}
     return super.onKeyDown(keyCode,event);
   }
   @Override protected void onResume(){
@@ -600,6 +717,6 @@ public final class TvActivity extends Activity {
     if(account!=null&&account.hasAccount())refreshAccount();
   }
   @Override protected void onDestroy(){
-    io.shutdownNow();super.onDestroy();
+    clearGrid();ui.removeCallbacksAndMessages(null);io.shutdownNow();super.onDestroy();
   }
 }
