@@ -13,9 +13,20 @@ const fetcher = async (raw) => {
   calls.push(u.href);
   assert.equal(u.protocol, "https:");
   if (u.hostname === "v3-cinemeta.strem.io") {
-    if (u.pathname.includes("/meta/"))
+    if (u.pathname.includes("/meta/")) {
+      const series = u.pathname.includes("/series/");
       return response({
-        meta: { id: "tt2294629", name: "Frozen", releaseInfo: "2013" },
+        meta: series
+          ? { id: "tt7671070", name: "Bluey", releaseInfo: "2018" }
+          : { id: "tt2294629", name: "Frozen", releaseInfo: "2013" },
+      });
+    }
+    if (u.pathname.includes("/catalog/series/"))
+      return response({
+        metas: [
+          { id: "tt7671070", name: "Bluey", type: "series", releaseInfo: "2018" },
+          { id: "tt1234567", name: "Bluey Shorts", type: "series", releaseInfo: "2020" },
+        ],
       });
     if (u.pathname.includes("Ambiguous"))
       return response({
@@ -47,7 +58,10 @@ const fetcher = async (raw) => {
       ],
     });
   }
-  if (u.hostname === "opensubtitles-v3.strem.io")
+  if (u.hostname === "opensubtitles-v3.strem.io") {
+    const series = u.pathname.includes("/series/");
+    if (series && !u.pathname.endsWith("tt7671070:3:2.json"))
+      throw Error("Unexpected series subtitle route " + u.pathname);
     return response({
       subtitles: [
         {
@@ -79,6 +93,7 @@ const fetcher = async (raw) => {
         },
       ],
     });
+  }
   if (u.hostname === "subs5.strem.io")
     return response("1\n00:00:01,000 --> 00:00:03,000\nSubtitle test\n");
   throw Error("Unexpected upstream " + u.hostname);
@@ -138,6 +153,35 @@ const fetcher = async (raw) => {
   assert.equal(c.film.id, "tt1323045");
   const id = await service({ action: "subtitles", query: "tt2294629" });
   assert.equal(id.film.name, "Frozen");
+  const tv = await service({
+    action: "subtitles",
+    query: "Bluey",
+    mediaType: "tv",
+    season: 3,
+    episode: 2,
+  });
+  assert.equal(tv.film.id, "tt7671070");
+  assert.equal(tv.list.length, 1);
+  assert.equal(tv.list[0].mediaType, "tv");
+  assert.equal(tv.list[0].season, 3);
+  assert.equal(tv.list[0].episode, 2);
+  const tvFile = await service({
+    action: "subtitle-download",
+    provider: "stremio",
+    imdbId: tv.list[0].imdbId,
+    fileId: tv.list[0].id,
+    mediaType: "tv",
+    season: 3,
+    episode: 2,
+  });
+  assert(tvFile.text.startsWith("WEBVTT"));
+  await assert.rejects(service({
+    action: "subtitles",
+    query: "Bluey",
+    mediaType: "tv",
+    season: 0,
+    episode: 2,
+  }));
   console.log(
     "PASS: no-key subtitle search, Chinese/English title aliases, corrected year, exact IMDb selection, ambiguity, English filtering, cache, controlled download hosts and VTT conversion",
   );
