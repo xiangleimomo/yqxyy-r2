@@ -19,6 +19,7 @@ final class LegacyCatalog {
   private static volatile String BASE="https://yqxxyy.netlify.app/";
   private static volatile String R2_BASE="https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/";
   private static void configure(Context ctx) {
+    cacheContext=ctx.getApplicationContext();
     try(InputStream in=ctx.getAssets().open("tv-config.json")){
       ByteArrayOutputStream out=new ByteArrayOutputStream();
       byte[] buf=new byte[4096];int n;
@@ -33,6 +34,7 @@ final class LegacyCatalog {
   private static final String TAG="YQXYY-TV-Legacy";
   private static final int MAX_BYTES=9*1024*1024;
   private static JSONObject bundled;
+  private static volatile Context cacheContext;
   private static JSONArray providerList=new JSONArray();
 
   private static Object get(String file) throws Exception {
@@ -80,13 +82,18 @@ final class LegacyCatalog {
     if(file.equals("movie-hub-providers.json"))return item instanceof JSONArray;
     return item!=null&&item!=JSONObject.NULL;
   }
-  private static synchronized Object getIndex(Context ctx,String file) throws Exception {
+  private static synchronized Object getIndex(Context ctx,String file,boolean localOnly) throws Exception {
+    Object cached=TvDiskCache.read(ctx,"r2",file);
+    if(localOnly&&validIndex(file,cached))return cached;
     try{
+      if(localOnly)throw new IllegalStateException("Local index not yet saved");
       Object live=get("data/"+file);
       if(!validIndex(file,live))throw new IllegalStateException("Invalid or empty "+file);
+      TvDiskCache.write(ctx,"r2",file,live);
       return live;
     }
     catch(Exception remoteError){
+      if(validIndex(file,cached))return cached;
       if(bundled==null){
         try(InputStream in=ctx.getAssets().open("tv-legacy.json")){
           ByteArrayOutputStream out=new ByteArrayOutputStream();
@@ -145,16 +152,16 @@ final class LegacyCatalog {
       .put("_legacy_film_id",fid).put("_legacy_collection_id",collection);
     return data;
   }
-  static void appendPublicCatalogues(Map<String,Catalog.Show> map,Context ctx){
+  static void appendPublicCatalogues(Map<String,Catalog.Show> map,Context ctx,boolean localOnly){
     configure(ctx);
-    try{appendMovies(map,ctx);}catch(Exception e){Log.w(TAG,"Original movies unavailable: "+e.getMessage());}
-    try{appendAnimation(map,ctx);}catch(Exception e){Log.e(TAG,"Animation stories unavailable: "+e.getMessage());}
+    try{appendMovies(map,ctx,localOnly);}catch(Exception e){Log.w(TAG,"Original movies unavailable: "+e.getMessage());}
+    try{appendAnimation(map,ctx,localOnly);}catch(Exception e){Log.e(TAG,"Animation stories unavailable: "+e.getMessage());}
     int storyCount=0;
     for(Catalog.Show show:map.values())if("animation".equals(show.category))storyCount++;
     Log.i(TAG,"Animation stories loaded: "+storyCount+" from current R2 or packaged catalogue");
     if(storyCount==0)Log.e(TAG,"No animation stories: check packaged TV legacy index");
     try{
-      Object providerData=getIndex(ctx,"movie-hub-providers.json");
+      Object providerData=getIndex(ctx,"movie-hub-providers.json",localOnly);
       providerList=arr(providerData);
       attachWebPlayers(map);
     }catch(Exception e){Log.w(TAG,"TV web player settings unavailable: "+e.getMessage());}
@@ -194,11 +201,11 @@ final class LegacyCatalog {
     for(Catalog.Show show:map.values())attachWebPlayers(show);
   }
 
-  private static void appendMovies(Map<String,Catalog.Show> map,Context ctx) throws Exception {
-    Object rawHub=getIndex(ctx,"movie-hub-catalog.json");
+  private static void appendMovies(Map<String,Catalog.Show> map,Context ctx,boolean localOnly) throws Exception {
+    Object rawHub=getIndex(ctx,"movie-hub-catalog.json",localOnly);
     JSONArray movies=rawHub instanceof JSONArray?(JSONArray)rawHub:obj(rawHub).optJSONArray("films");
-    JSONObject posters=obj(getIndex(ctx,"movie-posters.json"));
-    JSONArray groups=arr(getIndex(ctx,"movie-series.json"));
+    JSONObject posters=obj(getIndex(ctx,"movie-posters.json",localOnly));
+    JSONArray groups=arr(getIndex(ctx,"movie-series.json",localOnly));
     java.util.HashMap<String,String> genres=new java.util.HashMap<>();
     for(int i=0;i<groups.length();i++){
       JSONObject group=groups.optJSONObject(i);
@@ -237,8 +244,8 @@ final class LegacyCatalog {
       map.put("legacy-movie:"+id,show);
     }
   }
-  private static void appendAnimation(Map<String,Catalog.Show> map,Context ctx) throws Exception {
-    JSONArray list=arr(getIndex(ctx,"series-list.json"));
+  private static void appendAnimation(Map<String,Catalog.Show> map,Context ctx,boolean localOnly) throws Exception {
+    JSONArray list=arr(getIndex(ctx,"series-list.json",localOnly));
     for(int i=0;i<list.length();i++){
       JSONObject m=list.optJSONObject(i);if(m==null)continue;
       String id=string(m,"seriesId");
@@ -257,10 +264,25 @@ final class LegacyCatalog {
     }
   }
 
+  private static boolean validEpisodeData(String file,Object value){
+    if(file.endsWith("/episodes.json"))return value instanceof JSONArray&&((JSONArray)value).length()>0;
+    return value instanceof JSONObject&&((JSONObject)value).optJSONArray("sources")!=null;
+  }
+  private static Object getEpisodes(String file)throws Exception{
+    Context ctx=cacheContext;
+    Object cached=ctx==null?null:TvDiskCache.read(ctx,"episodes",file);
+    if(ctx!=null&&validEpisodeData(file,cached)&&TvDiskCache.fresh(ctx,"episodes",file))return cached;
+    try{
+      Object live=get(file);
+      if(!validEpisodeData(file,live))throw new IllegalStateException("Invalid episode data");
+      if(ctx!=null)TvDiskCache.write(ctx,"episodes",file,live);
+      return live;
+    }catch(Exception e){if(validEpisodeData(file,cached))return cached;throw e;}
+  }
   static void loadEpisodes(Catalog.Show show) throws Exception {
     if(!show.needsLegacyEpisodes())return;
     if(!show.legacySeriesId.isEmpty()){
-      JSONArray episodes=arr(get(dataFile("",show.legacySeriesId,"/episodes.json")));
+      JSONArray episodes=arr(getEpisodes(dataFile("",show.legacySeriesId,"/episodes.json")));
       show.seasons.clear();
       for(int i=0;i<episodes.length();i++){
         JSONObject ep=episodes.optJSONObject(i);if(ep==null)continue;
@@ -297,7 +319,7 @@ final class LegacyCatalog {
       show.sort();show.episodesLoaded=true;
     }else if(!show.legacyFilmId.isEmpty()){
       // Enrich the selected movie with its original R2 source, not just a TMDB guess.
-      Object data=get(dataFile("movies/",show.legacyCollectionId,"/movies.json"));
+      Object data=getEpisodes(dataFile("movies/",show.legacyCollectionId,"/movies.json"));
       JSONArray sources=arr(obj(data).opt("sources"));
       JSONObject picked=null;
       for(int i=0;i<sources.length();i++){

@@ -123,7 +123,7 @@ final class Catalog {
       default: return fallback;
     }
   }
-  static List<Show> load(Context context) throws Exception {
+  static List<Show> load(Context context,boolean localOnly) throws Exception {
     String config;
     try(InputStream stream=context.getAssets().open("tv-config.json")){
       config=new String(readAll(stream),StandardCharsets.UTF_8);
@@ -135,14 +135,17 @@ final class Catalog {
       throw new IllegalArgumentException("Supabase public settings are not configured");
     Map<String,Show> map=new LinkedHashMap<>();
     final int pageSize=400;
-    // The public Supabase catalogue is optional for R2 animation stories.
-    // A transient Supabase outage must not blank the animation and movie shelves.
-    try {
-    for(int offset=0;offset<16000;offset+=pageSize) {
+    Object saved=TvDiskCache.read(context,"catalog","public-movies");
+    JSONArray rows=saved instanceof JSONArray?(JSONArray)saved:new JSONArray();
+    if(!localOnly){
+      JSONArray fetched=new JSONArray();
+      boolean complete=false;
+      try {
+      for(int offset=0;offset<16000;offset+=pageSize) {
       Uri uri=Uri.parse(endpoint+"/rest/v1/movie_library").buildUpon()
           .appendQueryParameter("select","id,category,media_type,tmdb_id,title,title_zh,year,poster_url,overview,season_number,episode_number,playback_sources")
           .appendQueryParameter("published","eq.true")
-          .appendQueryParameter("order","tmdb_id.asc,season_number.asc,episode_number.asc")
+          .appendQueryParameter("order","tmdb_id.asc,season_number.asc,episode_number.asc,id.asc")
           .appendQueryParameter("limit",Integer.toString(pageSize))
           .appendQueryParameter("offset",Integer.toString(offset)).build();
       HttpURLConnection conn=(HttpURLConnection)new URL(uri.toString()).openConnection();
@@ -159,8 +162,16 @@ final class Catalog {
           batch=new JSONArray(new String(readAll(stream),StandardCharsets.UTF_8));
         }
       } finally {conn.disconnect();}
-      for(int i=0;i<batch.length();i++) {
-        JSONObject item=batch.optJSONObject(i);
+      for(int i=0;i<batch.length();i++)fetched.put(batch.getJSONObject(i));
+      if(batch.length()<pageSize){complete=true;break;}
+      }
+      if(complete){rows=fetched;TvDiskCache.write(context,"catalog","public-movies",rows);}
+      }catch(Exception e){
+        android.util.Log.w("YQXYY-TV","Retaining last complete public movie catalogue: "+e.getMessage());
+      }
+    }
+    for(int i=0;i<rows.length();i++){
+        JSONObject item=rows.optJSONObject(i);
         if(item==null)continue;
         String type=item.optString("media_type","");
         String category=item.optString("category","");
@@ -173,15 +184,10 @@ final class Catalog {
         Show show=map.get(id);
         if(show==null){show=new Show(item);map.put(id,show);}
         show.add(item);
-      }
-      if(batch.length()<pageSize)break;
-    }
-    }catch(Exception e){
-      android.util.Log.w("YQXYY-TV","Supabase catalogue temporarily unavailable: "+e.getMessage());
     }
     // The original website serves existing film and animation-course catalogues
     // from R2 through its public /data proxy; they are NOT in movie_library.
-    LegacyCatalog.appendPublicCatalogues(map,context);
+    LegacyCatalog.appendPublicCatalogues(map,context,localOnly);
     List<Show> result=new ArrayList<>(map.values());
     if(result.isEmpty())throw new IllegalStateException(
       "动画与影片目录均未读取到，请检查 R2 公开地址及打包目录");

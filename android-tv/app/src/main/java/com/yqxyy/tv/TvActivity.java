@@ -39,6 +39,10 @@ import java.util.concurrent.Executors;
 public final class TvActivity extends Activity {
   private final ExecutorService io=Executors.newFixedThreadPool(5);
   private final Handler ui=new Handler(Looper.getMainLooper());
+  private final ExecutorService catalogIo=Executors.newSingleThreadExecutor();
+  private boolean catalogLoading=false,initialCacheRead=false;
+  private long lastCatalogCheck=0;
+  private final Runnable catalogTick=new Runnable(){public void run(){refresh(false);ui.postDelayed(this,TvDiskCache.REFRESH_MS);}};
   private final LruCache<String,Bitmap> art=new LruCache<String,Bitmap>(40*1024*1024){
     @Override protected int sizeOf(String key,Bitmap value){return value.getByteCount();}
   };
@@ -69,7 +73,7 @@ public final class TvActivity extends Activity {
     getWindow().setBackgroundDrawable(TvUi.bg(TvUi.BG,0,this));
     try{account=new TvAccount(getApplicationContext());}catch(Exception ignored){}
     createShell();
-    refresh();
+    refresh(false);
     refreshAccount();
   }
 
@@ -114,37 +118,72 @@ public final class TvActivity extends Activity {
     showMessage("正在加载影片目录…",false);
   }
 
-  private void refresh(){
-    indicator.setText("正在连接影视目录…");
-    io.execute(()->{
+  private void refresh(){refresh(true);}
+  private void refresh(boolean force){
+    if(catalogLoading||isFinishing()||isDestroyed())return;
+    if(initialCacheRead&&!force&&TvDiskCache.fresh(lastCatalogCheck,System.currentTimeMillis()))return;
+    catalogLoading=true;
+    final boolean first=!initialCacheRead;initialCacheRead=true;
+    if(catalogue.isEmpty())indicator.setText("正在读取本地目录…");
+    catalogIo.execute(()->{
+      boolean cached=false;
+      if(first)try{
+        List<Catalog.Show> local=Catalog.load(getApplicationContext(),true);
+        if(!local.isEmpty()){cached=true;ui.post(()->applyCatalogue(local,"本地目录"));}
+      }catch(Exception ignored){}
+      boolean needsNetwork=force||!TvDiskCache.fresh(getApplicationContext(),"catalog","public-movies")
+        ||!TvDiskCache.fresh(getApplicationContext(),"r2","series-list.json")
+        ||!TvDiskCache.fresh(getApplicationContext(),"r2","movie-hub-catalog.json");
+      if(!needsNetwork){ui.post(()->{catalogLoading=false;lastCatalogCheck=System.currentTimeMillis();});return;}
       try{
-        List<Catalog.Show> result=Catalog.load(getApplicationContext());
+        List<Catalog.Show> result=Catalog.load(getApplicationContext(),false);
         ui.post(()->{
+          catalogLoading=false;lastCatalogCheck=System.currentTimeMillis();
           if(isFinishing()||isDestroyed())return;
-          catalogue=result;
-          indicator.setText(result.size()+" 部作品 · 遥控器上下左右选择");
-          if(nav.getChildCount()>4){
-            int films=0,stories=0;
-            for(Catalog.Show show:result){
-              if("animated".equals(show.category))films++;
-              if("animation".equals(show.category))stories++;
-            }
-            for(int i=0;i<nav.getChildCount();i++){
-              TextView tab=(TextView)nav.getChildAt(i);
-              if("animated".equals(tab.getTag()))tab.setText("动画大电影 ("+films+")");
-              if("animation".equals(tab.getTag()))tab.setText("Little Fox ("+stories+")");
-            }
-          }
-          if(activeShow==null)showHome(section);
+          applyCatalogue(result,"目录已检查");
         });
       }catch(Exception error){
         ui.post(()->{
+          catalogLoading=false;lastCatalogCheck=System.currentTimeMillis();
           if(isFinishing()||isDestroyed())return;
-          indicator.setText("目录加载失败");
-          showMessage("无法读取影片目录\n"+error.getMessage()+"\n检查电视网络后重试",true);
+          if(catalogue.isEmpty()){indicator.setText("目录加载失败");showMessage("无法读取影片目录\n检查电视网络后重试",true);}
+          else indicator.setText(catalogue.size()+" 部作品 · 使用本地目录");
         });
       }
     });
+  }
+  private String catalogueSignature(List<Catalog.Show> shows){
+    StringBuilder b=new StringBuilder();
+    for(Catalog.Show show:shows){
+      b.append(show.key).append('|').append(show.title).append('|').append(show.poster).append('|')
+       .append(show.overview).append('|').append(show.year).append('|').append(show.level).append('|')
+       .append(show.declaredCount).append('|');
+      // Legacy episodes may be loaded lazily by the detail page; do not compare those mutable lists.
+      if(show.legacySeriesId.isEmpty()&&show.legacyFilmId.isEmpty())b.append(show.allEpisodes().toString());
+      b.append('\n');
+    }
+    return b.toString();
+  }
+  private void applyCatalogue(List<Catalog.Show> result,String label){
+    if(isFinishing()||isDestroyed())return;
+    boolean changed=!catalogueSignature(catalogue).equals(catalogueSignature(result));
+    if(changed)catalogue=result;
+    indicator.setText(result.size()+" 部作品 · "+label);
+    int films=0,stories=0;
+    for(Catalog.Show show:result){if("animated".equals(show.category))films++;if("animation".equals(show.category))stories++;}
+    for(int i=0;i<nav.getChildCount();i++){
+      TextView tab=(TextView)nav.getChildAt(i);
+      if("animated".equals(tab.getTag()))tab.setText("动画大电影 ("+films+")");
+      if("animation".equals(tab.getTag()))tab.setText("Little Fox ("+stories+")");
+    }
+    if(changed&&activeShow==null){
+      // Preserve scroll and focused card on background catalogue changes.
+      View focus=getCurrentFocus();
+      String oldKey="";for(PosterCard card:gridCards)if(card.card==focus){oldKey=card.show.key;break;}
+      int oldY=scroll.getScrollY();
+      if(!oldKey.isEmpty()){returnKey=oldKey;returnScrollY=oldY;}
+      showHome(section);
+    }
   }
 
   private void showMessage(String message,boolean retry){
@@ -619,6 +658,17 @@ public final class TvActivity extends Activity {
     String status=account==null?"账号功能未初始化":
       account.hasAccount()?"当前账号："+account.displayName():"未登录 · 可继续以访客身份观看";
     body.addView(TvUi.text(this,status,18,TvUi.DIM,false));
+    TvUi.gap(body,this,14);
+    body.addView(TvUi.button(this,"手动刷新目录",()->refresh(true)));
+    body.addView(TvUi.button(this,"清理目录和海报缓存",()->new AlertDialog.Builder(this)
+      .setTitle("清理本地缓存？").setMessage("不删除账号、收藏或观看记录。目录和封面会重新下载。")
+      .setNegativeButton("取消",null).setPositiveButton("清理",(d,w)->{
+        if(catalogLoading){Toast.makeText(this,"目录正在检查，请稍后再试",Toast.LENGTH_SHORT).show();return;}
+        catalogIo.execute(()->{TvDiskCache.clear(getApplicationContext());ui.post(()->{
+          if(isFinishing()||isDestroyed())return;art.evictAll();lastCatalogCheck=0;refresh(true);
+          Toast.makeText(this,"本地缓存已清理",Toast.LENGTH_SHORT).show();
+        });});
+      }).show()));
     TvUi.gap(body,this,20);
     if(account!=null&&account.hasAccount()){
       int fav=0,recent=0;
@@ -684,8 +734,13 @@ public final class TvActivity extends Activity {
       }).show();
   }
 
-  private void loadPoster(ImageView view,String url){
-    if(url==null||!url.startsWith("https://"))return;
+  private void loadPoster(ImageView view,String raw){
+    if(raw==null||raw.trim().isEmpty())return;
+    String u=raw.trim();
+    if(u.startsWith("//"))u="https:"+u;
+    if(u.startsWith("/"))u="https://image.tmdb.org/t/p/w342"+u;
+    if(!u.startsWith("https://"))return;
+    final String url=u;
     if(url.equals(view.getTag()))return;
     view.setTag(url);
     Bitmap cached=art.get(url);
@@ -693,15 +748,40 @@ public final class TvActivity extends Activity {
     io.execute(()->{
       HttpURLConnection conn=null;
       try{
-        conn=(HttpURLConnection)new URL(url).openConnection();
-        conn.setConnectTimeout(8000);conn.setReadTimeout(8000);
-        if(conn.getResponseCode()!=200)return;
-        Bitmap bitmap;
-        try(java.io.InputStream in=conn.getInputStream()){bitmap=BitmapFactory.decodeStream(in);}
-        if(bitmap==null)return;
-        art.put(url,bitmap);
-        ui.post(()->{if(url.equals(view.getTag()))view.setImageBitmap(bitmap);});
-      }catch(Exception ignored){}finally{if(conn!=null)conn.disconnect();}
+        Bitmap bitmap=TvDiskCache.poster(getApplicationContext(),url);
+        if(bitmap==null){
+          // Existing offline JPEGs in the legacy APK remain usable.
+          try(java.io.InputStream in=getAssets().open("legacy-posters/"+TvDiskCache.hash(url)+".jpg")){
+            bitmap=BitmapFactory.decodeStream(in);
+          }catch(java.io.IOException unavailable){}
+        }
+        if(bitmap==null){
+          String fetch=url;
+          if(url.startsWith("https://image.tmdb.org/"))fetch=url.replaceFirst("/t/p/[^/]+/","/t/p/w342/");
+          conn=(HttpURLConnection)new URL(fetch).openConnection();
+          conn.setConnectTimeout(8000);conn.setReadTimeout(8000);
+          conn.setRequestProperty("User-Agent","YQXYY-TV/1.0");
+          if(conn.getResponseCode()!=200)throw new java.io.IOException("Poster HTTP "+conn.getResponseCode());
+          java.io.ByteArrayOutputStream bytes=new java.io.ByteArrayOutputStream();
+          try(java.io.InputStream in=conn.getInputStream()){
+            byte[] buf=new byte[8192];int n;
+            while((n=in.read(buf))!=-1){if(bytes.size()+n>4*1024*1024)throw new java.io.IOException("Poster too large");bytes.write(buf,0,n);}
+          }
+          byte[] data=bytes.toByteArray();
+          BitmapFactory.Options opts=new BitmapFactory.Options();opts.inJustDecodeBounds=true;
+          BitmapFactory.decodeByteArray(data,0,data.length,opts);
+          if(opts.outWidth<=0||opts.outHeight<=0)throw new java.io.IOException("Unsupported image");
+          opts.inSampleSize=1;while(Math.max(opts.outWidth,opts.outHeight)/opts.inSampleSize>640)opts.inSampleSize*=2;
+          opts.inJustDecodeBounds=false;opts.inPreferredConfig=Bitmap.Config.RGB_565;
+          bitmap=BitmapFactory.decodeByteArray(data,0,data.length,opts);
+          if(bitmap!=null)TvDiskCache.poster(getApplicationContext(),url,bitmap);
+        }
+        if(bitmap==null)throw new java.io.IOException("Unsupported image format");
+        art.put(url,bitmap);final Bitmap result=bitmap;
+        ui.post(()->{if(url.equals(view.getTag()))view.setImageBitmap(result);});
+      }catch(Exception|OutOfMemoryError e){
+        ui.post(()->{if(url.equals(view.getTag()))view.setTag(null);});
+      }finally{if(conn!=null)conn.disconnect();}
     });
   }
 
@@ -714,9 +794,12 @@ public final class TvActivity extends Activity {
   }
   @Override protected void onResume(){
     super.onResume();
+    refresh(false);
+    ui.removeCallbacks(catalogTick);ui.postDelayed(catalogTick,TvDiskCache.REFRESH_MS);
     if(account!=null&&account.hasAccount())refreshAccount();
   }
+  @Override protected void onPause(){ui.removeCallbacks(catalogTick);super.onPause();}
   @Override protected void onDestroy(){
-    clearGrid();ui.removeCallbacksAndMessages(null);io.shutdownNow();super.onDestroy();
+    clearGrid();ui.removeCallbacksAndMessages(null);catalogIo.shutdownNow();io.shutdownNow();super.onDestroy();
   }
 }
