@@ -396,6 +396,8 @@ public final class TvActivity extends Activity {
     Catalog.Episode episode=episodes.get(index);
     Intent intent=new Intent(this,PlayerActivity.class);
     intent.putExtra("seriesTitle",show.title);
+    intent.putExtra("subtitleTitle",show.originalTitle==null||show.originalTitle.trim().isEmpty()?show.title:show.originalTitle);
+    intent.putExtra("seriesYear",show.year);
     try{
       java.io.File file=java.io.File.createTempFile("tv-playlist-",".json",getCacheDir());
       try(java.io.FileOutputStream out=new java.io.FileOutputStream(file)){out.write(show.allEpisodes().toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));}
