@@ -35,3 +35,10 @@ test('direct HLS failures can continue to the embedded alternatives', () => {
   assert.match(js, /this\.renderWatch\(app,id,'provider-0','embed'\)/);
   assert.match(js, /nextEmbeddedSource\(\);/);
 });
+
+test('Android HLS first-line failures time out and continue to the next source', () => {
+  assert.match(js, /if \(!desktopWeb && direct && !embedded\)/);
+  assert.match(js, /}, 18000\)/);
+  assert.match(js, /if \(!desktopWeb && movie\.playerMode !== 'dulo-direct'\) nextAfterDirectFailure\(\)/);
+  assert.match(js, /Movie HLS fatal error:/);
+});
