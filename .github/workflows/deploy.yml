@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Deploy latest website to yqxxyy production 2026-11-30')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Deploy latest website to yqxxyy production 2026-11-30' || github.event.head_commit.message == 'Deploy PC third-party player isolation to yqxxyy')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -27,6 +27,12 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
+      - name: Verify PC third-party player isolation
+        run: |
+          node --check js/web-embed-guard.js
+          node --check js/movies.js
+          node --check js/movie-hub.js
+          node --test tests/web-embed-guard.test.cjs
       - name: Verify yqxxyy site target and deploy credential
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
@@ -42,12 +48,6 @@ jobs:
           node --check netlify/functions/source-explorer-api.js
           node --check source-lab/subtitle-service.cjs
           node tests/public-subtitles.test.cjs
-      - name: Verify PC third-party player isolation
-        run: |
-          node --check js/web-embed-guard.js
-          node --check js/movies.js
-          node --check js/movie-hub.js
-          node --test tests/web-embed-guard.test.cjs
       - name: Build static site
         run: npm run build
       - name: Deploy to yqxxyy production
