@@ -16,5 +16,5 @@ test('APK native backdrop lookup falls through to the same endpoint used by PC w
   const gradle=fs.readFileSync('android/app/build.gradle','utf8');
   assert.match(gradle,/https:\/\/yqxxyy\.netlify\.app\//);
   assert.match(gradle,/versionCode 27/);
-  assert.match(gradle,/versionName '1\.6\.18'/);
+  assert.match(gradle,/versionName '1\.6\.19'/);
 });
