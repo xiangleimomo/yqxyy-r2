@@ -218,7 +218,8 @@ public final class PlayerActivity extends Activity {
       labels[i]=item==null?"字幕版本":item.optString("label","English")+
         (item.optDouble("fps",0)>0?" · "+item.optDouble("fps")+" fps":"");
     }
-    new AlertDialog.Builder(this).setTitle("选择英文字幕 · "+season+"季"+number+"集")
+    String dialogTitle="tv".equals(media)?"选择英文字幕 · 第"+season+"季 第"+number+"集":"选择英文字幕";
+    new AlertDialog.Builder(this).setTitle(dialogTitle)
       .setItems(labels,(dialog,which)->{
         JSONObject selected=list.optJSONObject(which);
         if(selected!=null)downloadSubtitle(selected,media,season,number);
