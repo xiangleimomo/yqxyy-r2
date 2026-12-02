@@ -69,6 +69,7 @@ public final class PlayerActivity extends Activity {
   private TextView title,warning,playButton,subtitleButton;
   private final List<JSONObject> playableSources=new ArrayList<>();
   private final List<MediaItem.SubtitleConfiguration> sidecarCaptions=new ArrayList<>();
+  private MediaItem.SubtitleConfiguration downloadedCaption;
   private final Runnable hide=()->{
     if(controls!=null)controls.setVisibility(View.GONE);
     if(title!=null)title.setVisibility(View.GONE);
@@ -229,7 +230,7 @@ public final class PlayerActivity extends Activity {
     int season=ep.optInt("season",1),number=ep.optInt("number",1);
     String media=ep.optString("mediaType",isMovie?"movie":"tv");
     sourceIndex=0;
-    playableSources.clear();webSources.clear();sidecarCaptions.clear();
+    playableSources.clear();webSources.clear();sidecarCaptions.clear();downloadedCaption=null;
     pendingSeekSeconds=currentIndex==getIntent().getIntExtra("index",0)?initialResumeSeconds:0;
     seekApplied=false;lastSavedSecond=-1;
     JSONArray sources=ep.optJSONArray("sources");
@@ -444,6 +445,95 @@ public final class PlayerActivity extends Activity {
         reveal();
       }).setNegativeButton("取消",null).show();
   }
+  private void searchExternalCaptions(){searchExternalCaptions("");}
+  private void searchExternalCaptions(String imdbId){
+    JSONObject ep=currentEpisode();if(ep==null)return;
+    String media=ep.optString("mediaType",isMovie?"movie":"tv");
+    String query=getIntent().getStringExtra("subtitleTitle");
+    if(query==null||query.trim().isEmpty())query=seriesTitle;
+    final String titleQuery=query;
+    final int year=getIntent().getIntExtra("seriesYear",0);
+    final int season=ep.optInt("season",1),episode=ep.optInt("number",1);
+    Toast.makeText(this,"正在查找英文字幕…",Toast.LENGTH_SHORT).show();
+    updates.execute(()->{
+      try{
+        JSONObject result=SubtitleHelper.search(getApplicationContext(),titleQuery,year,media,season,episode,imdbId);
+        handler.post(()->showExternalSubtitleResults(result,media,season,episode));
+      }catch(Exception error){
+        handler.post(()->Toast.makeText(this,"字幕搜索失败："+error.getMessage(),Toast.LENGTH_LONG).show());
+      }
+    });
+  }
+
+  private void showExternalSubtitleResults(JSONObject result,String media,int season,int episode){
+    if(isFinishing()||isDestroyed())return;
+    JSONArray matches=result.optJSONArray("films");
+    if(matches!=null&&matches.length()>0){
+      String[] labels=new String[matches.length()];
+      for(int i=0;i<labels.length;i++){
+        JSONObject item=matches.optJSONObject(i);
+        labels[i]=item==null?"未知影片":item.optString("name","未知影片")+
+          (item.optString("year","").isEmpty()?"":" · "+item.optString("year"));
+      }
+      new AlertDialog.Builder(this).setTitle("确认字幕对应的影片")
+        .setItems(labels,(dialog,which)->{
+          JSONObject selected=matches.optJSONObject(which);
+          if(selected!=null)searchExternalCaptions(selected.optString("id",""));
+        }).setNegativeButton("取消",null).show();
+      return;
+    }
+    JSONArray list=result.optJSONArray("list");
+    if(list==null||list.length()==0){
+      Toast.makeText(this,result.optString("message","暂未找到英文字幕"),Toast.LENGTH_LONG).show();
+      return;
+    }
+    String[] labels=new String[list.length()];
+    for(int i=0;i<labels.length;i++){
+      JSONObject item=list.optJSONObject(i);
+      labels[i]=item==null?"字幕版本":item.optString("label","English")+
+        (item.optDouble("fps",0)>0?" · "+item.optDouble("fps")+" fps":"");
+    }
+    new AlertDialog.Builder(this).setTitle("选择英文字幕 · "+season+"季"+episode+"集")
+      .setItems(labels,(dialog,which)->{
+        JSONObject selected=list.optJSONObject(which);
+        if(selected!=null)downloadExternalCaption(selected,media,season,episode);
+      }).setNegativeButton("取消",null).show();
+  }
+
+  private void downloadExternalCaption(JSONObject selected,String media,int season,int episode){
+    Toast.makeText(this,"正在下载并加载字幕…",Toast.LENGTH_SHORT).show();
+    updates.execute(()->{
+      try{
+        JSONObject result=SubtitleHelper.download(getApplicationContext(),selected,media,season,episode);
+        String text=result.optString("text","");
+        if(text.trim().isEmpty())throw new IllegalStateException("字幕文件为空");
+        java.io.File file=new java.io.File(getCacheDir(),"tv-subtitle-"+System.currentTimeMillis()+".vtt");
+        try(java.io.FileOutputStream out=new java.io.FileOutputStream(file)){
+          out.write(text.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+        }
+        String label=result.optString("label",selected.optString("label","English"));
+        handler.post(()->{
+          if(isFinishing()||isDestroyed())return;
+          try{
+            if(downloadedCaption!=null)sidecarCaptions.remove(downloadedCaption);
+            downloadedCaption=new MediaItem.SubtitleConfiguration.Builder(Uri.fromFile(file))
+              .setMimeType(MimeTypes.TEXT_VTT).setLanguage("en").setLabel(label)
+              .setSelectionFlags(C.SELECTION_FLAG_DEFAULT).build();
+            sidecarCaptions.add(downloadedCaption);
+            pendingSeekSeconds=(int)Math.max(0,player.getCurrentPosition()/1000);
+            seekApplied=false;
+            playSource(sourceIndex);
+            Toast.makeText(this,"已加载字幕："+label,Toast.LENGTH_LONG).show();
+          }catch(Exception error){
+            Toast.makeText(this,"字幕加载失败："+error.getMessage(),Toast.LENGTH_LONG).show();
+          }
+        });
+      }catch(Exception error){
+        handler.post(()->Toast.makeText(this,"字幕下载失败："+error.getMessage(),Toast.LENGTH_LONG).show());
+      }
+    });
+  }
+
   private void changeCaptionSize(){
     captionSizeIndex=(captionSizeIndex+1)%3;
     float[] sizes={0.045f,0.059f,0.076f};
