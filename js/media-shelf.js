@@ -93,7 +93,7 @@ window.MediaShelf = {
         const originalCollections=allItems.filter(row=>row.key.startsWith('film-')&&!row.key.startsWith('film-series-')&&!row.id.startsWith('tmdb-'));
         const publishedFilms=allItems.filter(row=>row.id.startsWith('tmdb-')&&series.find(group=>!group.dynamicTv&&group.films.some(([id])=>id===row.id))?.dynamicCategory==='animated');
         const tvShows=series.filter(group=>group.dynamicTv&&group.libraryCategory==='animated').map(group=>this.movieSeries(group));
-        items=[...originalCollections,...publishedFilms,...tvShows];
+        items=[...publishedFilms,...tvShows,...originalCollections];
       }
       if(mode==='kids')items=[...series.filter(group=>group.dynamicCategory==='kids'&&!group.dynamicTv).flatMap(group=>group.films.map(film=>this.movieFilm(group,film,playableById))),...series.filter(group=>group.dynamicTv&&group.libraryCategory==='kids').map(group=>this.movieSeries(group))];
       if(mode==='documentary')items=[...series.filter(group=>group.dynamicCategory==='documentary'&&!group.dynamicTv).flatMap(group=>group.films.map(film=>this.movieFilm(group,film,playableById))),...series.filter(group=>group.dynamicTv&&group.libraryCategory==='documentary').map(group=>this.movieSeries(group))];

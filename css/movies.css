@@ -268,3 +268,7 @@
 .media-progress-note{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:#2872a4;text-decoration:none;overflow-wrap:anywhere}
 
 .remembered-accounts{margin:12px 0}.remembered-account-row{display:flex;align-items:center;gap:8px;margin:6px 0}.remembered-account-row span{flex:1;overflow-wrap:anywhere}.remembered-accounts button{padding:7px 10px;margin:3px}.remember-device{display:flex;align-items:center;gap:8px;font-size:13px}.remember-device input{width:auto!important}
+
+/* Opt-in browser controls preserve manufacturer fullscreen/cast integrations. */
+.sf-browser-native-mode .sf-desktop-player-controls,.sf-browser-native-mode .sf-desktop-seek,.sf-browser-native-mode .subtitle-settings-dock{display:none!important}
+.sf-browser-native-mode video{pointer-events:auto}

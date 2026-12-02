@@ -158,3 +158,11 @@ test('legacy R2 title resolves live primary without changing independent backups
     assert.throws(()=>lib.validateDirectTemplate('https://{tmdbId}.example.test/master.m3u8'));
   }finally{lib.directRule=originalRule;movies.staticResources=originalStatic;lib.catalog=originalCatalog;}
 });
+
+test('public catalog loads while the account SDK is unavailable and caches concurrent requests',async()=>{
+  const originalFetch=global.fetch,originalConfig=window.STORYFOX_SUPABASE;
+  window.SFCloud={client:null};window.STORYFOX_SUPABASE={url:'https://example.supabase.co',publishableKey:'public-test-key'};lib.invalidate();
+  let calls=0;
+  global.fetch=async(url,options)=>{calls++;assert.equal(new URL(url).pathname,'/rest/v1/movie_library_catalog');assert.equal(options.headers.apikey,'public-test-key');assert(!JSON.stringify(options.headers).includes('Authorization'));assert(!new URL(url).searchParams.get('select').includes('playback_sources'));return Response.json([{id:'tmdb-movie-21422',category:'animated',media_type:'movie',tmdb_id:21422,title:'Conan'}]);};
+  try{const [a,b]=await Promise.all([lib.catalog(),lib.catalog()]);assert.strictEqual(a,b);assert.equal(a[0].tmdb_id,21422);assert.equal(calls,1);assert.strictEqual(await lib.catalog(),a);}finally{global.fetch=originalFetch;window.STORYFOX_SUPABASE=originalConfig;lib.invalidate();}
+});

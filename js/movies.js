@@ -539,7 +539,7 @@ window.MovieClassroom = {
         if (native) { useNative(mediaUrl); return; }
         throw new Error('当前浏览器不支持 HLS 播放');
       }
-      const hls = new window.Hls(movie.playerMode==='dulo-direct'?{renderTextTracksNatively:false,xhrSetup:(xhr,url)=>{try{const source=new URL(sourceUrl),target=new URL(url,sourceUrl),token=source.searchParams.get('_rb'),prefix=source.pathname.slice(0,source.pathname.lastIndexOf('/')+1);if(token&&target.origin===source.origin&&target.pathname.startsWith(prefix)){target.searchParams.set('_rb',token);if(target.href!==url)xhr.open('GET',target.href,true);}}catch{}}}:{renderTextTracksNatively:false}); this.hls = hls;
+      const hls = new window.Hls(movie.playerMode==='dulo-direct'?{renderTextTracksNatively:false,xhrSetup:(xhr,url)=>{try{const source=new URL(sourceUrl),target=new URL(url,sourceUrl),token=source.searchParams.get('_rb'),prefix=source.pathname.slice(0,source.pathname.lastIndexOf('/')+1);if(token&&target.origin===source.origin&&target.pathname.startsWith(prefix)){target.searchParams.set('_rb',token);if(target.href!==url)xhr.open('GET',target.href,true);}}catch{}}}:{renderTextTracksNatively:false}); this.hls = hls; player._hls=hls;
       hls.on(window.Hls.Events.ERROR, (_event, data) => { if (data.fatal) { hls.stopLoad(); report(desktopWeb?'当前视频线路加载失败，请手动选择其他播放源。':'当前视频线路加载失败，尝试备用线路…',true); if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure(); } });
       this.disposeAdSkip = window.DyttAdSkip?.attach(player, sourceUrl, hls);
       hls.loadSource(mediaUrl); hls.attachMedia(player);
@@ -709,7 +709,7 @@ window.MovieClassroom = {
       if(nav.next)player.addEventListener('ended',()=>this.goEpisode(nav.next.id,player,panel),{once:true});
     }
     // Full movies use the in-picture controls on touch devices as well.
-    if(stage.querySelector('.sf-desktop-player-controls')){player.controls=false;player.addEventListener('pause',()=>{player.controls=false;});}
+    if(stage.querySelector('.sf-desktop-player-controls')){player.controls=false;player.addEventListener('pause',()=>{player.controls=player.dataset.browserControls==='true';});}
     for(const act of ['captions','settings']){const control=stage.querySelector(`[data-desktop-act="${act}"]`);if(control)control.onclick=()=>{if(act==='captions'&&stage.querySelector('.subtitle-toggle'))stage.querySelector('.subtitle-toggle').click();else button('captions').click();};}
     const study=stage.querySelector('[data-desktop-act="quiz"]');if(study){study.title='分集学习';study.setAttribute('aria-label','分集学习');study.disabled=button('quiz').disabled;}
     const fullscreenControl=stage.querySelector('[data-desktop-act="fullscreen"]');

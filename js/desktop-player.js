@@ -1,5 +1,28 @@
 /* Shared desktop cinema controls for movies and animation stories. */
 window.SFDesktopPlayer = {
+  enableBrowserPlayback(player,stage) {
+    const raw=player.dataset.castUrl||player.dataset.hlsSrc||player.currentSrc||player.src;
+    let source;try{source=new URL(raw,location.href);}catch{return false;}
+    if(source.protocol!=='https:'||source.username||source.password||!/\.(m3u8|mp4)$/i.test(source.pathname))return false;
+    const nativeHls=!!player.canPlayType('application/vnd.apple.mpegurl');
+    const direct=/\.mp4$/i.test(source.pathname)||nativeHls;
+    const seconds=Number(player.currentTime)||0;
+    player.dataset.browserControls='true';player.controls=true;player.setAttribute('controls','');
+    player.disableRemotePlayback=false;player.removeAttribute('disableremoteplayback');
+    player.controlsList?.remove('noremoteplayback');
+    player.setAttribute('x-webkit-airplay','allow');
+    stage.classList.add('sf-browser-native-mode');
+    // A browser's cast integration needs the original URL, not an MSE blob.
+    // Keep HLS.js when the browser cannot decode HLS itself.
+    if(direct){
+      player.pause();if(window.MovieClassroom?.hls===player._hls)window.MovieClassroom.hls=null;player._disposeHls?.();
+      player._hls?.destroy();player._hls=null;
+      player.src=source.href;
+      player.addEventListener('loadedmetadata',()=>{if(seconds>0&&Number.isFinite(player.duration)&&seconds<player.duration)player.currentTime=seconds;},{once:true});
+      player.play()?.catch(()=>{});
+    }
+    return true;
+  },
   attach({stage, player, showControls, hideControlsLater, lesson}) {
     if (stage.querySelector('.sf-desktop-player-controls')) return;
     const panel = stage.closest('.direct-video-panel');
@@ -50,6 +73,13 @@ window.SFDesktopPlayer = {
       };
       if(nativeCast){const onCast=e=>{if(player.isConnected&&source()===e.detail)player.pause();};window.addEventListener('sf-dlna-started',onCast);const observer=new MutationObserver(()=>{if(!player.isConnected){window.removeEventListener('sf-dlna-started',onCast);observer.disconnect();}});observer.observe(document.body,{childList:true,subtree:true});}
     }
+    const mobileBrowser=!desktop.matches&&!nativeCast&&!/YQXYYAndroid\//i.test(navigator.userAgent);
+    if(mobileBrowser){
+      const control=document.createElement('button');control.type='button';control.className='sf-browser-playback-trigger';
+      control.title='浏览器播放器 / 投屏';control.setAttribute('aria-label',control.title);control.textContent='原生';
+      bar.insertBefore(control,bar.querySelector('[data-desktop-act="fullscreen"]'));
+      control.onclick=()=>{if(!this.enableBrowserPlayback(player,stage))window.alert('当前线路没有可由浏览器接管的视频地址，请先选择直链播放。');};
+    }
     const progress = document.createElement('div');
     progress.className = 'sf-desktop-seek';
     progress.innerHTML = '<input type="range" min="0" max="1000" step="1" value="0" aria-label="视频播放进度">';
@@ -61,7 +91,7 @@ window.SFDesktopPlayer = {
     const episodes=app?.cache?.[`data/${lesson?.seriesId}/episodes.json`]||[];
     const index=episodes.findIndex(episode=>Number(episode.episodeId)===Number(lesson?.ep?.episodeId));
     const neighbor=action=>index>=0?episodes[index+(action==='prev'?-1:1)]:null;
-    const ownNativeControls=()=>{player.controls=false;player.removeAttribute('controls');};
+    const ownNativeControls=()=>{if(player.dataset.browserControls==='true'){player.controls=true;return;}player.controls=false;player.removeAttribute('controls');};
     ownNativeControls();
     player.addEventListener('pause',ownNativeControls);
     const time = value => {

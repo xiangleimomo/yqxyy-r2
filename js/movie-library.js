@@ -21,30 +21,41 @@ window.MovieLibrary={
   episodePending:new Map(),
   async catalog(){
     const client=window.SFCloud?.client;
-    if(!client)return [];
-    if(this.catalogCache?.client===client&&Date.now()<this.catalogCache.expiresAt)return this.catalogCache.rows;
-    if(this.catalogPending?.client===client)return this.catalogPending.promise;
+    const config=window.STORYFOX_SUPABASE;
+    if(!client&&(!config?.publishableKey||!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.url||'')))return [];
+    const identity=client||config;
+    if(this.catalogCache?.client===identity&&Date.now()<this.catalogCache.expiresAt)return this.catalogCache.rows;
+    if(this.catalogPending?.client===identity)return this.catalogPending.promise;
     const version=this.cacheVersion;
     const promise=(async()=>{
       const result=[];
       for(let offset=0;;offset+=500){
-        const {data,error}=await client.from('movie_library_catalog')
-          .select(this.catalogFields)
-          .order('sort_order',{ascending:true}).order('id',{ascending:true})
-          .range(offset,offset+499);
+        let data,error;
+        if(client){
+          ({data,error}=await client.from('movie_library_catalog').select(this.catalogFields)
+            .order('sort_order',{ascending:true}).order('id',{ascending:true}).range(offset,offset+499));
+        }else{
+          // Public browsing must not wait for the account SDK/CDN to initialize.
+          const url=new URL(config.url+'/rest/v1/movie_library_catalog');
+          url.searchParams.set('select',this.catalogFields);url.searchParams.set('order','sort_order.asc,id.asc');
+          url.searchParams.set('offset',String(offset));url.searchParams.set('limit','500');
+          const response=await fetch(url,{headers:{apikey:config.publishableKey},signal:AbortSignal.timeout(10000),cache:'no-store'});
+          if(!response.ok)throw Error('公开影视目录暂不可用：'+response.status);
+          data=await response.json();if(!Array.isArray(data))throw Error('影视目录格式无效');
+        }
         if(error)throw error;
         const batch=data||[];result.push(...batch);
         if(batch.length<500)break;
       }
       if(this.cacheVersion===version)
-        this.catalogCache={client,rows:result,expiresAt:Date.now()+this.catalogTTL};
+        this.catalogCache={client:identity,rows:result,expiresAt:Date.now()+this.catalogTTL};
       return result;
     })().catch(async error=>{
       // Retain the existing website if a fresh DB view is temporarily unavailable.
       console.warn('Lightweight movie catalog unavailable; using legacy fallback',error);
       return this.published();
     }).finally(()=>{if(this.catalogPending?.promise===promise)this.catalogPending=null;});
-    this.catalogPending={client,promise};
+    this.catalogPending={client:identity,promise};
     return promise;
   },
   async seasons(tmdbId,category){
