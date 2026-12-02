@@ -24,7 +24,6 @@ public final class WebPlayerActivity extends Activity {
   private FrameLayout root;
   private View fullscreen;
   private WebChromeClient.CustomViewCallback callback;
-  private String allowedHost;
 
   @Override public void onCreate(Bundle state) {
     super.onCreate(state);
@@ -35,7 +34,6 @@ public final class WebPlayerActivity extends Activity {
         uri.getUserInfo()!=null||uri.getHost().trim().isEmpty()){
       finish();return;
     }
-    allowedHost=uri.getHost().toLowerCase(java.util.Locale.ROOT);
     root=new FrameLayout(this);
     root.setBackgroundColor(Color.BLACK);setContentView(root);
     browser=new WebView(this);
@@ -52,14 +50,11 @@ public final class WebPlayerActivity extends Activity {
     browser.setWebViewClient(new WebViewClient(){
       @Override public boolean shouldOverrideUrlLoading(WebView view,WebResourceRequest req) {
         if(!req.isForMainFrame())return false;
-        Uri u=req.getUrl();
-        return !"https".equalsIgnoreCase(u.getScheme())||
-          u.getHost()==null||!u.getHost().equalsIgnoreCase(allowedHost);
+        return !isSafeProviderNavigation(req.getUrl());
       }
       @Override public boolean shouldOverrideUrlLoading(WebView view,String url) {
         try{
-          Uri u=Uri.parse(url);
-          return !"https".equalsIgnoreCase(u.getScheme())||!allowedHost.equalsIgnoreCase(u.getHost());
+          return !isSafeProviderNavigation(Uri.parse(url));
         }catch(Exception ex){return true;}
       }
     });
@@ -83,6 +78,17 @@ public final class WebPlayerActivity extends Activity {
     close.requestFocus();
     browser.loadUrl(uri.toString());
   }
+  private static boolean isSafeProviderNavigation(Uri uri){
+    if(uri==null||!"https".equalsIgnoreCase(uri.getScheme())||uri.getHost()==null||uri.getUserInfo()!=null)return false;
+    String host=uri.getHost().toLowerCase(java.util.Locale.ROOT);
+    String[] blocked={"doubleclick.net","googlesyndication.com","googleadservices.com","adservice.google.com",
+      "adnxs.com","popads.net","popcash.net","propellerads.com","onclickads.net","exoclick.com",
+      "exosrv.com","adsterra.com","hilltopads.net","realsrv.com","trafficjunky.net","adscore.com",
+      "clickadu.com","popmyads.com","a-ads.com","ad-maven.com"};
+    for(String domain:blocked)if(host.equals(domain)||host.endsWith("."+domain))return false;
+    return true;
+  }
+
   private void closeFullscreen(){
     if(fullscreen==null)return;
     root.removeView(fullscreen);fullscreen=null;
