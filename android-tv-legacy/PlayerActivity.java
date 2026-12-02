@@ -19,8 +19,6 @@ import androidx.media3.common.Player;
 import androidx.media3.common.PlaybackException;
 import androidx.media3.common.VideoSize;
 import androidx.media3.exoplayer.ExoPlayer;
-import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
-import androidx.media3.datasource.DefaultHttpDataSource;
 import android.widget.*;
 import org.json.*;
 import java.util.*;
@@ -39,6 +37,7 @@ public final class PlayerActivity extends Activity {
   private ExoPlayer exo;
   private SurfaceView surface;
   private boolean usingExo, automaticEngine;
+  private String firstEngineFailure="";
   private static final String UA="Mozilla/5.0 (Linux; Android 5.1; M17) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
   private TextView title,status,play;
   private LinearLayout controls;
@@ -110,7 +109,7 @@ public final class PlayerActivity extends Activity {
   }
   private JSONObject episode(){return playlist==null?null:playlist.optJSONObject(index);}
   private void load(){
-    generation++;releaseVideo();lastSaved=-1;line=0;sources.clear();web.clear();subtitleCues.clear();
+    generation++;releaseVideo();lastSaved=-1;line=0;firstEngineFailure="";sources.clear();web.clear();subtitleCues.clear();
     if(captionView!=null)captionView.setVisibility(View.GONE);
     final JSONObject ep=episode();if(ep==null){fail("剧集数据缺失");return;}
     title.setText(series+(movie?"":"  第 "+ep.optInt("season",1)+" 季 · 第 "+ep.optInt("number",1)+" 集"));
@@ -127,14 +126,15 @@ public final class PlayerActivity extends Activity {
     String media=ep.optString("mediaType",movie?"movie":"tv");
     Set<String> seen=new HashSet<>();
     JSONArray a=ep.optJSONArray("sources");
-    // Explicit direct sources first; shared live rules are a fallback.
+    // Match the pre-legacy TV 0.2.3 source priority: configured automatic
+    // URL first for TMDB films; Little Fox keeps its explicit course URLs.
+    String auto=rule.url(media,id,season,number);
+    if(!auto.isEmpty()&&seen.add(auto))sources.add(new JSONObject().put("label","自动线路").put("url",auto));
     if(a!=null)for(int i=0;i<a.length();i++){JSONObject s=a.optJSONObject(i);if(s==null)continue;
       String kind=s.optString("kind"),u=s.optString("url");
       if("direct".equals(kind)&&MediaUrls.validDirect(u)&&seen.add(u))sources.add(s);
       else if("embed".equals(kind)&&u.startsWith("https://")&&seen.add(u))web.add(s);
     }
-    String auto=rule.url(media,id,season,number);
-    if(!auto.isEmpty()&&seen.add(auto))sources.add(new JSONObject().put("label","自动线路").put("url",auto));
     if(id>0)for(int i=0;i<rule.providers.length();i++){
       JSONObject p=rule.providers.optJSONObject(i);if(p==null)continue;
       String u=p.optString("tv".equals(media)?"tv_url":"movie_url").replace("{tmdbId}",Integer.toString(id)).replace("{seasonNumber}",Integer.toString(season)).replace("{episodeNumber}",Integer.toString(number));
@@ -143,7 +143,7 @@ public final class PlayerActivity extends Activity {
     if(sources.isEmpty()){fail("暂无可用直链，可按“线路”尝试网页播放。");return;}
     startLine(0);
   }
-  private void startLine(int n){startLine(n,preferExo(),true);}
+  private void startLine(int n){firstEngineFailure="";startLine(n,preferExo(),true);}
   private void startLine(int n,boolean engineExo,boolean autoEngine){
     if(n<0||n>=sources.size())return;
     final int token=++generation;
@@ -172,9 +172,9 @@ public final class PlayerActivity extends Activity {
   private void startExo(String url,int token){
     surface=new SurfaceView(this);surface.setKeepScreenOn(true);surface.setFocusable(false);
     root.addView(surface,0,new FrameLayout.LayoutParams(-1,-1,Gravity.CENTER));ensureCaptionView();
-    DefaultHttpDataSource.Factory http=new DefaultHttpDataSource.Factory()
-      .setUserAgent(UA).setDefaultRequestProperties(mediaHeaders()).setConnectTimeoutMs(12000).setReadTimeoutMs(20000);
-    ExoPlayer player=new ExoPlayer.Builder(this).setMediaSourceFactory(new DefaultMediaSourceFactory(http)).build();
+    // Restore the exact default Media3 initialization used in TV 0.2.3.
+    // Do not force a browser User-Agent, Origin or Referer for native HLS.
+    ExoPlayer player=new ExoPlayer.Builder(this).build();
     exo=player;
     player.setVideoSurfaceView(surface);
     player.addListener(new Player.Listener(){
@@ -216,11 +216,12 @@ public final class PlayerActivity extends Activity {
     final int token=++generation;
     releaseVideo();
     if(fallback){
+      firstEngineFailure=reason;
       fail("Media3 失败："+reason+"。尝试同一地址的系统播放器…");
       ui.post(()->{if(token==generation&&!isFinishing()&&!isDestroyed())startLine(failedLine,false,true);});
     }else if(automaticEngine&&failedLine+1<sources.size()){
       ui.post(()->{if(token==generation&&!isFinishing()&&!isDestroyed())startLine(failedLine+1);});
-    }else fail((usingExo?"Media3 · ":"")+reason+"。可按“线路”切换播放器或网页线路。");
+    }else fail((firstEngineFailure.isEmpty()?"":"Media3："+firstEngineFailure+"\n")+(usingExo?"Media3 · ":"系统 · ")+reason+"。可按“线路”切换播放器或网页线路。");
   }
   private void ensureCaptionView(){
     if(captionView!=null)return;
@@ -334,7 +335,7 @@ public final class PlayerActivity extends Activity {
     for(JSONObject s:web)labels.add("网页 · "+s.optString("label","网页线路"));
     if(labels.isEmpty()){fail("暂无线路");return;}
     new AlertDialog.Builder(this).setTitle("选择线路 / 播放器").setItems(labels.toArray(new String[0]),(d,n)->{
-      if(n<sources.size()*2){save();resumeMs=ready?position():resumeMs;startLine(n/2,n%2==0,false);}
+      if(n<sources.size()*2){save();firstEngineFailure="";resumeMs=ready?position():resumeMs;startLine(n/2,n%2==0,false);}
       else {save();if(video!=null&&ready)video.pause();if(exo!=null)exo.pause();Intent i=new Intent(this,WebPlayerActivity.class);i.putExtra("url",web.get(n-sources.size()*2).optString("url"));startActivity(i);}
     }).setNegativeButton("取消",null).show();
   }

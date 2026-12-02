@@ -33,7 +33,8 @@ public final class WebPlayerActivity extends Activity {
   private TextView message;
   private final Handler ui=new Handler(Looper.getMainLooper());
   private boolean pageFailed;
-  private final Runnable timeout=()->{if(message!=null&&!pageFailed)message.setText("网页已打开但可能未就绪，可尝试重载或返回切换线路。旧 WebView 可能不支持此站点。");};
+  private boolean pageLoaded;
+  private final Runnable timeout=()->{if(message!=null&&!pageFailed&&!pageLoaded){message.setText("网页加载超时，请重新加载或返回切换线路。");message.setVisibility(View.VISIBLE);}};
 
   @Override public void onCreate(Bundle state) {
     super.onCreate(state);
@@ -67,11 +68,15 @@ public final class WebPlayerActivity extends Activity {
     settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
     browser.setWebViewClient(new WebViewClient(){
       @Override public void onPageStarted(WebView view,String url,android.graphics.Bitmap icon){
-        pageFailed=false;message.setText("正在加载网页…");message.setVisibility(View.VISIBLE);
+        pageFailed=false;pageLoaded=false;message.setText("正在加载网页…");message.setVisibility(View.VISIBLE);
         ui.removeCallbacks(timeout);ui.postDelayed(timeout,25000);
       }
       @Override public void onPageFinished(WebView view,String url){
-        if(!pageFailed){message.setText("网页已加载，使用遥控器方向键/确定键操作播放器。");ui.postDelayed(()->{if(!pageFailed&&message!=null)message.setVisibility(View.GONE);},4000);}
+        if(!pageFailed){
+          pageLoaded=true;ui.removeCallbacks(timeout);
+          message.setText("网页已加载（不代表视频已就绪），使用遥控器操作播放器。");
+          ui.postDelayed(()->{if(pageLoaded&&!pageFailed&&message!=null)message.setVisibility(View.GONE);},4000);
+        }
       }
       @Override public void onReceivedError(WebView view,int code,String description,String failingUrl){
         if(failingUrl!=null&&failingUrl.equals(view.getUrl()))showError("网页连接失败："+code+" · "+description);
