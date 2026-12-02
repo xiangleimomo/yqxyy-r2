@@ -16,13 +16,22 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
     cache.set(url, { until: Date.now() + 3600000, value });
     return value;
   }
-  const filmId = (id) => /^tt\d{5,12}$/.test(String(id || ""));
-  async function filmSearch(body) {
+  const imdbId = (id) => /^tt\d{5,12}$/.test(String(id || ""));
+  const mediaType = (body) =>
+    body.mediaType === "tv" || body.type === "series" ? "series" : "movie";
+  const safeEpisode = (value) => {
+    const n = Number(value);
+    if (!Number.isSafeInteger(n) || n < 1 || n > 9999)
+      throw Error("季数或集数无效");
+    return n;
+  };
+  async function mediaSearch(body) {
+    const type = mediaType(body);
     const query = String(body.query || "").trim();
-    if (filmId(body.imdbId) || filmId(query)) {
-      const id = filmId(body.imdbId) ? body.imdbId : query;
+    if (imdbId(body.imdbId) || imdbId(query)) {
+      const id = imdbId(body.imdbId) ? body.imdbId : query;
       const result = await json(
-        `https://v3-cinemeta.strem.io/meta/movie/${id}.json`,
+        "https://v3-cinemeta.strem.io/meta/" + type + "/" + id + ".json",
       );
       if (!result.meta) throw Error("未找到该 IMDb 影片");
       return {
@@ -33,11 +42,14 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
         },
       };
     }
-    const alias = aliases.find((m) =>
-      [m.title, m.titleZh].some(
-        (t) => core.normalize(t) === core.normalize(query),
-      ),
-    );
+    const alias =
+      type === "movie"
+        ? aliases.find((m) =>
+            [m.title, m.titleZh].some(
+              (t) => core.normalize(t) === core.normalize(query),
+            ),
+          )
+        : null;
     const title = alias?.title || query;
     const supplied = Number(body.year) || 0;
     const year =
@@ -45,10 +57,11 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
         ? alias.year
         : supplied;
     const result = await json(
-      `https://v3-cinemeta.strem.io/catalog/movie/top/search=${encodeURIComponent(title)}.json`,
+      "https://v3-cinemeta.strem.io/catalog/" + type + "/top/search=" +
+        encodeURIComponent(title) + ".json",
     );
     const films = (result.metas || [])
-      .filter((m) => filmId(m.id) && m.type === "movie")
+      .filter((m) => imdbId(m.id) && m.type === type)
       .map((m) => ({
         id: m.id,
         name: core.clean(m.name),
@@ -57,14 +70,20 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
     const exact = films.filter(
       (m) => core.normalize(m.name) === core.normalize(title),
     );
-    const sameYear = exact.filter((m) => !year || Number(m.year) === year);
+    const sameYear = exact.filter(
+      (m) => !year || Number(m.year) === year,
+    );
     if (sameYear.length === 1) return { film: sameYear[0] };
     return { films: (exact.length ? exact : films).slice(0, 12) };
   }
-  async function listFor(id) {
-    if (!filmId(id)) throw Error("影片编号无效");
+  async function listFor(id, type = "movie", season = 1, episode = 1) {
+    if (!imdbId(id)) throw Error("影片编号无效");
+    const path =
+      type === "series"
+        ? "series/" + id + ":" + safeEpisode(season) + ":" + safeEpisode(episode)
+        : "movie/" + id;
     const data = await json(
-      `https://opensubtitles-v3.strem.io/subtitles/movie/${id}.json`,
+      "https://opensubtitles-v3.strem.io/subtitles/" + path + ".json",
     );
     return (data.subtitles || []).filter(
       (s) =>
@@ -89,9 +108,13 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
     }
   }
   return async (body) => {
+    const type = mediaType(body);
+    const season = type === "series" ? safeEpisode(body.season) : 1;
+    const episode = type === "series" ? safeEpisode(body.episode) : 1;
     if (body.action === "subtitle-download") {
-      if (body.provider !== "stremio") throw Error("请重新查找字幕并选择版本");
-      const list = await listFor(body.imdbId);
+      if (body.provider !== "stremio")
+        throw Error("请重新查找字幕并选择版本");
+      const list = await listFor(body.imdbId, type, season, episode);
       const file = list.find((s) => String(s.id) === String(body.fileId));
       if (!file) throw Error("字幕版本已不可用，请重新搜索");
       const response = await fetcher(file.url, {
@@ -112,7 +135,7 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
         provider: "stremio",
       };
     }
-    const match = await filmSearch(body);
+    const match = await mediaSearch(body);
     if (!match.film)
       return {
         configured: true,
@@ -124,7 +147,7 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
           ? "找到同名或相近影片，请先确认影片和年份。"
           : "未找到影片，请输入英文片名或 IMDb 编号（tt 开头）。",
       };
-    const subtitles = await listFor(match.film.id);
+    const subtitles = await listFor(match.film.id, type, season, episode);
     const seen = new Set();
     const list = subtitles
       .filter((s) => {
@@ -142,6 +165,9 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
         id: String(s.id),
         provider: "stremio",
         imdbId: match.film.id,
+        mediaType: type === "series" ? "tv" : "movie",
+        season,
+        episode,
         label: core.clean(
           s.subtitleFileName || s.movieReleaseName || "English",
         ),
