@@ -28,6 +28,9 @@ import androidx.media3.common.TrackSelectionParameters;
 import androidx.media3.common.Tracks;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.exoplayer.DefaultMediaSourceFactory;
+import androidx.media3.datasource.DefaultDataSource;
+import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.ui.PlayerView;
 import androidx.media3.ui.SubtitleView;
 import org.json.JSONArray;
@@ -42,6 +45,7 @@ import java.util.concurrent.Executors;
 /** Native Media3 player for Android TV / remote controls. */
 @UnstableApi
 public final class PlayerActivity extends Activity {
+  private static final String MEDIA_USER_AGENT="Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
   private final Handler handler=new Handler(Looper.getMainLooper());
   private JSONArray playlist;
   private int currentIndex,sourceIndex,captionSizeIndex=1;
@@ -95,7 +99,21 @@ public final class PlayerActivity extends Activity {
     initialResumeSeconds=Math.max(0,getIntent().getIntExtra("resumeSeconds",0));
     try{cloud=new TvAccount(getApplicationContext());}catch(Exception ignored){}
     buildUi();
-    player=new ExoPlayer.Builder(this).build();
+    java.util.Map<String,String> mediaHeaders=new java.util.HashMap<>();
+    mediaHeaders.put("Referer","https://yqxxyy.netlify.app/");
+    mediaHeaders.put("Origin","https://yqxxyy.netlify.app");
+    mediaHeaders.put("Accept","*/*");
+    mediaHeaders.put("Accept-Language","en-US,en;q=0.9,zh-CN;q=0.8");
+    DefaultHttpDataSource.Factory httpFactory=new DefaultHttpDataSource.Factory()
+      .setUserAgent(MEDIA_USER_AGENT)
+      .setAllowCrossProtocolRedirects(true)
+      .setDefaultRequestProperties(mediaHeaders)
+      .setConnectTimeoutMs(12000)
+      .setReadTimeoutMs(20000);
+    DefaultDataSource.Factory dataSourceFactory=new DefaultDataSource.Factory(this,httpFactory);
+    player=new ExoPlayer.Builder(this)
+      .setMediaSourceFactory(new DefaultMediaSourceFactory(dataSourceFactory))
+      .build();
     video.setPlayer(player);
     player.addListener(new Player.Listener() {
       @Override public void onIsPlayingChanged(boolean isPlaying) {
@@ -172,6 +190,7 @@ public final class PlayerActivity extends Activity {
     addControl("+10秒",()->seek(10000));
     if(!isMovie){addControl("下一集 ⏭",()->skip(1));addControl("选集",this::chooseEpisode);}
     subtitleButton=addControl("CC 字幕",this::chooseCaptions);
+    addControl("搜索字幕",this::searchExternalCaptions);
     addControl("字号",this::changeCaptionSize);
     addControl("切换线路",this::chooseSource);
     webButton=addControl("网页线路",this::chooseWebSource);
@@ -268,7 +287,10 @@ public final class PlayerActivity extends Activity {
       item.setMimeType(MimeTypes.APPLICATION_M3U8);
     if(!sidecarCaptions.isEmpty())item.setSubtitleConfigurations(sidecarCaptions);
     warning.setVisibility(View.GONE);
-    player.setMediaItem(item.build());player.prepare();player.play();
+    player.setMediaItem(item.build());
+    player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon()
+      .setTrackTypeDisabled(C.TRACK_TYPE_TEXT,false).build());
+    player.prepare();player.play();
     reveal();
   }
   private void chooseWebSource(){
