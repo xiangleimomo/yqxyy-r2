@@ -37,6 +37,11 @@ jobs:
             exit 1
           fi
           echo "Target Netlify site: yqxxyy (502e6053-5171-454d-8806-2a5b7b3481ee)"
+      - name: Verify subtitle API for movies and TV episodes
+        run: |
+          node --check netlify/functions/source-explorer-api.js
+          node --check source-lab/subtitle-service.cjs
+          node tests/public-subtitles.test.cjs
       - name: Build static site
         run: npm run build
       - name: Deploy to yqxxyy production
