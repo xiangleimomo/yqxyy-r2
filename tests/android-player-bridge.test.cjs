@@ -73,6 +73,9 @@ test('Android native handler validates main-frame scheme and trusted origin',()=
   assert.match(java,/isTrustedAppPage\(\)/);
   assert.match(java,/SCREEN_ORIENTATION_SENSOR_LANDSCAPE/);
   assert.match(java,/sf-android-back/);
+  assert.match(java,/replace\("; wv", ""\)/);
+  assert.match(java,/replace\(" Version\/4\.0", ""\)/);
+  assert.match(java,/YQXYYAndroid\/1\.5/);
   assert.match(css,/sf-android-app[\s\S]*sf-desktop-player-controls/);
   assert.match(css,/sf-android-app[\s\S]*video-caption/);
 });
