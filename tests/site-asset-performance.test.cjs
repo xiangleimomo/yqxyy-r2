@@ -16,7 +16,7 @@ test('production HTML preserves order of 34 deferred scripts and loads core afte
   assert(index('js/media-shelf.js')<index('js/app.js'));
   assert(index('js/mobile-app.js')<index('js/app.js'));
   assert(!sources.some(x=>/yqxyy-r2\.netlify\.app/.test(x)));
-  assert(sources.some(x=>x==='js/movies.js?v=20261130-cast-1'));
+  assert(sources.some(x=>x==='js/movies.js?v=20261202-android-hls-1'));
   assert(sources.some(x=>x==='js/movie-library.js?v=20261130-direct-rule-1'));
   assert(sources.some(x=>x==='js/app.js?v=20261130-cast-1'));
 });
