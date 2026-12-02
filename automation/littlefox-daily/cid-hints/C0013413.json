@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_requires_official_verification",
+  "publicationAuthorized": false,
+  "seriesId": "three-kingdoms",
+  "officialSeriesId": "FS0182",
+  "episodeNumber": 17,
+  "level": 5,
+  "title": "The Singing Girl",
+  "releaseDate": "2026-12-02",
+  "contentId": "C0013413",
+  "videoUrl": "https://cdn.littlefox.com/contents_5/hls/1080/2005b21ae5/1795997928f4cfab7920e9cb176ab3b4e324d85f63/stream.m3u8?_=1795997932",
+  "provenance": {
+    "method": "user_authorized_previous_episode_plus_one_and_supplied_hls_url",
+    "previousContentId": "C0013412",
+    "calendarSource": "automation/littlefox-daily/inbox/2026-12-02.json",
+    "note": "Candidate derived from episode 16 plus one at user's instruction. Independently verify official player title, text, captions, storybook, HLS and R2 state before publication."
+  },
+  "officialSourceUrlsToVerify": {
+    "textOriginal": "https://cn.littlefox.com/cn/supplement/org/C0013413",
+    "caption": "https://cdn.littlefox.com/contents/caption/C0013413.xml",
+    "storybook": "https://res.littlefox.com/en/supplement/load_pdf/C0013413"
+  },
+  "verificationRequest": {
+    "workflow": "littlefox-verify-cid-hint.yml",
+    "mode": "read_only_no_publish",
+    "reason": "Targeted official verification for episode 17; daily catalog title lookup failed."
+  }
+}
