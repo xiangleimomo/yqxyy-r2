@@ -173,7 +173,16 @@ public class MainActivity extends Activity {
         browser.addJavascriptInterface(new UpdateBridge(), "YQXYYAndroidApp");
         // A feature marker, not an authentication token. Used by website CSS and
         // the safe fullscreen helper to enable app-only Android behavior.
-        settings.setUserAgentString(settings.getUserAgentString() + " YQXYYAndroid/1.5");
+        // Present a normal mobile-browser identity to video CDNs. Some HLS
+        // providers reject the Android WebView marker ("; wv") or the old
+        // Version/4.0 token even though the same manifest works in Chrome.
+        // Keep the private app marker for app-only source selection in JS.
+        String mediaUserAgent = settings.getUserAgentString()
+            .replace("; wv", "")
+            .replace(" Version/4.0", "")
+            .replaceAll("\\s{2,}", " ")
+            .trim();
+        settings.setUserAgentString(mediaUserAgent + " YQXYYAndroid/1.5");
         settings.setDomStorageEnabled(true);
         settings.setDatabaseEnabled(true);
         settings.setMediaPlaybackRequiresUserGesture(false);
