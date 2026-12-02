@@ -60,6 +60,7 @@ final class Catalog {
     final int tmdbId, year, declaredCount, level;
     final String legacySeriesId, legacyFilmId, legacyCollectionId;
     boolean episodesLoaded;
+    long episodeCheckedAt;
     final TreeMap<Integer,List<Episode>> seasons = new TreeMap<>();
     Show(JSONObject obj) {
       category=obj.optString("category","kids");

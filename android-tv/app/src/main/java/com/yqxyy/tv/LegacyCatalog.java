@@ -281,6 +281,7 @@ final class LegacyCatalog {
   }
   static void loadEpisodes(Catalog.Show show) throws Exception {
     if(!show.needsLegacyEpisodes())return;
+    show.episodeCheckedAt=System.currentTimeMillis();
     if(!show.legacySeriesId.isEmpty()){
       JSONArray episodes=arr(getEpisodes(dataFile("",show.legacySeriesId,"/episodes.json")));
       show.seasons.clear();

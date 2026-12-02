@@ -126,10 +126,9 @@ public final class TvActivity extends Activity {
     final boolean first=!initialCacheRead;initialCacheRead=true;
     if(catalogue.isEmpty())indicator.setText("正在读取本地目录…");
     catalogIo.execute(()->{
-      boolean cached=false;
       if(first)try{
         List<Catalog.Show> local=Catalog.load(getApplicationContext(),true);
-        if(!local.isEmpty()){cached=true;ui.post(()->applyCatalogue(local,"本地目录"));}
+        if(!local.isEmpty())ui.post(()->applyCatalogue(local,"本地目录"));
       }catch(Exception ignored){}
       boolean needsNetwork=force||!TvDiskCache.fresh(getApplicationContext(),"catalog","public-movies")
         ||!TvDiskCache.fresh(getApplicationContext(),"r2","series-list.json")
@@ -386,7 +385,11 @@ public final class TvActivity extends Activity {
     card.setPadding(TvUi.dp(this,compact?6:8),TvUi.dp(this,compact?6:8),TvUi.dp(this,compact?6:8),TvUi.dp(this,compact?6:8));
     card.setBackground(TvUi.focused(this,false));
     card.setFocusable(true);card.setClickable(true);
-    card.setOnClickListener(v->{returnKey=show.key;returnScrollY=scroll.getScrollY();showDetail(show);});
+    card.setOnClickListener(v->{
+      returnKey=show.key;returnScrollY=scroll.getScrollY();
+      if((!show.legacySeriesId.isEmpty()||!show.legacyFilmId.isEmpty())&&show.episodesLoaded&&!TvDiskCache.fresh(show.episodeCheckedAt,System.currentTimeMillis()))show.episodesLoaded=false;
+      showDetail(show);
+    });
     card.setOnFocusChangeListener((v,focus)->{
       v.setBackground(TvUi.focused(this,focus));
       if(focus){
