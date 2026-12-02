@@ -488,6 +488,7 @@ window.MovieClassroom = {
     };
     const nextAfterDirectFailure = () => {
       if (generation !== this.generation || !player.isConnected) return;
+      clearNativeTimer();
       if(desktopWeb){report('当前线路暂不可用，请手动选择其他播放源。',true);return;}
       // One bad direct source must not strand the user. Continue through
       // saved direct URLs, then the TMDB iframe providers. Do not loop.
@@ -512,6 +513,15 @@ window.MovieClassroom = {
       clearNativeTimer();
       report(usingBackup ? '备用片源已就绪，点击播放开始观看。' : '影片已就绪，点击播放开始观看。');
     });
+    // Android WebView can leave a rejected cross-origin HLS request pending
+    // without surfacing a timely media error. Continue to the next direct
+    // line or embedded provider rather than leaving the first source spinning.
+    if (!desktopWeb && direct && !embedded) {
+      this.nativeStartTimer = setTimeout(() => {
+        if (generation === this.generation && player.isConnected && player.readyState < 1)
+          nextAfterDirectFailure();
+      }, 18000);
+    }
     player.addEventListener('playing', () => report('正在播放 · 可使用播放器控制倍速、音量和全屏。'));
     player.addEventListener('waiting', () => { if (!player.paused) report(directLink ? '正在缓冲，请稍候；若持续转圈，可点击“直接打开播放”。' : '正在缓冲，请稍候…'); });
     player.addEventListener('error', () => {
@@ -539,11 +549,23 @@ window.MovieClassroom = {
         if (native) { useNative(mediaUrl); return; }
         throw new Error('当前浏览器不支持 HLS 播放');
       }
-      const hls = new window.Hls(movie.playerMode==='dulo-direct'?{renderTextTracksNatively:false,xhrSetup:(xhr,url)=>{try{const source=new URL(sourceUrl),target=new URL(url,sourceUrl),token=source.searchParams.get('_rb'),prefix=source.pathname.slice(0,source.pathname.lastIndexOf('/')+1);if(token&&target.origin===source.origin&&target.pathname.startsWith(prefix)){target.searchParams.set('_rb',token);if(target.href!==url)xhr.open('GET',target.href,true);}}catch{}}}:{renderTextTracksNatively:false}); this.hls = hls; player._hls=hls;
-      hls.on(window.Hls.Events.ERROR, (_event, data) => { if (data.fatal) { hls.stopLoad(); report(desktopWeb?'当前视频线路加载失败，请手动选择其他播放源。':'当前视频线路加载失败，尝试备用线路…',true); if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure(); } });
+      const hls = new window.Hls(movie.playerMode==='dulo-direct'
+        ? {renderTextTracksNatively:false,xhrSetup:(xhr,url)=>{try{const source=new URL(sourceUrl),target=new URL(url,sourceUrl),token=source.searchParams.get('_rb'),prefix=source.pathname.slice(0,source.pathname.lastIndexOf('/')+1);if(token&&target.origin===source.origin&&target.pathname.startsWith(prefix)){target.searchParams.set('_rb',token);if(target.href!==url)xhr.open('GET',target.href,true);}}catch{}}}
+        : {renderTextTracksNatively:false,manifestLoadingTimeOut:12000,levelLoadingTimeOut:12000,fragLoadingTimeOut:20000});
+      this.hls = hls; player._hls=hls;
+      hls.on(window.Hls.Events.ERROR, (_event, data) => {
+        if (!data.fatal) return;
+        console.warn('Movie HLS fatal error:', data.type, data.details, data.response?.code || '');
+        hls.stopLoad();
+        report(desktopWeb?'当前视频线路加载失败，请手动选择其他播放源。':'当前视频线路加载失败，尝试备用线路…',true);
+        if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure();
+      });
       this.disposeAdSkip = window.DyttAdSkip?.attach(player, sourceUrl, hls);
       hls.loadSource(mediaUrl); hls.attachMedia(player);
-    } catch (error) { report(error.message + '，请点击重新加载。', true); }
+    } catch (error) {
+      report(error.message + '，正在尝试其他播放线路。', true);
+      if (!desktopWeb && movie.playerMode !== 'dulo-direct') nextAfterDirectFailure();
+    }
   },
   attachSourceMenu(stage,menu,embedded){
     const controller=new AbortController(),buttons=[];
