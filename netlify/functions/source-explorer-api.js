@@ -143,6 +143,11 @@ async function subtitles(body) {
       throw Error("请重新查找字幕并选择版本。");
     return accountSubtitles(body);
   }
+  // Series subtitle lookup must be scoped to the exact season and episode.
+  // The public Stremio provider supports series episode IDs; the account
+  // search endpoint below is title-wide and can return subtitles for other eps.
+  if (body.mediaType === "tv" || body.type === "series")
+    return publicSubtitles(body);
   if (process.env.OPENSUBTITLES_API_KEY) {
     try {
       const data = await accountSubtitles(body);
