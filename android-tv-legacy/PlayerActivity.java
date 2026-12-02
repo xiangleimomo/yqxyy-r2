@@ -32,6 +32,9 @@ public final class PlayerActivity extends Activity {
   private FrameLayout root;
   private TvAccount account;
   private final List<JSONObject> sources=new ArrayList<>(), web=new ArrayList<>();
+  private final List<SubtitleHelper.Cue> subtitleCues=new ArrayList<>();
+  private TextView captionView;
+  private final Runnable captionTick=new Runnable(){public void run(){updateCaptionOverlay();ui.postDelayed(this,250);}};
   private final Runnable tick=new Runnable(){public void run(){save();ui.postDelayed(this,15000);}};
   @Override public void onCreate(Bundle state){
     super.onCreate(state);
@@ -49,6 +52,7 @@ public final class PlayerActivity extends Activity {
     movie=getIntent().getBooleanExtra("isMovie",false);
     button("上一集",()->skip(-1));button("-10秒",()->seek(-10000));play=button("播放 / 暂停",this::toggle);
     button("+10秒",()->seek(10000));button("下一集",()->skip(1));button("线路",this::chooseLine);
+    button("字幕",this::searchSubtitles);
     button("返回",this::finish);play.requestFocus();
     try {
       String file=getIntent().getStringExtra("playlistFile");
@@ -63,7 +67,7 @@ public final class PlayerActivity extends Activity {
       index=Math.max(0,Math.min(playlist.length()-1,getIntent().getIntExtra("index",0)));
       resumeMs=Math.max(0,getIntent().getIntExtra("resumeSeconds",0))*1000;
       try{account=new TvAccount(getApplicationContext());}catch(Exception ignored){}
-      load();ui.postDelayed(tick,15000);
+      load();ui.postDelayed(tick,15000);ui.postDelayed(captionTick,250);
     }catch(Exception|LinkageError e){fail("播放初始化失败："+e.getClass().getSimpleName());}
   }
   private TextView button(String label,Runnable action){
@@ -74,7 +78,8 @@ public final class PlayerActivity extends Activity {
   private void releaseVideo(){ready=false;if(video!=null){try{video.stopPlayback();}catch(Exception|LinkageError ignored){}root.removeView(video);video=null;}}
   private JSONObject episode(){return playlist==null?null:playlist.optJSONObject(index);}
   private void load(){
-    releaseVideo();lastSaved=-1;line=0;sources.clear();web.clear();
+    releaseVideo();lastSaved=-1;line=0;sources.clear();web.clear();subtitleCues.clear();
+    if(captionView!=null)captionView.setVisibility(View.GONE);
     final JSONObject ep=episode();if(ep==null){fail("剧集数据缺失");return;}
     title.setText(series+(movie?"":"  第 "+ep.optInt("season",1)+" 季 · 第 "+ep.optInt("number",1)+" 集"));
     fail("正在读取播放线路…");final int token=++generation;
@@ -112,6 +117,7 @@ public final class PlayerActivity extends Activity {
     try{
       VideoView v=new VideoView(this);video=v;
       root.addView(v,0,new FrameLayout.LayoutParams(-1,-1,Gravity.CENTER));
+      ensureCaptionView();
       v.setFocusable(false);v.setKeepScreenOn(true);
       v.setOnPreparedListener(mp->{if(token!=generation)return;ready=true;if(resumeMs>0){v.seekTo(resumeMs);resumeMs=0;}v.start();status.setVisibility(View.GONE);});
       v.setOnErrorListener((mp,what,extra)->{if(token!=generation)return true;onFailure("系统解码错误 "+what+"/"+extra);return true;});
@@ -119,16 +125,125 @@ public final class PlayerActivity extends Activity {
       Map<String,String> headers=new HashMap<>();
       headers.put("User-Agent","Mozilla/5.0 (Linux; Android 5.1; M17) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36");
       headers.put("Accept","*/*");
+      headers.put("Accept-Language","en-US,en;q=0.9,zh-CN;q=0.8");
+      headers.put("Referer","https://yqxxyy.netlify.app/");
+      headers.put("Origin","https://yqxxyy.netlify.app");
       headers.put("android-allow-cross-domain-redirect","1");
       v.setVideoURI(Uri.parse(sources.get(n).optString("url")),headers);v.start();
       ui.postDelayed(()->{if(token==generation&&!ready)onFailure("连接超时");},25000);
     }catch(Exception|LinkageError e){onFailure("播放器初始化失败："+e.getClass().getSimpleName());}
   }
   private void onFailure(String reason){
+    if(captionView!=null)captionView.setVisibility(View.GONE);
     int next=line+1;releaseVideo();generation++;
     if(next<sources.size()){ui.post(()->{if(!isFinishing()&&!isDestroyed())startLine(next);});}
     else fail(reason+"。所有系统播放线路均失败，可按“线路”尝试网页播放。");
   }
+  private void ensureCaptionView(){
+    if(captionView!=null)return;
+    captionView=new TextView(this);
+    captionView.setTextColor(Color.WHITE);
+    captionView.setTextSize(22);
+    captionView.setGravity(Gravity.CENTER);
+    captionView.setPadding(18,8,18,8);
+    captionView.setBackgroundColor(0x99000000);
+    captionView.setVisibility(View.GONE);
+    captionView.setClickable(false);
+    FrameLayout.LayoutParams lp=new FrameLayout.LayoutParams(-1,-2,Gravity.BOTTOM|Gravity.CENTER_HORIZONTAL);
+    lp.setMargins(TvUi.dp(this,28),0,TvUi.dp(this,28),TvUi.dp(this,84));
+    root.addView(captionView,1,lp);
+  }
+
+  private void updateCaptionOverlay(){
+    if(captionView==null)return;
+    if(video==null||!ready||subtitleCues.isEmpty()){
+      captionView.setVisibility(View.GONE);return;
+    }
+    long now=video.getCurrentPosition();
+    StringBuilder active=new StringBuilder();
+    for(SubtitleHelper.Cue cue:subtitleCues){
+      if(cue.startMs<=now&&cue.endMs>now){
+        if(active.length()>0)active.append('\n');
+        active.append(cue.text);
+      }
+    }
+    captionView.setText(active.toString());
+    captionView.setVisibility(active.length()==0?View.GONE:View.VISIBLE);
+  }
+
+  private void searchSubtitles(){searchSubtitles("");}
+  private void searchSubtitles(String imdbId){
+    JSONObject ep=episode();if(ep==null)return;
+    String media=ep.optString("mediaType",movie?"movie":"tv");
+    String query=getIntent().getStringExtra("subtitleTitle");
+    if(query==null||query.trim().isEmpty())query=series;
+    final String titleQuery=query;
+    final int year=getIntent().getIntExtra("seriesYear",0);
+    final int season=ep.optInt("season",1),number=ep.optInt("number",1);
+    Toast.makeText(this,"正在查找英文字幕…",Toast.LENGTH_SHORT).show();
+    io.execute(()->{
+      try{
+        JSONObject result=SubtitleHelper.search(getApplicationContext(),titleQuery,year,media,season,number,imdbId);
+        ui.post(()->showSubtitleResults(result,media,season,number));
+      }catch(Exception error){
+        ui.post(()->Toast.makeText(this,"字幕搜索失败："+error.getMessage(),Toast.LENGTH_LONG).show());
+      }
+    });
+  }
+
+  private void showSubtitleResults(JSONObject result,String media,int season,int number){
+    if(isFinishing()||isDestroyed())return;
+    JSONArray matches=result.optJSONArray("films");
+    if(matches!=null&&matches.length()>0){
+      String[] labels=new String[matches.length()];
+      for(int i=0;i<labels.length;i++){
+        JSONObject item=matches.optJSONObject(i);
+        labels[i]=item==null?"未知影片":item.optString("name","未知影片")+
+          (item.optString("year","").isEmpty()?"":" · "+item.optString("year"));
+      }
+      new AlertDialog.Builder(this).setTitle("确认字幕对应的影片")
+        .setItems(labels,(dialog,which)->{
+          JSONObject selected=matches.optJSONObject(which);
+          if(selected!=null)searchSubtitles(selected.optString("id",""));
+        }).setNegativeButton("取消",null).show();
+      return;
+    }
+    JSONArray list=result.optJSONArray("list");
+    if(list==null||list.length()==0){
+      Toast.makeText(this,result.optString("message","暂未找到英文字幕"),Toast.LENGTH_LONG).show();return;
+    }
+    String[] labels=new String[list.length()];
+    for(int i=0;i<labels.length;i++){
+      JSONObject item=list.optJSONObject(i);
+      labels[i]=item==null?"字幕版本":item.optString("label","English")+
+        (item.optDouble("fps",0)>0?" · "+item.optDouble("fps")+" fps":"");
+    }
+    new AlertDialog.Builder(this).setTitle("选择英文字幕 · "+season+"季"+number+"集")
+      .setItems(labels,(dialog,which)->{
+        JSONObject selected=list.optJSONObject(which);
+        if(selected!=null)downloadSubtitle(selected,media,season,number);
+      }).setNegativeButton("取消",null).show();
+  }
+
+  private void downloadSubtitle(JSONObject selected,String media,int season,int number){
+    Toast.makeText(this,"正在下载并加载字幕…",Toast.LENGTH_SHORT).show();
+    io.execute(()->{
+      try{
+        JSONObject result=SubtitleHelper.download(getApplicationContext(),selected,media,season,number);
+        List<SubtitleHelper.Cue> cues=SubtitleHelper.parseVtt(result.optString("text",""));
+        if(cues.isEmpty())throw new IllegalStateException("字幕文件没有可识别的时间轴");
+        ui.post(()->{
+          if(isFinishing()||isDestroyed())return;
+          subtitleCues.clear();subtitleCues.addAll(cues);
+          ensureCaptionView();updateCaptionOverlay();
+          Toast.makeText(this,"已加载字幕："+result.optString("label","English"),Toast.LENGTH_LONG).show();
+        });
+      }catch(Exception error){
+        ui.post(()->Toast.makeText(this,"字幕下载失败："+error.getMessage(),Toast.LENGTH_LONG).show());
+      }
+    });
+  }
+
   private void chooseLine(){
     List<String> labels=new ArrayList<>();for(JSONObject s:sources)labels.add("系统 · "+s.optString("label","直链"));for(JSONObject s:web)labels.add("网页 · "+s.optString("label","网页线路"));
     if(labels.isEmpty()){fail("暂无线路");return;}
