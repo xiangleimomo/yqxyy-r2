@@ -40,6 +40,8 @@ public final class WebPlayerActivity extends Activity {
     browser.setBackgroundColor(Color.BLACK);
     WebSettings settings=browser.getSettings();
     settings.setJavaScriptEnabled(true);
+    String browserAgent=settings.getUserAgentString().replace("; wv","").replace(" Version/4.0","");
+    settings.setUserAgentString(browserAgent);
     settings.setDomStorageEnabled(true);
     settings.setMediaPlaybackRequiresUserGesture(false);
     settings.setSupportMultipleWindows(false);
