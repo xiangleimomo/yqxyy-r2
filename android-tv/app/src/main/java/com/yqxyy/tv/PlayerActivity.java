@@ -28,9 +28,6 @@ import androidx.media3.common.TrackSelectionParameters;
 import androidx.media3.common.Tracks;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.exoplayer.ExoPlayer;
-import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
-import androidx.media3.datasource.DefaultDataSource;
-import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.ui.PlayerView;
 import androidx.media3.ui.SubtitleView;
 import org.json.JSONArray;
@@ -100,27 +97,20 @@ public final class PlayerActivity extends Activity {
     initialResumeSeconds=Math.max(0,getIntent().getIntExtra("resumeSeconds",0));
     try{cloud=new TvAccount(getApplicationContext());}catch(Exception ignored){}
     buildUi();
-    java.util.Map<String,String> mediaHeaders=new java.util.HashMap<>();
-    mediaHeaders.put("Referer","https://yqxxyy.netlify.app/");
-    mediaHeaders.put("Origin","https://yqxxyy.netlify.app");
-    mediaHeaders.put("Accept","*/*");
-    mediaHeaders.put("Accept-Language","en-US,en;q=0.9,zh-CN;q=0.8");
-    DefaultHttpDataSource.Factory httpFactory=new DefaultHttpDataSource.Factory()
-      .setUserAgent(MEDIA_USER_AGENT)
-      .setAllowCrossProtocolRedirects(true)
-      .setDefaultRequestProperties(mediaHeaders)
-      .setConnectTimeoutMs(12000)
-      .setReadTimeoutMs(20000);
-    DefaultDataSource.Factory dataSourceFactory=new DefaultDataSource.Factory(this,httpFactory);
-    player=new ExoPlayer.Builder(this)
-      .setMediaSourceFactory(new DefaultMediaSourceFactory(dataSourceFactory))
-      .build();
+    // Restore the pre-legacy v0.2.3 native HLS transport.
+    player=new ExoPlayer.Builder(this).build();
     video.setPlayer(player);
     player.addListener(new Player.Listener() {
       @Override public void onIsPlayingChanged(boolean isPlaying) {
         if(playButton!=null)playButton.setText(isPlaying?"Ⅱ 暂停":"▶ 播放");
       }
       @Override public void onPlayerError(PlaybackException error) {
+        Throwable cause=error.getCause();
+        String detail=error.getErrorCodeName();
+        if(cause instanceof androidx.media3.datasource.HttpDataSource.InvalidResponseCodeException)
+          detail+=" HTTP "+((androidx.media3.datasource.HttpDataSource.InvalidResponseCodeException)cause).responseCode;
+        else if(cause!=null)detail+=" · "+cause.getClass().getSimpleName();
+        android.util.Log.w("YQXYY-TV","Native playback failure: "+detail);
         if(sourceIndex+1<playableSources.size()){
           int next=sourceIndex+1;
           int seconds=(int)Math.max(0,player.getCurrentPosition()/1000);
@@ -131,7 +121,7 @@ public final class PlayerActivity extends Activity {
           return;
         }
         warning.setText("无法播放：所有原生直链均失败。\n"
-          +error.getErrorCodeName()+"\n可能是片源失效、服务器限制或电视不支持该编码。"
+          +detail+"\n可能是片源失效、服务器限制或电视不支持该编码。"
           +(webSources.isEmpty()?"":"\n可手动尝试网页线路。"));
         warning.setVisibility(View.VISIBLE);
         reveal();
@@ -282,6 +272,8 @@ public final class PlayerActivity extends Activity {
     sourceIndex=index;
     String url=playableSources.get(index).optString("url","");
     if(!url.startsWith("https://"))return;
+    Uri requested=Uri.parse(url);
+    android.util.Log.i("YQXYY-TV","Native HLS route "+requested.getHost()+requested.getPath());
     MediaItem.Builder item=new MediaItem.Builder().setUri(Uri.parse(url));
     String path=Uri.parse(url).getPath();
     if(path!=null&&path.toLowerCase(java.util.Locale.ROOT).endsWith(".m3u8"))

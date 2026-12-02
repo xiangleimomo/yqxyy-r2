@@ -45,8 +45,6 @@ jobs:
           java -cp /tmp/tv-url-tests com.yqxyy.tv.MediaUrlsTest
           javac -d /tmp/tv-url-tests android-tv/app/src/main/java/com/yqxyy/tv/BrowseRules.java android-tv/tests/BrowseRulesTest.java
           java -cp /tmp/tv-url-tests com.yqxyy.tv.BrowseRulesTest
-          javac -d /tmp/tv-url-tests android-tv/app/src/main/java/com/yqxyy/tv/TvPlaybackRoute.java android-tv/tests/TvPlaybackRouteTest.java
-          java -cp /tmp/tv-url-tests com.yqxyy.tv.TvPlaybackRouteTest
       - name: Smoke-test public TV catalogue
         run: node android-tv/tools/check-catalog.cjs
       - name: Check legacy R2 movie and animation story catalogues
@@ -80,7 +78,7 @@ jobs:
           set -euo pipefail
           TAG=android-tv-latest
           VERSION=$(sed -n "s/.*versionName '\([^']*\)'.*/\1/p" android-tv/app/build.gradle | head -1)
-          NOTES=$(printf 'YQXYY TV preview v%s\nCommit: %s\n\nIndependent Android TV APK; films default to the live website player, native Media3 remains a fallback and Little Fox stays native. Does not update Netlify or phone APK. Debug-signed test release.' "$VERSION" "$GITHUB_SHA")
+          NOTES=$(printf 'YQXYY TV preview v%s\nCommit: %s\n\nIndependent Android TV APK; native Media3 playback restored, default v0.2.3 network transport; no website playback activity. Does not update Netlify or phone APK. Debug-signed test release.' "$VERSION" "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-TV.apk --clobber
             gh release edit "$TAG" --title "一起学英语 TV v$VERSION" --notes "$NOTES"
