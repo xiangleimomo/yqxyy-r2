@@ -60,7 +60,7 @@ const fetcher = async (raw) => {
   }
   if (u.hostname === "opensubtitles-v3.strem.io") {
     const series = u.pathname.includes("/series/");
-    if (series && !u.pathname.endsWith("tt7671070:3:2.json"))
+    if (series && !u.pathname.endsWith("tt7671070:3:2/*.json"))
       throw Error("Unexpected series subtitle route " + u.pathname);
     return response({
       subtitles: [
