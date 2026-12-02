@@ -80,10 +80,10 @@ function createPublicSubtitles(read, fetcher = (...args) => fetch(...args)) {
     if (!imdbId(id)) throw Error("影片编号无效");
     const path =
       type === "series"
-        ? "series/" + id + ":" + safeEpisode(season) + ":" + safeEpisode(episode)
-        : "movie/" + id;
+        ? "series/" + id + ":" + safeEpisode(season) + ":" + safeEpisode(episode) + "/*.json"
+        : "movie/" + id + ".json";
     const data = await json(
-      "https://opensubtitles-v3.strem.io/subtitles/" + path + ".json",
+      "https://opensubtitles-v3.strem.io/subtitles/" + path,
     );
     return (data.subtitles || []).filter(
       (s) =>
