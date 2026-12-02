@@ -4,6 +4,14 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Intent;
 import android.net.wifi.WifiManager;
+import android.net.ConnectivityManager;
+import android.net.Network;
+import android.net.NetworkCapabilities;
+import android.net.LinkProperties;
+import android.net.LinkAddress;
+import android.widget.EditText;
+import android.text.InputType;
+import android.util.Log;
 import android.provider.Settings;
 import android.widget.Toast;
 import android.util.Xml;
@@ -14,6 +22,9 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Callable;
+import java.util.concurrent.Future;
+import java.util.concurrent.TimeUnit;
 
 // Local-network DLNA only. No account credentials, WebView cookies, HTTP
 // redirects, arbitrary hostnames, or remote network control endpoints.
@@ -22,13 +33,17 @@ final class DlnaCast {
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private Renderer active;
     private boolean busy;
+    private volatile DatagramSocket searchingSocket;
+    private volatile boolean closed;
+    private static final String TAG="YQXYY-DLNA";
     private static final int LIMIT = 256 * 1024;
     private static final String SERVICE = "urn:schemas-upnp-org:service:AVTransport:";
     private static final class Renderer {
         final String name, type;
         final URI control;
         final Inet4Address address;
-        Renderer(String n, String t, URI c, Inet4Address a) {name=n;type=t;control=c;address=a;}
+        final Network network;
+        Renderer(String n, String t, URI c, Inet4Address a, Network network) {name=n;type=t;control=c;address=a;this.network=network;}
     }
     DlnaCast(Activity activity) {this.activity=activity;}
     static boolean validMedia(String raw) {
@@ -46,23 +61,55 @@ final class DlnaCast {
         if(active!=null){controls();return;}
         if(!validMedia(url)){toast("当前视频不支持直投，请使用系统无线投屏。");return;}
         new AlertDialog.Builder(activity).setTitle("投屏到电视")
-            .setMessage("请让手机与电视连接同一 Wi-Fi，并开启电视的 DLNA / 媒体投屏功能。电视将直接加载当前视频地址。")
+            .setMessage("请让手机与电视连接同一 Wi-Fi，并开启电视的媒体投屏功能。电视将直接加载当前视频地址。")
             .setPositiveButton("搜索电视",(d,w)->search(url,seconds,onPlay))
             .setNeutralButton("系统投屏",(d,w)->systemCast())
             .setNegativeButton("取消",null).show();
     }
     private void systemCast(){try{activity.startActivity(new Intent(Settings.ACTION_CAST_SETTINGS));}
         catch(Exception e){toast("请在手机系统设置中打开无线投屏。");}}
-    private void search(String url,int seconds,Runnable onPlay){
+    private void search(String url,int seconds,Runnable onPlay){search(url,seconds,onPlay,null);}
+    private void manualSearch(String url,int seconds,Runnable onPlay){
+        EditText ip=new EditText(activity);
+        ip.setSingleLine(true);ip.setInputType(InputType.TYPE_CLASS_PHONE);
+        ip.setHint("例如 192.168.1.105");
+        new AlertDialog.Builder(activity).setTitle("按电视 IP 搜索")
+            .setMessage("在电视网络设置中查看 IPv4 地址。仅向该局域网地址发送标准 DLNA 搜索，不扫描端口。")
+            .setView(ip).setPositiveButton("搜索",(d,w)->{
+                Inet4Address target=DlnaDiscovery.ipv4(ip.getText().toString().trim());
+                if(target==null||!DlnaDiscovery.local(target)){toast("请输入电视的局域网 IPv4 地址");return;}
+                search(url,seconds,onPlay,target);
+            }).setNegativeButton("取消",null).show();
+    }
+    private void search(String url,int seconds,Runnable onPlay,Inet4Address target){
+        if(busy||closed||activity.isFinishing())return;
         busy=true;
-        AlertDialog progress=new AlertDialog.Builder(activity).setTitle("正在搜索电视").setMessage("搜索同一局域网的 DLNA 设备…").setCancelable(false).create();progress.show();
+        AlertDialog progress=new AlertDialog.Builder(activity).setTitle("正在搜索电视")
+            .setMessage("通过 Wi-Fi 多轮搜索 DLNA 设备，并验证电视播放服务…")
+            .setCancelable(false).setNegativeButton("取消",(d,w)->{
+                DatagramSocket sock=searchingSocket;if(sock!=null)sock.close();
+            }).create();
+        progress.show();
         worker.execute(()->{
-            List<Renderer> devices=discover();
-            activity.runOnUiThread(()->{busy=false;progress.dismiss();if(activity.isFinishing())return;
-                if(devices.isEmpty()){new AlertDialog.Builder(activity).setTitle("未发现电视").setMessage("确认电视已开启 DLNA，手机和电视在同一 Wi-Fi。部分电视只支持系统无线投屏。")
-                    .setPositiveButton("重新搜索",(d,w)->search(url,seconds,onPlay)).setNeutralButton("系统投屏",(d,w)->systemCast()).setNegativeButton("关闭",null).show();return;}
-                String[] labels=devices.stream().map(x->x.name).toArray(String[]::new);
-                new AlertDialog.Builder(activity).setTitle("选择投屏设备").setItems(labels,(d,w)->start(devices.get(w),url,seconds,onPlay)).setNegativeButton("取消",null).show();
+            DiscoveryResult result=discover(target);
+            activity.runOnUiThread(()->{
+                busy=false;
+                boolean cancelled=!progress.isShowing();
+                progress.dismiss();
+                if(cancelled||closed||activity.isFinishing()||activity.isDestroyed())return;
+                if(result.devices.isEmpty()){
+                    new AlertDialog.Builder(activity).setTitle("未发现可投屏电视")
+                        .setMessage(result.summary()+"\n确认电视开启 DLNA/媒体投屏。也可以按电视 IP 搜索或使用系统无线投屏。")
+                        .setPositiveButton("重新搜索",(d,w)->search(url,seconds,onPlay))
+                        .setNeutralButton("按 IP 搜索",(d,w)->manualSearch(url,seconds,onPlay))
+                        .setNegativeButton("系统投屏",(d,w)->systemCast()).show();return;
+                }
+                String[] labels=new String[result.devices.size()];
+                for(int i=0;i<labels.length;i++){Renderer r=result.devices.get(i);labels[i]=r.name+" · "+r.address.getHostAddress();}
+                new AlertDialog.Builder(activity).setTitle("选择投屏设备")
+                    .setItems(labels,(d,w)->start(result.devices.get(w),url,seconds,onPlay))
+                    .setNeutralButton("按 IP 搜索",(d,w)->manualSearch(url,seconds,onPlay))
+                    .setNegativeButton("取消",null).show();
             });
         });
     }
@@ -71,7 +118,13 @@ final class DlnaCast {
         worker.execute(()->{
             boolean success=false,seeked=seconds<=0;
             try{
-                action(r,"SetAVTransportURI","<CurrentURI>"+xml(url)+"</CurrentURI><CurrentURIMetaData></CurrentURIMetaData>");
+                String args="<CurrentURI>"+xml(url)+"</CurrentURI>";
+                try{
+                    action(r,"SetAVTransportURI",args+"<CurrentURIMetaData>"+xml(DlnaDiscovery.metadata(url))+"</CurrentURIMetaData>");
+                }catch(IOException rejected){
+                    // Some older renderers accept only an empty metadata field.
+                    action(r,"SetAVTransportURI",args+"<CurrentURIMetaData></CurrentURIMetaData>");
+                }
                 action(r,"Play","<Speed>1</Speed>");
                 success=true;
                 if(seconds>0)try{action(r,"Seek","<Unit>REL_TIME</Unit><Target>"+String.format(Locale.US,"%02d:%02d:%02d",seconds/3600,(seconds/60)%60,seconds%60)+"</Target>");seeked=true;}catch(Exception ignored){}
@@ -92,87 +145,171 @@ final class DlnaCast {
                     final boolean result=ok;activity.runOnUiThread(()->{busy=false;if(result&&w==2)active=null;toast(result?(w==2?"投屏已停止":"电视已接收指令"):"控制失败，请检查电视连接");});});
             }).setNegativeButton("关闭",null).show();
     }
-    private static boolean local(InetAddress addr){
-        return addr instanceof Inet4Address && addr.isSiteLocalAddress()&&!addr.isLoopbackAddress()&&!addr.isAnyLocalAddress();
+    private static final class WifiRoute {
+        final Network network;final Inet4Address ip;final int prefix;final NetworkInterface iface;
+        WifiRoute(Network n,Inet4Address a,int p,NetworkInterface i){network=n;ip=a;prefix=p;iface=i;}
+        boolean contains(InetAddress a){return DlnaDiscovery.local(a)&&DlnaDiscovery.sameSubnet(ip,a,prefix)&&!ip.equals(a);}
     }
-    private static URI endpoint(URI base,String raw,Inet4Address address)throws Exception{
-        URI u=(base==null?new URI(raw):base.resolve(raw));
-        if(!"http".equalsIgnoreCase(u.getScheme())||!address.getHostAddress().equals(u.getHost())||u.getUserInfo()!=null||u.getFragment()!=null||u.getPort()>65535||u.getPort()==0)throw new IOException("Not a local renderer endpoint");
-        return u;
+    private WifiRoute wifiRoute()throws Exception{
+        ConnectivityManager cm=(ConnectivityManager)activity.getSystemService(Activity.CONNECTIVITY_SERVICE);
+        if(cm==null)return null;
+        for(Network network:cm.getAllNetworks()){
+            NetworkCapabilities caps=cm.getNetworkCapabilities(network);
+            if(caps==null||!caps.hasTransport(NetworkCapabilities.TRANSPORT_WIFI)||caps.hasTransport(NetworkCapabilities.TRANSPORT_VPN))continue;
+            LinkProperties lp=cm.getLinkProperties(network);
+            if(lp==null)continue;
+            NetworkInterface iface=lp.getInterfaceName()==null?null:NetworkInterface.getByName(lp.getInterfaceName());
+            if(iface==null)continue;
+            for(LinkAddress link:lp.getLinkAddresses()){
+                if(DlnaDiscovery.local(link.getAddress())&&link.getPrefixLength()>0&&link.getPrefixLength()<=32)
+                    return new WifiRoute(network,(Inet4Address)link.getAddress(),link.getPrefixLength(),iface);
+            }
+        }
+        return null;
     }
-    private List<Renderer> discover(){
-        Map<String,Inet4Address> locations=new LinkedHashMap<>();
+    private static final class DiscoveryResult {
+        final List<Renderer> devices=new ArrayList<>();
+        int replies,descriptions,invalid,failed;
+        String network="未找到可用的 Wi-Fi IPv4 网络";
+        String issue="";
+        String summary(){
+            return network+"\n收到 SSDP 响应："+replies+"；设备描述："+descriptions+
+                "；可播放设备："+devices.size()+"；过滤："+invalid+"；读取失败："+failed+
+                (issue.isEmpty()?"":"\n"+issue);
+        }
+    }
+    private static final class Candidate {
+        final URI uri;final Inet4Address address;
+        Candidate(URI uri,Inet4Address address){this.uri=uri;this.address=address;}
+    }
+    private DiscoveryResult discover(Inet4Address manual){
+        DiscoveryResult result=new DiscoveryResult();
+        Map<String,Candidate> locations=new LinkedHashMap<>();
         WifiManager.MulticastLock lock=null;
+        WifiRoute route;
+        try{route=wifiRoute();}catch(Exception e){result.issue="Wi-Fi 网络读取失败："+e.getClass().getSimpleName();return result;}
+        if(route==null)return result;
+        result.network="已连接 Wi-Fi";
+        if(manual!=null&&!route.contains(manual)){result.issue="电视 IP 不在手机当前 Wi-Fi 网段内";return result;}
         try{
             WifiManager wifi=(WifiManager)activity.getApplicationContext().getSystemService(Activity.WIFI_SERVICE);
-            if(wifi!=null){lock=wifi.createMulticastLock("yqxxyy-dlna");lock.setReferenceCounted(false);lock.acquire();}
-            try(DatagramSocket socket=new DatagramSocket()){
-                socket.setSoTimeout(350);
-                for(String target:new String[]{"urn:schemas-upnp-org:device:MediaRenderer:1",SERVICE+"1"}){
-                    byte[] bytes=("M-SEARCH * HTTP/1.1\r\nHOST: 239.255.255.250:1900\r\nMAN: \"ssdp:discover\"\r\nMX: 2\r\nST: "+target+"\r\n\r\n").getBytes(StandardCharsets.US_ASCII);
-                    socket.send(new DatagramPacket(bytes,bytes.length,InetAddress.getByName("239.255.255.250"),1900));
-                }
-                long until=android.os.SystemClock.elapsedRealtime()+3200;
-                while(android.os.SystemClock.elapsedRealtime()<until&&locations.size()<16){
-                    byte[] b=new byte[8192];DatagramPacket p=new DatagramPacket(b,b.length);
-                    try{socket.receive(p);}catch(SocketTimeoutException ignored){continue;}
-                    if(!local(p.getAddress()))continue;
-                    String answer=new String(p.getData(),0,p.getLength(),StandardCharsets.US_ASCII);
-                    for(String line:answer.split("\r?\n"))if(line.regionMatches(true,0,"LOCATION:",0,9)){
-                        try{URI u=endpoint(null,line.substring(9).trim(),(Inet4Address)p.getAddress());locations.put(u.toString(),(Inet4Address)p.getAddress());}catch(Exception ignored){}
+            if(wifi!=null){
+                try{lock=wifi.createMulticastLock("yqxxyy-dlna");lock.setReferenceCounted(false);lock.acquire();}
+                catch(Exception e){result.issue="组播锁不可用："+e.getClass().getSimpleName();}
+            }
+            try(MulticastSocket socket=new MulticastSocket(null)){
+                searchingSocket=socket;
+                route.network.bindSocket(socket);
+                socket.bind(new InetSocketAddress(route.ip,0));
+                socket.setNetworkInterface(route.iface);
+                socket.setTimeToLive(2);
+                socket.setSoTimeout(250);
+                InetAddress dest=manual==null?InetAddress.getByName("239.255.255.250"):manual;
+                long start=android.os.SystemClock.elapsedRealtime();
+                int round=0;
+                while(!closed&&!socket.isClosed()&&android.os.SystemClock.elapsedRealtime()-start<8500){
+                    long elapsed=android.os.SystemClock.elapsedRealtime()-start;
+                    if(round<3&&elapsed>=round*2200L){
+                        for(String target:DlnaDiscovery.TARGETS){
+                            byte[] bytes=DlnaDiscovery.search(target);
+                            socket.send(new DatagramPacket(bytes,bytes.length,dest,1900));
+                        }
+                        round++;
                     }
+                    byte[] b=new byte[8192];DatagramPacket packet=new DatagramPacket(b,b.length);
+                    try{socket.receive(packet);}catch(SocketTimeoutException ignored){continue;}
+                    result.replies++;
+                    if(!route.contains(packet.getAddress())||(manual!=null&&!manual.equals(packet.getAddress()))){
+                        result.invalid++;continue;
+                    }
+                    String answer=new String(packet.getData(),0,packet.getLength(),StandardCharsets.US_ASCII);
+                    String raw=DlnaDiscovery.location(answer);
+                    if(raw==null){result.invalid++;continue;}
+                    try{
+                        Inet4Address sender=(Inet4Address)packet.getAddress();
+                        URI uri=DlnaDiscovery.endpoint(null,raw,sender);
+                        if(locations.size()<48){
+                            String key=uri.toString();
+                            // Bound descriptions per responder to prevent a noisy device crowding out all TVs.
+                            int perHost=0;for(Candidate c:locations.values())if(c.address.equals(sender))perHost++;
+                            if(perHost<6||locations.containsKey(key))locations.put(key,new Candidate(uri,sender));
+                        }
+                    }catch(Exception e){result.invalid++;}
                 }
             }
-        }catch(Exception ignored){}finally{if(lock!=null&&lock.isHeld())lock.release();}
-        List<Renderer> list=new ArrayList<>();Set<String> seen=new HashSet<>();
-        for(Map.Entry<String,Inet4Address> entry:locations.entrySet()){
-            try{
-                URI u=endpoint(null,entry.getKey(),entry.getValue());
-                byte[] body=http(u,entry.getValue(),"GET",null,null);
-                XmlPullParser parser=Xml.newPullParser();parser.setFeature(XmlPullParser.FEATURE_PROCESS_DOCDECL,false);
-                parser.setInput(new ByteArrayInputStream(body),null);
-                String name="",type="",control="",base="";boolean service=false;
-                for(int event=parser.getEventType();event!=XmlPullParser.END_DOCUMENT;event=parser.next()){
-                    if(event==XmlPullParser.START_TAG){
-                        String tag=parser.getName();
-                        if("friendlyName".equals(tag)&&name.isEmpty())name=parser.nextText();
-                        else if("URLBase".equals(tag))base=parser.nextText();
-                        else if("service".equals(tag)){service=true;type="";control="";}
-                        else if(service&&"serviceType".equals(tag))type=parser.nextText();
-                        else if(service&&"controlURL".equals(tag))control=parser.nextText();
-                    }else if(event==XmlPullParser.END_TAG&&"service".equals(parser.getName())){
-                        service=false;
-                        if(type.matches("urn:schemas-upnp-org:service:AVTransport:[1-9][0-9]*")&&!control.isEmpty()){
-                            URI root=base.isEmpty()?u:endpoint(u,base,entry.getValue());
-                            URI target=endpoint(root,control,entry.getValue());
-                            if(seen.add(target.toString()))list.add(new Renderer(name.isEmpty()?"电视 "+entry.getValue().getHostAddress():name.substring(0,Math.min(name.length(),100)),type,target,entry.getValue()));
-                            break;
-                        }
-                    }
-                }
-            }catch(Exception ignored){}
+        }catch(Exception e){
+            if(!closed)result.issue="设备搜索："+e.getClass().getSimpleName();
+            Log.d(TAG,"SSDP discovery ended: "+e.getClass().getSimpleName());
+        }finally{
+            searchingSocket=null;
+            if(lock!=null&&lock.isHeld())lock.release();
         }
-        return list;
+        result.descriptions=locations.size();
+        if(closed||locations.isEmpty())return result;
+        ExecutorService probes=Executors.newFixedThreadPool(4);
+        try{
+            List<Callable<Renderer>> tasks=new ArrayList<>();
+            for(Candidate candidate:locations.values())tasks.add(()->readRenderer(candidate,route.network));
+            List<Future<Renderer>> futures=probes.invokeAll(tasks,12,TimeUnit.SECONDS);
+            Set<String> seen=new HashSet<>();
+            for(Future<Renderer> f:futures){
+                try{
+                    Renderer r=f.get();
+                    if(r!=null&&seen.add(r.control.toString()))result.devices.add(r);
+                }catch(Exception e){result.failed++;}
+            }
+        }catch(InterruptedException e){Thread.currentThread().interrupt();}
+        finally{probes.shutdownNow();}
+        Log.i(TAG,"Discovery replies="+result.replies+" descriptions="+result.descriptions+" renderers="+result.devices.size()+" rejected="+result.invalid+" failed="+result.failed);
+        return result;
+    }
+    private Renderer readRenderer(Candidate candidate,Network network)throws Exception{
+        URI u=candidate.uri;Inet4Address address=candidate.address;
+        byte[] body=http(u,address,network,"GET",null,null);
+        XmlPullParser parser=Xml.newPullParser();
+        parser.setFeature(XmlPullParser.FEATURE_PROCESS_DOCDECL,false);
+        parser.setInput(new ByteArrayInputStream(body),null);
+        String name="",type="",control="",base="";boolean service=false;
+        for(int event=parser.getEventType();event!=XmlPullParser.END_DOCUMENT;event=parser.next()){
+            if(event==XmlPullParser.START_TAG){
+                String tag=parser.getName();
+                if("friendlyName".equals(tag)&&name.isEmpty())name=parser.nextText();
+                else if("URLBase".equals(tag))base=parser.nextText();
+                else if("service".equals(tag)){service=true;type="";control="";}
+                else if(service&&"serviceType".equals(tag))type=parser.nextText().trim();
+                else if(service&&"controlURL".equals(tag))control=parser.nextText().trim();
+            }else if(event==XmlPullParser.END_TAG&&"service".equals(parser.getName())){
+                service=false;
+                if(type.matches("urn:schemas-upnp-org:service:AVTransport:[1-9][0-9]*")&&!control.isEmpty()){
+                    URI root=u;
+                    if(!base.trim().isEmpty())try{root=DlnaDiscovery.endpoint(u,base.trim(),address);}catch(Exception ignored){}
+                    URI target=DlnaDiscovery.endpoint(root,control,address);
+                    String label=name.trim().isEmpty()?"电视":name.trim().substring(0,Math.min(name.trim().length(),100));
+                    return new Renderer(label,type,target,address,network);
+                }
+            }
+        }
+        return null;
     }
     private static String xml(String s){return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("\"","&quot;").replace("'","&apos;");}
     private static void action(Renderer r,String name,String args)throws Exception{
         String body="<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\" s:encodingStyle=\"http://schemas.xmlsoap.org/soap/encoding/\"><s:Body><u:"+name+" xmlns:u=\""+r.type+"\"><InstanceID>0</InstanceID>"+args+"</u:"+name+"></s:Body></s:Envelope>";
-        http(r.control,r.address,"POST","\""+r.type+"#"+name+"\"",body.getBytes(StandardCharsets.UTF_8));
+        http(r.control,r.address,r.network,"POST","\""+r.type+"#"+name+"\"",body.getBytes(StandardCharsets.UTF_8));
     }
     // UPnP requires local HTTP even while WebView cleartext stays disabled.
     // Only SSDP sender's literal RFC1918 address is used; never resolve or
     // follow advertised remote URLs. Bounded reads and no cookies/credentials.
-    private static byte[] http(URI u,Inet4Address address,String method,String soap,byte[] body)throws Exception{
-        endpoint(null,u.toString(),address);
-        if(!local(address))throw new IOException("Non-local device");
+    private static byte[] http(URI u,Inet4Address address,Network network,String method,String soap,byte[] body)throws Exception{
+        u=DlnaDiscovery.endpoint(null,u.toString(),address);
+        if(!DlnaDiscovery.local(address))throw new IOException("Non-local device");
         int port=u.getPort()<0?80:u.getPort();
         String path=u.getRawPath();if(path==null||path.isEmpty())path="/";
         if(u.getRawQuery()!=null)path+="?"+u.getRawQuery();
         if(path.contains("\r")||path.contains("\n"))throw new IOException("Invalid path");
-        try(Socket socket=new Socket()){
+        try(Socket socket=network.getSocketFactory().createSocket()){
             socket.connect(new InetSocketAddress(address,port),1800);socket.setSoTimeout(2200);
             OutputStream out=socket.getOutputStream();
-            String headers=method+" "+path+" HTTP/1.1\r\nHost: "+address.getHostAddress()+":"+port+"\r\nConnection: close\r\n";
+            String headers=method+" "+path+" HTTP/1.1\r\nHost: "+address.getHostAddress()+":"+port+"\r\nUser-Agent: YQXYY/1.0 UPnP/1.1 DLNADOC/1.50\r\nConnection: close\r\n";
             if(body!=null)headers+="Content-Type: text/xml; charset=utf-8\r\nSOAPAction: "+soap+"\r\nContent-Length: "+body.length+"\r\n";
             out.write((headers+"\r\n").getBytes(StandardCharsets.US_ASCII));if(body!=null)out.write(body);out.flush();
             BufferedInputStream in=new BufferedInputStream(socket.getInputStream());
@@ -193,5 +330,5 @@ final class DlnaCast {
     private static void copy(InputStream in,ByteArrayOutputStream out,int count)throws IOException{
         if(count<0||count>LIMIT-out.size())throw new IOException("Response too large");byte[] b=new byte[4096];while(count>0){int n=in.read(b,0,Math.min(count,b.length));if(n<0)throw new EOFException();out.write(b,0,n);count-=n;}
     }
-    void close(){worker.shutdownNow();}
+    void close(){closed=true;DatagramSocket sock=searchingSocket;if(sock!=null)sock.close();worker.shutdownNow();}
 }

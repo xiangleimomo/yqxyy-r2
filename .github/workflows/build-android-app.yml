@@ -20,6 +20,7 @@ on:
       - 'tests/tmdb-tv-seasons.test.cjs'
       - 'tests/tvmaze-episode-autofill.test.cjs'
       - 'tests/PlayerAdGuardTest.java'
+      - 'tests/DlnaDiscoveryTest.java'
       - 'tests/R2PathPolicyTest.java'
       - 'tests/R2MemoryCacheTest.java'
       - 'js/movie-library.js'
@@ -107,6 +108,8 @@ jobs:
           java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.R2PathPolicyTest
           javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/R2MemoryCache.java tests/R2MemoryCacheTest.java
           java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.R2MemoryCacheTest
+          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/DlnaDiscovery.java tests/DlnaDiscoveryTest.java
+          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.DlnaDiscoveryTest
       - name: Install website test dependencies
         run: npm ci --no-audit --no-fund
       - name: Browser-check movie editor and in-video subtitles
