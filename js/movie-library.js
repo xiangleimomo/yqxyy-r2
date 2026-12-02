@@ -324,7 +324,13 @@ window.MovieLibrary={
       let url;try{url=new URL(raw);}catch{throw Error('播放地址格式不正确：'+label);}
       if(!['direct','embed'].includes(kind)||url.protocol!=='https:'||url.username||url.password||raw.length>4096||/[\x00-\x20]/.test(raw))throw Error('请填写不含账号密码的 HTTPS 播放地址：'+label);
       if(kind==='direct'&&!/\.(m3u8|mp4)$/i.test(url.pathname))throw Error('直链需为 m3u8 或 mp4 地址：'+label);
-      if(seen.has(raw))throw Error('播放地址重复：'+label);seen.add(raw);result.push({kind,label,url:raw});
+      if(seen.has(raw))throw Error('播放地址重复：'+label);seen.add(raw);const source={kind,label,url:raw};
+      if(item.sourcePage){
+        const page=new URL(item.sourcePage);
+        if(page.origin!=='https://reanime.cz'||!/^\/watch\/[a-z0-9-]+$/.test(page.pathname)||page.username||page.password)throw Error('片源原页面地址无效');
+        source.sourcePage=page.href;
+      }
+      result.push(source);
     }
     return result;
   },
@@ -336,12 +342,14 @@ window.MovieLibrary={
     const add=item=>{
       if(box.querySelectorAll('.movie-source-entry').length>=20)return;
       const entry=document.createElement('div');entry.className='movie-source-entry';entry.innerHTML='<label>线路名称<input class="movie-source-label" maxlength="80" required aria-label="线路名称"></label><label>播放方式<select class="movie-source-kind" aria-label="播放方式"><option value="direct">直链（m3u8 / mp4）</option><option value="embed">第三方嵌入播放器</option></select></label><label>播放地址<input class="movie-source-url" type="url" required maxlength="4096" aria-label="播放地址" placeholder="https://"></label><button type="button" class="movie-remove-source">删除此播放源</button>';
-      entry.querySelector('.movie-source-label').value=item?.label||'';entry.querySelector('.movie-source-url').value=item?.url||'';entry.querySelector('.movie-source-kind').value=item?.kind||'direct';entry.querySelector('button').onclick=()=>entry.remove();box.querySelector('.movie-manual-sources').append(entry);
+      if(item?.sourcePage){entry.dataset.sourcePage=item.sourcePage;const link=document.createElement('a');link.href=item.sourcePage;link.target='_blank';link.rel='noopener noreferrer';link.textContent='查看 Reanime 原页面';entry.append(link);}
+      entry.querySelector('.movie-source-label').value=item?.label||'';entry.querySelector('.movie-source-url').value=item?.url||'';entry.querySelector('.movie-source-kind').value=item?.kind||'direct';entry.querySelector('button').onclick=()=>entry.remove();box.querySelector('.movie-manual-sources').append(entry);return entry;
     };
     initial.filter(item=>item.kind!=='auto').forEach(add);box.querySelector('.movie-add-source').onclick=()=>add();update();
-    box._update=update;
+    box._update=update;box._add=add;
+    window.ReanimeSources?.mount(this,form,box);
   },
-  editorSources(form,row){return this.validateSources(row,Array.from(form.querySelectorAll('.movie-source-entry')).map(entry=>({label:entry.querySelector('.movie-source-label').value,url:entry.querySelector('.movie-source-url').value,kind:entry.querySelector('.movie-source-kind').value})));},
+  editorSources(form,row){return this.validateSources(row,Array.from(form.querySelectorAll('.movie-source-entry')).map(entry=>({label:entry.querySelector('.movie-source-label').value,url:entry.querySelector('.movie-source-url').value,kind:entry.querySelector('.movie-source-kind').value,...(entry.dataset.sourcePage?{sourcePage:entry.dataset.sourcePage}:{})})));},
   async search(query){
     const response=await fetch('/.netlify/functions/movie-library-metadata?q='+encodeURIComponent(query),{cache:'no-store',signal:AbortSignal.timeout(15000)});
     const body=await response.json().catch(()=>({}));if(!response.ok)throw Error(body.error||'搜索失败');return body.results||[];
@@ -632,7 +640,7 @@ window.MovieLibrary={
           if(!actual||!Array.isArray(actual.playback_sources)||
              actual.playback_sources.length!==expected.playback_sources.length||
              actual.playback_sources.some((source,i)=>
-               ['kind','url','label'].some(key=>source[key]!==expected.playback_sources[i][key])))
+               ['kind','url','label','sourcePage'].some(key=>source[key]!==expected.playback_sources[i][key])))
             throw Error('后台未确认保存：'+expected.id);
         }
         this.invalidate();
