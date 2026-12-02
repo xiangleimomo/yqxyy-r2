@@ -116,7 +116,11 @@ public final class PlayerActivity extends Activity {
       v.setOnPreparedListener(mp->{if(token!=generation)return;ready=true;if(resumeMs>0){v.seekTo(resumeMs);resumeMs=0;}v.start();status.setVisibility(View.GONE);});
       v.setOnErrorListener((mp,what,extra)->{if(token!=generation)return true;onFailure("系统解码错误 "+what+"/"+extra);return true;});
       v.setOnCompletionListener(mp->{if(token==generation){save();if(!movie&&index+1<playlist.length())skip(1);else fail("播放结束");}});
-      v.setVideoURI(Uri.parse(sources.get(n).optString("url")));v.start();
+      Map<String,String> headers=new HashMap<>();
+      headers.put("User-Agent","Mozilla/5.0 (Linux; Android 5.1; M17) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36");
+      headers.put("Accept","*/*");
+      headers.put("android-allow-cross-domain-redirect","1");
+      v.setVideoURI(Uri.parse(sources.get(n).optString("url")),headers);v.start();
       ui.postDelayed(()->{if(token==generation&&!ready)onFailure("连接超时");},25000);
     }catch(Exception|LinkageError e){onFailure("播放器初始化失败："+e.getClass().getSimpleName());}
   }
