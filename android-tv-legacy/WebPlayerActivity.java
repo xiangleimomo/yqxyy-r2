@@ -7,6 +7,9 @@ import android.os.Bundle;
 import android.view.KeyEvent;
 import android.view.View;
 import android.webkit.WebChromeClient;
+import android.webkit.JsResult;
+import android.webkit.JsPromptResult;
+import java.io.ByteArrayInputStream;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -27,6 +30,10 @@ import android.widget.TextView;
  */
 public final class WebPlayerActivity extends Activity {
   private WebView browser;
+  private String entryUrl,lastSafeUrl;
+  private boolean recovering;
+  private long lastNotice;
+  private final java.util.concurrent.atomic.AtomicInteger blockedCount=new java.util.concurrent.atomic.AtomicInteger();
   private FrameLayout root;
   private View fullscreen;
   private WebChromeClient.CustomViewCallback callback;
@@ -41,10 +48,8 @@ public final class WebPlayerActivity extends Activity {
     String raw=getIntent().getStringExtra("url");
     Uri uri;
     try {uri=Uri.parse(raw);}catch(Exception ex){finish();return;}
-    if(!"https".equalsIgnoreCase(uri.getScheme())||uri.getHost()==null||
-        uri.getUserInfo()!=null||uri.getHost().trim().isEmpty()){
-      finish();return;
-    }
+    if(uri==null||!TvAdFilter.validEntry(uri.toString())){finish();return;}
+    entryUrl=uri.toString();lastSafeUrl=entryUrl;
     root=new FrameLayout(this);
     root.setBackgroundColor(Color.BLACK);setContentView(root);
     browser=new WebView(this);
@@ -61,17 +66,22 @@ public final class WebPlayerActivity extends Activity {
     browser.setFocusable(true);browser.setFocusableInTouchMode(true);
     settings.setDomStorageEnabled(true);
     settings.setMediaPlaybackRequiresUserGesture(false);
-    settings.setSupportMultipleWindows(false);
+    // Route target=_blank and window.open through the explicit deny callback.
+    settings.setSupportMultipleWindows(true);
     settings.setJavaScriptCanOpenWindowsAutomatically(false);
+    settings.setGeolocationEnabled(false);
     settings.setAllowFileAccess(false);
     settings.setAllowContentAccess(false);
     settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
     browser.setWebViewClient(new WebViewClient(){
       @Override public void onPageStarted(WebView view,String url,android.graphics.Bitmap icon){
+        if(!guardStarted(view,url))return;
         pageFailed=false;pageLoaded=false;message.setText("正在加载网页…");message.setVisibility(View.VISIBLE);
         ui.removeCallbacks(timeout);ui.postDelayed(timeout,25000);
       }
       @Override public void onPageFinished(WebView view,String url){
+        if(!TvAdFilter.allowedTopLevel(entryUrl,url))return;
+        decorate(view);
         if(!pageFailed){
           pageLoaded=true;ui.removeCallbacks(timeout);
           message.setText("网页已加载（不代表视频已就绪），使用遥控器操作播放器。");
@@ -91,19 +101,34 @@ public final class WebPlayerActivity extends Activity {
         handler.cancel();showError("HTTPS 证书验证失败，已阻止不安全连接。");
       }
       @Override public boolean shouldOverrideUrlLoading(WebView view,WebResourceRequest req) {
-        if(!req.isForMainFrame())return false;
-        return !isSafeProviderNavigation(req.getUrl());
+        String url=req.getUrl().toString();
+        if(!req.isForMainFrame())return TvAdFilter.blockedResource(url);
+        return denyNavigation(url);
       }
       @Override public boolean shouldOverrideUrlLoading(WebView view,String url) {
-        try{
-          return !isSafeProviderNavigation(Uri.parse(url));
-        }catch(Exception ex){return true;}
+        // API 21-23 does not distinguish subframes in this overload.
+        return denyNavigation(url);
+      }
+      @Override public WebResourceResponse shouldInterceptRequest(WebView view,WebResourceRequest req){
+        return filteredResource(req.getUrl().toString());
+      }
+      @Override public WebResourceResponse shouldInterceptRequest(WebView view,String url){
+        return filteredResource(url);
       }
     });
     browser.setWebChromeClient(new WebChromeClient(){
       @Override public boolean onConsoleMessage(android.webkit.ConsoleMessage m){android.util.Log.d("YQXYY-TV-Web","JS "+m.messageLevel()+" line "+m.lineNumber());return true;}
       @Override public boolean onCreateWindow(WebView v,boolean dialog,boolean gesture,android.os.Message result) {
-        return false;
+        noticeBlocked();return false;
+      }
+      @Override public boolean onJsAlert(WebView v,String url,String message,JsResult result){
+        result.cancel();noticeBlocked();return true;
+      }
+      @Override public boolean onJsConfirm(WebView v,String url,String message,JsResult result){
+        result.cancel();noticeBlocked();return true;
+      }
+      @Override public boolean onJsPrompt(WebView v,String url,String message,String initial,JsPromptResult result){
+        result.cancel();noticeBlocked();return true;
       }
       @Override public void onShowCustomView(View view,CustomViewCallback cb){
         if(fullscreen!=null){cb.onCustomViewHidden();return;}
@@ -113,6 +138,7 @@ public final class WebPlayerActivity extends Activity {
       }
       @Override public void onHideCustomView(){closeFullscreen();}
     });
+    browser.setDownloadListener((url,agent,disposition,mime,length)->noticeBlocked());
     root.addView(browser,new FrameLayout.LayoutParams(-1,-1));
     LinearLayout tools=TvUi.row(this);
     tools.addView(TvUi.button(this,"重新加载",()->{browser.reload();browser.requestFocus();}));
@@ -127,15 +153,28 @@ public final class WebPlayerActivity extends Activity {
     browser.loadUrl(uri.toString());
   }
   private void showError(String error){pageFailed=true;ui.removeCallbacks(timeout);if(message!=null){message.setText(error);message.setVisibility(View.VISIBLE);}android.util.Log.w("YQXYY-TV-Web",error);}
-  private static boolean isSafeProviderNavigation(Uri uri){
-    if(uri==null||!"https".equalsIgnoreCase(uri.getScheme())||uri.getHost()==null||uri.getUserInfo()!=null)return false;
-    String host=uri.getHost().toLowerCase(java.util.Locale.ROOT);
-    String[] blocked={"doubleclick.net","googlesyndication.com","googleadservices.com","adservice.google.com",
-      "adnxs.com","popads.net","popcash.net","propellerads.com","onclickads.net","exoclick.com",
-      "exosrv.com","adsterra.com","hilltopads.net","realsrv.com","trafficjunky.net","adscore.com",
-      "clickadu.com","popmyads.com","a-ads.com","ad-maven.com"};
-    for(String domain:blocked)if(host.equals(domain)||host.endsWith("."+domain))return false;
-    return true;
+  private void noticeBlocked(){
+    blockedCount.incrementAndGet();
+    long now=android.os.SystemClock.elapsedRealtime();
+    if(now-lastNotice>2500){lastNotice=now;android.widget.Toast.makeText(this,"已拦截弹窗或广告跳转",android.widget.Toast.LENGTH_SHORT).show();}
+  }
+  private boolean denyNavigation(String url){
+    if(TvAdFilter.allowedTopLevel(entryUrl,url))return false;
+    noticeBlocked();return true;
+  }
+  private WebResourceResponse filteredResource(String url){
+    if(!TvAdFilter.blockedResource(url))return null;
+    blockedCount.incrementAndGet();
+    return new WebResourceResponse("text/plain","UTF-8",new ByteArrayInputStream(new byte[0]));
+  }
+  private boolean guardStarted(WebView view,String url){
+    if(TvAdFilter.allowedTopLevel(entryUrl,url)){lastSafeUrl=url;recovering=false;return true;}
+    view.stopLoading();noticeBlocked();
+    if(!recovering){recovering=true;view.post(()->{if(browser==view&&!isFinishing())view.loadUrl(lastSafeUrl);});}
+    return false;
+  }
+  private void decorate(WebView view){
+    if(view!=null&&TvAdFilter.allowedTopLevel(entryUrl,view.getUrl()))view.evaluateJavascript(TvAdFilter.cosmeticScript(),null);
   }
 
   private void closeFullscreen(){
@@ -154,6 +193,7 @@ public final class WebPlayerActivity extends Activity {
   @Override protected void onDestroy(){
     ui.removeCallbacksAndMessages(null);closeFullscreen();
     if(browser!=null){browser.stopLoading();root.removeView(browser);browser.destroy();browser=null;}
+    android.util.Log.i("YQXYY-TV-Web","Blocked ad/popup requests: "+blockedCount.get());
     super.onDestroy();
   }
 }
