@@ -92,6 +92,9 @@ jobs:
           node --check js/movie-library.js
           node --check js/movies.js
           node --check js/media-shelf.js
+          node --check netlify/functions/source-explorer-api.js
+          node --check source-lab/subtitle-service.cjs
+          node tests/public-subtitles.test.cjs
           node --test tests/movie-backdrop.test.cjs
           node --test tests/android-landscape-poster.test.cjs tests/android-site-origin.test.cjs tests/android-tmdb-providers.test.cjs tests/android-player-bridge.test.cjs tests/movie-tv-batch.test.cjs tests/movie-library-pagination.test.cjs tests/movie-directory-performance.test.cjs tests/movie-lazy-loading.test.cjs tests/site-asset-performance.test.cjs tests/subtitle-position-offset.test.cjs tests/kids-update.test.cjs tests/tmdb-tv-seasons.test.cjs tests/tvmaze-episode-autofill.test.cjs
           mkdir -p /tmp/yqxyy-adguard-tests
