@@ -417,17 +417,20 @@ window.MovieClassroom = {
       frame.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
       frame.allowFullscreen = true;
       frame.referrerPolicy = 'no-referrer';
-      // Desktop web: deny popups, top-level navigation and downloads by default.
-      // Keep native Android/mobile behavior unchanged; some providers reject sandboxed embeds.
-
+      // PC: all third-party frames use the shared guard before any navigation.
+      // Native Android/mobile behavior is deliberately unchanged.
       if (desktopWeb) {
-        // Never combine allow-scripts and allow-same-origin for a same-origin frame.
-        const externalOrigin = new URL(sourceUrl, window.location.href).origin !== window.location.origin;
-        frame.setAttribute('sandbox', externalOrigin ? 'allow-scripts allow-same-origin' : 'allow-scripts');
+        const guard=window.SFWebEmbedGuard;
+        if(!guard?.secure(frame,sourceUrl,window.location.origin,{strict:guard.strictMode()})){
+          report('已阻止不安全的第三方播放地址，请选择其他线路。',true);
+          const stage=app.el().querySelector('.movie-watch-frame');
+          stage.replaceChildren();this.attachSourceMenu(stage,lines,true);return;
+        }
       }
       const stage=app.el().querySelector('.movie-watch-frame');
       stage.replaceChildren(frame);
       this.attachSourceMenu(stage,lines,true);
+      if(desktopWeb)window.SFWebEmbedGuard.addControls(stage,frame,()=>{this.cleanup();this.renderWatch(app,id,sourceChoice,transportChoice).catch(()=>{});});
       if(nav){const host=document.createElement('div');host.className='movie-embed-episodes';stage.append(host);for(const [label,target] of [['上一集',nav.prev],['下一集',nav.next]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=!target;b.onclick=()=>this.goEpisode(target?.id);host.append(b);}this.attachEpisodePicker(stage,host,nav,movie);}
       this.frame=frame;
       const nextEmbeddedSource=()=>{
@@ -444,7 +447,7 @@ window.MovieClassroom = {
         }
       };
       const onMessage=event=>{
-        if(generation!==this.generation||event.source!==frame.contentWindow||event.origin!==new URL(sourceUrl).origin||event.data?.type!=='PLAYER_EVENT')return;
+        if(generation!==this.generation||!frame.isConnected||event.source!==frame.contentWindow||event.origin!==new URL(sourceUrl).origin||event.data?.type!=='PLAYER_EVENT')return;
         const state=event.data.data?.event;
         if(state==='unavailable'||state==='error'){
           report('第三方报告本片暂不可用，请尝试备用线路。',true);
@@ -458,7 +461,7 @@ window.MovieClassroom = {
         if(generation!==this.generation)return;
         frameLoaded=true;
         if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
-        report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路（PC端第三方弹窗、外部跳转和下载已受限）。`);
+        report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路${desktopWeb?'（PC端弹窗、顶层跳转和下载受限；第三方画面内部广告仍可能出现）':''}。`);
         if(generation===this.generation)window.MediaShelf.record('film-'+id,watchMetadata);
       });
       frame.addEventListener('error',nextEmbeddedSource);

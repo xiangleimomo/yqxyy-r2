@@ -39,31 +39,34 @@ window.MovieHub={
     const links=providers.map(p=>({...p,url:this.providerUrl(p,film)})).filter(p=>p.url);
     const embeds=links.filter(p=>p.mode==='embed');
     app.el().innerHTML=`<div class="breadcrumb"><a href="#/movies">光影课堂</a> › <a href="#/movie-hub">多平台聚合</a> › ${e(film.titleZh)}</div><section class="movie-watch-head"><div><h1>${e(film.titleZh)}</h1><p>${e(film.title)} · ${e(film.year)}</p></div><a class="btn secondary" href="${library.playableById.has(id)?`#/movie/${e(id)}`:`#/movie-series/${e(film.seriesId)}`}">返回原播放页</a></section><p class="muted">下方平台均在本站播放器内嵌入。若当前线路无法播放，可切换下一条线路。</p><div class="hub-providers">${links.map(p=>`<button class="hub-provider" type="button" data-hub-provider="${e(p.id)}" aria-pressed="false"><strong>${e(p.name)}</strong><span>站内嵌入</span><small data-hub-state="${e(p.id)}">待尝试</small></button>`).join('')}</div>${links.length?'':'<div class="empty">本片的对应编号尚未确认，暂不生成播放入口。</div>'}<div class="hub-player" id="hubPlayer"><div class="hub-placeholder">${links.length?'点击上方平台，加载本片播放器。':'您仍可返回原播放页。'}</div></div><p class="movie-player-status" id="hubStatus" role="status" aria-live="polite">尚未加载播放器。</p><div class="movie-watch-actions"><button class="btn secondary" id="hubRetry" disabled>重新加载</button><button class="btn secondary" id="hubNext" ${embeds.length?'':'disabled'}>尝试下个平台</button><button class="btn secondary" id="hubStop" disabled>关闭播放器</button> </div>`;
-    let selected=null;
+    let selected=null,guardBar=null;
     const report=text=>{document.getElementById('hubStatus').textContent=text;};
     const reset=()=>{
       this.cleanup();
+      guardBar?.remove();guardBar=null;
       if(selected)app.el().querySelector(`[data-hub-state="${selected.id}"]`).textContent='已停止';
       document.getElementById('hubPlayer').innerHTML='<div class="hub-placeholder">点击上方平台，加载本片播放器。</div>';
       app.el().querySelectorAll('[data-hub-provider]').forEach(b=>b.setAttribute('aria-pressed','false'));
       document.getElementById('hubStop').disabled=true;
     };
     const select=provider=>{
+      if(!provider)return;
       reset();selected=provider;
       const frame=document.createElement('iframe');
       this.frame=frame;
       frame.title=`${film.titleZh} · ${provider.name}`;
       frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;
       frame.referrerPolicy='no-referrer';
-      // These providers explicitly reject sandboxed embeds. Use their documented
-      // iframe contract only after a user selects a platform on this optional page.
-      // The original movie player's iframe isolation in movies.js stays intact.
+      const guard=window.SFWebEmbedGuard,desktop=guard?.desktop()!==false;
+      if(desktop&&!guard?.secure(frame,provider.url,window.location.origin,{strict:guard.strictMode()})){
+        this.frame=null;report('已阻止不安全的播放地址，请切换平台。');return;
+      }
       const button=app.el().querySelector(`[data-hub-provider="${provider.id}"]`),state=app.el().querySelector(`[data-hub-state="${provider.id}"]`);
       button.setAttribute('aria-pressed','true');state.textContent='正在加载页面';
       const current=()=>this.frame===frame&&frame.isConnected;
       let playing=false;
       frame.addEventListener('load',()=>{if(current()&&!playing){state.textContent='页面已加载 · 待试播';report('播放器页面已加载，请在画面内点击播放；能否播放以平台提示为准。');}});
-      frame.addEventListener('error',()=>{if(current()){state.textContent='页面加载失败';report('页面未能加载，可切换平台或新页打开。');}});
+      frame.addEventListener('error',()=>{if(current()){state.textContent='页面加载失败';report('页面未能加载，可切换其他平台。');}});
       this.listener=event=>{
         if(!current()||event.source!==frame.contentWindow||event.origin!==new URL(provider.url).origin||event.data?.type!=='PLAYER_EVENT')return;
         const data=event.data.data;
@@ -77,6 +80,7 @@ window.MovieHub={
       };
       window.addEventListener('message',this.listener);
       document.getElementById('hubPlayer').replaceChildren(frame);
+      if(desktop)guardBar=guard.addControls(document.getElementById('hubPlayer'),frame,()=>select(provider));
       report(`正在加载 ${provider.name}，请稍候…`);
       this.timer=setTimeout(()=>{if(current()&&!playing)report('尚未确认播放。若持续转圈或提示无资源，可切换下一条嵌入线路。');},20000);
        document.getElementById('hubRetry').disabled=false;document.getElementById('hubStop').disabled=false;

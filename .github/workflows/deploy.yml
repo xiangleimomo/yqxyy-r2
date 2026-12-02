@@ -42,6 +42,12 @@ jobs:
           node --check netlify/functions/source-explorer-api.js
           node --check source-lab/subtitle-service.cjs
           node tests/public-subtitles.test.cjs
+      - name: Verify PC third-party player isolation
+        run: |
+          node --check js/web-embed-guard.js
+          node --check js/movies.js
+          node --check js/movie-hub.js
+          node --test tests/web-embed-guard.test.cjs
       - name: Build static site
         run: npm run build
       - name: Deploy to yqxxyy production
