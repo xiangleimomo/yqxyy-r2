@@ -530,6 +530,11 @@ public final class TvActivity extends Activity {
       int positionEpisode=position.optInt("episodeId",episode.number);
       if(positionEpisode==episode.number&&!position.optBoolean("completed",false))intent.putExtra("resumeSeconds",position.optInt("seconds",0));
     }
+    String webUrl=TvPlaybackRoute.url(show.category,show.legacySeriesId,show.legacyFilmId,episode.id);
+    if(!webUrl.isEmpty()){
+      intent.setClass(this,WebsitePlaybackActivity.class);
+      intent.putExtra("websiteUrl",webUrl);
+    }
     startActivity(intent);
   }
 
