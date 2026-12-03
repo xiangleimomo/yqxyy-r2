@@ -7,6 +7,7 @@ import android.os.Bundle;
 import android.view.KeyEvent;
 import android.view.View;
 import android.webkit.WebChromeClient;
+import android.webkit.CookieManager;
 import android.webkit.JsResult;
 import android.webkit.JsPromptResult;
 import java.io.ByteArrayInputStream;
@@ -27,7 +28,9 @@ public final class WebPlayerActivity extends Activity {
   private WebView browser;
   private String entryUrl,lastSafeUrl;
   private boolean recovering;
-  private volatile boolean compatibility=false;
+  // TV WebViews are older and more restricted than PC Chrome / phone WebView.
+  // Start in compatibility mode: block known ad networks, avoid heuristic false positives.
+  private volatile boolean compatibility=true;
   private boolean mainHttpError;
   private TextView protectionButton;
   private long lastNotice;
@@ -49,17 +52,28 @@ public final class WebPlayerActivity extends Activity {
     browser.setBackgroundColor(Color.BLACK);
     WebSettings settings=browser.getSettings();
     settings.setJavaScriptEnabled(true);
+    // Match the working phone app's browser identity and storage/cookie setup.
+    String mediaUserAgent=settings.getUserAgentString()
+      .replace("; wv","").replace(" Version/4.0","")
+      .replaceAll("\\s{2,}"," ").trim();
+    settings.setUserAgentString(mediaUserAgent+" YQXYYAndroid/1.5");
+    settings.setDatabaseEnabled(true);
+    CookieManager.getInstance().setAcceptCookie(true);
+    CookieManager.getInstance().setAcceptThirdPartyCookies(browser,true);
+    if(android.os.Build.VERSION.SDK_INT>=26)settings.setSafeBrowsingEnabled(true);
     String browserAgent=settings.getUserAgentString().replace("; wv","").replace(" Version/4.0","");
     settings.setUserAgentString(browserAgent);
     settings.setDomStorageEnabled(true);
     settings.setMediaPlaybackRequiresUserGesture(false);
     // Route target=_blank and window.open through the explicit deny callback.
-    settings.setSupportMultipleWindows(true);
+    // Match the working phone app: keep target=_blank embeds in one WebView.
+    settings.setSupportMultipleWindows(false);
     settings.setJavaScriptCanOpenWindowsAutomatically(false);
     settings.setGeolocationEnabled(false);
     settings.setAllowFileAccess(false);
     settings.setAllowContentAccess(false);
-    settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+    // Match the working phone app: allow only HTTP subresources required by HTTPS embeds.
+    settings.setMixedContentMode(WebSettings.MIXED_CONTENT_COMPATIBILITY_MODE);
     browser.setWebViewClient(new WebViewClient(){
       @Override public void onPageStarted(WebView view,String url,android.graphics.Bitmap icon){guardStarted(view,url);}
       @Override public void onPageFinished(WebView view,String url){if(TvAdFilter.allowedTopLevel(entryUrl,url))decorate(view);}
@@ -110,7 +124,7 @@ public final class WebPlayerActivity extends Activity {
     browser.setDownloadListener((url,agent,disposition,mime,length)->noticeBlocked());
     root.addView(browser,new FrameLayout.LayoutParams(-1,-1));
     android.widget.LinearLayout tools=TvUi.row(this);
-    protectionButton=TvUi.button(this,"广告防护：严格",this::toggleProtection);
+    protectionButton=TvUi.button(this,"广告防护：兼容",this::toggleProtection);
     tools.addView(protectionButton);
     tools.addView(TvUi.button(this,"重新加载",()->{browser.reload();browser.requestFocus();}));
     TextView close=TvUi.button(this,"返回线路",this::finish);

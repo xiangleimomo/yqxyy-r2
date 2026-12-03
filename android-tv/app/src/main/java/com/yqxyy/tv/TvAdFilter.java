@@ -84,11 +84,14 @@ final class TvAdFilter {
     return u!=null&&"https".equalsIgnoreCase(u.getScheme())&&!host(raw).isEmpty()
       &&u.getUserInfo()==null&&(u.getPort()==-1||u.getPort()==443)&&!blockedResource(raw);
   }
-  /** The selected player may load same-host pages and ordinary video/CDN
-   * subresources. Unsolicited top-level redirects to other sites are blocked. */
+  /** A selected third-party player may legitimately redirect its main frame
+   * to a separate HTTPS player/CDN host. Permit HTTPS destinations, but never
+   * known ad networks, deceptive URL credentials, nonstandard ports or ad paths.
+   * New windows remain disabled; this is a same-WebView navigation only. */
   static boolean allowedTopLevel(String entry,String target){
     if(!validEntry(entry)||!validEntry(target))return false;
-    return site(host(entry)).equals(site(host(target)));
+    URI u=parse(target);
+    return u!=null&&!blockedHost(host(target))&&!adNavigationPath(u);
   }
   static String cosmeticScript(){
     // Conservative exact selectors; avoid generic overlays, video elements,
