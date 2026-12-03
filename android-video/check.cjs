@@ -1,0 +1,15 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'android-video-build'),read=p=>fs.readFileSync(path.join(out,p),'utf8');
+const mode=read('app/src/main/assets/site/js/video-mode.js');
+new vm.Script(mode);
+assert.match(read('app/build.gradle'),/applicationId 'com\.yqxyy\.video'/);
+assert.match(read('app/src/main/assets/site/index.html'),/js\/app\.js[^>]+><\/script>\s*<script defer src="js\/video-mode\.js/);
+assert(!read('app/src/main/assets/site/js/app.js').includes('\nApp.start();'));
+assert.match(mode,/x\.status==='published'/);
+assert.match(mode,/isGuestRestrictedLevel\(series\.level\)/);
+assert.match(mode,/isGuestEpisodeLimit\(id,n\)/);
+assert.match(mode,/this\.bindLessonPanel\(tab,d\)/);
+assert.match(read('app/src/main/assets/site/js/app-updates.js'),/android-video-latest/);
+assert.match(fs.readFileSync(path.join(root,'android/app/build.gradle'),'utf8'),/applicationId 'com\.yqxyy\.english'/);
+assert(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('js/video-mode.js'));
+console.log('PASS: separate APK, independent update channel, video routes, publication/guest rules and shared playback.');
