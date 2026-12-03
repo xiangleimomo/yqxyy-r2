@@ -26,7 +26,7 @@ import android.widget.TextView;
 /**
  * Explicit opt-in fallback for the existing website's third-party embedded
  * players. Does not claim a media URL is decodable by native ExoPlayer.
- * Keeps navigation on the selected provider host; blocks popups/new windows.
+ * Allows safe HTTPS provider redirects in one WebView; blocks known ad hosts and popups.
  */
 public final class WebPlayerActivity extends Activity {
   private WebView browser;
@@ -73,8 +73,6 @@ public final class WebPlayerActivity extends Activity {
     // Report the real WebView version; a fabricated newer browser cannot add JS or codec support.
     String browserAgent=settings.getUserAgentString();
     android.util.Log.i("YQXYY-TV-Web","WebView UA: "+browserAgent);
-    CookieManager.getInstance().setAcceptCookie(true);
-    CookieManager.getInstance().setAcceptThirdPartyCookies(browser,true);
     settings.setUseWideViewPort(true);
     settings.setLoadWithOverviewMode(true);
     browser.setFocusable(true);browser.setFocusableInTouchMode(true);
