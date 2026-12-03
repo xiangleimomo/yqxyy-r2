@@ -20,6 +20,13 @@ public final class TvAdFilterTest {
     check(!TvAdFilter.blockedResource("https://cdn.example.org/js/player.js"),"player script");
     check(!TvAdFilter.blockedResource("https://doubleclick.net.example.org/movie.m3u8"),"no suffix false positive");
     check(!TvAdFilter.validEntry("https://adsterra.com/"),"blocked initial page");
+    check(TvAdFilter.allowedUnknownFrame("https://cdn.example.net/embed/42"),"legacy cross-origin iframe");
+    check(!TvAdFilter.allowedUnknownFrame("https://popads.net/x"),"legacy ad navigation");
+    check(!TvAdFilter.allowedUnknownFrame("intent://anything"),"legacy external scheme");
+    check(TvAdFilter.allowedUnknownFrame("about:blank"),"legacy blank iframe");
+    check(TvAdFilter.blockedResource("https://popads.net/x",true),"compatibility retains domain blacklist");
+    check(!TvAdFilter.blockedResource("https://player.example.org/js/ads.js",true),"compatibility avoids filename false positive");
+    check(!TvAdFilter.allowedTopLevel(entry,"https://cdn.example.net/embed/42"),"main frame still isolated");
     System.out.println("TV ad filter: popups, navigation, ads and media preservation OK");
   }
 }

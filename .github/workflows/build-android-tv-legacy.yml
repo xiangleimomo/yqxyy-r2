@@ -57,8 +57,8 @@ jobs:
           patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    prefs.edit().putString(\"email\",email).apply();","    if(oldAndroid())oldEmail=email;else prefs.edit().putString(\"email\",email).apply();")
           patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","  private SecretKey key() throws Exception {","  private SecretKey key() throws Exception {\n    if(oldAndroid())throw new IllegalStateException(\"Secure persistent session requires Android 6\");\n    return Api23.key();\n  }\n  @android.annotation.TargetApi(23)\n  private static final class Api23 {\n    static SecretKey key() throws Exception {")
           patch("android-tv/app/src/main/java/com/yqxyy/tv/TvAccount.java","    return gen.generateKey();\n  }","    return gen.generateKey();\n    }\n  }")
-          patch("android-tv/app/build.gradle","versionCode 12","versionCode 16")
-          patch("android-tv/app/build.gradle","versionName '0.2.9'","versionName '0.2.13-legacy'")
+          patch("android-tv/app/build.gradle","versionCode 13","versionCode 17")
+          patch("android-tv/app/build.gradle","versionName '0.2.10'","versionName '0.2.14-legacy'")
           patch("android-tv/app/src/main/java/com/yqxyy/tv/TvDiskCache.java","150L*1024*1024","60L*1024*1024")
           PY
           cp android-tv-legacy/PlayerActivity.java android-tv/app/src/main/java/com/yqxyy/tv/PlayerActivity.java
@@ -131,7 +131,7 @@ jobs:
         run: |
           set -euo pipefail
           TAG=android-tv-legacy-latest
-          NOTES=$(printf 'Android 5.0+ (API 21), target 28, V1/V2 signed, independent package. Android 5.x sessions are memory-only. Playback rule bundled at build time to avoid old YunOS TLS/API dependency; Native Media3 and VideoView playback restored; no website playback activity; Little Fox unchanged. Legacy WebView has connection diagnostics and reload; shared ad/popup filter, strict player-host navigation, request-level blocking and cosmetic filters. Includes offline JPEG covers, persistent public catalogue and episode cache, 60 MB poster limit and 30-minute foreground refresh. External English subtitle search and VTT overlay included. Debug-signed; real YunOS device compatibility is not guaranteed.\nCommit: %s\n' "$GITHUB_SHA")
+          NOTES=$(printf 'Android 5.0+ (API 21), target 28, V1/V2 signed, independent package. Android 5.x sessions are memory-only. Playback rule bundled at build time to avoid old YunOS TLS/API dependency; Native Media3 and VideoView playback restored; no website playback activity; Little Fox unchanged. Legacy WebView has connection diagnostics and reload; shared ad/popup filter, strict player-host navigation, request-level blocking and cosmetic filters; optional compatibility mode retains ad-domain and popup blocking while avoiding heuristic resource filters. Legacy subframe navigation fixed; main-frame HTTP errors reported. Includes offline JPEG covers, persistent public catalogue and episode cache, 60 MB poster limit and 30-minute foreground refresh. External English subtitle search and VTT overlay included. Debug-signed; real YunOS device compatibility is not guaranteed.\nCommit: %s\n' "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-TV-Legacy.apk YQXYY-TV-Legacy.apk.sha256 --clobber
             gh release edit "$TAG" --title "一起学英语 TV 老设备兼容版" --notes "$NOTES"

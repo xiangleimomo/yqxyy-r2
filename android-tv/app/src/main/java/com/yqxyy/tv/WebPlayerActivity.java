@@ -27,6 +27,9 @@ public final class WebPlayerActivity extends Activity {
   private WebView browser;
   private String entryUrl,lastSafeUrl;
   private boolean recovering;
+  private volatile boolean compatibility=false;
+  private boolean mainHttpError;
+  private TextView protectionButton;
   private long lastNotice;
   private final java.util.concurrent.atomic.AtomicInteger blockedCount=new java.util.concurrent.atomic.AtomicInteger();
   private FrameLayout root;
@@ -60,14 +63,21 @@ public final class WebPlayerActivity extends Activity {
     browser.setWebViewClient(new WebViewClient(){
       @Override public void onPageStarted(WebView view,String url,android.graphics.Bitmap icon){guardStarted(view,url);}
       @Override public void onPageFinished(WebView view,String url){if(TvAdFilter.allowedTopLevel(entryUrl,url))decorate(view);}
+      @Override public void onReceivedHttpError(WebView view,WebResourceRequest req,WebResourceResponse error){
+        if(req.isForMainFrame()){
+          mainHttpError=true;
+          android.widget.Toast.makeText(WebPlayerActivity.this,"网页 HTTP "+error.getStatusCode()+" · 源站错误，请返回线路",android.widget.Toast.LENGTH_LONG).show();
+        }
+      }
       @Override public boolean shouldOverrideUrlLoading(WebView view,WebResourceRequest req) {
         String url=req.getUrl().toString();
-        if(!req.isForMainFrame())return TvAdFilter.blockedResource(url);
+        if(!req.isForMainFrame())return TvAdFilter.blockedResource(url,compatibility);
         return denyNavigation(url);
       }
       @Override public boolean shouldOverrideUrlLoading(WebView view,String url) {
-        // API 21-23 does not distinguish subframes in this overload.
-        return denyNavigation(url);
+        // Legacy callbacks can also represent subframes; block known ads here.
+        if(TvAdFilter.allowedUnknownFrame(url))return false;
+        noticeBlocked();return true;
       }
       @Override public WebResourceResponse shouldInterceptRequest(WebView view,WebResourceRequest req){
         return filteredResource(req.getUrl().toString());
@@ -99,10 +109,15 @@ public final class WebPlayerActivity extends Activity {
     });
     browser.setDownloadListener((url,agent,disposition,mime,length)->noticeBlocked());
     root.addView(browser,new FrameLayout.LayoutParams(-1,-1));
-    TextView close=TvUi.button(this,"← 返回原生播放器",this::finish);
+    android.widget.LinearLayout tools=TvUi.row(this);
+    protectionButton=TvUi.button(this,"广告防护：严格",this::toggleProtection);
+    tools.addView(protectionButton);
+    tools.addView(TvUi.button(this,"重新加载",()->{browser.reload();browser.requestFocus();}));
+    TextView close=TvUi.button(this,"返回线路",this::finish);
+    tools.addView(close);
     FrameLayout.LayoutParams lp=new FrameLayout.LayoutParams(-2,-2,android.view.Gravity.TOP|android.view.Gravity.RIGHT);
     lp.setMargins(0,16,20,0);
-    root.addView(close,lp);
+    root.addView(tools,lp);
     close.requestFocus();
     browser.loadUrl(uri.toString());
   }
@@ -116,20 +131,28 @@ public final class WebPlayerActivity extends Activity {
     noticeBlocked();return true;
   }
   private WebResourceResponse filteredResource(String url){
-    if(!TvAdFilter.blockedResource(url))return null;
+    if(!TvAdFilter.blockedResource(url,compatibility))return null;
     blockedCount.incrementAndGet();
     return new WebResourceResponse("text/plain","UTF-8",new ByteArrayInputStream(new byte[0]));
   }
   private boolean guardStarted(WebView view,String url){
-    if(TvAdFilter.allowedTopLevel(entryUrl,url)){lastSafeUrl=url;recovering=false;return true;}
+    if(TvAdFilter.allowedTopLevel(entryUrl,url)){lastSafeUrl=url;recovering=false;mainHttpError=false;return true;}
     view.stopLoading();noticeBlocked();
     if(!recovering){recovering=true;view.post(()->{if(browser==view&&!isFinishing())view.loadUrl(lastSafeUrl);});}
     return false;
   }
   private void decorate(WebView view){
-    if(view!=null&&TvAdFilter.allowedTopLevel(entryUrl,view.getUrl()))view.evaluateJavascript(TvAdFilter.cosmeticScript(),null);
+    if(!compatibility&&!mainHttpError&&view!=null&&TvAdFilter.allowedTopLevel(entryUrl,view.getUrl()))view.evaluateJavascript(TvAdFilter.cosmeticScript(),null);
   }
 
+  private void toggleProtection(){
+    if(mainHttpError){
+      android.widget.Toast.makeText(this,"当前线路返回服务器错误，请返回选择其他可用线路。",android.widget.Toast.LENGTH_LONG).show();return;
+    }
+    compatibility=!compatibility;
+    protectionButton.setText(compatibility?"广告防护：兼容":"广告防护：严格");
+    if(browser!=null){browser.loadUrl(entryUrl);browser.requestFocus();}
+  }
   private void closeFullscreen(){
     if(fullscreen==null)return;
     root.removeView(fullscreen);fullscreen=null;

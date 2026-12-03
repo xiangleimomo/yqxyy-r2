@@ -67,6 +67,17 @@ final class TvAdFilter {
     if(!"http".equalsIgnoreCase(scheme)&&!"https".equalsIgnoreCase(scheme))return false;
     return blockedHost(host(raw))||knownAdScript(u)||adNavigationPath(u);
   }
+  // Old WebView's String callback also receives iframe navigations.
+  // Do not apply the top-level same-host policy to an unidentified frame.
+  // onPageStarted still enforces the main-frame boundary.
+  static boolean allowedUnknownFrame(String raw){
+    if(raw==null)return false;
+    if("about:blank".equals(raw)||raw.startsWith("blob:https://"))return true;
+    return validEntry(raw);
+  }
+  static boolean blockedResource(String raw,boolean compatibility){
+    return compatibility?blockedHost(host(raw)):blockedResource(raw);
+  }
   private static String site(String h){return h.startsWith("www.")?h.substring(4):h;}
   static boolean validEntry(String raw){
     URI u=parse(raw);
