@@ -275,7 +275,7 @@ async renderSeries(seriesId){
   // but must not appear twice in the public official chapter list.
   const shownEpisodes=episodes.filter(e=>!e.legacyDuplicateOf);
     if(this.movieCourseUnavailable(series))return;
-  if(this.isGuestRestrictedLevel(series.level)){
+  if(this.isGuestRestrictedLevel(series.level,seriesId)){
     this.el().innerHTML=this.guestLevelGate();
     this.bindGuestEpisodeGate();
     return;
@@ -414,7 +414,7 @@ async renderLesson(seriesId, episodeId){
     if(ep.status !== 'published'){
       this.el().innerHTML = `<div class="breadcrumb"><a href="#/home">动画故事</a><span>›</span><a href="#/series/${seriesId}">${series.seriesTitle}</a></div><div class="empty"><h2>${ep.title}</h2><p>${this.statusText(ep.status)}</p><p>这一集还没有完整开放。</p><a class="btn" href="#/series/${seriesId}">返回系列页</a></div>`; return;
     }
-    if(this.isGuestRestrictedLevel(series.level)){
+    if(this.isGuestRestrictedLevel(series.level,seriesId)){
       this.el().innerHTML=this.guestLevelGate();
       this.bindGuestEpisodeGate();
       return;
@@ -458,7 +458,7 @@ async renderLesson(seriesId, episodeId){
       alert('这一集暂未开放。');
       return;
     }
-    if(this.isGuestRestrictedLevel(series.level)){
+    if(this.isGuestRestrictedLevel(series.level,seriesId)){
       window.SFCloud?.open();
       return;
     }
@@ -1985,21 +1985,24 @@ addPoints(n=1){
   isGuest(){
     return !window.SFCloud?.user;
   },
-  isGuestRestrictedLevel(level){
-    return this.isGuest() && Number(level)>3;
+  isMovieLessonSeries(seriesId){
+    return String(seriesId||'').startsWith('movie-') || !!this.cache[`data/${seriesId}/series.json`]?.movieId;
+  },
+  isGuestRestrictedLevel(level, seriesId){
+    // Animation stories are open to guests at every published level.
+    return this.isGuest() && this.isMovieLessonSeries(seriesId) && Number(level)>3;
   },
   isGuestEpisodeLimit(seriesId, episodeId){
-    // Visitors may try the first three episodes in every animation series.
-    // Movie Classroom does not use this lesson flow.
-    return this.isGuest() && Number(episodeId)>3;
+    // Preserve the existing guest restriction for movie lessons only.
+    return this.isGuest() && this.isMovieLessonSeries(seriesId) && Number(episodeId)>3;
   },
   canAccessEpisode(seriesId, episodeId){
     if(seriesId==='movie-harry-potter-1')return !this.isGuestEpisodeLimit(seriesId,episodeId);
     if(this.isAdmin())return true;
     if(window.SFFamily?.canAccessLesson(seriesId,episodeId))return true;
-    // The trial episodes are intentionally available without a quiz or account.
-    // Once signed in, the existing level-based quiz-unlock rules take over.
-    if(this.isGuest() && Number(episodeId)<=3) return true;
+    // Guests can study all published animation lessons without quiz prerequisites.
+    // Signed-in learners retain their existing quiz-unlock rules.
+    if(this.isGuest() && (!this.isMovieLessonSeries(seriesId) || Number(episodeId)<=3)) return true;
     return this.isEpisodeUnlocked(seriesId, episodeId);
   },
   guestEpisodeGate(seriesId, ep, series=null){
@@ -2114,7 +2117,7 @@ addPoints(n=1){
     this.el().querySelector('#checkinMonth').onchange=event=>this.renderCheckin(event.target.value);this.el().querySelectorAll('[data-checkin-month]').forEach(button=>button.onclick=()=>this.renderCheckin(button.dataset.checkinMonth));
   },
   async renderBookshelf(){
-    const all=await this.getJSON('data/series-list.json'); const list=this.isGuest()?all.filter(s=>!this.isGuestRestrictedLevel(s.level)):all; const p=this.storage('progress') || {};
+    const all=await this.getJSON('data/series-list.json'); const list=this.isGuest()?all.filter(s=>!this.isGuestRestrictedLevel(s.level,s.seriesId)):all; const p=this.storage('progress') || {};
     this.el().innerHTML=`<section class="hero"><div><h1>书架</h1><p>这里收集正在学习和已经学过的故事系列。</p></div></section><div class="series-grid">${list.map(s=>{const done=Object.values(p).filter(x=>x.seriesId===s.seriesId).length;return `<article class="series-card"><img class="cover" src="${s.cover}" alt=""><div class="series-info"><h3>${s.title}</h3><div class="zh">${s.titleZh||''}</div><p>学习进度：${done}/${s.episodeCount || 0}</p><div class="progress-bar"><span style="width:${s.episodeCount?Math.min(100,done/s.episodeCount*100):0}%"></span></div><p><a class="btn small" href="#/series/${s.seriesId}">进入系列</a></p></div></article>`}).join('')}</div>`;
   },
   renderWordbank(){return this.renderStudyCollection('wordbank');},
@@ -2141,7 +2144,7 @@ addPoints(n=1){
   async renderSearch(q){
     const all=await this.getJSON('data/series-list.json');
     const animations=all.filter(s=>!String(s.seriesId||'').startsWith('movie-'));
-    const list=this.isGuest()?animations.filter(s=>!this.isGuestRestrictedLevel(s.level)):animations;
+    const list=this.isGuest()?animations.filter(s=>!this.isGuestRestrictedLevel(s.level,s.seriesId)):animations;
     const results=[];
     for(const s of list.filter(x=>!['coming','locked'].includes(x.status))){
       try{
