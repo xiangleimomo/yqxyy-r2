@@ -69,7 +69,7 @@ const fs=require('fs'),assert=require('assert');
  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('storyfox-subtitle-preferences')).size),32);
  assert.equal(await page.getByLabel('选择字幕轨道',{exact:true}).count(),1);
  await page.locator('.sf-desktop-player-controls .movie-source-trigger').click();
- await page.getByRole('button',{name:'第三方播放器',exact:true}).click();await page.waitForSelector('iframe');assert.equal(await page.locator('iframe').getAttribute('src'),'https://example.test/embed');
+ await page.getByRole('button',{name:'第三方播放器',exact:true}).click();await page.waitForSelector('iframe',{state:'attached'});assert.equal(await page.locator('iframe').getAttribute('src'),'https://example.test/embed');
  await page.evaluate(()=>{const frame=document.querySelector('iframe');window.dispatchEvent(new MessageEvent('message',{origin:'https://untrusted.test',source:frame.contentWindow,data:{type:'PLAYER_EVENT',data:{event:'unavailable'}}}));});
  assert(!(await page.locator('#moviePlayerStatus').innerText()).includes('报告本片暂不可用'));
  await page.evaluate(()=>{const frame=document.querySelector('iframe');window.dispatchEvent(new MessageEvent('message',{origin:'https://example.test',source:frame.contentWindow,data:{type:'PLAYER_EVENT',data:{event:'unavailable'}}}));});
