@@ -1,0 +1,97 @@
+name: Android dubbing isolated test
+on:
+  push:
+    branches: [test/android-dynamic-player]
+    paths: ['.github/workflows/android-dubbing-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compile and sign standalone APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/classes build/dex
+          cat > MainActivity.java <<'JAVA'
+          package com.yqxyy.dubbingtest;
+          import android.app.*;import android.os.*;import android.content.*;import android.content.pm.PackageManager;import android.net.Uri;import android.media.*;import android.view.*;import android.widget.*;import java.io.*;import java.net.*;import java.util.*;import java.util.regex.*;
+          
+          public class MainActivity extends Activity {
+           static final String MOVIE="https://api.obj3.top/hls/movie/950/master.m3u8", TV="https://api.obj3.top/hls/tv/39898/1/1/master.m3u8";
+           static class Cue {long a,b;String text;Cue(long a,long b,String t){this.a=a;this.b=b;this.text=t;}}
+           ArrayList<Cue> cues=new ArrayList<>(); EditText videoUrl,subUrl,startBox,offsetBox; TextView status,caption,clock; SeekBar duck; VideoView video; MediaPlayer vp,voice; MediaRecorder rec; File recording; Handler h=new Handler(); int mode=0,seq=0; long start=0,end=60000; boolean prepared=false,active=false,recordReady=false; float volume=1; String source="";
+           @Override public void onCreate(Bundle b){super.onCreate(b);
+            LinearLayout p=new LinearLayout(this);p.setOrientation(1);p.setPadding(dp(12),dp(6),dp(12),dp(6));setContentView(p);
+            TextView title=new TextView(this);title.setText("趣配音 V0.1 · 功夫熊猫");title.setTextSize(20);p.addView(title);
+            video=new VideoView(this);p.addView(video,new LinearLayout.LayoutParams(-1,dp(190)));
+            caption=new TextView(this);caption.setTextSize(18);caption.setGravity(17);caption.setMinHeight(dp(48));p.addView(caption);
+            clock=new TextView(this);p.addView(clock);
+            ScrollView sc=new ScrollView(this);p.addView(sc,new LinearLayout.LayoutParams(-1,0,1));LinearLayout c=new LinearLayout(this);c.setOrientation(1);sc.addView(c);
+            videoUrl=edit(c,"视频 M3U8",MOVIE);LinearLayout r=row(c);button(r,"电影版",()->videoUrl.setText(MOVIE));button(r,"盖世传奇 S1E1",()->videoUrl.setText(TV));
+            subUrl=edit(c,"可选：英文 VTT / SRT 或字幕播放列表 URL","");
+            r=row(c);button(r,"自动读取英文字幕",()->loadSubs());button(r,"导入字幕文件",()->{Intent i=new Intent(Intent.ACTION_OPEN_DOCUMENT);i.setType("*/*");i.addCategory(Intent.CATEGORY_OPENABLE);startActivityForResult(i,10);});
+            startBox=edit(c,"片段起始秒数","0");offsetBox=edit(c,"字幕校准偏移（秒）","0");
+            r=row(c);button(r,"选对白密集60秒",()->choose());button(r,"停止",()->stop());
+            TextView dl=new TextView(this);dl.setText("对白期间原声：10%（非对白100%）");c.addView(dl);
+            duck=new SeekBar(this);duck.setMax(30);duck.setProgress(10);c.addView(duck);duck.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onProgressChanged(SeekBar s,int v,boolean u){dl.setText("对白期间原声："+v+"%（非对白100%）");}public void onStartTrackingTouch(SeekBar s){}public void onStopTrackingTouch(SeekBar s){}});
+            r=row(c);button(r,"原声试听",()->play(0));button(r,"降音试听",()->play(1));
+            r=row(c);button(r,"开始配音",()->{if(checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED)requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO},9);else play(2);});button(r,"回放作品",()->play(3));
+            status=new TextView(this);status.setTextIsSelectable(true);status.setText("先自动读取字幕。若没有字幕轨，导入与英配版本同步的 SRT/VTT。电影地址按现有规则生成，尚未核验；盖世传奇来自现有数据库。");c.addView(status);
+            video.setOnErrorListener((m,w,e)->{stop();status.setText("视频播放错误 "+w+"/"+e+"；检查来源地址与授权。");return true;});
+            h.post(tick);
+           }
+           int dp(int x){return (int)(x*getResources().getDisplayMetrics().density+.5);}
+           LinearLayout row(LinearLayout p){LinearLayout r=new LinearLayout(this);p.addView(r);return r;}
+           void button(LinearLayout r,String t,Runnable a){Button b=new Button(this);b.setText(t);b.setTextSize(13);r.addView(b,new LinearLayout.LayoutParams(0,-2,1));b.setOnClickListener(v->a.run());}
+           EditText edit(LinearLayout p,String hint,String value){EditText e=new EditText(this);e.setSingleLine(true);e.setTextSize(13);e.setHint(hint);e.setText(value);p.addView(e);return e;}
+           URI safe(String u)throws Exception{URI x=new URI(u.trim());if(!"https".equalsIgnoreCase(x.getScheme())||x.getHost()==null||x.getUserInfo()!=null)throw new IOException("需要有效 HTTPS 地址");return x;}
+           String fetch(URI u)throws Exception{safe(u.toString());javax.net.ssl.HttpsURLConnection c=(javax.net.ssl.HttpsURLConnection)u.toURL().openConnection();c.setConnectTimeout(9000);c.setReadTimeout(9000);c.setInstanceFollowRedirects(false);try{int code=c.getResponseCode();if(code!=200)throw new IOException("HTTP "+code);try(InputStream i=c.getInputStream()){return read(i,2000000);}}finally{c.disconnect();}}
+           String read(InputStream i,int max)throws Exception{ByteArrayOutputStream b=new ByteArrayOutputStream();byte[] x=new byte[8192];int n;while((n=i.read(x))!=-1){b.write(x,0,n);if(b.size()>max)throw new IOException("字幕文件过大");}return b.toString("UTF-8");}
+           static long ms(String x){String[] p=x.replace(',','.').split(":");double t=0;for(String k:p)t=t*60+Double.parseDouble(k);return Math.round(t*1000);}
+           ArrayList<Cue> parse(String txt){ArrayList<Cue> a=new ArrayList<>();String[] l=txt.replace("\r","").split("\n");Pattern pat=Pattern.compile("(\\d{1,3}:\\d{2}(?::\\d{2})?[.,]\\d{3})\\s*-->\\s*(\\d{1,3}:\\d{2}(?::\\d{2})?[.,]\\d{3})");for(int k=0;k<l.length;k++){Matcher m=pat.matcher(l[k]);if(m.find()){long x=ms(m.group(1)),y=ms(m.group(2));StringBuilder t=new StringBuilder();while(k+1<l.length&&!l[k+1].trim().isEmpty()&&!l[k+1].contains("-->")){if(t.length()>0)t.append(" ");t.append(l[++k].replaceAll("<[^>]+>","").trim());}String st=t.toString();if(y>x&&!st.isEmpty()&&!st.matches("(?s)^\\s*(\\[[^]]+\\]|\\([^)]*\\)|[♪♫].*)\\s*$"))a.add(new Cue(x,y,st));}}return a;}
+           String attr(String l,String key){Matcher m=Pattern.compile("(?:[:,])"+key+"=(?:\"([^\"]*)\"|([^,]*))").matcher(l);return m.find()?(m.group(1)!=null?m.group(1):m.group(2)):"";}
+           void loadSubs(){int id=++seq;String v=videoUrl.getText().toString(),s=subUrl.getText().toString().trim();status.setText("读取标准 HLS 字幕轨…");new Thread(()->{try{
+            URI u=safe(s.isEmpty()?v:s);String text=fetch(u);
+            if(s.isEmpty()){String track="";for(String l:text.split("\n"))if(l.startsWith("#EXT-X-MEDIA:")&&"SUBTITLES".equals(attr(l,"TYPE"))){String lang=(attr(l,"LANGUAGE")+" "+attr(l,"NAME")).toLowerCase(Locale.ROOT);if(lang.matches(".*(english|\\ben\\b|en-us|en-gb).*")){track=attr(l,"URI");break;}}if(track.isEmpty())throw new IOException("未发现标准英文字幕轨；请导入同步 SRT/VTT");u=u.resolve(track);text=fetch(u);}
+            ArrayList<Cue> result=new ArrayList<>();boolean segmented=text.contains("#EXTINF");
+            if(segmented){double position=0,duration=0;int count=0;Long ptsBase=null;for(String raw:text.split("\n")){String l=raw.trim();if(l.startsWith("#EXT-X-BYTERANGE")||l.startsWith("#EXT-X-KEY")&&!l.contains("METHOD=NONE"))throw new IOException("暂不支持该字幕分片格式");if(l.startsWith("#EXTINF:")){duration=Double.parseDouble(l.substring(8).split(",")[0]);}else if(!l.isEmpty()&&!l.startsWith("#")){if(position>=600||count++>=100)break;String seg=fetch(u.resolve(l));ArrayList<Cue> batch=parse(seg);long pos=Math.round(position*1000),shift=0;Matcher map=Pattern.compile("LOCAL:([^,\\r\\n]+),MPEGTS:(\\d+)").matcher(seg);if(map.find()){long pts=Long.parseLong(map.group(2))/90-ms(map.group(1));if(ptsBase==null)ptsBase=pts-pos;shift=pts-ptsBase;}else if(!batch.isEmpty()&&batch.get(0).a<pos-5000)shift=pos;for(Cue q:batch)result.add(new Cue(q.a+shift,q.b+shift,q.text));position+=duration;}}
+            }else result=parse(text);
+            final ArrayList<Cue> done=result;final boolean seg=segmented;runOnUiThread(()->{if(id!=seq)return;accept(done,seg?"已读取分段字幕（先核对时间轴；必要时调整偏移）":"已读取字幕");});
+           }catch(Exception e){runOnUiThread(()->{if(id==seq)status.setText("字幕读取失败："+e.getMessage());});}}).start();}
+           void accept(ArrayList<Cue> a,String msg){if(a.isEmpty()){status.setText("没有识别到可用对白字幕");return;}a.sort((x,y)->Long.compare(x.a,y.a));cues=a;choose();status.setText(msg+"；"+a.size()+"条对白。"+status.getText());}
+           @Override protected void onActivityResult(int r,int code,Intent d){super.onActivityResult(r,code,d);if(r==10&&code==RESULT_OK&&d!=null){try(InputStream i=getContentResolver().openInputStream(d.getData())){accept(parse(read(i,4000000)),"已导入本地字幕");}catch(Exception e){status.setText("导入失败："+e.getMessage());}}}
+           long offset(){try{return Math.round(Double.parseDouble(offsetBox.getText().toString())*1000);}catch(Exception e){return 0;}}
+           void choose(){if(cues.isEmpty()){status.setText("还没有字幕，不能判断对白密度");return;}int best=-1;long chosen=0;int j=0;for(int i=0;i<cues.size();i++){long t=Math.max(0,cues.get(i).a-500);if(j<i)j=i;while(j<cues.size()&&cues.get(j).a<t+60000)j++;int n=j-i;if(n>best){best=n;chosen=t;}}startBox.setText(String.format(Locale.US,"%.2f",Math.max(0,chosen+offset())/1000.0));status.setText("推荐60秒：约 "+best+" 条对白，开始 "+startBox.getText()+" 秒。请试听确认字幕同步。");}
+           void stop(){active=false;prepared=false;try{if(rec!=null){try{rec.stop();recordReady=true;}catch(Exception e){recordReady=false;}rec.release();rec=null;}}catch(Exception e){}try{if(voice!=null){voice.release();voice=null;}}catch(Exception e){}try{video.stopPlayback();}catch(Exception e){}vp=null;}
+           void play(int m){if(m>0&&cues.isEmpty()){status.setText("请先读取或导入字幕");return;}if(m==3&&(!recordReady||recording==null||!recording.exists())){status.setText("请先录制作品");return;}stop();mode=m;try{start=Math.max(0,Math.round(Double.parseDouble(startBox.getText().toString())*1000));end=start+60000;source=safe(videoUrl.getText().toString()).toString();if(m==2){recordReady=false;recording=new File(getCacheDir(),"voice.m4a");}video.setOnPreparedListener(mp->{vp=mp;prepared=true;long len=video.getDuration();if(len>0&&end>len)end=len;if(end<=start){stop();status.setText("片段超过视频时长");return;}mp.setOnSeekCompleteListener(p->{if(!prepared)return;mp.setOnSeekCompleteListener(null);try{if(mode==2){rec=new MediaRecorder();rec.setAudioSource(MediaRecorder.AudioSource.MIC);rec.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4);rec.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);rec.setOutputFile(recording.getAbsolutePath());rec.prepare();rec.start();}if(mode==3){voice=new MediaPlayer();voice.setDataSource(recording.getAbsolutePath());voice.prepare();voice.start();}active=true;video.start();status.setText(mode==2?"录音中；建议佩戴耳机，防止原声被麦克风收录。":mode==3?"本地作品回放（不生成新视频文件）":"试听中");}catch(Exception e){stop();status.setText("启动失败："+e.getMessage());}});video.seekTo((int)start);});video.setOnCompletionListener(mp->{stop();status.setText("片段结束");});video.setVideoURI(Uri.parse(source));status.setText("加载视频…");}catch(Exception e){status.setText("播放配置错误："+e.getMessage());}}
+           Runnable tick=new Runnable(){public void run(){if(active&&vp!=null){long t=video.getCurrentPosition();if(t>=end){int m=mode;stop();status.setText(m==2&&recordReady?"录音完成，可回放作品":"60秒片段结束");}else{long off=offset();StringBuilder line=new StringBuilder();boolean spoken=false;for(Cue q:cues){long a=q.a+off,b=q.b+off;if(t>=a-120&&t<=b+100)spoken=true;if(t>=a&&t<=b){if(line.length()>0)line.append("\n");line.append(q.text);}if(a>t+150)break;}float goal=mode!=0&&spoken?duck.getProgress()/100f:1f;volume+=Math.max(-.35f,Math.min(.35f,goal-volume));try{vp.setVolume(volume,volume);}catch(Exception e){}caption.setText(line);clock.setText(String.format(Locale.US,"%.1f / %.1f 秒 ｜ 原声 %.0f%%",Math.max(0,t-start)/1000.0,(end-start)/1000.0,volume*100));}}h.postDelayed(this,50);}};
+           @Override protected void onPause(){super.onPause();stop();}
+           @Override protected void onDestroy(){h.removeCallbacks(tick);stop();super.onDestroy();}
+          }
+          JAVA
+          cat > AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dubbingtest" android:versionCode="1" android:versionName="0.1"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.RECORD_AUDIO"/><application android:label="一起学英语·趣配音测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
+          XML
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT}}"
+          PLATFORM=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
+          BT=$(find "$SDK/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
+          test -f "$PLATFORM"
+          javac -encoding UTF-8 -source 8 -target 8 -classpath "$PLATFORM" -d build/classes MainActivity.java
+          jar cf build/classes.jar -C build/classes .
+          "$BT/d8" --lib "$PLATFORM" --min-api 23 --output build/dex build/classes.jar
+          "$BT/aapt2" link -I "$PLATFORM" --manifest AndroidManifest.xml -o build/unsigned.apk
+          (cd build/dex && zip -j ../unsigned.apk classes.dex)
+          "$BT/zipalign" -f 4 build/unsigned.apk build/aligned.apk
+          keytool -genkeypair -keystore build/test.jks -storepass android -keypass android -alias test -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=YQXYY Local Test"
+          "$BT/apksigner" sign --ks build/test.jks --ks-pass pass:android --key-pass pass:android --out build/yqxyy-dubbing-test.apk build/aligned.apk
+          "$BT/apksigner" verify --verbose build/yqxyy-dubbing-test.apk
+          "$BT/aapt2" dump badging build/yqxyy-dubbing-test.apk
+      - name: Upload test APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: yqxyy-dubbing-test
+          path: build/yqxyy-dubbing-test.apk
+          if-no-files-found: error
