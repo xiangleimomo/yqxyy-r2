@@ -16,7 +16,7 @@ test('Android WebView and native R2 interception consistently use APP_URL host',
   const java=fs.readFileSync('android/app/src/main/java/com/yqxyy/english/MainActivity.java','utf8');
   assert.match(java,/browser\.loadUrl\(BuildConfig\.APP_URL\)/);
   assert.match(java,/R2PublicDataProxy\.intercept\(/);
-  assert.match(java,/new R2DiskCache\(new File\(getCacheDir\(\), \'r2-assets\'\)\)/);
+  assert.match(java,/new R2DiskCache\(new File\(getCacheDir\(\), "r2-assets"\)\)/);
   assert.match(java,/r2DiskCache\)/);
   assert.match(java,/Uri\.parse\(BuildConfig\.APP_URL\)\.getHost\(\)/);
   assert.match(java,/home\.getHost\(\)\.equalsIgnoreCase\(url\.getHost\(\)\)/);
