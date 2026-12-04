@@ -148,10 +148,18 @@ final class R2DiskCache {
                 properties.store(output, "YQXYY R2 cache");
                 output.getFD().sync();
             }
-            if (!temp.renameTo(metadata)) {
+            File backup = new File(directory, id + ".meta.bak");
+            if (backup.exists()) backup.delete();
+            if (metadata.exists() && !metadata.renameTo(backup)) {
                 temp.delete();
                 return;
             }
+            if (!temp.renameTo(metadata)) {
+                if (backup.exists()) backup.renameTo(metadata);
+                temp.delete();
+                return;
+            }
+            if (backup.exists()) backup.delete();
             body.setLastModified(nowMillis);
         } catch (IOException ignored) {
             // The body remains usable even if its freshness timestamp cannot update.
@@ -182,7 +190,12 @@ final class R2DiskCache {
         long total = 0;
         for (File file : entries) total += file.length();
         if (incomingBytes > MAX_TOTAL_BYTES) return false;
-        entries.sort(Comparator.comparingLong(File::lastModified));
+        entries.sort((left, right) -> {
+            boolean leftImage = isImageCacheFile(left);
+            boolean rightImage = isImageCacheFile(right);
+            if (leftImage != rightImage) return leftImage ? -1 : 1;
+            return Long.compare(left.lastModified(), right.lastModified());
+        });
         for (File file : entries) {
             if (total + incomingBytes <= MAX_TOTAL_BYTES) break;
             String name = file.getName();
@@ -193,6 +206,18 @@ final class R2DiskCache {
             total -= bytes;
         }
         return total + incomingBytes <= MAX_TOTAL_BYTES;
+    }
+
+    private boolean isImageCacheFile(File body) {
+        String name = body.getName();
+        String id = name.substring(0, name.length() - 4);
+        File metadata = new File(directory, id + ".meta");
+        try {
+            String key = readProperties(metadata).getProperty("key", "");
+            return isImagePath(key.toLowerCase(java.util.Locale.ROOT));
+        } catch (Exception ignored) {
+            return false;
+        }
     }
 
     private static boolean matchesMime(String key, String mime) {
