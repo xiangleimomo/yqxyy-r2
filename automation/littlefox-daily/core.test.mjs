@@ -228,3 +228,14 @@ test('duplicated /org reading panels match mixed grouped /trans talks exactly',a
  assert.throws(()=>bilingualTextParagraphs(org,bad),/align|incomplete|anchor|translation|differs/);
 });
 
+
+
+test('sequential C-ID derives from the latest verified R2 episode without search',()=>{
+ const episodes=[
+  {episodeId:15,sourceContentId:'C0013411'},
+  {episodeId:16,sourceContentId:'C0013412'}
+ ];
+ assert.equal(nextIdFromEpisodes(episodes,17),'C0013413');
+ assert.equal(nextIdFromEpisodes(episodes,18),'C0013414');
+ assert.equal(nextIdFromEpisodes([{episodeId:16,sourceContentId:'invalid'}],17),null);
+});
