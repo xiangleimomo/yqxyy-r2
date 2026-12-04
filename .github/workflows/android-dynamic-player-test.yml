@@ -16,7 +16,7 @@ jobs:
           set -euo pipefail
           mkdir -p build/classes build/dex
           cat > MainActivity.java <<'JAVA'
-          package com.yqxyy.dynamicplaytest;
+          package com.yqxyy.dynamicplaytest.compare;
           import android.app.*;
           import android.os.*;
           import android.graphics.Color;
@@ -27,7 +27,7 @@ jobs:
           import java.net.URI;
           
           public class MainActivity extends Activity {
-            EditText fixed, domain; TextView status; WebView web;
+            EditText fixed, domain, hls; TextView status; WebView web; VideoView nativeVideo; long started; int generation;
             Spinner line; LinearLayout panel; FrameLayout root;
             View full; WebChromeClient.CustomViewCallback fullCallback;
             String original = "";
@@ -45,12 +45,18 @@ jobs:
               Button a=new Button(this); a.setText("固定地址播放"); buttons.addView(a,new LinearLayout.LayoutParams(0,-2,1)); a.setOnClickListener(v->play(false));
               Button d=new Button(this); d.setText("动态地址播放"); buttons.addView(d,new LinearLayout.LayoutParams(0,-2,1)); d.setOnClickListener(v->play(true));
               Button reset=new Button(this); reset.setText("还原来源域名"); panel.addView(reset); reset.setOnClickListener(v->{try{domain.setText(origin(validate(fixed.getText().toString())));}catch(Exception e){status.setText("请先填入有效 HTTPS 地址");}});
+              hls=new EditText(this); hls.setSingleLine(true); hls.setTextSize(12); hls.setHint("授权 M3U8 或返回 {url} 的 HTTPS 接口"); panel.addView(hls);
+              LinearLayout nativeButtons=new LinearLayout(this); panel.addView(nativeButtons);
+              Button c=new Button(this); c.setText("C 原生播放"); nativeButtons.addView(c,new LinearLayout.LayoutParams(0,-2,1)); c.setOnClickListener(v->playNative(false));
+              Button sample=new Button(this); sample.setText("公开 HLS 样片"); nativeButtons.addView(sample,new LinearLayout.LayoutParams(0,-2,1)); sample.setOnClickListener(v->playNative(true));
               status=new TextView(this); status.setTextSize(12); status.setText("粘贴已授权的嵌入地址后开始对比。"); status.setTextIsSelectable(true); panel.addView(status);
               web=new WebView(this); panel.addView(web,new LinearLayout.LayoutParams(-1,0,1));
+              nativeVideo=new VideoView(this); panel.addView(nativeVideo,new LinearLayout.LayoutParams(-1,0,1)); nativeVideo.setVisibility(View.GONE);
+              MediaController mc=new MediaController(this); mc.setAnchorView(nativeVideo); nativeVideo.setMediaController(mc);
               web.getSettings().setJavaScriptEnabled(true); web.getSettings().setDomStorageEnabled(true); web.getSettings().setAllowFileAccess(false); web.getSettings().setAllowContentAccess(false); web.getSettings().setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
               web.setWebViewClient(new WebViewClient(){
                 @Override public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return !"https".equalsIgnoreCase(r.getUrl().getScheme());}
-                @Override public void onReceivedError(WebView w,WebResourceRequest r,WebResourceError e){if(r.isForMainFrame())status.append("\n页面错误："+e.getDescription());}
+                @Override public void onReceivedError(WebView w,WebResourceRequest r,WebResourceError e){if(r.isForMainFrame() && web.getVisibility()==View.VISIBLE)status.append("\n页面错误："+e.getDescription());}
               });
               web.setWebChromeClient(new WebChromeClient(){
                 @Override public void onShowCustomView(View v,CustomViewCallback c){if(full!=null){c.onCustomViewHidden();return;} full=v;fullCallback=c;panel.setVisibility(View.GONE);root.addView(v,new FrameLayout.LayoutParams(-1,-1));}
@@ -61,6 +67,7 @@ jobs:
             URI validate(String s)throws Exception{URI u=new URI(s.trim());if(!"https".equalsIgnoreCase(u.getScheme())||u.getHost()==null||u.getUserInfo()!=null)throw new Exception("仅允许有效 HTTPS 地址");return u;}
             String origin(URI u){return "https://"+u.getRawAuthority();}
             void play(boolean dynamic){
+              generation++; nativeVideo.stopPlayback(); nativeVideo.setVisibility(View.GONE); web.setVisibility(View.VISIBLE); started=SystemClock.elapsedRealtime();
               try{
                 URI u=validate(fixed.getText().toString()); String source=origin(u);
                 if(domain.getText().toString().trim().isEmpty())domain.setText(source);
@@ -77,12 +84,55 @@ jobs:
                 web.loadDataWithBaseURL("https://appassets.androidplatform.net/", "<!doctype html><html><meta name='viewport' content='width=device-width, initial-scale=1'><body style='margin:0;background:#000'><iframe src=\""+safe+"\" allow='fullscreen; autoplay; encrypted-media' allowfullscreen style='border:0;width:100vw;height:100vh'></iframe></body></html>","text/html","UTF-8",null);
               }catch(Exception e){status.setText("配置错误："+e.getMessage());}
             }
-            @Override public void onBackPressed(){if(full!=null){root.removeView(full);full=null;panel.setVisibility(View.VISIBLE);fullCallback.onCustomViewHidden();}else if(web.canGoBack())web.goBack();else super.onBackPressed();}
-            @Override protected void onDestroy(){web.destroy();super.onDestroy();}
+            void playNative(boolean sample){
+            final int ticket=++generation;
+            web.stopLoading(); web.loadUrl("about:blank"); web.setVisibility(View.GONE);
+            nativeVideo.stopPlayback(); nativeVideo.setVisibility(View.VISIBLE);
+            started=SystemClock.elapsedRealtime();
+            final String input=sample?"https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8":hls.getText().toString().trim();
+            status.setText(sample?"C：公开样片（不是千与千寻）":"C：正在获取授权地址");
+            new Thread(()->{
+              try{
+                URI u=validate(input);
+                String videoUrl=input;
+                if(!u.getPath().toLowerCase(java.util.Locale.ROOT).endsWith(".m3u8")){
+                  javax.net.ssl.HttpsURLConnection conn=(javax.net.ssl.HttpsURLConnection)u.toURL().openConnection();
+                  conn.setConnectTimeout(10000);conn.setReadTimeout(10000);conn.setInstanceFollowRedirects(false);
+                  conn.setRequestProperty("Accept","application/json");
+                  try{
+                    int code=conn.getResponseCode();if(code!=200)throw new Exception("接口 HTTP "+code);
+                    java.io.ByteArrayOutputStream bytes=new java.io.ByteArrayOutputStream();
+                    try(java.io.InputStream in=conn.getInputStream()){
+                      byte[] buf=new byte[4096];int n;while((n=in.read(buf))!=-1){bytes.write(buf,0,n);if(bytes.size()>65536)throw new Exception("接口响应过大");}
+                    }
+                    videoUrl=new org.json.JSONObject(bytes.toString("UTF-8")).getString("url");
+                  }finally{conn.disconnect();}
+                }
+                URI media=validate(videoUrl);
+                if(!media.getPath().toLowerCase(java.util.Locale.ROOT).endsWith(".m3u8"))throw new Exception("接口需返回 HTTPS M3U8 地址");
+                final String resolved=videoUrl;
+                runOnUiThread(()->{
+                  if(ticket!=generation||isFinishing())return;
+                  status.setText("C：地址获取完成 "+(SystemClock.elapsedRealtime()-started)+" ms；正在准备视频");
+                  nativeVideo.setOnPreparedListener(mp->{if(ticket!=generation)return;status.append("\n播放器准备完成："+(SystemClock.elapsedRealtime()-started)+" ms");nativeVideo.start();});
+                  nativeVideo.setOnInfoListener((mp,what,extra)->{
+                    if(ticket!=generation)return false;
+                    if(what==android.media.MediaPlayer.MEDIA_INFO_VIDEO_RENDERING_START)status.append("\n首帧："+(SystemClock.elapsedRealtime()-started)+" ms");
+                    if(what==android.media.MediaPlayer.MEDIA_INFO_BUFFERING_START)status.append("\n缓冲开始");
+                    return false;
+                  });
+                  nativeVideo.setOnErrorListener((mp,what,extra)->{if(ticket==generation)status.append("\n原生播放失败："+what+"/"+extra);return true;});
+                  nativeVideo.setVideoURI(Uri.parse(resolved));
+                });
+              }catch(Exception e){runOnUiThread(()->{if(ticket==generation)status.setText("C：地址获取失败："+e.getMessage());});}
+            }).start();
+          }
+          @Override public void onBackPressed(){if(full!=null){root.removeView(full);full=null;panel.setVisibility(View.VISIBLE);fullCallback.onCustomViewHidden();}else if(web.canGoBack())web.goBack();else super.onBackPressed();}
+            @Override protected void onDestroy(){generation++;nativeVideo.stopPlayback();web.destroy();super.onDestroy();}
           }
           JAVA
           cat > AndroidManifest.xml <<'XML'
-          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dynamicplaytest" android:versionCode="1" android:versionName="0.1"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><application android:label="一起学英语·播放测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dynamicplaytest.compare" android:versionCode="1" android:versionName="0.2"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><application android:label="一起学英语·播放测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
           XML
           SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT}}"
           PLATFORM=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
