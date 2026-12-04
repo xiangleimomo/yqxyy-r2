@@ -1,0 +1,88 @@
+name: Android PONE dubbing isolated test
+on:
+  push:
+    branches: [test/android-dynamic-player]
+    paths: ['.github/workflows/android-pone-dubbing-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compile and sign standalone APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/classes build/dex
+          cat > MainActivity.java <<'JAVA'
+          package com.yqxyy.ponedubbingtest;
+          import android.app.*;import android.os.*;import android.content.*;import android.content.pm.PackageManager;import android.media.*;import android.net.Uri;import android.view.*;import android.widget.*;import java.io.*;import java.net.*;import java.util.Locale;
+          
+          public class MainActivity extends Activity {
+           static final String URL_A="https://u.pone.rs/csmvluuw.mp4";
+           static final String URL_B="https://u.pone.rs/wznmqkfj.mp4";
+           VideoView video; MediaController controller; TextView status,clock,now; SeekBar seek; Handler handler=new Handler();
+           MediaRecorder recorder; MediaPlayer voice; File voiceFile; String currentUrl="",recordedUrl=""; int currentClip=0; boolean prepared=false,seeking=false,recorded=false,pendingReplay=false,voiceReady=false; long duration=0,recordStart=0;
+           @Override public void onCreate(Bundle b){super.onCreate(b);
+            LinearLayout root=new LinearLayout(this);root.setOrientation(1);root.setPadding(dp(10),dp(6),dp(10),dp(6));setContentView(root);
+            TextView title=new TextView(this);title.setText("PONE 直链趣配音测试");title.setTextSize(21);root.addView(title);
+            TextView desc=new TextView(this);desc.setText("功夫熊猫 · 两段 MP4 直链 · 独立测试版");desc.setTextSize(13);root.addView(desc);
+            video=new VideoView(this);root.addView(video,new LinearLayout.LayoutParams(-1,dp(210)));
+            controller=new MediaController(this);controller.setAnchorView(video);video.setMediaController(controller);
+            video.setOnPreparedListener(mp->{prepared=true;duration=video.getDuration();seek.setMax((int)Math.min(Integer.MAX_VALUE,duration));clock.setText("时长："+fmt(duration));status.setText("视频已加载，可播放、暂停和拖动进度。");if(pendingReplay){video.seekTo(0);startReplayIfReady();}});
+            video.setOnCompletionListener(mp->{if(recorder!=null)stopRecording();status.setText("视频播放完成。");});
+            video.setOnErrorListener((mp,what,extra)->{prepared=false;status.setText("播放失败：what="+what+"，extra="+extra+"。请查看链接检测结果。");return true;});
+            seek=new SeekBar(this);root.addView(seek);seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onProgressChanged(SeekBar s,int p,boolean u){if(u)clock.setText(fmt(p)+" / "+fmt(duration));}public void onStartTrackingTouch(SeekBar s){seeking=true;}public void onStopTrackingTouch(SeekBar s){seeking=false;if(prepared)video.seekTo(s.getProgress());}});
+            now=new TextView(this);now.setText("当前素材：未选择");root.addView(now);
+            LinearLayout r=row(root);button(r,"素材 A",()->load(1));button(r,"素材 B",()->load(2));button(r,"检测两个链接",()->checkLinks());
+            r=row(root);button(r,"暂停 / 继续",()->{if(!prepared)return;if(video.isPlaying())video.pause();else video.start();});button(r,"回到开头",()->{if(prepared)video.seekTo(0);});button(r,"快退 5 秒",()->jump(-5000));button(r,"快进 5 秒",()->jump(5000));
+            TextView recordTitle=new TextView(this);recordTitle.setText("配音录制（建议戴耳机，避免原视频声音进入麦克风）");recordTitle.setTextSize(14);root.addView(recordTitle);
+            r=row(root);button(r,"开始录音并播放",()->{if(checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED){requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO},9);}else startRecording();});button(r,"结束录音",()->stopRecording());
+            r=row(root);button(r,"同步回放配音",()->replayRecording());button(r,"停止回放",()->stopVoice());
+            clock=new TextView(this);root.addView(clock);status=new TextView(this);status.setTextIsSelectable(true);status.setText("点击素材 A 或 B 测试直链播放。链接检测可查看 HTTP 状态、Content-Type 和 Range 支持。");root.addView(status);
+            TextView note=new TextView(this);note.setTextSize(12);note.setText("本测试只使用你提供的 PONE 地址，不上传或修改主站资源。A/B 仅代表两条素材，不预设哪条是原声或消音。录音仅保存在本机临时目录。");root.addView(note);
+            voiceFile=new File(getCacheDir(),"pone-dubbing.m4a");handler.post(tick);
+           }
+           int dp(int x){return (int)(x*getResources().getDisplayMetrics().density+.5f);}
+           LinearLayout row(LinearLayout p){LinearLayout r=new LinearLayout(this);p.addView(r);return r;}
+           void button(LinearLayout r,String t,Runnable a){Button b=new Button(this);b.setText(t);b.setTextSize(12);r.addView(b,new LinearLayout.LayoutParams(0,-2,1));b.setOnClickListener(v->a.run());}
+           void load(int n){stopRecording();stopVoice();pendingReplay=false;currentClip=n;currentUrl=n==1?URL_A:URL_B;prepared=false;duration=0;seek.setProgress(0);now.setText("当前素材："+(n==1?"A":"B")+" · "+currentUrl);status.setText("正在加载 MP4 直链…");try{video.setVideoURI(Uri.parse(currentUrl));}catch(Exception e){status.setText("地址格式错误："+e.getMessage());}}
+           void jump(int delta){if(prepared){int p=(int)Math.max(0,Math.min(duration,video.getCurrentPosition()+delta));video.seekTo(p);}}
+           void checkLinks(){status.setText("正在检测 PONE 两条直链…");new Thread(()->{String a=probe(URL_A),b=probe(URL_B);runOnUiThread(()->status.setText("素材 A：\n"+a+"\n\n素材 B：\n"+b));}).start();}
+           String probe(String u){HttpURLConnection c=null;try{c=(HttpURLConnection)new URL(u).openConnection();c.setConnectTimeout(12000);c.setReadTimeout(12000);c.setInstanceFollowRedirects(true);c.setRequestProperty("Range","bytes=0-1");c.setRequestProperty("User-Agent","Mozilla/5.0 Android PONE-Dubbing-Test");c.connect();int code=c.getResponseCode();return "HTTP "+code+"\nContent-Type: "+c.getContentType()+"\nContent-Length: "+c.getHeaderField("Content-Length")+"\nAccept-Ranges: "+c.getHeaderField("Accept-Ranges")+"\nContent-Range: "+c.getHeaderField("Content-Range")+"\n最终地址域名: "+new URL(c.getURL().toString()).getHost();}catch(Exception e){return "连接失败："+e.getClass().getSimpleName()+" · "+e.getMessage();}finally{if(c!=null)c.disconnect();}}
+           void startRecording(){if(!prepared||currentUrl.isEmpty()){status.setText("请先加载并播放一段素材。");return;}stopVoice();try{if(recorder!=null)return;recorded=false;recordedUrl=currentUrl;recorder=new MediaRecorder();recorder.setAudioSource(MediaRecorder.AudioSource.MIC);recorder.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4);recorder.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);recorder.setAudioEncodingBitRate(128000);recorder.setAudioSamplingRate(44100);recorder.setOutputFile(voiceFile.getAbsolutePath());recorder.prepare();recorder.start();recordStart=SystemClock.elapsedRealtime();video.seekTo(0);video.start();status.setText("录音中：视频从头开始播放。结束后可同步回放。");}catch(Exception e){if(recorder!=null){try{recorder.release();}catch(Exception ignored){}recorder=null;}status.setText("无法开始录音："+e.getMessage());}}
+           void stopRecording(){if(recorder==null)return;try{recorder.stop();recorded=true;status.setText("录音已保存到本机临时目录，可点击“同步回放配音”。");}catch(Exception e){recorded=false;status.setText("录音未能保存，可能录制时间太短："+e.getMessage());}finally{try{recorder.release();}catch(Exception ignored){}recorder=null;}}
+           void stopVoice(){pendingReplay=false;voiceReady=false;if(voice!=null){try{voice.stop();}catch(Exception ignored){}try{voice.release();}catch(Exception ignored){}voice=null;}if(prepared)video.pause();}
+           void replayRecording(){if(!recorded||!voiceFile.exists()){status.setText("请先录制一段配音。");return;}if(!recordedUrl.equals(currentUrl)){int n=recordedUrl.equals(URL_A)?1:2;load(n);}stopVoice();pendingReplay=true;try{voice=new MediaPlayer();voice.setDataSource(voiceFile.getAbsolutePath());voice.setOnPreparedListener(mp->{voiceReady=true;startReplayIfReady();});voice.setOnErrorListener((mp,w,e)->{status.setText("录音回放失败："+w+"/"+e);return true;});voice.prepareAsync();status.setText("正在准备同步回放…");if(!prepared)video.setVideoURI(Uri.parse(recordedUrl));else video.seekTo(0);}catch(Exception e){status.setText("回放准备失败："+e.getMessage());}}
+           void startReplayIfReady(){if(!pendingReplay||!prepared||!voiceReady||voice==null)return;try{video.seekTo(0);video.start();voice.start();pendingReplay=false;status.setText("配音与视频同步回放中。");}catch(Exception e){status.setText("同步回放失败："+e.getMessage());}}
+           String fmt(long ms){return String.format(Locale.US,"%d:%02d",ms/60000,(ms/1000)%60);}
+           Runnable tick=new Runnable(){public void run(){if(prepared&&!seeking){int p=video.getCurrentPosition();seek.setProgress(p);clock.setText(fmt(p)+" / "+fmt(duration));}if(recorder!=null){long sec=(SystemClock.elapsedRealtime()-recordStart)/1000;status.setText("录音中："+sec+" 秒");}handler.postDelayed(this,250);}};
+           @Override public void onRequestPermissionsResult(int r,String[] p,int[] g){super.onRequestPermissionsResult(r,p,g);if(r==9&&g.length>0&&g[0]==PackageManager.PERMISSION_GRANTED)status.setText("麦克风已授权，请再次点击开始录音。");}
+           @Override protected void onPause(){super.onPause();stopRecording();stopVoice();if(video!=null)video.pause();}
+           @Override protected void onDestroy(){handler.removeCallbacks(tick);stopRecording();stopVoice();if(video!=null)video.stopPlayback();super.onDestroy();}
+          }
+          JAVA
+          cat > AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.ponedubbingtest" android:versionCode="1" android:versionName="0.1"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.RECORD_AUDIO"/><application android:label="一起学英语·PONE配音测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
+          XML
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT}}"
+          PLATFORM=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
+          BT=$(find "$SDK/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
+          test -f "$PLATFORM"
+          javac -encoding UTF-8 -source 8 -target 8 -classpath "$PLATFORM" -d build/classes MainActivity.java
+          jar cf build/classes.jar -C build/classes .
+          "$BT/d8" --lib "$PLATFORM" --min-api 23 --output build/dex build/classes.jar
+          "$BT/aapt2" link -I "$PLATFORM" --manifest AndroidManifest.xml -o build/unsigned.apk
+          (cd build/dex && zip -j ../unsigned.apk classes.dex)
+          "$BT/zipalign" -f 4 build/unsigned.apk build/aligned.apk
+          keytool -genkeypair -keystore build/test.jks -storepass android -keypass android -alias test -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=YQXYY PONE Test"
+          "$BT/apksigner" sign --ks build/test.jks --ks-pass pass:android --key-pass pass:android --out build/yqxyy-pone-dubbing-test.apk build/aligned.apk
+          "$BT/apksigner" verify --verbose build/yqxyy-pone-dubbing-test.apk
+          "$BT/aapt2" dump badging build/yqxyy-pone-dubbing-test.apk
+      - name: Upload test APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: yqxyy-pone-dubbing-test
+          path: build/yqxyy-pone-dubbing-test.apk
+          if-no-files-found: error
