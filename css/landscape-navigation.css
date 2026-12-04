@@ -1,0 +1,19 @@
+.sf-landscape-drawer,.sf-landscape-handle,.sf-landscape-backdrop{display:none}
+body.sf-landscape-nav{padding-bottom:0}
+.sf-landscape-nav .sf-landscape-drawer{display:flex;position:fixed;inset:0 auto 0 0;width:min(260px,80vw);box-sizing:border-box;z-index:110;padding:12px max(12px,env(safe-area-inset-left));flex-direction:column;overflow-y:auto;overscroll-behavior:contain;background:#f4f8ff;box-shadow:8px 0 32px #17325230;transform:translateX(-105%);transition:transform .2s ease}
+.sf-landscape-nav.sf-landscape-nav-open .sf-landscape-drawer{transform:translateX(0)}
+.sf-landscape-nav .sf-landscape-handle{display:block;position:fixed;left:0;top:42%;width:20px;height:68px;z-index:109;border:0;border-radius:0 10px 10px 0;background:#dcecffbb;color:#2771a9;font-size:25px;touch-action:manipulation}
+.sf-landscape-nav.sf-landscape-nav-open .sf-landscape-handle{visibility:hidden}
+.sf-landscape-nav.sf-landscape-nav-open .sf-landscape-backdrop{display:block;position:fixed;inset:0;z-index:108;border:0;background:#14294533}
+.sf-landscape-nav .sf-landscape-close{display:block;align-self:flex-end;border:0;background:transparent;color:#3e6385;min-height:36px;min-width:36px;font-size:28px;cursor:pointer}
+.sf-landscape-nav .sf-landscape-drawer .sf-app-header{position:static;padding:14px 10px;border-radius:18px;flex:none}
+.sf-landscape-nav .sf-landscape-drawer .sf-app-header-row{flex-direction:column;gap:8px;text-align:center}
+.sf-landscape-nav .sf-landscape-drawer .sf-app-brand{flex:none}
+.sf-landscape-nav .sf-landscape-drawer .sf-app-points,.sf-landscape-nav .sf-landscape-drawer .sf-app-search-toggle{margin:0}
+.sf-landscape-nav .sf-landscape-drawer .sf-app-bottom{position:static;display:flex;flex-direction:column;transform:none;width:100%;padding:10px 0;margin:12px 0 0;border:0;border-radius:16px;flex:none}
+.sf-landscape-nav .sf-landscape-drawer .sf-app-bottom a{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;padding:12px 20px;min-height:44px;box-sizing:border-box;flex:none}
+.sf-landscape-nav .sf-landscape-drawer .search-box{width:100%;box-sizing:border-box;min-width:0}
+.sf-landscape-nav .sf-landscape-drawer .search-box input{min-width:0;width:100%}
+.sf-landscape-handle[hidden],.sf-landscape-drawer[hidden]{display:none!important}
+.flipbook-active .sf-landscape-handle{display:none!important}
+@media(prefers-reduced-motion:reduce){.sf-landscape-nav .sf-landscape-drawer{transition:none}}
