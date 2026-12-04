@@ -23,6 +23,7 @@ import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import java.io.IOException;
+import java.io.File;
 import java.io.InputStream;
 import java.io.ByteArrayInputStream;
 import java.util.Collections;
@@ -59,6 +60,7 @@ public class MainActivity extends Activity {
     }
     private static final int ASK_MIC = 1202;
     private WebView browser;
+    private R2DiskCache r2DiskCache;
     private DlnaCast dlna;
     private FrameLayout root;
     private TextView errorPanel;
@@ -147,6 +149,8 @@ public class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        // Android's app cache directory is OS-managed and does not touch user data.
+        r2DiskCache = new R2DiskCache(new File(getCacheDir(), "r2-assets"));
         getWindow().setStatusBarColor(Color.WHITE);
         getWindow().setNavigationBarColor(Color.WHITE);
         getWindow().getDecorView().setSystemUiVisibility(
@@ -184,6 +188,8 @@ public class MainActivity extends Activity {
             .trim();
         settings.setUserAgentString(mediaUserAgent + " YQXYYAndroid/1.5");
         settings.setDomStorageEnabled(true);
+        // Use normal HTTP caching; never force-cache media streams or HLS segments.
+        settings.setCacheMode(WebSettings.LOAD_DEFAULT);
         settings.setDatabaseEnabled(true);
         settings.setMediaPlaybackRequiresUserGesture(false);
         settings.setJavaScriptCanOpenWindowsAutomatically(false);
@@ -210,7 +216,7 @@ public class MainActivity extends Activity {
                 // Serve course catalogue and media straight from public R2,
                 // preserving same-origin URLs for the bundled Android website.
                 WebResourceResponse directR2 = R2PublicDataProxy.intercept(
-                    request, Uri.parse(BuildConfig.APP_URL).getHost());
+                    request, Uri.parse(BuildConfig.APP_URL).getHost(), r2DiskCache);
                 if (directR2 != null) return directR2;
                 // TMDB landscape backdrop metadata is resolved by the APK,
                 // not by Netlify, while retaining the webpage's same-origin
