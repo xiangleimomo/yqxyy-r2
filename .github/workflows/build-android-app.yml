@@ -12,6 +12,8 @@ on:
       - 'js/app-updates.js'
       - 'js/mobile-app.js'
       - 'css/mobile-app.css'
+      - 'css/landscape-navigation.css'
+      - 'js/landscape-navigation.js'
       - 'netlify/functions/movie-tv-seasons.js'
       - 'netlify/functions/source-explorer-api.js'
       - 'source-lab/subtitle-service.cjs'
@@ -89,6 +91,7 @@ jobs:
           node --check js/desktop-player.js
           node --check js/app.js
           node --check js/mobile-app.js
+          node --check js/landscape-navigation.js
           node --check js/app-updates.js
           node --check netlify/functions/movie-tv-seasons.js
           node --check netlify/functions/movie-backdrop.js
