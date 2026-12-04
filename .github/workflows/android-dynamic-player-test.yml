@@ -16,7 +16,7 @@ jobs:
           set -euo pipefail
           mkdir -p build/classes build/dex
           cat > MainActivity.java <<'JAVA'
-          package com.yqxyy.dynamicplaytest.diagnostics;
+          package com.yqxyy.dynamicplaytest.prefilled;
           import android.app.*;
           import android.os.*;
           import android.graphics.Color;
@@ -45,7 +45,7 @@ jobs:
               Button a=new Button(this); a.setText("固定地址播放"); buttons.addView(a,new LinearLayout.LayoutParams(0,-2,1)); a.setOnClickListener(v->play(false));
               Button d=new Button(this); d.setText("动态地址播放"); buttons.addView(d,new LinearLayout.LayoutParams(0,-2,1)); d.setOnClickListener(v->play(true));
               Button reset=new Button(this); reset.setText("还原来源域名"); panel.addView(reset); reset.setOnClickListener(v->{try{domain.setText(origin(validate(fixed.getText().toString())));}catch(Exception e){status.setText("请先填入有效 HTTPS 地址");}});
-              hls=new EditText(this); hls.setSingleLine(true); hls.setTextSize(12); hls.setHint("授权 M3U8 或返回 {url} 的 HTTPS 接口"); panel.addView(hls);
+              hls=new EditText(this); hls.setSingleLine(true); hls.setTextSize(12); hls.setHint("授权 M3U8 或返回 {url} 的 HTTPS 接口"); hls.setText("https://example.invalid/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/master.m3u8"); panel.addView(hls);
               LinearLayout nativeButtons=new LinearLayout(this); panel.addView(nativeButtons);
               Button c=new Button(this); c.setText("C 原生播放"); nativeButtons.addView(c,new LinearLayout.LayoutParams(0,-2,1)); c.setOnClickListener(v->playNative(false));
               Button sample=new Button(this); sample.setText("公开 HLS 样片"); nativeButtons.addView(sample,new LinearLayout.LayoutParams(0,-2,1)); sample.setOnClickListener(v->playNative(true));
@@ -178,7 +178,7 @@ jobs:
           }
           JAVA
           cat > AndroidManifest.xml <<'XML'
-          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dynamicplaytest.diagnostics" android:versionCode="1" android:versionName="0.3"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><application android:label="一起学英语·播放测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dynamicplaytest.prefilled" android:versionCode="1" android:versionName="0.4"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><application android:label="一起学英语·播放测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
           XML
           SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT}}"
           PLATFORM=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
@@ -194,6 +194,13 @@ jobs:
           "$BT/apksigner" sign --ks build/test.jks --ks-pass pass:android --key-pass pass:android --out build/yqxyy-dynamic-player-test.apk build/aligned.apk
           "$BT/apksigner" verify --verbose build/yqxyy-dynamic-player-test.apk
           "$BT/aapt2" dump badging build/yqxyy-dynamic-player-test.apk
+          cp "$BT/lib/apksigner.jar" build/apksigner.jar
+      - name: Upload local signing utility
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-signing-utility
+          path: build/apksigner.jar
+          if-no-files-found: error
       - name: Upload test APK
         uses: actions/upload-artifact@v4
         with:
