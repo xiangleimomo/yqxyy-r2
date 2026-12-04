@@ -1,4 +1,4 @@
-name: Android dynamic player isolated test
+name: Android PONE dubbing isolated test
 on:
   push:
     branches: [test/android-dynamic-player]
@@ -16,169 +16,29 @@ jobs:
           set -euo pipefail
           mkdir -p build/classes build/dex
           cat > MainActivity.java <<'JAVA'
-          package com.yqxyy.dynamicplaytest.prefilled;
-          import android.app.*;
-          import android.os.*;
-          import android.graphics.Color;
-          import android.view.*;
-          import android.webkit.*;
-          import android.widget.*;
-          import android.net.Uri;
-          import java.net.URI;
-          
+          package com.yqxyy.ponedubbingtest;
+          import android.app.*;import android.os.*;import android.content.*;import android.content.pm.PackageManager;import android.media.*;import android.net.Uri;import android.view.*;import android.widget.*;import java.io.*;import java.net.*;import java.util.Locale;
           public class MainActivity extends Activity {
-            EditText fixed, domain, hls; TextView status; WebView web; VideoView nativeVideo; long started; int generation;
-            Spinner line; LinearLayout panel; FrameLayout root;
-            View full; WebChromeClient.CustomViewCallback fullCallback;
-            String original = "";
-            @Override public void onCreate(Bundle b) {
-              super.onCreate(b);
-              root=new FrameLayout(this); panel=new LinearLayout(this);
-              panel.setOrientation(LinearLayout.VERTICAL); panel.setPadding(dp(12),dp(10),dp(12),0);
-              root.addView(panel); setContentView(root);
-              TextView title=new TextView(this); title.setText("一起学英语 · 动态播放测试"); title.setTextSize(21); panel.addView(title);
-              TextView sub=new TextView(this); sub.setText("千与千寻（DUB）｜独立测试，不访问正式数据库"); panel.addView(sub);
-              fixed=new EditText(this); fixed.setSingleLine(true); fixed.setHint("粘贴现有 HD-2 HTTPS 嵌入地址"); fixed.setTextSize(13); fixed.setText(getPreferences(0).getString("fixed","")); panel.addView(fixed);
-              domain=new EditText(this); domain.setSingleLine(true); domain.setHint("动态模式域名，例如 https://example.com"); domain.setTextSize(13); domain.setText(getPreferences(0).getString("domain","")); panel.addView(domain);
-              line=new Spinner(this); line.setAdapter(new ArrayAdapter<String>(this,android.R.layout.simple_spinner_dropdown_item,new String[]{"HD-2","HD-1"})); panel.addView(line);
-              LinearLayout buttons=new LinearLayout(this); panel.addView(buttons);
-              Button a=new Button(this); a.setText("固定地址播放"); buttons.addView(a,new LinearLayout.LayoutParams(0,-2,1)); a.setOnClickListener(v->play(false));
-              Button d=new Button(this); d.setText("动态地址播放"); buttons.addView(d,new LinearLayout.LayoutParams(0,-2,1)); d.setOnClickListener(v->play(true));
-              Button reset=new Button(this); reset.setText("还原来源域名"); panel.addView(reset); reset.setOnClickListener(v->{try{domain.setText(origin(validate(fixed.getText().toString())));}catch(Exception e){status.setText("请先填入有效 HTTPS 地址");}});
-              hls=new EditText(this); hls.setSingleLine(true); hls.setTextSize(12); hls.setHint("授权 M3U8 或返回 {url} 的 HTTPS 接口"); hls.setText("https://example.invalid/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/master.m3u8"); panel.addView(hls);
-              LinearLayout nativeButtons=new LinearLayout(this); panel.addView(nativeButtons);
-              Button c=new Button(this); c.setText("C 原生播放"); nativeButtons.addView(c,new LinearLayout.LayoutParams(0,-2,1)); c.setOnClickListener(v->playNative(false));
-              Button sample=new Button(this); sample.setText("公开 HLS 样片"); nativeButtons.addView(sample,new LinearLayout.LayoutParams(0,-2,1)); sample.setOnClickListener(v->playNative(true));
-              Button diag=new Button(this); diag.setText("检测域名 / HTTPS / M3U8"); panel.addView(diag); diag.setOnClickListener(v->diagnose());
-              status=new TextView(this); status.setTextSize(12); status.setText("粘贴已授权的嵌入地址后开始对比。"); status.setTextIsSelectable(true); panel.addView(status);
-              web=new WebView(this); panel.addView(web,new LinearLayout.LayoutParams(-1,0,1));
-              nativeVideo=new VideoView(this); panel.addView(nativeVideo,new LinearLayout.LayoutParams(-1,0,1)); nativeVideo.setVisibility(View.GONE);
-              MediaController mc=new MediaController(this); mc.setAnchorView(nativeVideo); nativeVideo.setMediaController(mc);
-              web.getSettings().setJavaScriptEnabled(true); web.getSettings().setDomStorageEnabled(true); web.getSettings().setAllowFileAccess(false); web.getSettings().setAllowContentAccess(false); web.getSettings().setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
-              web.setWebViewClient(new WebViewClient(){
-                @Override public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return !"https".equalsIgnoreCase(r.getUrl().getScheme());}
-                @Override public void onReceivedError(WebView w,WebResourceRequest r,WebResourceError e){if(r.isForMainFrame() && web.getVisibility()==View.VISIBLE)status.append("\n页面错误："+e.getDescription());}
-              });
-              web.setWebChromeClient(new WebChromeClient(){
-                @Override public void onShowCustomView(View v,CustomViewCallback c){if(full!=null){c.onCustomViewHidden();return;} full=v;fullCallback=c;panel.setVisibility(View.GONE);root.addView(v,new FrameLayout.LayoutParams(-1,-1));}
-                @Override public void onHideCustomView(){if(full!=null){root.removeView(full);full=null;panel.setVisibility(View.VISIBLE);fullCallback.onCustomViewHidden();}}
-              });
-            }
-            int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
-            URI validate(String s)throws Exception{URI u=new URI(s.trim());if(!"https".equalsIgnoreCase(u.getScheme())||u.getHost()==null||u.getUserInfo()!=null)throw new Exception("仅允许有效 HTTPS 地址");return u;}
-            String origin(URI u){return "https://"+u.getRawAuthority();}
-            void play(boolean dynamic){
-              generation++; nativeVideo.stopPlayback(); nativeVideo.setVisibility(View.GONE); web.setVisibility(View.VISIBLE); started=SystemClock.elapsedRealtime();
-              try{
-                URI u=validate(fixed.getText().toString()); String source=origin(u);
-                if(domain.getText().toString().trim().isEmpty())domain.setText(source);
-                URI host=validate(domain.getText().toString());
-                if((host.getRawPath()!=null&&!host.getRawPath().isEmpty()&&!"/".equals(host.getRawPath()))||host.getRawQuery()!=null||host.getRawFragment()!=null)throw new Exception("来源域名不能包含路径或参数");
-                String q=u.getRawQuery(); if(q==null||!q.matches("(^|.*&)v=[12](&.*|$)"))throw new Exception("测试地址需包含 v=1 或 v=2 线路参数");
-                String query=q.replaceFirst("(^|&)v=[12](?=&|$)","$1v="+(line.getSelectedItemPosition()==0?"2":"1"));
-                String relative=u.getRawPath()+"?"+query+(u.getRawFragment()==null?"":"#"+u.getRawFragment());
-                String control=source+relative; String generated=origin(host)+relative;
-                String url=dynamic?generated:control; validate(url);
-                getPreferences(0).edit().putString("fixed",u.toString()).putString("domain",origin(host)).apply();
-                status.setText((dynamic?"动态":"固定")+" ｜ "+line.getSelectedItem()+"\n"+url+"\n与固定地址："+(generated.equals(control)?"一致":"不同"));
-                String safe=url.replace("&","&amp;").replace("\"","&quot;").replace("<","&lt;").replace(">","&gt;");
-                web.loadDataWithBaseURL("https://appassets.androidplatform.net/", "<!doctype html><html><meta name='viewport' content='width=device-width, initial-scale=1'><body style='margin:0;background:#000'><iframe src=\""+safe+"\" allow='fullscreen; autoplay; encrypted-media' allowfullscreen style='border:0;width:100vw;height:100vh'></iframe></body></html>","text/html","UTF-8",null);
-              }catch(Exception e){status.setText("配置错误："+e.getMessage());}
-            }
-            void playNative(boolean sample){
-            final int ticket=++generation;
-            web.stopLoading(); web.loadUrl("about:blank"); web.setVisibility(View.GONE);
-            nativeVideo.stopPlayback(); nativeVideo.setVisibility(View.VISIBLE);
-            started=SystemClock.elapsedRealtime();
-            final String input=sample?"https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8":hls.getText().toString().trim();
-            status.setText(sample?"C：公开样片（不是千与千寻）":"C：正在获取授权地址");
-            new Thread(()->{
-              try{
-                URI u=validate(input);
-                String videoUrl=input;
-                if(!u.getPath().toLowerCase(java.util.Locale.ROOT).endsWith(".m3u8")){
-                  javax.net.ssl.HttpsURLConnection conn=(javax.net.ssl.HttpsURLConnection)u.toURL().openConnection();
-                  conn.setConnectTimeout(10000);conn.setReadTimeout(10000);conn.setInstanceFollowRedirects(false);
-                  conn.setRequestProperty("Accept","application/json");
-                  try{
-                    int code=conn.getResponseCode();if(code!=200)throw new Exception("接口 HTTP "+code);
-                    java.io.ByteArrayOutputStream bytes=new java.io.ByteArrayOutputStream();
-                    try(java.io.InputStream in=conn.getInputStream()){
-                      byte[] buf=new byte[4096];int n;while((n=in.read(buf))!=-1){bytes.write(buf,0,n);if(bytes.size()>65536)throw new Exception("接口响应过大");}
-                    }
-                    videoUrl=new org.json.JSONObject(bytes.toString("UTF-8")).getString("url");
-                  }finally{conn.disconnect();}
-                }
-                URI media=validate(videoUrl);
-                if(!media.getPath().toLowerCase(java.util.Locale.ROOT).endsWith(".m3u8"))throw new Exception("接口需返回 HTTPS M3U8 地址");
-                final String resolved=videoUrl;
-                runOnUiThread(()->{
-                  if(ticket!=generation||isFinishing())return;
-                  status.setText("C：地址获取完成 "+(SystemClock.elapsedRealtime()-started)+" ms；正在准备视频");
-                  nativeVideo.setOnPreparedListener(mp->{if(ticket!=generation)return;status.append("\n播放器准备完成："+(SystemClock.elapsedRealtime()-started)+" ms");nativeVideo.start();});
-                  nativeVideo.setOnInfoListener((mp,what,extra)->{
-                    if(ticket!=generation)return false;
-                    if(what==android.media.MediaPlayer.MEDIA_INFO_VIDEO_RENDERING_START)status.append("\n首帧："+(SystemClock.elapsedRealtime()-started)+" ms");
-                    if(what==android.media.MediaPlayer.MEDIA_INFO_BUFFERING_START)status.append("\n缓冲开始");
-                    return false;
-                  });
-                  nativeVideo.setOnErrorListener((mp,what,extra)->{if(ticket==generation)status.append("\n原生播放失败："+what+"/"+extra);return true;});
-                  nativeVideo.setVideoURI(Uri.parse(resolved));
-                });
-              }catch(Exception e){runOnUiThread(()->{if(ticket==generation)status.setText("C：地址获取失败："+e.getMessage());});}
-            }).start();
-          }
-          void diagnose(){
-            final int ticket=++generation;
-            nativeVideo.stopPlayback(); web.stopLoading(); web.loadUrl("about:blank");
-            final String input=hls.getText().toString().trim();
-            status.setText("诊断中（仅检查域名和播放列表，不下载视频）");
-            new Thread(()->{
-              StringBuilder report=new StringBuilder();
-              try{
-                URI u=validate(input);
-                report.append("域名："+u.getHost()+"\n");
-                try{
-                  java.net.InetAddress[] ips=java.net.InetAddress.getAllByName(u.getHost());
-                  report.append("DNS：成功（"+ips.length+" 个地址）\n");
-                }catch(java.net.UnknownHostException e){report.append("DNS：失败，无法解析域名\n");throw e;}
-                javax.net.ssl.HttpsURLConnection conn=(javax.net.ssl.HttpsURLConnection)u.toURL().openConnection();
-                conn.setConnectTimeout(10000);conn.setReadTimeout(10000);conn.setInstanceFollowRedirects(false);
-                try{
-                  int code=conn.getResponseCode();
-                  report.append("HTTPS：连接成功\nHTTP："+code+"\n");
-                  if(code>=300&&code<400){
-                    String loc=conn.getHeaderField("Location");
-                    if(loc!=null){try{URI target=u.resolve(loc);report.append("重定向目标域名："+target.getHost()+"\n");}catch(Exception ignored){}}
-                    report.append("请使用来源方提供的有效播放地址。");
-                  }else if(code==401||code==403){
-                    report.append("服务器拒绝请求或授权已失效；不是 DNS 故障。");
-                  }else if(code==404||code==410){
-                    report.append("资源不存在或已失效，请确认来源地址。");
-                  }else if(code==200){
-                    report.append("Content-Type："+conn.getContentType()+"\n");
-                    try(java.io.InputStream in=conn.getInputStream()){
-                      byte[] buf=new byte[4096];int n=0;while(n<buf.length){int k=in.read(buf,n,buf.length-n);if(k<0)break;n+=k;}
-                      String prefix=new String(buf,0,n,java.nio.charset.StandardCharsets.UTF_8).trim();
-                      if(prefix.startsWith("\uFEFF"))prefix=prefix.substring(1).trim();
-                      if(prefix.startsWith("#EXTM3U"))report.append("M3U8：标准文本头正常；进一步检查播放器或媒体分片。");
-                      else report.append("M3U8：未识别标准 #EXTM3U 文本头；需要来源方提供兼容的授权接口。");
-                    }
-                  }else report.append("其他 HTTP 响应，请核查来源方服务。");
-                }finally{conn.disconnect();}
-              }catch(javax.net.ssl.SSLException e){report.append("HTTPS：证书或 TLS 握手失败。");}
-              catch(java.net.SocketTimeoutException e){report.append("连接或读取超时。");}
-              catch(Exception e){report.append("诊断结束："+e.getClass().getSimpleName());}
-              final String result=report.toString();
-              runOnUiThread(()->{if(ticket==generation&&!isFinishing())status.setText(result);});
-            }).start();
-          }
-          @Override public void onBackPressed(){if(full!=null){root.removeView(full);full=null;panel.setVisibility(View.VISIBLE);fullCallback.onCustomViewHidden();}else if(web.canGoBack())web.goBack();else super.onBackPressed();}
-            @Override protected void onDestroy(){generation++;nativeVideo.stopPlayback();web.destroy();super.onDestroy();}
+           static final String URL_A="https://u.pone.rs/csmvluuw.mp4",URL_B="https://u.pone.rs/wznmqkfj.mp4";
+           VideoView video;MediaController controller;TextView status,clock,now;SeekBar seek;Handler handler=new Handler();MediaRecorder recorder;MediaPlayer voice;File voiceFile;String currentUrl="",recordedUrl="";int currentClip=0;boolean prepared=false,seeking=false,recorded=false,pendingReplay=false,voiceReady=false;long duration=0,recordStart=0;
+           public void onCreate(Bundle b){super.onCreate(b);LinearLayout root=new LinearLayout(this);root.setOrientation(1);root.setPadding(dp(10),dp(6),dp(10),dp(6));setContentView(root);TextView title=new TextView(this);title.setText("PONE 直链趣配音测试");title.setTextSize(21);root.addView(title);TextView desc=new TextView(this);desc.setText("功夫熊猫 · 两段 MP4 直链 · 独立测试版");desc.setTextSize(13);root.addView(desc);video=new VideoView(this);root.addView(video,new LinearLayout.LayoutParams(-1,dp(210)));controller=new MediaController(this);controller.setAnchorView(video);video.setMediaController(controller);video.setOnPreparedListener(mp->{prepared=true;duration=video.getDuration();seek.setMax((int)Math.min(Integer.MAX_VALUE,duration));clock.setText("时长："+fmt(duration));status.setText("视频已加载，可播放、暂停和拖动进度。");if(pendingReplay){video.seekTo(0);startReplayIfReady();}});video.setOnCompletionListener(mp->{if(recorder!=null)stopRecording();status.setText("视频播放完成。");});video.setOnErrorListener((mp,w,e)->{prepared=false;status.setText("播放失败：what="+w+"，extra="+e+"。请查看链接检测结果。");return true;});seek=new SeekBar(this);root.addView(seek);seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onProgressChanged(SeekBar s,int p,boolean u){if(u)clock.setText(fmt(p)+" / "+fmt(duration));}public void onStartTrackingTouch(SeekBar s){seeking=true;}public void onStopTrackingTouch(SeekBar s){seeking=false;if(prepared)video.seekTo(s.getProgress());}});now=new TextView(this);now.setText("当前素材：未选择");root.addView(now);LinearLayout r=row(root);button(r,"素材 A",()->load(1));button(r,"素材 B",()->load(2));button(r,"检测两个链接",()->checkLinks());r=row(root);button(r,"暂停 / 继续",()->{if(!prepared)return;if(video.isPlaying())video.pause();else video.start();});button(r,"回到开头",()->{if(prepared)video.seekTo(0);});button(r,"快退 5 秒",()->jump(-5000));button(r,"快进 5 秒",()->jump(5000));TextView recordTitle=new TextView(this);recordTitle.setText("配音录制（建议戴耳机，避免原视频声音进入麦克风）");recordTitle.setTextSize(14);root.addView(recordTitle);r=row(root);button(r,"开始录音并播放",()->{if(checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED)requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO},9);else startRecording();});button(r,"结束录音",()->stopRecording());r=row(root);button(r,"同步回放配音",()->replayRecording());button(r,"停止回放",()->stopVoice());clock=new TextView(this);root.addView(clock);status=new TextView(this);status.setTextIsSelectable(true);status.setText("点击素材 A 或 B 测试直链播放。链接检测可查看 HTTP 状态、Content-Type 和 Range 支持。");root.addView(status);TextView note=new TextView(this);note.setTextSize(12);note.setText("本测试只使用你提供的 PONE 地址，不上传或修改主站资源。A/B 仅代表两条素材，不预设哪条是原声或消音。录音仅保存在本机临时目录。");root.addView(note);voiceFile=new File(getCacheDir(),"pone-dubbing.m4a");handler.post(tick);}
+           int dp(int x){return (int)(x*getResources().getDisplayMetrics().density+.5f);}LinearLayout row(LinearLayout p){LinearLayout r=new LinearLayout(this);p.addView(r);return r;}void button(LinearLayout r,String t,Runnable a){Button b=new Button(this);b.setText(t);b.setTextSize(12);r.addView(b,new LinearLayout.LayoutParams(0,-2,1));b.setOnClickListener(v->a.run());}
+           void load(int n){stopRecording();stopVoice();pendingReplay=false;currentClip=n;currentUrl=n==1?URL_A:URL_B;prepared=false;duration=0;seek.setProgress(0);now.setText("当前素材："+(n==1?"A":"B")+" · "+currentUrl);status.setText("正在加载 MP4 直链…");try{video.setVideoURI(Uri.parse(currentUrl));}catch(Exception e){status.setText("地址格式错误："+e.getMessage());}}
+           void jump(int d){if(prepared)video.seekTo((int)Math.max(0,Math.min(duration,video.getCurrentPosition()+d)));}
+           void checkLinks(){status.setText("正在检测 PONE 两条直链…");new Thread(()->{String a=probe(URL_A),b=probe(URL_B);runOnUiThread(()->status.setText("素材 A：\n"+a+"\n\n素材 B：\n"+b));}).start();}
+           String probe(String u){HttpURLConnection c=null;try{c=(HttpURLConnection)new URL(u).openConnection();c.setConnectTimeout(12000);c.setReadTimeout(12000);c.setInstanceFollowRedirects(true);c.setRequestProperty("Range","bytes=0-1");c.setRequestProperty("User-Agent","Mozilla/5.0 Android PONE-Dubbing-Test");c.connect();int code=c.getResponseCode();return "HTTP "+code+"\nContent-Type: "+c.getContentType()+"\nContent-Length: "+c.getHeaderField("Content-Length")+"\nAccept-Ranges: "+c.getHeaderField("Accept-Ranges")+"\nContent-Range: "+c.getHeaderField("Content-Range")+"\n最终地址域名: "+new URL(c.getURL().toString()).getHost();}catch(Exception e){return "连接失败："+e.getClass().getSimpleName()+" · "+e.getMessage();}finally{if(c!=null)c.disconnect();}}
+           void startRecording(){if(!prepared||currentUrl.isEmpty()){status.setText("请先加载并播放一段素材。");return;}stopVoice();try{if(recorder!=null)return;recorded=false;recordedUrl=currentUrl;recorder=new MediaRecorder();recorder.setAudioSource(MediaRecorder.AudioSource.MIC);recorder.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4);recorder.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);recorder.setAudioEncodingBitRate(128000);recorder.setAudioSamplingRate(44100);recorder.setOutputFile(voiceFile.getAbsolutePath());recorder.prepare();recorder.start();recordStart=SystemClock.elapsedRealtime();video.seekTo(0);video.start();status.setText("录音中：视频从头开始播放。结束后可同步回放。");}catch(Exception e){if(recorder!=null){try{recorder.release();}catch(Exception ignored){}recorder=null;}status.setText("无法开始录音："+e.getMessage());}}
+           void stopRecording(){if(recorder==null)return;try{recorder.stop();recorded=true;status.setText("录音已保存到本机临时目录，可点击“同步回放配音”。");}catch(Exception e){recorded=false;status.setText("录音未能保存，可能录制时间太短："+e.getMessage());}finally{try{recorder.release();}catch(Exception ignored){}recorder=null;}}
+           void stopVoice(){pendingReplay=false;voiceReady=false;if(voice!=null){try{voice.stop();}catch(Exception ignored){}try{voice.release();}catch(Exception ignored){}voice=null;}if(prepared)video.pause();}
+           void replayRecording(){if(!recorded||!voiceFile.exists()){status.setText("请先录制一段配音。");return;}if(!recordedUrl.equals(currentUrl)){load(recordedUrl.equals(URL_A)?1:2);}stopVoice();pendingReplay=true;try{voice=new MediaPlayer();voice.setDataSource(voiceFile.getAbsolutePath());voice.setOnPreparedListener(mp->{voiceReady=true;startReplayIfReady();});voice.setOnErrorListener((mp,w,e)->{status.setText("录音回放失败："+w+"/"+e);return true;});voice.prepareAsync();status.setText("正在准备同步回放…");if(!prepared)video.setVideoURI(Uri.parse(recordedUrl));else video.seekTo(0);}catch(Exception e){status.setText("回放准备失败："+e.getMessage());}}
+           void startReplayIfReady(){if(!pendingReplay||!prepared||!voiceReady||voice==null)return;try{video.seekTo(0);video.start();voice.start();pendingReplay=false;status.setText("配音与视频同步回放中。");}catch(Exception e){status.setText("同步回放失败："+e.getMessage());}}
+           String fmt(long ms){return String.format(Locale.US,"%d:%02d",ms/60000,(ms/1000)%60);}Runnable tick=new Runnable(){public void run(){if(prepared&&!seeking){int p=video.getCurrentPosition();seek.setProgress(p);clock.setText(fmt(p)+" / "+fmt(duration));}if(recorder!=null)status.setText("录音中："+(SystemClock.elapsedRealtime()-recordStart)/1000+" 秒");handler.postDelayed(this,250);}};
+           public void onRequestPermissionsResult(int r,String[] p,int[] g){super.onRequestPermissionsResult(r,p,g);if(r==9&&g.length>0&&g[0]==PackageManager.PERMISSION_GRANTED)status.setText("麦克风已授权，请再次点击开始录音。");}
+           protected void onPause(){super.onPause();stopRecording();stopVoice();if(video!=null)video.pause();}protected void onDestroy(){handler.removeCallbacks(tick);stopRecording();stopVoice();if(video!=null)video.stopPlayback();super.onDestroy();}
           }
           JAVA
           cat > AndroidManifest.xml <<'XML'
-          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dynamicplaytest.prefilled" android:versionCode="1" android:versionName="0.4"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><application android:label="一起学英语·播放测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.ponedubbingtest" android:versionCode="1" android:versionName="0.1"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.RECORD_AUDIO"/><application android:label="一起学英语·PONE配音测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
           XML
           SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT}}"
           PLATFORM=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
@@ -190,20 +50,13 @@ jobs:
           "$BT/aapt2" link -I "$PLATFORM" --manifest AndroidManifest.xml -o build/unsigned.apk
           (cd build/dex && zip -j ../unsigned.apk classes.dex)
           "$BT/zipalign" -f 4 build/unsigned.apk build/aligned.apk
-          keytool -genkeypair -keystore build/test.jks -storepass android -keypass android -alias test -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=YQXYY Local Test"
-          "$BT/apksigner" sign --ks build/test.jks --ks-pass pass:android --key-pass pass:android --out build/yqxyy-dynamic-player-test.apk build/aligned.apk
-          "$BT/apksigner" verify --verbose build/yqxyy-dynamic-player-test.apk
-          "$BT/aapt2" dump badging build/yqxyy-dynamic-player-test.apk
-          cp "$BT/lib/apksigner.jar" build/apksigner.jar
-      - name: Upload local signing utility
-        uses: actions/upload-artifact@v4
-        with:
-          name: android-signing-utility
-          path: build/apksigner.jar
-          if-no-files-found: error
+          keytool -genkeypair -keystore build/test.jks -storepass android -keypass android -alias test -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=YQXYY PONE Test"
+          "$BT/apksigner" sign --ks build/test.jks --ks-pass pass:android --key-pass pass:android --out build/yqxyy-pone-dubbing-test.apk build/aligned.apk
+          "$BT/apksigner" verify --verbose build/yqxyy-pone-dubbing-test.apk
+          "$BT/aapt2" dump badging build/yqxyy-pone-dubbing-test.apk
       - name: Upload test APK
         uses: actions/upload-artifact@v4
         with:
-          name: yqxyy-dynamic-player-test
-          path: build/yqxyy-dynamic-player-test.apk
+          name: yqxyy-pone-dubbing-test
+          path: build/yqxyy-pone-dubbing-test.apk
           if-no-files-found: error
