@@ -49,6 +49,10 @@ public final class R2DiskCacheTest {
             check(cache.entryCount() == 0 && cache.sizeBytes() == 0,
                 "clear should remove cached files");
 
+            // Catalogue JSON is protected while old images are evicted first.
+            check(cache.put("/data/essential-catalogue.json", json, "application/json",
+                null, null, 99_999L), "catalogue should be cached before images");
+
             // Fill the cache beyond its 150 MiB budget using individually
             // valid image entries and verify least-recently-used eviction.
             byte[] largeImage = new byte[R2DiskCache.MAX_IMAGE_ENTRY_BYTES];
@@ -59,6 +63,8 @@ public final class R2DiskCacheTest {
             }
             check(cache.sizeBytes() <= R2DiskCache.MAX_TOTAL_BYTES,
                 "total cache size must never exceed 150 MiB");
+            check(cache.get("/data/essential-catalogue.json", 200_000L) != null,
+                "catalogue JSON should be retained while old images are evicted");
             check(cache.get("/data/covers/0.jpg", 200_000L) == null,
                 "least-recently-used image should be evicted first");
             check(cache.get("/data/covers/12.jpg", 200_000L) != null,
