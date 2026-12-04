@@ -50,8 +50,8 @@ try{
      if(!isEpisodeMatch(metadata.item.cont_title,release.title))throw Error('Official title mismatch');
    } catch(e) {
      if(String(e.message||e)==='Official title mismatch')throw e;
-     // Bing already found the exact official Little Fox Text URL; the English Text
-     // is fetched and parsed below even when the player/video is not yet available.
+     // The sequential candidate is checked against official English Text below,
+     // even when player/video metadata has not yet been released.
      pendingVideoReason='Player metadata not yet available: '+String(e.message||e).slice(0,180);
    }
    item.contentIdVerified=true;
