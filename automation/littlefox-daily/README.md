@@ -12,15 +12,15 @@ Manual dispatch defaults to dry-run. Scheduled dispatch can publish only after r
 Pone is an optional large-file adapter (`pone.mjs`), not the destination for JSON/HTML/VTT/XML; HLS streaming source links are referenced rather than mirrored. It is disabled unless approved and configured.
 
 > **AI credentials:** GitHub Models retired on July 30, 2026. For real V2 course generation, configure a separately billed GitHub Actions secret `LF_OPENAI_API_KEY` (or implement and verify another current provider). Without it, the pipeline fails closed and never publishes partial lessons.
-## C ID lookup (2026-11-10)
+## C-ID resolution: sequential R2 continuity (2026-12-04)
 
-- Use the monthly calendar only to identify the release date, series and title. Its `Chapter N` / local label is NOT necessarily the absolute episode number across a multi-arc series.
-- Resolve the exact title in the official full-series catalog (`contents_list_v2/FSxxxx`) and use that entry's one-based position as the canonical `seriesEpisodeNumber`. Keep the calendar's number separately as `calendarEpisodeNumber` for traceability. If the exact title cannot be found uniquely in the official catalog, stop; never silently substitute the calendar label.
-- Prefer a confirmed official first-episode Text C ID (or an unambiguous episode-1 entry in the official series catalog); calculate `firstCId + (episodeNumber - 1)`. The confirmed Happy Prince example is episode 1 `C0013521` -> episode 16 `C0013536`.
-- The official catalog/calendar may also provide the target C ID directly. Every candidate must be verified against the official player response and expected episode title; a successful HTTP response alone is insufficient.
-- If the first-episode path is unavailable or fails validation, use the latest earlier recorded episode in R2 `data/<seriesId>/episodes.json` and add the episode-number gap. No last-three-consecutive rule.
-- If both fail, stop that episode and report attempted IDs with `manual assistance required`; do not publish or invent a C ID. Additional series' first-episode anchors must be obtained from official sources and explicitly vetted, never guessed.
-- The current preverified first-episode anchor is kept in `core.mjs`. This change does not create or update the live R2 catalog, website, Supabase or Netlify. Existing GitHub Actions remain in their current enabled/disabled state.
+- Do not search Bing, the official full-series catalog, or external search engines for a new C-ID.
+- For each calendar release, read that series' live R2 `episodes.json`. Set the next absolute site episode number to `max(episodeId) + 1`.
+- Derive the candidate C-ID as the latest earlier R2 episode's verified `sourceContentId` (or `storyBook.contentId`) plus the episode-number gap. For the normal daily incremental case, this is the previous C-ID + 1.
+- The candidate is provisional, not proof. Verify the official player returns that exact C-ID and its title matches the calendar title; then verify official English Text, timed caption XML and Storybook availability. Only complete source packages are handed to ChatGPT.
+- If the R2 index has no valid previous C-ID anchor, or the official title/content does not match, block that episode. Never search, guess, skip ahead, or silently change the sequence.
+- Existing episodes are never overwritten. R2 publication remains the only authority for the next episode/C-ID anchor.
+- The calendar's chapter number is retained as metadata only; it is not used to calculate the absolute site episode number.
 
 Validation: `node --test automation/littlefox-daily/core.test.mjs` in a normal Node.js checkout. The repository unit tests use mock official responses and do not prove live website/R2 connectivity.
 
