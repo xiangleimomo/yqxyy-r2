@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {chinaDate,makeR2,scheduleReleases,resolveOfficialSeriesEpisode,readPlayer,isEpisodeMatch,verifyPlaylist,parseCaptions,textParagraphs,textPageShape,ORIGINAL_TEXT} from './core.mjs';
+import {chinaDate,makeR2,scheduleReleases,nextIdFromEpisodes,readPlayer,isEpisodeMatch,verifyPlaylist,parseCaptions,textParagraphs,textPageShape,ORIGINAL_TEXT} from './core.mjs';
 const d=chinaDate(),out=`automation/littlefox-daily/inbox/${d.date}.json`;
 const privateOut='/tmp/littlefox-source-'+d.date+'.json';
 const result={schemaVersion:2,date:d.date,status:'checking',workflowRunId:process.env.GITHUB_RUN_ID||null,privateArtifactName:'littlefox-source-'+(process.env.GITHUB_RUN_ID||'local'),items:[],errors:[]};
@@ -19,31 +19,28 @@ try{
   const item={seriesId:calendarRelease.seriesId,calendarEpisodeNumber:calendarRelease.calendarEpisodeNumber,calendarKeyword:calendarRelease.calendarKeyword,title:calendarRelease.title,level:calendarRelease.level,status:'checking'};
   result.items.push(item);
   try{
-   // The calendar identifies today's series/chapter/title. The official full-series
-   // catalog supplies only the absolute episode position used by the R2 index.
-   // The C-ID itself is discovered independently and exclusively from Bing's
-   // matching official Little Fox Text URL below.
-   const position=await resolveOfficialSeriesEpisode(calendarRelease,fetch);
-   const release={...calendarRelease,seriesEpisodeNumber:position.seriesEpisodeNumber};
-   item.episodeNumber=release.seriesEpisodeNumber;
-   const old=await store.get(`data/${release.seriesId}/episodes.json`);if(!old)throw Error('R2 episode index missing');
+   // Sequential mode: use the live R2 episode index as the sole numbering anchor.
+   // No Bing search or official catalog lookup is performed for C-ID discovery.
+   const old=await store.get(`data/${calendarRelease.seriesId}/episodes.json`);if(!old)throw Error('R2 episode index missing');
    const episodes=JSON.parse(old);
    const maxEpisode=Math.max(0,...episodes.map(e=>Number(e.episodeId)||0));
+   const release={...calendarRelease,seriesEpisodeNumber:maxEpisode+1};
+   item.episodeNumber=release.seriesEpisodeNumber;
    if(release.seriesEpisodeNumber>maxEpisode+1){
     item.publicationBlockedBySequenceGap=true;
     item.r2LatestEpisodeNumber=maxEpisode;
     item.missingEpisodeNumbers=Array.from({length:release.seriesEpisodeNumber-maxEpisode-1},(_,i)=>maxEpisode+i+1);
    }
-   // The official full-series catalog already returns the exact title's data-fcid.
-   // Use that authoritative C-ID; do not discard it and depend on third-party search.
-   const id=position.contentId;
-   if(!/^C\d{7}$/.test(String(id||'')))throw Error('Official series catalog did not return a valid C-ID for the exact episode title');
+   // Derive the candidate from the latest verified episode in this series.
+   // Missing anchors block safely; no search, guess, or cross-series fallback.
+   const id=nextIdFromEpisodes(episodes,release.seriesEpisodeNumber);
+   if(!/^C\d{7}$/.test(String(id||'')))throw Error('No verified previous R2 C-ID anchor; sequential C-ID cannot be derived');
    item.contentId=id;
    const existing=episodes.find(e=>Number(e.episodeId)===release.seriesEpisodeNumber);
    if(existing){
     const existingId=existing.sourceContentId||existing.storyBook?.contentId;
     if(existingId===id&&existing.video?.hlsUrl){item.status='already_published';continue;}
-    throw Error(`R2 episode number conflict at ${release.seriesEpisodeNumber}: existing C ID ${existingId||'missing'}, Bing official Text C ID ${id}`);
+    throw Error(`R2 episode number conflict at ${release.seriesEpisodeNumber}: existing C ID ${existingId||'missing'}, sequential candidate C ID ${id}`);
    }
    // Video may be published later than the official Text and C ID.
    // Distinguish a confirmed C ID from release readiness.
