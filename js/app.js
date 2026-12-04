@@ -2000,9 +2000,9 @@ addPoints(n=1){
     if(seriesId==='movie-harry-potter-1')return !this.isGuestEpisodeLimit(seriesId,episodeId);
     if(this.isAdmin())return true;
     if(window.SFFamily?.canAccessLesson(seriesId,episodeId))return true;
-    // Guests can study all published animation lessons without quiz prerequisites.
-    // Signed-in learners retain their existing quiz-unlock rules.
-    if(this.isGuest() && (!this.isMovieLessonSeries(seriesId) || Number(episodeId)<=3)) return true;
+    // Animation visitors and signed-in learners follow the same quiz rules.
+    // Only movie lessons retain their previous guest preview allowance.
+    if(this.isGuest() && this.isMovieLessonSeries(seriesId) && Number(episodeId)<=3) return true;
     return this.isEpisodeUnlocked(seriesId, episodeId);
   },
   guestEpisodeGate(seriesId, ep, series=null){
