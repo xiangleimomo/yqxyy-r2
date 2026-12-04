@@ -38,7 +38,9 @@ final class R2PublicDataProxy {
         if (!"https".equalsIgnoreCase(uri.getScheme()) ||
             !appHost.equalsIgnoreCase(uri.getHost())) return null;
         String path = uri.getEncodedPath();
-        if (path == null || !R2PathPolicy.allowed(path)) return failure(400, "Invalid R2 object path");
+        // Only /data/ belongs to R2. Homepage, bundled scripts, CSS and APIs must fall through.
+        if (!R2PathPolicy.isR2Request(path)) return null;
+        if (!R2PathPolicy.allowed(path)) return failure(400, "Invalid R2 object path");
         String method = request.getMethod();
         if (!"GET".equalsIgnoreCase(method) && !"HEAD".equalsIgnoreCase(method))
             return failure(405, "Read only");

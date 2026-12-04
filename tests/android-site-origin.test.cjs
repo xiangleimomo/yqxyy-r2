@@ -2,12 +2,12 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 
-test('APK v1.6.22 targets the verified yqxxyy production site, not the legacy origin',()=>{
+test('APK v1.6.23 targets the verified yqxxyy production site, not the legacy origin',()=>{
   const gradle=fs.readFileSync('android/app/build.gradle','utf8');
   assert.match(gradle,/websiteUrl.*https:\/\/yqxxyy\.netlify\.app\//);
   assert.doesNotMatch(gradle,/yqxyy-r2\.netlify\.app/);
-  assert.match(gradle,/versionCode 30/);
-  assert.match(gradle,/versionName '1\.6\.22'/);
+  assert.match(gradle,/versionCode 31/);
+  assert.match(gradle,/versionName '1\.6\.23'/);
   assert.match(gradle,/buildConfigField 'String', 'APP_URL'/);
   assert.match(gradle,/R2_DATA_ORIGIN/);
 });
@@ -28,4 +28,13 @@ test('APK always bundles the current GitHub site and publishes a tagged release'
   assert.match(workflow,/cp -a dist\/\. android\/app\/src\/main\/assets\/site\//);
   assert.match(workflow,/gradle --no-daemon --stacktrace assembleDebug/);
   assert.match(workflow,/gh release upload/);
+});
+
+test('R2 proxy falls through for homepage and all non-data routes before path validation',()=>{
+  const proxy=fs.readFileSync('android/app/src/main/java/com/yqxyy/english/R2PublicDataProxy.java','utf8');
+  const guard='if (!R2PathPolicy.isR2Request(path)) return null;';
+  const validation='if (!R2PathPolicy.allowed(path)) return failure(400, "Invalid R2 object path");';
+  assert(proxy.includes(guard), 'Non-R2 requests must not be intercepted');
+  assert(proxy.includes(validation), 'Invalid R2 paths must still be rejected');
+  assert(proxy.indexOf(guard)<proxy.indexOf(validation));
 });

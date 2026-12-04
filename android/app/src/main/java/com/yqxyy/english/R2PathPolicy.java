@@ -6,6 +6,10 @@ import java.net.URI;
 final class R2PathPolicy {
     private R2PathPolicy() {}
 
+    static boolean isR2Request(String encodedPath) {
+        return encodedPath != null && encodedPath.startsWith("/data/");
+    }
+
     static boolean allowed(String encodedPath) {
         if (encodedPath == null || !encodedPath.startsWith("/data/") ||
             encodedPath.length() > 2048 || encodedPath.indexOf('?') >= 0 ||

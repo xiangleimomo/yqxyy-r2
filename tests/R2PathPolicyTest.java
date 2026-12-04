@@ -7,6 +7,16 @@ public final class R2PathPolicyTest {
         }
     }
     public static void main(String[] args) {
+        for (String path : new String[]{null, "", "/", "/index.html", "/js/app.js",
+                "/css/style.css", "/assets/cover.png", "/source-lab/core.js",
+                "/.netlify/functions/movie-backdrop", "/data", "/database/test.json"}) {
+            if (R2PathPolicy.isR2Request(path))
+                throw new AssertionError("Non-R2 request must fall through: " + path);
+        }
+        for (String path : new String[]{"/data/series-list.json", "/data/", "/data/../secret"}) {
+            if (!R2PathPolicy.isR2Request(path))
+                throw new AssertionError("R2 request must be checked: " + path);
+        }
         expect("/data/series-list.json", true);
         expect("/data/s01/subtitles/001.vtt", true);
         expect("/data/%E4%B8%89%E5%9B%BD/episodes.json", true);
