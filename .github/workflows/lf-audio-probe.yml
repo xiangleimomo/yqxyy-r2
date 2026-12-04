@@ -1,0 +1,14 @@
+name: LF audio probe
+on:
+  push:
+    branches: [diagnostics/lf-audio-probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          ffprobe -v error -rw_timeout 15000000 -show_entries stream=index,codec_type,codec_name,channels:stream_tags=language,title -of json 'https://cdn.littlefox.com/contents_5/hls/1080/2005b21ae5/1795997928f4cfab7920e9cb176ab3b4e324d85f63/stream.m3u8'
