@@ -1,0 +1,106 @@
+name: Android dynamic player isolated test
+on:
+  push:
+    branches: [test/android-dynamic-player]
+    paths: ['.github/workflows/android-dynamic-player-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compile and sign standalone APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/classes build/dex
+          cat > MainActivity.java <<'JAVA'
+          package com.yqxyy.dynamicplaytest;
+          import android.app.*;
+          import android.os.*;
+          import android.graphics.Color;
+          import android.view.*;
+          import android.webkit.*;
+          import android.widget.*;
+          import android.net.Uri;
+          import java.net.URI;
+          
+          public class MainActivity extends Activity {
+            EditText fixed, domain; TextView status; WebView web;
+            Spinner line; LinearLayout panel; FrameLayout root;
+            View full; WebChromeClient.CustomViewCallback fullCallback;
+            String original = "";
+            @Override public void onCreate(Bundle b) {
+              super.onCreate(b);
+              root=new FrameLayout(this); panel=new LinearLayout(this);
+              panel.setOrientation(LinearLayout.VERTICAL); panel.setPadding(dp(12),dp(10),dp(12),0);
+              root.addView(panel); setContentView(root);
+              TextView title=new TextView(this); title.setText("一起学英语 · 动态播放测试"); title.setTextSize(21); panel.addView(title);
+              TextView sub=new TextView(this); sub.setText("千与千寻（DUB）｜独立测试，不访问正式数据库"); panel.addView(sub);
+              fixed=new EditText(this); fixed.setSingleLine(true); fixed.setHint("粘贴现有 HD-2 HTTPS 嵌入地址"); fixed.setTextSize(13); fixed.setText(getPreferences(0).getString("fixed","")); panel.addView(fixed);
+              domain=new EditText(this); domain.setSingleLine(true); domain.setHint("动态模式域名，例如 https://example.com"); domain.setTextSize(13); domain.setText(getPreferences(0).getString("domain","")); panel.addView(domain);
+              line=new Spinner(this); line.setAdapter(new ArrayAdapter<String>(this,android.R.layout.simple_spinner_dropdown_item,new String[]{"HD-2","HD-1"})); panel.addView(line);
+              LinearLayout buttons=new LinearLayout(this); panel.addView(buttons);
+              Button a=new Button(this); a.setText("固定地址播放"); buttons.addView(a,new LinearLayout.LayoutParams(0,-2,1)); a.setOnClickListener(v->play(false));
+              Button d=new Button(this); d.setText("动态地址播放"); buttons.addView(d,new LinearLayout.LayoutParams(0,-2,1)); d.setOnClickListener(v->play(true));
+              Button reset=new Button(this); reset.setText("还原来源域名"); panel.addView(reset); reset.setOnClickListener(v->{try{domain.setText(origin(validate(fixed.getText().toString())));}catch(Exception e){status.setText("请先填入有效 HTTPS 地址");}});
+              status=new TextView(this); status.setTextSize(12); status.setText("粘贴已授权的嵌入地址后开始对比。"); status.setTextIsSelectable(true); panel.addView(status);
+              web=new WebView(this); panel.addView(web,new LinearLayout.LayoutParams(-1,0,1));
+              web.getSettings().setJavaScriptEnabled(true); web.getSettings().setDomStorageEnabled(true); web.getSettings().setAllowFileAccess(false); web.getSettings().setAllowContentAccess(false); web.getSettings().setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+              web.setWebViewClient(new WebViewClient(){
+                @Override public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return !"https".equalsIgnoreCase(r.getUrl().getScheme());}
+                @Override public void onReceivedError(WebView w,WebResourceRequest r,WebResourceError e){if(r.isForMainFrame())status.append("\n页面错误："+e.getDescription());}
+              });
+              web.setWebChromeClient(new WebChromeClient(){
+                @Override public void onShowCustomView(View v,CustomViewCallback c){if(full!=null){c.onCustomViewHidden();return;} full=v;fullCallback=c;panel.setVisibility(View.GONE);root.addView(v,new FrameLayout.LayoutParams(-1,-1));}
+                @Override public void onHideCustomView(){if(full!=null){root.removeView(full);full=null;panel.setVisibility(View.VISIBLE);fullCallback.onCustomViewHidden();}}
+              });
+            }
+            int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
+            URI validate(String s)throws Exception{URI u=new URI(s.trim());if(!"https".equalsIgnoreCase(u.getScheme())||u.getHost()==null||u.getUserInfo()!=null)throw new Exception("仅允许有效 HTTPS 地址");return u;}
+            String origin(URI u){return "https://"+u.getRawAuthority();}
+            void play(boolean dynamic){
+              try{
+                URI u=validate(fixed.getText().toString()); String source=origin(u);
+                if(domain.getText().toString().trim().isEmpty())domain.setText(source);
+                URI host=validate(domain.getText().toString());
+                if((host.getRawPath()!=null&&!host.getRawPath().isEmpty()&&!"/".equals(host.getRawPath()))||host.getRawQuery()!=null||host.getRawFragment()!=null)throw new Exception("来源域名不能包含路径或参数");
+                String q=u.getRawQuery(); if(q==null||!q.matches("(^|.*&)v=[12](&.*|$)"))throw new Exception("测试地址需包含 v=1 或 v=2 线路参数");
+                String query=q.replaceFirst("(^|&)v=[12](?=&|$)","$1v="+(line.getSelectedItemPosition()==0?"2":"1"));
+                String relative=u.getRawPath()+"?"+query+(u.getRawFragment()==null?"":"#"+u.getRawFragment());
+                String control=source+relative; String generated=origin(host)+relative;
+                String url=dynamic?generated:control; validate(url);
+                getPreferences(0).edit().putString("fixed",u.toString()).putString("domain",origin(host)).apply();
+                status.setText((dynamic?"动态":"固定")+" ｜ "+line.getSelectedItem()+"\n"+url+"\n与固定地址："+(generated.equals(control)?"一致":"不同"));
+                String safe=url.replace("&","&amp;").replace("\"","&quot;").replace("<","&lt;").replace(">","&gt;");
+                web.loadDataWithBaseURL("https://appassets.androidplatform.net/", "<!doctype html><html><meta name='viewport' content='width=device-width, initial-scale=1'><body style='margin:0;background:#000'><iframe src=\""+safe+"\" allow='fullscreen; autoplay; encrypted-media' allowfullscreen style='border:0;width:100vw;height:100vh'></iframe></body></html>","text/html","UTF-8",null);
+              }catch(Exception e){status.setText("配置错误："+e.getMessage());}
+            }
+            @Override public void onBackPressed(){if(full!=null){root.removeView(full);full=null;panel.setVisibility(View.VISIBLE);fullCallback.onCustomViewHidden();}else if(web.canGoBack())web.goBack();else super.onBackPressed();}
+            @Override protected void onDestroy(){web.destroy();super.onDestroy();}
+          }
+          JAVA
+          cat > AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.yqxyy.dynamicplaytest" android:versionCode="1" android:versionName="0.1"><uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/><uses-permission android:name="android.permission.INTERNET"/><application android:label="一起学英语·播放测试" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false"><activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
+          XML
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT}}"
+          PLATFORM=$(find "$SDK/platforms" -name android.jar | sort -V | tail -1)
+          BT=$(find "$SDK/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
+          test -f "$PLATFORM"
+          javac -encoding UTF-8 -source 8 -target 8 -classpath "$PLATFORM" -d build/classes MainActivity.java
+          jar cf build/classes.jar -C build/classes .
+          "$BT/d8" --lib "$PLATFORM" --min-api 23 --output build/dex build/classes.jar
+          "$BT/aapt2" link -I "$PLATFORM" --manifest AndroidManifest.xml -o build/unsigned.apk
+          (cd build/dex && zip -j ../unsigned.apk classes.dex)
+          "$BT/zipalign" -f 4 build/unsigned.apk build/aligned.apk
+          keytool -genkeypair -keystore build/test.jks -storepass android -keypass android -alias test -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=YQXYY Local Test"
+          "$BT/apksigner" sign --ks build/test.jks --ks-pass pass:android --key-pass pass:android --out build/yqxyy-dynamic-player-test.apk build/aligned.apk
+          "$BT/apksigner" verify --verbose build/yqxyy-dynamic-player-test.apk
+          "$BT/aapt2" dump badging build/yqxyy-dynamic-player-test.apk
+      - name: Upload test APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: yqxyy-dynamic-player-test
+          path: build/yqxyy-dynamic-player-test.apk
+          if-no-files-found: error
