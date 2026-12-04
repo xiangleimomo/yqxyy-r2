@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Deploy latest website to yqxxyy production 2026-11-30' || github.event.head_commit.message == 'Deploy PC third-party player isolation to yqxxyy' || github.event.head_commit.message == 'Deploy guest animation access to yqxxyy production')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Deploy latest website to yqxxyy production 2026-11-30' || github.event.head_commit.message == 'Deploy PC third-party player isolation to yqxxyy' || github.event.head_commit.message == 'Deploy guest animation access to yqxxyy production' || github.event.head_commit.message == 'Deploy equal guest learning permissions to yqxxyy production')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
