@@ -51,6 +51,7 @@ window.MovieClassroom = {
     140300:'https://image.tmdb.org/t/p/w1280/uT5G4fA7jKxlJNfwYPMm353f5AI.jpg'
   },
   cleanup() {
+    this.disposeResolver?.(); this.disposeResolver=null;
     this.generation++;
     this.disposeControls?.(); this.disposeControls=null;
     this.disposeSources?.(); this.disposeSources=null;
@@ -362,14 +363,32 @@ window.MovieClassroom = {
     const watchMetadata={href:'#/movie/'+id,...(group.dynamicTv?{seriesKey:'film-series-'+group.id,seasonNumber:Number(movie.directRuleMetadata?.season_number||1),episodeId:Number(movie.directRuleMetadata?.episode_number||1)}:{})};
     const pending=this.pendingEpisode?.id===id?this.pendingEpisode:null;
     if(pending)this.pendingEpisode=null;
+    let resolverResult=null;
+    const resolverProvider=/^resolver-([a-z][a-z0-9-]{0,63})$/.exec(sourceChoice)?.[1];
+    let resolverProviders=[];
+    if(window.VideoResolver?.enabled){
+      try{resolverProviders=(await window.VideoResolver.providers()).filter(p=>p.mode==='native');}catch{/* Existing sources remain usable for guests and during resolver outages. */}
+      if(generation!==this.generation)return;
+    }
     const directSources=movie.directSources||[];
     const embeddedAlternatives=movie.embeddedSources||[];
     const providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
     if(transportChoice==='embed'&&embeddedAlternatives[providerIndex])movie={...movie,embedUrl:embeddedAlternatives[providerIndex].url,sourceLabel:embeddedAlternatives[providerIndex].label,backupSources:[],playerMode:'embed-fallback'};
     const embedSources=(movie.backupSources||[]).map((source,index)=>({...source,index})).filter(source=>source.embedded);
     const directIndex=/^direct-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(7)):0;
-    const direct=transportChoice!=='embed'&&transportChoice!=='dulo-direct'&&directSources[directIndex];
+    const direct=transportChoice!=='embed'&&transportChoice!=='dulo-direct'&&transportChoice!=='resolver'&&directSources[directIndex];
     if(direct)movie={...movie,embedUrl:'',hlsUrl:direct.url,backupHlsUrl:'',backupSources:[],playerMode:'catalog-direct',sourceLabel:direct.label};
+    if(resolverProvider){
+      try{
+        resolverResult=await window.VideoResolver.resolve(movie,resolverProvider);
+        if(generation!==this.generation)return;
+        movie={...movie,embedUrl:'',hlsUrl:resolverResult.url,backupHlsUrl:'',backupSources:[],playerMode:'resolver-direct',sourceLabel:'授权动态播放源'};
+      }catch(error){
+        if(generation!==this.generation)return;
+        app.el().innerHTML=`<section class="empty"><p role="alert">${this.escape(app,error.message)}</p><a class="btn" href="${this.watchReturn}">返回影片列表</a></section>`;
+        return;
+      }
+    }
     if(transportChoice==='dulo-direct'){
       app.el().innerHTML='<section class="empty"><p role="status">正在获取本片当前可用线路…</p></section>';
       try{
@@ -388,7 +407,7 @@ window.MovieClassroom = {
     const hasBackup = backups.length > 0;
     const index = sourceChoice === 'backup' ? 0 : /^backup-\d+$/.test(sourceChoice) ? Number(sourceChoice.slice(7)) : -1;
     const usingBackup = index >= 0 && index < backups.length;
-    const selectedChoice = direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
+    const selectedChoice = resolverProvider ? sourceChoice : direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
     const {url: sourceUrl, embedded} = this.playbackSource(movie, usingBackup ? backups[index] : false);
     const e = value => this.escape(app, value);
     const sourceControl = '';
@@ -398,6 +417,11 @@ window.MovieClassroom = {
     const player = app.el().querySelector('video');
     const lines=document.createElement('div');lines.className='movie-source-menu';lines.setAttribute('role','menu');lines.setAttribute('aria-label','播放源');lines.hidden=true;
     const heading=document.createElement('div');heading.className='movie-source-heading';heading.innerHTML='<strong>播放源</strong><button type="button" aria-label="关闭播放源">×</button>';lines.append(heading);
+    for(const provider of resolverProviders){
+      const button=document.createElement('button');button.type='button';button.className='btn secondary';button.textContent=provider.name+' · 动态授权';
+      button.setAttribute('aria-pressed',String(resolverProvider===provider.id));
+      button.onclick=()=>{this.cleanup();this.renderWatch(app,id,'resolver-'+provider.id,'resolver');};lines.append(button);
+    }
     directSources.forEach((source,n)=>{
       const button=document.createElement('button');button.type='button';button.className='btn secondary';button.textContent=source.label;
       button.setAttribute('aria-pressed',String(!!direct&&directIndex===n));
@@ -479,7 +503,16 @@ window.MovieClassroom = {
     if(pending?.autoplay)player.addEventListener('loadedmetadata',()=>{player.play()?.catch(()=>{});},{once:true});
     this.attachSourceMenu(player.closest('.movie-watch-frame'),lines,false);
     this.attachDirectPoster(player,movie);
-    const mediaUrl = movie.playerMode==='dulo-direct'?sourceUrl:this.mediaUrl(sourceUrl);
+    const mediaUrl = ['dulo-direct','resolver-direct'].includes(movie.playerMode)?sourceUrl:this.mediaUrl(sourceUrl);
+    if(resolverResult){
+      this.disposeResolver=window.VideoResolver.watch(movie,resolverProvider,resolverResult,async next=>{
+        if(generation!==this.generation||!player.isConnected)return;
+        const time=player.currentTime,paused=player.paused;
+        player.addEventListener('loadedmetadata',()=>{if(Number.isFinite(time))player.currentTime=time;if(!paused)player.play()?.catch(()=>{});},{once:true});
+        player.dataset.castUrl=next.url;
+        if(this.hls)this.hls.loadSource(next.url);else{player.src=next.url;player.load();}
+      },()=>report('播放授权续期失败，请手动重新选择当前线路。',true));
+    }
     const native = player.canPlayType('application/vnd.apple.mpegurl');
     const safari = /Safari/i.test(navigator.userAgent) && !/Chrome|Chromium|CriOS|Edg|Android/i.test(navigator.userAgent);
     // Native media requests do not need fetch/XHR CORS access. On supported
@@ -490,6 +523,7 @@ window.MovieClassroom = {
       if (this.nativeStartTimer) { clearTimeout(this.nativeStartTimer); this.nativeStartTimer = null; }
     };
     const nextAfterDirectFailure = () => {
+      if(resolverResult){report('当前授权线路暂不可用，请手动选择播放源。',true);return;}
       if (generation !== this.generation || !player.isConnected) return;
       clearNativeTimer();
       if(desktopWeb){report('当前线路暂不可用，请手动选择其他播放源。',true);return;}
@@ -533,7 +567,7 @@ window.MovieClassroom = {
       if(movie.playerMode!=='dulo-direct')nextAfterDirectFailure();
     });
     const useNative = url => { player.src = url; this.disposeAdSkip = window.DyttAdSkip?.attach(player, sourceUrl); };
-    if(/\.mp4(?:$|[?#])/i.test(sourceUrl)){useNative(sourceUrl);return;}
+    if(resolverResult?.type==='mp4'||/\.mp4(?:$|[?#])/i.test(sourceUrl)){useNative(sourceUrl);return;}
     if (directNative) {
       report('正在直连加载影片，请稍候…');
       if(!desktopWeb)this.nativeStartTimer = setTimeout(fallback, 15000);
