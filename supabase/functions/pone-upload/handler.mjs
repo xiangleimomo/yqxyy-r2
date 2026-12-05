@@ -1,6 +1,6 @@
 export async function handlePoneUpload(req, { env, fetcher = fetch } = {}) {
   const origin = req.headers.get('origin') || '';
-  const allowed = ['https://yqxyy.netlify.app', 'https://yqxyy-r2.netlify.app'].includes(origin) || /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin);
+  const allowed = ['https://yqxyy.netlify.app', 'https://yqxyy-r2.netlify.app', 'https://yqxxyy.netlify.app'].includes(origin) || /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin);
   const headers = { 'Content-Type':'application/json', 'Cache-Control':'no-store', Vary:'Origin', ...(allowed ? {'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Headers':'authorization, apikey, content-type, x-client-info','Access-Control-Allow-Methods':'POST, OPTIONS'} : {}) };
   const json = (value,status=200)=>Response.json(value,{status,headers});
   if(origin && !allowed)return json({error:'请求来源无效。'},403);
@@ -9,7 +9,7 @@ export async function handlePoneUpload(req, { env, fetcher = fetch } = {}) {
   const authorization=req.headers.get('authorization')||'';
   if(!/^Bearer \S+$/.test(authorization))return json({error:'请先登录。'},401);
   const kind=new URL(req.url).searchParams.get('kind')||'pdf';
-  const extensions={pdf:'pdf',audio:'mp3|m4a|wav|ogg|aac|flac',video:'mp4|webm|mov',image:'jpg|jpeg|png|webp|gif|avif',homework:'jpg|jpeg|png|webp|gif|heic|heif|pdf|doc|docx|xls|xlsx|ppt|pptx|txt'};
+  const extensions={dubbing:'mp4',pdf:'pdf',audio:'mp3|m4a|wav|ogg|aac|flac',video:'mp4|webm|mov',image:'jpg|jpeg|png|webp|gif|avif',homework:'jpg|jpeg|png|webp|gif|heic|heif|pdf|doc|docx|xls|xlsx|ppt|pptx|txt'};
   if(!extensions[kind])return json({error:'文件类型无效。'},400);
   try {
     const project=env('SUPABASE_URL'), apikey=env('SUPABASE_ANON_KEY');
@@ -17,6 +17,7 @@ export async function handlePoneUpload(req, { env, fetcher = fetch } = {}) {
     if(!auth.ok)return json({error:'登录已过期。'},401);
     const user=await auth.json();
     if(!user.id)return json({error:'登录已过期。'},401);
+    if(kind==='dubbing' && user.app_metadata?.site_admin!==true)return json({error:'仅管理员可上传配音材料。'},403);
     if(kind==='homework'){
       const family=await fetcher(project+'/rest/v1/rpc/sf_family',{method:'POST',headers:{authorization,apikey,'Content-Type':'application/json'},body:JSON.stringify({p_action:'dashboard',p_payload:{}}),signal:AbortSignal.timeout(10000)});
       if(!family.ok || !['parent','child'].includes((await family.json()).profile?.role))return json({error:'请先在账号管理中设置家长或孩子身份。'},403);

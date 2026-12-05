@@ -1,0 +1,32 @@
+name: Check dubbing studio
+on:
+  pull_request:
+    paths: ['js/dubbing*.js', 'css/dubbing.css', 'netlify/**/dubbing*.mjs', 'scripts/dubbing*', 'tests/*dubbing*', '.github/workflows/dubbing-*.yml', 'supabase/functions/pone-upload/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --no-audit --no-fund
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: |
+          npm test
+          node --test tests/dubbing.test.mjs
+          python -m unittest discover -s tests -p test_dubbing_worker.py -v
+          node --check js/app.js
+          node --check js/dubbing.js
+          git diff --check
+          npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/dubbing.browser.mjs
