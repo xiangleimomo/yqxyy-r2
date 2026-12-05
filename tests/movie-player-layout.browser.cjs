@@ -11,7 +11,6 @@ const fs=require('fs'),assert=require('assert');
  const indexHtml=fs.readFileSync('index.html','utf8');
  for(const m of indexHtml.matchAll(/href="(css\/[^"?]+)(?:\?[^\"]*)?"/g))await page.addStyleTag({content:fs.readFileSync(''+m[1],'utf8')});
  const toolbarStyle=indexHtml.match(/<style id="sf-movie-toolbar-v2">([\s\S]*?)<\/style>/);if(toolbarStyle)await page.addStyleTag({content:toolbarStyle[1]});
- await page.addScriptTag({content:fs.readFileSync('js/web-embed-guard.js','utf8')});
  await page.addScriptTag({content:fs.readFileSync('js/movies.js','utf8')});
  await page.addScriptTag({content:fs.readFileSync('js/desktop-player.js','utf8')});
  await page.addScriptTag({content:fs.readFileSync('js/movie-subtitles.js','utf8')});
