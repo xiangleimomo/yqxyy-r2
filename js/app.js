@@ -46,7 +46,7 @@ const App = {
     this.updateUtilityNav();
     // On phone/tablet, initialize the cloud catalogue before the first render.
     // This avoids painting an incomplete homepage and then visibly rendering it again.
-    const needsCloudBeforeRender=window.MobileApp?.active||['movie','movie-series'].includes(this.route()[0]);
+    const needsCloudBeforeRender=window.MobileApp?.active||['movie','movie-series','dubbing'].includes(this.route()[0]);
     if(needsCloudBeforeRender&&window.SFCloud) await window.SFCloud.init(this);
     await this.render();
     if(window.SFCloud&&!needsCloudBeforeRender){
@@ -109,6 +109,7 @@ const App = {
   },
   async render(){
     const [page, a, b] = this.route();
+    window.DubbingStudio?.cleanup();
     window.MovieClassroom?.trackRoute?.(location.hash||'#/home');
     window.SFMedals?.cleanup();
     clearTimeout(this.searchTimer);this.hideSearchSuggestions();
@@ -121,7 +122,7 @@ const App = {
     const isMagazinePage=['magazines','magazine-reader'].includes(page);
     const isReadingPage = ['reading','reader','series-books'].includes(page);
     document.querySelectorAll('.main-tab').forEach(tab=>{
-      const active = tab.getAttribute('href') === (page==='honors'?'#/honors':['homework','family','parent','child'].includes(page) ? '#/homework' : isMoviePage ? '#/movies' : isMagazinePage ? '#/magazines' : isReadingPage ? '#/reading' : '#/home');
+      const active = tab.getAttribute('href') === (page==='dubbing'?'#/dubbing':page==='honors'?'#/honors':['homework','family','parent','child'].includes(page) ? '#/homework' : isMoviePage ? '#/movies' : isMagazinePage ? '#/magazines' : isReadingPage ? '#/reading' : '#/home');
       tab.classList.toggle('active', active);
       if(active) tab.setAttribute('aria-current','page'); else tab.removeAttribute('aria-current');
     });
@@ -141,6 +142,7 @@ const App = {
     window.MobileApp?.sync(this,page,a);
     try{
       window.SiteAnnouncements?.mount();
+      if(page==='dubbing')return await window.DubbingStudio.render(this,a,b);
       if(page==='announcements'||page==='announcement-admin')return await window.SiteAnnouncements.render(this,page==='announcement-admin');
       if(window.MobileApp?.active){
         if(page==='home'&&!a)return await window.MobileApp.home(this);

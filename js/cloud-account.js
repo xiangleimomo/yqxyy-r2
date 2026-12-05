@@ -26,6 +26,7 @@ window.SFCloud = {
     localStorage.setItem(this.rememberedKey,JSON.stringify(rows));
   },
   async flushBeforeSwitch(){
+    window.DubbingStudio?.cleanup();
     window.MovieClassroom?.cleanup();
     this.app?.disposeHlsPlayers?.(this.app.el());
     window.BookReader?.cleanup();
