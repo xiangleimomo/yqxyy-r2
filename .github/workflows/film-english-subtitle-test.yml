@@ -1,0 +1,65 @@
+name: Film English subtitle track test
+on:
+  workflow_dispatch:
+    inputs:
+      manifest_url:
+        description: Authorized HTTPS HLS master manifest URL
+        required: true
+        type: string
+      tmdb_id:
+        description: Movie TMDB ID
+        required: true
+        default: '862'
+        type: string
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect authorized subtitle tracks
+        env:
+          MANIFEST_URL: ${{ inputs.manifest_url }}
+          TMDB_ID: ${{ inputs.tmdb_id }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, re, json, urllib.request, urllib.parse
+          from pathlib import Path
+          url = os.environ['MANIFEST_URL']
+          movie = os.environ['TMDB_ID']
+          if not re.fullmatch(r'[0-9]+', movie):
+              raise SystemExit('Invalid movie ID')
+          if urllib.parse.urlsplit(url).scheme != 'https':
+              raise SystemExit('HTTPS required')
+          with urllib.request.urlopen(url, timeout=30) as response:
+              body = response.read(2000001).decode('utf-8-sig')
+              base = response.geturl()
+          if len(body) > 2000000 or not body.startswith('#EXTM3U'):
+              raise SystemExit('Invalid HLS manifest')
+          tracks = []
+          for line in body.splitlines():
+              if not line.startswith('#EXT-X-MEDIA:'):
+                  continue
+              a = {k:v.strip('"') for k,v in re.findall(r'([A-Z0-9-]+)=("[^"]*"|[^,]*)',line)}
+              if a.get('TYPE') != 'SUBTITLES':
+                  continue
+              lang = a.get('LANGUAGE','').lower()
+              name = a.get('NAME','')
+              tracks.append({'language':lang,'name':name,'forced':a.get('FORCED','NO'),'group':a.get('GROUP-ID',''),'has_uri':bool(a.get('URI'))})
+          report = {'tmdb_id':movie,'tracks':tracks}
+          Path('subtitle-report').mkdir(exist_ok=True)
+          Path('subtitle-report/tracks.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          if not tracks:
+              raise SystemExit('No subtitle tracks found')
+          PY
+      - name: Upload track report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: subtitle-track-report
+          path: subtitle-report/
+          if-no-files-found: warn
+          retention-days: 7
