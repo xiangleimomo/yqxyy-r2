@@ -1,0 +1,34 @@
+name: Deploy isolated Bili API lab
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['bili-api-lab/**', '.github/workflows/deploy-bili-api-lab.yml']
+permissions:
+  contents: read
+concurrency:
+  group: isolated-bili-api-lab
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test isolated API
+        run: node --test bili-api-lab/resolve.test.mjs
+      - name: Deploy only isolated API project
+        working-directory: bili-api-lab
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
+          NETLIFY_SITE_ID: cad1e899-f40b-4fee-ab7c-581300ab7c93
+        run: |
+          test -n "$NETLIFY_AUTH_TOKEN"
+          npx --yes netlify-cli@27.16.2 deploy --prod --dir public --functions netlify/functions --site "$NETLIFY_SITE_ID"
+      - name: Verify live API route
+        run: |
+          curl --fail --silent --show-error https://yqxxyy-bili-api-lab.netlify.app/ > /dev/null
+          curl --fail --silent --show-error 'https://yqxxyy-bili-api-lab.netlify.app/.netlify/functions/resolve?bvid=BV1u1pq62EMv' | node -e 'let s="";process.stdin.on("data",c=>s+=c);process.stdin.on("end",()=>{let j=JSON.parse(s);if(!Array.isArray(j.steps))process.exit(1);console.log(JSON.stringify({title:j.title,source:j.source?.type||null,steps:j.steps},null,2))})'

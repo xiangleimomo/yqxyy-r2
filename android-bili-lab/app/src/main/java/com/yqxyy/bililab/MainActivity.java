@@ -50,7 +50,7 @@ public class MainActivity extends Activity {
  private void msg(String s){status.setText(s);logs.append("\n"+s);}
  @Override public void onCreate(Bundle b){super.onCreate(b);getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
   LinearLayout root=column();root.setPadding(dp(12),dp(8),dp(12),dp(8));root.setBackgroundColor(Color.rgb(248,250,253));setContentView(root);
-  root.addView(label("B站英语精读 · 播放实验室",21));root.addView(label("独立安卓测试版 · 无 iframe · V0.2",12));
+  root.addView(label("B站英语精读 · 播放实验室",21));root.addView(label("独立安卓测试版 · 独立 API · V0.3",12));
   input=field("BV号 / B站视频链接","BV1u1pq62EMv");root.addView(input);
   LinearLayout actions=row();resolve=button("解析并播放",this::resolve);addRowButton(actions,resolve);addRowButton(actions,button("本地视频",()->pick(10,"video/*")));root.addView(actions);
   direct=field("已获授权的 HTTPS MP4 或 MPD 地址","");root.addView(direct);
@@ -83,7 +83,7 @@ public class MainActivity extends Activity {
  private static JSONObject audioChoice(JSONArray audio){if(audio!=null)for(int i=0;i<audio.length();i++){JSONObject stream=audio.optJSONObject(i);if(stream!=null&&stream.optString("codecs").startsWith("mp4a")&&!streamUrl(stream).isEmpty())return stream;}return null;}
  private void playBili(String video,String audio,String bv){
    player.stop();
-   androidx.media3.datasource.DefaultHttpDataSource.Factory http=new androidx.media3.datasource.DefaultHttpDataSource.Factory().setUserAgent("BiliEnglishLab/0.2 Android").setConnectTimeoutMs(12000).setReadTimeoutMs(15000).setAllowCrossProtocolRedirects(false);
+   androidx.media3.datasource.DefaultHttpDataSource.Factory http=new androidx.media3.datasource.DefaultHttpDataSource.Factory().setUserAgent("BiliEnglishLab/0.3 Android").setConnectTimeoutMs(12000).setReadTimeoutMs(15000).setAllowCrossProtocolRedirects(false);
    // Actual source page of this publicly selected video, not a login credential.
    http.setDefaultRequestProperties(Collections.singletonMap("Referer","https://www.bilibili.com/video/"+bv));
    androidx.media3.exoplayer.source.ProgressiveMediaSource.Factory factory=new androidx.media3.exoplayer.source.ProgressiveMediaSource.Factory(http);
@@ -92,22 +92,10 @@ public class MainActivity extends Activity {
    msg(audio.isEmpty()?"已取得公开单文件候选媒体，正在加载":"已取得 H.264 + AAC 独立轨道，正在合并播放");
    player.prepare();player.play();
  }
- private void resolve(){String raw=input.getText().toString().trim();java.util.regex.Matcher m=java.util.regex.Pattern.compile("BV[0-9A-Za-z]{10}").matcher(raw);if(!m.find()){msg("请输入完整BV号");return;}String bv=m.group();int part=1;try{if(raw.startsWith("https://")){Uri u=Uri.parse(raw);if(u.getQueryParameter("p")!=null)part=Integer.parseInt(u.getQueryParameter("p"));}}catch(Exception ignored){}final int p=Math.max(1,part),n=++generation;subtitleGeneration++;player.stop();resolve.setEnabled(false);tracks.removeAllViews();setCues(new ArrayList<Cue>());
+ private void resolve(){String raw=input.getText().toString().trim();java.util.regex.Matcher m=java.util.regex.Pattern.compile("BV[0-9A-Za-z]{10}").matcher(raw);if(!m.find()){msg("请输入完整BV号");return;}String bv=m.group();if(!bv.equals("BV1u1pq62EMv")){msg("V0.3 独立 API 暂只开放预设测试视频");return;}final int n=++generation;subtitleGeneration++;player.stop();resolve.setEnabled(false);tracks.removeAllViews();setCues(new ArrayList<Cue>());
  android.view.inputmethod.InputMethodManager keyboard=(android.view.inputmethod.InputMethodManager)getSystemService(INPUT_METHOD_SERVICE);if(keyboard!=null)keyboard.hideSoftInputFromWindow(input.getWindowToken(),0);input.clearFocus();
- msg("正在查询 "+bv+" P"+p+" …");
- io.execute(()->{String video="",audio="",title=bv;JSONArray subtitles=new JSONArray();ArrayList<String> notes=new ArrayList<>();try{
- JSONObject meta=api("/x/web-interface/view?bvid="+bv);title=meta.optString("title",bv);JSONObject rights=meta.optJSONObject("rights");
- if(meta.optInt("state",0)!=0||meta.optBoolean("is_upower_exclusive")||meta.optInt("is_upower_exclusive")!=0||(rights!=null&&(rights.optInt("pay")!=0||rights.optInt("ugc_pay")!=0)))throw new IOException("只测试公开、非付费视频。");
- JSONObject page=meta.getJSONArray("pages").getJSONObject(p-1);String ids="bvid="+bv+"&cid="+page.getLong("cid");
- notes.add("视频信息已获取："+title+" / CID "+page.getLong("cid"));
- JSONObject d=api("/x/player/playurl?"+ids+"&qn=32&fnval=16&fnver=0&fourk=0");
- if(d.optInt("is_preview")!=0||d.optBoolean("is_preview"))throw new IOException("受限预览，不继续播放。");
- JSONObject dash=d.optJSONObject("dash");if(dash!=null){JSONObject v=videoChoice(dash.optJSONArray("video")),a=audioChoice(dash.optJSONArray("audio"));if(v!=null&&a!=null){video=streamUrl(v);audio=streamUrl(a);notes.add("DASH 候选轨道已获取");}else notes.add("DASH 无兼容 H.264/AAC 组合");}
- if(video.isEmpty()){JSONArray a=d.optJSONArray("durl");if(a!=null&&a.length()==1)video=streamUrl(a.optJSONObject(0));}
- if(video.isEmpty()){JSONObject fallback=api("/x/player/playurl?"+ids+"&qn=32&fnval=1&fnver=0&fourk=0");if(fallback.optInt("is_preview")!=0||fallback.optBoolean("is_preview"))throw new IOException("受限预览，不继续播放。");JSONArray a=fallback.optJSONArray("durl");if(a!=null&&a.length()==1)video=streamUrl(a.optJSONObject(0));}
- try{JSONObject st=api("/x/player/v2?"+ids).optJSONObject("subtitle");if(st!=null&&st.optJSONArray("subtitles")!=null)subtitles=st.getJSONArray("subtitles");}catch(Exception e){notes.add("字幕接口："+e.getMessage());}
- }catch(Exception e){notes.add("接口："+e.getMessage());}
- final String v=video,audioUrl=audio,t=title;final JSONArray a=subtitles;runOnUiThread(()->{if(dead||n!=generation)return;resolve.setEnabled(true);for(String note:notes)msg(note);if(!v.isEmpty())playBili(v,audioUrl,bv);else msg("未获得可用媒体："+t+"。可使用授权本地视频或媒体地址测试。");for(int k=0;k<a.length();k++){JSONObject st=a.optJSONObject(k);if(st==null)continue;String su=https(st.optString("subtitle_url"));if(!su.isEmpty())tracks.addView(button(st.optString("lan_doc",st.optString("lan")),()->loadSubtitle(su,n)));}if(tracks.getChildCount()==0)logs.append("\n未取得独立字幕轨道。");});});
+ msg("正在请求独立 API："+bv);
+ io.execute(()->{try{JSONObject j=new JSONObject(get("https://yqxxyy-bili-api-lab.netlify.app/.netlify/functions/resolve?bvid="+bv));JSONObject source=j.optJSONObject("source");String v=source==null?"":biliMedia(source.optString("video")),a=source==null?"":biliMedia(source.optString("audio"));if(source!=null&&source.optString("type").equals("dash")&&a.isEmpty())v="";final String video=v,audio=a;runOnUiThread(()->{if(dead||n!=generation)return;resolve.setEnabled(true);JSONArray steps=j.optJSONArray("steps");StringBuilder detail=new StringBuilder();if(steps!=null)for(int k=0;k<steps.length();k++){JSONObject x=steps.optJSONObject(k);if(x!=null){String line=x.optString("stage")+"："+x.optString("message");logs.append("\n"+line);if(!x.optBoolean("ok"))detail.append(line).append("\n");}}if(!video.isEmpty())playBili(video,audio,bv);else msg("API 未取得可用媒体："+j.optString("title",bv)+"\n"+detail.toString().trim());JSONArray subs=j.optJSONArray("tracks");if(subs!=null)for(int k=0;k<subs.length();k++){JSONObject st=subs.optJSONObject(k);if(st==null)continue;String su=https(st.optString("url"));if(!su.isEmpty())tracks.addView(button(st.optString("label",st.optString("language")),()->loadSubtitle(su,n)));}if(tracks.getChildCount()==0)logs.append("\n未取得独立字幕轨道。");});}catch(Exception e){runOnUiThread(()->{if(!dead&&n==generation){resolve.setEnabled(true);msg("独立 API 请求失败："+e.getMessage());}});}});
  }
  private void loadSubtitle(String url,int n){final int sn=++subtitleGeneration;io.execute(()->{try{ArrayList<Cue>a=parse(get(url));runOnUiThread(()->{if(!dead&&n==generation&&sn==subtitleGeneration)setCues(a);});}catch(Exception e){runOnUiThread(()->{if(!dead&&n==generation&&sn==subtitleGeneration)msg("字幕读取失败："+e.getMessage());});}});}
  private static String xml(String s){return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("\"","&quot;").replace("'","&apos;");}
