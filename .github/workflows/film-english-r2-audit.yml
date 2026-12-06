@@ -1,0 +1,35 @@
+name: Audit existing Kung Fu Panda course resources in R2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/film-english-r2-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - name: Read existing resources without changing R2
+        run: |
+          node --input-type=module <<'JS'
+          import {AwsClient} from 'aws4fetch';
+          const client=new AwsClient({accessKeyId:process.env.R2_ACCESS_KEY_ID,secretAccessKey:process.env.R2_SECRET_ACCESS_KEY,service:'s3',region:'auto'});
+          const prefix='data/movie-kung-fu-panda-1/';
+          async function get(key){const u=process.env.R2_ENDPOINT.replace(/\/$/,'')+'/'+encodeURIComponent(process.env.R2_BUCKET)+'/'+key.split('/').map(encodeURIComponent).join('/');const r=await client.fetch(u);if(r.status===404)return null;if(!r.ok)throw Error(key+' HTTP '+r.status);return r.text()}
+          const raw=await get(prefix+'episodes.json');if(!raw)throw Error('Missing existing episodes');const eps=JSON.parse(raw);
+          console.log('EPISODES '+JSON.stringify(eps.map(e=>({episodeId:e.episodeId,title:e.title,titleZh:e.titleZh,video:{clipStart:e.video?.clipStart,clipEnd:e.video?.clipEnd,originalStart:e.video?.originalStart,originalEnd:e.video?.originalEnd,duration:e.video?.duration,subtitleUrl:e.video?.subtitleUrl},subtitleTracks:e.subtitleTracks}))));
+          for(const f of ['series.json','vocabulary.json','quiz.json','alignment.json']){const t=await get(prefix+f);if(!t){console.log(f+' missing');continue}const j=JSON.parse(t);console.log(f+' '+JSON.stringify(f==='series.json'?j:f==='alignment.json'?{keys:Object.keys(j),chapters:j.chapters?.length,offset:j.offsetSeconds,scale:j.scale}: {keys:Object.keys(j),first:j[1]}).slice(0,4500))}
+          for(const ep of eps){const s=String(ep.episodeId).padStart(3,'0');const paths=[prefix+'subtitles/'+s+'.vtt',prefix+'subtitles/'+s+'.en.vtt',prefix+'subtitles/'+s+'.zh.vtt'];for(const x of Object.values(ep.subtitleTracks||{})){if(typeof x==='string'&&x.replace(/^\//,'').startsWith(prefix))paths.push(x.replace(/^\//,''))}if(typeof ep.video?.subtitleUrl==='string'&&ep.video.subtitleUrl.replace(/^\//,'').startsWith(prefix))paths.push(ep.video.subtitleUrl.replace(/^\//,''));for(const key of new Set(paths)){const t=await get(key);if(t)console.log('TRACK '+JSON.stringify({id:ep.episodeId,key,cues:(t.match(/-->/g)||[]).length,hasChinese:/[\u3400-\u9fff]/.test(t),first:t.slice(0,250)}));}}
+          JS
