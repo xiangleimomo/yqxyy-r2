@@ -71,3 +71,9 @@ GitHub 上检查成功后会自动触发 Netlify 部署；代码推送成功与�
 localhost / 127.0.0.1 使用浏览器本地预览数据，页面会显示提示，不会向线上用户发布。正式启用前需执行 `supabase/migrations/20261108151748_site_announcements.sql`；该迁移已在现有 Supabase 项目启用；本地预览仍使用浏览器数据。正式站点使用 Supabase `site_announcements` 表，RLS 以现有 `app_metadata.site_admin` 控制写入，禁止普通用户发布、修改或读取草稿。
 
 公告内容不在页面顶部展示；用户点击“公告”才打开弹窗，只显示最近创建且处于有效展示期的一条已发布公告，置顶不会覆盖最新公告的选择。
+
+## 趣配音云端板块
+
+新增 `#/dubbing` 材料目录和 `#/dubbing/admin` 管理员制作入口。原声/消音 MP4 保存在 Pone，GitHub 云端 FFmpeg 提取原声音频并调用 Groq Whisper；R2 保留任务检查点和校对发布材料。学习者可逐句录音、回放、整段预览和导出配音 WAV。
+
+本模块仍需确认 R2 读写权限和配置工作流启动权限，部署后才可在线运行。配置、操作与限制见 [docs/dubbing-studio.md](docs/dubbing-studio.md)。
