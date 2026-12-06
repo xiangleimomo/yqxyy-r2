@@ -1,5 +1,9 @@
 name: Film English subtitle track test
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/film-english-subtitle-test.yml'
   workflow_dispatch:
     inputs:
       manifest_url:
@@ -15,13 +19,14 @@ permissions:
   contents: read
 jobs:
   inspect:
+    if: github.event_name == 'workflow_dispatch' || vars.FILM_ENGLISH_AUTHORIZED_MANIFEST_URL != ''
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Inspect authorized subtitle tracks
         env:
-          MANIFEST_URL: ${{ inputs.manifest_url }}
-          TMDB_ID: ${{ inputs.tmdb_id }}
+          MANIFEST_URL: ${{ inputs.manifest_url || vars.FILM_ENGLISH_AUTHORIZED_MANIFEST_URL }}
+          TMDB_ID: ${{ inputs.tmdb_id || '862' }}
         shell: bash
         run: |
           python3 - <<'PY'
