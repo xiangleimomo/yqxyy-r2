@@ -57,3 +57,9 @@
 
 ## 示范课
 默认展示《三国演义》第15集（C0013411）的课程框架。仓库当前未内置该集视频链接和审核后的双语字幕；可通过页面临时接入视频，或上传课程 JSON 和字幕到 R2 后用 lesson 参数加载。
+
+## 扩展学习资料（v3）
+课程顶层可提供 cefr（A1–C2）；词汇和短语条目可提供 cefr、definitionEn、meaningZh、phonetic、partOfSpeech、example、exampleZh、cueIndex、featured。未提供的 CEFR 显示未定级，不推测。字幕词表按实际出现顺序与频率生成，合并课程词汇；支持检索、等级、收藏和掌握状态。词典通过 Free Dictionary API 获取英文义项，发音为浏览器语音合成。短语没有在线词条时仍保留课程释义。
+materials.sentenceAnalysis 为数组，条目包括 cueIndex（从 0 开始）、structure、explanationZh、points（字符串或 title/explanationZh 对象数组）；grammar/phrases 可通过 cueIndex 定位。没有审核分析的句子只提供明确标记的规则提示，不冒充完整解析。
+quiz.questions 接受 options 字符串数组 + answerIndex 或 Little Fox options 对象数组 + answer。可选 cueIndex 关联原句。Test 支持课程测验、字幕听写、听力填空、错题记录；练习期间隐藏播放器字幕，逐句播放依赖可控制的直链播放器。成绩、掌握状态与收藏保存在本设备。
+默认示范课从原有 R2 three-kingdoms 资源只读获取视频、字幕、词汇和测验；可通过独立 C0013411.json 补充 materials、cefr、中文字幕。原数据不写回。第三方 iframe 不保证逐句控制。
