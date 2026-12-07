@@ -10,7 +10,7 @@ import java.util.concurrent.*;
 import java.util.function.BooleanSupplier;
 import org.json.*;
 
-/** App-private anonymous browser session. No injected fingerprint, account or JS interface. */
+/** App-private official browser session. No credential extraction, injected fingerprint or JS interface. */
 final class BiliSession {
     private static final Handler MAIN=new Handler(Looper.getMainLooper());
     private static volatile Context context;
@@ -50,12 +50,22 @@ final class BiliSession {
                 web.setWebViewClient(new WebViewClient(){
                     @Override public boolean shouldOverrideUrlLoading(WebView view,WebResourceRequest request){return !allowed(request.getUrl().toString());}
                     @Override public void onPageFinished(WebView view,String url){if(allowed(url))start.complete(null);}
-                    @Override public void onReceivedError(WebView view,WebResourceRequest request,WebResourceError error){if(request.isForMainFrame())start.completeExceptionally(new IOException("B 站匿名会话建立失败，请稍后重试。"));}
+                    @Override public void onReceivedError(WebView view,WebResourceRequest request,WebResourceError error){if(request.isForMainFrame())start.completeExceptionally(new IOException("B 站网页会话建立失败，请稍后重试。"));}
                     @Override public void onReceivedHttpError(WebView view,WebResourceRequest request,WebResourceResponse response){if(request.isForMainFrame()&&response.getStatusCode()>=400)start.completeExceptionally(BiliAccessException.riskCode(response.getStatusCode())?new BiliAccessException(response.getStatusCode()):new IOException("B 站会话页面 HTTP "+response.getStatusCode()));}
                 });
                 web.loadUrl("https://m.bilibili.com/");
             }catch(Exception e){start.completeExceptionally(new IOException("此设备的 Android WebView 不可用",e));}
         });
+    }
+    // Ordinary session-status endpoint. Do not read/export cookies or account identifiers.
+    static boolean isLoggedIn(BooleanSupplier cancelled)throws Exception{
+        JSONObject result=get("/x/web-interface/nav",cancelled);
+        int code=result.optInt("code",-999);
+        if(code==-101)return false;
+        if(code!=0){if(BiliAccessException.riskCode(code)){noteRefusal();throw new BiliAccessException(code);}throw new IOException("登录状态接口未确认（"+code+"）");}
+        JSONObject data=result.optJSONObject("data");
+        if(data==null||!data.has("isLogin"))throw new IOException("登录状态未知");
+        return data.optBoolean("isLogin",false);
     }
     static synchronized JSONObject get(String path,BooleanSupplier cancelled)throws Exception{
         if(Looper.myLooper()==Looper.getMainLooper())throw new IOException("网络请求不能在界面线程执行");
