@@ -34,6 +34,11 @@ jobs:
           mkdir -p /tmp/bili-mp4-test
           javac -d /tmp/bili-mp4-test android-bili-lab/app/src/main/java/com/yqxyy/bililab/Mp4Diagnostics.java android-bili-lab/tests/Mp4DiagnosticsTest.java
           java -cp /tmp/bili-mp4-test com.yqxyy.bililab.Mp4DiagnosticsTest
+      - name: Test requested and returned quality
+        run: |
+          mkdir -p /tmp/bili-quality-test
+          javac -d /tmp/bili-quality-test android-bili-lab/app/src/main/java/com/yqxyy/bililab/VideoQuality.java android-bili-lab/tests/VideoQualityTest.java
+          java -cp /tmp/bili-quality-test com.yqxyy.bililab.VideoQualityTest
       - name: Build APK
         run: gradle -p android-bili-lab --no-daemon --stacktrace assembleDebug
       - name: Prepare APK
@@ -53,9 +58,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=bili-lab-android-v0.8.1
+          TAG=bili-lab-android-v0.8.2
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" BiliEnglishLab.apk BiliEnglishLab.zip SHA256SUMS.txt --clobber
           else
-            gh release create "$TAG" BiliEnglishLab.apk BiliEnglishLab.zip SHA256SUMS.txt --title "B站英语精读实验室 Android V0.8.1" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
+            gh release create "$TAG" BiliEnglishLab.apk BiliEnglishLab.zip SHA256SUMS.txt --title "B站英语精读实验室 Android V0.8.2" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
           fi

@@ -20,3 +20,6 @@ HTML5 single-file MP4 is the default, DASH is a separate manual comparison with 
 
 ## V0.8.1
 The V0.8 real-device log returned an exact HTTPS MP4 candidate on upos-lcdn-cqgl01.solseed.cn; the app rejected it before any media HTTP request. Add a narrowly scoped MP4-only compatibility rule for this exact API-returned host on port 443, without changing DASH, rewriting URLs, bypassing remote refusal, or relaxing TLS. Host ownership is not independently established; live access and playback remain unverified. Added acceptance and negative fixtures for the exact host, sibling domains, spoofed suffix, userinfo, insecure scheme, port and fragment.
+
+## V0.8.2
+User reported successful native MP4 playback on V0.8.1. Default request is now QN80 (1080P), with manual 720P/480P/360P selections, returned quality and reported available quality list, and Media3 VideoSize diagnostics. A lower server-selected quality is explicitly reported, not hidden; anonymous access may still be limited to lower resolution, and the returned list does not establish entitlement. No automatic retries, no change to session, CDN policy, DASH comparison, or website. Actual 1080P playback pending device verification.
