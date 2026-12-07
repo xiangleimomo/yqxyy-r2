@@ -1,0 +1,4 @@
+#app.video-study-shell{max-width:none;margin:0;padding:0 0 12px;}
+#app.video-study-shell .video-study-frame{display:block;width:100%;height:calc(100vh - 148px);min-height:680px;border:0;background:#f5f7fa;}
+#app.video-study-shell+.footer{display:none;}
+@media(max-width:700px){#app.video-study-shell .video-study-frame{height:calc(100dvh - 112px);min-height:820px;}}
