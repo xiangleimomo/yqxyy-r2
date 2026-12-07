@@ -20,6 +20,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Unpack source and verify checksum
+        working-directory: android-multisource-preview
+        run: |
+          base64 -d source.tar.xz.b64 > /tmp/bililearn-preview.tar.xz
+          echo '08915875034696933074a3257f135274d6ea916145edefd8571340bdbeec4e91  /tmp/bililearn-preview.tar.xz' | sha256sum -c
+          tar -xJf /tmp/bililearn-preview.tar.xz
       - run: gradle :app:assembleDebug --no-daemon
         working-directory: android-multisource-preview
       - uses: actions/upload-artifact@v4
