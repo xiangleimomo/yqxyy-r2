@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id);
   const state = { lesson:null, en:[], zh:[], rows:[], active:-1, caption:'both', panel:'subtitles', mode:'learning', loop:false, hls:null, recorder:null, chunks:[], recordUrl:null, toastTimer:null };
   const video = $('video');
-  const safeUrl = value => { try { const u = new URL(value, location.origin+'/'); return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password ? u.href : ''; } catch { return ''; } };
+  const safeUrl = value => { try { if(!String(value||'').trim())return '';const u = new URL(value, location.origin+'/'); return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password ? u.href : ''; } catch { return ''; } };
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const clock = n => { n=Math.max(0,Number(n)||0); return [Math.floor(n/3600),Math.floor(n%3600/60),Math.floor(n%60)].filter((v,i)=>i===0&&v===0?false:true).map(v=>String(v).padStart(2,'0')).join(':') || '00:00'; };
   function toast(message){const el=$('toast');el.textContent=message;el.classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
@@ -24,7 +24,7 @@
     const list=$('subtitleList');list.replaceChildren();
     if(!state.rows.length){list.innerHTML='<div class="panel-empty"><span class="empty-symbol">文</span><strong>字幕尚未载入</strong><p>载入课程配置，或导入本课的 VTT / SRT 字幕文件。</p></div>';return;}
     state.rows.forEach((r,i)=>{const row=document.createElement('article');row.className='transcript-row'+(i===state.active?' active':'');row.dataset.index=i;
-      const top=document.createElement('div');top.className='transcript-row-top';const time=document.createElement('span');time.className='transcript-time';time.textContent=clock(r.start);const play=document.createElement('button');play.className='transcript-play';play.type='button';play.textContent='▶';play.setAttribute('aria-label','播放本句');top.append(time,play);
+      const top=document.createElement('div');top.className='transcript-row-top';const time=document.createElement('span');time.className='transcript-time';time.textContent=clock(r.start);const play=document.createElement('button');play.className='transcript-play';play.type='button';play.textContent='▶';play.setAttribute('aria-label','播放本句');top.append(time,play,act('Usage',e=>{e.stopPropagation();setPanel('usage');state.usageIndex=i;renderUsage();}),act('收藏',e=>{e.stopPropagation();saveSentence(i);}));
       const en=document.createElement('div');en.className='transcript-en';en.innerHTML=wordButtons(r.en);const zh=document.createElement('div');zh.className='transcript-zh';zh.textContent=r.zh;
       if(state.caption==='en')zh.hidden=true;if(state.caption==='zh')en.hidden=true;row.append(top,en,zh);row.addEventListener('click',e=>{const w=e.target.closest('[data-word]');if(w){lookupWord(w.dataset.word);return;}jump(i);});list.append(row);
     });
@@ -32,12 +32,12 @@
   }
   function renderShadowing(){
     const list=$('shadowingList');list.replaceChildren();
-    state.rows.forEach((r,i)=>{const row=document.createElement('div');row.className='shadow-row';const en=document.createElement('div');en.className='transcript-en';en.textContent=r.en;const zh=document.createElement('div');zh.className='transcript-zh';zh.textContent=r.zh;const actions=document.createElement('div');actions.className='shadow-actions';[['听原句',()=>jump(i)],['开始跟读',()=>{jump(i);startRecording();}],['循环本句',()=>{state.loop=true;$('loopLine').setAttribute('aria-pressed','true');jump(i);}]].forEach(([label,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',fn);actions.append(b);});row.append(en,zh,actions);list.append(row);});
+    state.rows.forEach((r,i)=>{const row=document.createElement('div');row.className='shadow-row';const en=document.createElement('div');en.className='transcript-en';en.textContent=r.en;const zh=document.createElement('div');zh.className='transcript-zh';zh.textContent=r.zh;const actions=document.createElement('div');actions.className='shadow-actions';[['听原句',()=>playSentence(i)],['开始跟读',()=>{if(canControlVideo())video.pause();startRecording();}],['循环本句',()=>{state.loop=true;$('loopLine').setAttribute('aria-pressed','true');jump(i);}]].forEach(([label,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',fn);actions.append(b);});row.append(en,zh,actions);list.append(row);});
   }
-  function jump(i,autoplay=true){const r=state.rows[i];if(!r)return;if(!canControlVideo()){toast('当前第三方播放器不开放网页跳转控制；请使用 MP4 / M3U8 直链以启用逐句精听。');return;}state.active=i;video.currentTime=r.start;renderSubtitles();updateCaption();if(autoplay)video.play().catch(()=>{});}
+  function jump(i,autoplay=true){const r=state.rows[i];if(!r)return;if(!canControlVideo()){toast('当前第三方播放器不开放网页跳转控制；请使用 MP4 / M3U8 直链以启用逐句精听。');return;}state.stopAt=null;state.active=i;video.currentTime=r.start;renderSubtitles();updateCaption();if(autoplay)video.play().catch(()=>{});}
   function canControlVideo(){return !video.hidden && !!video.currentSrc;}
-  function updateCaption(){const r=state.rows[state.active];const show=!!r&&state.caption!=='off';$('captionOverlay').hidden=!show;if(!show)return;$('captionEn').textContent=state.caption==='zh'?'':r.en;$('captionZh').textContent=state.caption==='en'?'':r.zh;}
-  function syncCurrent(){if(!state.rows.length||!canControlVideo())return;const t=video.currentTime;const selected=state.rows[state.active];if(state.loop&&selected&&t>=selected.end){video.currentTime=selected.start;return;}let lo=0,hi=state.rows.length-1,found=-1;while(lo<=hi){const mid=(lo+hi)>>1,r=state.rows[mid];if(t<r.start)hi=mid-1;else if(t>r.end)lo=mid+1;else{found=mid;break;}}if(found!==state.active){state.active=found;renderSubtitles();updateCaption();}}
+  function updateCaption(){const r=state.rows[state.active];const show=!!r&&state.caption!=='off'&&state.mode!=='test';$('captionOverlay').hidden=!show;if(!show)return;$('captionEn').textContent=state.caption==='zh'?'':r.en;$('captionZh').textContent=state.caption==='en'?'':r.zh;}
+  function syncCurrent(){if(!state.rows.length||!canControlVideo())return;const t=video.currentTime;if(state.stopAt!=null&&t>=state.stopAt){video.pause();state.stopAt=null;return;}const selected=state.rows[state.active];if(state.loop&&selected&&t>=selected.end){video.currentTime=selected.start;return;}let lo=0,hi=state.rows.length-1,found=-1;while(lo<=hi){const mid=(lo+hi)>>1,r=state.rows[mid];if(t<r.start)hi=mid-1;else if(t>r.end)lo=mid+1;else{found=mid;break;}}if(found!==state.active){state.active=found;renderSubtitles();updateCaption();}}
   function setVideoSource(url,label='DIRECT VIDEO'){
     const safe=safeUrl(url);if(!safe){toast('视频链接无效，请使用 http 或 https 地址。');return;}
     if(state.hls){state.hls.destroy();state.hls=null;}video.pause();video.removeAttribute('src');video.load();$('embedPlayer').hidden=true;$('embedPlayer').src='';video.hidden=false;$('videoEmpty').hidden=true;$('playerSourceLabel').hidden=false;$('playerSourceLabel').textContent=label;
@@ -71,30 +71,128 @@
     state.lesson=lesson||{};$('courseTitle').textContent=lesson.title||'视频精学';$('courseSeries').textContent=lesson.series||'视频精学';$('courseEpisode').textContent=lesson.episode?'Episode '+lesson.episode:'';$('courseCode').textContent=lesson.courseCode||lesson.id||'';$('courseState').textContent='R2 课程';
     const source=lesson.hlsUrl||lesson.videoUrl||lesson.embedUrl;if(lesson.hlsUrl)setVideoSource(lesson.hlsUrl,'HLS STREAM');else if(lesson.videoUrl)setVideoSource(lesson.videoUrl);else if(source)setEmbedSource(source);
     const [enRaw,zhRaw]=await Promise.all([lesson.subtitleUrl?fetchText(lesson.subtitleUrl):Promise.resolve(''),lesson.chineseSubtitleUrl?fetchText(lesson.chineseSubtitleUrl):Promise.resolve('')]);
-    state.en=parseSubs(enRaw);state.zh=parseSubs(zhRaw);state.active=-1;pairRows();renderMaterials(lesson.materials||lesson);renderQuiz((lesson.materials||lesson).quiz);
+    state.en=parseSubs(enRaw);state.zh=parseSubs(zhRaw);state.active=-1;state.usageIndex=0;state.testIndex=0;state.testType='quiz';pairRows();renderMaterials(lesson.materials||lesson);renderQuiz((lesson.materials||lesson).quiz);$('courseLevel').textContent=levelOf(lesson)||'CEFR 未定级';
   }
   async function fetchText(url){const u=safeUrl(url);if(!u)throw new Error('字幕地址无效');const res=await fetch(u);if(!res.ok)throw new Error('字幕加载失败 HTTP '+res.status);return res.text();}
-  function renderMaterials(m){
-    const words=Array.isArray(m.vocabulary)?m.vocabulary:[];const wl=$('wordsList');wl.replaceChildren();
-    if(!words.length)wl.innerHTML='<div class="panel-empty"><span class="empty-symbol">Aa</span><strong>本课词汇待整理</strong><p>课程上传 vocabulary 后，将显示音标、词性、释义和例句。</p></div>';
-    words.forEach(w=>{const card=document.createElement('article');card.className='content-card';const top=document.createElement('div');top.className='content-card-top';const title=document.createElement('strong');title.textContent=w.word||'';const phon=document.createElement('span');phon.className='phonetic';phon.textContent=[w.phonetic,w.partOfSpeech].filter(Boolean).join(' · ');const save=document.createElement('button');save.type='button';save.textContent='收藏';save.addEventListener('click',()=>saveWord(w.word));top.append(title,phon,save);const meaning=document.createElement('p');meaning.textContent=w.meaningZh||'';card.append(top,meaning);if(w.example){const ex=document.createElement('p');ex.className='example';ex.textContent=w.example;const zh=document.createElement('small');zh.textContent=w.exampleZh||'';ex.append(zh);card.append(ex);}wl.append(card);});
-    const usage=$('usageList');usage.replaceChildren();const entries=[...(m.phrases||[]).map(x=>({...x,_kind:'短语'})),...(m.grammar||[]).map(x=>({...x,_kind:'语法'}))];
-    if(!entries.length)usage.innerHTML='<div class="panel-empty"><span class="empty-symbol">用</span><strong>用法资料待整理</strong><p>课程上传 phrases 和 grammar 后，将在这里显示短语、句型和语法讲解。</p></div>';
-    entries.forEach(x=>{const card=document.createElement('article');card.className='content-card';const top=document.createElement('div');top.className='content-card-top';const title=document.createElement('strong');title.textContent=x.phrase||x.title||'';const tag=document.createElement('span');tag.className='phonetic';tag.textContent=x._kind;const jumpBtn=document.createElement('button');jumpBtn.type='button';jumpBtn.textContent='定位例句';jumpBtn.addEventListener('click',()=>{if(Number.isInteger(x.cueIndex))jump(x.cueIndex);});top.append(title,tag,jumpBtn);const p=document.createElement('p');p.textContent=x.meaningZh||x.explanationZh||'';card.append(top,p);if(x.example){const ex=document.createElement('p');ex.className='example';ex.textContent=x.example;const zh=document.createElement('small');zh.textContent=x.exampleZh||'';ex.append(zh);card.append(ex);}usage.append(card);});
+
+  const levels=['A1','A2','B1','B2','C1','C2'];
+  const levelOf=x=>{const s=String(x?.cefr||x?.cefrLevel||x?.CEFRLevel||x?.level||'').toUpperCase().trim();return levels.includes(s)?s:''};
+  const arr=x=>Array.isArray(x)?x:[];
+  const mat=()=>state.lesson?.materials||state.lesson||{};
+  const norm=s=>String(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9'\s]/g,' ').replace(/\s+/g,' ').trim();
+  const lex=s=>norm(s).match(/[a-z]+(?:'[a-z]+)?/g)||[];
+  const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
+  const act=(label,fn,cls='vs-small')=>{const b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b;};
+  function readLocal(key,fallback){try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}}
+  function writeLocal(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{toast('本设备无法保存学习记录');return false}}
+  const lessonKey=()=>String(state.lesson?.id||state.lesson?.courseCode||'manual');
+  function speak(text,lang='en-US'){if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return toast('浏览器不支持单词朗读');const u=new SpeechSynthesisUtterance(text);u.lang=lang;speechSynthesis.cancel();speechSynthesis.speak(u)}
+  function wordInventory(m=mat()){
+    const map=new Map();
+    for(const [i,r] of state.rows.entries())for(const w of lex(r.en)){if(!map.has(w))map.set(w,{word:w,count:0,cueIndex:i,example:r.en,exampleZh:r.zh});map.get(w).count++;}
+    for(const w of [...arr(m.vocabulary),...arr(m.phrases).map(p=>({...p,word:p.phrase||p.word,isPhrase:true}))]){
+      const key=norm(w.word||w.phrase);if(!key)continue;
+      const old=map.get(key)||{word:w.word||w.phrase,count:0};
+      let found=state.rows.findIndex(r=>(' '+norm(r.en)+' ').includes(' '+key+' '));
+      if(Number.isInteger(w.cueIndex)&&state.rows[w.cueIndex]&&(' '+norm(state.rows[w.cueIndex].en)+' ').includes(' '+key+' '))found=w.cueIndex;
+      map.set(key,{...old,...w,word:w.word||w.phrase,cefr:levelOf(w),featured:w.featured!==false,meaningZh:w.meaningZh||w.meaning||'',cueIndex:found>=0?found:undefined,example:w.example||state.rows[found]?.en||old.example,exampleZh:w.exampleZh||state.rows[found]?.zh||old.exampleZh});
+    }
+    return [...map.values()];
   }
-  function renderQuiz(quiz){
-    const root=$('quizContent');root.replaceChildren();const questions=Array.isArray(quiz?.questions)?quiz.questions:[];
-    if(!questions.length){root.innerHTML='<div class="panel-empty"><span class="empty-symbol">✓</span><strong>测试题待录入</strong><p>课程配置中加入 quiz.questions 后，即可在这里完成测验。</p></div>';return;}
-    questions.forEach((q,i)=>{const section=document.createElement('section');section.className='quiz-question';const title=document.createElement('strong');title.textContent=(i+1)+'. '+(q.question||'');section.append(title);(q.options||[]).forEach((opt,j)=>{const label=document.createElement('label');label.className='quiz-option';const radio=document.createElement('input');radio.type='radio';radio.name='quiz-'+i;radio.value=String(j);const text=document.createElement('span');text.textContent=opt;label.append(radio,text);section.append(label);});root.append(section);});
-    const submit=document.createElement('button');submit.type='button';submit.className='button button-primary quiz-submit';submit.textContent='提交答案';const result=document.createElement('div');result.className='quiz-result';submit.addEventListener('click',()=>{let score=0,answered=0;questions.forEach((q,i)=>{const chosen=root.querySelector('input[name="quiz-'+i+'"]:checked');if(chosen){answered++;if(Number(chosen.value)===Number(q.answerIndex))score++;}});if(answered<questions.length){toast('请完成所有题目后提交。');return;}result.textContent='本次得分：'+score+' / '+questions.length;});root.append(submit,result);
+  function saveMastery(word,value){const data=readLocal('sf-video-study-mastery',{});data[norm(word)]=value;writeLocal('sf-video-study-mastery',data)}
+  function levelLabel(x){return levelOf(x)||'未定级'}
+  function showDialog(title){const d=$('dictionaryDialog');$('dictionaryTitle').textContent=title;$('dictionaryBody').replaceChildren();if(!d.open)d.showModal();return $('dictionaryBody')}
+  function showDefinition(parent,w){
+    const p=el('p','dict-meta',[w.phonetic,w.partOfSpeech,levelLabel(w)].filter(Boolean).join(' · '));parent.append(p);
+    const pronounce=el('div','dict-actions');pronounce.append(act('美式发音',()=>speak(w.word)),act('英式发音',()=>speak(w.word,'en-GB')),act('收藏',()=>saveWord(w.word)));parent.append(pronounce);
+    if(w.meaningZh||w.meaning)parent.append(el('p','dict-zh',w.meaningZh||w.meaning));
+    if(w.definitionEn)parent.append(el('p','dict-definition',w.definitionEn));
+    if(w.example){parent.append(el('p','dict-example',w.example));if(w.exampleZh)parent.append(el('p','dict-zh',w.exampleZh));}
+    if(Number.isInteger(w.cueIndex))parent.append(act('播放视频例句',()=>{$('dictionaryDialog').close();playSentence(w.cueIndex);}));
   }
-  function setMode(mode){state.mode=mode;document.querySelectorAll('[data-mode]').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active));});$('learningPanel').hidden=mode!=='learning';$('shadowingPanel').hidden=mode!=='shadowing';$('testPanel').hidden=mode!=='test';$('panelKicker').textContent=mode==='learning'?'VIDEO LEARNING':mode==='shadowing'?'SHADOWING':'TEST';$('panelTitle').textContent=mode==='learning'?'字幕精听':mode==='shadowing'?'跟读训练':'学习测试';$('panelCount').textContent=mode==='learning'?state.rows.length+' 句':mode==='shadowing'?state.rows.length+' 句':'课程练习';}
-  function setPanel(name){state.panel=name;document.querySelectorAll('[data-panel]').forEach(b=>b.classList.toggle('active',b.dataset.panel===name));$('subtitlesView').hidden=name!=='subtitles';$('usageView').hidden=name!=='usage';$('wordsView').hidden=name!=='words';$('panelTitle').textContent=name==='subtitles'?'字幕精听':name==='usage'?'短语与语法':'本课词汇';}
+  async function lookupWord(word){
+    const local=wordInventory().find(x=>norm(x.word)===norm(word))||{word};
+    const root=showDialog(word);showDefinition(root,local);
+    const status=el('p','dict-meta','正在查询英文词典…');root.append(status);
+    const token=Symbol();state.lookupToken=token;
+    try{const res=await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(word.toLowerCase()),{signal:AbortSignal.timeout(9000)});if(!res.ok)throw Error('未查到词条');const entries=await res.json();if(state.lookupToken!==token)return;status.remove();const seen=new Set();
+      for(const entry of arr(entries)){if(entry.phonetic&&!local.phonetic)root.append(el('p','dict-meta',entry.phonetic));for(const m of arr(entry.meanings)){const section=el('section','dict-sense');section.append(el('h4','',m.partOfSpeech||'Definition'));for(const d of arr(m.definitions)){if(!d.definition||seen.has(d.definition))continue;seen.add(d.definition);section.append(el('p','dict-definition',d.definition));if(d.example)section.append(el('p','dict-example',d.example));if(seen.size>=12)break;}root.append(section);if(seen.size>=12)break;}if(seen.size>=12)break;}
+      if(!seen.size)root.append(el('p','dict-meta','英文词典暂无释义。'));
+      root.append(el('p','dict-meta','英文释义：Free Dictionary API；发音为浏览器语音合成。'));
+    }catch{if(state.lookupToken===token)status.textContent='英文词典暂不可用或未收录该词；已有课程资料仍可使用。';}
+  }
+  function grammarHints(text){
+    const out=[];
+    if(/\b(?:can|could|may|might|must|should|would|will)\s+(?:not\s+)?[a-z]+\b/i.test(text))out.push('句中可能含情态动词结构，注意情态动词后的动词原形和语境中的语气。');
+    if(/\b(?:going to)\s+[a-z]+\b/i.test(text))out.push('留意 going to 后的成分，结合上下文判断是否表示计划或即将发生的动作。');
+    if(/\b(?:if|unless)\b/i.test(text))out.push('留意 if / unless 引导的结构，判断条件与结果之间的关系。');
+    if(/\b(?:because|although|though)\b/i.test(text))out.push('留意连接词前后的逻辑关系，例如原因或让步。');
+    if(/\b(?:who|which|that)\b/i.test(text))out.push('留意 who / which / that 的作用，结合上下文判断是否引导从句。');
+    return out;
+  }
+  function renderUsage(m=mat()){
+    const root=$('usageList');root.replaceChildren();
+    if(!state.rows.length){root.append(el('p','vs-muted','载入字幕后可逐句学习。'));return;}
+    if(!Number.isInteger(state.usageIndex)||!state.rows[state.usageIndex])state.usageIndex=Math.max(0,state.active);
+    const nav=el('div','vs-tools');const select=el('select','vs-select');select.setAttribute('aria-label','选择分析句子');
+    state.rows.forEach((r,i)=>{const option=el('option','',String(i+1)+' · '+r.en.slice(0,70));option.value=String(i);select.append(option);});select.value=String(state.usageIndex);select.onchange=()=>{state.usageIndex=Number(select.value);renderUsage(m);};nav.append(act('上一句',()=>{state.usageIndex=Math.max(0,state.usageIndex-1);renderUsage(m)}),select,act('下一句',()=>{state.usageIndex=Math.min(state.rows.length-1,state.usageIndex+1);renderUsage(m)}));root.append(nav);
+    const i=state.usageIndex,r=state.rows[i], head=el('section','vs-study-card');head.append(el('div','dict-meta',clock(r.start)+' · Sentence '+(i+1)),el('p','vs-sentence',r.en));if(r.zh)head.append(el('p','dict-zh',r.zh));head.append(act('听原句',()=>playSentence(i)),act('收藏句子',()=>saveSentence(i)));root.append(head);
+    const a=arr(m.sentenceAnalysis).find(x=>Number(x.cueIndex)===i), groups=arr(m.grammar).filter(x=>Number(x.cueIndex)===i), phrases=arr(m.phrases).filter(x=>Number(x.cueIndex)===i||(' '+norm(r.en)+' ').includes(' '+norm(x.phrase||x.word)+' '));
+    const gram=el('section','vs-study-card');gram.append(el('h3','','Grammar · 逐句语法'));
+    if(a){if(a.structure)gram.append(el('p','',a.structure));if(a.explanationZh)gram.append(el('p','',a.explanationZh));for(const p of arr(a.points))gram.append(el('p','',typeof p==='string'?p:[p.title,p.explanationZh].filter(Boolean).join('：')));}
+    for(const g of groups)gram.append(el('h4','',g.title||'语法'),el('p','',g.explanationZh||g.explanation||'')); 
+    if(!a&&!groups.length){gram.append(el('p','vs-muted','本句尚无人工校对的语法分析。'));for(const h of grammarHints(r.en))gram.append(el('p','vs-hint','自动学习提示（待校对）：'+h));}
+    root.append(gram);
+    const ph=el('section','vs-study-card');ph.append(el('h3','','Phrases · 短语与搭配'));if(!phrases.length)ph.append(el('p','vs-muted','本句暂无已整理的短语。'));for(const p of phrases){ph.append(act(p.phrase||p.word,()=>lookupWord(p.phrase||p.word)),el('p','',p.meaningZh||p.meaning||''));if(p.example)ph.append(el('p','dict-example',p.example));}root.append(ph);
+    const ws=el('section','vs-study-card');ws.append(el('h3','','Vocabulary · 句中词汇'));for(const w of [...new Set(lex(r.en))])ws.append(act(w,()=>lookupWord(w)));root.append(ws);
+  }
+  function renderMaterials(m=mat()){
+    const words=wordInventory(m), wl=$('wordsList');wl.replaceChildren();
+    const tools=el('div','vs-tools');const search=el('input','vs-select');search.type='search';search.placeholder='搜索单词 / 短语';
+    const filter=el('select','vs-select');for(const [v,t] of [['','全部等级'],...levels.map(x=>[x,x]),['unknown','未定级']]){const op=el('option','',t);op.value=v;filter.append(op);}
+    const category=el('select','vs-select');for(const [v,t] of [['all','全部词汇'],['featured','重点词汇'],['phrases','短语'],['saved','已收藏'],['learning','学习中'],['known','已掌握']]){const op=el('option','',t);op.value=v;category.append(op);}
+    const sort=el('select','vs-select');for(const [v,t] of [['appearance','出现顺序'],['az','A–Z'],['level','难度'],['freq','出现频率']]){const op=el('option','',t);op.value=v;sort.append(op);}tools.append(search,filter,category,sort);wl.append(tools);
+    const count=el('p','vs-muted'), list=el('div','vs-word-list');wl.append(count,list);
+    const draw=()=>{list.replaceChildren();const saved=readLocal('sf-video-study-words',[]).map(norm), mastery=readLocal('sf-video-study-mastery',{}), q=norm(search.value), f=filter.value;
+      const matches=words.filter(w=>(!q||norm(w.word).includes(q)||String(w.meaningZh||'').includes(search.value.trim()))&&(!f||(f==='unknown'?!levelOf(w):levelOf(w)===f))&&(category.value==='all'||(category.value==='featured'&&w.featured)||(category.value==='phrases'&&(w.isPhrase||norm(w.word).includes(' ')))||(category.value==='saved'&&saved.includes(norm(w.word)))||mastery[norm(w.word)]===category.value));
+      matches.sort((a,b)=>sort.value==='az'?a.word.localeCompare(b.word):sort.value==='freq'?b.count-a.count:sort.value==='level'?(levels.indexOf(levelOf(a))+7)%7-(levels.indexOf(levelOf(b))+7)%7:(a.cueIndex??1e9)-(b.cueIndex??1e9));
+      count.textContent=matches.length+' / '+words.length+' 项 · 等级仅显示已提供的标注';
+      if(!matches.length)list.append(el('p','vs-muted','暂无符合条件的词汇。'));
+      for(const w of matches){const card=el('article','vs-study-card word-entry'), row=el('div','vs-word-title');row.append(act(w.word,()=>lookupWord(w.word),'vs-word-name'),el('span','vs-level',levelLabel(w)),act('🔊',()=>speak(w.word)),act(saved.includes(norm(w.word))?'已收藏':'收藏',()=>{saveWord(w.word);draw()}));card.append(row,el('div','dict-meta',[w.phonetic,w.partOfSpeech,w.count?'出现 '+w.count+' 次':''].filter(Boolean).join(' · ')));if(w.meaningZh||w.definitionEn)card.append(el('p','',w.meaningZh||w.definitionEn));else card.append(el('p','vs-muted','点击词条查询英文词典。'));
+        if(w.example)card.append(el('p','dict-example',w.example));const actions=el('div','dict-actions');if(Number.isInteger(w.cueIndex))actions.append(act('定位原句',()=>playSentence(w.cueIndex)));for(const [v,t] of [['learning','学习中'],['known','已掌握']]){const b=act(t,()=>{saveMastery(w.word,v);draw()});b.setAttribute('aria-pressed',String(mastery[norm(w.word)]===v));actions.append(b);}card.append(actions);list.append(card);}
+    };
+    search.oninput=draw;filter.onchange=draw;category.onchange=draw;sort.onchange=draw;draw();renderUsage(m);
+  }
+  function playSentence(i){if(!state.rows[i]||!canControlVideo()){toast('当前视频尚未就绪或不支持逐句播放。');return false;}state.loop=false;$('loopLine').setAttribute('aria-pressed','false');jump(i);state.stopAt=state.rows[i].end;return true;}
+  function normalizeQuiz(q){
+    const options=arr(q.options).map(x=>typeof x==='string'?x:String(x?.text||x?.label||''));const answer=Number.isInteger(q.answerIndex)?q.answerIndex:arr(q.options).findIndex(x=>x?.key===q.answer);
+    return {...q,question:q.question||q.prompt||'',options,answerIndex:answer};
+  }
+  function renderQuiz(quiz=mat().quiz){
+    const root=$('quizContent');root.replaceChildren();const toolbar=el('div','vs-tools');for(const [key,label] of [['quiz','课程测验'],['dictation','逐句听写'],['listening','听力填空'],['review','错题记录']]){const b=act(label,()=>{state.testType=key;renderQuiz(quiz)});b.setAttribute('aria-pressed',String((state.testType||'quiz')===key));toolbar.append(b);}root.append(toolbar);
+    const type=state.testType||'quiz', key='sf-video-study-results', previous=()=>readLocal(key,{})[lessonKey()]||[];
+    const save=(entry)=>{const all=readLocal(key,{});all[lessonKey()]=[entry,...(all[lessonKey()]||[])].slice(0,100);writeLocal(key,all)};
+    if(type==='review'){const list=previous();if(!list.length)root.append(el('p','vs-muted','本设备暂无测验记录。'));for(const a of list){const c=el('section','vs-study-card');c.append(el('h3','',a.type+' · '+a.score+'/'+a.total),el('p','dict-meta',a.date));for(const w of arr(a.wrong))c.append(el('p','',w));root.append(c);}return;}
+    if(type==='dictation'||type==='listening'){
+      const candidates=state.rows.map((r,i)=>({r,i})).filter(x=>lex(x.r.en).length>=3);
+      if(!candidates.length){root.append(el('p','vs-muted','载入英文字幕后可生成练习。'));return;}
+      const n=Math.min(Math.max(0,state.testIndex||0),candidates.length-1), item=candidates[n], words=lex(item.r.en), gap=words.reduce((best,w,i)=>w.length>words[best].length?i:best,0);
+      const expected=type==='dictation'?item.r.en:words[gap];const prompt=type==='dictation'?'听原句，输入完整英文句子。':words.map((w,i)=>i===gap?'_____':w).join(' ');
+      root.append(el('p','dict-meta','第 '+(n+1)+' / '+candidates.length+' 句 · 根据原字幕生成'),act('▶ 播放原句',()=>playSentence(item.i)),el('p','vs-sentence',prompt));const input=el('textarea','vs-answer');input.rows=2;input.placeholder='输入听到的英文';input.setAttribute('aria-label','听写答案');root.append(input);
+      const result=el('p','quiz-result');const submit=act('检查答案',()=>{if(!norm(input.value))return toast('请输入答案');const ok=norm(input.value)===norm(expected);result.textContent=(ok?'正确':'再练习一次')+' · 原文：'+expected;save({type:type==='dictation'?'听写':'听力填空',score:Number(ok),total:1,wrong:ok?[]:['你的答案：'+input.value+'；正确答案：'+expected],date:new Date().toLocaleString()});submit.disabled=true;});root.append(submit,act('上一题',()=>{state.testIndex=Math.max(0,n-1);renderQuiz(quiz)}),act('下一题',()=>{state.testIndex=Math.min(candidates.length-1,n+1);renderQuiz(quiz)}),result);return;
+    }
+    const questions=arr(quiz?.questions).map(normalizeQuiz).filter(q=>q.question&&q.options.length>=2&&q.answerIndex>=0&&q.answerIndex<q.options.length);
+    if(!questions.length){root.append(el('p','vs-muted','尚无审核后的课程理解题，可先完成逐句听写或听力填空。'));return;}
+    const sections=[];questions.forEach((q,i)=>{const c=el('section','quiz-question');c.append(el('strong','',String(i+1)+'. '+q.question));if(Number.isInteger(q.cueIndex))c.append(act('听题目对应原句',()=>playSentence(q.cueIndex)));q.options.forEach((opt,j)=>{const label=el('label','quiz-option'),radio=el('input');radio.type='radio';radio.name='quiz-'+i;radio.value=String(j);label.append(radio,el('span','',opt));c.append(label)});const feedback=el('p','vs-feedback');feedback.hidden=true;c.append(feedback);root.append(c);sections.push(feedback);});
+    const result=el('p','quiz-result'),submit=act('提交测验',()=>{const choices=questions.map((q,i)=>root.querySelector('input[name="quiz-'+i+'"]:checked'));if(choices.some(x=>!x))return toast('请完成全部题目');let score=0;const wrong=[];questions.forEach((q,i)=>{const ok=Number(choices[i].value)===q.answerIndex;score+=Number(ok);const text=(ok?'正确':'正确答案：'+q.options[q.answerIndex])+(q.explanation?' · '+q.explanation:'');sections[i].hidden=false;sections[i].textContent=text;if(!ok)wrong.push(q.question+'：'+text);});result.textContent='得分 '+score+'/'+questions.length;save({type:'课程测验',score,total:questions.length,wrong,date:new Date().toLocaleString()});submit.disabled=true;root.querySelectorAll('input[type=radio]').forEach(x=>x.disabled=true);});root.append(submit,act('重新测试',()=>renderQuiz(quiz)),result);
+  }
+
+  function setMode(mode){state.mode=mode;state.stopAt=null;if(canControlVideo())video.pause();state.loop=false;$('loopLine').setAttribute('aria-pressed','false');updateCaption();document.querySelectorAll('[data-mode]').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active));});$('learningPanel').hidden=mode!=='learning';$('shadowingPanel').hidden=mode!=='shadowing';$('testPanel').hidden=mode!=='test';$('panelKicker').textContent=mode==='learning'?'VIDEO LEARNING':mode==='shadowing'?'SHADOWING':'TEST';$('panelTitle').textContent=mode==='learning'?'字幕精听':mode==='shadowing'?'跟读训练':'学习测试';$('panelCount').textContent=mode==='learning'?state.rows.length+' 句':mode==='shadowing'?state.rows.length+' 句':'课程练习';}
+  function setPanel(name){state.panel=name;if(name==='usage'){state.usageIndex=state.active>=0?state.active:state.usageIndex;renderUsage();}document.querySelectorAll('[data-panel]').forEach(b=>b.classList.toggle('active',b.dataset.panel===name));$('subtitlesView').hidden=name!=='subtitles';$('usageView').hidden=name!=='usage';$('wordsView').hidden=name!=='words';$('panelTitle').textContent=name==='subtitles'?'字幕精听':name==='usage'?'短语与语法':'本课词汇';}
   function setCaption(mode){state.caption=mode;document.querySelectorAll('[data-caption]').forEach(b=>b.classList.toggle('active',b.dataset.caption===mode));renderSubtitles();updateCaption();}
-  function loadSubtitleFile(file,language){if(!file)return;const reader=new FileReader();reader.onload=()=>{const parsed=parseSubs(reader.result);if(language==='en')state.en=parsed;else state.zh=parsed;pairRows();toast((language==='en'?'英文':'中文')+'字幕已导入：'+parsed.length+' 条');};reader.onerror=()=>toast('字幕文件读取失败');reader.readAsText(file,'utf-8');}
-  function saveWord(word){const key='sf-video-study-words';const list=JSON.parse(localStorage.getItem(key)||'[]');if(!list.includes(word))list.push(word);localStorage.setItem(key,JSON.stringify(list));toast('已收藏单词：'+word);}
-  function saveSentence(i){const key='sf-video-study-sentences';const list=JSON.parse(localStorage.getItem(key)||'[]');const row=state.rows[i];if(row&&!list.some(x=>x.en===row.en)){list.push(row);localStorage.setItem(key,JSON.stringify(list));toast('已收藏句子');}}
-  async function lookupWord(word){const local=(state.lesson?.materials?.vocabulary||[]).find(x=>String(x.word).toLowerCase()===word.toLowerCase());if(local){toast(word+' · '+(local.meaningZh||local.phonetic||'已收录'));return;}try{const res=await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(word));if(!res.ok)throw new Error();const data=await res.json();const meaning=data[0]?.meanings?.[0]?.definitions?.[0]?.definition||'未找到释义';toast(word+'：'+meaning.slice(0,110));}catch{toast('已选中 '+word+'，可在 Video Words 中补充本课释义。');}}
+  function loadSubtitleFile(file,language){if(!file)return;const reader=new FileReader();reader.onload=()=>{const parsed=parseSubs(reader.result);if(language==='en')state.en=parsed;else state.zh=parsed;state.active=-1;pairRows();renderMaterials();renderQuiz();toast((language==='en'?'英文':'中文')+'字幕已导入：'+parsed.length+' 条');};reader.onerror=()=>toast('字幕文件读取失败');reader.readAsText(file,'utf-8');}
+  function saveWord(word){const key='sf-video-study-words';const list=readLocal(key,[]);if(!list.map(norm).includes(norm(word)))list.push(word);if(writeLocal(key,list))toast('已收藏单词：'+word);}
+  function saveSentence(i){const key='sf-video-study-sentences';const list=readLocal(key,[]);const row=state.rows[i];if(row&&!list.some(x=>x.en===row.en&&x.lessonId===lessonKey())){list.push({...row,lessonId:lessonKey()});if(writeLocal(key,list))toast('已收藏句子');}}
   async function startRecording(){
     if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){toast('当前浏览器不支持录音。');return;}
     if(state.recorder?.state==='recording'){state.recorder.stop();return;}
@@ -119,7 +217,8 @@
       const ep=episodes.find(e=>e.sourceContentId==='C0013411'&&e.status==='published'&&!e.legacyDuplicateOf);
       if(!ep)throw Error('R2 未找到已发布的 C0013411');
       const n=Number(ep.episodeId), v=ep.video||{};
-      const lesson={id:'three-kingdoms-'+n,series:'三国演义',episode:ep.officialEpisodeNumber||n,courseCode:ep.sourceContentId,title:ep.title||'三国演义',hlsUrl:v.hlsUrl||'',videoUrl:v.mp4Url||v.directUrl||'',embedUrl:v.embedUrl||'',subtitleUrl:v.subtitleUrl||base+'subtitles/'+String(n).padStart(3,'0')+'.vtt',materials:{}};
+      const [vocab,quizzes,custom]=await Promise.all([get(base+'vocabulary.json').catch(()=>({})),get(base+'quiz.json').catch(()=>({})),get('/data/video-study/three-kingdoms/C0013411.json').catch(()=>({}))]);
+      const lesson={id:'three-kingdoms-'+n,series:'三国演义',episode:ep.officialEpisodeNumber||n,courseCode:ep.sourceContentId,title:ep.title||'三国演义',hlsUrl:v.hlsUrl||'',videoUrl:v.mp4Url||v.directUrl||'',embedUrl:v.embedUrl||'',subtitleUrl:v.subtitleUrl||base+'subtitles/'+String(n).padStart(3,'0')+'.vtt',materials:{vocabulary:arr(vocab[String(n)]),quiz:quizzes[String(n)]||{},...(custom.materials||{})},cefr:levelOf(custom),chineseSubtitleUrl:custom.chineseSubtitleUrl||''};
       if(!lesson.hlsUrl&&!lesson.videoUrl&&!lesson.embedUrl)throw Error('该课程缺少可播放视频地址');
       await applyLesson(lesson);
       $('courseState').textContent='Little Fox · 只读复用';
@@ -127,8 +226,8 @@
     }catch(error){$('courseState').textContent='示范课待接入';$('videoEmpty').querySelector('strong').textContent='示范课程暂未就绪';toast('三国演义资源读取未完成：'+error.message);}
   }
   async function init(){
-    wire();const params=new URLSearchParams(location.search);const lesson=params.get('lesson');if(lesson){$('lessonConfigInput').value=lesson;await loadLesson(lesson);}
-    const saved=params.get('video');if(saved){$('videoUrlInput').value=saved;loadSource(saved);}else if(!lesson){await readDemo();}
+    wire();$('dictionaryClose').onclick=()=>$('dictionaryDialog').close();$('dictionaryDialog').addEventListener('close',()=>{state.lookupToken=null});const params=new URLSearchParams(location.search);const lesson=params.get('lesson');if(lesson){$('lessonConfigInput').value=lesson;await loadLesson(lesson);}
+    const saved=params.get('video');if(saved){$('videoUrlInput').value=saved;loadSource(saved);}else if(!lesson){await readDemo();}if(!state.rows.length){renderMaterials();renderQuiz();}
   }
   document.addEventListener('DOMContentLoaded',init);
 })();
