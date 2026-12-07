@@ -70,8 +70,8 @@
   async function applyLesson(lesson){
     state.lesson=lesson||{};$('courseTitle').textContent=lesson.title||'视频精学';$('courseSeries').textContent=lesson.series||'视频精学';$('courseEpisode').textContent=lesson.episode?'Episode '+lesson.episode:'';$('courseCode').textContent=lesson.courseCode||lesson.id||'';$('courseState').textContent='R2 课程';
     const source=lesson.hlsUrl||lesson.videoUrl||lesson.embedUrl;if(lesson.hlsUrl)setVideoSource(lesson.hlsUrl,'HLS STREAM');else if(lesson.videoUrl)setVideoSource(lesson.videoUrl);else if(source)setEmbedSource(source);
-    const [enRaw,zhRaw]=await Promise.all([lesson.subtitleUrl?fetchText(lesson.subtitleUrl):Promise.resolve(''),lesson.chineseSubtitleUrl?fetchText(lesson.chineseSubtitleUrl):Promise.resolve('')]);
-    state.en=parseSubs(enRaw);state.zh=parseSubs(zhRaw);state.active=-1;state.usageIndex=0;state.testIndex=0;state.testType='quiz';pairRows();renderMaterials(lesson.materials||lesson);renderQuiz((lesson.materials||lesson).quiz);$('courseLevel').textContent=levelOf(lesson)||'CEFR 未定级';
+    const [enRaw,zhRaw]=await Promise.all([lesson.subtitleUrl?fetchText(lesson.subtitleUrl).catch(()=>{toast('英文字幕读取失败；可检查本地 R2 代理或手动导入。');return '';}):Promise.resolve(''),lesson.chineseSubtitleUrl?fetchText(lesson.chineseSubtitleUrl).catch(()=>{toast('中文字幕尚不可用');return '';}):Promise.resolve('')]);
+    state.en=parseSubs(enRaw);state.zh=parseSubs(zhRaw).map(c=>({...c,text:c.text.split('\n').filter(l=>/[\u3400-\u9fff]/.test(l)).join('\n')})).filter(c=>c.text);state.active=-1;state.usageIndex=0;state.testIndex=0;state.testType='quiz';pairRows();renderMaterials(lesson.materials||lesson);renderQuiz((lesson.materials||lesson).quiz);$('courseLevel').textContent=levelOf(lesson)?'CEFR '+levelLabel(lesson):'CEFR 未定级';$('courseLevel').title=lesson.cefrSource||'未提供官方定级';$('courseTitle').textContent=[lesson.title,lesson.titleZh].filter(Boolean).join(' · ')||'视频精学';
   }
   async function fetchText(url){const u=safeUrl(url);if(!u)throw new Error('字幕地址无效');const res=await fetch(u);if(!res.ok)throw new Error('字幕加载失败 HTTP '+res.status);return res.text();}
 
@@ -87,27 +87,60 @@
   function writeLocal(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{toast('本设备无法保存学习记录');return false}}
   const lessonKey=()=>String(state.lesson?.id||state.lesson?.courseCode||'manual');
   function speak(text,lang='en-US'){if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return toast('浏览器不支持单词朗读');const u=new SpeechSynthesisUtterance(text);u.lang=lang;speechSynthesis.cancel();speechSynthesis.speak(u)}
+
+  function matchNotes(rows,notes){
+    const tokens=s=>new Set(norm(s).match(/[a-z0-9]+/g)||[]);
+    return arr(notes).map(note=>{
+      if(Number.isInteger(note.cueIndex))return {...note,cueIndices:[note.cueIndex]};
+      const keys=arr(note.match).map(x=>String(x).toLowerCase());
+      if(!keys.length)return {...note,cueIndices:[]};
+      const found=[];
+      for(let i=0;i<rows.length;i++){
+        for(let len=1;len<=3&&i+len<=rows.length;len++){
+          if(len>1&&rows[i+len-1].start-rows[i+len-2].end>1.5)break;
+          const t=tokens(rows.slice(i,i+len).map(x=>x.en).join(' '));
+          if(keys.every(k=>t.has(k))){found.push({i,len});break;}
+        }
+      }
+      if(!found.length)return {...note,cueIndices:[]};
+      const min=Math.min(...found.map(x=>x.len)), best=found.filter(x=>x.len===min);
+      if(best.length!==1)return {...note,cueIndices:[]};
+      return {...note,cueIndices:Array.from({length:min},(_,j)=>best[0].i+j)};
+    });
+  }
+  function matchLessonWord(word, text){
+    const exact=norm(word), line=' '+norm(text)+' ';
+    if(!exact)return false;
+    if(line.includes(' '+exact+' '))return true;
+    const variants={found:['founded'],unite:['united'],official:['officials'],seize:['seized'],relative:['relatives'],sigh:['sighed'],approach:['approached'],vanish:['vanished'],gasp:['gasped'],spell:['spells'],master:['mastered'],heal:['healed'],crop:['crops'],conjure:['conjured'],follower:['followers'],turban:['turbans'],tend:['tending'],whisper:['whispered'],spot:['spotted'],'take advantage of':['took advantage of'],'seize power':['seized power'],'sweep across':['swept across'],'be destined for':['was destined for'],"jump to one's feet":['jumped to his feet'],"clear one's mind":['clear his mind'],'be filled with':['is filled with'],'roll in':['rolled in'],"turn one's back on":['turned his back on'],'focus on':['focused on'],'turn into':['turned his followers into'],"under someone's command":["under zhang jue's command"],'ring out':['rang out'],'pick up':['picked up'],'rely on':['relying on'],'be about to':['was about to']};
+    return (variants[exact]||[]).some(x=>line.includes(' '+x+' '));
+  }
+  function renderNotePreview(root,m){
+    root.append(el('p','vs-muted','视频字幕尚未读取；以下为已编写的语法教学条目，尚未核验原句时间轴。'));
+    for(const note of arr(m.sentenceAnalysis)){const card=el('section','vs-study-card');card.append(el('h3','',note.title||'语法'),el('p','',note.explanationZh||''));if(note.example)card.append(el('p','dict-example','原创例句：'+note.example));root.append(card);}
+  }
+
   function wordInventory(m=mat()){
     const map=new Map();
     for(const [i,r] of state.rows.entries())for(const w of lex(r.en)){if(!map.has(w))map.set(w,{word:w,count:0,cueIndex:i,example:r.en,exampleZh:r.zh});map.get(w).count++;}
     for(const w of [...arr(m.vocabulary),...arr(m.phrases).map(p=>({...p,word:p.phrase||p.word,isPhrase:true}))]){
       const key=norm(w.word||w.phrase);if(!key)continue;
       const old=map.get(key)||{word:w.word||w.phrase,count:0};
-      let found=state.rows.findIndex(r=>(' '+norm(r.en)+' ').includes(' '+key+' '));
-      if(Number.isInteger(w.cueIndex)&&state.rows[w.cueIndex]&&(' '+norm(state.rows[w.cueIndex].en)+' ').includes(' '+key+' '))found=w.cueIndex;
-      map.set(key,{...old,...w,word:w.word||w.phrase,cefr:levelOf(w),featured:w.featured!==false,meaningZh:w.meaningZh||w.meaning||'',cueIndex:found>=0?found:undefined,example:w.example||state.rows[found]?.en||old.example,exampleZh:w.exampleZh||state.rows[found]?.zh||old.exampleZh});
+      let found=state.rows.findIndex(r=>matchLessonWord(w.word||w.phrase,r.en));
+      if(Number.isInteger(w.cueIndex)&&state.rows[w.cueIndex]&&matchLessonWord(w.word||w.phrase,state.rows[w.cueIndex].en))found=w.cueIndex;
+      map.set(key,{...old,...w,word:w.word||w.phrase,cefr:levelOf(w),featured:w.featured!==false,meaningZh:w.meaningZh||w.meaning||'',cueIndex:found>=0?found:undefined,example:w.example||state.rows[found]?.en||old.example,exampleZh:w.exampleZh||(w.example?undefined:state.rows[found]?.zh||old.exampleZh)});
     }
     return [...map.values()];
   }
   function saveMastery(word,value){const data=readLocal('sf-video-study-mastery',{});data[norm(word)]=value;writeLocal('sf-video-study-mastery',data)}
-  function levelLabel(x){return levelOf(x)||'未定级'}
+  function levelLabel(x){return levelOf(x)?levelOf(x)+(String(x.cefrSource||'').includes('估计')?'·建议':''):'未定级'}
   function showDialog(title){const d=$('dictionaryDialog');$('dictionaryTitle').textContent=title;$('dictionaryBody').replaceChildren();if(!d.open)d.showModal();return $('dictionaryBody')}
   function showDefinition(parent,w){
     const p=el('p','dict-meta',[w.phonetic,w.partOfSpeech,levelLabel(w)].filter(Boolean).join(' · '));parent.append(p);
     const pronounce=el('div','dict-actions');pronounce.append(act('美式发音',()=>speak(w.word)),act('英式发音',()=>speak(w.word,'en-GB')),act('收藏',()=>saveWord(w.word)));parent.append(pronounce);
     if(w.meaningZh||w.meaning)parent.append(el('p','dict-zh',w.meaningZh||w.meaning));
     if(w.definitionEn)parent.append(el('p','dict-definition',w.definitionEn));
-    if(w.example){parent.append(el('p','dict-example',w.example));if(w.exampleZh)parent.append(el('p','dict-zh',w.exampleZh));}
+    if(w.example){parent.append(el('p','dict-example',(w.exampleType?'原创例句：':'')+w.example));if(w.exampleZh)parent.append(el('p','dict-zh',w.exampleZh));}
     if(Number.isInteger(w.cueIndex))parent.append(act('播放视频例句',()=>{$('dictionaryDialog').close();playSentence(w.cueIndex);}));
   }
   async function lookupWord(word){
@@ -132,16 +165,16 @@
   }
   function renderUsage(m=mat()){
     const root=$('usageList');root.replaceChildren();
-    if(!state.rows.length){root.append(el('p','vs-muted','载入字幕后可逐句学习。'));return;}
+    if(!state.rows.length){renderNotePreview(root,m);return;}
     if(!Number.isInteger(state.usageIndex)||!state.rows[state.usageIndex])state.usageIndex=Math.max(0,state.active);
     const nav=el('div','vs-tools');const select=el('select','vs-select');select.setAttribute('aria-label','选择分析句子');
     state.rows.forEach((r,i)=>{const option=el('option','',String(i+1)+' · '+r.en.slice(0,70));option.value=String(i);select.append(option);});select.value=String(state.usageIndex);select.onchange=()=>{state.usageIndex=Number(select.value);renderUsage(m);};nav.append(act('上一句',()=>{state.usageIndex=Math.max(0,state.usageIndex-1);renderUsage(m)}),select,act('下一句',()=>{state.usageIndex=Math.min(state.rows.length-1,state.usageIndex+1);renderUsage(m)}));root.append(nav);
     const i=state.usageIndex,r=state.rows[i], head=el('section','vs-study-card');head.append(el('div','dict-meta',clock(r.start)+' · Sentence '+(i+1)),el('p','vs-sentence',r.en));if(r.zh)head.append(el('p','dict-zh',r.zh));head.append(act('听原句',()=>playSentence(i)),act('收藏句子',()=>saveSentence(i)));root.append(head);
-    const a=arr(m.sentenceAnalysis).find(x=>Number(x.cueIndex)===i), groups=arr(m.grammar).filter(x=>Number(x.cueIndex)===i), phrases=arr(m.phrases).filter(x=>Number(x.cueIndex)===i||(' '+norm(r.en)+' ').includes(' '+norm(x.phrase||x.word)+' '));
+    const matched=matchNotes(state.rows,m.sentenceAnalysis), analyses=matched.filter(x=>x.cueIndices.includes(i)), groups=arr(m.grammar).filter(x=>Number(x.cueIndex)===i), phrases=arr(m.phrases).filter(x=>Number(x.cueIndex)===i||matchLessonWord(x.phrase||x.word,r.en));root.append(el('p','vs-muted','语法条目定位：'+matched.filter(x=>x.cueIndices.length).length+' / '+matched.length+'（关键词匹配，待实播校验）'));
     const gram=el('section','vs-study-card');gram.append(el('h3','','Grammar · 逐句语法'));
-    if(a){if(a.structure)gram.append(el('p','',a.structure));if(a.explanationZh)gram.append(el('p','',a.explanationZh));for(const p of arr(a.points))gram.append(el('p','',typeof p==='string'?p:[p.title,p.explanationZh].filter(Boolean).join('：')));}
+    for(const a of analyses){if(a.title)gram.append(el('h4','',a.title));if(a.structure)gram.append(el('p','',a.structure));if(a.explanationZh)gram.append(el('p','',a.explanationZh));for(const p of arr(a.points))gram.append(el('p','',typeof p==='string'?p:[p.title,p.explanationZh].filter(Boolean).join('：')));if(a.example)gram.append(el('p','dict-example','原创例句：'+a.example));}
     for(const g of groups)gram.append(el('h4','',g.title||'语法'),el('p','',g.explanationZh||g.explanation||'')); 
-    if(!a&&!groups.length){gram.append(el('p','vs-muted','本句尚无人工校对的语法分析。'));for(const h of grammarHints(r.en))gram.append(el('p','vs-hint','自动学习提示（待校对）：'+h));}
+    if(!analyses.length&&!groups.length){gram.append(el('p','vs-muted','本句尚无人工校对的语法分析。'));for(const h of grammarHints(r.en))gram.append(el('p','vs-hint','自动学习提示（待校对）：'+h));}
     root.append(gram);
     const ph=el('section','vs-study-card');ph.append(el('h3','','Phrases · 短语与搭配'));if(!phrases.length)ph.append(el('p','vs-muted','本句暂无已整理的短语。'));for(const p of phrases){ph.append(act(p.phrase||p.word,()=>lookupWord(p.phrase||p.word)),el('p','',p.meaningZh||p.meaning||''));if(p.example)ph.append(el('p','dict-example',p.example));}root.append(ph);
     const ws=el('section','vs-study-card');ws.append(el('h3','','Vocabulary · 句中词汇'));for(const w of [...new Set(lex(r.en))])ws.append(act(w,()=>lookupWord(w)));root.append(ws);
@@ -159,7 +192,7 @@
       count.textContent=matches.length+' / '+words.length+' 项 · 等级仅显示已提供的标注';
       if(!matches.length)list.append(el('p','vs-muted','暂无符合条件的词汇。'));
       for(const w of matches){const card=el('article','vs-study-card word-entry'), row=el('div','vs-word-title');row.append(act(w.word,()=>lookupWord(w.word),'vs-word-name'),el('span','vs-level',levelLabel(w)),act('🔊',()=>speak(w.word)),act(saved.includes(norm(w.word))?'已收藏':'收藏',()=>{saveWord(w.word);draw()}));card.append(row,el('div','dict-meta',[w.phonetic,w.partOfSpeech,w.count?'出现 '+w.count+' 次':''].filter(Boolean).join(' · ')));if(w.meaningZh||w.definitionEn)card.append(el('p','',w.meaningZh||w.definitionEn));else card.append(el('p','vs-muted','点击词条查询英文词典。'));
-        if(w.example)card.append(el('p','dict-example',w.example));const actions=el('div','dict-actions');if(Number.isInteger(w.cueIndex))actions.append(act('定位原句',()=>playSentence(w.cueIndex)));for(const [v,t] of [['learning','学习中'],['known','已掌握']]){const b=act(t,()=>{saveMastery(w.word,v);draw()});b.setAttribute('aria-pressed',String(mastery[norm(w.word)]===v));actions.append(b);}card.append(actions);list.append(card);}
+        if(w.example)card.append(el('p','dict-example',(w.exampleType?'原创例句：':'')+w.example));const actions=el('div','dict-actions');if(Number.isInteger(w.cueIndex))actions.append(act('定位原句',()=>playSentence(w.cueIndex)));for(const [v,t] of [['learning','学习中'],['known','已掌握']]){const b=act(t,()=>{saveMastery(w.word,v);draw()});b.setAttribute('aria-pressed',String(mastery[norm(w.word)]===v));actions.append(b);}card.append(actions);list.append(card);}
     };
     search.oninput=draw;filter.onchange=draw;category.onchange=draw;sort.onchange=draw;draw();renderUsage(m);
   }
@@ -211,19 +244,28 @@
   }
   async function readDemo(){
     const get=async path=>{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();};
-    const base='/data/three-kingdoms/';
+    const base='/data/three-kingdoms/',code='C0013397', packPath='/assets/video-study/courses/three-kingdoms/'+code+'.json';
+    let pack;
+    try{pack=await get(packPath);}catch(error){toast('第一集教学资源读取失败：'+error.message);return;}
+    let lesson={...pack};
     try{
       const episodes=await get(base+'episodes.json');
-      const ep=episodes.find(e=>e.sourceContentId==='C0013411'&&e.status==='published'&&!e.legacyDuplicateOf);
-      if(!ep)throw Error('R2 未找到已发布的 C0013411');
-      const n=Number(ep.episodeId), v=ep.video||{};
-      const [vocab,quizzes,custom]=await Promise.all([get(base+'vocabulary.json').catch(()=>({})),get(base+'quiz.json').catch(()=>({})),get('/data/video-study/three-kingdoms/C0013411.json').catch(()=>({}))]);
-      const lesson={id:'three-kingdoms-'+n,series:'三国演义',episode:ep.officialEpisodeNumber||n,courseCode:ep.sourceContentId,title:ep.title||'三国演义',hlsUrl:v.hlsUrl||'',videoUrl:v.mp4Url||v.directUrl||'',embedUrl:v.embedUrl||'',subtitleUrl:v.subtitleUrl||base+'subtitles/'+String(n).padStart(3,'0')+'.vtt',materials:{vocabulary:arr(vocab[String(n)]),quiz:quizzes[String(n)]||{},...(custom.materials||{})},cefr:levelOf(custom),chineseSubtitleUrl:custom.chineseSubtitleUrl||''};
-      if(!lesson.hlsUrl&&!lesson.videoUrl&&!lesson.embedUrl)throw Error('该课程缺少可播放视频地址');
+      const ep=episodes.find(e=>e.sourceContentId===code&&e.status==='published'&&!e.legacyDuplicateOf);
+      if(!ep)throw Error('R2 未找到已发布的 '+code);
+      const n=Number(ep.episodeId),v=ep.video||{};
+      const custom=await get('/data/video-study/three-kingdoms/'+code+'.json').catch(()=>({}));
+      lesson={...pack,...custom,id:pack.id,episode:ep.officialEpisodeNumber||n,courseCode:code,hlsUrl:custom.hlsUrl||v.hlsUrl||'',videoUrl:custom.videoUrl||v.mp4Url||v.directUrl||'',embedUrl:custom.embedUrl||v.embedUrl||'',subtitleUrl:custom.subtitleUrl||v.subtitleUrl||base+'subtitles/'+String(n).padStart(3,'0')+'.vtt',chineseSubtitleUrl:custom.chineseSubtitleUrl||ep.subtitleTracks?.englishChinese||'',materials:{...pack.materials,...(custom.materials||{})}};
       await applyLesson(lesson);
-      $('courseState').textContent='Little Fox · 只读复用';
-      if(!state.rows.length)toast('已接入视频，但英文字幕尚不可用。');
-    }catch(error){$('courseState').textContent='示范课待接入';$('videoEmpty').querySelector('strong').textContent='示范课程暂未就绪';toast('三国演义资源读取未完成：'+error.message);}
+      $('courseState').textContent=state.rows.length?'第一集 · 资源审核':'第一集 · 字幕待接入';
+      $('courseState').title='已加载独立教学包；原课程只读；中文及定位以实际资源为准';
+      if(!state.zh.length)toast('本课未读取到中文时间轴；英文资料和教学内容仍可预览。');
+      if(!lesson.hlsUrl&&!lesson.videoUrl&&!lesson.embedUrl)$('videoEmpty').querySelector('strong').textContent='视频源待接入';
+    }catch(error){
+      await applyLesson(pack);
+      $('courseState').textContent='第一集 · 教学包预览';
+      $('videoEmpty').querySelector('strong').textContent='R2 视频暂未读取';
+      toast('教学包已载入；原视频资源未读取：'+error.message);
+    }
   }
   async function init(){
     wire();$('dictionaryClose').onclick=()=>$('dictionaryDialog').close();$('dictionaryDialog').addEventListener('close',()=>{state.lookupToken=null});const params=new URLSearchParams(location.search);const lesson=params.get('lesson');if(lesson){$('lessonConfigInput').value=lesson;await loadLesson(lesson);}
