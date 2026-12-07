@@ -1,0 +1,1559 @@
+{
+  "schemaVersion": "1.0",
+  "id": "three-kingdoms-1",
+  "series": "三国演义",
+  "episode": 1,
+  "courseCode": "C0013397",
+  "title": "Trouble in the Empire",
+  "titleZh": "天下大乱",
+  "littleFoxLevel": 5,
+  "cefr": "B1",
+  "cefrSource": "编辑教学估计，非官方测评；部分词汇可达B2–C1",
+  "source": {
+    "text": "https://www.littlefox.com/hk/supplement/org/C0013397",
+    "translationReference": "https://cn.littlefox.com/cn/supplement/trans/C0013397",
+    "media": "现有 R2 three-kingdoms 第一集；只读引用",
+    "timing": "以实际 VTT 为准，教学条目以关键词校验并匹配；不猜测时间"
+  },
+  "materials": {
+    "vocabulary": [
+      {
+        "word": "found",
+        "phonetic": "/faʊnd/",
+        "partOfSpeech": "v.",
+        "meaningZh": "创立；建立",
+        "definitionEn": "to establish an institution, organization or state",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "They founded a new school.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "dynasty",
+        "phonetic": "/ˈdaɪnəsti/",
+        "partOfSpeech": "n.",
+        "meaningZh": "王朝",
+        "definitionEn": "a succession of rulers from the same family",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The dynasty lasted for generations.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "unite",
+        "phonetic": "/juˈnaɪt/",
+        "partOfSpeech": "v.",
+        "meaningZh": "统一；联合",
+        "definitionEn": "to bring people or groups together as one",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The leaders hoped to unite the country.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "peacefully",
+        "phonetic": "/ˈpiːsfəli/",
+        "partOfSpeech": "adv.",
+        "meaningZh": "和平地；平静地",
+        "definitionEn": "without conflict or disturbance",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The neighbors lived peacefully.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "official",
+        "phonetic": "/əˈfɪʃəl/",
+        "partOfSpeech": "n.",
+        "meaningZh": "官员",
+        "definitionEn": "a person holding a position of authority",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "A local official visited the school.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "seize",
+        "phonetic": "/siːz/",
+        "partOfSpeech": "v.",
+        "meaningZh": "夺取；抓住",
+        "definitionEn": "to take control of something forcefully",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The rebels seized control of the city.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "famine",
+        "phonetic": "/ˈfæmɪn/",
+        "partOfSpeech": "n.",
+        "meaningZh": "饥荒",
+        "definitionEn": "a severe and widespread shortage of food",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The long drought caused a famine.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "chaos",
+        "phonetic": "/ˈkeɪɑːs/",
+        "partOfSpeech": "n.",
+        "meaningZh": "混乱；动荡",
+        "definitionEn": "a state of great disorder or confusion",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The sudden storm caused chaos.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "straw",
+        "phonetic": "/strɔː/",
+        "partOfSpeech": "n.",
+        "meaningZh": "稻草；干草秆",
+        "definitionEn": "dried stems of cereal plants",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The farmer made a basket from straw.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "relative",
+        "phonetic": "/ˈrelətɪv/",
+        "partOfSpeech": "n.",
+        "meaningZh": "亲属；亲戚",
+        "definitionEn": "a member of one's family",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "A distant relative came to visit.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "poverty",
+        "phonetic": "/ˈpɑːvərti/",
+        "partOfSpeech": "n.",
+        "meaningZh": "贫困",
+        "definitionEn": "the condition of having too little money or resources",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Education can help people escape poverty.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "mulberry",
+        "phonetic": "/ˈmʌlberi/",
+        "partOfSpeech": "n.",
+        "meaningZh": "桑树；桑葚",
+        "definitionEn": "a tree that produces small edible fruit",
+        "cefr": "",
+        "cefrSource": "未定级",
+        "example": "A mulberry tree grew beside the path.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "dense",
+        "phonetic": "/dens/",
+        "partOfSpeech": "adj.",
+        "meaningZh": "茂密的；密集的",
+        "definitionEn": "closely packed together",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "We walked through a dense forest.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "canopy",
+        "phonetic": "/ˈkænəpi/",
+        "partOfSpeech": "n.",
+        "meaningZh": "树冠；华盖",
+        "definitionEn": "a covering above something, including a layer of tree branches",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The leaves formed a canopy above the path.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "carriage",
+        "phonetic": "/ˈkærɪdʒ/",
+        "partOfSpeech": "n.",
+        "meaningZh": "马车；车驾",
+        "definitionEn": "a wheeled vehicle drawn by horses",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The carriage stopped at the gate.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "destined",
+        "phonetic": "/ˈdestɪnd/",
+        "partOfSpeech": "adj.",
+        "meaningZh": "注定的；命中注定的",
+        "definitionEn": "expected or believed to have a particular future",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "She seemed destined for a career in music.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "greatness",
+        "phonetic": "/ˈɡreɪtnəs/",
+        "partOfSpeech": "n.",
+        "meaningZh": "卓越；伟大成就",
+        "definitionEn": "the quality of being exceptionally important or successful",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Practice alone does not guarantee greatness.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "elderly",
+        "phonetic": "/ˈeldərli/",
+        "partOfSpeech": "adj.",
+        "meaningZh": "年迈的",
+        "definitionEn": "old, especially when describing people politely",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "He helped his elderly neighbor.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "sigh",
+        "phonetic": "/saɪ/",
+        "partOfSpeech": "v.",
+        "meaningZh": "叹气",
+        "definitionEn": "to breathe out audibly, often from sadness or relief",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "She sighed with relief.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "approach",
+        "phonetic": "/əˈproʊtʃ/",
+        "partOfSpeech": "v.",
+        "meaningZh": "走近；接近",
+        "definitionEn": "to move nearer to someone or something",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "A visitor approached the door.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "compassion",
+        "phonetic": "/kəmˈpæʃən/",
+        "partOfSpeech": "n.",
+        "meaningZh": "同情心；怜悯",
+        "definitionEn": "concern for another person's suffering and a desire to help",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Show compassion to people in need.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "otherwise",
+        "phonetic": "/ˈʌðərwaɪz/",
+        "partOfSpeech": "adv.",
+        "meaningZh": "否则；不然",
+        "definitionEn": "if the stated condition is not met",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Leave early; otherwise, you may miss the train.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "vanish",
+        "phonetic": "/ˈvænɪʃ/",
+        "partOfSpeech": "v.",
+        "meaningZh": "消失",
+        "definitionEn": "to disappear completely or suddenly",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The mist vanished at noon.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "gasp",
+        "phonetic": "/ɡæsp/",
+        "partOfSpeech": "v.",
+        "meaningZh": "倒抽一口气；惊喘",
+        "definitionEn": "to take a sudden sharp breath",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The audience gasped in surprise.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "spell",
+        "phonetic": "/spel/",
+        "partOfSpeech": "n.",
+        "meaningZh": "咒语；法术",
+        "definitionEn": "words believed to produce a magical effect",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The wizard learned a new spell.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "master",
+        "phonetic": "/ˈmæstər/",
+        "partOfSpeech": "v.",
+        "meaningZh": "掌握；精通",
+        "definitionEn": "to learn a skill or subject very well",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "It takes time to master a language.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "heal",
+        "phonetic": "/hiːl/",
+        "partOfSpeech": "v.",
+        "meaningZh": "治愈；使康复",
+        "definitionEn": "to make or become healthy again",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The wound began to heal.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "suffering",
+        "phonetic": "/ˈsʌfərɪŋ/",
+        "partOfSpeech": "n.",
+        "meaningZh": "痛苦；苦难",
+        "definitionEn": "physical or emotional pain or hardship",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The charity aims to reduce suffering.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "crop",
+        "phonetic": "/krɑːp/",
+        "partOfSpeech": "n.",
+        "meaningZh": "庄稼；农作物",
+        "definitionEn": "a plant grown in large quantities for food or other use",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Rain helped the crops grow.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "conjure",
+        "phonetic": "/ˈkɑːndʒər/",
+        "partOfSpeech": "v.",
+        "meaningZh": "施法召出；变出",
+        "definitionEn": "to make something appear as if by magic",
+        "cefr": "C2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The magician pretended to conjure a bird.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "follower",
+        "phonetic": "/ˈfɑːloʊər/",
+        "partOfSpeech": "n.",
+        "meaningZh": "追随者；信众",
+        "definitionEn": "a person who supports or follows a leader",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The teacher gained many followers.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "turban",
+        "phonetic": "/ˈtɜːrbən/",
+        "partOfSpeech": "n.",
+        "meaningZh": "头巾；缠头布",
+        "definitionEn": "a head covering made by wrapping cloth around the head",
+        "cefr": "",
+        "cefrSource": "未定级",
+        "example": "He wore a blue turban.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "command",
+        "phonetic": "/kəˈmænd/",
+        "partOfSpeech": "n.",
+        "meaningZh": "指挥；号令",
+        "definitionEn": "the authority to direct a group or operation",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The team worked under her command.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "loyal",
+        "phonetic": "/ˈlɔɪəl/",
+        "partOfSpeech": "adj.",
+        "meaningZh": "忠于……的；忠诚的",
+        "definitionEn": "remaining faithful to a person, group or cause",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The dog remained loyal to its owner.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "tend",
+        "phonetic": "/tend/",
+        "partOfSpeech": "v.",
+        "meaningZh": "照料；看管",
+        "definitionEn": "to look after someone or something",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "She tends the plants every morning.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "whisper",
+        "phonetic": "/ˈwɪspər/",
+        "partOfSpeech": "v.",
+        "meaningZh": "低声说；耳语",
+        "definitionEn": "to speak very quietly",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "He whispered the answer to his friend.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "nightfall",
+        "phonetic": "/ˈnaɪtfɔːl/",
+        "partOfSpeech": "n.",
+        "meaningZh": "黄昏；天黑",
+        "definitionEn": "the time when daylight ends",
+        "cefr": "",
+        "cefrSource": "未定级",
+        "example": "They returned before nightfall.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "bruised",
+        "phonetic": "/bruːzd/",
+        "partOfSpeech": "adj.",
+        "meaningZh": "碰伤的；青肿的",
+        "definitionEn": "marked or injured by a blow without necessarily breaking the skin",
+        "cefr": "",
+        "cefrSource": "未定级",
+        "example": "Her knee was bruised after the fall.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "bloody",
+        "phonetic": "/ˈblʌdi/",
+        "partOfSpeech": "adj.",
+        "meaningZh": "带血的；血淋淋的",
+        "definitionEn": "covered with or containing blood",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "He covered his bloody finger with a bandage.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "word": "spot",
+        "phonetic": "/spɑːt/",
+        "partOfSpeech": "v.",
+        "meaningZh": "发现；看见",
+        "definitionEn": "to notice or see something, often suddenly",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "I spotted a bird in the tree.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "take advantage of",
+        "meaningZh": "利用；本课为利用别人的弱点或处境",
+        "definitionEn": "to use a situation or person for one's own benefit",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Do not take advantage of a friend's kindness.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "seize power",
+        "meaningZh": "夺取权力",
+        "definitionEn": "to take political control by force or other means",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The group tried to seize power.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "sweep across",
+        "meaningZh": "席卷；迅速遍及",
+        "definitionEn": "to move or spread rapidly across an area",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "A cold wind swept across the fields.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "in poverty",
+        "meaningZh": "生活贫困",
+        "definitionEn": "in a condition of severe financial need",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Many families lived in poverty.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "be destined for",
+        "meaningZh": "注定会获得或走向……",
+        "definitionEn": "to be believed to have a particular future",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "She was destined for a different life.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "jump to one's feet",
+        "meaningZh": "猛地站起来",
+        "definitionEn": "to stand up suddenly",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The children jumped to their feet.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "clear one's mind",
+        "meaningZh": "理清思绪；让头脑清醒",
+        "definitionEn": "to stop thinking about worries and become calmer",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "A short walk can clear your mind.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "for a bit",
+        "meaningZh": "一小会儿",
+        "definitionEn": "for a short time",
+        "cefr": "A2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Wait here for a bit.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "be filled with",
+        "meaningZh": "充满……",
+        "definitionEn": "to contain a large amount of something",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The room was filled with flowers.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "in time",
+        "meaningZh": "最终；随着时间推移（不同于及时）",
+        "definitionEn": "eventually, after some time",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "In time, you will feel more confident.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "roll in",
+        "meaningZh": "滚滚而来；逐渐涌入",
+        "definitionEn": "to arrive or move in steadily",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Fog rolled in from the sea.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "turn one's back on",
+        "meaningZh": "背弃；不再支持",
+        "definitionEn": "to abandon or reject someone or something",
+        "cefr": "C1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Never turn your back on your friends.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "focus on",
+        "meaningZh": "专注于",
+        "definitionEn": "to give most attention to something",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "Focus on the main idea.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "wipe out",
+        "meaningZh": "彻底消灭；摧毁",
+        "definitionEn": "to destroy or remove completely",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The storm wiped out the crop.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "rule over",
+        "meaningZh": "统治",
+        "definitionEn": "to govern or exercise authority over people or a place",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The queen ruled over a small kingdom.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "turn ... into ...",
+        "meaningZh": "把……变成……",
+        "definitionEn": "to change one thing into another",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "They turned an empty room into a library.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "under someone's command",
+        "meaningZh": "在某人指挥下",
+        "definitionEn": "under someone's authority or direction",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The group moved under the captain's command.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "ring out",
+        "meaningZh": "突然响起；响亮地传出",
+        "definitionEn": "to sound loudly and clearly",
+        "cefr": "B2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "A bell rang out across the town.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "pick up",
+        "meaningZh": "抱起；捡起",
+        "definitionEn": "to lift someone or something",
+        "cefr": "A2",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "He picked up the small child.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "rely on",
+        "meaningZh": "依靠；依赖",
+        "definitionEn": "to depend on someone or something",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "We rely on the sun for warmth.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      },
+      {
+        "phrase": "be about to",
+        "meaningZh": "正要；即将",
+        "definitionEn": "to be going to do something very soon",
+        "cefr": "B1",
+        "cefrSource": "编辑估计（非官方词表）",
+        "example": "The train is about to leave.",
+        "exampleType": "原创迁移例句",
+        "featured": true
+      }
+    ],
+    "sentenceAnalysis": [
+      {
+        "match": [
+          "founded",
+          "united"
+        ],
+        "title": "一般过去时与并列谓语",
+        "explanationZh": "主语 + 两个并列的过去式动词，描述先后或相关的历史行动。",
+        "example": "The explorer discovered a river and built a camp.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "hundred",
+          "peacefully"
+        ],
+        "title": "持续时间状语",
+        "explanationZh": "for + 时间长度，表示状态延续多久；副词修饰动词。",
+        "example": "For ten years, they lived quietly.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "168",
+          "change"
+        ],
+        "title": "begin to do",
+        "explanationZh": "begin 的过去式为 began；后接不定式，说明变化的起点。",
+        "example": "Things began to improve.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "ruler",
+          "ling"
+        ],
+        "title": "There be 结构",
+        "explanationZh": "there was 用于引出故事中的新人物，而非表示地点。",
+        "example": "There was a new teacher at school.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "officials",
+          "advantage"
+        ],
+        "title": "take advantage of",
+        "explanationZh": "并列连词连接两个分句，后半句说明他人如何利用某种处境；此处带负面含义。",
+        "example": "He took advantage of the confusion.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "seized",
+          "richer"
+        ],
+        "title": "make + 宾语 + 比较级",
+        "explanationZh": "前后两个谓语采用过去时；形容词比较级作宾语补足语，说明造成的结果。",
+        "example": "The extra work made them stronger.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "famine",
+          "swept"
+        ],
+        "title": "比喻性动词",
+        "explanationZh": "sweep 的过去式 swept 描写某事快速蔓延，常与灾害、消息等搭配。",
+        "example": "A wave of excitement swept across the room.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "chaos",
+          "returning"
+        ],
+        "title": "过去进行时",
+        "explanationZh": "was + V-ing 表示当时正在出现或发展的情况；营造不稳定的背景。",
+        "example": "The wind was getting stronger.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "selling",
+          "straw"
+        ],
+        "title": "过去进行时引入场景",
+        "explanationZh": "地点状语位于句首，was selling 描述故事镜头中的持续动作。",
+        "example": "At the market, a woman was selling fruit.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "name",
+          "bei"
+        ],
+        "title": "系表结构",
+        "explanationZh": "主语 + was + 名词性表语，介绍人物身份。",
+        "example": "His name was Ben.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "relative",
+          "poverty"
+        ],
+        "title": "过去完成时与转折",
+        "explanationZh": "had + 过去分词表示在叙述时点以前已经持续的经历；but 引出身份和境遇的反差。",
+        "example": "She came from a wealthy family, but she had lived simply.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "child",
+          "mulberry"
+        ],
+        "title": "时间背景与过去习惯",
+        "explanationZh": "as a child 提供成长阶段；had often + 过去分词表达过去某时点以前的反复行为。",
+        "example": "As a child, he had often visited the farm.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "branches",
+          "canopy"
+        ],
+        "title": "主谓宾结构",
+        "explanationZh": "名词复数作主语，过去式动词后接名词宾语；dense 修饰名词。",
+        "example": "The trees formed a thick wall.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "canopy",
+          "carriage"
+        ],
+        "title": "look like",
+        "explanationZh": "like 作介词，表示外形相似，不是动词“喜欢”；所有格说明归属。",
+        "example": "The cloud looked like a ship.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "thought",
+          "sign"
+        ],
+        "title": "宾语从句",
+        "explanationZh": "think 的过去式后接陈述语序的从句，that 在口语中常省略。",
+        "example": "They thought the light was a signal.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "believed",
+          "greatness"
+        ],
+        "title": "be destined for",
+        "explanationZh": "believe 后接宾语从句；destined 描述被认为将发生的未来，并非必然成真。",
+        "example": "They believed she was destined for success.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "supporting",
+          "mother"
+        ],
+        "title": "过去进行时与年龄表达",
+        "explanationZh": "年龄用 be + 数字 + years old；supporting 在这里指经济供养。",
+        "example": "He was thirty and supporting his family.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "sold",
+          "days"
+        ],
+        "title": "现在完成时的否定",
+        "explanationZh": "have not + 过去分词描述截至说话当时仍未发生的事；in days 表示有好几天。",
+        "example": "I haven't seen her in days.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "almost",
+          "food"
+        ],
+        "title": "程度副词",
+        "explanationZh": "almost 修饰 no，强调剩余量极少，不完全等于零。",
+        "example": "We have almost no time.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "stopped",
+          "look",
+          "shoes"
+        ],
+        "title": "stop to do 与 stop doing",
+        "explanationZh": "stop to do 表示停下原动作去做另一件事；stop doing 表示停止某项活动。",
+        "example": "She stopped to read the sign.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "jumped",
+          "feet"
+        ],
+        "title": "动作描写与所有格",
+        "explanationZh": "jump to one's feet 是固定动作表达，强调迅速站起。",
+        "example": "He jumped to his feet when he heard the news.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "would",
+          "buy"
+        ],
+        "title": "礼貌邀请",
+        "explanationZh": "Would you like to + 动词原形？用于礼貌询问对方意愿。",
+        "example": "Would you like to try this tea?",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "woman",
+          "away"
+        ],
+        "title": "动词与方向副词",
+        "explanationZh": "away 表示离开说话地点或参照点；walk away 强调步行离开。",
+        "example": "The visitor smiled and walked away.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "sat",
+          "sighed"
+        ],
+        "title": "并列的过去式",
+        "explanationZh": "sat 为 sit 的不规则过去式；并列谓语呈现连续动作。",
+        "example": "She sat down and smiled.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "named",
+          "jue",
+          "hungry"
+        ],
+        "title": "过去分词作后置定语",
+        "explanationZh": "named + 名称修饰前面的名词，相当于省略关系代词的定语从句；and 连接两个形容词。",
+        "example": "A boy named Tom was tired and thirsty.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "walk",
+          "mind"
+        ],
+        "title": "不定式作目的状语",
+        "explanationZh": "take a walk 为常见搭配；to + 动词原形解释散步目的。",
+        "example": "She went outside to clear her mind.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "old",
+          "approached"
+        ],
+        "title": "及物动词 approach",
+        "explanationZh": "approach 可直接接人或地点，不需要加 to。",
+        "example": "A stranger approached the station.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "talked",
+          "bit"
+        ],
+        "title": "for + 时间段",
+        "explanationZh": "for a bit 意为一小会儿，补充动作持续时间。",
+        "example": "They waited for a bit.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "gave",
+          "book"
+        ],
+        "title": "双宾语结构",
+        "explanationZh": "give + 人 + 物，或 give + 物 + to + 人；gave 为过去式。",
+        "example": "She gave him a map.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "will",
+          "help"
+        ],
+        "title": "will 表将来",
+        "explanationZh": "直接引语中的 will + 原形表示说话者对未来的判断。",
+        "example": "This guide will help you.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "must",
+          "compassion"
+        ],
+        "title": "情态动词 must",
+        "explanationZh": "must + 动词原形表达强烈的要求；always 表频率。",
+        "example": "You must always follow the rules.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "otherwise",
+          "happen"
+        ],
+        "title": "otherwise 表条件后果",
+        "explanationZh": "otherwise 连接前面的要求与不遵守要求的结果；不是一般的转折 but。",
+        "example": "Hurry up; otherwise, you will be late.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "old",
+          "vanished"
+        ],
+        "title": "不及物动词",
+        "explanationZh": "vanish 表突然或彻底消失，不需要直接宾语。",
+        "example": "The shadow vanished.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "opened",
+          "gasped"
+        ],
+        "title": "并列动作",
+        "explanationZh": "两个过去式表示连续动作，后一个动作表达惊讶反应。",
+        "example": "He opened the box and laughed.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "filled",
+          "spells"
+        ],
+        "title": "be filled with",
+        "explanationZh": "说明内容物或所充满的事物，可理解为状态性被动。",
+        "example": "The bag was filled with books.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "studied",
+          "book"
+        ],
+        "title": "一般过去时",
+        "explanationZh": "study 变过去式 studied；辅音字母 + y 结尾时通常变 y 为 i 再加 ed。",
+        "example": "She studied the map carefully.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "mastered",
+          "secrets"
+        ],
+        "title": "现在分词补充说明",
+        "explanationZh": "learning how to... 对前面的掌握过程作补充；how to + 原形为疑问词不定式。",
+        "example": "He mastered the skill, learning how to repair the machine.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "could",
+          "suffering"
+        ],
+        "title": "could 表能力或可能性",
+        "explanationZh": "在故事背景下，could 表示他认为凭借能力能够做到某事；并非事实已经实现。",
+        "example": "With enough time, she could finish the work.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "back",
+          "raised",
+          "hands"
+        ],
+        "title": "并列动作与方向表达",
+        "explanationZh": "go back to 表返回某地；raise 为及物动词，直接接被举起的事物。",
+        "example": "He went back to the room and raised his hand.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "stopped",
+          "watch"
+        ],
+        "title": "stop to do",
+        "explanationZh": "停下正在做的事情，以便观看；to watch 表后续目的。",
+        "example": "People stopped to listen.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "sky",
+          "dark"
+        ],
+        "title": "变化类系动词",
+        "explanationZh": "grow + 形容词说明状态变化；grew 为过去式，不是字面上的生长。",
+        "example": "The room grew quiet.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "clouds",
+          "rolled"
+        ],
+        "title": "动词短语 roll in",
+        "explanationZh": "in 描述逐渐进入视野；这一表达可用于雾、云或大量到来的人。",
+        "example": "Fog rolled in after sunset.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "rain",
+          "splashed"
+        ],
+        "title": "拟声动作动词",
+        "explanationZh": "splash 描述液体溅落；down 说明运动方向。",
+        "example": "Water splashed down onto the stones.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "crowd",
+          "gasped"
+        ],
+        "title": "集体名词",
+        "explanationZh": "crowd 作整体看待时常接单数动词；本句过去式不体现单复数差别。",
+        "example": "The crowd cheered.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "knows",
+          "magic"
+        ],
+        "title": "一般现在时与第三人称单数",
+        "explanationZh": "直接引语描述人物当前能力；he 作主语时 know 加 s。",
+        "example": "She knows the answer.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "save",
+          "crops"
+        ],
+        "title": "will 表预测",
+        "explanationZh": "说话者对降雨效果作出预测；save 在此表示使某物免遭损失。",
+        "example": "This rain will save the garden.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "traveled",
+          "villages"
+        ],
+        "title": "地点与移动",
+        "explanationZh": "travel to + 地点表示前往，other 修饰复数名词。",
+        "example": "They traveled to other towns.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "conjured",
+          "healed"
+        ],
+        "title": "everywhere 引导地点结构",
+        "explanationZh": "everywhere he went 说明动作发生的所有地点；the sick 表患病的人群。",
+        "example": "Everywhere she went, she helped the poor.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "numbers",
+          "increased"
+        ],
+        "title": "begin to do 与并列分句",
+        "explanationZh": "人数用复数 numbers 指群体数量；increase 作不及物动词表示增长。",
+        "example": "People began to arrive, and their numbers increased.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "power",
+          "twisted",
+          "mind"
+        ],
+        "title": "抽象名词作主语",
+        "explanationZh": "把权力作为造成心理变化的原因；twist 在此为比喻用法。",
+        "example": "Fear clouded his judgment.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "forgot",
+          "warning"
+        ],
+        "title": "forget about 与所有格",
+        "explanationZh": "forget about 表不再记得或不再留意；warning 为 warn 的相关名词。",
+        "example": "He forgot about the warning.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "compassion",
+          "focused"
+        ],
+        "title": "turn one's back on 与 focus on",
+        "explanationZh": "两个并列的过去时短语形成对照；instead 强调转向另一目标。",
+        "example": "She turned her back on fame and focused on her family instead.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "wipe",
+          "out"
+        ],
+        "title": "will 缩写与动词短语",
+        "explanationZh": "I'll = I will；wipe out 表彻底消除。注意动作意义强于 remove。",
+        "example": "The disease nearly wiped out the crop.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "rule",
+          "everyone"
+        ],
+        "title": "rule over",
+        "explanationZh": "over 为介词；rule over 表统治某人或某地。",
+        "example": "The king ruled over several cities.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "followers",
+          "army"
+        ],
+        "title": "turn A into B",
+        "explanationZh": "A 为变化前的对象，B 为变化后的结果；into 表转变。",
+        "example": "They turned the shed into a workshop.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "yellow",
+          "turbans"
+        ],
+        "title": "wear 的过去式",
+        "explanationZh": "wore 是 wear 的不规则过去式；形容词置于复数名词之前。",
+        "example": "They wore warm coats.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "command",
+          "attacked"
+        ],
+        "title": "介词短语作状语",
+        "explanationZh": "under someone's command 表在某人指挥之下；主句使用一般过去时。",
+        "example": "Under her command, the team worked together.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "burned",
+          "loyal"
+        ],
+        "title": "形容词短语后置",
+        "explanationZh": "loyal to + 对象可修饰 anyone，说明符合该属性的人。",
+        "example": "Anyone loyal to the team was welcome.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "news",
+          "spread"
+        ],
+        "title": "不可数名词与不规则动词",
+        "explanationZh": "news 一般不可数，spread 的原形、过去式和过去分词同形。",
+        "example": "News of the event spread quickly.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "tending",
+          "garden"
+        ],
+        "title": "过去进行时",
+        "explanationZh": "were + V-ing 表示当时正在进行的活动，为突发事件设置背景。",
+        "example": "They were working in the garden.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "shouts",
+          "rang"
+        ],
+        "title": "ring out",
+        "explanationZh": "rang 是 ring 的过去式；out 体现声音清晰地传出。",
+        "example": "A bell rang out.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "smoke",
+          "rose"
+        ],
+        "title": "rise 与 raise",
+        "explanationZh": "rise 为不及物动词，rose 是其过去式；raise 需要直接宾语。",
+        "example": "Steam rose from the cup.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "turbans",
+          "attacking"
+        ],
+        "title": "现在进行时",
+        "explanationZh": "直接引语采用 are + V-ing，强调正在发生的紧急事件。",
+        "example": "The children are running.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "must",
+          "leave"
+        ],
+        "title": "must + 原形",
+        "explanationZh": "表示当前情境中的必要行动；leave 在此不必带宾语。",
+        "example": "We must leave before dark.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "even",
+          "shoes"
+        ],
+        "title": "even 的强调功能",
+        "explanationZh": "even 强调出乎意料的程度；否定句中可译为“连……都不”。",
+        "example": "We don't even have a map.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "picked",
+          "ran"
+        ],
+        "title": "pick up 与并列动作",
+        "explanationZh": "pick up 可指抱起人；ran 是 run 的过去式，两个动作紧密相接。",
+        "example": "She picked up the bag and ran.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "hid",
+          "nightfall"
+        ],
+        "title": "hide 的过去式与 wait for",
+        "explanationZh": "hid 是 hide 的过去式；wait for 后接等待的人、事物或时刻。",
+        "example": "They hid behind the wall and waited for help.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "relying",
+          "moon"
+        ],
+        "title": "现在分词作伴随状语",
+        "explanationZh": "分词结构的逻辑主语与主句一致；rely on 表依靠。",
+        "example": "Relying on a map, they found the road.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "morning",
+          "arrived"
+        ],
+        "title": "时间状语与 arrive in",
+        "explanationZh": "the next morning 是相对于故事时间的次日；arrive in 常与城市等地点搭配。",
+        "example": "The next morning, they arrived in town.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "bruised",
+          "bloody"
+        ],
+        "title": "并列形容词与 when 从句",
+        "explanationZh": "两个形容词描述身体状态；when 引出在该状态下发生的另一事件。",
+        "example": "Her hands were cold and wet when she reached home.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "about",
+          "help"
+        ],
+        "title": "be about to + 动词原形",
+        "explanationZh": "表示某动作即将发生；在过去叙事中用 was about to。",
+        "example": "He was about to answer when the phone rang.",
+        "exampleType": "原创迁移例句"
+      },
+      {
+        "match": [
+          "change",
+          "forever"
+        ],
+        "title": "过去将来时",
+        "explanationZh": "would + 动词原形从过去的视角预告未来；forever 强调影响长久。",
+        "example": "She would remember that day forever.",
+        "exampleType": "原创迁移例句"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "Why were officials able to gain more influence at the beginning?",
+          "options": [
+            "The emperor was very young.",
+            "The emperor had retired from public life.",
+            "The officials were elected by villagers.",
+            "The previous ruler had divided the country."
+          ],
+          "answerIndex": 0,
+          "explanation": "故事开头强调皇帝年幼，官员借机扩张权势。"
+        },
+        {
+          "question": "What contrast does the story establish about Liu Bei?",
+          "options": [
+            "He has wealth but no relatives.",
+            "He has a connection to the royal family but lives in hardship.",
+            "He is a soldier but wants to become a farmer.",
+            "He is a court official but refuses promotion."
+          ],
+          "answerIndex": 1,
+          "explanation": "本集用皇室亲属关系与现实中的贫困形成对照。"
+        },
+        {
+          "question": "What did Zhang Jue initially learn to do?",
+          "options": [
+            "Train horses and build houses.",
+            "Trade shoes and grow crops.",
+            "Help sick people and influence the weather.",
+            "Read official documents and collect taxes."
+          ],
+          "answerIndex": 2,
+          "explanation": "他获得的能力首先与治病和天气有关。"
+        },
+        {
+          "question": "What was the old man's central warning?",
+          "options": [
+            "Keep the book hidden from children.",
+            "Avoid returning to the village.",
+            "Never speak to strangers.",
+            "Use the knowledge with kindness toward others."
+          ],
+          "answerIndex": 3,
+          "explanation": "老人强调慈悲，而不是追求权力。"
+        },
+        {
+          "question": "Why does the story end by introducing a father and son to the shoe seller?",
+          "options": [
+            "To connect the rebellion with Liu Bei's next actions.",
+            "To explain how Zhang Jue found the book.",
+            "To introduce the new emperor's childhood.",
+            "To describe how the famine ended."
+          ],
+          "answerIndex": 0,
+          "explanation": "父子逃难的经历把两条叙事线连接起来，并为下一集铺垫。"
+        },
+        {
+          "question": "Choose the meaning of famine in the context of the story.",
+          "options": [
+            "A period of heavy rainfall.",
+            "A severe shortage of food.",
+            "A celebration after harvest.",
+            "A long journey by soldiers."
+          ],
+          "answerIndex": 1,
+          "explanation": "famine 指广泛且严重的食物短缺。"
+        },
+        {
+          "question": "Which sentence means someone paused another activity in order to look at something?",
+          "options": [
+            "She stopped looking at the window.",
+            "She kept looking at the window.",
+            "She stopped to look at the window.",
+            "She avoided looking at the window."
+          ],
+          "answerIndex": 2,
+          "explanation": "stop to do 表示停下原活动去做另一件事；stop doing 表示停止该活动。"
+        },
+        {
+          "question": "Choose the correct verb form: By the time the visitor arrived, the family ___ there for several years.",
+          "options": [
+            "lives",
+            "will live",
+            "is living",
+            "had lived"
+          ],
+          "answerIndex": 3,
+          "explanation": "在过去的参照点之前已经持续的经历，用过去完成时。"
+        },
+        {
+          "question": "Choose the best meaning of 'turn one's back on' in a moral context.",
+          "options": [
+            "Abandon a principle or person.",
+            "Look behind oneself.",
+            "Move closer to a person.",
+            "Care for someone in need."
+          ],
+          "answerIndex": 0,
+          "explanation": "这里是比喻用法，意为背弃原本的原则或对象。"
+        },
+        {
+          "question": "Which sentence uses a participle phrase correctly?",
+          "options": [
+            "Using a map, the road was found by the travelers.",
+            "Using a map, the travelers found the road.",
+            "Use a map, the travelers found the road.",
+            "Used a map, the travelers find the road."
+          ],
+          "answerIndex": 1,
+          "explanation": "现在分词短语的逻辑主语应与主句主语一致。"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "status": "教学内容初审；时间轴及双语字幕需运行时核验",
+    "sourceRights": "独立编写教学释义、例句、语法和练习；原视频和字幕由已授权的 R2 来源提供。",
+    "note": "CEFR 仅为教学建议。分析按关键词匹配，未匹配不显示为已审核；不复制官网整篇文字或译文。"
+  }
+}
