@@ -24,6 +24,11 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Test media candidate policy
+        run: |
+          mkdir -p /tmp/bili-policy-test
+          javac -d /tmp/bili-policy-test android-bili-lab/app/src/main/java/com/yqxyy/bililab/MediaUrlPolicy.java android-bili-lab/tests/MediaUrlPolicyTest.java
+          java -cp /tmp/bili-policy-test com.yqxyy.bililab.MediaUrlPolicyTest
       - name: Build APK
         run: gradle -p android-bili-lab --no-daemon --stacktrace assembleDebug
       - name: Prepare APK
@@ -37,9 +42,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=bili-lab-android-v0.5
+          TAG=bili-lab-android-v0.6
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" BiliEnglishLab.apk --clobber
           else
-            gh release create "$TAG" BiliEnglishLab.apk --title "B站英语精读实验室 Android V0.5" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
+            gh release create "$TAG" BiliEnglishLab.apk --title "B站英语精读实验室 Android V0.6" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
           fi

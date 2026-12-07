@@ -8,3 +8,6 @@ V0.2: Adapted kid-player's public H.264/AAC selection and MergingMediaSource pat
 
 ## V0.5
 App-only. Normal anonymous official-page WebView session adapted from kid-player; no backend. Still uses the public endpoint in the upstream documented test, not the WBI variant. Stops when upstream refuses. Actual native playback is reported only when playback advances at least five seconds and both decoder counters have rendered output. User device live test pending.
+
+## V0.6
+User live log confirms code=0, 4 video and 3 audio representations, but candidate filtering rejected all combinations. Accept platform-returned HTTPS MCDN ports 8082/4483 on known Bilibili CDN domains, examine both backup URL field names, prefer eligible standard-port CDN candidates; preserve original addresses and stop on access denial. Do not approve unrelated third-party hosts without verification. Log candidate host and port, not signed URL. Fixture policy tests run before APK build. Live playback pending.
