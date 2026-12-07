@@ -29,22 +29,33 @@ jobs:
           mkdir -p /tmp/bili-policy-test
           javac -d /tmp/bili-policy-test android-bili-lab/app/src/main/java/com/yqxyy/bililab/MediaUrlPolicy.java android-bili-lab/tests/MediaUrlPolicyTest.java
           java -cp /tmp/bili-policy-test com.yqxyy.bililab.MediaUrlPolicyTest
+      - name: Test MP4 deadline and format
+        run: |
+          mkdir -p /tmp/bili-mp4-test
+          javac -d /tmp/bili-mp4-test android-bili-lab/app/src/main/java/com/yqxyy/bililab/Mp4Diagnostics.java android-bili-lab/tests/Mp4DiagnosticsTest.java
+          java -cp /tmp/bili-mp4-test com.yqxyy.bililab.Mp4DiagnosticsTest
       - name: Build APK
         run: gradle -p android-bili-lab --no-daemon --stacktrace assembleDebug
       - name: Prepare APK
-        run: cp android-bili-lab/app/build/outputs/apk/debug/app-debug.apk BiliEnglishLab.apk
+        run: |
+          cp android-bili-lab/app/build/outputs/apk/debug/app-debug.apk BiliEnglishLab.apk
+          zip -q BiliEnglishLab.zip BiliEnglishLab.apk
+          sha256sum BiliEnglishLab.apk BiliEnglishLab.zip > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
           name: BiliEnglishLab-APK
-          path: BiliEnglishLab.apk
+          path: |
+            BiliEnglishLab.apk
+            BiliEnglishLab.zip
+            SHA256SUMS.txt
       - name: Publish isolated test release
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=bili-lab-android-v0.7
+          TAG=bili-lab-android-v0.8
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" BiliEnglishLab.apk --clobber
+            gh release upload "$TAG" BiliEnglishLab.apk BiliEnglishLab.zip SHA256SUMS.txt --clobber
           else
-            gh release create "$TAG" BiliEnglishLab.apk --title "B站英语精读实验室 Android V0.7" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
+            gh release create "$TAG" BiliEnglishLab.apk BiliEnglishLab.zip SHA256SUMS.txt --title "B站英语精读实验室 Android V0.8" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
           fi

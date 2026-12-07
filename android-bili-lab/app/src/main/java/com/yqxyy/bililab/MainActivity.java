@@ -31,7 +31,11 @@ public class MainActivity extends Activity {
  private TextView status,caption,clock,logs;
  private LinearLayout tracks,cueList;
  private ScrollView cueScroll;
- private Button resolve,loopButton;
+ private Button resolve,dashResolve,loopButton;
+ private String mp4Url="",mp4Raw="",mp4Dns="尚未检测",mp4Http="尚未请求";
+ private TextView mp4Summary,mp4DialogInfo;
+ private int mp4Generation=-1;
+ private final ExecutorService dnsIo=Executors.newSingleThreadExecutor();
  private final Handler handler=new Handler(Looper.getMainLooper());
  private final ExecutorService io=Executors.newSingleThreadExecutor();
  private final ArrayList<Cue> cues=new ArrayList<>();
@@ -51,12 +55,13 @@ public class MainActivity extends Activity {
  private void msg(String s){status.setText(s);logs.append("\n"+s);}
  @Override public void onCreate(Bundle b){super.onCreate(b);BiliSession.configure(this);getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
   LinearLayout root=column();root.setPadding(dp(12),dp(8),dp(12),dp(8));root.setBackgroundColor(Color.rgb(248,250,253));setContentView(root);
-  root.addView(label("B站英语精读 · 播放实验室",21));root.addView(label("独立安卓测试版 · 分轨HTTP诊断 · V0.7",12));
+  root.addView(label("B站英语精读 · 播放实验室",21));root.addView(label("独立安卓测试版 · HTML5 MP4 / DASH · V0.8",12));
   input=field("BV号 / B站视频链接","BV1u1pq62EMv");root.addView(input);
-  LinearLayout actions=row();resolve=button("解析并播放",this::resolve);addRowButton(actions,resolve);addRowButton(actions,button("本地视频",()->pick(10,"video/*")));root.addView(actions);
+  LinearLayout actions=row();resolve=button("MP4 解析播放",()->resolve(false));dashResolve=button("DASH 对照",()->resolve(true));addRowButton(actions,resolve);addRowButton(actions,dashResolve);addRowButton(actions,button("本地视频",()->pick(10,"video/*")));root.addView(actions);
   direct=field("已获授权的 HTTPS MP4 或 MPD 地址","");root.addView(direct);
   LinearLayout options=row();addRowButton(options,button("加载地址",this::direct));addRowButton(options,button("导入字幕",()->pick(11,"*/*")));root.addView(options);
-  LinearLayout comparison=row();addRowButton(comparison,button("开放视频对照",this::openSample));addRowButton(comparison,button("浏览器对照",this::openDirectBrowser));root.addView(comparison);
+  LinearLayout comparison=row();addRowButton(comparison,button("查看MP4直链",this::showMp4));addRowButton(comparison,button("开放视频对照",this::openSample));root.addView(comparison);
+  mp4Summary=label("MP4：尚未解析",12);mp4Summary.setMaxLines(3);root.addView(mp4Summary);
   status=label("等待测试",13);root.addView(status);
   player=new ExoPlayer.Builder(this).build();view=new PlayerView(this);view.setPlayer(player);view.setShowBuffering(PlayerView.SHOW_BUFFERING_WHEN_PLAYING);view.setKeepScreenOn(true);root.addView(view,new LinearLayout.LayoutParams(-1,dp(195)));
   caption=label("",16);caption.setGravity(android.view.Gravity.CENTER);caption.setMinHeight(dp(44));root.addView(caption);
@@ -65,17 +70,26 @@ public class MainActivity extends Activity {
   HorizontalScrollView hs=new HorizontalScrollView(this);tracks=row();hs.addView(tracks);root.addView(hs,new LinearLayout.LayoutParams(-1,-2));
   cueScroll=new ScrollView(this);cueList=column();cueScroll.addView(cueList);root.addView(cueScroll,new LinearLayout.LayoutParams(-1,0,1));
   logs=label("诊断日志（仅记录状态，不保存凭据或直链）",11);logs.setTextIsSelectable(true);LinearLayout diagnostic=row();addRowButton(diagnostic,button("查看完整诊断",()->new android.app.AlertDialog.Builder(this).setTitle("完整诊断").setMessage(logs.getText()).setPositiveButton("关闭",null).setNeutralButton("复制",(d,w)->copyLog()).show()));addRowButton(diagnostic,button("复制诊断",this::copyLog));root.addView(diagnostic);ScrollView ls=new ScrollView(this);ls.addView(logs);root.addView(ls,new LinearLayout.LayoutParams(-1,dp(72)));
-  player.addListener(new Player.Listener(){@Override public void onIsPlayingChanged(boolean playing){if(playing)msg("开始播放，请确认声音和画面");}@Override public void onPlayerError(PlaybackException e){if(!mediaRefused)msg(playbackError(e));}@Override public void onPlaybackStateChanged(int s){if(s==Player.STATE_READY)msg("媒体已就绪 "+stamp(player.getDuration()));}});
+  player.addListener(new Player.Listener(){@Override public void onIsPlayingChanged(boolean playing){if(playing)msg("开始播放，请确认声音和画面");}@Override public void onPlayerError(PlaybackException e){if(!mediaRefused){if(mp4Generation==generation&& !mp4Url.isEmpty()){int code=HttpDiagnostic.status(e);mp4Http=code>0?"HTTP "+code:"播放失败："+e.getErrorCodeName();refreshMp4();}msg(playbackError(e));}}@Override public void onPlaybackStateChanged(int s){if(s==Player.STATE_READY)msg("媒体已就绪 "+stamp(player.getDuration()));}});
   handler.post(tick);setCues(new ArrayList<Cue>());
  }
+ private void enableResolve(boolean enabled){resolve.setEnabled(enabled);dashResolve.setEnabled(enabled);}
+ private String selectedMp4(){return !mp4Url.isEmpty()?mp4Url:mp4Raw;}
+ private String mp4Info(){String u=selectedMp4();return u.isEmpty()?"尚未取得 MP4 直链":"deadline："+Mp4Diagnostics.deadlineText(u,System.currentTimeMillis())+"\nDNS："+mp4Dns+"\nHTTP："+mp4Http+"\n地址校验："+(mp4Url.isEmpty()?"未通过，不发起媒体请求":"已通过")+"\n完整地址（临时，仅本机显示）：\n"+u+(!mp4Raw.isEmpty()&&!mp4Raw.equals(u)?"\n\n上游主地址：\n"+mp4Raw:"");}
+ private void refreshMp4(){String u=selectedMp4();if(mp4Summary!=null)mp4Summary.setText(u.isEmpty()?"MP4：尚未解析":"MP4："+mp4Http+" / "+Mp4Diagnostics.deadlineText(u,System.currentTimeMillis())+"（点查看直链）");if(mp4DialogInfo!=null)mp4DialogInfo.setText(mp4Info());}
+ private void clearMp4(){mp4Generation=-1;mp4Url=mp4Raw="";mp4Dns="尚未检测";mp4Http="尚未请求";refreshMp4();}
+ private void showMp4(){if(selectedMp4().isEmpty()){msg("请先点击 MP4 解析播放");return;}ScrollView scroll=new ScrollView(this);TextView t=label(mp4Info(),13);t.setPadding(dp(16),dp(8),dp(16),dp(8));t.setTextIsSelectable(true);scroll.addView(t);mp4DialogInfo=t;android.app.AlertDialog dialog=new android.app.AlertDialog.Builder(this).setTitle("HTML5 MP4 直链与诊断").setView(scroll).setPositiveButton("复制直链",(d,w)->copyMp4()).setNeutralButton("浏览器打开",(d,w)->openMp4Browser()).setNegativeButton("关闭",null).create();dialog.setOnDismissListener(d->mp4DialogInfo=null);dialog.show();}
+ private void copyMp4(){String u=selectedMp4();if(u.isEmpty())return;android.content.ClipboardManager c=(android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE);if(c!=null){android.content.ClipData clip=android.content.ClipData.newPlainText("临时媒体地址",u);android.os.PersistableBundle extras=new android.os.PersistableBundle();extras.putBoolean("android.content.extra.IS_SENSITIVE",true);clip.getDescription().setExtras(extras);c.setPrimaryClip(clip);Toast.makeText(this,"已复制临时直链，请勿公开分享",Toast.LENGTH_SHORT).show();}}
+ private void openMp4Browser(){String u=mp4Url;if(u.isEmpty()){msg("地址未通过安全检查，不打开");return;}if(mediaRefused||mp4Http.startsWith("HTTP 403")||mp4Http.startsWith("HTTP 401")||mp4Http.startsWith("HTTP 412")||mp4Http.startsWith("HTTP 429")){msg("该地址已被服务器拒绝，请通过官方页面观看；不再次请求。");return;}if(Mp4Diagnostics.expired(u,System.currentTimeMillis())){msg("链接已过期，请勿继续使用");return;}new android.app.AlertDialog.Builder(this).setTitle("浏览器对照").setMessage("仅以普通浏览器打开当前获准访问的媒体地址，不附加凭据或修改请求头。").setPositiveButton("打开",(d,w)->{try{Intent intent=new Intent(Intent.ACTION_VIEW,Uri.parse(u));intent.addCategory(Intent.CATEGORY_BROWSABLE);startActivity(intent);}catch(Exception e){msg("没有可用的浏览器");}}).setNegativeButton("取消",null).show();}
+ private void startMp4Dns(String u,int n){if(u.isEmpty()){mp4Dns="地址未通过检查，未查询";refreshMp4();return;}mp4Dns="正在解析";refreshMp4();dnsIo.execute(()->{String result;try{String host=new URI(u).getHost();LinkedHashSet<String> ips=new LinkedHashSet<>();for(InetAddress ip:InetAddress.getAllByName(host))ips.add(ip.getHostAddress());result=ips.isEmpty()?"无结果":String.join(" / ",ips);}catch(Exception e){result="失败："+e.getClass().getSimpleName();}final String value=result;runOnUiThread(()->{if(!dead&&mp4Generation==n){mp4Dns=value;logs.append("\nMP4 DNS："+value);refreshMp4();}});});}
  private void copyLog(){android.content.ClipboardManager c=(android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE);if(c!=null){c.setPrimaryClip(android.content.ClipData.newPlainText("Bili Lab",logs.getText()));Toast.makeText(this,"诊断已复制",Toast.LENGTH_SHORT).show();}}
  private void pick(int code,String mime){Intent i=new Intent(Intent.ACTION_OPEN_DOCUMENT);i.addCategory(Intent.CATEGORY_OPENABLE);i.setType(mime);startActivityForResult(i,code);}
- @Override protected void onActivityResult(int request,int result,Intent data){super.onActivityResult(request,result,data);if(result!=RESULT_OK||data==null||data.getData()==null)return;Uri u=data.getData();if(request==10){generation++;sessionGeneration++;subtitleGeneration++;resolve.setEnabled(true);tracks.removeAllViews();setCues(new ArrayList<Cue>());play(u,null);}else if(request==11){final int n=++subtitleGeneration;io.execute(()->{try(InputStream in=getContentResolver().openInputStream(u)){ArrayList<Cue> a=parse(read(in,4_000_000));runOnUiThread(()->{if(!dead&&n==subtitleGeneration)setCues(a);});}catch(Exception e){runOnUiThread(()->{if(!dead&&n==subtitleGeneration)msg("字幕导入失败："+e.getMessage());});}});}}
+ @Override protected void onActivityResult(int request,int result,Intent data){super.onActivityResult(request,result,data);if(result!=RESULT_OK||data==null||data.getData()==null)return;Uri u=data.getData();if(request==10){clearMp4();generation++;sessionGeneration++;subtitleGeneration++;enableResolve(true);tracks.removeAllViews();setCues(new ArrayList<Cue>());play(u,null);}else if(request==11){final int n=++subtitleGeneration;io.execute(()->{try(InputStream in=getContentResolver().openInputStream(u)){ArrayList<Cue> a=parse(read(in,4_000_000));runOnUiThread(()->{if(!dead&&n==subtitleGeneration)setCues(a);});}catch(Exception e){runOnUiThread(()->{if(!dead&&n==subtitleGeneration)msg("字幕导入失败："+e.getMessage());});}});}}
  private static String read(InputStream in,int limit)throws IOException{if(in==null)throw new IOException("无数据");ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] b=new byte[8192];int n;while((n=in.read(b))!=-1){if(out.size()+n>limit)throw new IOException("文件过大");out.write(b,0,n);}return out.toString("UTF-8");}
  private static String https(String s){try{if(s.startsWith("//"))s="https:"+s;Uri u=Uri.parse(s);if(!"https".equals(u.getScheme())||u.getHost()==null||u.getUserInfo()!=null)return "";return s;}catch(Exception e){return "";}}
  private static String get(String url)throws Exception{if(https(url).isEmpty())throw new IOException("不安全地址");HttpURLConnection c=(HttpURLConnection)new URL(url).openConnection();c.setConnectTimeout(8000);c.setReadTimeout(8000);c.setInstanceFollowRedirects(false);c.setRequestProperty("Accept","application/json");try{int s=c.getResponseCode();if(s!=200)throw new IOException("HTTP "+s);try(InputStream in=c.getInputStream()){return read(in,4_000_000);}}finally{c.disconnect();}}
  private JSONObject api(String path)throws Exception{final int current=sessionGeneration;JSONObject j=BiliSession.get(path,()->dead||current!=sessionGeneration);if(j.optInt("code",-1)!=0){int code=j.optInt("code");if(BiliAccessException.riskCode(code))BiliSession.noteRefusal();throw new IOException("B站 "+code+" "+j.optString("message"));}JSONObject data=j.optJSONObject("data");if(data==null)throw new IOException("B站返回成功但没有 data 对象");return data;}
- private void direct(){String u=https(direct.getText().toString().trim());if(u.isEmpty()){msg("请输入 HTTPS 媒体地址");return;}if(isBiliDirect(u)){msg("B站媒体流请通过正常解析入口处理。");return;}generation++;sessionGeneration++;subtitleGeneration++;resolve.setEnabled(true);tracks.removeAllViews();setCues(new ArrayList<Cue>());play(Uri.parse(u),Uri.parse(u).getPath().endsWith(".mpd")?MimeTypes.APPLICATION_MPD:null);}
+ private void direct(){String u=https(direct.getText().toString().trim());if(u.isEmpty()){msg("请输入 HTTPS 媒体地址");return;}if(isBiliDirect(u)){msg("B站媒体流请通过正常解析入口处理。");return;}clearMp4();generation++;sessionGeneration++;subtitleGeneration++;enableResolve(true);tracks.removeAllViews();setCues(new ArrayList<Cue>());play(Uri.parse(u),Uri.parse(u).getPath().endsWith(".mpd")?MimeTypes.APPLICATION_MPD:null);}
  private static String playbackError(PlaybackException e){for(Throwable t=e;t!=null;t=t.getCause()){if(t instanceof androidx.media3.datasource.HttpDataSource.InvalidResponseCodeException){int code=((androidx.media3.datasource.HttpDataSource.InvalidResponseCodeException)t).responseCode;return "媒体请求失败：HTTP "+code+(code==401||code==403||code==412?"，服务器限制访问，已停止请求。":"，请核对网络或重新解析。");}}return "播放失败："+e.getErrorCodeName()+" "+e.getMessage();}
  private void play(Uri uri,String mime){resetVerification();playbackAttempt++;mediaRefused=false;player.stop();MediaItem.Builder b=new MediaItem.Builder().setUri(uri);if(mime!=null)b.setMimeType(mime);player.setMediaItem(b.build());player.prepare();player.play();msg("正在加载候选媒体，尚未确认播放成功");}
  // Public-stream selection and merging pattern adapted from kid-player (MIT).
@@ -84,18 +98,24 @@ public class MainActivity extends Activity {
  private static String streamUrl(JSONObject x){return MediaUrlPolicy.choose(streamCandidates(x));}
  private static JSONObject videoChoice(JSONArray video){JSONObject choice=null;int quality=-1;if(video!=null)for(int i=0;i<video.length();i++){JSONObject stream=video.optJSONObject(i);if(stream==null)continue;int q=stream.optInt("id",-1);if(stream.optString("codecs").startsWith("avc")&&q<=32&&q>quality&&!streamUrl(stream).isEmpty()){choice=stream;quality=q;}}return choice;}
  private static JSONObject audioChoice(JSONArray audio){if(audio!=null)for(int i=0;i<audio.length();i++){JSONObject stream=audio.optJSONObject(i);if(stream!=null&&stream.optString("codecs").startsWith("mp4a")&&!streamUrl(stream).isEmpty())return stream;}return null;}
- private void playBili(String video,String audio,String bv){
+ private void playBili(String video,String audio,String bv,boolean mp4Mode){
    resetVerification();final int attempt=++playbackAttempt;mediaRefused=false;player.stop();
-   androidx.media3.datasource.DefaultHttpDataSource.Factory http=new androidx.media3.datasource.DefaultHttpDataSource.Factory().setUserAgent("BiliEnglishLab/0.7 Android").setConnectTimeoutMs(12000).setReadTimeoutMs(15000).setAllowCrossProtocolRedirects(false);
+   androidx.media3.datasource.DefaultHttpDataSource.Factory http=new androidx.media3.datasource.DefaultHttpDataSource.Factory().setUserAgent("BiliEnglishLab/0.8 Android").setConnectTimeoutMs(12000).setReadTimeoutMs(15000).setAllowCrossProtocolRedirects(false);
    // Actual source page of this publicly selected video, not a login credential.
    Map<String,String> headers=new LinkedHashMap<>();headers.put("Referer","https://www.bilibili.com/video/"+bv);headers.put("Accept","video/mp4,audio/mp4,application/octet-stream,*/*;q=0.8");http.setDefaultRequestProperties(headers);
+   http.setTransferListener(new androidx.media3.datasource.TransferListener(){
+     @Override public void onTransferInitializing(androidx.media3.datasource.DataSource source,androidx.media3.datasource.DataSpec spec,boolean network){}
+     @Override public void onTransferStart(androidx.media3.datasource.DataSource source,androidx.media3.datasource.DataSpec spec,boolean network){int code=source instanceof androidx.media3.datasource.HttpDataSource?((androidx.media3.datasource.HttpDataSource)source).getResponseCode():-1;handler.post(()->{if(dead||attempt!=playbackAttempt||mediaRefused)return;String track=mp4Mode?"MP4":(spec.uri.toString().equals(video)?"视频轨":"音频轨");logs.append("\n"+track+" HTTP "+code+" / "+HttpDiagnostic.host(spec.uri.toString()));if(mp4Mode){mp4Http="HTTP "+code+"（已连接）";refreshMp4();}});}
+     @Override public void onBytesTransferred(androidx.media3.datasource.DataSource source,androidx.media3.datasource.DataSpec spec,boolean network,int count){}
+     @Override public void onTransferEnd(androidx.media3.datasource.DataSource source,androidx.media3.datasource.DataSpec spec,boolean network){}
+   });
    logs.append("\n请求头：真实来源页 Referer / 本机 APP User-Agent / 媒体 Accept；Range 由 Media3 管理");
    androidx.media3.exoplayer.source.ProgressiveMediaSource.Factory factory=new androidx.media3.exoplayer.source.ProgressiveMediaSource.Factory(http);
    factory.setLoadErrorHandlingPolicy(new androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy(){
      @Override public long getRetryDelayMsFor(androidx.media3.exoplayer.upstream.LoadErrorHandlingPolicy.LoadErrorInfo info){return HttpDiagnostic.isDenial(HttpDiagnostic.status(info.exception))?androidx.media3.common.C.TIME_UNSET:super.getRetryDelayMsFor(info);}
    });
    androidx.media3.exoplayer.source.ProgressiveMediaSource picture=factory.createMediaSource(MediaItem.fromUri(video));
-   attachTrackDiagnostic(picture,audio.isEmpty()?"单文件":"视频轨",attempt);
+   attachTrackDiagnostic(picture,mp4Mode?"MP4":(audio.isEmpty()?"单文件":"视频轨"),attempt);
    if(audio.isEmpty())player.setMediaSource(picture);
    else{androidx.media3.exoplayer.source.ProgressiveMediaSource sound=factory.createMediaSource(MediaItem.fromUri(audio));attachTrackDiagnostic(sound,"音频轨",attempt);player.setMediaSource(new androidx.media3.exoplayer.source.MergingMediaSource(picture,sound));}
    msg(audio.isEmpty()?"已取得公开单文件候选媒体，正在加载":"已取得 H.264 + AAC 独立轨道，正在合并播放");
@@ -113,7 +133,8 @@ public class MainActivity extends Activity {
        if(dead||attempt!=playbackAttempt)return;
        int code=HttpDiagnostic.status(error);
        logs.append("\n"+track+" 请求失败："+HttpDiagnostic.details(error,info.uri.toString()));
-       if(HttpDiagnostic.isDenial(code)&&!mediaRefused){mediaRefused=true;msg(track+" HTTP "+code+"：CDN拒绝访问，已停止本次播放，不切换节点重试。");player.stop();}
+       if(track.equals("MP4")&&!mediaRefused){mp4Http=code>0?"HTTP "+code:"网络读取失败（无HTTP状态）";refreshMp4();}
+       if(HttpDiagnostic.isDenial(code)&&!mediaRefused){mediaRefused=true;BiliSession.noteRefusal();msg(track+" HTTP "+code+"：CDN拒绝访问，已停止本次播放，不切换节点重试。");player.stop();}
      }
    });
  }
@@ -122,22 +143,39 @@ public class MainActivity extends Activity {
  private void openDirectBrowser(){String u=https(direct.getText().toString().trim());if(u.isEmpty()){msg("请先填入已获授权的HTTPS媒体地址");return;}if(isBiliDirect(u)){msg("B站媒体流未确认外部播放授权，请使用官方视频页或开放授权样例对照。");return;}try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(u)));}catch(Exception e){msg("没有可用的浏览器");}}
  private static boolean isBiliDirect(String u){String h=Uri.parse(u).getHost();if(h==null)return true;h=h.toLowerCase(Locale.ROOT);return h.equals("bilivideo.com")||h.endsWith(".bilivideo.com")||h.equals("bilivideo.cn")||h.endsWith(".bilivideo.cn")||h.equals("solseed.cn")||h.endsWith(".solseed.cn");}
  private static String describeTracks(JSONArray a){if(a==null)return "0 条";StringBuilder out=new StringBuilder().append(a.length()).append(" 条");for(int i=0;i<Math.min(a.length(),12);i++){JSONObject x=a.optJSONObject(i);if(x==null)continue;ArrayList<String> all=streamCandidates(x);out.append("\n  id=").append(x.optInt("id")).append(" ").append(x.optString("codecs","未标明编码")).append(" 候选=").append(all.size());for(int j=0;j<Math.min(all.size(),8);j++)out.append("\n    ").append(MediaUrlPolicy.describe(all.get(j)));String chosen=MediaUrlPolicy.choose(all);if(!chosen.isEmpty())out.append("\n    选中 ").append(MediaUrlPolicy.describe(chosen));}return out.toString();}
- private void resolve(){String raw=input.getText().toString().trim();java.util.regex.Matcher m=java.util.regex.Pattern.compile("BV[0-9A-Za-z]{10}").matcher(raw);if(!m.find()){msg("请输入完整BV号");return;}String bv=m.group();int part=1;try{if(raw.startsWith("https://")){Uri u=Uri.parse(raw);if(u.getQueryParameter("p")!=null)part=Integer.parseInt(u.getQueryParameter("p"));}}catch(Exception ignored){}final int p=Math.max(1,part),n=++generation;sessionGeneration++;subtitleGeneration++;player.stop();resolve.setEnabled(false);tracks.removeAllViews();setCues(new ArrayList<Cue>());logs.setText("V0.7 匿名会话 / "+bv+" P"+p);
+ private void resolve(boolean dashMode){String raw=input.getText().toString().trim();java.util.regex.Matcher m=java.util.regex.Pattern.compile("BV[0-9A-Za-z]{10}").matcher(raw);if(!m.find()){msg("请输入完整BV号");return;}String bv=m.group();int part=1;try{if(raw.startsWith("https://")){Uri u=Uri.parse(raw);if(u.getQueryParameter("p")!=null)part=Integer.parseInt(u.getQueryParameter("p"));}}catch(Exception ignored){}final int p=Math.max(1,part),n=++generation;sessionGeneration++;subtitleGeneration++;playbackAttempt++;mediaRefused=false;player.stop();enableResolve(false);tracks.removeAllViews();setCues(new ArrayList<Cue>());if(!dashMode)clearMp4();logs.setText("V0.8 "+(dashMode?"DASH 独立对照":"HTML5 MP4 优先")+" / "+bv+" P"+p);
  android.view.inputmethod.InputMethodManager keyboard=(android.view.inputmethod.InputMethodManager)getSystemService(INPUT_METHOD_SERVICE);if(keyboard!=null)keyboard.hideSoftInputFromWindow(input.getWindowToken(),0);input.clearFocus();
  msg("正在建立正常匿名 B站网页会话并查询视频信息…");
- io.execute(()->{String video="",audio="",title=bv,stage="视频信息";JSONArray subtitles=new JSONArray();ArrayList<String> notes=new ArrayList<>();try{
- JSONObject meta=api("/x/web-interface/view?bvid="+bv);title=meta.optString("title",bv);notes.add("视频信息：成功 / "+title);JSONObject rights=meta.optJSONObject("rights");
+ io.execute(()->{String video="",audio="",rawMp4="",stage="视频信息",failure="未取得兼容媒体候选";JSONArray subtitles=new JSONArray();ArrayList<String> notes=new ArrayList<>();try{
+ JSONObject meta=api("/x/web-interface/view?bvid="+bv);notes.add("视频信息：HTTP 200 / code=0 / "+meta.optString("title",bv));JSONObject rights=meta.optJSONObject("rights");
  stage="权限检查";if(meta.optInt("state",0)!=0||meta.optBoolean("is_upower_exclusive")||meta.optInt("is_upower_exclusive")!=0||(rights!=null&&(rights.optInt("pay")!=0||rights.optInt("ugc_pay")!=0)))throw new IOException("视频受限或付费，停止");
- JSONObject page=meta.getJSONArray("pages").getJSONObject(p-1);String ids="bvid="+bv+"&cid="+page.getLong("cid");notes.add("分P：CID "+page.getLong("cid"));
- notes.add("匿名会话：视频信息已成功返回，未使用登录凭据");stage="DASH 接口";JSONObject d=api("/x/player/playurl?"+ids+"&qn=32&fnval=16&fnver=0&fourk=0");
+ JSONObject page=meta.getJSONArray("pages").getJSONObject(p-1);long cid=page.getLong("cid"),aid=meta.optLong("aid",0);if(cid<=0)throw new IOException("CID 无效");String ids="bvid="+bv+"&cid="+cid;notes.add("分P：AV "+aid+" / CID "+cid);
+ notes.add("匿名会话：未使用登录凭据");
+ if(dashMode){
+ stage="DASH 接口";JSONObject d=api("/x/player/playurl?"+ids+"&qn=32&fnval=16&fnver=0&fourk=0");
  if(d.optInt("is_preview")!=0||d.optBoolean("is_preview"))throw new IOException("受限预览，停止");
- notes.add("DASH 接口：B站 code=0 / format="+d.optString("format")+" / quality="+d.optInt("quality"));
- JSONObject dash=d.optJSONObject("dash");if(dash!=null){JSONArray vs=dash.optJSONArray("video"),as=dash.optJSONArray("audio");notes.add("视频轨："+describeTracks(vs));notes.add("音频轨："+describeTracks(as));JSONObject v=videoChoice(vs),a=audioChoice(as);if(v!=null&&a!=null){video=streamUrl(v);audio=streamUrl(a);notes.add("轨道筛选：兼容 H.264 / AAC；视频 "+MediaUrlPolicy.describe(video)+"；音频 "+MediaUrlPolicy.describe(audio));}else notes.add("轨道筛选：无兼容 H.264/AAC 或地址不在允许域名内");}else notes.add("DASH 字段：不存在");
- if(video.isEmpty()){JSONArray a=d.optJSONArray("durl");notes.add("单文件轨："+describeTracks(a));if(a!=null&&a.length()==1)video=streamUrl(a.optJSONObject(0));}
- if(video.isEmpty()){stage="MP4 接口";JSONObject fallback=api("/x/player/playurl?"+ids+"&qn=32&fnval=1&fnver=0&fourk=0");if(fallback.optInt("is_preview")!=0||fallback.optBoolean("is_preview"))throw new IOException("受限预览，停止");JSONArray a=fallback.optJSONArray("durl");notes.add("MP4 接口：B站 code=0 / format="+fallback.optString("format")+" / "+describeTracks(a));if(a!=null&&a.length()==1)video=streamUrl(a.optJSONObject(0));}
- try{JSONObject st=api("/x/player/v2?"+ids).optJSONObject("subtitle");if(st!=null&&st.optJSONArray("subtitles")!=null)subtitles=st.getJSONArray("subtitles");notes.add("字幕接口：成功 / "+subtitles.length()+" 条");}catch(Exception e){notes.add("字幕接口："+e.getClass().getSimpleName()+" "+e.getMessage());}
- }catch(Exception e){notes.add(stage+" 失败："+e.getClass().getSimpleName()+" "+e.getMessage());}
- final String v=video,audioUrl=audio,t=title;final JSONArray a=subtitles;runOnUiThread(()->{if(dead||n!=generation)return;resolve.setEnabled(true);for(String note:notes)logs.append("\n"+note);if(!v.isEmpty())playBili(v,audioUrl,bv);else{String reason="未找到通过安全检查的兼容媒体候选";for(String note:notes)if(note.contains("失败：")&&!note.startsWith("字幕"))reason=note;msg("未获得可用媒体："+reason+"\n点击查看完整诊断");}for(int k=0;k<a.length();k++){JSONObject st=a.optJSONObject(k);if(st==null)continue;String su=https(st.optString("subtitle_url"));if(!su.isEmpty())tracks.addView(button(st.optString("lan_doc",st.optString("lan")),()->loadSubtitle(su,n)));}if(tracks.getChildCount()==0)logs.append("\n未取得独立字幕轨道。");});});
+ notes.add("DASH 接口：HTTP 200 / code=0 / format="+d.optString("format")+" / quality="+d.optInt("quality"));
+ JSONObject dash=d.optJSONObject("dash");if(dash!=null){JSONArray vs=dash.optJSONArray("video"),as=dash.optJSONArray("audio");notes.add("视频轨："+describeTracks(vs));notes.add("音频轨："+describeTracks(as));JSONObject v=videoChoice(vs),a=audioChoice(as);if(v!=null&&a!=null){video=streamUrl(v);audio=streamUrl(a);notes.add("轨道筛选：H.264 / AAC");}else failure="DASH 无兼容视频和音频组合";}else failure="DASH 字段不存在";
+ }else{
+ stage="HTML5 MP4 接口";
+ // Ordinary format negotiation, adapted from the single-file design of bilibili-parse and bili-cdn.
+ // No fabricated cookies, IPs, client signatures or alternate request after refusal.
+ JSONObject d=api("/x/player/playurl?"+ids+"&qn=32&fnval=0&fnver=0&type=mp4&platform=html5&otype=json");
+ if(d.optInt("is_preview")!=0||d.optBoolean("is_preview"))throw new IOException("受限预览，停止");
+ String format=d.optString("format");notes.add("HTML5 MP4 接口：HTTP 200 / code=0 / format="+format+" / quality="+d.optInt("quality"));
+ JSONArray a=d.optJSONArray("durl");notes.add("单文件候选："+describeTracks(a));
+ if(a!=null&&a.length()==1){JSONObject item=a.optJSONObject(0);ArrayList<String> candidates=streamCandidates(item);rawMp4=candidates.isEmpty()?"":candidates.get(0);if(Mp4Diagnostics.looksMp4(format,rawMp4)){video=streamUrl(item);if(video.isEmpty())failure="已取得单文件地址，但未通过媒体地址安全检查";}else failure="已返回单文件，但无法确认MP4格式，不播放";}
+ else if(a==null||a.length()==0){String rootUrl=d.optString("url","");if(!rootUrl.isEmpty()){rawMp4=rootUrl;if(Mp4Diagnostics.looksMp4(format,rootUrl)){video=MediaUrlPolicy.choose(Collections.singletonList(rootUrl));if(video.isEmpty())failure="已取得地址，但未通过安全检查";}else failure="无法确认MP4格式";}else failure="未返回MP4单文件地址";}
+ else failure="返回多个分段，不将其误认为单文件MP4";
+ if(!rawMp4.isEmpty())notes.add("MP4完整地址已保存至本机查看窗口，不写入日志");
+ if(!video.isEmpty()&&Mp4Diagnostics.expired(video,System.currentTimeMillis())){failure="MP4 deadline 已过期，未请求媒体";video="";}
+ }
+ try{JSONObject st=api("/x/player/v2?"+ids).optJSONObject("subtitle");if(st!=null&&st.optJSONArray("subtitles")!=null)subtitles=st.getJSONArray("subtitles");notes.add("字幕接口：HTTP 200 / code=0 / "+subtitles.length()+" 条");}catch(Exception e){notes.add("字幕接口："+e.getClass().getSimpleName()+" "+e.getMessage());}
+ }catch(Exception e){failure=stage+" 失败："+e.getClass().getSimpleName()+" "+e.getMessage();notes.add(failure);}
+ final String v=video,audioUrl=audio,returned=rawMp4,reason=failure;final JSONArray a=subtitles;runOnUiThread(()->{if(dead||n!=generation)return;enableResolve(true);for(String note:notes)logs.append("\n"+note);
+ if(!dashMode){mp4Generation=n;mp4Raw=returned;mp4Url=v;mp4Http=v.isEmpty()?"未请求："+reason:"等待媒体响应";refreshMp4();if(!selectedMp4().isEmpty()){logs.append("\nMP4 deadline："+Mp4Diagnostics.deadlineText(selectedMp4(),System.currentTimeMillis()));startMp4Dns(v,n);}}
+ if(!v.isEmpty())playBili(v,audioUrl,bv,!dashMode);else msg(reason+(returned.isEmpty()?"":"；可查看完整地址"));
+ for(int k=0;k<a.length();k++){JSONObject st=a.optJSONObject(k);if(st==null)continue;String su=https(st.optString("subtitle_url"));if(!su.isEmpty())tracks.addView(button(st.optString("lan_doc",st.optString("lan")),()->loadSubtitle(su,n)));}if(tracks.getChildCount()==0)logs.append("\n未取得独立字幕轨道。");});});
  }
  private void loadSubtitle(String url,int n){final int sn=++subtitleGeneration;io.execute(()->{try{ArrayList<Cue>a=parse(get(url));runOnUiThread(()->{if(!dead&&n==generation&&sn==subtitleGeneration)setCues(a);});}catch(Exception e){runOnUiThread(()->{if(!dead&&n==generation&&sn==subtitleGeneration)msg("字幕读取失败："+e.getMessage());});}});}
  private static String xml(String s){return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("\"","&quot;").replace("'","&apos;");}
@@ -152,5 +190,5 @@ public class MainActivity extends Activity {
  private void verifyPlayback(long t){if(playbackVerified||!player.isPlaying()){verifyLast=-1;return;}if(verifyStart<0)verifyStart=t;if(verifyLast>=0){long d=t-verifyLast;if(d>0&&d<600)verifyAdvance+=d;}verifyLast=t;androidx.media3.exoplayer.DecoderCounters v=player.getVideoDecoderCounters(),a=player.getAudioDecoderCounters();if(verifyAdvance>=5000&&v!=null&&a!=null&&v.renderedOutputBufferCount>0&&a.renderedOutputBufferCount>0){playbackVerified=true;msg("实际播放验证通过：连续累计进度 "+verifyAdvance+" ms，视频帧 "+v.renderedOutputBufferCount+"，音频缓冲 "+a.renderedOutputBufferCount);}}
  private void sync(){if(player==null)return;long t=player.getCurrentPosition();verifyPlayback(t);if(loop&&selected>=0&&selected<cues.size()&&player.isPlaying()&&t>=cues.get(selected).end){player.seekTo(cues.get(selected).start);t=cues.get(selected).start;}clock.setText(stamp(t)+" / "+stamp(player.getDuration()));int n=-1;for(int i=0;i<cues.size();i++){Cue c=cues.get(i);if(c.start<=t&&t<c.end){n=i;break;}}if(n!=active){if(active>=0&&active<cueList.getChildCount())cueList.getChildAt(active).setBackgroundColor(Color.TRANSPARENT);active=n;caption.setText(n>=0?cues.get(n).text:"");if(n>=0){View v=cueList.getChildAt(n);v.setBackgroundColor(Color.rgb(221,235,255));cueScroll.smoothScrollTo(0,v.getTop());}}}
  @Override protected void onStop(){super.onStop();if(player!=null)player.pause();}
- @Override protected void onDestroy(){dead=true;handler.removeCallbacks(tick);io.shutdownNow();BiliSession.dispose();if(player!=null)player.release();super.onDestroy();}
+ @Override protected void onDestroy(){dead=true;handler.removeCallbacks(tick);io.shutdownNow();dnsIo.shutdownNow();BiliSession.dispose();if(player!=null)player.release();super.onDestroy();}
 }

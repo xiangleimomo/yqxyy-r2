@@ -14,3 +14,6 @@ User live log confirms code=0, 4 video and 3 audio representations, but candidat
 
 ## V0.7
 Separate media-source load diagnostics identify the refused track, HTTP status, selected response headers and response-body length without exposing signed URLs or tokens. Request uses actual source page, honest app UA, media Accept and Media3 Range. Stop on access denial, no alternate CDN retries for refusals. Open licensed Big Buck Bunny sample for native/browser comparison. No website deployment. Live test pending.
+
+## V0.8
+HTML5 single-file MP4 is the default, DASH is a separate manual comparison with no automatic fallback. Design informed by https://github.com/keybodhi/bili-cdn and https://github.com/injahow/bilibili-parse (MIT); independently implemented in Java with existing anonymous session and URL policy. Exact returned MP4 URL is available locally even after playback failure, with user-initiated copy, ordinary browser opening for an eligible non-refused address, deadline, system DNS and actual media HTTP response. No signed URLs are written to diagnostic logs or source control. No retry on access refusal or proxy. Release provides APK, ZIP and hashes. Native Media3 is retained; website and dual independent subtitle design are not changed. Live playback remains pending.
