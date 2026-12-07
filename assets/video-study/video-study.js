@@ -9,17 +9,17 @@
   function toast(message){const el=$('toast');el.textContent=message;el.classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
   function parseTime(value){const s=String(value).trim().replace(',','.').split(':').map(Number);if(s.some(n=>!Number.isFinite(n)))return NaN;return s.reduce((a,n)=>a*60+n,0);}
   function parseSubs(raw){
-    const text=String(raw||'').replace(/^\\uFEFF/,'').replace(/\\r/g,'').replace(/<\\/?(?!\\d)[^>]*>/g,'');
-    const blocks=text.replace(/^WEBVTT[^\\n]*\\n/,'').split(/\\n\\s*\\n/); const out=[];
-    for(const block of blocks){const lines=block.split('\\n');const i=lines.findIndex(line=>line.includes('-->'));if(i<0)continue;const m=lines[i].match(/((?:\\d{1,2}:)?\\d{2}:\\d{2}[.,]\\d{3})\\s*-->\\s*((?:\\d{1,2}:)?\\d{2}:\\d{2}[.,]\\d{3})/);if(!m)continue;const start=parseTime(m[1].replace(',','.')),end=parseTime(m[2].replace(',','.'));const content=lines.slice(i+1).join('\\n').replace(/<[^>]*>/g,'').trim();if(Number.isFinite(start)&&end>start&&content)out.push({start,end,text:content});}
+    const text=String(raw||'').replace(/^\uFEFF/,'').replace(/\r/g,'').replace(/<\/?(?!\d)[^>]*>/g,'');
+    const blocks=text.replace(/^WEBVTT[^\n]*\n/,'').split(/\n\s*\n/); const out=[];
+    for(const block of blocks){const lines=block.split('\n');const i=lines.findIndex(line=>line.includes('-->'));if(i<0)continue;const m=lines[i].match(/((?:\d{1,2}:)?\d{2}:\d{2}[.,]\d{3})\s*-->\s*((?:\d{1,2}:)?\d{2}:\d{2}[.,]\d{3})/);if(!m)continue;const start=parseTime(m[1].replace(',','.')),end=parseTime(m[2].replace(',','.'));const content=lines.slice(i+1).join('\n').replace(/<[^>]*>/g,'').trim();if(Number.isFinite(start)&&end>start&&content)out.push({start,end,text:content});}
     return out.sort((a,b)=>a.start-b.start);
   }
   function pairRows(){
     const offset=Number(state.lesson?.englishOffset||0), zoff=Number(state.lesson?.chineseOffset||0);
-    state.rows=state.en.map(c=>{const start=Math.max(0,c.start+offset),end=Math.max(start+.05,c.end+offset);const matches=state.zh.filter(z=>Math.min(end,z.end+zoff)-Math.max(start,z.start+zoff)>.04);return {start,end,en:c.text,zh:[...new Set(matches.map(z=>z.text))].join('\\n')};});
+    state.rows=state.en.map(c=>{const start=Math.max(0,c.start+offset),end=Math.max(start+.05,c.end+offset);const matches=state.zh.filter(z=>Math.min(end,z.end+zoff)-Math.max(start,z.start+zoff)>.04);return {start,end,en:c.text,zh:[...new Set(matches.map(z=>z.text))].join('\n')};});
     renderSubtitles();renderShadowing();$('panelCount').textContent=state.rows.length+' 句';$('recordToggle').disabled=!state.rows.length;
   }
-  function wordButtons(text){return String(text||'').split(/(\\b[A-Za-z][A-Za-z'-]*\\b)/g).map(part=>/^[A-Za-z][A-Za-z'-]*$/.test(part)?'<button class="word-token" type="button" data-word="'+escapeHtml(part)+'">'+escapeHtml(part)+'</button>':escapeHtml(part)).join('');}
+  function wordButtons(text){return String(text||'').split(/(\b[A-Za-z][A-Za-z'-]*\b)/g).map(part=>/^[A-Za-z][A-Za-z'-]*$/.test(part)?'<button class="word-token" type="button" data-word="'+escapeHtml(part)+'">'+escapeHtml(part)+'</button>':escapeHtml(part)).join('');}
   function renderSubtitles(){
     const list=$('subtitleList');list.replaceChildren();
     if(!state.rows.length){list.innerHTML='<div class="panel-empty"><span class="empty-symbol">文</span><strong>字幕尚未载入</strong><p>载入课程配置，或导入本课的 VTT / SRT 字幕文件。</p></div>';return;}
@@ -41,7 +41,7 @@
   function setVideoSource(url,label='DIRECT VIDEO'){
     const safe=safeUrl(url);if(!safe){toast('视频链接无效，请使用 http 或 https 地址。');return;}
     if(state.hls){state.hls.destroy();state.hls=null;}video.pause();video.removeAttribute('src');video.load();$('embedPlayer').hidden=true;$('embedPlayer').src='';video.hidden=false;$('videoEmpty').hidden=true;$('playerSourceLabel').hidden=false;$('playerSourceLabel').textContent=label;
-    if(/\\.m3u8(?:$|\\?)/i.test(safe)){
+    if(/\.m3u8(?:$|\?)/i.test(safe)){
       if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=safe;
       else if(window.Hls?.isSupported()){state.hls=new Hls({enableWorker:true});state.hls.loadSource(safe);state.hls.attachMedia(video);state.hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)toast('HLS 播放失败：请检查链接权限或跨域设置。');});}
       else {toast('此浏览器不支持 HLS 播放。');return;}
@@ -49,10 +49,10 @@
     video.load();video.addEventListener('loadedmetadata',()=>{$('videoEmpty').hidden=true;toast('视频已加载');},{once:true});video.addEventListener('error',()=>toast('视频加载失败。请确认链接可直接播放、支持跨域访问且没有 DRM 限制。'),{once:true});
   }
   function toEmbed(url){
-    try{const u=new URL(url);const host=u.hostname.replace(/^www\\./,'');
+    try{const u=new URL(url);const host=u.hostname.replace(/^www\./,'');
       if(host==='youtube.com'||host==='m.youtube.com'){const id=u.searchParams.get('v')||u.pathname.split('/').filter(Boolean).pop();return id?'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?enablejsapi=1&origin='+encodeURIComponent(location.origin):'';}
       if(host==='youtu.be'){const id=u.pathname.split('/').filter(Boolean)[0];return id?'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?enablejsapi=1&origin='+encodeURIComponent(location.origin):'';}
-      if(host==='bilibili.com'||host==='m.bilibili.com'){const bvid=u.pathname.match(/BV[\\w]+/i)?.[0];const aid=u.pathname.match(/av(\\d+)/i)?.[1];const id=bvid?'bvid='+bvid:aid?'aid='+aid:'';return id?'https://player.bilibili.com/player.html?'+id+'&autoplay=0&high_quality=1&danmaku=0':'';}
+      if(host==='bilibili.com'||host==='m.bilibili.com'){const bvid=u.pathname.match(/BV[\w]+/i)?.[0];const aid=u.pathname.match(/av(\d+)/i)?.[1];const id=bvid?'bvid='+bvid:aid?'aid='+aid:'';return id?'https://player.bilibili.com/player.html?'+id+'&autoplay=0&high_quality=1&danmaku=0':'';}
       if(host.endsWith('b23.tv'))return '';
       return safeUrl(url);
     }catch{return '';}
@@ -61,7 +61,7 @@
     const embed=toEmbed(url);if(!embed){toast('无法识别此视频页面。请使用可嵌入地址，或提供 MP4 / M3U8 直链。');return;}
     if(state.hls){state.hls.destroy();state.hls=null;}video.pause();video.removeAttribute('src');video.load();video.hidden=true;$('embedPlayer').hidden=false;$('embedPlayer').src=embed;$('videoEmpty').hidden=true;$('captionOverlay').hidden=true;$('playerSourceLabel').hidden=false;$('playerSourceLabel').textContent='EXTERNAL EMBED';toast('已载入嵌入播放器。第三方平台的字幕跳转和播放控制可能受限。');
   }
-  function loadSource(url){const u=safeUrl(url);if(!u)return toast('请输入有效视频链接。');if(/\\.(mp4|m4v|webm|ogv)(?:$|\\?)/i.test(u)||/\\.m3u8(?:$|\\?)/i.test(u)){setVideoSource(u,/\\.m3u8/i.test(u)?'HLS STREAM':'DIRECT VIDEO');}else setEmbedSource(u);}
+  function loadSource(url){const u=safeUrl(url);if(!u)return toast('请输入有效视频链接。');if(/\.(mp4|m4v|webm|ogv)(?:$|\?)/i.test(u)||/\.m3u8(?:$|\?)/i.test(u)){setVideoSource(u,/\.m3u8/i.test(u)?'HLS STREAM':'DIRECT VIDEO');}else setEmbedSource(u);}
   async function loadLesson(url){
     const path=String(url||'').trim();if(!path)return toast('请输入 R2 课程 JSON 地址。');
     try{const res=await fetch(path,{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);const lesson=await res.json();await applyLesson(lesson);history.replaceState(null,'',location.pathname+'?lesson='+encodeURIComponent(path));toast('课程资料已载入');}
