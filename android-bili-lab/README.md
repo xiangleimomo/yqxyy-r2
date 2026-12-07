@@ -11,3 +11,6 @@ App-only. Normal anonymous official-page WebView session adapted from kid-player
 
 ## V0.6
 User live log confirms code=0, 4 video and 3 audio representations, but candidate filtering rejected all combinations. Accept platform-returned HTTPS MCDN ports 8082/4483 on known Bilibili CDN domains, examine both backup URL field names, prefer eligible standard-port CDN candidates; preserve original addresses and stop on access denial. Do not approve unrelated third-party hosts without verification. Log candidate host and port, not signed URL. Fixture policy tests run before APK build. Live playback pending.
+
+## V0.7
+Separate media-source load diagnostics identify the refused track, HTTP status, selected response headers and response-body length without exposing signed URLs or tokens. Request uses actual source page, honest app UA, media Accept and Media3 Range. Stop on access denial, no alternate CDN retries for refusals. Open licensed Big Buck Bunny sample for native/browser comparison. No website deployment. Live test pending.
