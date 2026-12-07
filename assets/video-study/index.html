@@ -8,9 +8,9 @@
   <script>if(new URLSearchParams(location.search).get("embed")==="1")document.documentElement.classList.add("vs-embed-mode");</script>
   <title>视频精学 · Video Study</title>
   <link rel="icon" href="./video-study-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./video-study.css?v=20261207-2">
+  <link rel="stylesheet" href="./video-study.css?v=20261207-3">
   <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.18/dist/hls.min.js"></script>
-  <script defer src="./video-study.js?v=20261207-2"></script>
+  <script defer src="./video-study.js?v=20261207-3"></script>
 </head>
 <body>
   <div class="vs-app">
@@ -26,7 +26,7 @@
         <div class="course-heading-copy">
           <div class="eyebrow"><span class="eyebrow-dot"></span> VIDEO STUDY <span class="eyebrow-divider">/</span> 视频精学</div>
           <h1 id="courseTitle">三国演义 · 第15集</h1>
-          <div class="course-meta"><span id="courseSeries">三国演义</span><span class="meta-separator">·</span><span id="courseEpisode">Episode 15</span><span class="meta-separator">·</span><span id="courseCode">C0013411</span><span class="course-state" id="courseState">示范课程</span></div>
+          <div class="course-meta"><span id="courseSeries">三国演义</span><span class="meta-separator">·</span><span id="courseEpisode">Episode 15</span><span class="meta-separator">·</span><span id="courseCode">C0013411</span><span class="vs-level" id="courseLevel">CEFR 未定级</span><span class="course-state" id="courseState">示范课程</span></div>
         </div>
         <div class="course-heading-actions"><button class="button button-outline" id="sourceToggle" type="button"><span aria-hidden="true">＋</span> 接入视频源</button></div>
       </section>
@@ -89,7 +89,7 @@
       </section>
       <div class="page-footnote"><span>STORY FOX · VIDEO STUDY</span><span>课程视频与字幕分开管理，学习资料由课程编辑后上传至 R2。</span></div>
     </main>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <dialog id="dictionaryDialog" class="vs-dictionary"><header><h2 id="dictionaryTitle">Dictionary</h2><button id="dictionaryClose" type="button" class="vs-small" aria-label="关闭词典">×</button></header><div id="dictionaryBody"></div></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div>
   </div>
 </body>
 </html>
