@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="theme-color" content="#f5f7fb">
+  <meta name="theme-color" content="#111111">
   <script>if(new URLSearchParams(location.search).get("embed")==="1")document.documentElement.classList.add("vs-embed-mode");</script>
   <title>视频精学 · Video Study</title>
   <link rel="icon" href="./video-study-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./video-study.css?v=20261207-1">
+  <link rel="stylesheet" href="./video-study.css?v=20261207-2">
   <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.18/dist/hls.min.js"></script>
-  <script defer src="./video-study.js?v=20261207-1"></script>
+  <script defer src="./video-study.js?v=20261207-2"></script>
 </head>
 <body>
   <div class="vs-app">
@@ -51,7 +51,7 @@
             <div class="video-stage" id="videoStage">
               <video id="video" playsinline preload="metadata"></video>
               <iframe id="embedPlayer" title="外部视频播放器" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe>
-              <div class="video-empty" id="videoEmpty"><div class="empty-play"><span>▶</span></div><strong>准备开始本课精学</strong><p>接入视频链接，或从 R2 载入已制作的课程资源</p><button class="button button-primary" id="emptyAddSource" type="button">添加视频源</button></div>
+              <div class="video-empty" id="videoEmpty"><div class="empty-play"><span>▶</span></div><strong>正在准备示范课程</strong><p>接入视频链接，或从 R2 载入已制作的课程资源</p><button class="button button-primary" id="emptyAddSource" type="button">添加视频源</button></div>
               <div class="caption-overlay" id="captionOverlay" hidden><div class="caption-en" id="captionEn"></div><div class="caption-zh" id="captionZh"></div></div>
               <div class="player-source-label" id="playerSourceLabel" hidden></div>
             </div>
