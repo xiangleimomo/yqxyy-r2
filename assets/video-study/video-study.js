@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id);
   const state = { lesson:null, en:[], zh:[], rows:[], active:-1, caption:'both', panel:'subtitles', mode:'learning', loop:false, hls:null, recorder:null, chunks:[], recordUrl:null, toastTimer:null };
   const video = $('video');
-  const safeUrl = value => { try { const u = new URL(value, location.href); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } };
+  const safeUrl = value => { try { const u = new URL(value, location.origin+'/'); return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password ? u.href : ''; } catch { return ''; } };
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const clock = n => { n=Math.max(0,Number(n)||0); return [Math.floor(n/3600),Math.floor(n%3600/60),Math.floor(n%60)].filter((v,i)=>i===0&&v===0?false:true).map(v=>String(v).padStart(2,'0')).join(':') || '00:00'; };
   function toast(message){const el=$('toast');el.textContent=message;el.classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
@@ -37,7 +37,7 @@
   function jump(i,autoplay=true){const r=state.rows[i];if(!r)return;if(!canControlVideo()){toast('当前第三方播放器不开放网页跳转控制；请使用 MP4 / M3U8 直链以启用逐句精听。');return;}state.active=i;video.currentTime=r.start;renderSubtitles();updateCaption();if(autoplay)video.play().catch(()=>{});}
   function canControlVideo(){return !video.hidden && !!video.currentSrc;}
   function updateCaption(){const r=state.rows[state.active];const show=!!r&&state.caption!=='off';$('captionOverlay').hidden=!show;if(!show)return;$('captionEn').textContent=state.caption==='zh'?'':r.en;$('captionZh').textContent=state.caption==='en'?'':r.zh;}
-  function syncCurrent(){if(!state.rows.length||!canControlVideo())return;const t=video.currentTime;let lo=0,hi=state.rows.length-1,found=-1;while(lo<=hi){const mid=(lo+hi)>>1,r=state.rows[mid];if(t<r.start)hi=mid-1;else if(t>r.end)lo=mid+1;else{found=mid;break;}}if(found!==state.active){state.active=found;renderSubtitles();updateCaption();}if(state.loop&&state.active>=0&&t>=state.rows[state.active].end){video.currentTime=state.rows[state.active].start;}}
+  function syncCurrent(){if(!state.rows.length||!canControlVideo())return;const t=video.currentTime;const selected=state.rows[state.active];if(state.loop&&selected&&t>=selected.end){video.currentTime=selected.start;return;}let lo=0,hi=state.rows.length-1,found=-1;while(lo<=hi){const mid=(lo+hi)>>1,r=state.rows[mid];if(t<r.start)hi=mid-1;else if(t>r.end)lo=mid+1;else{found=mid;break;}}if(found!==state.active){state.active=found;renderSubtitles();updateCaption();}}
   function setVideoSource(url,label='DIRECT VIDEO'){
     const safe=safeUrl(url);if(!safe){toast('视频链接无效，请使用 http 或 https 地址。');return;}
     if(state.hls){state.hls.destroy();state.hls=null;}video.pause();video.removeAttribute('src');video.load();$('embedPlayer').hidden=true;$('embedPlayer').src='';video.hidden=false;$('videoEmpty').hidden=true;$('playerSourceLabel').hidden=false;$('playerSourceLabel').textContent=label;
@@ -46,7 +46,7 @@
       else if(window.Hls?.isSupported()){state.hls=new Hls({enableWorker:true});state.hls.loadSource(safe);state.hls.attachMedia(video);state.hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)toast('HLS 播放失败：请检查链接权限或跨域设置。');});}
       else {toast('此浏览器不支持 HLS 播放。');return;}
     }else video.src=safe;
-    video.load();video.addEventListener('loadedmetadata',()=>{$('videoEmpty').hidden=true;toast('视频已加载');},{once:true});video.addEventListener('error',()=>toast('视频加载失败。请确认链接可直接播放、支持跨域访问且没有 DRM 限制。'),{once:true});
+    if(!state.hls)video.load();video.addEventListener('loadedmetadata',()=>{$('videoEmpty').hidden=true;toast('视频已加载');},{once:true});video.addEventListener('error',()=>toast('视频加载失败。请确认链接可直接播放、支持跨域访问且没有 DRM 限制。'),{once:true});
   }
   function toEmbed(url){
     try{const u=new URL(url);const host=u.hostname.replace(/^www\./,'');
@@ -69,9 +69,9 @@
   }
   async function applyLesson(lesson){
     state.lesson=lesson||{};$('courseTitle').textContent=lesson.title||'视频精学';$('courseSeries').textContent=lesson.series||'视频精学';$('courseEpisode').textContent=lesson.episode?'Episode '+lesson.episode:'';$('courseCode').textContent=lesson.courseCode||lesson.id||'';$('courseState').textContent='R2 课程';
-    const source=lesson.hlsUrl||lesson.videoUrl||lesson.embedUrl;if(source)loadSource(source);
+    const source=lesson.hlsUrl||lesson.videoUrl||lesson.embedUrl;if(lesson.hlsUrl)setVideoSource(lesson.hlsUrl,'HLS STREAM');else if(lesson.videoUrl)setVideoSource(lesson.videoUrl);else if(source)setEmbedSource(source);
     const [enRaw,zhRaw]=await Promise.all([lesson.subtitleUrl?fetchText(lesson.subtitleUrl):Promise.resolve(''),lesson.chineseSubtitleUrl?fetchText(lesson.chineseSubtitleUrl):Promise.resolve('')]);
-    if(enRaw)state.en=parseSubs(enRaw);if(zhRaw)state.zh=parseSubs(zhRaw);pairRows();renderMaterials(lesson.materials||lesson);renderQuiz((lesson.materials||lesson).quiz);
+    state.en=parseSubs(enRaw);state.zh=parseSubs(zhRaw);state.active=-1;pairRows();renderMaterials(lesson.materials||lesson);renderQuiz((lesson.materials||lesson).quiz);
   }
   async function fetchText(url){const u=safeUrl(url);if(!u)throw new Error('字幕地址无效');const res=await fetch(u);if(!res.ok)throw new Error('字幕加载失败 HTTP '+res.status);return res.text();}
   function renderMaterials(m){
@@ -111,9 +111,24 @@
     video.addEventListener('timeupdate',()=>{syncCurrent();$('currentTime').textContent=clock(video.currentTime);if(Number.isFinite(video.duration))$('seekBar').value=String(Math.round(video.currentTime/video.duration*1000));});video.addEventListener('loadedmetadata',()=>$('duration').textContent=clock(video.duration));video.addEventListener('play',()=>$('playToggle').textContent='Ⅱ');video.addEventListener('pause',()=>$('playToggle').textContent='▶');video.addEventListener('ended',()=>{if(state.loop&&state.active>=0){video.currentTime=state.rows[state.active].start;video.play().catch(()=>{});}});
     $('recordToggle').addEventListener('click',startRecording);
   }
+  async function readDemo(){
+    const get=async path=>{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();};
+    const base='/data/three-kingdoms/';
+    try{
+      const episodes=await get(base+'episodes.json');
+      const ep=episodes.find(e=>e.sourceContentId==='C0013411'&&e.status==='published'&&!e.legacyDuplicateOf);
+      if(!ep)throw Error('R2 未找到已发布的 C0013411');
+      const n=Number(ep.episodeId), v=ep.video||{};
+      const lesson={id:'three-kingdoms-'+n,series:'三国演义',episode:ep.officialEpisodeNumber||n,courseCode:ep.sourceContentId,title:ep.title||'三国演义',hlsUrl:v.hlsUrl||'',videoUrl:v.mp4Url||v.directUrl||'',embedUrl:v.embedUrl||'',subtitleUrl:v.subtitleUrl||base+'subtitles/'+String(n).padStart(3,'0')+'.vtt',materials:{}};
+      if(!lesson.hlsUrl&&!lesson.videoUrl&&!lesson.embedUrl)throw Error('该课程缺少可播放视频地址');
+      await applyLesson(lesson);
+      $('courseState').textContent='Little Fox · 只读复用';
+      if(!state.rows.length)toast('已接入视频，但英文字幕尚不可用。');
+    }catch(error){$('courseState').textContent='示范课待接入';$('videoEmpty').querySelector('strong').textContent='示范课程暂未就绪';toast('三国演义资源读取未完成：'+error.message);}
+  }
   async function init(){
     wire();const params=new URLSearchParams(location.search);const lesson=params.get('lesson');if(lesson){$('lessonConfigInput').value=lesson;await loadLesson(lesson);}
-    const saved=params.get('video');if(saved){$('videoUrlInput').value=saved;loadSource(saved);}
+    const saved=params.get('video');if(saved){$('videoUrlInput').value=saved;loadSource(saved);}else if(!lesson){await readDemo();}
   }
   document.addEventListener('DOMContentLoaded',init);
 })();
