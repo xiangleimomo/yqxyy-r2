@@ -1,0 +1,12 @@
+window.VSDict=(function dictionary(){
+ const prefix="/data/video-study/dictionary/ecdict-v1/",memory=new Map(),pending=new Map();
+ function shard(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return (h>>>0)%512}
+ function norm(s){return String(s||"").toLowerCase().replace(/[’‘]/g,"'").trim()}
+ function candidates(s){let a=[s];if(s.endsWith("ies"))a.push(s.slice(0,-3)+"y");if(s.endsWith("ing")||s.endsWith("ed")){let b=s.slice(0,s.endsWith("ing")?-3:-2);a.push(b,b+"e");if(b.at(-1)===b.at(-2))a.push(b.slice(0,-1))}if(s.endsWith("es"))a.push(s.slice(0,-2));if(s.endsWith("s"))a.push(s.slice(0,-1));return [...new Set(a.filter(Boolean))]}
+ let db;function open(){if(db)return db;db=new Promise(resolve=>{try{const r=indexedDB.open("vs-ecdict-v1",1);r.onupgradeneeded=()=>r.result.createObjectStore("shards");r.onsuccess=()=>resolve(r.result);r.onerror=()=>resolve(null);r.onblocked=()=>resolve(null)}catch{resolve(null)}});return db}
+ async function cached(k){try{let d=await open();if(!d)return null;return await new Promise(r=>{const q=d.transaction("shards").objectStore("shards").get(k);q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null)})}catch{return null}}
+ async function store(k,v){try{let d=await open();if(d)d.transaction("shards","readwrite").objectStore("shards").put(v,k)}catch{}}
+ async function get(n){if(memory.has(n))return memory.get(n);if(pending.has(n))return pending.get(n);let promise=(async()=>{try{let data=await cached(n);if(!data){let r=await fetch(prefix+String(n).padStart(3,"0")+".json",{signal:AbortSignal.timeout(7000)});if(!r.ok||!r.headers.get("content-type")?.includes("json"))return null;data=await r.json();if(data?.version!==1||!data.entries)return null;store(n,data)}memory.set(n,data.entries);if(memory.size>24)memory.delete(memory.keys().next().value);return data.entries}catch{return null}finally{pending.delete(n)}})();pending.set(n,promise);return promise}
+ async function lookup(t){let term=norm(t);if(!/^[a-z][a-z' -]{0,100}$/.test(term))return null;for(const c of candidates(term)){let entry=(await get(shard(c)))?.[c];if(!entry)continue;let lemma=entry.lemma;if(lemma&&lemma!==c){let root=(await get(shard(lemma)))?.[lemma];if(root)entry={...root,...Object.fromEntries(Object.entries(entry).filter(([k,v])=>v!==""&&v!=null))}}if(entry.zh||entry.en)return {...entry,lemma:lemma||c,matched:c}}return null}
+ return {shard,norm,candidates,lookup}
+})();

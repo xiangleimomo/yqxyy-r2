@@ -1,0 +1,34 @@
+name: Publish ECDICT dictionary to R2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-video-study-ecdict.yml', 'scripts/build-video-study-ecdict.py', 'scripts/publish-video-study-ecdict.mjs']
+permissions:
+  contents: read
+concurrency:
+  group: video-study-ecdict-v1
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - name: Download pinned open-source dictionary
+        run: |
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv -o /tmp/ecdict.csv
+          test "$(git hash-object /tmp/ecdict.csv)" = "0e527e22e0e0d22f012b0ed251a8dddd5891773b"
+          python3 scripts/build-video-study-ecdict.py /tmp/ecdict.csv /tmp/ecdict-v1
+          cp assets/video-study/ECDICT-LICENSE.txt /tmp/ecdict-v1/LICENSE.txt
+      - name: Publish and verify only dictionary prefix
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: node scripts/publish-video-study-ecdict.mjs /tmp/ecdict-v1
