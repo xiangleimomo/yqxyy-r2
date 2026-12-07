@@ -120,8 +120,9 @@ const App = {
     const isMoviePage = ['movies','movie','movie-series','movie-hub'].includes(page) || (['series','lesson'].includes(page) && String(a||'').startsWith('movie-'));
     const isMagazinePage=['magazines','magazine-reader'].includes(page);
     const isReadingPage = ['reading','reader','series-books'].includes(page);
+    const isVideoStudyPage = page === 'video-study';
     document.querySelectorAll('.main-tab').forEach(tab=>{
-      const active = tab.getAttribute('href') === (page==='honors'?'#/honors':['homework','family','parent','child'].includes(page) ? '#/homework' : isMoviePage ? '#/movies' : isMagazinePage ? '#/magazines' : isReadingPage ? '#/reading' : '#/home');
+      const active = tab.getAttribute('href') === (page==='honors'?'#/honors':['homework','family','parent','child'].includes(page) ? '#/homework' : isVideoStudyPage ? '#/video-study' : isMoviePage ? '#/movies' : isMagazinePage ? '#/magazines' : isReadingPage ? '#/reading' : '#/home');
       tab.classList.toggle('active', active);
       if(active) tab.setAttribute('aria-current','page'); else tab.removeAttribute('aria-current');
     });
@@ -129,9 +130,9 @@ const App = {
     const honorsNav=document.getElementById('navHonors');if(page==='honors')honorsNav?.setAttribute('aria-current','page');else honorsNav?.removeAttribute('aria-current');
     if(['homework','family','parent','child'].includes(page)) homeworkNav?.setAttribute('aria-current','page');
     else homeworkNav?.removeAttribute('aria-current');
-    document.getElementById('globalSearch').placeholder = isMoviePage ? '搜索电影中英文名称' : isMagazinePage ? '搜索期刊杂志、上传者' : (isReadingPage ? '搜索绘本、上传者或配套资源' : '搜索故事、单词或集数');
+    document.getElementById('globalSearch').placeholder = isVideoStudyPage ? '搜索视频精学课程' : isMoviePage ? '搜索电影中英文名称' : isMagazinePage ? '搜索期刊杂志、上传者' : (isReadingPage ? '搜索绘本、上传者或配套资源' : '搜索故事、单词或集数');
     this.updateUtilityNav();
-    this.el().classList.remove('series-page-shell','book-reader-shell');
+    this.el().classList.remove('series-page-shell','book-reader-shell','video-study-shell');
     document.body.classList.remove('flipbook-active');
     document.body.classList.remove('series-fixed-page');
     document.documentElement.classList.remove('series-fixed-page');
@@ -142,6 +143,11 @@ const App = {
     try{
       window.SiteAnnouncements?.mount();
       if(page==='announcements'||page==='announcement-admin')return await window.SiteAnnouncements.render(this,page==='announcement-admin');
+      if(page==='video-study'){
+        this.el().classList.add('video-study-shell');
+        this.el().innerHTML='<iframe class="video-study-frame" src="/assets/video-study/?embed=1" title="视频精学" loading="eager" allow="autoplay; fullscreen; picture-in-picture; microphone" allowfullscreen></iframe>';
+        return;
+      }
       if(window.MobileApp?.active){
         if(page==='home'&&!a)return await window.MobileApp.home(this);
         if(page==='mobile-reading')return window.MobileApp.reading(this);
