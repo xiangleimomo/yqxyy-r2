@@ -2,7 +2,7 @@ name: Build BiliLearn multisource preview
 on:
   push:
     branches: [build/bililearn-multisource-preview]
-    paths: ['android-multisource-preview/**']
+    paths: ['android-multisource-preview/**', '.github/workflows/bililearn-preview-apk.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,8 +15,18 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Use preinstalled Android SDK
+        shell: bash
+        run: |
+          sdk="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$sdk" >> "$GITHUB_ENV"
+          sdkmanager="$sdk/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$sdkmanager" ]; then sdkmanager="$(find "$sdk/cmdline-tools" -name sdkmanager -type f | sort -V | tail -1)"; fi
+          if [ ! -d "$sdk/platforms/android-35" ] || [ ! -d "$sdk/build-tools/35.0.0" ]; then
+            "$sdkmanager" --install 'platforms;android-35' 'build-tools;35.0.0'
+          fi
+          test -f "$sdk/platforms/android-35/android.jar"
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
