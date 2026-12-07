@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
  namespace 'com.yqxyy.bililab'
  compileSdk 35
- defaultConfig { applicationId 'com.yqxyy.bililab'; minSdk 24; targetSdk 34; versionCode 8; versionName '0.8.0' }
+ defaultConfig { applicationId 'com.yqxyy.bililab'; minSdk 24; targetSdk 34; versionCode 9; versionName '0.8.1' }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies {
