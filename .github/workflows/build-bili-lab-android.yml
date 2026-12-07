@@ -37,9 +37,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=bili-lab-android-v0.4
+          TAG=bili-lab-android-v0.5
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" BiliEnglishLab.apk --clobber
           else
-            gh release create "$TAG" BiliEnglishLab.apk --title "B站英语精读实验室 Android V0.4" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
+            gh release create "$TAG" BiliEnglishLab.apk --title "B站英语精读实验室 Android V0.5" --notes "独立测试 APK，包名 com.yqxyy.bililab。实际 B站视频播放待真机测试。" --prerelease
           fi

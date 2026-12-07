@@ -5,3 +5,6 @@
 构建：JDK17、Android SDK35、Gradle8.9，运行 gradle -p android-bili-lab assembleDebug。独立工作流及发布标签 bili-lab-android-v0.2，不覆盖原有 android-app-latest。
 
 V0.2: Adapted kid-player's public H.264/AAC selection and MergingMediaSource pattern (MIT; see THIRD_PARTY_NOTICES.txt). No cookie or access-control bypass. Explicit HTTP error status; keyboard dismissed on resolve. Real playback remains unverified.
+
+## V0.5
+App-only. Normal anonymous official-page WebView session adapted from kid-player; no backend. Still uses the public endpoint in the upstream documented test, not the WBI variant. Stops when upstream refuses. Actual native playback is reported only when playback advances at least five seconds and both decoder counters have rendered output. User device live test pending.
