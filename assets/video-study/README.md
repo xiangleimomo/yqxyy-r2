@@ -80,3 +80,11 @@ quiz.questions 接受 options 字符串数组 + answerIndex 或 Little Fox optio
 - 外挂字幕加载后转换成统一课程字幕结构，保留课程词汇/语法/测验数据。当前为浏览器内临时课件，不自动上传 R2。
 - 本地预览 `npm run dev` 不再强制要求 R2 密钥；缺少密钥时 R2 上传/代理不可用。
 - 单元测试：`npm run test:video-study-media`。
+
+
+### 本地联调说明
+
+- `npm run dev` 使用 Netlify Dev 本地代理、重写规则与 Functions；`scripts/local-dev.cjs` 不使用 `--offline`，否则会关闭需要网络的功能，B站 CC/VSub 上游请求无法完成。
+- 本地预览需准备 `.env` 中的现有 R2 环境变量；不要把 `.env` 提交到 GitHub。
+- B站 iframe 逐句控制需在 Chrome 扩展管理页加载解压后的 `extensions/bili-subtitle-bridge/` 文件夹，并允许其在 `yqxxyy.netlify.app` 或 `localhost:8888` 运行。
+- VSub 当前要求从 VSub 页面选定字幕记录后填写 `jimakuId`；不会假定存在仅凭 BV 号的自动搜索接口。
