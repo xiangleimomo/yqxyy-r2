@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {publishBundle,makeHandler} from '../supabase/functions/video-study-storage/handler.mjs';
+import {prepareUpload} from '../supabase/functions/video-study-storage/bundle.mjs';
+import A from '../supabase/functions/video-study-storage/v1-admin-core.mjs';
+const en=[{start_ms:0,end_ms:1000,text:'Hello'}],zh=[{start_ms:0,end_ms:1000,text:'你好'}];
+const p=A.create({id:'sample',title_zh:'示例',cefr:'A2',media:{type:'bilibili',url:'BV1234567890'},en,zh});
+const payload={authorized:true,course:p.pack,tracks:p.tracks},b=prepareUpload(payload);
+test('R2 first, never use Pone when R2 succeeds',async()=>{let seen=[];const r=await publishBundle(b,{r2Write:async o=>seen.push(o.key),poneWrite:async()=>{throw Error('unexpected')}});assert.equal(r.storage,'r2');assert.equal(seen.length,3);assert.match(seen.at(-1),/course\.json$/)});
+test('R2 failure produces complete Pone revision, course refs rewritten',async()=>{const uploads=[];const r=await publishBundle(b,{r2Write:async()=>{throw Error('unavailable')},poneWrite:async(body,name)=>{uploads.push({body,name});return 'https://u.pone.rs/test'+uploads.length+'.json'}});assert.equal(r.storage,'pone');assert.equal(uploads.length,3);assert.equal(r.path,'https://u.pone.rs/test3.json');const pack=JSON.parse(uploads[2].body);assert.equal(pack.media.subtitle_tracks.en,'https://u.pone.rs/test1.json');assert.equal(pack.media.subtitle_tracks.zh,'https://u.pone.rs/test2.json');assert.equal(pack.subtitles[0].zh,'你好')});
+test('Unauthorized request never touches storage',async()=>{const h=makeHandler({env:()=>'',fetcher:async()=>{throw Error('unexpected')},makeWriter:()=>{throw Error('unexpected')}});const r=await h(new Request('https://example.com',{method:'POST',body:JSON.stringify(payload)}));assert.equal(r.status,403)});
+test('invalid authorization confirmation blocks storage',()=>assert.throws(()=>prepareUpload({...payload,authorized:false})));

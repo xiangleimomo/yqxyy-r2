@@ -1,9 +1,12 @@
 name: Deploy isolated Bili API lab
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['bili-api-lab/**', '.github/workflows/deploy-bili-api-lab.yml']
+    inputs:
+      owner_approved:
+        description: 'Owner explicitly approved this Netlify deployment'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -11,6 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.owner_approved == true && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
