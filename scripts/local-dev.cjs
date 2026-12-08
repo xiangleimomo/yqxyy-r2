@@ -23,7 +23,7 @@ const rebuild = () => {
 const watchers = ['assets', 'css', 'js', 'arcade', 'source-lab', 'netlify'].map(name => fs.watch(name, { recursive: true }, rebuild));
 watchers.push(fs.watch(root, (_, name) => { if (name === 'index.html') rebuild(); }));
 // Keep local CLI state and Deno cache inside the ignored project directory.
-const child = spawn(process.execPath, [path.join(root, 'node_modules/netlify-cli/bin/run.js'), 'dev', '--offline', '--framework', '#static', '--dir', 'dist', '--port', '8888', '--no-open'], {
+const child = spawn(process.execPath, [path.join(root, 'node_modules/netlify-cli/bin/run.js'), 'dev', '--framework', '#static', '--dir', 'dist', '--port', '8888', '--no-open'], {
   cwd: root, stdio: 'inherit', env: { ...process.env, APPDATA: path.join(root, '.netlify/cli-profile'), DENO_DIR: path.join(root, '.netlify/deno-cache') }
 });
 let probing = false;
