@@ -58,7 +58,7 @@ export async function observePlayer(browser, target, { seconds = 45, guardNetwor
           const body = (await frame.locator('body').innerText({ timeout: 700 })).slice(0, 12000);
           if (BLOCKED.test(body) || BLOCKED.test(await frame.title())) { restricted = true; break; }
           for (const selector of PLAY) {
-            const key = frame.url() + selector;
+            const key = frame.url();
             if (clicked.has(key)) continue;
             const button = frame.locator(selector).first();
             if (await button.count() && await button.isVisible()) {
