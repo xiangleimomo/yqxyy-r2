@@ -43,6 +43,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var attached = false
     private var visibleAllowed = true
     private var lastRequest = 0L
+    private var verified = false
+    private var loginOpen = false
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
     private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && u.fragment?.startsWith("/video-study/") == true } == true
@@ -50,7 +52,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private fun error(message: String) { emit(JSONObject().put("event","error").put("message",message)) }
     private val tick = object: Runnable {
         override fun run() {
-            if (player != null && (!trusted() || android.os.SystemClock.elapsedRealtime()-lastLayout>3000)) close()
+            if (player != null && (!trusted() || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
             player?.let { p -> emit(JSONObject().put("event","time").put("position",p.currentPosition).put("playing",p.isPlaying)) }
             if(attached) handler.postDelayed(this,150)
         }
@@ -73,6 +75,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     close();reply=proxy;lastLayout=now;load(bv,part)
                 }
                 "layout" -> if(reply===proxy || player!=null){layout(d)}
+                "login" -> if(reply!=null&&!loginOpen){player?.pause();loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
                 "command" -> if(player!=null)command(d)
                 "cc" -> if(player!=null)subtitles()
                 "close" -> close()
@@ -90,10 +93,26 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             override fun onPlaybackStateChanged(state:Int) {
                 if(token==generation&&state==Player.STATE_READY)emit(JSONObject().put("event","ready").put("duration",p.duration))
             }
+            override fun onVideoSizeChanged(size:androidx.media3.common.VideoSize){if(token==generation&&size.width>0&&size.height>0)emit(JSONObject().put("event","resolution").put("width",size.width).put("height",size.height))}
             override fun onPlayerError(e:PlaybackException){if(token==generation)error("视频播放失败："+e.errorCodeName)}
         })
         task=scope.launch{
             try {
+                if(BilibiliApi.loginCookies.isBlank()){
+                    emit(JSONObject().put("event","login_required").put("message","请先登录B站，再播放视频"))
+                    return@launch
+                }
+                val nav=repository.getNavInfo().getOrElse{
+                    if(token==generation)emit(JSONObject().put("event","login_required").put("message","无法核验B站登录，请检查网络或重新登录"))
+                    return@launch
+                }
+                if(token!=generation)return@launch
+                if(!nav.isLogin||nav.mid<=0){
+                    emit(JSONObject().put("event","login_required").put("message","B站会话未登录或已过期"))
+                    return@launch
+                }
+                verified=true
+                emit(JSONObject().put("event","login_verified"))
                 val info=repository.getVideoInfo(bvid).getOrThrow()
                 val pages=info.pages.orEmpty()
                 val page=pages.find{it.page==part}
@@ -127,7 +146,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val v=view?:return
         val viewport=d.optDouble("viewport",0.0)
         val x=d.optDouble("x",0.0);val y=d.optDouble("y",0.0);val w=d.optDouble("w",0.0);val h=d.optDouble("h",0.0)
-        if(!d.optBoolean("show")||!visibleAllowed||viewport<=0||listOf(x,y,w,h,viewport).any{!it.isFinite()}||w<=0||h<=0){v.visibility=View.INVISIBLE;return}
+        if(!d.optBoolean("show")||!verified||!visibleAllowed||viewport<=0||listOf(x,y,w,h,viewport).any{!it.isFinite()}||w<=0||h<=0){v.visibility=View.INVISIBLE;return}
         val scale=browser.width/viewport
         val left=(x*scale).roundToInt();val top=(y*scale).roundToInt();val width=(w*scale).roundToInt();val height=(h*scale).roundToInt()
         if(left< -2||top< -2||width<1||height<1||left+width>root.width+2||top+height>root.height+2){v.visibility=View.INVISIBLE;return}
@@ -138,6 +157,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         v.visibility=View.VISIBLE
     }
     private fun command(d:JSONObject){
+        if(!verified)return
         val p=player?:return
         when(d.optString("command")){
             "seek" -> {val seconds=d.optDouble("value",-1.0);if(seconds.isFinite()&&seconds in 0.0..86400.0){val ms=(seconds*1000).toLong();if(p.duration>0&&ms<=p.duration)p.seekTo(ms)}}
@@ -147,7 +167,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         }
     }
     private fun subtitles(){
-        if(aid<=0||cid<=0||ccTask?.isActive==true)return
+        if(!verified||aid<=0||cid<=0||ccTask?.isActive==true)return
         val token=generation;val a=aid;val c=cid
         ccTask=scope.launch {
             try{
@@ -165,7 +185,9 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         }
     }
     fun pause(){visibleAllowed=false;player?.pause();view?.visibility=View.INVISIBLE}
-    fun resume(){visibleAllowed=true}
-    fun close(){generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun resume(){visibleAllowed=true;lastLayout=android.os.SystemClock.elapsedRealtime()}
+    fun loginResult(ok:Boolean){loginOpen=false;lastLayout=android.os.SystemClock.elapsedRealtime();if(trusted())emit(JSONObject().put("event",if(ok)"login_return" else "login_required").put("message",if(ok)"正在重新核验登录" else "未完成B站登录"))}
+    companion object { const val LOGIN_REQUEST = 1701 }
+    fun close(){verified=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }

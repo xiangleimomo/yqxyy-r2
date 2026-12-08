@@ -47,3 +47,5 @@ uninstall a previous install if its debug signature differs.
 
 ## V1.7.0 unified video study
 Run `bash android/prepare-pure.sh` before building. The original Pure upstream is pinned, converted to a library for the existing app. Native study uses its repository and Media3 OkHttp data source, not the archived WebView resolver. UI is the existing Video Study web module, origin-scoped native messaging. Catalog requires the video_study_catalog migration; administrator registers published V1.0 R2 JSON. Real device playback, lifecycle and subtitles require acceptance testing.
+
+V1.7.1: Require Bilibili server-confirmed login before native Bilibili study playback. Reuse upstream LoginScreen (QR/SMS/password). Separate from YQXYY accounts. Real resolution is reported by Media3. Web/other video sources remain unchanged; device acceptance is required.

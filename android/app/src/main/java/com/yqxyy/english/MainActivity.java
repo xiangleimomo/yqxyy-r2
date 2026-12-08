@@ -381,6 +381,10 @@ public class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == NativeStudyPlayer.LOGIN_REQUEST) {
+            if(nativeStudy!=null)nativeStudy.loginResult(resultCode == RESULT_OK);
+            return;
+        }
         if (requestCode != PICK_FILE || fileCallback == null) return;
         Uri[] results = null;
         if (resultCode == RESULT_OK && data != null) {
