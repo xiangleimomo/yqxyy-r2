@@ -109,7 +109,7 @@
     status('影片已切换，请点击获取播放地址。');
   }
   $('film').onchange = () => { if ($('film').value) { $('tmdb').value = $('film').value; resetSelection(); } };
-  $('tmdb').oninput = resetSelection;
+  $('tmdb').oninput = () => { $('film').value = $('tmdb').value; resetSelection(); };
   $('video').addEventListener('timeupdate', () => {
     if (currentUrl && $('video').currentTime >= 2 && !playbackStarted) { playbackStarted = true; playbackStatus('已观察到播放时间推进。'); }
   });

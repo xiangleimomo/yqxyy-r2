@@ -45,6 +45,7 @@ const { chromium } = require('playwright');
     await page.waitForTimeout(3300);
     assert.match(await page.locator('#status').innerText(), /影片已切换/);
     assert.equal(await page.locator('#resolve').isEnabled(), true);
+    assert.equal(await page.locator('#film').inputValue(), '', 'manual ID must not leave a different film selected');
     await fs.mkdir('test-results', { recursive: true });
     await page.screenshot({ path: 'test-results/movie-cloud-page.png', fullPage: true });
     console.log('Cloud resolver UI: same-origin start, refusal handling, polling cancellation, cached result and manual retry passed.');
