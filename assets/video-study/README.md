@@ -85,6 +85,6 @@ quiz.questions 接受 options 字符串数组 + answerIndex 或 Little Fox optio
 ### 本地联调说明
 
 - `npm run dev` 使用 Netlify Dev 本地代理、重写规则与 Functions；`scripts/local-dev.cjs` 不使用 `--offline`，否则会关闭需要网络的功能，B站 CC/VSub 上游请求无法完成。
-- 本地预览需准备 `.env` 中的现有 R2 环境变量；不要把 `.env` 提交到 GitHub。
+- 如需读取现有 R2 课程资源，请在本地 `.env` 中配置 R2 环境变量；未配置时静态播放器和 B站/VSub 字幕接口仍可测试，但 R2 课程资源读取/上传不可用。不要把 `.env` 提交到 GitHub。
 - B站 iframe 逐句控制需在 Chrome 扩展管理页加载解压后的 `extensions/bili-subtitle-bridge/` 文件夹，并允许其在 `yqxxyy.netlify.app` 或 `localhost:8888` 运行。
 - VSub 当前要求从 VSub 页面选定字幕记录后填写 `jimakuId`；不会假定存在仅凭 BV 号的自动搜索接口。
