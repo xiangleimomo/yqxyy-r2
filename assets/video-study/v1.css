@@ -3,3 +3,5 @@
 .header-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end} @media(max-width:740px){.header-actions{gap:4px}.header-actions button{font-size:12px;padding:6px}.header-actions #syncStatus{font-size:10px}.workspace{height:calc(100dvh - 78px)}}
 
 .shadowTools label{display:inline-flex;align-items:center;gap:3px}.shadowTools .row{margin:7px 0}
+
+#biliFrame{display:block;width:100%;aspect-ratio:16/9;max-height:55vh;border:0;background:#111}#biliFrame[hidden]{display:none}#video[hidden]{display:none}#sources .row{gap:10px;align-items:end}#sources .row label{flex:1;min-width:180px}#sources a{padding:9px;color:var(--purple)}
