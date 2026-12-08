@@ -3,8 +3,8 @@ window.MediaShelf = {
   e(app,value){return app.escapeHtml(String(value??''));},
   nav(scope,mode='all'){
     const base=scope==='movies'?'movies':'home';
-    const tabs=scope==='movies'?[['animated','动画大电影'],['kids','儿童动画'],['documentary','纪录片'],['episodes','分集学习'],['favorites','我的收藏'],['recent','观看记录']]:[['all','全部动画'],['direct','直接观看'],['favorites','我的收藏'],['recent','观看记录']];
-    return `<nav class="book-reading-tabs" aria-label="${scope==='movies'?'光影课堂':'动画故事'}书架">${tabs.map(([key,title])=>`<a href="#/${base}/${key}"${mode===key?' aria-current="page"':''}>${title}</a>`).join('')}${scope==='animation'?`<a href="#/wordbank"${mode==='wordbank'?' aria-current="page"':''}>单词表</a><a href="#/writing"${mode==='writing'?' aria-current="page"':''}>英文写作</a>`:''}${scope==='movies'&&window.SFCloud?.isAdmin?.()?'<a class="book-admin-entry" href="#/movie-admin">影视资源管理</a>':''}</nav>`;
+    const tabs=scope==='movies'?[['animated','�������Ӱ'],['kids','��ͯ����'],['documentary','��¼Ƭ'],['episodes','�ּ�ѧϰ'],['favorites','�ҵ��ղ�'],['recent','�ۿ���¼']]:[['all','ȫ������'],['direct','ֱ�ӹۿ�'],['favorites','�ҵ��ղ�'],['recent','�ۿ���¼']];
+    return `<nav class="book-reading-tabs" aria-label="${scope==='movies'?'��Ӱ����':'��������'}���">${tabs.map(([key,title])=>`<a href="#/${base}/${key}"${mode===key?' aria-current="page"':''}>${title}</a>`).join('')}${scope==='animation'?`<a href="#/wordbank"${mode==='wordbank'?' aria-current="page"':''}>���ʱ�</a><a href="#/writing"${mode==='writing'?' aria-current="page"':''}>Ӣ��д��</a>`:''}${scope==='movies'&&window.SFWebEmbedGuard?.desktop?.()?'<a href="/source-lab/movie-cloud/">�ƶ˽���</a>':''}${scope==='movies'&&window.SFCloud?.isAdmin?.()?'<a class="book-admin-entry" href="#/movie-admin">Ӱ����Դ����</a>':''}</nav>`;
   },
   animation(series){const englishTitles={'journey-to-the-west':'Journey to the West','three-kingdoms':'Romance of the Three Kingdoms'};return {key:'anim-'+series.seriesId,scope:'animation',id:series.seriesId,title:englishTitles[series.seriesId]||series.titleZh||series.title,cover:series.cover,href:'#/series/'+series.seriesId,level:Number(series.level||0),disabled:['coming','locked'].includes(series.status),landscape:true,totalEpisodes:Number(series.episodeCount||series.readyEpisodes||0)};},
   movieSeries(series){return {key:'film-series-'+series.id,scope:'movies',id:series.id,title:series.titleZh||series.title,search:series.title+' '+series.titleZh,cover:series.cover||window.MovieClassroom.seriesCovers[series.id],href:'#/movie-series/'+series.id,level:series.level};},
@@ -15,8 +15,8 @@ window.MediaShelf = {
     const cover=item.cover?`<img src="${e(item.cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:`<b>${e(item.title)}</b>`;
     const destination=resume||item.watchHref||item.href,external=!!item.watchHref&&destination===item.watchHref;
     const note=this.progressLabel(state);
-    const link=item.disabled?'<span class="media-unavailable">待上线</span>':`<a href="${e(destination)}"${external?' target="_blank" rel="noopener noreferrer" data-media-watch="true"':''}>${resume?(learning?'继续学习':'继续观看'):item.key.startsWith('film-series-')?'查看系列':item.scope==='animation'?'进入故事':'开始观看'}</a>`;
-    return `<article class="book-card media-card" data-media-key="${e(item.key)}"><div class="book-cover${item.landscape?' media-animation-cover':''}"><button class="book-cover-trigger" type="button" aria-label="${e(item.title)}观看操作">${cover}</button><div class="book-actions">${link}<button type="button" class="book-personal-button media-favorite">收藏 / 分类</button></div></div><div class="book-card-body"><h2>${e(item.title)}</h2>${note?`<a class="media-progress-note" href="${e(destination)}">${e(note)} · 继续${learning?'学习':'观看'}</a>`:''}${learning?`<div class="media-study-progress"><span>已学 ${learned} / ${total} 集</span><progress value="${learned}" max="${total||1}" aria-label="学习进度"></progress></div>`:''}</div></article>`;
+    const link=item.disabled?'<span class="media-unavailable">������</span>':`<a href="${e(destination)}"${external?' target="_blank" rel="noopener noreferrer" data-media-watch="true"':''}>${resume?(learning?'����ѧϰ':'�����ۿ�'):item.key.startsWith('film-series-')?'�鿴ϵ��':item.scope==='animation'?'�������':'��ʼ�ۿ�'}</a>`;
+    return `<article class="book-card media-card" data-media-key="${e(item.key)}"><div class="book-cover${item.landscape?' media-animation-cover':''}"><button class="book-cover-trigger" type="button" aria-label="${e(item.title)}�ۿ�����">${cover}</button><div class="book-actions">${link}<button type="button" class="book-personal-button media-favorite">�ղ� / ����</button></div></div><div class="book-card-body"><h2>${e(item.title)}</h2>${note?`<a class="media-progress-note" href="${e(destination)}">${e(note)} �� ����${learning?'ѧϰ':'�ۿ�'}</a>`:''}${learning?`<div class="media-study-progress"><span>��ѧ ${learned} / ${total} ��</span><progress value="${learned}" max="${total||1}" aria-label="ѧϰ����"></progress></div>`:''}</div></article>`;
   },
   resumeHref(item,row){
     if(item.watchHref)return item.watchHref;
@@ -30,7 +30,7 @@ window.MediaShelf = {
     const m=this.metadata(row),s=Math.max(0,Math.floor(Number(m.seconds)||0));
     const time=s?Math.floor(s/60)+':'+String(s%60).padStart(2,'0'):'';
     const ep=Number(m.episodeId),season=Number(m.seasonNumber);
-    return [season>0&&ep>0?'第'+season+'季 · 第'+ep+'集':ep>0?'第'+ep+'集':'',m.completed?'已看完':time?'看到 '+time:''].filter(Boolean).join(' · ')||'上次观看';
+    return [season>0&&ep>0?'��'+season+'�� �� ��'+ep+'��':ep>0?'��'+ep+'��':'',m.completed?'�ѿ���':time?'���� '+time:''].filter(Boolean).join(' �� ')||'�ϴιۿ�';
   },
   stateFor(item,states){
     let best=states.get(item.key);
@@ -72,7 +72,7 @@ window.MediaShelf = {
   },
   async render(app,scope,{mode='all',query='',level='all'}={}){
     const route=location.hash,uid=window.SFCloud?.user?.id;
-    if(['favorites','recent'].includes(mode)&&!uid){app.el().innerHTML=this.nav(scope,mode)+'<section class="empty"><p>登录后查看个人收藏和观看记录。</p><button class="btn" id="mediaLogin">登录 / 注册</button></section>';app.el().querySelector('#mediaLogin').onclick=()=>window.SFCloud?.open();return;}
+    if(['favorites','recent'].includes(mode)&&!uid){app.el().innerHTML=this.nav(scope,mode)+'<section class="empty"><p>��¼��鿴�����ղغ͹ۿ���¼��</p><button class="btn" id="mediaLogin">��¼ / ע��</button></section>';app.el().querySelector('#mediaLogin').onclick=()=>window.SFCloud?.open();return;}
     let items,allItems;
     if(scope==='animation'){
       const list=(await app.getJSON('data/series-list.json')).filter(row=>!String(row.seriesId).startsWith('movie-')&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level)));
@@ -84,7 +84,7 @@ window.MediaShelf = {
       if(mode==='direct')items=[...directItems,...tvSeries];
     }else{
       const {series,playableById}=await window.MovieClassroom.getLibrary(app);
-      // Dynamic rows belong directly in the two top-level tabs, never as an extra “collection” card.
+      // Dynamic rows belong directly in the two top-level tabs, never as an extra ��collection�� card.
       items=series.filter(row=>!row.dynamicCategory).map(row=>this.movieSeries(row));
       // TV episodes are represented by their show, never thousands of cards.
       allItems=[...items,...series.filter(row=>row.dynamicTv).map(row=>this.movieSeries(row)),...series.filter(row=>!row.dynamicTv).flatMap(row=>row.films.map(film=>this.movieFilm(row,film,playableById)))];
@@ -104,7 +104,7 @@ window.MediaShelf = {
         }));
         items=courses.filter(course=>course&&!['coming','draft','retired'].includes(course.status)).map(course=>({
           key:`film-course-${course.seriesId}`,scope:'movies',id:course.seriesId,
-          title:(course.seriesTitleZh||course.seriesTitle||course.seriesId).replace(/\s*[·|]\s*剧情分集学习\s*$/u,''),
+          title:(course.seriesTitleZh||course.seriesTitle||course.seriesId).replace(/\s*[��|]\s*����ּ�ѧϰ\s*$/u,''),
           search:`${course.seriesTitle||''} ${course.seriesTitleZh||''} ${course.seriesId}`,
           cover:course.coverImage,href:`#/series/${course.seriesId}`,level:course.level,
           totalEpisodes:Number(course.totalEpisodes||0),disabled:course.status==='coming'
@@ -131,8 +131,8 @@ window.MediaShelf = {
     let content;
     if(mode==='episodes'||mode==='direct')content=items.length?this.cards(app,items,states):'';
     else if(mode==='favorites'){
-      const groups=new Map();for(const item of items){const name=states.get(item.key)?.category||'未分类';if(!groups.has(name))groups.set(name,[]);groups.get(name).push(item);}
-      content=[...groups].sort(([a],[b])=>a.localeCompare(b,'zh-CN')).map(([name,list])=>`<details class="book-category-shelf"><summary><span>${e(name)}</span><small>${list.length} 部</small></summary>${this.cards(app,list,states,scope==='animation',scope==='animation')}</details>`).join('');
+      const groups=new Map();for(const item of items){const name=states.get(item.key)?.category||'δ����';if(!groups.has(name))groups.set(name,[]);groups.get(name).push(item);}
+      content=[...groups].sort(([a],[b])=>a.localeCompare(b,'zh-CN')).map(([name,list])=>`<details class="book-category-shelf"><summary><span>${e(name)}</span><small>${list.length} ��</small></summary>${this.cards(app,list,states,scope==='animation',scope==='animation')}</details>`).join('');
     }else if(mode==='recent')content=items.length?this.cards(app,items,states,true):'';
     else if(scope==='movies'){
       const needle=query.trim().toLowerCase();
@@ -141,12 +141,12 @@ window.MediaShelf = {
     }else{
       const levelNumber=value=>Number(value);
       const levels=[...new Set(items.map(row=>levelNumber(row.level)).filter(value=>value!==null))].sort((a,b)=>a-b);
-      const filters=`<div class="filters media-level-filters" id="levelFilters"><span class="filter-label">动画分级</span>${['all',...levels].map(value=>`<button type="button" class="filter-btn ${String(level)===String(value)?'active':''}" data-media-level="${e(value)}">${value==='all'?'全部等级':'Level '+e(value)}</button>`).join('')}</div>`;
+      const filters=`<div class="filters media-level-filters" id="levelFilters"><span class="filter-label">�����ּ�</span>${['all',...levels].map(value=>`<button type="button" class="filter-btn ${String(level)===String(value)?'active':''}" data-media-level="${e(value)}">${value==='all'?'ȫ���ȼ�':'Level '+e(value)}</button>`).join('')}</div>`;
       const needle=query.trim().toLowerCase();
       items=items.filter(row=>(level==='all'||String(levelNumber(row.level))===String(level))&&(!needle||`${row.title} ${row.search||''} ${row.id}`.toLowerCase().includes(needle)));
       content=filters+levels.filter(value=>level==='all'||String(value)===String(level)).map(value=>{const group=items.filter(row=>levelNumber(row.level)===value);return group.length?`<section class="media-level-group"><h2>Level ${e(value)}</h2>${this.cards(app,group,states)}</section>`:'';}).join('');
     }
-    app.el().innerHTML=`${this.nav(scope,mode)}<section class="media-catalog">${content||'<div class="empty">暂无内容。</div>'}${mode==='all'&&!items.length?'<div class="empty">没有找到对应内容。</div>':''}</section>`;
+    app.el().innerHTML=`${this.nav(scope,mode)}<section class="media-catalog">${content||'<div class="empty">�������ݡ�</div>'}${mode==='all'&&!items.length?'<div class="empty">û���ҵ���Ӧ���ݡ�</div>':''}</section>`;
     this.bindCards(app);
     const shelves=app.el().querySelectorAll('.book-category-shelf');shelves.forEach(shelf=>shelf.addEventListener('toggle',()=>{if(shelf.open)shelves.forEach(other=>{if(other!==shelf)other.open=false;});}));
     app.el().querySelectorAll('[data-media-level]').forEach(button=>button.onclick=()=>this.render(app,scope,{mode,query,level:button.dataset.mediaLevel}));
@@ -187,3 +187,4 @@ window.MediaShelf = {
     root.querySelectorAll('iframe').forEach(frame=>frame.addEventListener('load',()=>{if(frame.isConnected&&window.SFCloud?.user?.id===uid)this.record(key,metadata);},{once:true}));
   }
 };
+
