@@ -5,7 +5,7 @@ on:
       url:
         description: Public authorized playback page URL
         required: true
-        default: https://flix2nite.org/watch/movie/671#embedbandit
+        default: https://embedbandit.com/embed/movie?tmdb=671
         type: string
   push:
     branches: [codex/hls-public-probe]
@@ -36,7 +36,7 @@ jobs:
         run: python -m unittest discover -s scripts -p test_hls_probe.py -v
       - name: Open page and observe normal playback
         env:
-          TARGET_URL: ${{ inputs.url || 'https://flix2nite.org/watch/movie/671#embedbandit' }}
+          TARGET_URL: ${{ inputs.url || 'https://embedbandit.com/embed/movie?tmdb=671' }}
         run: python scripts/hls_probe.py --url "$TARGET_URL" --seconds 60
       - name: Upload diagnostic report and detected URLs
         if: always()
