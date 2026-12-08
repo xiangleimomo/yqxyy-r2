@@ -77,7 +77,7 @@ quiz.questions 接受 options 字符串数组 + answerIndex 或 Little Fox optio
 - VSub 使用 `/.netlify/functions/vsub-jimaku`。当前公开配套脚本需先在 VSub 选定字幕记录并提供 jimakuId；未发现可证实的 BV-only 自动检索 API，不能假定仅凭 BV 号自动搜索。
 - M3U8 主播放列表支持解析 EXT-X-MEDIA SUBTITLES；字幕分片读取受源站 CORS 限制。无法读取时导入授权的 VTT/SRT/JSON。
 - Chrome 扩展位于 `extensions/bili-subtitle-bridge/`，安装说明见同目录 README，用于实验性 iframe 播放、暂停、跳转、倍速和进度同步。扩展内容脚本并不保证适配 B站所有版本；须实际验证消息与播放进度。
-- 外挂字幕加载后转换成统一课程字幕结构，保留课程词汇/语法/测验数据。当前为浏览器内临时课件，不自动上传 R2。
+- 外挂字幕加载后转换成统一课程字幕结构；英文字幕按时间重合优先复用原课程字幕 ID，保留词汇/语法/测验引用，并为新句生成 ID。未能匹配的旧字幕暂时保留以避免引用断裂，可能需要人工核对和清理。当前为浏览器内临时课件，不自动上传 R2。
 - 本地预览 `npm run dev` 不再强制要求 R2 密钥；缺少密钥时 R2 上传/代理不可用。
 - 单元测试：`npm run test:video-study-media`。
 
