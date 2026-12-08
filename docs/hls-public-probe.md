@@ -23,3 +23,11 @@ GitHub Actions ʹ����ͨ Playwright Chromium �򿪻���Ȩ�Ĺ��
 ���ֻ���ڱ���һ������� artifact����д�� Git�������� Cookie��Authorization ��ȫ�� HAR��������־�д�ӡ����������嵥��ַ���ܷ��� artifact �����Կɶ�ȡ���е���ʱ��ַ��
 
 ��ǰ��ťѡ�������ǳ�����������վ����ʹ��������ڣ��ɾݽ�ͼ�� DOM ֤��������ȷѡ��������������沥����Ҳ���ܲ��� HLS ������˲�������Ҫͨ�� frame ��Դ�Ͳ������ݽ�һ���жϡ�������ʹ�� blob URL ʱ��Ӧ��ȡ�ײ�������Ӧ�����ܰ� blob ���ɿɷ���ֱ����
+
+## 已验证的 EmbedBandit 链路
+
+2026-12-08 的 GitHub 云端运行成功：https://github.com/xiangleimomo/yqxyy-r2/actions/runs/48056971990 。直接加载 `https://embedbandit.com/embed/movie?tmdb=671` 返回 HTTP 200，点击带 Play 标签的按钮后捕获到同一播放器 frame 发出的主清单、720p 视频清单和独立音轨清单，三者均返回 HTTP 200 且正文验证为 HLS。主清单列出 1080p/720p/360p 变体；仅 720p 子清单被本次播放器实际请求，不能把列出的其他变体当作已验证可播放。最终截图显示标题为 Harry Potter and the Philosopher's Stone，播放时间推进到 0:58。
+
+此次观察到的媒体 URL 结构为 `https://p1.obj1.top/api/stream/<opaque-id>/master.m3u8`。不应从 TMDB 编号猜测 opaque-id，也不应把本次 ID 或 CDN 域名写死；每次从目标影片的正常播放器网络响应中重新发现地址。电影入口中的 `tmdb` 可替换为已确认的影片编号；其他影片未在本次验证。直接入口访问是对独立公开播放器的正常请求，未绕过 Flix2Nite 的 403。未确认截图中 Flix2Nite 实际 iframe 的精确 URL。
+
+主清单可能引用独立音轨，应优先使用主清单，而非只返回视频子清单造成无声。当前结果尚未验证外部播放器访问、地址有效期或会话绑定；不承诺永久直链。清单 URL 只保留在运行附件，不提交到源码。
