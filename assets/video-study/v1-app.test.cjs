@@ -35,6 +35,8 @@ test("direct and Bilibili playback share one time-control path", () => {
   assert.match(app, /!mediaPlaying&&currentTime\(\)>=c\.end_ms/);
   assert.match(app, /biliFrame\.addEventListener\("load"/);
   assert.match(app, /bilibili_url:sourceUrl/);
+  assert.match(app, /M\\.mergeEnglishCues/);
+  assert.match(app, /function importedHighlights/);
 });
 
 test("subtitle ingestion and draft export controls are connected", () => {
