@@ -15,3 +15,13 @@ const seg="#EXTM3U\n#EXTINF:4.0,\nseg0.vtt\n#EXTINF:3.5,\nseg1.vtt";
 assert.deepEqual(M.parseHlsSegments(seg,"https://cdn.example/sub/index.m3u8").map(x=>x.offset),[0,4]);
 assert.equal(M.pairCues([{start_ms:1000,end_ms:2000,text:"Hi"}],[{start_ms:1100,end_ms:1900,text:"你好"}])[0].zh,"你好");
 console.log("PASS: source detection, Bilibili/VSub JSON, VTT/SRT, HLS subtitle playlists and bilingual pairing");
+const existing = [
+  { id: "cue-1", start_ms: 1000, end_ms: 2000, en: "Old line", zh: "旧译", highlights: [] },
+  { id: "cue-2", start_ms: 5000, end_ms: 6000, en: "Keep this line", zh: "保留这句", highlights: [] }
+];
+const merged = M.mergeEnglishCues(existing, [
+  { start_ms: 1050, end_ms: 2050, text: "Updated line" }
+], "test_import");
+assert.equal(merged.find(x => x.id === "cue-1").en, "Updated line");
+assert.equal(merged.find(x => x.id === "cue-1").zh, "旧译");
+assert.ok(merged.some(x => x.id === "cue-2"), "unmatched course cue must remain so course references do not break");
