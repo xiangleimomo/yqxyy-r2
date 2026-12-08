@@ -52,6 +52,7 @@ window.MovieClassroom = {
   },
   cleanup() {
     this.generation++;
+    this.cloudRequest?.abort(); this.cloudRequest = null;
     this.disposeControls?.(); this.disposeControls=null;
     this.disposeSources?.(); this.disposeSources=null;
     this.disposeEmbedMessages?.();this.disposeEmbedMessages=null;
@@ -327,7 +328,64 @@ window.MovieClassroom = {
     if(picker)picker.onchange=()=>{location.hash=navigate(Number(picker.value));};
     window.MediaShelf.bindCards(app);
   },
-  async renderWatch(app, id, sourceChoice = 'primary', transportChoice = 'auto') {
+  async selectCloudSource(app, id, movie, button) {
+    this.cloudRequest?.abort();
+    const controller = new AbortController(), generation = this.generation;
+    this.cloudRequest = controller;
+    const current = () => generation === this.generation && this.cloudRequest === controller;
+    const report = (message, failed = false) => {
+      if (!current()) return;
+      const status = document.getElementById('moviePlayerStatus');
+      if (status) { status.textContent = message; status.classList.toggle('failed', failed); }
+    };
+    const read = async response => {
+      let data;
+      try { data = await response.json(); } catch { throw Error('云端解析服务暂时不可用。'); }
+      if (!response.ok) throw Error(data.message || '云端解析请求失败。');
+      return data;
+    };
+    const timeout = setTimeout(() => controller.abort(), 150000);
+    button.disabled = true; button.textContent = '云端解析源 · 正在解析…';
+    report('正在通过 EmbedBandit 云端解析本片，请稍候；当前播放源保持可用。');
+    try {
+      const tmdbId = Number(movie.tmdbId || movie.directRuleMetadata?.tmdb_id);
+      let data = await read(await fetch('/.netlify/functions/movie-cloud', {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ provider: 'embedbandit', tmdbId }), signal: controller.signal,
+      }));
+      if (!current()) return;
+      if (data.start) {
+        const started = await fetch('/.netlify/functions/movie-cloud-worker', {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(data.start), signal: controller.signal,
+        });
+        if (started.status !== 202) throw Error('云端解析任务未能启动。');
+      }
+      while (['queued', 'running'].includes(data.status)) {
+        if (!current()) return;
+        report(data.message || '正在获取最新播放地址…');
+        await new Promise((resolve, reject) => {
+          const abort = () => { clearTimeout(timer); reject(new DOMException('Aborted', 'AbortError')); };
+          const timer = setTimeout(() => { controller.signal.removeEventListener('abort', abort); resolve(); }, 3000);
+          controller.signal.addEventListener('abort', abort, { once: true });
+          if (controller.signal.aborted) abort();
+        });
+        data = await read(await fetch('/.netlify/functions/movie-cloud?job=' + encodeURIComponent(data.id), { cache: 'no-store', signal: controller.signal }));
+      }
+      if (!current()) return;
+      if (data.status !== 'ready') throw Error(data.message || '本次未获取到播放地址。');
+      const url = new URL(data.source?.url);
+      if (Number(data.tmdbId) !== tmdbId || data.source?.type !== 'hls' || url.protocol !== 'https:' || url.username || url.password) throw Error('云端未返回本片有效的 HLS 地址。');
+      this.cleanup();
+      await this.renderWatch(app, id, 'cloud', 'cloud', { tmdbId, url: url.href });
+    } catch (error) {
+      report(error.name === 'AbortError' ? '云端解析等待超时，当前播放源未切换，可稍后重试。' : error.message + ' 当前播放源未切换。', true);
+    } finally {
+      clearTimeout(timeout);
+      if (current()) { this.cloudRequest = null; button.disabled = false; button.textContent = '云端解析源'; }
+    }
+  },
+  async renderWatch(app, id, sourceChoice = 'primary', transportChoice = 'auto', cloudSource = null) {
     const generation = this.generation;
     const desktopWeb = !/Android|iPhone|iPad|iPod|Mobile|YQXYYAndroid|YQXYYTV/i.test(navigator.userAgent || '') &&
       navigator.userAgentData?.mobile !== true &&
@@ -368,8 +426,12 @@ window.MovieClassroom = {
     if(transportChoice==='embed'&&embeddedAlternatives[providerIndex])movie={...movie,embedUrl:embeddedAlternatives[providerIndex].url,sourceLabel:embeddedAlternatives[providerIndex].label,backupSources:[],playerMode:'embed-fallback'};
     const embedSources=(movie.backupSources||[]).map((source,index)=>({...source,index})).filter(source=>source.embedded);
     const directIndex=/^direct-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(7)):0;
-    const direct=transportChoice!=='embed'&&transportChoice!=='dulo-direct'&&directSources[directIndex];
+    const direct=transportChoice!=='embed'&&transportChoice!=='dulo-direct'&&transportChoice!=='cloud'&&directSources[directIndex];
     if(direct)movie={...movie,embedUrl:'',hlsUrl:direct.url,backupHlsUrl:'',backupSources:[],playerMode:'catalog-direct',sourceLabel:direct.label};
+    if(transportChoice==='cloud'){
+      if(!cloudSource||Number(movie.tmdbId||movie.directRuleMetadata?.tmdb_id)!==cloudSource.tmdbId)return;
+      movie={...movie,embedUrl:'',hlsUrl:cloudSource.url,backupHlsUrl:'',backupSources:[],playerMode:'cloud-direct',sourceLabel:'云端解析源'};
+    }
     if(transportChoice==='dulo-direct'){
       app.el().innerHTML='<section class="empty"><p role="status">正在获取本片当前可用线路…</p></section>';
       try{
@@ -407,6 +469,13 @@ window.MovieClassroom = {
     embedButton.onclick=()=>{this.cleanup();this.renderWatch(app,id,'primary','embed');};
     const primaryDirect=lines.querySelector(':scope > button');
     (primaryDirect||heading).after(embedButton);
+    const cloudTmdb = Number(movie.tmdbId || movie.directRuleMetadata?.tmdb_id);
+    if(desktopWeb&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv'&&Number.isSafeInteger(cloudTmdb)&&cloudTmdb>0){
+      const cloudButton=document.createElement('button');cloudButton.type='button';cloudButton.className='btn secondary';cloudButton.textContent='云端解析源';cloudButton.dataset.movieCloudSource='true';
+      cloudButton.setAttribute('aria-pressed',String(transportChoice==='cloud'));
+      cloudButton.onclick=()=>this.selectCloudSource(app,id,movie,cloudButton);
+      embedButton.after(cloudButton);
+    }
     embedSources.forEach(source=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方备用 ${source.index+1}`;button.setAttribute('aria-pressed',String(embedded&&index===source.index));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,source.index===0?'backup':`backup-${source.index}`,'embed');};lines.append(button);});
     embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方线路 ${n+1}`;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,`provider-${n}`,'embed');};lines.append(button);});
     window.MediaShelf.bindCards(app);
