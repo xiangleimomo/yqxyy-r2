@@ -1,0 +1,48 @@
+name: Public HLS browser probe
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Public authorized playback page URL
+        required: true
+        default: https://flix2nite.org/watch/movie/671#embedbandit
+        type: string
+  push:
+    branches: [codex/hls-public-probe]
+    paths:
+      - scripts/hls_probe.py
+      - scripts/test_hls_probe.py
+      - .github/workflows/hls-public-probe.yml
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser tooling
+        run: |
+          python -m pip install 'playwright==1.58.0'
+          python -m playwright install --with-deps chromium
+      - name: Verify manifest classification
+        run: python -m unittest discover -s scripts -p test_hls_probe.py -v
+      - name: Open page and observe normal playback
+        env:
+          TARGET_URL: ${{ inputs.url || 'https://flix2nite.org/watch/movie/671#embedbandit' }}
+        run: python scripts/hls_probe.py --url "$TARGET_URL" --seconds 60
+      - name: Upload diagnostic report and detected URLs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hls-probe
+          path: hls-probe-results/
+          retention-days: 1
+          if-no-files-found: warn
