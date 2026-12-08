@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>fs.readFileSync(p,'utf8');
 test('Unified app retains application identity and pins the upstream engine',()=>{
  const g=read('android/app/build.gradle'),p=read('android/prepare-pure.sh');
- assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.1'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
+ assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.2'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
 });
 test('Native player uses origin-scoped bridge and original repository',()=>{
  const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
@@ -15,4 +15,4 @@ test('Catalog and admin share R2 package and require published status / admin RL
  assert.match(sql,/enable row level security/);assert.match(sql,/app_metadata/);assert.match(sql,/using \(status='published'\)/);
 });
 
-test('B站播放必须通过真实登录核验',()=>{const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');assert.match(p,/repository\.getNavInfo\(\)/);assert.match(p,/!nav\.isLogin\|\|nav\.mid<=0/);assert(p.indexOf('verified=true')<p.indexOf('repository.getPlayUrlDash'));assert.match(p,/if\(!verified\)return/);assert.match(read('assets/video-study/v1-app.js'),/login_required/)});
+test('Verified account selects DASH, public guest selects progressive MP4 without bypassing rejection',()=>{const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');assert.match(p,/BilibiliApi\.create\(\)\.getNavInfo\(\)/);assert.match(p,/nav\.data\?\.isLogin==true/);assert.match(p,/if\(!verified\)\{/);assert.match(p,/fnval=0,fnver=0,fourk=0,platform="html5"/);assert.match(p,/if\(response\.code!=0\)throw/);assert.match(p,/if\(!mediaAllowed\)return/);assert.match(p,/repository\.getPlayUrlDash/);const js=read('assets/video-study/v1-app.js');assert.match(js,/guest_mode/);assert.match(js,/login_verified/);assert.match(js,/nativeLogout/)});

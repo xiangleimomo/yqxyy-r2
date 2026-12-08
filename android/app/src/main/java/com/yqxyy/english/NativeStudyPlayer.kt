@@ -44,6 +44,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var visibleAllowed = true
     private var lastRequest = 0L
     private var verified = false
+    private var mediaAllowed = false
     private var loginOpen = false
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
@@ -76,6 +77,12 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 }
                 "layout" -> if(reply===proxy || player!=null){layout(d)}
                 "login" -> if(reply!=null&&!loginOpen){player?.pause();loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
+                "logout" -> if(reply!=null&&!loginOpen){
+                    player?.pause();mediaAllowed=false;verified=false
+                    task?.cancel();ccTask?.cancel();player?.stop();player?.clearMediaItems()
+                    clearLocalBiliSession()
+                    emit(JSONObject().put("event","login_return").put("message","已退出本机B站账号，切换游客模式"))
+                }
                 "command" -> if(player!=null)command(d)
                 "cc" -> if(player!=null)subtitles()
                 "close" -> close()
@@ -98,30 +105,47 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         })
         task=scope.launch{
             try {
-                if(BilibiliApi.loginCookies.isBlank()){
-                    emit(JSONObject().put("event","login_required").put("message","请先登录B站，再播放视频"))
-                    return@launch
-                }
-                val nav=repository.getNavInfo().getOrElse{
-                    if(token==generation)emit(JSONObject().put("event","login_required").put("message","无法核验B站登录，请检查网络或重新登录"))
-                    return@launch
+                // No stored session: public guest playback only.
+                // A network error / access denial is not proof of logout.
+                if(BilibiliApi.loginCookies.isNotBlank()){
+                    val nav=BilibiliApi.create().getNavInfo()
+                    if(token!=generation)return@launch
+                    when{
+                        nav.code==0&&nav.data?.isLogin==true&&(nav.data?.mid?:0L)>0L -> verified=true
+                        nav.code == -101 || (nav.code==0&&nav.data?.isLogin==false) -> clearLocalBiliSession()
+                        else -> {
+                            emit(JSONObject().put("event","login_required").put("message","无法核验B站登录；请检查网络、重新登录或主动退出本机B站账号"))
+                            return@launch
+                        }
+                    }
                 }
                 if(token!=generation)return@launch
-                if(!nav.isLogin||nav.mid<=0){
-                    emit(JSONObject().put("event","login_required").put("message","B站会话未登录或已过期"))
-                    return@launch
-                }
-                verified=true
-                emit(JSONObject().put("event","login_verified"))
+                emit(JSONObject().put("event",if(verified)"login_verified" else "guest_mode"))
                 val info=repository.getVideoInfo(bvid).getOrThrow()
                 val pages=info.pages.orEmpty()
                 val page=pages.find{it.page==part}
                 val selectedCid=page?.cid ?: if(part==1&&pages.isEmpty())info.cid else throw IllegalArgumentException("分P不存在")
                 if(token!=generation)return@launch
                 aid=info.aid;cid=selectedCid
+                val factory=ProgressiveMediaSource.Factory(DefaultDataSource.Factory(activity,OkHttpDataSource.Factory(BilibiliApi.httpClient)))
+                if(!verified){
+                    // Restore the old HTML5 progressive request mode using the existing upstream API client.
+                    // Only use the URL actually returned for this unauthenticated request.
+                    val response=BilibiliApi.create().getPlayUrl(bvid=bvid,cid=selectedCid,qn=80,fnval=0,fnver=0,fourk=0,platform="html5")
+                    if(token!=generation)return@launch
+                    if(response.code!=0)throw IllegalStateException("平台未允许游客播放")
+                    val data=response.data?:throw IllegalStateException("无游客视频流")
+                    val segment=data.durl?.singleOrNull()?:throw IllegalStateException("无单段MP4视频流")
+                    val uri=Uri.parse(segment.url)
+                    if(uri.scheme!="https"||uri.host.isNullOrBlank()||uri.userInfo!=null)throw IllegalStateException("无有效HTTPS视频流")
+                    p.setMediaSource(factory.createMediaSource(MediaItem.fromUri(uri)))
+                    mediaAllowed=true
+                    emit(JSONObject().put("event","source").put("mode","MP4").put("qn",data.quality))
+                    p.prepare();p.playWhenReady=false
+                    return@launch
+                }
                 val result=repository.getPlayUrlDash(bvid,selectedCid).getOrThrow()
                 if(token!=generation)return@launch
-                val factory=ProgressiveMediaSource.Factory(DefaultDataSource.Factory(activity,OkHttpDataSource.Factory(BilibiliApi.httpClient)))
                 val dash=result.dash
                 val target=result.accept_quality?.firstOrNull()
                 val videos=dash?.video.orEmpty()
@@ -133,10 +157,13 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     val audio=dash?.audio?.firstOrNull()?:dash?.flac?.audio
                     val media=audio?.let{MergingMediaSource(vs,factory.createMediaSource(MediaItem.fromUri(it.getUrl())))}?:vs
                     p.setMediaSource(media)
+                    emit(JSONObject().put("event","source").put("mode","DASH").put("qn",video.id))
                 }else{
                     val url=result.durl?.firstOrNull()?.url?:throw IllegalStateException("无可用视频")
                     p.setMediaSource(factory.createMediaSource(MediaItem.fromUri(url)))
+                    emit(JSONObject().put("event","source").put("mode","MP4").put("qn",result.quality))
                 }
+                mediaAllowed=true
                 p.prepare();p.playWhenReady=false
             }catch(e:CancellationException){throw e}catch(e:Exception){if(token==generation)error("视频加载失败："+e.javaClass.simpleName+"；请检查视频权限或网络")}
         }
@@ -146,7 +173,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val v=view?:return
         val viewport=d.optDouble("viewport",0.0)
         val x=d.optDouble("x",0.0);val y=d.optDouble("y",0.0);val w=d.optDouble("w",0.0);val h=d.optDouble("h",0.0)
-        if(!d.optBoolean("show")||!verified||!visibleAllowed||viewport<=0||listOf(x,y,w,h,viewport).any{!it.isFinite()}||w<=0||h<=0){v.visibility=View.INVISIBLE;return}
+        if(!d.optBoolean("show")||!mediaAllowed||!visibleAllowed||viewport<=0||listOf(x,y,w,h,viewport).any{!it.isFinite()}||w<=0||h<=0){v.visibility=View.INVISIBLE;return}
         val scale=browser.width/viewport
         val left=(x*scale).roundToInt();val top=(y*scale).roundToInt();val width=(w*scale).roundToInt();val height=(h*scale).roundToInt()
         if(left< -2||top< -2||width<1||height<1||left+width>root.width+2||top+height>root.height+2){v.visibility=View.INVISIBLE;return}
@@ -157,7 +184,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         v.visibility=View.VISIBLE
     }
     private fun command(d:JSONObject){
-        if(!verified)return
+        if(!mediaAllowed)return
         val p=player?:return
         when(d.optString("command")){
             "seek" -> {val seconds=d.optDouble("value",-1.0);if(seconds.isFinite()&&seconds in 0.0..86400.0){val ms=(seconds*1000).toLong();if(p.duration>0&&ms<=p.duration)p.seekTo(ms)}}
@@ -167,7 +194,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         }
     }
     private fun subtitles(){
-        if(!verified||aid<=0||cid<=0||ccTask?.isActive==true)return
+        if(!verified){emit(JSONObject().put("event","cc_error").put("message","B站CC字幕需登录，可继续使用课程包双语字幕"));return}
+        if(aid<=0||cid<=0||ccTask?.isActive==true)return
         val token=generation;val a=aid;val c=cid
         ccTask=scope.launch {
             try{
@@ -186,8 +214,12 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     fun pause(){visibleAllowed=false;player?.pause();view?.visibility=View.INVISIBLE}
     fun resume(){visibleAllowed=true;lastLayout=android.os.SystemClock.elapsedRealtime()}
-    fun loginResult(ok:Boolean){loginOpen=false;lastLayout=android.os.SystemClock.elapsedRealtime();if(trusted())emit(JSONObject().put("event",if(ok)"login_return" else "login_required").put("message",if(ok)"正在重新核验登录" else "未完成B站登录"))}
+    fun loginResult(ok:Boolean){loginOpen=false;lastLayout=android.os.SystemClock.elapsedRealtime();if(trusted())emit(JSONObject().put("event",if(ok)"login_return" else "login_cancelled").put("message",if(ok)"正在重新核验登录" else "未完成B站登录"))}
     companion object { const val LOGIN_REQUEST = 1701 }
-    fun close(){verified=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    private fun clearLocalBiliSession(){
+        BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
+        activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
+    }
+    fun close(){verified=false;mediaAllowed=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }
