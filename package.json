@@ -12,7 +12,10 @@
     "test:video-study-media": "node --test assets/video-study/v1-media-core.test.cjs assets/video-study/v1-app.test.cjs"
   },
   "dependencies": {
-    "aws4fetch": "1.0.20"
+    "@netlify/blobs": "11.1.8",
+    "@sparticuz/chromium": "158.0.1",
+    "aws4fetch": "1.0.20",
+    "playwright-core": "1.65.0"
   },
   "devDependencies": {
     "netlify-cli": "^27.16.2",

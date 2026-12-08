@@ -1,0 +1,72 @@
+name: Movie cloud path preview
+on:
+  workflow_dispatch:
+    inputs:
+      deploy_preview:
+        description: Deploy a non-production preview after verification
+        type: boolean
+        default: false
+  push:
+    branches: [codex/movie-cloud-path]
+    paths:
+      - source-lab/movie-cloud/**
+      - netlify/lib/movie-cloud-*.mjs
+      - netlify/functions/movie-cloud*.mjs
+      - tests/movie-cloud*
+      - package.json
+      - package-lock.json
+      - netlify.toml
+      - js/media-shelf.js
+      - .github/workflows/movie-cloud-path.yml
+permissions:
+  contents: read
+jobs:
+  verify-and-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.22.0'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Verify independent path and existing resource checks
+        run: |
+          node --check js/app.js
+          node --check js/media-shelf.js
+          node --check source-lab/movie-cloud/app.js
+          git diff --check
+          npm test
+          node --test tests/movie-cloud.test.mjs
+      - name: Verify browser interaction and page behavior
+        run: |
+          npx playwright install --with-deps chromium
+          node --test tests/movie-cloud-player.test.mjs
+          node tests/movie-cloud.browser.cjs
+      - name: Build website
+        run: |
+          npm run build
+          npx netlify-cli@27.16.2 build --offline --context deploy-preview
+      - name: Deploy isolated preview
+        if: github.event_name == 'workflow_dispatch' && inputs.deploy_preview
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
+          NETLIFY_SITE_ID: '502e6053-5171-454d-8806-2a5b7b3481ee'
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ]; then
+            echo "::error::The existing site deployment credential is unavailable."
+            exit 1
+          fi
+          npx netlify-cli@27.16.2 deploy --build --context deploy-preview --alias movie-cloud --site "$NETLIFY_SITE_ID" --json > movie-cloud-deploy.json
+          node -e 'const fs=require("fs");const d=JSON.parse(fs.readFileSync("movie-cloud-deploy.json","utf8"));console.log("Preview:",d.deploy_url||d.url);'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: movie-cloud-verification
+          path: |
+            test-results/
+            movie-cloud-deploy.json
+          retention-days: 3

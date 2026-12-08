@@ -54,6 +54,11 @@
 [functions."source-explorer-api"]
   included_files = ["source-lab/providers.json", "source-lab/subtitle-films.json"]
 
+# Only the independent cloud resolver bundles a browser. Existing functions keep their configuration.
+[functions."movie-cloud-worker"]
+  external_node_modules = ["@sparticuz/chromium", "playwright-core"]
+  included_files = ["node_modules/@sparticuz/chromium/bin/**"]
+
 [[headers]]
   for = "/data/movie-harry-potter-1/hls/*"
   [headers.values]
@@ -418,3 +423,4 @@
   for = "/data/movie-peter-rabbit-2/hls/*"
   [headers.values]
     Content-Type = "application/vnd.apple.mpegurl"
+
