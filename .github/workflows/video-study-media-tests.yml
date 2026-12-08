@@ -1,0 +1,47 @@
+name: Video Study media integration tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/video-study/**"
+      - "extensions/bili-subtitle-bridge/**"
+      - "netlify/functions/bili-cc-lab.mjs"
+      - "netlify/functions/vsub-jimaku.mjs"
+      - "scripts/local-dev.cjs"
+      - "package.json"
+      - ".github/workflows/video-study-media-tests.yml"
+  pull_request:
+    paths:
+      - "assets/video-study/**"
+      - "extensions/bili-subtitle-bridge/**"
+      - "netlify/functions/bili-cc-lab.mjs"
+      - "netlify/functions/vsub-jimaku.mjs"
+      - "scripts/local-dev.cjs"
+      - "package.json"
+      - ".github/workflows/video-study-media-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  media-integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test subtitle parsers and app integration
+        run: npm run test:video-study-media
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/video-study/v1-app.js
+          node --check assets/video-study/v1-media-core.js
+          node --check extensions/bili-subtitle-bridge/bridge.js
+          node --check extensions/bili-subtitle-bridge/bili-frame.js
+          node --check scripts/local-dev.cjs
+          node --check netlify/functions/bili-cc-lab.mjs
+          node --check netlify/functions/vsub-jimaku.mjs
+      - name: Build static site
+        run: npm run build
