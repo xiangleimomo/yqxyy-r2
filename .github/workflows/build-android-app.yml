@@ -98,6 +98,9 @@ jobs:
           node --check js/desktop-player.js
           node --check js/app.js
           node --check js/video-study-catalog.js
+          node --check assets/video-study/v1-admin-core.js
+          node --check netlify/functions/video-study-upload.mjs
+          node --test assets/video-study/v1-admin-core.test.cjs
           node --check assets/video-study/v1-app.js
           node assets/video-study/v1-core.test.cjs
           node --test tests/video-study-unified.test.cjs

@@ -46,6 +46,9 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var verified = false
     private var mediaAllowed = false
     private var loginOpen = false
+    private var adminLoginReply: JavaScriptReplyProxy? = null
+    private var adminTask: Job? = null
+    private fun adminRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment=="/video-study/admin"}==true
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
     private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && u.fragment?.startsWith("/video-study/") == true } == true
@@ -60,11 +63,20 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     fun attach() {
         if (!WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) return
-        WebViewCompat.addWebMessageListener(browser,"YQXStudyNative",setOf(origin)) { _, message, sourceOrigin, _, proxy ->
+        WebViewCompat.addWebMessageListener(browser,"YQXStudyNative",setOf(origin)) { _, message, sourceOrigin, isMainFrame, proxy ->
             if(sourceOrigin.toString().trimEnd('/') != origin || !trusted()) return@addWebMessageListener
             val raw=message.data ?: return@addWebMessageListener
             if(raw.length>2048)return@addWebMessageListener
             val d=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
+            if(d.optString("action").startsWith("admin_")){
+                if(!isMainFrame||!adminRoute())return@addWebMessageListener
+                when(d.optString("action")){
+                    "admin_cc" -> adminSubtitles(d,proxy)
+                    "admin_login" -> if(!loginOpen){adminLoginReply=proxy;loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
+                }
+                return@addWebMessageListener
+            }
+            if(isMainFrame&&adminRoute())return@addWebMessageListener
             when(d.optString("action")){
                 "load" -> {
                     val bv=d.optString("bvid")
@@ -194,6 +206,44 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             "setRate" -> {val speed=d.optDouble("value",1.0);if(speed.isFinite()&&speed in 0.5..2.0)p.setPlaybackSpeed(speed.toFloat())}
         }
     }
+    private fun adminSubtitles(d:JSONObject,proxy:JavaScriptReplyProxy){
+        if(adminTask?.isActive==true)return
+        val id=d.optString("request_id")
+        val bv=d.optString("bvid")
+        val part=d.optInt("part",1)
+        if(!Regex("[a-zA-Z0-9-]{1,64}").matches(id)||!Regex("BV[0-9A-Za-z]{10}").matches(bv)||part !in 1..1000)return
+        fun send(event:String,data:JSONObject){if(adminRoute())try{proxy.postMessage(data.put("event",event).put("request_id",id).toString())}catch(_:Exception){}}
+        adminTask=scope.launch{
+            try{
+                val info=repository.getVideoInfo(bv).getOrThrow()
+                val page=info.pages.orEmpty().find{it.page==part}
+                val selected=page?.cid?:if(part==1&&info.pages.isNullOrEmpty())info.cid else throw IllegalArgumentException("分P不存在")
+                if(!adminRoute())return@launch
+                val meta=JSONObject().put("title",info.title).put("cover",info.pic.replaceFirst("http:","https:")).put("duration",page?.duration?:0L)
+                if(BilibiliApi.loginCookies.isBlank()){
+                    send("admin_cc_result",meta.put("tracks",JSONArray()).put("warning","请先登录B站获取CC字幕，或手动导入"));return@launch
+                }
+                val nav=BilibiliApi.create().getNavInfo()
+                if(nav.code!=0||nav.data?.isLogin!=true||(nav.data?.mid?:0L)<=0L){
+                    send("admin_cc_result",meta.put("tracks",JSONArray()).put("warning","B站登录未核验成功，请重新登录"));return@launch
+                }
+                val available=repository.getSubtitleTracks(info.aid,selected).getOrThrow()
+                val out=JSONArray()
+                val warnings=mutableListOf<String>()
+                for(lang in listOf("en","zh")){
+                    val choices=available.filter{it.lan.equals(lang,true)||it.lan.startsWith("$lang-",true)||it.lan.startsWith("ai-$lang",true)}
+                    val t=choices.firstOrNull{!it.lan.startsWith("ai-",true)}?:choices.firstOrNull()?:continue
+                    try{
+                        val body=repository.getSubtitleContent(t.subtitleUrl).getOrThrow()
+                        val cues=JSONArray()
+                        body.body.take(20000).forEach{cue->if(cue.from.isFinite()&&cue.to.isFinite()&&cue.from>=0&&cue.to>cue.from&&cue.content.isNotBlank())cues.put(JSONObject().put("start_ms",(cue.from*1000).toLong()).put("end_ms",(cue.to*1000).toLong()).put("text",cue.content))}
+                        if(cues.length()>0)out.put(JSONObject().put("language",lang).put("cues",cues))
+                    }catch(e:CancellationException){throw e}catch(_:Exception){warnings.add(lang+" 字幕未读取成功")}
+                }
+                send("admin_cc_result",meta.put("tracks",out).put("warning",warnings.joinToString("；")))
+            }catch(e:CancellationException){throw e}catch(_:Exception){send("admin_cc_error",JSONObject().put("message","B站视频或字幕读取失败，请检查登录、资源权限与网络"))}
+        }
+    }
     private fun subtitles(){
         if(!verified){emit(JSONObject().put("event","cc_error").put("message","B站CC字幕需登录，可继续使用课程包双语字幕"));return}
         if(aid<=0||cid<=0||ccTask?.isActive==true)return
@@ -215,12 +265,12 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     fun pause(){visibleAllowed=false;player?.pause();view?.visibility=View.INVISIBLE}
     fun resume(){visibleAllowed=true;lastLayout=android.os.SystemClock.elapsedRealtime()}
-    fun loginResult(ok:Boolean){loginOpen=false;lastLayout=android.os.SystemClock.elapsedRealtime();if(trusted())emit(JSONObject().put("event",if(ok)"login_return" else "login_cancelled").put("message",if(ok)"正在重新核验登录" else "未完成B站登录"))}
+    fun loginResult(ok:Boolean){loginOpen=false;lastLayout=android.os.SystemClock.elapsedRealtime();val admin=adminLoginReply;adminLoginReply=null;if(admin!=null){if(adminRoute())try{admin.postMessage(JSONObject().put("event","admin_login_result").put("ok",ok).toString())}catch(_:Exception){};return};if(trusted())emit(JSONObject().put("event",if(ok)"login_return" else "login_cancelled").put("message",if(ok)"正在重新核验登录" else "未完成B站登录"))}
     companion object { const val LOGIN_REQUEST = 1701 }
     private fun clearLocalBiliSession(){
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
     fun close(){verified=false;mediaAllowed=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
-    fun destroy(){attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
+    fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }
