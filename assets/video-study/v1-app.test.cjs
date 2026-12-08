@@ -16,23 +16,23 @@ test("Video Study app script parses", () => {
 });
 
 test("all statically referenced app element IDs exist exactly once", () => {
-  const ids = [...html.matchAll(/\\bid="([^"]+)"/g)].map(m => m[1]);
-  const refs = [...new Set([...app.matchAll(/\\$\\("([^"]+)"\\)/g)].map(m => m[1]))];
+  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+  const refs = [...new Set([...app.matchAll(/\$\("([^"]+)"\)/g)].map(m => m[1]))];
   assert.equal(new Set(ids).size, ids.length, "duplicate HTML id");
   assert.deepEqual(refs.filter(id => !ids.includes(id)), []);
 });
 
 test("media core is loaded once and before the app", () => {
-  const core = [...html.matchAll(/<script[^>]+src="[^"]*v1-media-core\\.js[^"]*"/g)];
+  const core = [...html.matchAll(/<script[^>]+src="[^"]*v1-media-core\.js[^"]*"/g)];
   assert.equal(core.length, 1);
   assert.ok(html.indexOf("v1-media-core.js") < html.indexOf("v1-app.js"));
 });
 
 test("direct and Bilibili playback share one time-control path", () => {
-  assert.doesNotMatch(app, /\\bmediaMode\\b/);
-  assert.match(app, /function currentTime\\(\\)/);
-  assert.match(app, /!mediaPlaying&&currentTime\\(\\)>=c\\.end_ms/);
-  assert.match(app, /biliFrame\\.addEventListener\\("load"/);
+  assert.doesNotMatch(app, /\bmediaMode\b/);
+  assert.match(app, /function currentTime\(\)/);
+  assert.match(app, /!mediaPlaying&&currentTime\(\)>=c\.end_ms/);
+  assert.match(app, /biliFrame\.addEventListener\("load"/);
   assert.match(app, /bilibili_url:sourceUrl/);
 });
 
@@ -41,10 +41,10 @@ test("subtitle ingestion and draft export controls are connected", () => {
   assert.match(html, /id="fetchHlsCC"/);
   assert.match(html, /id="fetchVsub"/);
   assert.match(html, /id="exportCourseDraft"/);
-  assert.match(app, /async function fetchBiliSubtitles\\(/);
-  assert.match(app, /async function fetchVsub\\(/);
-  assert.match(app, /async function fetchHlsSubtitles\\(/);
-  assert.match(app, /function exportCourseDraft\\(/);
+  assert.match(app, /async function fetchBiliSubtitles\(/);
+  assert.match(app, /async function fetchVsub\(/);
+  assert.match(app, /async function fetchHlsSubtitles\(/);
+  assert.match(app, /function exportCourseDraft\(/);
 });
 
 test("Bilibili extension uses one message marker and restricts allowed origins", () => {
