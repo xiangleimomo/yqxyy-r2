@@ -32,3 +32,6 @@ User screenshot confirms signed-in state, MP4 request QN80 returned QN64, and me
 
 ## V0.9.2
 Independent subtitle lookup for the requested BV and part; existing official app-local session, no media request required. Language tracks can be selected, copied as text and exported via Android document picker as SRT. Empty tracks and network errors are reported separately from video playback. Subtitle URL allowlist and size/timeout checks retained; no credential extraction or access-control retry. Native MP4/DASH path remains unchanged, with added DNS/TLS/TCP/timeout error classification. Reference: yearzen1/bilibili-pure-apk separates subtitle track lookup and content retrieval; implemented independently. Real-device playback and subtitle availability remain unverified.
+
+## V0.9.3
+Add explicit official external player WebView mode using https://player.bilibili.com/player.html with BV and part, as documented by Bilibili. No direct media resolution, no JavaScript bridge, no cookie extraction, no alteration of API cooldown. Independent subtitle query and local imports remain available; automatic subtitle synchronization and seeking are not implemented in embedded mode. Native comparison modes remain. Actual playback and subtitle access need device verification.
