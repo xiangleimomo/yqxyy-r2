@@ -3,13 +3,11 @@ const path = require('node:path');
 const { spawn } = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 process.chdir(root);
-if (!fs.existsSync('.env')) {
-  console.error('请先复制 .env.example 为 .env 并填写 R2 配置。');
-  process.exit(1);
-}
-process.loadEnvFile('.env');
-for (const name of ['R2_ENDPOINT', 'R2_BUCKET', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY']) {
-  if (!process.env[name]) { console.error(`缺少本地配置：${name}`); process.exit(1); }
+if (fs.existsSync('.env')) process.loadEnvFile('.env');
+const requiredR2 = ['R2_ENDPOINT', 'R2_BUCKET', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY'];
+const missingR2 = requiredR2.filter(name => !process.env[name]);
+if (missingR2.length) {
+  console.warn('缺少 R2 本地环境变量：' + missingR2.join(', ') + '。静态页面及外部字幕接口仍可测试；R2 课程资源读取/上传不可用。');
 }
 require('./build-static.cjs');
 let timer;
