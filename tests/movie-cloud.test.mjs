@@ -23,37 +23,42 @@ test('reject HTML errors and preserve master/audio semantics; encryption stops e
   assert.equal(manifestInfo('#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI="key"', 'https://cdn.example/a').encrypted, true);
 });
 test('queue, authorized worker, ready status, cache and forced refresh form a complete flow', async () => {
-  const store = memoryStore(), dispatched = []; let clock = 1000, calls = 0;
-  const api = createMovieCloudApi({ store, dispatch: async payload => dispatched.push(payload), now: () => clock });
+  const store = memoryStore(); let clock = 1000, calls = 0;
+  const api = createMovieCloudApi({ store, now: () => clock });
   const worker = createMovieCloudWorker({ store, now: () => clock, resolve: async () => { calls++; return { status: 'ready', source: { type: 'hls', url: 'https://cdn.example/master.m3u8' } }; } });
   const queuedResponse = await api(request({ tmdbId: 671 }));
   assert.equal(queuedResponse.status, 202); const queued = await queuedResponse.json();
   assert.equal(queued.status, 'queued'); assert.equal(queued.tokenHash, undefined); assert.equal(queued.token, undefined);
-  await worker({ ...dispatched[0], token: 'wrong' }); assert.equal(calls, 0);
-  await worker(dispatched[0]); assert.equal(calls, 1);
+  assert.ok(queued.start.token);
+  await worker({ ...queued.start, token: 'wrong' }); assert.equal(calls, 0);
+  await worker(queued.start); assert.equal(calls, 1);
   const ready = await (await api(new Request(`https://example.net/.netlify/functions/movie-cloud?job=${queued.id}`))).json();
   assert.equal(ready.status, 'ready'); assert.equal(ready.source.url, 'https://cdn.example/master.m3u8');
-  await worker(dispatched[0]); assert.equal(calls, 1, 'completed tasks must not launch another browser');
-  const cached = await (await api(request({ tmdbId: 671 }))).json(); assert.equal(cached.cached, true); assert.equal(dispatched.length, 1);
-  await api(request({ tmdbId: 671, refresh: true })); assert.equal(dispatched.length, 2);
+  await worker(queued.start); assert.equal(calls, 1, 'completed tasks must not launch another browser');
+  const cached = await (await api(request({ tmdbId: 671 }))).json(); assert.equal(cached.cached, true); assert.equal(cached.start, undefined);
+  const refresh = await (await api(request({ tmdbId: 671, refresh: true }))).json(); assert.notEqual(refresh.id, queued.id); assert.ok(refresh.start.token);
   clock += 301_000;
   const expired = await (await api(new Request(`https://example.net/.netlify/functions/movie-cloud?job=${queued.id}`))).json();
   assert.equal(expired.status, 'expired'); assert.equal(expired.source, undefined);
 });
 test('refusal produces an explicit terminal state without cache or automatic retry', async () => {
-  const store = memoryStore(), dispatched = [];
-  const api = createMovieCloudApi({ store, dispatch: async p => dispatched.push(p) });
+  const store = memoryStore();
+  const api = createMovieCloudApi({ store });
   const worker = createMovieCloudWorker({ store, resolve: async () => ({ status: 'access_blocked' }) });
   const queued = await (await api(request({ tmdbId: 671 }))).json();
-  await worker(dispatched[0]); await worker(dispatched[0]);
+  await worker(queued.start); await worker(queued.start);
   const result = await store.get(`jobs/${queued.id}`);
   assert.equal(result.status, 'access_blocked'); assert.equal(result.source, undefined);
   assert.equal(await store.get(cacheKey(targetFrom({ tmdbId: 671 }))), null);
 });
-test('failed dispatch is reported instead of leaving the user polling a phantom task', async () => {
-  const store = memoryStore(); const api = createMovieCloudApi({ store, dispatch: async () => { throw Error('network'); } });
-  const response = await api(request({ tmdbId: 671 })); assert.equal(response.status, 503);
-  assert.equal((await response.json()).status, 'error');
+test('expired start capabilities cannot launch a browser', async () => {
+  const store = memoryStore(); let clock = 1000;
+  const api = createMovieCloudApi({ store, now: () => clock });
+  const queued = await (await api(request({ tmdbId: 671 }))).json();
+  clock += 601_000;
+  const worker = createMovieCloudWorker({ store, now: () => clock, resolve: async () => assert.fail('must not start expired job') });
+  await worker(queued.start);
+  const response = await api(new Request(`https://example.net/api?job=${queued.id}`)); assert.equal(response.status, 404);
 });
 test('job secrets and internal page URLs never leave the API; expired jobs are not served', () => {
   const job = { id: 'id', status: 'running', expiresAt: 20, tokenHash: digest('private'), pageUrl: 'private', message: 'working' };
