@@ -1,9 +1,7 @@
 name: Build Bili English Lab APK
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['android-bili-lab/**', '.github/workflows/build-bili-lab-android.yml']
+  # Archived independent lab: manual build only.
 permissions:
   contents: write
 concurrency:

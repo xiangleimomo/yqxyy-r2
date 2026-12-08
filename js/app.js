@@ -143,11 +143,7 @@ const App = {
     try{
       window.SiteAnnouncements?.mount();
       if(page==='announcements'||page==='announcement-admin')return await window.SiteAnnouncements.render(this,page==='announcement-admin');
-      if(page==='video-study'){
-        this.el().classList.add('video-study-shell');
-        this.el().innerHTML='<iframe class="video-study-frame" src="/assets/video-study/?embed=1" title="视频精学" loading="eager" allow="autoplay; fullscreen; picture-in-picture; microphone" allowfullscreen></iframe>';
-        return;
-      }
+      if(page==='video-study')return await window.VideoStudyCatalog.render(this,a||'',b||'');
       if(window.MobileApp?.active){
         if(page==='home'&&!a)return await window.MobileApp.home(this);
         if(page==='mobile-reading')return window.MobileApp.reading(this);

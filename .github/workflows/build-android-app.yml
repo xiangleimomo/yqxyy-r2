@@ -5,6 +5,9 @@ on:
   push:
     paths:
       - 'android/**'
+      - 'assets/video-study/**'
+      - 'js/video-study-catalog.js'
+      - 'css/video-study-integration.css'
       - 'index.html'
       - 'js/mobile-caption-fullscreen.js'
       - 'js/desktop-player.js'
@@ -65,7 +68,7 @@ jobs:
   build:
     name: Build Android APK
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -93,6 +96,9 @@ jobs:
           node --check js/mobile-caption-fullscreen.js
           node --check js/desktop-player.js
           node --check js/app.js
+          node --check js/video-study-catalog.js
+          node --check assets/video-study/v1-app.js
+          node assets/video-study/v1-core.test.cjs
           node --check js/mobile-app.js
           node --check js/landscape-navigation.js
           node --check js/app-updates.js
@@ -136,6 +142,8 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Prepare pinned Pure library
+        run: bash android/prepare-pure.sh
       - name: Build APK
         working-directory: android
         run: gradle --no-daemon --stacktrace assembleDebug -PbuildSha="$GITHUB_SHA"

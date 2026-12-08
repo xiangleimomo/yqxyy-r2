@@ -60,6 +60,7 @@ public class MainActivity extends Activity {
     }
     private static final int ASK_MIC = 1202;
     private WebView browser;
+    private NativeStudyPlayer nativeStudy;
     private R2DiskCache r2DiskCache;
     private DlnaCast dlna;
     private FrameLayout root;
@@ -170,6 +171,8 @@ public class MainActivity extends Activity {
         errorPanel.setOnClickListener(v -> { errorPanel.setVisibility(View.GONE); browser.reload(); });
         root.addView(errorPanel, new FrameLayout.LayoutParams(-1, -1));
         setContentView(root);
+        nativeStudy = new NativeStudyPlayer(this, browser, root);
+        nativeStudy.attach();
 
         WebSettings settings = browser.getSettings();
         settings.setJavaScriptEnabled(true);
@@ -264,6 +267,7 @@ public class MainActivity extends Activity {
             }
             @Override public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
                 errorPanel.setVisibility(View.GONE);
+                if(nativeStudy!=null)nativeStudy.close();
                 // Do not keep the device locked in landscape after navigation.
                 if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
             }
@@ -444,13 +448,16 @@ public class MainActivity extends Activity {
     }
     @Override protected void onPause() {
         super.onPause();
+        if(nativeStudy!=null)nativeStudy.pause();
         if (browser != null) browser.onPause();
     }
     @Override protected void onResume() {
         super.onResume();
         if (browser != null) browser.onResume();
+        if(nativeStudy!=null)nativeStudy.resume();
     }
     @Override protected void onDestroy() {
+        if(nativeStudy!=null)nativeStudy.destroy();
         if(dlna!=null)dlna.close();
         if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
         if (micRequest != null) { micRequest.deny(); micRequest = null; }
