@@ -10,6 +10,7 @@ const html = read("assets/video-study/index.html");
 const bridge = read("extensions/bili-subtitle-bridge/bridge.js");
 const frame = read("extensions/bili-subtitle-bridge/bili-frame.js");
 const manifest = JSON.parse(read("extensions/bili-subtitle-bridge/manifest.json"));
+const localDev = read("scripts/local-dev.cjs");
 
 test("Video Study app script parses", () => {
   assert.doesNotThrow(() => new Function(app));
@@ -45,6 +46,11 @@ test("subtitle ingestion and draft export controls are connected", () => {
   assert.match(app, /async function fetchVsub\(/);
   assert.match(app, /async function fetchHlsSubtitles\(/);
   assert.match(app, /function exportCourseDraft\(/);
+});
+
+test("local Netlify Dev keeps network access for subtitle functions", () => {
+  assert.doesNotMatch(localDev, /--offline/);
+  assert.match(localDev, /process\.loadEnvFile\(\x27\.env\x27\)/);
 });
 
 test("Bilibili extension uses one message marker and restricts allowed origins", () => {
