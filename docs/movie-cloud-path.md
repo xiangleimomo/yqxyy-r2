@@ -18,6 +18,8 @@
 
 ## 验证
 
-`node --test tests/movie-cloud.test.mjs` 覆盖队列、凭据校验、缓存、主动刷新、失败、过期和输入限制。`node --test tests/movie-cloud-player.test.mjs` 使用受控播放器响应，验证点击后捕获主清单及拒绝访问时停止。`node tests/movie-cloud.browser.cjs` 验证新页面的错误状态、轮询和切片取消。GitHub 工作流另运行已有 `npm test`、语法检查与完整构建，然后发布非生产预览，不调用 `--prod`。
+`node --test tests/movie-cloud.test.mjs` 覆盖队列、凭据校验、缓存、主动刷新、失败、过期和输入限制。`node --test tests/movie-cloud-player.test.mjs` 使用受控播放器响应，验证点击后捕获主清单及拒绝访问时停止。`node tests/movie-cloud.browser.cjs` 验证新页面的同站启动、错误状态、轮询取消和缓存结果显示。GitHub 工作流另运行已有 `npm test`、语法检查与完整构建及离线函数打包。默认只验证；手动运行时勾选 `deploy_preview` 才部署非生产预览，不调用 `--prod`。
 
 需要在预览上实际验证后台函数可运行、拿到新的主清单，以及浏览器可播放；GitHub 上一次采集成功不能替代 Netlify 运行验证。部署到生产前，确认新路径与影片目录返回入口正常，主站旧播放页和移动端入口保持原样。
+
+当前部署限制：既有 GitHub secret `NETLIFY_AUTH_TOKEN_YQXXYY` 在尝试部署时被 Netlify 返回 Unauthorized，未生成预览地址，生产站点未变更。按用户要求先交付代码和测试；不要将本次结果描述为网站云端解析已上线或端到端播放已验证。后续更新部署凭据后可手动触发预览，并按上段完成运行验证。
