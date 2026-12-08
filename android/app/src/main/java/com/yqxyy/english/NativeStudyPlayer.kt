@@ -140,28 +140,29 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     if(uri.scheme!="https"||uri.host.isNullOrBlank()||uri.userInfo!=null)throw IllegalStateException("无有效HTTPS视频流")
                     p.setMediaSource(factory.createMediaSource(MediaItem.fromUri(uri)))
                     mediaAllowed=true
-                    emit(JSONObject().put("event","source").put("mode","MP4").put("qn",data.quality))
+                    emit(JSONObject().put("event","source").put("mode","MP4").put("requested_qn",80).put("returned_qn",data.quality).put("qn",data.quality))
                     p.prepare();p.playWhenReady=false
                     return@launch
                 }
                 val result=repository.getPlayUrlDash(bvid,selectedCid).getOrThrow()
                 if(token!=generation)return@launch
                 val dash=result.dash
-                val target=result.accept_quality?.firstOrNull()
+                // Upstream getPlayUrlDash requests QN80 by default; prefer the server-returned quality, not the advertised options.
+                val target=result.quality.takeIf { it > 0 } ?: 80
                 val videos=dash?.video.orEmpty()
                 val video=videos.filter{it.id==target}.minByOrNull{it.bandwidth}
-                    ?:videos.filter{target!=null&&it.id<target}.maxByOrNull{it.id}
+                    ?:videos.filter{it.id<target}.maxByOrNull{it.id}
                     ?:videos.minByOrNull{it.id}
                 if(video!=null){
                     val vs=factory.createMediaSource(MediaItem.fromUri(video.getUrl()))
                     val audio=dash?.audio?.firstOrNull()?:dash?.flac?.audio
                     val media=audio?.let{MergingMediaSource(vs,factory.createMediaSource(MediaItem.fromUri(it.getUrl())))}?:vs
                     p.setMediaSource(media)
-                    emit(JSONObject().put("event","source").put("mode","DASH").put("qn",video.id))
+                    emit(JSONObject().put("event","source").put("mode","DASH").put("requested_qn",80).put("returned_qn",result.quality).put("qn",video.id))
                 }else{
                     val url=result.durl?.firstOrNull()?.url?:throw IllegalStateException("无可用视频")
                     p.setMediaSource(factory.createMediaSource(MediaItem.fromUri(url)))
-                    emit(JSONObject().put("event","source").put("mode","MP4").put("qn",result.quality))
+                    emit(JSONObject().put("event","source").put("mode","MP4").put("requested_qn",80).put("returned_qn",result.quality).put("qn",result.quality))
                 }
                 mediaAllowed=true
                 p.prepare();p.playWhenReady=false
