@@ -55,6 +55,7 @@ on:
       - 'netlify/functions/movie-backdrop.js'
       - 'tests/android-tmdb-providers.test.cjs'
       - 'tests/android-site-origin.test.cjs'
+      - 'tests/video-study-unified.test.cjs'
       - '.github/workflows/build-android-app.yml'
 
 concurrency:
@@ -99,6 +100,7 @@ jobs:
           node --check js/video-study-catalog.js
           node --check assets/video-study/v1-app.js
           node assets/video-study/v1-core.test.cjs
+          node --test tests/video-study-unified.test.cjs
           node --check js/mobile-app.js
           node --check js/landscape-navigation.js
           node --check js/app-updates.js
