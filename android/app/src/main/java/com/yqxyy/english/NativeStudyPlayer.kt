@@ -56,6 +56,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private fun error(message: String) { emit(JSONObject().put("event","error").put("message",message)) }
     private val tick = object: Runnable {
         override fun run() {
+            if(adminTask?.isActive==true&&!adminRoute())adminTask?.cancel()
             if (player != null && (!trusted() || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
             player?.let { p -> emit(JSONObject().put("event","time").put("position",p.currentPosition).put("playing",p.isPlaying)) }
             if(attached) handler.postDelayed(this,150)

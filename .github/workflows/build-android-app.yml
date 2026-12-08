@@ -7,6 +7,9 @@ on:
       - 'android/**'
       - 'assets/video-study/**'
       - 'js/video-study-catalog.js'
+      - 'netlify/functions/video-study-upload.mjs'
+      - 'netlify/lib/video-study-bundle.mjs'
+      - 'tests/video-study-bundle.test.mjs'
       - 'css/video-study-integration.css'
       - 'index.html'
       - 'js/mobile-caption-fullscreen.js'
@@ -100,7 +103,7 @@ jobs:
           node --check js/video-study-catalog.js
           node --check assets/video-study/v1-admin-core.js
           node --check netlify/functions/video-study-upload.mjs
-          node --test assets/video-study/v1-admin-core.test.cjs
+          node --test assets/video-study/v1-admin-core.test.cjs tests/video-study-bundle.test.mjs
           node --check assets/video-study/v1-app.js
           node assets/video-study/v1-core.test.cjs
           node --test tests/video-study-unified.test.cjs

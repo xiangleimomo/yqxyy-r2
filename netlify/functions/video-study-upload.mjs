@@ -1,33 +1,8 @@
 import { AwsClient } from 'aws4fetch';
-import { createHash } from 'node:crypto';
-import { createRequire } from 'node:module';
 import { objectURL } from '../lib/r2.mjs';
 import { project,publishableKey } from '../lib/book-cloud.js';
-const require=createRequire(import.meta.url);
-const C=require('../../assets/video-study/v1-core.js');
-const A=require('../../assets/video-study/v1-admin-core.js');
+import { prepareUpload } from '../lib/video-study-bundle.mjs';
 const response=(status,body)=>({statusCode:status,headers:{'Content-Type':'application/json','Cache-Control':'no-store'},body:JSON.stringify(body)});
-export function prepareUpload(input){
- if(input?.authorized!==true)throw Error('需要确认资源公开使用授权');
- const p=C.validate(input.course);
- if(p.status!=='published'||!p.media?.bilibili_url&&!p.media?.video_url)throw Error('须为已审核且有视频源的课程');
- const id=String(p.course.id||'');if(!/^[A-Za-z0-9_-]{1,100}$/.test(id))throw Error('课程ID不合法');
- const media={...p.media};delete media.subtitle_tracks;
- let tracks=null,pack={...p,media};
- if(input.tracks){
-  tracks={en:A.track(input.tracks.en),zh:A.track(input.tracks.zh)};
-  if(p.words.length||p.grammar.length||p.quiz.length)throw Error('已有教学引用的完整课程包不能重新对齐字幕');
-  const built=A.create({id,title_zh:p.course.title_zh,title_en:p.course.title_en,cefr:p.course.cefr,category:p.course.category,media:{type:media.bilibili_url?'bilibili':'hls',url:media.bilibili_url||media.video_url},...tracks});
-  pack={...p,media:built.pack.media,subtitles:built.pack.subtitles};
- }
- const hash=createHash('sha256').update(JSON.stringify({pack,tracks})).digest('hex').slice(0,20);
- const base='data/video-study/published/'+id+'/'+hash+'/';
- const objects=[];
- if(tracks){const refs={en:'/'+base+'en.json',zh:'/'+base+'zh.json'};pack.media.subtitle_tracks=refs;for(const lang of ['en','zh'])objects.push({key:base+lang+'.json',body:JSON.stringify({language:lang,cues:tracks[lang]})})}
- C.validate(pack);
- objects.push({key:base+'course.json',body:JSON.stringify(pack)});
- return {objects,path:'/'+base+'course.json',tracks:pack.media.subtitle_tracks||null};
-}
 export async function handler(event){
  if(event.httpMethod!=='POST')return response(405,{error:'Method not allowed'});
  try{
