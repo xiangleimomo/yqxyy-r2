@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "一起学英语 · B站字幕联动",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "为一起学英语视频精学页面提供 B站 iframe 播放控制与进度同步。",
   "permissions": [],
   "host_permissions": [
@@ -13,14 +13,24 @@
   ],
   "content_scripts": [
     {
-      "matches": ["https://yqxxyy.netlify.app/*", "http://localhost:8888/*", "http://127.0.0.1:8888/*"],
-      "js": ["bridge.js"],
+      "matches": [
+        "https://yqxxyy.netlify.app/*",
+        "http://localhost:8888/*",
+        "http://127.0.0.1:8888/*"
+      ],
+      "js": [
+        "bridge.js"
+      ],
       "run_at": "document_start",
       "all_frames": true
     },
     {
-      "matches": ["https://player.bilibili.com/*"],
-      "js": ["bili-frame.js"],
+      "matches": [
+        "https://player.bilibili.com/*"
+      ],
+      "js": [
+        "bili-frame.js"
+      ],
       "run_at": "document_idle",
       "all_frames": true
     }
