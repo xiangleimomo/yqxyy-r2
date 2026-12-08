@@ -70,3 +70,13 @@ quiz.questions 接受 options 字符串数组 + answerIndex 或 Little Fox optio
 - 10 道原创测验（理解、词汇、语法）。听写、听力填空和跟读由实际字幕时间轴生成。
 - CEFR 为编辑建议，不是官方认证等级。正式发布前应核验具体词义对应等级。
 - 审核清单：视频可播；英文字幕与音频一致；中文字幕时间轴存在并正确；语法定位及例句；选择题唯一正确答案；本地学习记录。当前未能从远程环境直接读取 R2 VTT，故不宣称已验证全部时间轴和中文翻译。
+
+## 统一视频/字幕接入（本地测试）
+- 在“视频与字幕接入”粘贴 B站 BV/网页链接、MP4 或 M3U8；按识别结果播放。
+- B站 CC 通过 `/.netlify/functions/bili-cc-lab` 读取平台可公开访问轨道；需要登录的字幕会如实返回权限错误，不收集 Cookie。
+- VSub 使用 `/.netlify/functions/vsub-jimaku`。当前公开配套脚本需先在 VSub 选定字幕记录并提供 jimakuId；未发现可证实的 BV-only 自动检索 API，不能假定仅凭 BV 号自动搜索。
+- M3U8 主播放列表支持解析 EXT-X-MEDIA SUBTITLES；字幕分片读取受源站 CORS 限制。无法读取时导入授权的 VTT/SRT/JSON。
+- Chrome 扩展位于 `extensions/bili-subtitle-bridge/`，用于实验性 iframe 控制。扩展内容脚本并不保证适配 B站所有版本；须实际验证消息与播放进度。
+- 外挂字幕加载后转换成统一课程字幕结构，保留课程词汇/语法/测验数据。当前为浏览器内临时课件，不自动上传 R2。
+- 本地预览 `npm run dev` 不再强制要求 R2 密钥；缺少密钥时 R2 上传/代理不可用。
+- 单元测试：`node --test assets/video-study/v1-media-core.test.cjs`。
