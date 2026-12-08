@@ -8,7 +8,7 @@ export const PROVIDERS = Object.freeze({
 export function targetFrom(input) {
   const provider = input?.provider ?? 'embedbandit';
   const id = String(input?.tmdbId ?? '');
-  if (!Object.hasOwn(PROVIDERS, provider) || !/^[1-9]\d{0,8}$/.test(id)) throw new Error('��ѡ����֧�ֵ���·����Ч��ӰƬ��š�');
+  if (!Object.hasOwn(PROVIDERS, provider) || !/^[1-9]\d{0,8}$/.test(id)) throw new Error('请选择已支持的线路和有效的影片编号。');
   return { provider, tmdbId: Number(id), pageUrl: PROVIDERS[provider].movie(id) };
 }
 export const cacheKey = target => `cache/${target.provider}/${target.tmdbId}`;
@@ -39,7 +39,7 @@ export function publicJob(job, now = Date.now()) {
   const { id, status, provider, tmdbId, createdAt, expiresAt, message } = job;
   const output = { id, status, provider, tmdbId, createdAt, expiresAt, message };
   if (status === 'ready') {
-    if (now >= job.mediaExpiresAt) return { ...output, status: 'expired', message: '��������ѹ��ڣ������½�����' };
+    if (now >= job.mediaExpiresAt) return { ...output, status: 'expired', message: '解析结果已过期，请重新解析。' };
     output.source = job.source;
     output.mediaExpiresAt = job.mediaExpiresAt;
   }
