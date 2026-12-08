@@ -2,19 +2,22 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 
-test('APK v1.7.3 targets the verified yqxxyy production site, not the legacy origin',()=>{
+test('APK v1.7.4 targets the verified yqxxyy production site, not the legacy origin',()=>{
   const gradle=fs.readFileSync('android/app/build.gradle','utf8');
   assert.match(gradle,/websiteUrl.*https:\/\/yqxxyy\.netlify\.app\//);
   assert.doesNotMatch(gradle,/yqxyy-r2\.netlify\.app/);
-  assert.match(gradle,/versionCode 35/);
-  assert.match(gradle,/versionName '1\.7\.3'/);
+  assert.match(gradle,/versionCode 36/);
+  assert.match(gradle,/versionName '1\.7\.4'/);
   assert.match(gradle,/buildConfigField 'String', 'APP_URL'/);
   assert.match(gradle,/R2_DATA_ORIGIN/);
 });
 
 test('Android WebView and native R2 interception consistently use APP_URL host',()=>{
   const java=fs.readFileSync('android/app/src/main/java/com/yqxyy/english/MainActivity.java','utf8');
-  assert.match(java,/browser\.loadUrl\(BuildConfig\.APP_URL\)/);
+  assert.match(java,/browser\.loadUrl\(Uri\.parse\(BuildConfig\.APP_URL\)/);
+  assert.match(java,/appendQueryParameter\("app_build"/);
+  assert.match(java,/browser\.clearCache\(true\)/);
+  assert.match(java,/file\.endsWith\("\/"\)/);
   assert.match(java,/R2PublicDataProxy\.intercept\(/);
   assert.match(java,/new R2DiskCache\(new File\(getCacheDir\(\), "r2-assets"\)\)/);
   assert.match(java,/r2DiskCache\)/);

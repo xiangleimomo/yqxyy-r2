@@ -91,6 +91,10 @@ jobs:
           mkdir -p android/app/src/main/assets/site
           cp -a dist/. android/app/src/main/assets/site/
           test -f android/app/src/main/assets/site/index.html
+          cmp js/video-study-catalog.js android/app/src/main/assets/site/js/video-study-catalog.js
+          grep -q 'name="source_type"' android/app/src/main/assets/site/js/video-study-catalog.js
+          grep -q 'name="source_url"' android/app/src/main/assets/site/js/video-study-catalog.js
+          grep -q 'v1-admin-core.js?v=174' android/app/src/main/assets/site/index.html
           test -f android/app/src/main/assets/site/js/mobile-caption-fullscreen.js
           test -f android/app/src/main/assets/site/css/unified-player.css
           test -f android/app/src/main/assets/site/css/landscape-navigation.css
@@ -156,7 +160,13 @@ jobs:
         working-directory: android
         run: gradle --no-daemon --stacktrace assembleDebug -PbuildSha="$GITHUB_SHA"
       - name: Prepare APK
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk YQXYY-Android.apk
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk YQXYY-Android.apk
+          unzip -p YQXYY-Android.apk assets/site/js/video-study-catalog.js > /tmp/apk-catalog.js
+          cmp js/video-study-catalog.js /tmp/apk-catalog.js
+          unzip -p YQXYY-Android.apk assets/site/index.html > /tmp/apk-index.html
+          cmp index.html /tmp/apk-index.html
+          zip -q YQXYY-Android.zip YQXYY-Android.apk
       - name: Upload test APK as artifact
         uses: actions/upload-artifact@v4
         with:
@@ -174,10 +184,10 @@ jobs:
           test -n "$VERSION"
           NOTES=$(printf 'Version: v%s\nCommit: %s\n\n安卓测试版；基于 GitHub 最新代码构建，课程资料仍从 R2 获取。\n安装包采用测试签名，跨次构建如提示签名不符需卸载旧测试版。' "$VERSION" "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "YQXYY-Android.apk" --clobber
+            gh release upload "$TAG" "YQXYY-Android.apk" "YQXYY-Android.zip" --clobber
             gh release edit "$TAG" --title "一起学英语 Android APP v$VERSION" --notes "$NOTES"
           else
-            gh release create "$TAG" "YQXYY-Android.apk" \
+            gh release create "$TAG" "YQXYY-Android.apk" "YQXYY-Android.zip" \
               --title "一起学英语 Android APP v$VERSION" \
               --notes "$NOTES" \
               --prerelease

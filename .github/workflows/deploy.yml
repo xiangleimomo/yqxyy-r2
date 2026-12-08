@@ -5,7 +5,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/deploy.yml']
+    paths:
+      - '.github/workflows/deploy.yml'
+      - 'js/video-study-catalog.js'
+      - 'assets/video-study/v1-admin-core.js'
+      - 'netlify/functions/video-study-upload.mjs'
+      - 'netlify/lib/video-study-bundle.mjs'
+      - 'netlify/functions/bili-cc-lab.mjs'
 
 permissions:
   contents: read
@@ -16,7 +22,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Deploy latest website to yqxxyy production 2026-11-30' || github.event.head_commit.message == 'Deploy PC third-party player isolation to yqxxyy' || github.event.head_commit.message == 'Deploy guest animation access to yqxxyy production' || github.event.head_commit.message == 'Deploy equal guest learning permissions to yqxxyy production' || github.event.head_commit.message == 'Deploy upgraded film English learning page to yqxxyy production')
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -49,6 +55,11 @@ jobs:
           node --check netlify/functions/source-explorer-api.js
           node --check source-lab/subtitle-service.cjs
           node tests/public-subtitles.test.cjs
+      - name: Verify video study course and subtitle bundle
+        run: |
+          node --check js/video-study-catalog.js
+          node --check netlify/functions/video-study-upload.mjs
+          node --test assets/video-study/v1-admin-core.test.cjs tests/video-study-bundle.test.mjs
       - name: Build static site
         run: npm run build
       - name: Deploy to yqxxyy production
@@ -56,3 +67,12 @@ jobs:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
           NETLIFY_SITE_ID: '502e6053-5171-454d-8806-2a5b7b3481ee'
         run: npx --yes netlify-cli@27.16.2 deploy --prod --build --context production --site "$NETLIFY_SITE_ID"
+
+      - name: Verify deployed video study assets and upload endpoint
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 "https://yqxxyy.netlify.app/js/video-study-catalog.js?verify=$GITHUB_SHA" -o /tmp/deployed-catalog.js
+          cmp js/video-study-catalog.js /tmp/deployed-catalog.js
+          STATUS=$(curl -sS -o /tmp/upload-status.json -w '%{http_code}' https://yqxxyy.netlify.app/.netlify/functions/video-study-upload)
+          test "$STATUS" = 405
+          node -e 'const d=require("/tmp/upload-status.json");if(d.error!=="Method not allowed")process.exit(1)'

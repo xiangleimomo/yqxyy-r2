@@ -121,6 +121,7 @@ public class MainActivity extends Activity {
                  route.startsWith("/assets/") || route.startsWith("/arcade/") ||
                  route.startsWith("/source-lab/")) file = route.substring(1);
         if (file == null) return null;
+        if (file.endsWith("/")) file += "index.html";
         try {
             InputStream stream = getAssets().open("site/" + file);
             String mime = "application/octet-stream";
@@ -358,7 +359,17 @@ public class MainActivity extends Activity {
                 Toast.makeText(this, "下载失败，请重试", Toast.LENGTH_SHORT).show();
             }
         });
-        browser.loadUrl(BuildConfig.APP_URL);
+        // On a new build, discard HTTP resource cache only. Retain login,
+        // DOM storage, cookies, learning data and the separate R2 disk cache.
+        android.content.SharedPreferences webBuild = getSharedPreferences("website_snapshot", MODE_PRIVATE);
+        String snapshot = BuildConfig.VERSION_NAME + ":" + BuildConfig.APP_BUILD_SHA;
+        if (!snapshot.equals(webBuild.getString("build", ""))) {
+            browser.clearCache(true);
+            webBuild.edit().putString("build", snapshot).apply();
+        }
+        browser.loadUrl(Uri.parse(BuildConfig.APP_URL).buildUpon()
+            .appendQueryParameter("app_build", BuildConfig.VERSION_NAME + "-" + BuildConfig.APP_BUILD_SHA)
+            .build().toString());
     }
 
     private void openExternally(Uri uri) {
