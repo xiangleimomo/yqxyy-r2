@@ -1,17 +1,13 @@
 name: Deploy yqxxyy to Netlify
-# Manual deploy of the verified yqxxyy project, independent of the old Netlify account.
-# The access token must belong to hanzhimin60's Netlify account.
+# Production deploy ONLY after explicit owner approval via workflow_dispatch.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/deploy.yml'
-      - 'js/video-study-catalog.js'
-      - 'assets/video-study/v1-admin-core.js'
-      - 'netlify/functions/video-study-upload.mjs'
-      - 'netlify/lib/video-study-bundle.mjs'
-      - 'netlify/functions/bili-cc-lab.mjs'
+    inputs:
+      owner_approved:
+        description: 'Owner explicitly approved this production deployment'
+        required: true
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -22,7 +18,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.owner_approved == true
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
