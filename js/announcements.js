@@ -10,12 +10,13 @@ window.SiteAnnouncements = {
   markRead(rows){const state=this.readState();for(const row of rows)state[row.id]=this.signature(row);localStorage.setItem(this.readKey(),JSON.stringify(state));this.refreshUnread(true);},
   async refreshUnread(force=false){
     const key=this.readKey();
-    if(this.unreadOwner!==key){this.unreadOwner=key;this.unreadLast=0;this.unreadPending=null;window.UtilityCounts?.badge('navAnnouncements',null,'公告：正在读取');}
-    if(this.unreadPending===key||(!force&&Date.now()-(this.unreadLast||0)<30000))return;
+    if(this.unreadOwner!==key){this.unreadOwner=key;this.unreadLast=0;this.unreadPending=null;this.unreadFollowup=null;window.UtilityCounts?.badge('navAnnouncements',null,'公告：正在读取');}
+    if(this.unreadPending===key){if(force)this.unreadFollowup=key;return;}
+    if(!force&&Date.now()-(this.unreadLast||0)<30000)return;
     this.unreadPending=key;
     try{const rows=(await this.rows()).filter(row=>this.active(row));if(key!==this.readKey())return;const state=this.readState(),count=rows.filter(row=>state[row.id]!==this.signature(row)).length;window.UtilityCounts?.badge('navAnnouncements',count,`公告：${count} 条未读`);this.unreadLast=Date.now();}
     catch{if(key===this.readKey())window.UtilityCounts?.badge('navAnnouncements',null,'公告：数量暂不可用');}
-    finally{if(this.unreadOwner===key)this.unreadPending=null;}
+    finally{if(this.unreadOwner===key){this.unreadPending=null;if(this.unreadFollowup===key){this.unreadFollowup=null;this.refreshUnread(true);}}}
   },
   async rows(admin=false) {
     if(this.local()) { try { const rows=JSON.parse(localStorage.getItem(this.key)||'[]'); return Array.isArray(rows)?rows:[]; } catch { return []; } }

@@ -2,7 +2,7 @@ window.SFMedals={
  app:null,state:null,uid:null,generation:0,urls:new Set(),timer:null,
  e(value){return this.app.escapeHtml(String(value??''));},
  async rpc(action,payload={}){
-   const reads=['dashboard','resources','templates','work_list','movie_questions','issued','admin','available'];
+   const reads=['dashboard','resources','templates','work_list','issued','admin','available'];
    if(!reads.includes(action))return this.callRPC(action,payload);
    const cloud=window.SFCloud,uid=cloud?.user?.id,client=cloud?.client;
    if(this.readOwner!==uid||this.readClient!==client||!this.readFlights){this.readOwner=uid;this.readClient=client;this.readFlights=new Map();}
@@ -26,8 +26,15 @@ window.SFMedals={
  async hydrate(root){
   const run=this.generation,uid=window.SFCloud?.user?.id;if(!uid)return;
   let headers;try{headers=await this.sessionHeaders();}catch{return;}
+  if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;
+  const assets=new Map();
   const nodes=[...root.querySelectorAll('[data-medal-asset]')];let index=0;
-  const worker=async()=>{while(index<nodes.length){const node=nodes[index++];if(node.dataset.medalLoading||node.dataset.medalLoaded)continue;node.dataset.medalLoading='1';try{const response=await fetch(window.STORYFOX_SUPABASE.url+'/functions/v1/medals-assets?id='+encodeURIComponent(node.dataset.medalAsset)+(node.hasAttribute('data-full')?'':'&size=thumb'),{headers,cache:'no-store',signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error();const blob=await response.blob();if(run!==this.generation||window.SFCloud?.user?.id!==uid||!node.isConnected)continue;const url=URL.createObjectURL(blob);this.urls.add(url);node.dataset.medalLoaded='1';delete node.dataset.medalLoading;node.src=url;}catch{if(node.isConnected){const fallback=document.createElement('span');fallback.className='medal-image-unavailable';fallback.textContent='图片暂不可用';node.replaceWith(fallback);}}}};
+  const worker=async()=>{while(index<nodes.length){const node=nodes[index++];if(node.dataset.medalLoading||node.dataset.medalLoaded)continue;node.dataset.medalLoading='1';try{
+   if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;
+   const key=node.dataset.medalAsset+(node.hasAttribute('data-full')?'':'&size=thumb');
+   let job=assets.get(key);
+   if(!job){job=(async()=>{const response=await fetch(window.STORYFOX_SUPABASE.url+'/functions/v1/medals-assets?id='+encodeURIComponent(node.dataset.medalAsset)+(node.hasAttribute('data-full')?'':'&size=thumb'),{headers,cache:'no-store',signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error();const blob=await response.blob();if(run!==this.generation||window.SFCloud?.user?.id!==uid)return null;const url=URL.createObjectURL(blob);this.urls.add(url);return url;})();assets.set(key,job);}
+   const url=await job;if(!url||run!==this.generation||window.SFCloud?.user?.id!==uid||!node.isConnected)continue;node.dataset.medalLoaded='1';delete node.dataset.medalLoading;node.src=url;}catch{if(node.isConnected){const fallback=document.createElement('span');fallback.className='medal-image-unavailable';fallback.textContent='图片暂不可用';node.replaceWith(fallback);}}}};
   await Promise.all(Array.from({length:Math.min(4,nodes.length)},worker));
  },
  nav(mode){const parent=this.state?.role==='parent'||this.state?.admin;return `<nav class="book-reading-tabs medal-nav">${[['works','作品徽章馆'],['wall','荣誉纪念章墙'],...(parent?[['workshop','奖章工坊'],['mine','我的设计'],['collections','我的收藏'],['award','给孩子颁章'],['issued','颁发记录']]:[]),...(this.state?.admin?[['admin','管理后台']]:[])].map(([key,label])=>`<a href="#/honors/${key}"${mode===key?' aria-current="page"':''}>${label}</a>`).join('')}</nav><p id="medalNotice" role="status" aria-live="polite"></p>`;},

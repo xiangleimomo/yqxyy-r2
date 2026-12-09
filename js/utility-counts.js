@@ -34,9 +34,10 @@ window.UtilityCounts = {
   async refreshHonors(force=false){
     const uid=window.SFCloud?.user?.id||null,child=uid?sessionStorage.getItem('sf-medal-child:'+uid)||'':'';
     const key=JSON.stringify([uid,child]);
-    if(this.owner!==key){this.owner=key;this.last=0;this.pending=null;this.badge('navHonors',uid?null:0,uid?'我的荣誉馆：正在读取':'我的荣誉馆：已获得 0 枚');}
+    if(this.owner!==key){this.owner=key;this.last=0;this.pending=null;this.followup=null;this.badge('navHonors',uid?null:0,uid?'我的荣誉馆：正在读取':'我的荣誉馆：已获得 0 枚');}
     if(!uid||!window.SFCloud?.client)return;
-    if(this.pending===key||(!force&&Date.now()-(this.last||0)<60000))return;
+    if(this.pending===key){if(force)this.followup=key;return;}
+    if(!force&&Date.now()-(this.last||0)<60000)return;
     this.pending=key;
     try{
       const rpc=async payload=>{if(window.SFMedals?.rpc)return window.SFMedals.rpc('dashboard',payload);const {data,error}=await window.SFCloud.client.rpc('sf_medals',{p_action:'dashboard',p_payload:payload});if(error)throw error;return data;};
@@ -45,6 +46,6 @@ window.UtilityCounts = {
       if(this.owner!==key||window.SFCloud?.user?.id!==uid)return;
       const total=this.totalHonors(state);this.badge('navHonors',total,`我的荣誉馆：已获得 ${total} 枚徽章和荣誉纪念章`);this.last=Date.now();
     }catch{if(this.owner===key)this.badge('navHonors',null,'我的荣誉馆：数量暂不可用');}
-    finally{if(this.owner===key)this.pending=null;}
+    finally{if(this.owner===key){this.pending=null;if(this.followup===key){this.followup=null;this.refreshHonors(true);}}}
   }
 };

@@ -34,7 +34,7 @@ window.SFFamily = {
    const uid=window.SFCloud?.user?.id,client=window.SFCloud?.client;
    if(action!=='dashboard'){
     const data=await this.callRPC(action,payload);
-    if(!['task_progress','records','invite'].includes(action)){this.dashboardFlight=null;this.reminderAt=0;}
+    if(!['task_progress','records','invite'].includes(action)){this.dashboardFlight=null;this.reminderAt=0;this.reminderVersion++;}
     return data;
    }
    const existing=this.dashboardFlight;
@@ -117,7 +117,7 @@ window.SFFamily = {
   try{
    const [data,rewards]=await Promise.all([this.rpc('dashboard'),this.assignmentRewards()]);if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;const rewardByAssignment=new Map(rewards.map(row=>[row.assignment_id,row]));data.assignments.forEach(row=>Object.assign(row,rewardByAssignment.get(row.id)));
    data.assignments.forEach(a=>a.modules.sort((x,y)=>Object.keys(this.labels).indexOf(x)-Object.keys(this.labels).indexOf(y)));
-   this.data=data;this.uid=uid;this.reminderVersion++;this.updateReminder();
+   this.data=data;this.uid=uid;this.reminderVersion++;this.reminderAt=Date.now();this.updateReminder();
    const parent=data.profile?.role==='parent',active=data.links.filter(l=>l.status==='active');
    root.innerHTML=`<section class="family-shell homework-inbox"><div class="family-hero"><div><span>HOMEWORK</span><h1>打卡作业</h1><p>${data.profile?e(data.profile.name)+' · ':''}每条作业里，上面是家长布置的内容，下面是孩子的完成情况和反馈。</p></div><div class="family-actions"><button class="btn secondary" id="familyRefresh">刷新 / Refresh</button><button class="btn secondary" data-family-settings>账号与绑定设置</button></div></div><div id="familyNotice" role="status" aria-live="polite"></div>${!data.profile?'<section class="family-panel"><h2>先在账户中设置身份</h2><p>一个账号对应一个身份。请在“我的账户”中选择家长或孩子，并完成亲子绑定。</p><button class="btn" data-family-settings>打开账号设置</button></section>':`${!active.length?'<section class="family-panel"><p>还没有已确认的亲子绑定，请在账户设置里完成绑定后使用作业功能。</p><button class="btn" data-family-settings>去绑定账号</button></section>':''}${parent&&active.length?`<details class="family-panel homework-compose" ${!data.assignments.length?'open':''}><summary>✉ 布置新作业</summary><div class="homework-compose-body">${this.assignmentForm(active)}</div></details>`:''}<section class="family-panel"><div class="family-section-head"><h2>作业往来</h2><div class="family-filters">${parent?`<select id="familyChildFilter" aria-label="按孩子筛选"><option value="all">全部孩子</option>${active.map(l=>`<option value="${e(l.child_id)}">${e(l.name)}</option>`).join('')}</select>`:''}<select id="familyStatusFilter" aria-label="按作业状态筛选"><option value="all">全部状态</option><option value="todo">待完成</option><option value="submitted">待确认</option><option value="approved">已完成</option><option value="cancelled">已取消</option></select></div></div><div id="familyAssignments" class="family-assignments"></div></section>${parent&&active.length?`<details class="family-panel homework-history"><summary>查看孩子的课程学习记录</summary><div class="family-section-head"><p>选择孩子查看学习操作与历史完成情况。</p><select id="familyRecordsChild" aria-label="选择孩子查看学习记录"><option value="">选择孩子</option>${active.map(l=>`<option value="${e(l.child_id)}">${e(l.name)}</option>`).join('')}</select></div><div id="familyRecords"></div></details>`:''}`}</section>`;
    root.querySelector('#familyRefresh').onclick=ev=>this.action(ev.currentTarget,async()=>{await this.flush();await this.render(app);});
