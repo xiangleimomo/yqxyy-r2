@@ -65,8 +65,8 @@ async function main(){
  const report={status:'started',items:[]};
  try{
   const manual=process.env.OUTBOX_PATH||'';
-  const paths=manual?[manual]:execFileSync('git',['diff','--name-only','--diff-filter=A','HEAD^','HEAD','--','automation/video-study/outbox/'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
-  if(!paths.length)throw Error('No newly reviewed outbox item');
+  const paths=manual?[manual]:execFileSync('git',['diff','--name-only','--diff-filter=AM','HEAD^','HEAD','--','automation/video-study/outbox/'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+  if(!paths.length)throw Error('No newly added or updated reviewed outbox item');
   const store=await makeR2(process.env,fetch);
   const publicRead=async (key,body)=>{for(let i=0;i<3;i++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+sha(body).slice(0,20),{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}await new Promise(r=>setTimeout(r,1500))}throw Error('Public R2 readback failed for '+key)};
   for(const path of paths){
