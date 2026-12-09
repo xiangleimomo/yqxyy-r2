@@ -11,7 +11,7 @@ window.SFFamily = {
  },
  reset(){this.identityEpoch=(this.identityEpoch||0)+1;this.dashboardFlight=null;this.reminderAt=0;this.reminderVersion++;this.clearReminder();this.generation++;this.settingsVersion++;document.getElementById('familyAccountSettings')?.replaceChildren();this.data=null;this.uid=null;this.lastError='';clearTimeout(this.timer);},
  identitySwitch(){this.reset();if(this.isPage())this.app.el().innerHTML='<section class="family-shell"><p role="status">正在切换账号，读取对应家庭数据…</p></section>';},
- stop(){this.generation++;clearTimeout(this.timer);},
+ stop(){this.generation++;this.renderPending=null;clearTimeout(this.timer);},
  accountChanged(){this.reset();this.refreshReminder().then(()=>this.flush());},
  clearReminder(){const box=document.getElementById('homeworkReminder'),badge=document.getElementById('homeworkBadge');if(box){box.hidden=true;box.replaceChildren();}if(badge){badge.hidden=true;badge.textContent='';}},
  pendingHomework(){const uid=window.SFCloud?.user?.id;return uid&&this.uid===uid&&this.data?.profile?.role==='child'?(this.data.assignments||[]).filter(a=>a.child_id===uid&&['assigned','revision'].includes(a.status)):[];},

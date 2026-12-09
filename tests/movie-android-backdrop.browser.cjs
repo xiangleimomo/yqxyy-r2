@@ -24,7 +24,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict');
       window.Hls=Hls;
       window.MediaShelf={bindCards(){},bindPlayer(){},record(){},card(){return '';},movieFilm(){return {};}};
       document.documentElement.classList.add('sf-android-app');
-      window.MovieClassroom.getLibrary=async()=>({
+      window.MovieClassroom.buildLibrary=window.MovieClassroom.getLibrary=async()=>({
         series:[{films:[['test-film','Test film','测试电影']]}],
         playableById:new Map([['test-film',{
           id:'test-film',title:'Test film',titleZh:'测试电影',tmdbId:9502,tmdbTitle:'Test film',

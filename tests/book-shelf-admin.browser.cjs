@@ -10,7 +10,7 @@ const path=require('node:path');
   await page.evaluate(()=>{
    window.rows=[];window.fail=false;window.admin=true;
    const books=['one','two','three'].map(id=>({id,title:id,sourceUrl:'https://u.pone.rs/test.pdf'}));
-   window.BookReader={library:async()=>books,readingNavigation:()=>''};
+   window.BookReader={library:async()=>books,shelfLibrary:async()=>books,shelfBase:()=> '#/reading',shelfLabel:()=> '绘本',readingNavigation:()=>''};
    window.SFCloud={isAdmin:()=>window.admin,client:{auth:{getUser:async()=>({data:{user:{app_metadata:{site_admin:window.admin}}}}),getSession:async()=>({data:{session:{access_token:'test'}}})},from:()=>({upsert:batch=>({select:async()=>{if(window.fail)return {error:{message:'offline'}};window.rows.push(batch);return {data:batch};}})})}};
    window.testApp={el:()=>document.getElementById('app'),escapeHtml:value=>value.replace(/[&<>"']/g,'')};
    return BookAdmin.render(testApp);

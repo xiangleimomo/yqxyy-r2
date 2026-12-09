@@ -21,7 +21,7 @@ const fs=require('fs'),assert=require('assert');
   window.Hls=Hls;window.MediaShelf={bindCards(){},bindPlayer(){},record(){},card(){return '';},movieFilm(){return {};}};
   const movie={id:'film',titleZh:'测试电影',backdropUrl:'https://example.test/backdrop.jpg',embedUrl:'https://example.test/embed',playerMode:'dulo',directSources:[{url:'https://example.test/full.m3u8',label:'完整电影直链'},{url:'https://example.test/backup.m3u8',label:'备用直链'}]};
   window.app={el:()=>document.getElementById('app'),escapeHtml:s=>String(s),subtitleControls:App.subtitleControls,subtitlePreferences:App.subtitlePreferences,applySubtitlePreferences:App.applySubtitlePreferences};
-  MovieClassroom.getLibrary=async()=>({series:[{films:[['film','Film','测试电影']]}],playableById:new Map([['film',movie]])});
+  MovieClassroom.buildLibrary=MovieClassroom.getLibrary=async()=>({series:[{films:[['film','Film','测试电影']]}],playableById:new Map([['film',movie]])});
   return MovieClassroom.renderWatch(app,'film');
  });
  assert.equal(await page.locator('video').count(),1);assert.equal(await page.evaluate(()=>loadedMovie),'https://example.test/full.m3u8');
