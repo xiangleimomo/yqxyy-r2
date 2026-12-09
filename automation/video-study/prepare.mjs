@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import A from '../../assets/video-study/v1-admin-core.js';
 import {boundedText,isPone,isTask,isCourse,sha,validateManifest,validateTrack} from '../../supabase/functions/video-study-source/protocol.mjs';
 
@@ -29,9 +30,10 @@ function time(ms){
 
 function transcript(aligned){
   return aligned.map(c=>{
-    const lines=[`[${c.id}] ${time(c.start_ms)} --> ${time(c.end_ms)}`,`EN: ${c.en.replace(/\\r?\\n/g,'\\n   ')}`,`ZH: ${c.zh?c.zh.replace(/\\r?\\n/g,'\\n   '):'[待补译 / 未对齐]'}`];
-    return lines.join('\\n');
-  }).join('\\n\\n')+'\\n';
+    const en=String(c.en).replace(/\r?\n/g,'\n   ');
+    const zh=c.zh?String(c.zh).replace(/\r?\n/g,'\n   '):'[待补译 / 未对齐]';
+    return '['+c.id+'] '+time(c.start_ms)+' --> '+time(c.end_ms)+'\nEN: '+en+'\nZH: '+zh;
+  }).join('\n\n')+'\n';
 }
 
 export async function prepareTask(request,http=fetch){
@@ -68,19 +70,19 @@ export async function prepareTask(request,http=fetch){
     'source.json':rawManifest,
     'en.json':rawEn,
     ...(rawZh!==null?{'zh.json':rawZh}:{}),
-    'prepared.json':JSON.stringify(prepared,null,2)+'\\n',
-    'aligned.json':JSON.stringify(aligned,null,2)+'\\n',
+    'prepared.json':JSON.stringify(prepared,null,2)+'\n',
+    'aligned.json':JSON.stringify(aligned,null,2)+'\n',
     'aligned.txt':transcript(aligned),
     'README.md':[
       '# 视频精读原始素材包',
       '',
-      `- 课程：${request.title_zh}`,
-      `- 课程编号：${request.course_id}`,
-      `- 任务编号：${request.task_id}`,
-      `- 视频来源：${manifest.meta.video.type} / ${manifest.meta.video.url}`,
-      `- 英文字幕：${en.length} 条`,
-      `- 中文字幕：${zh.length} 条`,
-      `- 时间轴对齐：${matched}/${en.length} 条英文字幕有对应中文`,
+      '- 课程：'+request.title_zh,
+      '- 课程编号：'+request.course_id,
+      '- 任务编号：'+request.task_id,
+      '- 视频来源：'+manifest.meta.video.type+' / '+manifest.meta.video.url,
+      '- 英文字幕：'+en.length+' 条',
+      '- 中文字幕：'+zh.length+' 条',
+      '- 时间轴对齐：'+matched+'/'+en.length+' 条英文字幕有对应中文',
       '',
       '## 文件说明',
       '- source.json：Pone 原始素材清单。',
@@ -95,7 +97,7 @@ export async function prepareTask(request,http=fetch){
       '- 完整原始字幕只用于本次制作，不得提交到 Git 仓库；Git 只提交审核通过的教学课件 outbox。',
       '- 当前长视频分段教学尚未实现，不得将局部字幕描述为完整影片内容。',
       ''
-    ].join('\\n')
+    ].join('\n')
   };
   return {prepared,files};
 }
@@ -105,7 +107,7 @@ function requestPaths(){
   if(manual)return [manual];
   try{
     return execFileSync('git',['diff','--name-only','--diff-filter=AM','HEAD^','HEAD','--',REQUEST_DIR],{encoding:'utf8'})
-      .split(/\\r?\\n/).map(x=>x.trim()).filter(x=>x.endsWith('.json'));
+      .split(/\r?\n/).map(x=>x.trim()).filter(x=>x.endsWith('.json'));
   }catch{return [];}
 }
 
@@ -120,24 +122,24 @@ async function main(){
       const request=JSON.parse(await fs.readFile(requestPath,'utf8'));
       validateRequest(request);
       if(path.basename(requestPath)!==request.task_id+'.json')throw Error('Request filename must match task_id');
-      const {prepared,files}=await prepareTask(request);
+      const result=await prepareTask(request);
       const dir=path.join(OUT_DIR,request.task_id);
       await fs.mkdir(dir,{recursive:true});
-      for(const [name,body] of Object.entries(files))await fs.writeFile(path.join(dir,name),body,'utf8');
-      report.items.push({task_id:request.task_id,course_id:request.course_id,title_zh:request.title_zh,status:'prepared',files:Object.keys(files),counts:prepared.counts,alignmentRatio:prepared.alignmentRatio});
+      for(const [name,body] of Object.entries(result.files))await fs.writeFile(path.join(dir,name),body,'utf8');
+      report.items.push({task_id:request.task_id,course_id:request.course_id,title_zh:request.title_zh,status:'prepared',files:Object.keys(result.files),counts:result.prepared.counts,alignmentRatio:result.prepared.alignmentRatio});
     }
     report.status='prepared';
   }catch(e){report.status='failed';report.errors.push(String(e?.message||e).slice(0,500));process.exitCode=1;}
   finally{
     await fs.mkdir('/tmp',{recursive:true});
-    await fs.writeFile(REPORT,JSON.stringify(report,null,2)+'\\n');
+    await fs.writeFile(REPORT,JSON.stringify(report,null,2)+'\n');
     if(process.env.GITHUB_STEP_SUMMARY){
-      const lines=['# 视频精读原始素材采集',`结果：${report.status}`,''];
-      for(const item of report.items)lines.push(`- ${item.title_zh}（${item.task_id}）：${item.status}；EN ${item.counts.en} 条，ZH ${item.counts.zh} 条，对齐 ${item.counts.aligned} 条`);
+      const lines=['# 视频精读原始素材采集','结果：'+report.status,''];
+      for(const item of report.items)lines.push('- '+item.title_zh+'（'+item.task_id+'）：'+item.status+'；EN '+item.counts.en+' 条，ZH '+item.counts.zh+' 条，对齐 '+item.counts.aligned+' 条');
       for(const error of report.errors)lines.push('- 错误：'+error);
-      await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,lines.join('\\n')+'\\n');
+      await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
     }
     console.log(JSON.stringify(report,null,2));
   }
 }
-if(process.argv[1]&&path.resolve(process.argv[1])===path.resolve(new URL(import.meta.url).pathname))await main();
+if(process.argv[1]&&path.resolve(process.argv[1])===path.resolve(fileURLToPath(import.meta.url)))await main();
