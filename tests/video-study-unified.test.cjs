@@ -168,7 +168,7 @@ test('Embedded lesson hides redundant header fullscreen and course settings only
 
 test('Published lesson uses cached catalogue and never flashes course import',()=>{
  const app=read('assets/video-study/v1-app.js'),catalog=read('js/video-study-catalog.js'),storage=read('assets/video-study/v1-storage.js');
- assert.match(catalog,/Promise\.allSettled\(\[legacyRows\(false\),window\.VSStorage\.readCatalog\(\)\]\)/);
+ assert.match(catalog,/Promise\.allSettled\(\[publicLegacyRows\(\),window\.VSStorage\.readCatalog\(\)\]\)/);
  assert.match(catalog,/const fresh=!isPreview&&freshRows\(\)/);
  assert.match(catalog,/if\(ready\)draw\(\)/);
  assert.match(catalog,/prefetchLesson\(row\)/);

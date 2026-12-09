@@ -20,6 +20,15 @@ window.MovieLibrary={
   episodeCache:new Map(),
   episodePending:new Map(),
   async catalog(){
+    if(window.PublicCatalog){
+      try{
+        const rows=(await Promise.all(Object.keys(this.categories).map(category=>window.PublicCatalog.read('movies-'+category)))).flat();
+        return rows.sort((a,b)=>Number(a.sort_order||0)-Number(b.sort_order||0)||String(a.id).localeCompare(String(b.id)));
+      }catch(error){console.warn('R2 movie catalogue unavailable; using live public view',error);}
+    }
+    return this.databaseCatalog();
+  },
+  async databaseCatalog(){
     const client=window.SFCloud?.client;
     const config=window.STORYFOX_SUPABASE;
     if(!client&&(!config?.publishableKey||!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.url||'')))return [];
@@ -188,6 +197,7 @@ window.MovieLibrary={
     return promise;
   },
   invalidate(){
+    window.PublicCatalog?.preferLive(Object.keys(this.categories).map(category=>'movies-'+category));
     this.cacheVersion++;
     this.cache=null;
     this.pending=null;

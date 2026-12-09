@@ -1,0 +1,6 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const load=(fetch)=>{const window={};vm.runInNewContext(fs.readFileSync('js/public-catalog.js','utf8'),{window,fetch,AbortSignal,Date,Map,Set,Object,Array,console});return window.PublicCatalog;};
+const envelope=(group,data)=>({schemaVersion:1,group,version:'a'.repeat(64),data});
+const response=(body)=>({ok:true,status:200,headers:{get:()=>null},json:async()=>body});
+test('valid empty catalogue is cached and concurrent requests are merged',async()=>{let count=0;const api=load(async()=>{count++;return response(envelope('movies-animation',[]));});const [a,b]=await Promise.all([api.read('movies-animation'),api.read('movies-animation')]);assert.equal(a.length,0);assert.equal(b.length,0);await api.read('movies-animation');assert.equal(count,1);api.preferLive(['movies-animation']);await assert.rejects(api.read('movies-animation'));assert.equal(count,1);});
+test('invalid data is never cached and ownership metadata is rejected',async()=>{let count=0;const api=load(async()=>{count++;return response(envelope('books',{rows:[{id:'a',content_kind:'book',owner_id:'private'}],shelf:[]}));});await assert.rejects(api.read('books'));await assert.rejects(api.read('books'));assert.equal(count,2);});

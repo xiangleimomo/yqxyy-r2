@@ -8,16 +8,17 @@ window.VideoStudyCatalog=(()=>{
  let catalogSnapshot=null,catalogFlight=null,catalogIssue="",catalogEpoch=0;
  function cachedPublicR2(){try{const x=JSON.parse(sessionStorage.getItem(publicCacheKey)||"null");return x&&Date.now()-x.at<300000&&Array.isArray(x.items)?x.items.filter(r=>r.status==="published"&&window.VSStorage.isR2(r.course_path)):[]}catch{return []}}
  function savePublicR2(items){try{sessionStorage.setItem(publicCacheKey,JSON.stringify({at:Date.now(),items:items.filter(x=>x.status==="published")}))}catch{}}
- function invalidateCatalogue(){catalogEpoch++;catalogSnapshot=null;catalogFlight=null;catalogIssue="";try{sessionStorage.removeItem(publicCacheKey)}catch{}}
+ function invalidateCatalogue(){window.PublicCatalog?.preferLive(['video-study-legacy']);catalogEpoch++;catalogSnapshot=null;catalogFlight=null;catalogIssue="";try{sessionStorage.removeItem(publicCacheKey)}catch{}}
  function catalogueScope(){return cloud()?.user?.id||"guest"}
  function cachedRows(){return catalogSnapshot?.scope===catalogueScope()?catalogSnapshot.items:cachedPublicR2()}
  function freshRows(){return catalogSnapshot?.scope===catalogueScope()&&Date.now()-catalogSnapshot.at<catalogSnapshot.ttl?catalogSnapshot.items:null}
  async function legacyRows(admin){const c=cloud()?.client;if(!c)throw Error("旧课程目录暂不可用");let q=c.from("video_study_catalog").select("*");if(!admin)q=q.eq("status","published");q=q.order("sort_order",{ascending:true}).order("updated_at",{ascending:false});if(typeof q.abortSignal==="function")q=q.abortSignal(AbortSignal.timeout(8000));const r=await q;if(r.error)throw r.error;return r.data||[]}
+ async function publicLegacyRows(){if(window.PublicCatalog)try{return await window.PublicCatalog.read('video-study-legacy')}catch(e){console.warn('R2 legacy catalogue unavailable; using live view',e)}return legacyRows(false)}
  function mergeRows(legacy,published,admin){const ids=new Set(legacy.map(x=>x.id));return [...legacy,...published.filter(x=>!ids.has(x.id)&&(admin||x.status==="published"))]}
  async function rows(admin=false){if(admin){const [legacy,published]=await Promise.all([legacyRows(true),window.VSStorage.readCatalog()]);return mergeRows(legacy,published,true)}
   const fresh=freshRows();if(fresh)return fresh;const scope=catalogueScope(),epoch=catalogEpoch;
   if(catalogFlight?.scope===scope&&catalogFlight.epoch===epoch)return catalogFlight.promise;
-  const promise=(async()=>{const [legacy,r2]=await Promise.allSettled([legacyRows(false),window.VSStorage.readCatalog()]);const errors=[legacy,r2].filter(x=>x.status==="rejected");if(errors.length===2)throw Error("课程目录读取失败，请检查网络后重试");const result=mergeRows(legacy.status==="fulfilled"?legacy.value:[],r2.status==="fulfilled"?r2.value:[],false);
+  const promise=(async()=>{const [legacy,r2]=await Promise.allSettled([publicLegacyRows(),window.VSStorage.readCatalog()]);const errors=[legacy,r2].filter(x=>x.status==="rejected");if(errors.length===2)throw Error("课程目录读取失败，请检查网络后重试");const result=mergeRows(legacy.status==="fulfilled"?legacy.value:[],r2.status==="fulfilled"?r2.value:[],false);
    if(epoch===catalogEpoch&&scope===catalogueScope()){catalogIssue=errors.length?"部分课程暂未读取，稍后可刷新重试。":"";if(r2.status==="fulfilled")savePublicR2(r2.value);catalogSnapshot={scope,items:result,at:Date.now(),ttl:errors.length?5000:catalogTTL}}
    return result
   })();catalogFlight={scope,epoch,promise};try{return await promise}finally{if(catalogFlight?.promise===promise)catalogFlight=null}
