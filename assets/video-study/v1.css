@@ -203,3 +203,43 @@
 .usage-original .usage-mark{color:#4b2758;background:#e9d8ec;border-radius:3px;font-weight:700}
 .study-grammar-body .usage-section{margin:0}
 .study-grammar-body .usage-explanation{background:transparent;padding:0}
+
+@media(max-width:740px){
+ .study:has(.study-mobile-words) #toolbar{position:relative;z-index:2;background:#efefef;border:0;padding:12px 16px;gap:12px}
+ .word-filter-button{border:2px solid var(--purple);border-radius:30px;color:var(--purple);font-weight:600;background:white;padding:10px 18px}
+ .word-sort-wrap{position:relative}.word-sort-wrap>.study-icon-btn{background:white}
+ .word-sort-menu{position:absolute;top:calc(100% + 8px);left:0;width:200px;background:white;border-radius:13px;box-shadow:0 5px 20px #0003;z-index:10;overflow:hidden}
+ .word-sort-menu button{display:block;width:100%;text-align:left;border:0;border-radius:0;padding:14px 16px}
+ .word-list-card{display:flex;align-items:flex-start;gap:8px;background:white;border-radius:10px;padding:17px 13px;margin:0 3px 12px}
+ .word-list-main{flex:1;min-width:0;cursor:pointer}.word-list-main .word-title{display:block;font-size:19px;font-weight:700;color:#292929;overflow-wrap:anywhere}
+ .word-list-meaning{font:400 15px/1.6 var(--study-zh-font);color:#333;margin-top:12px}
+ #studySheet.word-filter-dialog{inset:0;margin:auto;width:calc(100% - 44px);max-width:450px;max-height:85dvh;border-radius:15px;background:white;padding:18px}
+ .word-filter-dialog .study-sheet-head{justify-content:center}.word-filter-dialog #studySheetBody{position:relative;padding:5px 0}
+ .word-reset{display:block;margin-left:auto;border:0;color:var(--purple);padding:4px 8px}
+ .word-check{display:flex;align-items:center;gap:12px;border-bottom:1px solid #eee;padding:12px 2px;font-size:15px}
+ .word-check input{width:19px;height:19px;accent-color:var(--purple)}
+ .word-filter-section{margin-top:20px}.word-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+ .word-chips button{border:0;padding:8px 7px;background:white;border-radius:5px}.word-chips button.on{background:#280644;color:white}
+ .word-confirm{display:block;margin:24px auto 0;min-width:100px;border-radius:25px}
+ .study:has(.study-mobile-shadow) #toolbar,.study:has(.study-mobile-quiz) #toolbar{display:none}
+ #content.study-mobile-shadow{padding:12px 16px;min-height:0}
+ .sub.shadow-cue{background:transparent;border:0;margin:0 0 24px;padding:20px 16px;cursor:pointer;border-radius:12px}
+ .sub.shadow-cue.active{background:white}.shadow-cue .zh{color:#999}
+ #studyBottom.shadow-bottom{background:#efefef;border:0;padding:0 15px 12px}
+ .shadow-panel{background:#fff;border-radius:12px;padding:8px 12px 10px;box-shadow:0 1px 12px #0001}
+ .shadow-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:9px}
+ .shadow-modes{display:flex;background:#efefef;border-radius:24px;padding:3px}.shadow-modes button{border:0;background:transparent;border-radius:20px;padding:9px 13px;font-size:13px;white-space:nowrap}.shadow-modes button.on{background:white;color:#292929;font-weight:600}
+ .shadow-top select{min-width:0;max-width:110px;border:0;background:transparent;font-size:12px;color:#777}
+ .shadow-control-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .shadow-control-grid button{height:62px;width:100%;border-radius:12px;background:#e4e4e4;border:0;color:#292929;font-size:13px}
+ .shadow-control-grid .shadow-record{background:linear-gradient(120deg,#6634ad,#993da3);color:white}.shadow-record.recording{background:#b13d60}
+ .shadow-control-grid button:disabled{opacity:.42}.shadow-status:not(:empty){font-size:12px;color:#777;padding:7px 0 0}
+ .quiz-menu-card{display:flex;align-items:center;gap:12px;width:100%;background:#fff;border:0;border-radius:8px;text-align:left;padding:16px 12px;margin-bottom:11px}
+ .quiz-menu-card strong{flex:1;font-size:16px;color:#292929}.quiz-menu-card svg{width:25px;height:25px;stroke:var(--purple);flex-shrink:0}.quiz-menu-card svg:last-child{transform:rotate(-90deg);stroke:#888;width:18px}
+ #quiz.word-match-quiz{background:white;padding:18px 24px}
+ .match-title{text-align:center;margin:32px 0;font-size:15px;color:#888}
+ .word-match-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ .word-match-column{display:flex;flex-direction:column;gap:14px}
+ .word-match-tile{background:#f1f1f1;border:0;min-height:83px;padding:12px 8px;border-radius:12px;font-size:16px;overflow-wrap:anywhere}
+ .word-match-tile.on{background:#e5d7ee;color:#4d286d}.word-match-tile.passed{opacity:.4;color:#6e6e6e;background:#e8e8e8}
+}

@@ -116,3 +116,10 @@ test('Grammar curriculum references are not invented from internal point IDs',()
  assert.equal(C.grammarReference({point_id:'g03',curriculum_point_id:'L1-09'}),null);
  assert.deepEqual(C.grammarReference({point_id:'L1-09',point_name:'情态动词Can'}),{id:'L1-09',name:'情态动词Can'});
 });
+test('Mobile words filter and sort reviewed vocabulary, with no invented exam levels',()=>{
+ const C=require('../assets/video-study/v1-core.js'),words=[{id:'a',lemma:'atom',cefr:'B1',meaning_zh:'原子'},{id:'b',lemma:'give up',type:'phrase',cefr:'A2',meaning_zh:'放弃'},{id:'c',lemma:'core',meaning_zh:'核心'}],filter={saved:true,phrases:true,featured:true,levels:[],exam:[]};
+ assert.deepEqual(C.filterStudyWords(words,[],filter,'easy').map(w=>w.id),['b','a','c']);
+ assert.deepEqual(C.filterStudyWords(words,[],{...filter,exam:['toeic']},'az'),[]);
+ assert.equal(C.matchingWords([...words,words[0]]).length,3);
+ const app=read('assets/video-study/v1-app.js');assert.match(app,/if\(phoneStudy\(\)\)return renderMobileWords/);assert.match(app,/if\(phoneStudy\(\)\)return renderMobileShadow/);assert.match(app,/function drawWordMatch/);assert.match(app,/m\.pairs\.slice\(m\.round\*5,m\.round\*5\+5\)/);
+});
