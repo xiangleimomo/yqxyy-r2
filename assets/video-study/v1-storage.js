@@ -21,14 +21,6 @@ async function readPack(path){
  if(!r.ok)throw Error("课程资源读取失败 HTTP "+r.status);
  return root.VSCore.validate(await r.json());
 }
-async function upload(payload,token){
- if(!token)throw Error("请先登录管理员账号");
- const r=await fetch(endpoint,{method:"POST",headers:{apikey:key,Authorization:"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(payload),signal:AbortSignal.timeout(130000)});
- let d;try{d=await r.json()}catch{throw Error("课程存储服务异常 HTTP "+r.status)}
- if(!r.ok)throw Error(d.error||"课程存储失败 HTTP "+r.status);
- if(!validPath(d.path))throw Error("课程存储返回地址不合法");
- return d;
-}
 async function submitSource(payload,token){
  if(!token)throw Error("请先登录管理员账号");
  const r=await fetch(project+"/functions/v1/video-study-source",{method:"POST",headers:{apikey:key,Authorization:"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(payload),signal:AbortSignal.timeout(145000)});
@@ -44,6 +36,6 @@ async function readCatalog(){
  const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.courses))throw Error("R2课程目录格式错误");
  return data.courses.filter(x=>/^vs-[a-z0-9_-]{1,97}$/.test(x.id)&&isR2(x.course_path)&&["published","offline"].includes(x.status)).map(x=>({...x,registry:"r2"}));
 }
-const api={isPone,isR2,validPath,readPack,upload,submitSource,readCatalog};
+const api={isPone,isR2,validPath,readPack,submitSource,readCatalog};
 root.VSStorage=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

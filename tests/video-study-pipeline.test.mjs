@@ -13,3 +13,34 @@ const http=async u=>new Response(u===out.source_url?raw:JSON.stringify(task.trac
 test('publish writes and verifies all objects before catalog, idempotent',async()=>{const values=new Map(),order=[];const store={get:async k=>values.get(k)??null,put:async(k,v)=>{order.push(k);values.set(k,v)}};const result=await publish(out,{store,http,publicRead:async(k,v)=>assert.equal(values.get(k),v)});assert.equal(result.status,'published_verified');assert.equal(order.at(-1),INDEX);assert.equal(JSON.parse(values.get(INDEX)).courses[0].task_id,task.task_id);const second=await publish(out,{store,http});assert.equal(second.status,'already_published_verified');assert.equal(order.length,4)});
 test('R2 failure leaves catalog untouched',async()=>{const values=new Map(),store={get:async k=>values.get(k)??null,put:async(k,v)=>{if(k.endsWith('zh.json'))throw Error('R2 unavailable');values.set(k,v)}};await assert.rejects(publish(out,{store,http}));assert.equal(values.has(INDEX),false)});
 test('manifest or subtitles modified cannot publish',async()=>{const store={get:async()=>null,put:async()=>assert.fail('unexpected write')};await assert.rejects(publish(out,{store,http:async()=>new Response('{}')}))});
+
+test('Pone upload, verified readback, task registration, duplicate returns original task',async()=>{
+ const blobs=new Map(),rows=new Map(),events=[];
+ const fetcher=async (url,init={})=>{
+  const u=String(url);
+  if(u.endsWith('/auth/v1/user'))return Response.json({id:'test-user',app_metadata:{site_admin:true}});
+  if(u.includes('/rest/v1/video_study_source_tasks')){
+   if(init.method==='POST'){const row=JSON.parse(init.body);events.push('task');rows.set(row.task_id,{...row,stage:'pending'});return Response.json([rows.get(row.task_id)])}
+   const id=new URL(u).searchParams.get('task_id').slice(3);return Response.json(rows.has(id)?[rows.get(id)]:[]);
+  }
+  if(u==='https://pone.rs/upload'){const f=init.body.get('files[]');events.push('upload:'+f.name);const link='https://u.pone.rs/file'+(blobs.size+1)+'.json';blobs.set(link,await f.text());return Response.json({success:true,files:[{url:link}]})}
+  if(blobs.has(u)){events.push('read');return new Response(blobs.get(u))}
+  throw Error('Unexpected request '+u)
+ };
+ const h=makeHandler({env:n=>n==='SUPABASE_URL'?'https://project.example':'public-key',fetcher});
+ const req=()=>new Request('https://project.example/functions/v1/video-study-source',{method:'POST',headers:{authorization:'Bearer test'},body:JSON.stringify(input)});
+ const first=await h(req());assert.equal(first.status,200);const d=await first.json();assert.equal(d.task.zh_count,0);assert.equal(blobs.size,2);assert.deepEqual(events,['upload:en.json','read','upload:source.json','read','task']);
+ const next=await h(req());assert.equal(next.status,200);assert.equal((await next.json()).already_exists,true);assert.equal(blobs.size,2)
+});
+test('Pone JSON rejected uses text wrapper without changing JSON bytes',async()=>{
+ const data=new Map(),events=[];const f=async (url,init={})=>{
+  const u=String(url);
+  if(u.endsWith('/auth/v1/user'))return Response.json({id:'test',app_metadata:{site_admin:true}});
+  if(u.includes('/rest/v1/video_study_source_tasks'))return Response.json(init.method==='POST'?[JSON.parse(init.body)]:[]);
+  if(u==='https://pone.rs/upload'){const file=init.body.get('files[]');events.push(file.name);if(file.name.endsWith('.json'))return new Response('',{status:415});const link='https://u.pone.rs/text'+data.size+'.txt';data.set(link,await file.text());return Response.json({success:true,files:[{url:link}]})}
+  if(data.has(u))return new Response(data.get(u));throw Error('unexpected');
+ };
+ const h=makeHandler({env:n=>n==='SUPABASE_URL'?'https://project.example':'public-key',fetcher:f});
+ const resp=await h(new Request('https://project.example',{method:'POST',headers:{authorization:'Bearer test'},body:JSON.stringify(input)}));
+ assert.equal(resp.status,200);assert.deepEqual(events,['en.json','en.txt','source.json','source.txt']);
+});
