@@ -1,0 +1,66 @@
+name: Site and Android preflight (tests only)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/site-preflight.yml'
+permissions:
+  contents: read
+concurrency:
+  group: yqxyy-site-preflight
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install test dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Validate site source and static bundle
+        run: |
+          find js -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+          npm run build
+          cmp js/public-catalog.js dist/js/public-catalog.js
+          cmp js/app.js dist/js/app.js
+          cmp js/video-study-catalog.js dist/js/video-study-catalog.js
+      - name: Public catalogues, private state, family, games and playback regression
+        run: |
+          node --test tests/public-catalog.test.cjs tests/public-playback-config.test.cjs tests/media-public-state.test.cjs tests/animation-catalog-isolation.test.cjs tests/private-load-performance.test.cjs tests/family.test.cjs tests/game-access.test.cjs tests/game-flow-rewards.test.cjs tests/admin-access.test.cjs tests/membership.test.cjs tests/movie-directory-performance.test.cjs tests/movie-lazy-loading.test.cjs tests/movie-library-pagination.test.cjs tests/movie-tv-batch.test.cjs tests/site-asset-performance.test.cjs
+      - name: R2 routing, video study and Android bridge regression
+        if: always()
+        run: |
+          node --test tests/r2.test.mjs tests/video-study-storage.test.mjs tests/video-study-pipeline.test.mjs tests/video-study-bundle.test.mjs tests/video-study-unified.test.cjs tests/android-site-origin.test.cjs tests/android-player-bridge.test.cjs tests/android-landscape-poster.test.cjs tests/android-tmdb-providers.test.cjs tests/word-sync-karaoke.test.cjs tests/public-subtitles.test.cjs tests/web-embed-guard.test.cjs
+          npm run test:video-study-media
+      - name: Native Java path and cache tests (no APK compilation)
+        if: always()
+        run: |
+          mkdir -p /tmp/yqxyy-preflight
+          P=android/app/src/main/java/com/yqxyy/english
+          javac -d /tmp/yqxyy-preflight "$P/R2PathPolicy.java" "$P/R2MemoryCache.java" "$P/R2DiskCache.java" tests/R2PathPolicyTest.java tests/R2MemoryCacheTest.java tests/R2DiskCacheTest.java
+          for c in R2PathPolicyTest R2MemoryCacheTest R2DiskCacheTest; do java -cp /tmp/yqxyy-preflight "com.yqxyy.english.$c"; done
+      - name: Install Chromium for mock browser tests
+        if: always()
+        run: npx playwright install --with-deps chromium
+      - name: Browser fixtures (no production database or resource writes)
+        if: always()
+        env:
+          YQXYY_TEST_BROWSER: chromium
+        run: |
+          fail=0
+          for t in announcements utility-counts family-ui homework-thread book-shelf-admin movie-player-layout movie-android-backdrop movie-source-editor movie-tv-admin pdf-adaptive-fit; do
+            echo "::group::$t"
+            timeout 75s node "tests/$t.browser.cjs" || fail=1
+            echo "::endgroup::"
+          done
+          exit "$fail"
