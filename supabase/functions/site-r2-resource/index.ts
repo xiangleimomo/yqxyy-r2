@@ -2,8 +2,8 @@ import { AwsClient } from "npm:aws4fetch@1.0.20";
 import {makeHandler} from "./handler.mjs";
 const url=Deno.env.get("SUPABASE_URL")||"",service=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
 async function authorize(token:string){
- const r=await fetch(url+"/rest/v1/rpc/site_r2_resource_authorize",{method:"POST",headers:{apikey:service,Authorization:"Bearer "+service,"Content-Type":"application/json"},body:JSON.stringify({p_token:token}),signal:AbortSignal.timeout(10000)});
- if(!r.ok)throw Error("authorization unavailable");return await r.json()===true;
+ const r=await fetch(url+"/rest/v1/rpc/site_r2_resource_claim",{method:"POST",headers:{apikey:service,Authorization:"Bearer "+service,"Content-Type":"application/json"},body:JSON.stringify({p_ticket:token}),signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error("authorization unavailable");return await r.json();
 }
 function configuration(){
  const endpoint=Deno.env.get("R2_ENDPOINT")||"",bucket=Deno.env.get("R2_BUCKET")||"";

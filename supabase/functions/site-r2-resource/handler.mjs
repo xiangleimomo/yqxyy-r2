@@ -33,8 +33,8 @@ export function makeHandler({authorize,storage,fetcher=fetch}){
   if(req.method!=="POST")return reply(405,{error:"POST required"});
   const token=req.headers.get("x-r2-resource-worker")||"";
   if(!/^[a-f0-9]{64}$/.test(token))return reply(401,{error:"unauthorized"});
-  try{if(!await authorize(token))return reply(403,{error:"unauthorized"})}catch{return reply(503,{error:"authorization unavailable"})}
-  let body;try{const raw=await bounded(req,1400000);body=JSON.parse(new TextDecoder().decode(raw));if(!body||typeof body!=="object")throw Error("bad request")}catch{return reply(400,{error:"invalid request"})}
+  // The HTTP queue carries only a one-time ticket, never credentials or user payload.
+  let body;try{body=await authorize(token);if(!body||typeof body!=="object")return reply(403,{error:"unauthorized"})}catch{return reply(503,{error:"authorization unavailable"})}
   const action=body.action,key=body.key;
   try{
    if(action==="health"){return reply(200,{publicRead:true,writeConfigured:storage.configured(),writePrefix:"data/gpt-resources/",maxBytes:LIMIT})}
