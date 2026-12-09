@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import A from '../../assets/video-study/v1-admin-core.js';
+import C from '../../assets/video-study/v1-core.js';
 import {boundedText,isPone,isTask,isCourse,sha,validateManifest,validateTrack} from '../../supabase/functions/video-study-source/protocol.mjs';
 
 const REQUEST_DIR='automation/video-study/prepare-requests';
@@ -52,7 +52,7 @@ export async function prepareTask(request,http=fetch){
   ]);
   const en=validateTrack(rawEn,enRef,'en');
   const zh=zhRef?validateTrack(rawZh,zhRef,'zh'):[];
-  const aligned=A.pair(en,zh);
+  const aligned=C.projectSubtitles(en,zh);
   const matched=aligned.filter(c=>Boolean(c.zh)).length;
   if(zh.length&&matched===0)throw Error('Chinese subtitles were downloaded but no English cues could be aligned');
   const prepared={
@@ -82,17 +82,17 @@ export async function prepareTask(request,http=fetch){
       '- 视频来源：'+manifest.meta.video.type+' / '+manifest.meta.video.url,
       '- 英文字幕：'+en.length+' 条',
       '- 中文字幕：'+zh.length+' 条',
-      '- 时间轴对齐：'+matched+'/'+en.length+' 条英文字幕有对应中文',
+      '- 中文预览覆盖：'+matched+'/'+en.length+'（仅预览分配率，不代表语义对齐）',
       '',
       '## 文件说明',
       '- source.json：Pone 原始素材清单。',
       '- en.json / zh.json：从 Pone 下载并通过 SHA256、数量、时间轴校验的原始字幕。',
       '- prepared.json：完整元数据、双语字幕和对齐结果。',
-      '- aligned.json / aligned.txt：按英文字幕顺序生成的稳定 cue ID 及中英对照。',
+      '- aligned.json / aligned.txt：稳定英文 cue ID 及不重复分配的中文预览；原始双语轨道才是播放依据。',
       '',
       '## GPT 制课要求',
       '- 只以本素材包中的字幕和视频元数据为依据，不得补写未出现的剧情。',
-      '- 保留 aligned.json 中的 cue ID 和英文字幕时间轴；中文未对齐的 cue 必须人工核验或翻译，不能猜测。',
+      '- 保留英文 cue ID 和原始时间轴，阅读独立中英文原始轨道制作教学内容。中文预览可能为空或不完整，不代表原始字幕缺失。仅在没有原始中文轨道时才补译全部英文 cue；已有中文时不得覆盖原始轨道。',
       '- 按仓库 automation/video-study/README.md 中的视频精学 V1.7.6 字段规范制作课程。',
       '- 完整原始字幕只用于本次制作，不得提交到 Git 仓库；Git 只提交审核通过的教学课件 outbox。',
       '- 当前长视频分段教学尚未实现，不得将局部字幕描述为完整影片内容。',

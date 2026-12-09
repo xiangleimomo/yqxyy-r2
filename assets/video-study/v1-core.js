@@ -7,5 +7,14 @@
   function quizStart(questions){return {queue:questions.map(q=>q.id),passed:[],attempts:{},first:{},missed:[],history:[]};}
   function submit(s,id,ok,details={}){if(s.queue[0]!==id||s.passed.includes(id))return s;const first={...s.first},attempts={...s.attempts,[id]:(s.attempts[id]||0)+1};if(!(id in first))first[id]=!!ok;return {...s,first,attempts,passed:ok?[...s.passed,id]:s.passed,missed:!ok&&!s.missed.includes(id)?[...s.missed,id]:s.missed,queue:ok?s.queue.slice(1):[...s.queue.slice(1),id],history:[...s.history,{id,ok:!!ok,...details}]};}
   function stats(s,total){return {total,passed:s.passed.length,firstCorrect:Object.values(s.first).filter(Boolean).length,firstRate:total?Math.round(Object.values(s.first).filter(Boolean).length*100/total):0,finalRate:total?Math.round(s.passed.length*100/total):0,retries:Object.values(s.attempts).reduce((a,n)=>a+Math.max(0,n-1),0)};}
-  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats};
+
+  // Independent source tracks: only use media-clock membership for live captions.
+  function subtitleTrack(data,lang){if(data?.language!==lang||!Array.isArray(data.cues)||data.cues.length>20000)throw Error("字幕轨道格式错误");let last=-1;return data.cues.map(c=>{if(!Number.isSafeInteger(c.start_ms)||!Number.isSafeInteger(c.end_ms)||c.start_ms<last||c.start_ms<0||c.end_ms<=c.start_ms||typeof c.text!=="string"||!c.text.trim())throw Error("字幕轨道时间轴错误");last=c.start_ms;return {start_ms:c.start_ms,end_ms:c.end_ms,text:c.text}})}
+  function subtitleTextAt(track,ms){if(!Number.isFinite(ms))return "";return track.filter(c=>c.start_ms<=ms&&ms<c.end_ms).map(c=>c.text).join("\n")}
+  // List previews are NOT playback captions. Each original Chinese cue is owned
+  // by at most one English row, the row with greatest temporal overlap.
+  function subtitlePreviews(en,zh){const result=en.map(()=>[]);let from=0;for(const z of zh){while(from<en.length&&en[from].end_ms<=z.start_ms)from++;let best=-1,score=0;for(let j=from;j<en.length&&en[j].start_ms<z.end_ms;j++){const overlap=Math.min(en[j].end_ms,z.end_ms)-Math.max(en[j].start_ms,z.start_ms);if(overlap>score){best=j;score=overlap}}if(best>=0)result[best].push(z.text)}return result.map(items=>items.join("\n"))}
+  function projectSubtitles(en,zh){const preview=subtitlePreviews(en,zh);return en.map((c,i)=>({id:"cue_"+String(i+1).padStart(5,"0"),start_ms:c.start_ms,end_ms:c.end_ms,en:c.text,zh:preview[i],highlights:[]}))}
+  function samePrimaryTrack(subtitles,en){return subtitles.length===en.length&&subtitles.every((c,i)=>c.start_ms===en[i].start_ms&&c.end_ms===en[i].end_ms&&c.en===en[i].text)}
+  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack};
 })();if(typeof module!=="undefined"&&module.exports)module.exports=core;else window.VSCore=core;})();

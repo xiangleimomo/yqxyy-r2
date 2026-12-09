@@ -66,3 +66,9 @@ test('prepareTask rejects mismatched subtitle content hash',async()=>{
   const broken=async url=>url==='https://u.pone.rs/en-test.json'?new Response('{"language":"en","cues":[]}',{status:200}):original(url);
   await assert.rejects(()=>prepareTask(request,broken),/Subtitle digest mismatch/);
 });
+
+test('source Chinese preview is assigned at most once across adjacent English cues',async()=>{
+ const C=await import('../assets/video-study/v1-core.js');
+ const en=[{start_ms:0,end_ms:1000,text:'A'},{start_ms:1000,end_ms:2000,text:'B'}],zh=[{start_ms:900,end_ms:1900,text:'跨句'}];
+ assert.deepEqual(C.default.projectSubtitles(en,zh).map(x=>x.zh),['','跨句']);
+});

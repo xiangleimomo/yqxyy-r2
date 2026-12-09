@@ -7,7 +7,7 @@ const validPath=p=>isR2(p)||isPone(p);
 async function session(){
  try{const client=root.SFCloud?.client||root.parent?.SFCloud?.client;return (await client?.auth?.getSession())?.data?.session?.access_token||""}catch{return ""}
 }
-async function readPack(path){
+async function readJson(path){
  if(!validPath(path))throw Error("课程资源地址不合法");
  let r;
  if(isR2(path))r=await fetch(path,{cache:"no-store",signal:AbortSignal.timeout(20000)});
@@ -19,7 +19,19 @@ async function readPack(path){
   r=await fetch(endpoint+"?path="+encodeURIComponent(path),{headers,cache:"no-store",signal:AbortSignal.timeout(20000)});
  }
  if(!r.ok)throw Error("课程资源读取失败 HTTP "+r.status);
- return root.VSCore.validate(await r.json());
+ return r.json();
+}
+async function readPack(path){
+ const pack=root.VSCore.validate(await readJson(path)),refs=pack.media?.subtitle_tracks;
+ if(!refs)return pack;
+ // Do not silently fall back to the legacy, many-to-many Chinese projection.
+ const [en,zh]=await Promise.allSettled(["en","zh"].map(lang=>refs[lang]?readJson(refs[lang]).then(data=>root.VSCore.subtitleTrack(data,lang)):Promise.resolve(null)));
+ const sourceTracks={en:null,zh:null,error:""};
+ if(en.status==="fulfilled"&&en.value&&root.VSCore.samePrimaryTrack(pack.subtitles,en.value))sourceTracks.en=en.value;
+ else if(refs.en)sourceTracks.error="原始英文轨道读取或校验失败；使用课程英文时间轴";
+ if(zh.status==="fulfilled"&&zh.value)sourceTracks.zh=zh.value;
+ else if(refs.zh){sourceTracks.zh=[];sourceTracks.error=[sourceTracks.error,"原始中文轨道读取失败，请重试课程"].filter(Boolean).join("；")}
+ pack.sourceTracks=sourceTracks;return pack;
 }
 async function submitSource(payload,token){
  if(!token)throw Error("请先登录管理员账号");

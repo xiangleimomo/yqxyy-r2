@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>fs.readFileSync(p,'utf8');
 test('Unified app retains application identity and pins the upstream engine',()=>{
  const g=read('android/app/build.gradle'),p=read('android/prepare-pure.sh');
- assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.8'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
+ assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.9'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
 });
 test('Native player uses origin-scoped bridge and original repository',()=>{
  const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
@@ -66,5 +66,31 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=178b/);
+ assert.match(html,/v1\.css\?v=178c/);
+});
+
+test('Mobile usage cards group reviewed word and grammar cues and default to collapsed',()=>{
+ const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
+ assert.match(app,/if\(phoneStudy\(\)\)return mobileRenderUsage\(\)/);
+ assert.match(app,/entry\(w\.primary_cue_id\)\.words\.push\(w\)/);
+ assert.match(app,/const cs=idsRows\(g\.cue_ids\)/);
+ assert.match(app,/details\.open=mobileUsageOpen\.has\(expandedKey\)/);
+ assert.match(app,/playRange\(first\.start_ms,last\.end_ms\)/);
+ assert.match(app,/mobileUsageSection\("单词短语"\)/);
+ assert.match(app,/mobileUsageSection\("本句说明"\)/);
+ assert.match(app,/function mobileUsageFeedback/);
+ assert.match(css,/\.usage-expand\[open\] \.usage-chevron svg/);
+});
+
+test('Dual captions use the independent source clock even within one English cue',()=>{
+ const C=require('../assets/video-study/v1-core.js'),app=read('assets/video-study/v1-app.js'),storage=read('assets/video-study/v1-storage.js');
+ const en=[{start_ms:0,end_ms:1000,text:'First'},{start_ms:1000,end_ms:2000,text:'Second'}];
+ const zh=[{start_ms:0,end_ms:800,text:'甲'},{start_ms:800,end_ms:1900,text:'乙'}];
+ assert.deepEqual(C.subtitlePreviews(en,zh),['甲','乙']);
+ assert.equal(C.subtitleTextAt(zh,799),'甲');assert.equal(C.subtitleTextAt(zh,800),'乙');assert.equal(C.subtitleTextAt(zh,1900),'');
+ assert.equal(C.samePrimaryTrack(C.projectSubtitles(en,zh),en),true);
+ assert.match(app,/syncSourceChinese\(t,i\);if\(i===active\)return/);
+ assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
+ assert.match(storage,/root\.VSCore\.samePrimaryTrack\(pack\.subtitles,en\.value\)/);
+ assert.match(storage,/sourceTracks\.zh=\[\]/);
 });

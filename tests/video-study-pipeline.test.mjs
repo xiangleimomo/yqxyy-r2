@@ -44,3 +44,15 @@ test('Pone JSON rejected uses text wrapper without changing JSON bytes',async()=
  const resp=await h(new Request('https://project.example',{method:'POST',headers:{authorization:'Bearer test'},body:JSON.stringify(input)}));
  assert.equal(resp.status,200);assert.deepEqual(events,['en.json','en.txt','source.json','source.txt']);
 });
+
+test('original Chinese track stays untouched even when GPT provides teaching translation',()=>{
+ const en=[{start_ms:0,end_ms:1000,text:'Hello'},{start_ms:1000,end_ms:2000,text:'Again'}],zh=[{start_ms:800,end_ms:1900,text:'原始中文'}];
+ const b=buildCourse(out,{manifest,en,zh});
+ assert.deepEqual(JSON.parse(b.objects[1].body).cues,zh);
+ assert.equal(b.pack.subtitles[0].zh,'你好');
+ assert.equal(b.pack.subtitles[1].zh,'原始中文');
+ assert.equal(JSON.parse(b.objects[1].body).origin,'source');
+ const without=buildCourse({...out,zh_by_cue:{}},{manifest,en,zh});
+ assert.equal(without.pack.subtitles[0].zh,'');
+ assert.equal(without.pack.subtitles[1].zh,'原始中文');
+});
