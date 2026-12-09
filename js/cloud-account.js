@@ -288,10 +288,12 @@ window.SFCloud = {
     this.app?.windowLayer?.replaceChildren();
     // Switch scope BEFORE rendering; another account's cache is never shown.
     this.user=user;this.active=false;window.SFFamily?.identitySwitch();this.updateHeader();
-    await this.verifyAdmin(user);this.updateHeader();
-    if(this.user?.id!==user.id)return;
+    // Both requests are independent; keep admin verification fail-closed.
+    const adminCheck=this.verifyAdmin(user);
     try{
-      const {data,error}=await this.client.from('user_learning_state').select('*').eq('user_id',user.id).maybeSingle();
+      const learning=this.client.from('user_learning_state').select('*').eq('user_id',user.id).maybeSingle();
+      const [{data,error}]=await Promise.all([learning,adminCheck]);this.updateHeader();
+      if(this.user?.id!==user.id)return;
       if(error) throw error;
       const cloud=data||{};
       if(this.user?.id!==user.id)return;
@@ -313,6 +315,7 @@ window.SFCloud = {
       if(!data || JSON.stringify(merged)!==JSON.stringify(this.merge(cloud,{}))) this.schedule();
       this.setMessage('登录成功，学习进度已加载。');
     }catch(e){
+      await adminCheck;this.updateHeader();
       if(this.user?.id!==user.id)return;
       this.active=true; window.SFFamily?.accountChanged(); // scoped offline fallback (not another user's guest state)
       this.setMessage('已登录，但云端读取失败。此设备记录仍可使用；网络恢复后重试同步。'+e.message,true);
@@ -358,8 +361,8 @@ window.SFCloud = {
     finally{this.syncing=false; if(this.pending && navigator.onLine){this.pending=false; if(this.timer)clearTimeout(this.timer); this.timer=setTimeout(()=>this.sync(),5000);}}
   },
   async pull(){
-    if(!this.user||!this.client||this.syncing)return;
-    const uid=this.user.id;
+    if(!this.user||!this.client||this.syncing||this.pullPending)return;
+    const uid=this.user.id;this.pullPending=true;
     try{
       const {data,error}=await this.client.from('user_learning_state').select('*').eq('user_id',uid).maybeSingle();
       if(error||!data||this.user?.id!==uid)return;
@@ -367,9 +370,13 @@ window.SFCloud = {
       const before=JSON.stringify(this.snapshot(uid));
       this.writeSnapshot(merged,uid);
       if(before!==JSON.stringify(merged)){
-        this.app.updateUtilityNav();await this.app.render();this.schedule();
+        this.app.updateUtilityNav();
+        const page=this.app.route?.()[0];
+        // Background sync must not destroy an active player, reader, or a user's open form.
+        if(['home','mobile-me','checkin','rewards','wordbank'].includes(page)&&!document.querySelector('dialog[open],form:focus-within'))await this.app.render();
+        this.schedule();
       }
-    }catch(e){/* Offline: retain scoped local cache. */}
+    }catch(e){/* Offline: retain scoped local cache. */}finally{this.pullPending=false;}
   },
   open(){
     const modal=document.getElementById('accountDialog');if(!modal)return;

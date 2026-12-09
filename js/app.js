@@ -46,10 +46,16 @@ const App = {
     this.updateUtilityNav();
     // On phone/tablet, initialize the cloud catalogue before the first render.
     // This avoids painting an incomplete homepage and then visibly rendering it again.
-    const needsCloudBeforeRender=window.MobileApp?.active||['movie','movie-series'].includes(this.route()[0]);
+    const [firstPage,firstArg]=this.route();
+    // Public mobile home has no private/entitlement content; show it while restoring the session.
+    // Other mobile routes retain the existing identity gate.
+    const publicMobileHome=window.MobileApp?.active&&firstPage==='home'&&!firstArg;
+    const needsCloudBeforeRender=!publicMobileHome&&(window.MobileApp?.active||['movie','movie-series'].includes(firstPage));
+    const cloudInit=publicMobileHome?window.SFCloud?.init(this):null;
     if(needsCloudBeforeRender&&window.SFCloud) await window.SFCloud.init(this);
     await this.render();
-    if(window.SFCloud&&!needsCloudBeforeRender){
+    if(cloudInit)await cloudInit;
+    else if(window.SFCloud&&!needsCloudBeforeRender){
       await window.SFCloud.init(this);
       if(['movies','movie-hub','announcements','announcement-admin'].includes(this.route()[0])) await this.render();
     }

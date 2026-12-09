@@ -43,23 +43,23 @@ window.MobileApp = {
   },
   section(title,url,content) {return `<section class="sf-app-section"><div class="sf-app-section-head"><h2>${title}</h2>${url?`<a href="${url}">查看全部 ›</a>`:''}</div>${content}</section>`;},
   async home(app) {
-    const route=location.hash,e=value=>app.escapeHtml(String(value||''));
-    // Keep the current shell in place while the homepage data loads; avoid a visible
-    // full-page loading flash on mobile. Load independent catalogues concurrently.
-    const [seriesRows,movieLibrary,bookRows]=await Promise.all([
-      app.getJSON('data/series-list.json'),
-      window.MovieClassroom.getLibrary(app).catch(error=>{console.warn('首页影视精选暂不可用',error);return null;}),
-      window.BookReader.library(app).catch(error=>{console.warn('首页阅读精选暂不可用',error);return null;})
-    ]);
+    const route=location.hash,uid=window.SFCloud?.user?.id,e=value=>app.escapeHtml(String(value||'')),media=window.MediaShelf,run=(this.homeRun||0)+1;
+    this.homeRun=run;
+    const specs=[['stories','动画故事','#/home/all'],['kids','儿童动画','#/movies/kids'],['animated','动画大电影','#/movies/animated'],['documentary','纪录片','#/movies/documentary'],['books','绘本阅读','#/reading'],['magazines','期刊杂志','#/magazines']];
+    const recentHTML=seriesRows=>{
     const list=seriesRows.filter(row=>!String(row.seriesId).startsWith('movie-')&&row.status!=='coming'&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level)));
-    if(location.hash!==route||!this.active)return;
     const progress=Object.values(app.storage('progress')||{}).filter(row=>list.some(series=>series.seriesId===row.seriesId)).sort((a,b)=>String(b.updatedAt||'').localeCompare(String(a.updatedAt||'')))[0];
     const last=list.find(row=>row.seriesId===progress?.seriesId);
     const recent=last?'<a class="sf-app-continue" href="#/lesson/'+e(last.seriesId)+'/'+Number(progress.episodeId)+'"><img src="'+e(last.cover)+'" alt=""><div><span class="sf-app-eyebrow">继续上次的学习</span><h3>'+e(last.titleZh||last.title)+'</h3><p>上次学到第 '+Number(progress.episodeId)+' 集</p></div><span class="sf-app-play" aria-hidden="true">▶</span></a>':'<div class="sf-app-welcome"><div><span class="sf-app-eyebrow">WELCOME TO YQXYY</span><h1>今天，发现一个新世界</h1><p>看故事 · 读绘本 · 探索知识</p></div><img src="assets/nav-icons/animation-story.png" alt=""></div>';
-    const shelves=[],media=window.MediaShelf;
-    const states=media?await media.states(app).catch(()=>new Map(Object.entries(media.local()))):new Map();
-    if(location.hash!==route||!this.active)return;
-    if(media){
+
+      return recent;
+    };
+    app.el().innerHTML='<div class="sf-app-dashboard"><div data-home-recent>'+recentHTML([])+'</div><div class="sf-app-home-shelves">'+specs.map(([key,title,href])=>'<div data-home-shelf="'+key+'">'+this.section(title,href,'<div class="sf-app-empty" aria-busy="true">正在加载…</div>')+'</div>').join('')+'</div></div>';
+    const dashboard=app.el().querySelector('.sf-app-dashboard'),slots=Object.fromEntries(specs.map(([key])=>[key,dashboard.querySelector('[data-home-shelf="'+key+'"]')]));
+    const current=()=>this.homeRun===run&&location.hash===route&&window.SFCloud?.user?.id===uid&&this.active&&dashboard.isConnected;
+    const unavailable=(...keys)=>{if(!current())return;for(const [key,title,href] of specs.filter(x=>keys.includes(x[0])))slots[key].innerHTML=this.section(title,href,'<p class="sf-app-empty">暂时无法读取，点击查看全部重试。</p>');};
+    let states=media?new Map(Object.entries(media.local())):new Map(),seriesRows=null,movieLibrary=null;
+    const drawStories=()=>{if(!current()||!seriesRows)return;dashboard.querySelector('[data-home-recent]').innerHTML=recentHTML(seriesRows);if(!media)return;
       const animationById=new Map(seriesRows.map(row=>[row.seriesId,row]));
       const featuredStories=[
         ['three-kingdoms','三国演义'],['journey-to-the-west','西游记'],
@@ -69,7 +69,11 @@ window.MobileApp = {
         const row=animationById.get(id);
         return row&&!['coming','draft','locked'].includes(row.status)?[{...media.animation(row),title}]:[];
       });
-      shelves.push(this.section('动画故事','#/home/all',media.cards(app,featuredStories,states)));
+      slots.stories.innerHTML=this.section('动画故事','#/home/all',media.cards(app,featuredStories,states));
+
+      media.bindCards(app,slots.stories);
+    };
+    const drawMovies=()=>{if(!current()||!movieLibrary||!media)return;
       const groups=movieLibrary?.series||[];
       // Homepage editorial picks are independent of catalogue insertion order.
       const filmsById=new Map(groups.flatMap(group=>group.films.map(film=>[film[0],{group,film}])));
@@ -97,21 +101,23 @@ window.MobileApp = {
         ['汪汪队立大功','PAW Patrol','🐾']
       ];
       const placeholders='<div class="sf-app-kids-placeholders">'+pendingKids.map(([name,en,emoji])=>'<article class="sf-app-kids-placeholder"><div class="sf-app-kids-symbol" aria-hidden="true">'+emoji+'</div><strong>'+name+'</strong><small>'+en+'</small><span>待上架</span></article>').join('')+'</div>';
-      shelves.push(this.section('儿童动画','#/movies/kids',featuredKids.length?media.cards(app,featuredKids,states):placeholders));
-      shelves.push(this.section('动画大电影','#/movies/animated',animatedMovies.length?media.cards(app,animatedMovies,states):'<p class="sf-app-empty">精选动画电影即将呈现</p>'));
-      shelves.push(this.section('纪录片','#/movies/documentary',documentaries.length?media.cards(app,documentaries,states):'<p class="sf-app-empty">精选纪录片即将呈现</p>'));
-    }
-    if(bookRows){
-      if(location.hash!==route||!this.active)return;
+      slots.kids.innerHTML=this.section('儿童动画','#/movies/kids',featuredKids.length?media.cards(app,featuredKids,states):placeholders);
+      slots.animated.innerHTML=this.section('动画大电影','#/movies/animated',animatedMovies.length?media.cards(app,animatedMovies,states):'<p class="sf-app-empty">精选动画电影即将呈现</p>');
+      slots.documentary.innerHTML=this.section('纪录片','#/movies/documentary',documentaries.length?media.cards(app,documentaries,states):'<p class="sf-app-empty">精选纪录片即将呈现</p>');
+      for(const key of ['kids','animated','documentary'])media.bindCards(app,slots[key]);
+    };
+    const storyJob=app.getJSON('data/series-list.json').then(value=>{seriesRows=value;drawStories();}).catch(()=>unavailable('stories'));
+    const movieJob=window.MovieClassroom.getLibrary(app).then(value=>{movieLibrary=value;drawMovies();}).catch(()=>unavailable('kids','animated','documentary'));
+    const bookJob=window.BookReader.library(app,false,null,false).then(bookRows=>{if(!current())return;
       const pictureBooks=bookRows.filter(row=>(row.kind||'book')==='book'&&!row.seriesIds?.length).slice(0,4);
       const magazines=bookRows.filter(row=>row.kind==='magazine').slice(0,4);
-      shelves.push(this.section('绘本阅读','#/reading',pictureBooks.length?window.BookReader.bookCards(app,pictureBooks,'',{compact:true}):'<p class="sf-app-empty">暂无精选绘本</p>'));
-      shelves.push(this.section('期刊杂志','#/magazines',magazines.length?window.BookReader.bookCards(app,magazines,'',{compact:true}):'<p class="sf-app-empty">暂无精选期刊</p>'));
-    }
-    if(location.hash!==route||!this.active)return;
-    app.el().innerHTML='<div class="sf-app-dashboard">'+recent+'<div class="sf-app-home-shelves">'+shelves.join('')+'</div></div>';
-    window.BookReader?.bindBookCards(app);
-    media?.bindCards(app);
+      slots.books.innerHTML=this.section('绘本阅读','#/reading',pictureBooks.length?window.BookReader.bookCards(app,pictureBooks,'',{compact:true}):'<p class="sf-app-empty">暂无精选绘本</p>');
+      slots.magazines.innerHTML=this.section('期刊杂志','#/magazines',magazines.length?window.BookReader.bookCards(app,magazines,'',{compact:true}):'<p class="sf-app-empty">暂无精选期刊</p>');
+      window.BookReader.bindBookCards(app,slots.books);window.BookReader.bindBookCards(app,slots.magazines);
+    }).catch(()=>unavailable('books','magazines'));
+    // Personal progress never blocks any public shelf. Update only story/movie cards once it arrives.
+    if(media)media.states(app).then(value=>{if(!current())return;states=value;drawStories();drawMovies();}).catch(()=>{});
+    await Promise.allSettled([storyJob,movieJob,bookJob]);
   },
   visual(app) {
     app.el().innerHTML=`<div class="sf-app-reading-home sf-app-visual-home"><div class="sf-app-page-title"><small>WATCH & LISTEN</small><h1>视听，让故事跃然眼前</h1><p>在影像与声音中学习语言、探索世界。</p></div><div class="sf-app-reading-choices sf-app-visual-choices"><a href="#/video-study" class="violet"><img src="assets/nav-icons/movie-class.png" alt=""><div><span>ENGLISH INTENSIVE STUDY</span><h2>视频精学</h2><p>双语字幕、词汇、听写、跟读与测验</p></div>›</a><a href="#/home/all" class="blue"><img src="assets/nav-icons/animation-story.png" alt=""><div><span>ANIMATED STORIES</span><h2>动画故事</h2><p>跟随角色，在故事中学习英语</p></div>›</a><a href="#/movies/kids" class="violet"><img src="assets/nav-icons/animation-story.png" alt=""><div><span>KIDS' CARTOONS</span><h2>儿童动画</h2><p>海绵宝宝、布鲁伊等精彩英语动画剧集</p></div>›</a><a href="#/movies/animated" class="orange"><img src="assets/nav-icons/movie-class.png" alt=""><div><span>ANIMATED MOVIES</span><h2>动画大电影</h2><p>欣赏经典影片，感受真实表达</p></div>›</a><a href="#/movies/documentary" class="mint"><img src="assets/nav-icons/periodicals.png" alt=""><div><span>DOCUMENTARIES</span><h2>纪录片</h2><p>认识自然、人文与科学世界</p></div>›</a></div>${this.section('我的视听内容','',`<div class="sf-app-service-list"><a href="#/home/favorites">⭐ 动画故事收藏 ›</a><a href="#/home/recent">◷ 动画故事观看记录 ›</a><a href="#/movies/favorites">🎬 光影课堂收藏 ›</a><a href="#/movies/recent">◷ 光影课堂观看记录 ›</a></div>`)}</div>`;

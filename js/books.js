@@ -59,10 +59,10 @@ window.BookReader = {
     this.rendition = null;
   },
 
-  async library(app, strict = false, kind = null) {
+  async library(app, strict = false, kind = null, includeOfficial = true) {
     // Public browsing uses the R2 snapshots. Management and owner checks stay on the live database.
     const publicRead=!strict&&window.PublicCatalog?Promise.all((kind==='book'?['books']:kind==='magazine'?['magazines']:['books','magazines']).map(group=>window.PublicCatalog.read(group))).then(value=>({value}),error=>({error})):null;
-    const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), kind==='magazine'?Promise.resolve([]):app.getJSON('data/littlefox-episode-pdfs.json')]);
+    const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), (kind==='magazine'||!includeOfficial)?Promise.resolve([]):app.getJSON('data/littlefox-episode-pdfs.json')]);
     const official = new Map();
     for (const row of episodePdfs) {
       if (Number(row.level) === 0 || row.availability !== 'pdf' || !/^C\d{7}$/.test(row.contentId)) continue;
@@ -169,9 +169,9 @@ window.BookReader = {
     }).join('')}</div>`;
   },
 
-  bindBookCards(app) {
-    app.el().querySelectorAll('.book-personal-button').forEach(button => { button.onclick = () => window.BookCommunity.personalDialog(app,button.closest('[data-book-id]').dataset.bookId); });
-    app.el().querySelectorAll('.book-cover-trigger').forEach(button => {
+  bindBookCards(app,root=app.el()) {
+    root.querySelectorAll('.book-personal-button').forEach(button => { button.onclick = () => window.BookCommunity.personalDialog(app,button.closest('[data-book-id]').dataset.bookId); });
+    root.querySelectorAll('.book-cover-trigger').forEach(button => {
       button.onclick = () => {
         if (window.matchMedia('(hover: none)').matches) button.parentElement.classList.toggle('book-actions-open');
       };
