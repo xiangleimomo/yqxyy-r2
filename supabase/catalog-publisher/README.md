@@ -1,0 +1,7 @@
+# Public catalogue rollout (staged)
+
+Existing admin workflows and Supabase tables stay authoritative. The worker builds allowlisted public JSON snapshots in data/public-catalog/v1/. This first phase never writes existing catalog-v2.json, never changes account data, and never switches a frontend to an unverified snapshot.
+
+Groups: movies-animated, movies-kids, movies-documentary, movies-animation, books, magazines, video-study-legacy, playback-config. Movie snapshots contain browse summaries only, not full episode/source payloads. Books preserve shelf tombstones and omit owner UUIDs. Personal and admin flows retain the original DB queries. Video study legacy is separate from the Actions-owned published registry. Existing Little Fox R2 loading is unchanged.
+
+Database statement triggers mark only affected groups (book/shelf changes mark both reading groups), debounce for 60 seconds, and do not make HTTP calls. A single worker lease prevents concurrent overwrite; failures retry after five minutes. Worker secret is kept in a private DB schema and verified by service-only RPC; R2 keys stay server-side. Each publish checks signed and public readback. Enable cron only after deploying worker and checking initial publication. Frontend cutover requires a separate verified parity check for every group; details, playback access and unpublished content must retain existing authorization. No Netlify deployment or APK build is required to publish data after cutover.
