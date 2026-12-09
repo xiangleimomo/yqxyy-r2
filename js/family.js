@@ -9,7 +9,7 @@ window.SFFamily = {
   window.addEventListener('online',()=>{this.flush();this.refreshCurrent();});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)this.refreshCurrent();});
  },
- reset(){this.dashboardFlight=null;this.reminderAt=0;this.reminderVersion++;this.clearReminder();this.generation++;this.settingsVersion++;document.getElementById('familyAccountSettings')?.replaceChildren();this.data=null;this.uid=null;this.lastError='';clearTimeout(this.timer);},
+ reset(){this.identityEpoch=(this.identityEpoch||0)+1;this.dashboardFlight=null;this.reminderAt=0;this.reminderVersion++;this.clearReminder();this.generation++;this.settingsVersion++;document.getElementById('familyAccountSettings')?.replaceChildren();this.data=null;this.uid=null;this.lastError='';clearTimeout(this.timer);},
  identitySwitch(){this.reset();if(this.isPage())this.app.el().innerHTML='<section class="family-shell"><p role="status">正在切换账号，读取对应家庭数据…</p></section>';},
  stop(){this.generation++;clearTimeout(this.timer);},
  accountChanged(){this.reset();this.refreshReminder().then(()=>this.flush());},
@@ -44,10 +44,10 @@ window.SFFamily = {
    return JSON.parse(JSON.stringify(await promise));
   },
   async callRPC(action,payload={}){
-  const cloud=window.SFCloud,uid=cloud?.user?.id;
+  const cloud=window.SFCloud,uid=cloud?.user?.id,epoch=this.identityEpoch||0;
   if(!uid||!cloud.client)throw Error('请先登录自己的账号');
   const {data,error}=await cloud.client.rpc('sf_family',{p_action:action,p_payload:payload});
-  if(window.SFCloud?.user?.id!==uid)throw Error('账号已切换，请重新操作');
+  if(window.SFCloud?.user?.id!==uid||epoch!==(this.identityEpoch||0))throw Error('账号已切换，请重新操作');
   if(error)throw Error(error.code==='PGRST202'?'家庭功能正在部署，请稍后刷新。':error.message);
   if(action==='profile')document.dispatchEvent(new CustomEvent('sf-access-change'));
   return data;

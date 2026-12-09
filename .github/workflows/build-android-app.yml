@@ -127,6 +127,16 @@ jobs:
           node --check js/movie-library.js
           node --check js/movies.js
           node --check js/media-shelf.js
+          node --check js/public-catalog.js
+          node --check js/family.js
+          node --check js/medals.js
+          node --check js/announcements.js
+          node --check js/utility-counts.js
+          node --check js/books.js
+          node --check js/book-admin.js
+          node --check js/cloud-account.js
+          node --check js/mobile-games.js
+          node --test tests/public-catalog.test.cjs tests/public-playback-config.test.cjs tests/media-public-state.test.cjs tests/animation-catalog-isolation.test.cjs tests/private-load-performance.test.cjs tests/family.test.cjs tests/game-access.test.cjs tests/game-flow-rewards.test.cjs
           node --check netlify/functions/source-explorer-api.js
           node --check source-lab/subtitle-service.cjs
           node tests/public-subtitles.test.cjs

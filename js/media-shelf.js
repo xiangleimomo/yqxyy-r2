@@ -47,7 +47,7 @@ window.MediaShelf = {
   },
   cards(app,items,states=new Map(),recent=false,learning=false){if(learning)for(const item of items){if(!this.metadata(states.get(item.key)).episodeId){const last=Object.values(app.storage('progress')||{}).filter(row=>row.seriesId===item.id).sort((a,b)=>String(b.updatedAt).localeCompare(String(a.updatedAt)))[0];if(last)states.set(item.key,{...states.get(item.key),last_cfi:JSON.stringify({episodeId:last.episodeId,href:`#/lesson/${item.id}/${last.episodeId}`})});}}return `<div class="book-grid">${items.map(item=>{const state=this.stateFor(item,states);return this.card(app,item,state?.last_read_at?this.resumeHref(item,state):'',learning,state);}).join('')}</div>`;},
   bindCards(app,root=app.el()){
-    root.querySelectorAll('.media-favorite').forEach(button=>button.onclick=()=>window.BookCommunity.personalDialog(app,button.closest('[data-media-key]').dataset.mediaKey,{media:true,onSave:()=>app.render()}));
+    root.querySelectorAll('.media-favorite').forEach(button=>button.onclick=()=>window.BookCommunity.personalDialog(app,button.closest('[data-media-key]').dataset.mediaKey,{media:true,onSave:()=>{this.stateCache=null;this.stateFlight=null;this.stateEpoch=(this.stateEpoch||0)+1;return app.render();}}));
     root.querySelectorAll('[data-media-watch]').forEach(link=>link.addEventListener('click',()=>this.record(link.closest('[data-media-key]').dataset.mediaKey,{href:link.href})));
     root.querySelectorAll('.media-card .book-cover-trigger').forEach(button=>button.onclick=()=>{if(matchMedia('(hover: none)').matches)button.parentElement.classList.toggle('book-actions-open');});
   },
@@ -58,12 +58,12 @@ window.MediaShelf = {
     if(this.stateOwner!==uid){this.stateOwner=uid;this.stateCache=null;this.stateFlight=null;}
     if(!refresh&&this.stateCache&&Date.now()-this.stateCache.at<60000)return this.stateCache.data;
     if(this.stateFlight)return this.stateFlight;
-    const client=window.SFCloud.client;
+    const client=window.SFCloud.client,epoch=this.stateEpoch||0;
     const promise=(async()=>{
       let query=client.from('book_personal').select('*').eq('user_id',uid);
       if(typeof query.abortSignal==='function')query=query.abortSignal(AbortSignal.timeout(8000));
       const {data,error}=await query;if(error)throw error;
-      if(this.stateOwner===uid&&window.SFCloud?.user?.id===uid)this.stateCache={at:Date.now(),data:data||[]};
+      if(this.stateOwner===uid&&window.SFCloud?.user?.id===uid&&epoch===(this.stateEpoch||0))this.stateCache={at:Date.now(),data:data||[]};
       return data||[];
     })().finally(()=>{if(this.stateFlight===promise)this.stateFlight=null;});
     this.stateFlight=promise;return promise;
@@ -85,7 +85,7 @@ window.MediaShelf = {
     return rows;
   },
   async render(app,scope,{mode='all',query='',level='all'}={}){
-    const route=location.hash,uid=window.SFCloud?.user?.id;
+    const route=location.hash,uid=window.SFCloud?.user?.id,run=(this.renderRun||0)+1;this.renderRun=run;
     if(['favorites','recent'].includes(mode)&&!uid){app.el().innerHTML=this.nav(scope,mode)+'<section class="empty"><p>登录后查看个人收藏和观看记录。</p><button class="btn" id="mediaLogin">登录 / 注册</button></section>';app.el().querySelector('#mediaLogin').onclick=()=>window.SFCloud?.open();return;}
     let items,allItems;
     if(scope==='animation'){
@@ -134,7 +134,7 @@ window.MediaShelf = {
     const personalOnly=['favorites','recent'].includes(mode);
     const stateJob=this.states(app,{refresh:personalOnly}).catch(error=>{console.warn('Media personal state unavailable',error);return null;});
     let states=personalOnly?(await stateJob||new Map(Object.entries(this.local()))):await this.states(app,{localOnly:true});
-    if(location.hash!==route||window.SFCloud?.user?.id!==uid)return;
+    if(run!==this.renderRun||location.hash!==route||window.SFCloud?.user?.id!==uid)return;
     if(scope==='movies'&&mode==='recent'){
       const existingHistory=new Set([...states].filter(([,row])=>row.last_read_at).map(([key])=>key));
       for(const row of Object.values(app.storage('progress')||{})){
@@ -171,7 +171,7 @@ window.MediaShelf = {
     if(!personalOnly){
       const view=app.el().querySelector('.media-catalog');
       stateJob.then(next=>{
-        if(!next||!view?.isConnected||location.hash!==route||window.SFCloud?.user?.id!==uid)return;
+        if(!next||!view?.isConnected||run!==this.renderRun||location.hash!==route||window.SFCloud?.user?.id!==uid)return;
         const byKey=new Map(items.map(item=>[item.key,item]));
         for(const node of view.querySelectorAll('[data-media-key]')){
           const item=byKey.get(node.dataset.mediaKey);if(!item)continue;

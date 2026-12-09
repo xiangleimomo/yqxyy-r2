@@ -395,10 +395,10 @@ window.MovieClassroom = {
       !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     let library=await this.getLibrary(app),episode=null;
     if(generation!==this.generation)return;
-    if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary||(sourceChoice==='primary'&&library.playableById.get(id)?.databaseRecord)){
+    if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord){
       // Both a direct episode link and a clicked movie summary fetch only
       // the selected full row, preserving every manually managed source.
-      episode=await window.MovieLibrary?.episode?.(id,{refresh:sourceChoice==='primary'});
+      episode=await window.MovieLibrary?.episode?.(id,{refresh:true});
       if(generation!==this.generation)return;
       if(!episode&&(library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord)){
         // The R2 browse index can lag behind an administrator's unpublish.
@@ -411,6 +411,10 @@ window.MovieClassroom = {
     if(generation!==this.generation)return;
     const {series,playableById}=library;
     let movie = playableById.get(id);
+    // A newly refreshed browse snapshot must never substitute for a missing live row.
+    if(movie?.databaseRecord&&!episode){
+      app.el().innerHTML='<div class="empty">这部影片暂未上架或已下架。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;
+    }
     const group = series.find(item => item.films.some(([filmId]) => filmId === id));
     if (!movie || !group) { app.el().innerHTML = '<div class="empty">这部影片暂未添加授权播放源。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>'; return; }
     let nav=null;

@@ -213,6 +213,7 @@ window.BookReader = {
   },
 
   async renderReader(app, id, seriesId = '') {
+    const route=location.hash,uid=window.SFCloud?.user?.id;
     this.readerReturnHref = this.shelfBase();
     if (id === 'local-pdf') {
       if (!this.localPdfFile) { location.hash = this.shelfBase()+'/local'; return; }
@@ -222,7 +223,8 @@ window.BookReader = {
       await this.openPdfFlipbook(item);
       return;
     }
-    const books = await this.library(app);
+    const books = await this.library(app,false,this.shelfBase()==='#/magazines'?'magazine':'book');
+    if(route!==location.hash||uid!==window.SFCloud?.user?.id)return;
     const item = books.find(book => book.id === id);
     if (!item) {
       if (/^littlefox-c\d{7}$/.test(id)) {

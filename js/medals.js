@@ -12,13 +12,13 @@ window.SFMedals={
    return JSON.parse(JSON.stringify(await promise));
   },
   async callRPC(action,payload={}){
-  const cloud=window.SFCloud,uid=cloud?.user?.id;if(!uid||!cloud.client)throw Error('请先登录');
+  const cloud=window.SFCloud,uid=cloud?.user?.id,epoch=this.identityEpoch||0;if(!uid||!cloud.client)throw Error('请先登录');
   const {data,error}=await cloud.client.rpc('sf_medals',{p_action:action,p_payload:payload});
-  if(window.SFCloud?.user?.id!==uid)throw Error('账号已切换');
+  if(window.SFCloud?.user?.id!==uid||epoch!==(this.identityEpoch||0))throw Error('账号已切换');
   if(error)throw Error(error.code==='PGRST202'?'勋章服务尚未部署完成':error.message);if(['review','work_toggle','work_upload','complete','movie_submit','template_save','award','revoke','resource_link','badge_save'].includes(action)){this.readFlights?.clear();window.UtilityCounts?.refreshHonors(true);}return data;
  },
  cleanup(){this.generation++;clearTimeout(this.timer);document.querySelectorAll('.medal-dialog').forEach(node=>{node.close();node.remove();});for(const url of this.urls)URL.revokeObjectURL(url);this.urls.clear();},
- identitySwitch(){this.readFlights?.clear();this.cleanup();this.state=null;this.uid=null;this.nextNotice=null;document.querySelectorAll('.medal-resource-panel,.medal-config-link,.medal-reader-trigger,.medal-quiz-entry,.medal-reader-choices').forEach(node=>node.remove());if(location.hash.startsWith('#/honors'))this.app?.el().replaceChildren(document.createTextNode('正在切换账号，读取对应荣誉馆…'));},
+ identitySwitch(){this.identityEpoch=(this.identityEpoch||0)+1;this.readFlights?.clear();this.cleanup();this.state=null;this.uid=null;this.nextNotice=null;document.querySelectorAll('.medal-resource-panel,.medal-config-link,.medal-reader-trigger,.medal-quiz-entry,.medal-reader-choices').forEach(node=>node.remove());if(location.hash.startsWith('#/honors'))this.app?.el().replaceChildren(document.createTextNode('正在切换账号，读取对应荣誉馆…'));},
  go(mode,message=''){const route='#/honors/'+mode;this.nextNotice={uid:window.SFCloud?.user?.id,route,message,until:Date.now()+30000};if(location.hash===route)return this.render(this.app,mode);location.hash=route;},
  init(app){this.app=app;const refresh=()=>{if(location.hash.startsWith('#/honors')&&!document.hidden&&!this.renderPending&&Date.now()-(this.lastRenderAt||0)>15000&&!document.querySelector('.medal-dialog[open],.medal-editor:focus-within'))this.render(app,...app.route().slice(1));};window.addEventListener('focus',refresh);document.addEventListener('visibilitychange',refresh);},
  async sessionHeaders(){const {data,error}=await window.SFCloud.client.auth.getSession();if(error||!data.session?.access_token)throw Error('登录已失效');return {Authorization:'Bearer '+data.session.access_token,apikey:window.STORYFOX_SUPABASE.publishableKey};},
