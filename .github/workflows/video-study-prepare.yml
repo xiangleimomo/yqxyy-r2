@@ -1,0 +1,60 @@
+name: Video Study collect Pone source for GPT
+
+# Collect only after a metadata-only request is committed. No transcript is committed to Git.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation/video-study/prepare-requests/*.json'
+  workflow_dispatch:
+    inputs:
+      request_path:
+        description: 'Existing metadata-only prepare request path for retry'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: video-study-prepare
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      REQUEST_PATH: ${{ inputs.request_path }}
+    steps:
+      - name: Checkout request and validators
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate preparation pipeline
+        run: |
+          node --check automation/video-study/prepare.mjs
+          node --test tests/video-study-prepare.test.mjs
+      - name: Download and verify original Pone materials
+        run: node automation/video-study/prepare.mjs
+      - name: Upload GPT handoff artifact (7 days)
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-study-prepared-${{ github.run_id }}
+          path: /tmp/video-study-prepared/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Archive metadata-only preparation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-study-prepare-report-${{ github.run_id }}
+          path: /tmp/video-study-prepare-report.json
+          if-no-files-found: ignore
+          retention-days: 7
