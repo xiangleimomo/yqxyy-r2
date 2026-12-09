@@ -200,6 +200,8 @@ fun MainScreen(
                         }
                         if (bv == null) addressError = true else navController.navigate("study/$bv/$part")
                     }, modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp)) { Text("直接播放 / 英语精读") }
+                    OutlinedButton(onClick = { context.startActivity(Intent(context, MediaDiagnosticsActivity::class.java)) },
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp)) { Text("M3U8 / MP4 地址检测实验室") }
                     Box(Modifier.weight(1f)) {
                         SearchScreen(onVideoClick = { bvid -> navController.navigate(Routes.detail(bvid)) })
                     }
