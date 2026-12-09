@@ -9,7 +9,7 @@ window.SFFamily = {
   window.addEventListener('online',()=>{this.flush();this.refreshCurrent();});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)this.refreshCurrent();});
  },
- reset(){this.reminderVersion++;this.clearReminder();this.generation++;this.settingsVersion++;document.getElementById('familyAccountSettings')?.replaceChildren();this.data=null;this.uid=null;this.lastError='';clearTimeout(this.timer);},
+ reset(){this.dashboardFlight=null;this.reminderAt=0;this.reminderVersion++;this.clearReminder();this.generation++;this.settingsVersion++;document.getElementById('familyAccountSettings')?.replaceChildren();this.data=null;this.uid=null;this.lastError='';clearTimeout(this.timer);},
  identitySwitch(){this.reset();if(this.isPage())this.app.el().innerHTML='<section class="family-shell"><p role="status">正在切换账号，读取对应家庭数据…</p></section>';},
  stop(){this.generation++;clearTimeout(this.timer);},
  accountChanged(){this.reset();this.refreshReminder().then(()=>this.flush());},
@@ -23,14 +23,27 @@ window.SFFamily = {
   box.innerHTML=`<div><strong>📬 你有 ${tasks.length} 项作业需要完成</strong><ul>${tasks.slice(0,3).map(a=>`<li>${e(a.title)}${a.status==='revision'?' · 需要补做':''}${a.due_on?'（截止 '+e(a.due_on)+'）':''}</li>`).join('')}</ul>${tasks.length>3?'<small>还有 '+(tasks.length-3)+' 项待完成作业</small>':''}</div><a class="btn" href="#/homework">查看作业 →</a>`;box.hidden=false;
  },
  async refreshReminder(){
-  const uid=window.SFCloud?.user?.id,run=++this.reminderVersion;if(!uid){this.clearReminder();return;}
-  try{const data=await this.rpc('dashboard');if(run!==this.reminderVersion||window.SFCloud?.user?.id!==uid)return;this.data=data;this.uid=uid;this.updateReminder();}catch{/* A failed request must never show another account's cached homework. */}
+  const uid=window.SFCloud?.user?.id;if(!uid){this.clearReminder();return;}if(this.uid===uid&&Date.now()-(this.reminderAt||0)<30000)return;const run=++this.reminderVersion;
+  try{const data=await this.rpc('dashboard');if(run!==this.reminderVersion||window.SFCloud?.user?.id!==uid)return;this.data=data;this.uid=uid;this.reminderAt=Date.now();this.updateReminder();}catch{/* A failed request must never show another account's cached homework. */}
  },
  refreshCurrent(){if(this.isPage())this.refreshIfVisible();else this.refreshReminder();},
  isPage(){return ['homework','family','parent','child'].includes(this.app?.route()[0]);},
- refreshIfVisible(){if(!this.isPage()||document.hidden)return;if(this.app.el().querySelector('form:focus-within,textarea:focus,[data-dirty]')){clearTimeout(this.timer);this.timer=setTimeout(()=>this.refreshIfVisible(),45000);return;}this.render(this.app);},
+ refreshIfVisible(){if(!this.isPage()||document.hidden||this.renderPending||Date.now()-(this.lastRenderAt||0)<1000)return;if(this.app.el().querySelector('form:focus-within,textarea:focus,[data-dirty]')){clearTimeout(this.timer);this.timer=setTimeout(()=>this.refreshIfVisible(),45000);return;}this.render(this.app);},
  escape(value){return this.app.escapeHtml(String(value??''));},
  async rpc(action,payload={}){
+   const uid=window.SFCloud?.user?.id,client=window.SFCloud?.client;
+   if(action!=='dashboard'){
+    const data=await this.callRPC(action,payload);
+    if(!['task_progress','records','invite'].includes(action)){this.dashboardFlight=null;this.reminderAt=0;}
+    return data;
+   }
+   const existing=this.dashboardFlight;
+   if(existing?.uid===uid&&existing.client===client)return JSON.parse(JSON.stringify(await existing.promise));
+   const promise=this.callRPC(action,payload).finally(()=>{if(this.dashboardFlight?.promise===promise)this.dashboardFlight=null;});
+   this.dashboardFlight={uid,client,promise};
+   return JSON.parse(JSON.stringify(await promise));
+  },
+  async callRPC(action,payload={}){
   const cloud=window.SFCloud,uid=cloud?.user?.id;
   if(!uid||!cloud.client)throw Error('请先登录自己的账号');
   const {data,error}=await cloud.client.rpc('sf_family',{p_action:action,p_payload:payload});
@@ -98,11 +111,11 @@ window.SFFamily = {
   try{await fn();}catch(e){if(window.SFCloud?.user?.id===uid)this.notice(e.message,true);}finally{button.disabled=false;}
  },
  async render(app){
-  this.app=app;clearTimeout(this.timer);const run=++this.generation,uid=window.SFCloud?.user?.id,root=app.el(),e=v=>this.escape(v);
+  this.app=app;clearTimeout(this.timer);const run=++this.generation,uid=window.SFCloud?.user?.id,root=app.el(),e=v=>this.escape(v);this.lastRenderAt=Date.now();
   if(!uid){root.innerHTML='<section class="family-shell"><div class="family-hero"><div><span>HOMEWORK</span><h1>打卡作业</h1><p>家长布置作业，孩子在同一条作业下回复、上传材料并打卡。</p></div></div><div class="family-panel"><h2>登录后查看你的作业</h2><p>每个账号对应自己的身份。身份设置和亲子绑定统一在“我的账户”中管理。</p><button class="btn" id="familyLogin">注册 / 登录</button></div></section>';root.querySelector('#familyLogin').onclick=()=>window.SFCloud?.open();return;}
-  root.innerHTML='<section class="family-shell"><p role="status">正在读取作业…</p></section>';
+  this.renderPending=run;root.innerHTML='<section class="family-shell"><p role="status">正在读取作业…</p></section>';
   try{
-   const data=await this.rpc('dashboard');const rewards=await this.assignmentRewards();if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;const rewardByAssignment=new Map(rewards.map(row=>[row.assignment_id,row]));data.assignments.forEach(row=>Object.assign(row,rewardByAssignment.get(row.id)));
+   const [data,rewards]=await Promise.all([this.rpc('dashboard'),this.assignmentRewards()]);if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;const rewardByAssignment=new Map(rewards.map(row=>[row.assignment_id,row]));data.assignments.forEach(row=>Object.assign(row,rewardByAssignment.get(row.id)));
    data.assignments.forEach(a=>a.modules.sort((x,y)=>Object.keys(this.labels).indexOf(x)-Object.keys(this.labels).indexOf(y)));
    this.data=data;this.uid=uid;this.reminderVersion++;this.updateReminder();
    const parent=data.profile?.role==='parent',active=data.links.filter(l=>l.status==='active');
@@ -117,7 +130,7 @@ window.SFFamily = {
    root.querySelectorAll('form').forEach(form=>form.addEventListener('input',()=>{form.dataset.dirty='true';}));
    if(parent&&active.length)await this.bindAssignmentForm(run);
    if(run===this.generation)this.timer=setTimeout(()=>this.refreshIfVisible(),45000);
-  }catch(err){if(run!==this.generation)return;root.innerHTML=`<section class="family-shell family-panel"><h1>作业暂时无法加载</h1><p>${e(err.message)}</p><button class="btn" id="familyRetry">重新加载</button></section>`;root.querySelector('button').onclick=()=>this.render(app);}
+  }catch(err){if(run!==this.generation)return;root.innerHTML=`<section class="family-shell family-panel"><h1>作业暂时无法加载</h1><p>${e(err.message)}</p><button class="btn" id="familyRetry">重新加载</button></section>`;root.querySelector('button').onclick=()=>this.render(app);}finally{if(this.renderPending===run)this.renderPending=null;}
  },
  async renderSettings(){
   const root=document.getElementById('familyAccountSettings'),uid=window.SFCloud?.user?.id,run=++this.settingsVersion;

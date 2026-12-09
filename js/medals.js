@@ -2,15 +2,25 @@ window.SFMedals={
  app:null,state:null,uid:null,generation:0,urls:new Set(),timer:null,
  e(value){return this.app.escapeHtml(String(value??''));},
  async rpc(action,payload={}){
+   const reads=['dashboard','resources','templates','work_list','movie_questions','issued','admin','available'];
+   if(!reads.includes(action))return this.callRPC(action,payload);
+   const cloud=window.SFCloud,uid=cloud?.user?.id,client=cloud?.client;
+   if(this.readOwner!==uid||this.readClient!==client||!this.readFlights){this.readOwner=uid;this.readClient=client;this.readFlights=new Map();}
+   const key=JSON.stringify([action,payload]),flights=this.readFlights;
+   let promise=flights.get(key);
+   if(!promise){promise=this.callRPC(action,payload).finally(()=>{if(flights.get(key)===promise)flights.delete(key);});flights.set(key,promise);}
+   return JSON.parse(JSON.stringify(await promise));
+  },
+  async callRPC(action,payload={}){
   const cloud=window.SFCloud,uid=cloud?.user?.id;if(!uid||!cloud.client)throw Error('请先登录');
   const {data,error}=await cloud.client.rpc('sf_medals',{p_action:action,p_payload:payload});
   if(window.SFCloud?.user?.id!==uid)throw Error('账号已切换');
-  if(error)throw Error(error.code==='PGRST202'?'勋章服务尚未部署完成':error.message);if(action!=='dashboard')window.UtilityCounts?.refreshHonors(true);return data;
+  if(error)throw Error(error.code==='PGRST202'?'勋章服务尚未部署完成':error.message);if(['review','work_toggle','work_upload','complete','movie_submit','template_save','award','revoke','resource_link','badge_save'].includes(action)){this.readFlights?.clear();window.UtilityCounts?.refreshHonors(true);}return data;
  },
  cleanup(){this.generation++;clearTimeout(this.timer);document.querySelectorAll('.medal-dialog').forEach(node=>{node.close();node.remove();});for(const url of this.urls)URL.revokeObjectURL(url);this.urls.clear();},
- identitySwitch(){this.cleanup();this.state=null;this.uid=null;this.nextNotice=null;document.querySelectorAll('.medal-resource-panel,.medal-config-link,.medal-reader-trigger,.medal-quiz-entry,.medal-reader-choices').forEach(node=>node.remove());if(location.hash.startsWith('#/honors'))this.app?.el().replaceChildren(document.createTextNode('正在切换账号，读取对应荣誉馆…'));},
+ identitySwitch(){this.readFlights?.clear();this.cleanup();this.state=null;this.uid=null;this.nextNotice=null;document.querySelectorAll('.medal-resource-panel,.medal-config-link,.medal-reader-trigger,.medal-quiz-entry,.medal-reader-choices').forEach(node=>node.remove());if(location.hash.startsWith('#/honors'))this.app?.el().replaceChildren(document.createTextNode('正在切换账号，读取对应荣誉馆…'));},
  go(mode,message=''){const route='#/honors/'+mode;this.nextNotice={uid:window.SFCloud?.user?.id,route,message,until:Date.now()+30000};if(location.hash===route)return this.render(this.app,mode);location.hash=route;},
- init(app){this.app=app;const refresh=()=>{if(location.hash.startsWith('#/honors')&&!document.hidden&&!document.querySelector('.medal-dialog[open],.medal-editor:focus-within'))this.render(app,...app.route().slice(1));};window.addEventListener('focus',refresh);document.addEventListener('visibilitychange',refresh);},
+ init(app){this.app=app;const refresh=()=>{if(location.hash.startsWith('#/honors')&&!document.hidden&&!this.renderPending&&Date.now()-(this.lastRenderAt||0)>15000&&!document.querySelector('.medal-dialog[open],.medal-editor:focus-within'))this.render(app,...app.route().slice(1));};window.addEventListener('focus',refresh);document.addEventListener('visibilitychange',refresh);},
  async sessionHeaders(){const {data,error}=await window.SFCloud.client.auth.getSession();if(error||!data.session?.access_token)throw Error('登录已失效');return {Authorization:'Bearer '+data.session.access_token,apikey:window.STORYFOX_SUPABASE.publishableKey};},
  image(id,title='',full=false,pending=false){if(!id&&pending)return `<span class="medal-image-pending"><b aria-hidden="true">🏅</b><small>${this.e(title)}</small><em>待配图</em></span>`;return id?`<img data-medal-asset="${this.e(id)}"${full?' data-full':''} alt="${this.e(title)}" loading="lazy">`:'<span class="medal-image-unavailable">图片已下架</span>';},
  async hydrate(root){
@@ -26,14 +36,14 @@ window.SFMedals={
  dialog(html){const node=document.createElement('dialog');node.className='medal-dialog';node.innerHTML=`<button type="button" class="medal-close" aria-label="关闭">×</button>${html}`;(document.fullscreenElement||document.body).append(node);node.querySelector('.medal-close').onclick=()=>node.close();node.onclose=()=>node.remove();node.showModal();this.hydrate(node);return node;},
  childPicker(){if(this.state.role!=='parent')return '';return `<label class="medal-child-picker">孩子 <select id="medalChild">${this.state.children.map(child=>`<option value="${this.e(child.id)}"${child.id===this.state.child_id?' selected':''}>${this.e(child.name)}</option>`).join('')}</select></label>`;},
  async render(app,mode='works',argument=''){
-  this.app=app;this.cleanup();const run=this.generation,uid=window.SFCloud?.user?.id,route=location.hash;this.uid=uid;
+  this.app=app;this.cleanup();const run=this.generation,uid=window.SFCloud?.user?.id,route=location.hash;this.uid=uid;this.lastRenderAt=Date.now();
   if(!uid){app.el().innerHTML='<section class="medal-intro"><h1>我的荣誉馆</h1><h2>作品徽章馆</h2><p>完成阅读或观影，收集作品主题徽章。</p><h2>荣誉纪念章墙</h2><p>由已绑定的家长颁发，纪念每一次努力。</p><button class="btn" id="medalLogin">登录 / 注册</button></section>';app.el().querySelector('#medalLogin').onclick=()=>window.SFCloud.open();return;}
-  app.el().innerHTML='<section class="medal-shell"><p role="status">正在加载荣誉馆…</p></section>';
+  this.renderPending=run;app.el().innerHTML='<section class="medal-shell"><p role="status">正在加载荣誉馆…</p></section>';
   try{
    let state=await this.rpc('dashboard');
    if(state.role==='parent'&&state.children.length){const saved=sessionStorage.getItem('sf-medal-child:'+uid),child=state.children.find(c=>c.id===saved)||state.children[0];state=await this.rpc('dashboard',{child_id:child.id});}
    if(run!==this.generation||uid!==window.SFCloud?.user?.id||route!==location.hash)return;
-   this.state=state;window.UtilityCounts?.refreshHonors(true);app.el().innerHTML=`<section class="medal-shell">${this.nav(mode)}<div id="medalContent"></div></section>`;
+   this.state=state;window.UtilityCounts?.acceptHonors?.(state,uid);app.el().innerHTML=`<section class="medal-shell">${this.nav(mode)}<div id="medalContent"></div></section>`;
    if(!state.role&&!state.admin){this.content().innerHTML='<div class="empty"><p>请先在账号管理中设置家长或孩子身份，并通过已有绑定码流程确认亲子关系。</p><button class="btn" id="medalAccount">打开账号管理</button></div>';app.el().querySelector('#medalAccount').onclick=()=>window.SFCloud.open();return;}
    if(['works','wall'].includes(mode))this.renderGallery(mode);
    else if(['workshop','mine','collections'].includes(mode))await this.renderTemplates(mode);
@@ -42,7 +52,7 @@ window.SFMedals={
    else if(mode==='admin')await this.renderAdmin(decodeURIComponent(argument||''));
    else this.renderGallery('works');
    if(run===this.generation){this.hydrate(app.el());if(this.nextNotice?.uid===uid&&this.nextNotice.route===route&&this.nextNotice.until>Date.now())this.notice(this.nextNotice.message);this.nextNotice=null;}
-  }catch(error){if(run===this.generation){const node=app.el().querySelector('#medalNotice');if(node)this.notice(error.message,true);else app.el().innerHTML=`<div class="empty"><h2>荣誉馆暂不可用</h2><p>${this.e(error.message)}</p></div>`;}}
+  }catch(error){if(run===this.generation){const node=app.el().querySelector('#medalNotice');if(node)this.notice(error.message,true);else app.el().innerHTML=`<div class="empty"><h2>荣誉馆暂不可用</h2><p>${this.e(error.message)}</p></div>`;}}finally{if(this.renderPending===run)this.renderPending=null;}
  },
  content(){return this.app.el().querySelector('#medalContent');},
  sourceLabel(source){return ({self_report:'阅读完成（客户端记录）',existing_self_report:'已有完成记录（用户自报）',quiz_verified:'服务端核对测验通过',series_reported:'全系列完成记录（含用户自报）'})[source]||'尚未解锁';},
@@ -72,7 +82,7 @@ window.SFMedals={
   box.querySelector('[data-search]').onclick=load;type.onchange=()=>{query.value='';selected='';load();};await load();
  },
  async catalog(){
-  if(!this.catalogPromise)this.catalogPromise=this.app.getJSON('data/medal-resources.json').then(rows=>Array.isArray(rows)?rows:[]).catch(error=>{console.warn('勋章本地资源目录不可用，改用云端作品索引',error);return [];});
+  if(!this.catalogPromise)this.catalogPromise=this.app.getJSON('data/medal-resources.json').then(rows=>Array.isArray(rows)?rows:[]).catch(error=>{this.catalogPromise=null;console.warn('勋章本地资源目录不可用，改用云端作品索引',error);return [];});
   return this.catalogPromise;
  },
  async resources(type,query=''){

@@ -24,6 +24,13 @@ window.UtilityCounts = {
     this.refreshHonors();
     window.SiteAnnouncements?.refreshUnread();
   },
+  acceptHonors(state,uid){
+    if(!uid||window.SFCloud?.user?.id!==uid)return;
+    const child=sessionStorage.getItem('sf-medal-child:'+uid)||'',key=JSON.stringify([uid,child]);
+    if(state.role==='parent'&&child&&state.child_id!==child)return;
+    this.owner=key;const total=this.totalHonors(state);
+    this.badge('navHonors',total,`我的荣誉馆：已获得 ${total} 枚徽章和荣誉纪念章`);this.last=Date.now();
+  },
   async refreshHonors(force=false){
     const uid=window.SFCloud?.user?.id||null,child=uid?sessionStorage.getItem('sf-medal-child:'+uid)||'':'';
     const key=JSON.stringify([uid,child]);
@@ -32,7 +39,7 @@ window.UtilityCounts = {
     if(this.pending===key||(!force&&Date.now()-(this.last||0)<60000))return;
     this.pending=key;
     try{
-      const rpc=async payload=>{const {data,error}=await window.SFCloud.client.rpc('sf_medals',{p_action:'dashboard',p_payload:payload});if(error)throw error;return data;};
+      const rpc=async payload=>{if(window.SFMedals?.rpc)return window.SFMedals.rpc('dashboard',payload);const {data,error}=await window.SFCloud.client.rpc('sf_medals',{p_action:'dashboard',p_payload:payload});if(error)throw error;return data;};
       let state=await rpc({});
       if(state.role==='parent'&&state.children?.length){const target=state.children.find(c=>c.id===child)||state.children[0];state=await rpc({child_id:target.id});}
       if(this.owner!==key||window.SFCloud?.user?.id!==uid)return;

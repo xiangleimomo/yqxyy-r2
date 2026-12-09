@@ -21,15 +21,27 @@ window.SiteAnnouncements = {
     if(this.local()) { try { const rows=JSON.parse(localStorage.getItem(this.key)||'[]'); return Array.isArray(rows)?rows:[]; } catch { return []; } }
     const client=window.SFCloud?.client;
     if(!client) return [];
-    let query=client.from('site_announcements').select('*').order('pinned',{ascending:false}).order('created_at',{ascending:false});
-    if(!admin) query=query.eq('published',true);
-    const {data,error}=await query; if(error)throw new Error('公告服务暂不可用，请稍后重试。'); return data||[];
+    if(admin)return this.liveRows(client,true);
+    const uid=window.SFCloud?.user?.id||null,epoch=this.rowsEpoch||0,entry=this.rowsCache,flight=this.rowsFlight;
+    if(entry?.client===client&&entry.uid===uid&&Date.now()-entry.at<30000)return entry.data.slice();
+    if(flight?.client===client&&flight.uid===uid&&flight.epoch===epoch)return (await flight.promise).slice();
+    const promise=this.liveRows(client,false).then(data=>{
+      if(epoch===(this.rowsEpoch||0)&&window.SFCloud?.client===client&&(window.SFCloud?.user?.id||null)===uid)this.rowsCache={client,uid,at:Date.now(),data};
+      return data;
+    }).finally(()=>{if(this.rowsFlight?.promise===promise)this.rowsFlight=null;});
+    this.rowsFlight={client,uid,epoch,promise};return (await promise).slice();
+  },
+  async liveRows(client,admin){
+    let query=client.from('site_announcements').select(admin?'*':'id,title,body,kind,reward_note,starts_at,ends_at,pinned,published,created_at').order('pinned',{ascending:false}).order('created_at',{ascending:false});
+    if(!admin)query=query.eq('published',true);
+    const {data,error}=await query;if(error)throw new Error('公告服务暂不可用，请稍后重试。');return data||[];
   },
   async save(row) {
     if(!window.SFCloud?.isAdmin?.())throw new Error('仅管理员可以发布公告。');
     if(this.local()) { const rows=await this.rows(true); const i=rows.findIndex(r=>r.id===row.id); const next={...row,id:row.id||crypto.randomUUID(),created_at:rows[i]?.created_at||new Date().toISOString()}; if(i<0)rows.unshift(next);else rows[i]=next;localStorage.setItem(this.key,JSON.stringify(rows));return; }
     const {error}=await window.SFCloud.client.from('site_announcements').upsert(row.id?row:Object.fromEntries(Object.entries(row).filter(([k])=>k!=='id')));
     if(error)throw new Error('公告保存失败，请检查管理员权限或后台配置。');
+    this.rowsEpoch=(this.rowsEpoch||0)+1;this.rowsCache=null;this.rowsFlight=null;
   },
   mount() {
     const host=document.getElementById('siteAnnouncements');
