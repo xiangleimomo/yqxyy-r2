@@ -66,5 +66,18 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=178b/);
+ assert.match(html,/v1\.css\?v=178c/);
+});
+
+test('Mobile usage cards group reviewed word and grammar cues and default to collapsed',()=>{
+ const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
+ assert.match(app,/if\(phoneStudy\(\)\)return mobileRenderUsage\(\)/);
+ assert.match(app,/entry\(w\.primary_cue_id\)\.words\.push\(w\)/);
+ assert.match(app,/const cs=idsRows\(g\.cue_ids\)/);
+ assert.match(app,/details\.open=mobileUsageOpen\.has\(expandedKey\)/);
+ assert.match(app,/playRange\(first\.start_ms,last\.end_ms\)/);
+ assert.match(app,/mobileUsageSection\("单词短语"\)/);
+ assert.match(app,/mobileUsageSection\("本句说明"\)/);
+ assert.match(app,/function mobileUsageFeedback/);
+ assert.match(css,/\.usage-expand\[open\] \.usage-chevron svg/);
 });
