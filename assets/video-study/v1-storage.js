@@ -21,17 +21,33 @@ async function readJson(path){
  if(!r.ok)throw Error("课程资源读取失败 HTTP "+r.status);
  return r.json();
 }
-async function readPack(path){
+// Published revisions are immutable. Reuse only these public packs, never Pone or draft content.
+const isRevisionPath=p=>typeof p==="string"&&/^\/data\/video-study\/published\/vs-[a-z0-9_-]+\/[a-f0-9]{20}\/course\.json$/.test(p);
+const packCache=new Map(),packFlights=new Map(),packTTL=300000;
+function copyPack(p){return JSON.parse(JSON.stringify(p))}
+async function readPackNetwork(path){
+ const speculative=new Map();
+ if(isRevisionPath(path))for(const lang of ["en","zh"]){const ref=path.replace(/course\.json$/,lang+".json");speculative.set(ref,readJson(ref).then(value=>({status:"fulfilled",value}),reason=>({status:"rejected",reason})))}
  const pack=root.VSCore.validate(await readJson(path)),refs=pack.media?.subtitle_tracks;
  if(!refs)return pack;
  // Do not silently fall back to the legacy, many-to-many Chinese projection.
- const [en,zh]=await Promise.allSettled(["en","zh"].map(lang=>refs[lang]?readJson(refs[lang]).then(data=>root.VSCore.subtitleTrack(data,lang)):Promise.resolve(null)));
+ const [en,zh]=await Promise.allSettled(["en","zh"].map(lang=>refs[lang]?(speculative.has(refs[lang])?speculative.get(refs[lang]).then(result=>{if(result.status==="rejected")throw result.reason;return result.value}):readJson(refs[lang])).then(data=>root.VSCore.subtitleTrack(data,lang)):Promise.resolve(null)));
  const sourceTracks={en:null,zh:null,error:""};
  if(en.status==="fulfilled"&&en.value&&root.VSCore.samePrimaryTrack(pack.subtitles,en.value))sourceTracks.en=en.value;
  else if(refs.en)sourceTracks.error="原始英文轨道读取或校验失败；使用课程英文时间轴";
  if(zh.status==="fulfilled"&&zh.value)sourceTracks.zh=zh.value;
  else if(refs.zh){sourceTracks.zh=[];sourceTracks.error=[sourceTracks.error,"原始中文轨道读取失败，请重试课程"].filter(Boolean).join("；")}
  pack.sourceTracks=sourceTracks;return pack;
+}
+async function readPack(path){
+ if(!isRevisionPath(path))return readPackNetwork(path);
+ // The parent catalogue and the lesson iframe share one in-memory public cache.
+ try{if(root.parent&&root.parent!==root&&root.parent.location.origin===root.location.origin&&root.parent.VSStorage?.isRevisionPath?.(path))return await root.parent.VSStorage.readPack(path)}catch{}
+ const entry=packCache.get(path);if(entry&&Date.now()-entry.at<packTTL){packCache.delete(path);packCache.set(path,entry);return copyPack(entry.pack)}
+ if(entry)packCache.delete(path);
+ let pending=packFlights.get(path);
+ if(!pending){pending=readPackNetwork(path).then(pack=>{if(pack.status==="published"&&!pack.sourceTracks?.error){packCache.set(path,{at:Date.now(),pack:copyPack(pack)});while(packCache.size>6)packCache.delete(packCache.keys().next().value)}return pack});packFlights.set(path,pending)}
+ try{return copyPack(await pending)}finally{if(packFlights.get(path)===pending)packFlights.delete(path)}
 }
 async function submitSource(payload,token){
  if(!token)throw Error("请先登录管理员账号");
@@ -48,6 +64,6 @@ async function readCatalog(){
  const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.courses))throw Error("R2课程目录格式错误");
  return data.courses.filter(x=>/^vs-[a-z0-9_-]{1,97}$/.test(x.id)&&isR2(x.course_path)&&["published","offline"].includes(x.status)).map(x=>({...x,registry:"r2"}));
 }
-const api={isPone,isR2,validPath,readPack,submitSource,readCatalog};
+const api={isPone,isR2,isRevisionPath,validPath,readPack,submitSource,readCatalog};
 root.VSStorage=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

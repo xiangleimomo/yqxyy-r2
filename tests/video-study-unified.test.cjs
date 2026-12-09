@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=182b/);
+ assert.match(html,/v1\.css\?v=183c/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -164,4 +164,17 @@ test('Embedded lesson hides redundant header fullscreen and course settings only
  assert.match(app,/classList\.toggle\("study-embedded-lesson",new URLSearchParams\(location\.search\)\.get\("embed"\)==="1"\)/);
  assert.match(css,/\.study-embedded-lesson \.header-actions #studyFullscreenEnter,\.study-embedded-lesson \.header-actions #settings\{display:none!important\}/);
  assert.match(app,/d\.event==="fullscreen"\)\{toggleStudyFullscreen\(\)\}/);
+});
+
+test('Published lesson uses cached catalogue and never flashes course import',()=>{
+ const app=read('assets/video-study/v1-app.js'),catalog=read('js/video-study-catalog.js'),storage=read('assets/video-study/v1-storage.js');
+ assert.match(catalog,/Promise\.allSettled\(\[legacyRows\(false\),window\.VSStorage\.readCatalog\(\)\]\)/);
+ assert.match(catalog,/const fresh=!isPreview&&freshRows\(\)/);
+ assert.match(catalog,/if\(ready\)draw\(\)/);
+ assert.match(catalog,/prefetchLesson\(row\)/);
+ assert.match(app,/if\(embeddedLesson\)\{renderFormalLoad\(\);return\}/);
+ assert.match(app,/else if\(!embeddedLesson\)notify\("课程已载入"\)/);
+ assert.match(storage,/packFlights\.get\(path\)/);
+ assert.match(storage,/root\.parent\.VSStorage\.readPack\(path\)/);
+ assert.match(storage,/while\(packCache\.size>6\)/);
 });

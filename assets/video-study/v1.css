@@ -292,3 +292,6 @@
    and bottom learning controls are independent of the hidden header entries. */
 .study-embedded-lesson .header-actions #studyFullscreenEnter,.study-embedded-lesson .header-actions #settings{display:none!important}
 @media(max-width:740px){.study-embedded-lesson .header-actions:not(:has(#syncNow:not([hidden]))){display:none}.study-embedded-lesson #app:not(:has(#sources[open])) .header-actions{display:none}}
+
+/* Formal lesson loading uses the existing content region; no authoring flash. */
+.lesson-load-state{padding:24px 16px;color:#777;text-align:center}.lesson-load-state button{margin-top:12px}.lesson-skeleton{display:grid;gap:13px;text-align:left}.lesson-skeleton-line{height:18px;width:94%;background:#ddd;border-radius:5px}.lesson-skeleton-line:nth-child(2){width:77%}.lesson-skeleton-line:nth-child(3){width:65%;height:13px;background:#e4e4e4}
