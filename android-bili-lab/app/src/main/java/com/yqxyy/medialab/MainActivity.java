@@ -51,6 +51,11 @@ public final class MainActivity extends Activity {
     private boolean automatic, handoffPending, nativeActive, webRetained;
     private String originalPage, pendingRaw;
     private int handoffId;
+    private String fixtureMedia;
+    private static final String FIXTURE_PAGE="https://medialab.invalid/embedded-test";
+    private static final String WEBSITE="https://yqxxyy.netlify.app/#/movies";
+    private boolean fixturePage(){return fixtureMedia!=null && FIXTURE_PAGE.equals(web.getUrl());}
+    private String videoDocument(){return fixturePage()?"document.getElementById('fixture').contentDocument":"document";}
     private final LinkedHashSet<String> attempted = new LinkedHashSet<>();
     private final Runnable inspect = this::inspectPlayingMedia;
     // Inspect only a normally exposed HTML video in the current document.
@@ -69,12 +74,17 @@ public final class MainActivity extends Activity {
     private void inspectPlayingMedia() {
         if(!automatic || closed || handoffPending || nativeActive) return;
         final int session=generation;
-        web.evaluateJavascript(READ_PLAYING,json->{
+        final boolean fixture=fixturePage();
+        String script=fixture?READ_PLAYING.replace("document.querySelectorAll",videoDocument()+".querySelectorAll"):READ_PLAYING;
+        web.evaluateJavascript(script,json->{
             if(closed || session!=generation || !automatic || handoffPending || nativeActive) return;
             try {
                 org.json.JSONObject v=new org.json.JSONObject(json);
                 String raw=v.optString("url");
                 double duration=v.optDouble("duration",-1), time=v.optDouble("time",-1);
+                // The controlled fixture expressly declares its public media URL.
+                // Chromium may issue its video requests outside shouldInterceptRequest.
+                if(fixture && fixturePage() && raw.equals(fixtureMedia) && !seen.contains(raw)) addResult(MediaAddressPolicy.kind(raw),raw);
                 if(HandoffPolicy.canIdentify(raw,seen,duration,time) && attempted.add(raw)) {
                     appendLog("AUTO_IDENTIFIED_ACTIVE_VIDEO durationMs="+Math.round(duration*1000));
                     prepareHandoff(MediaAddressPolicy.kind(raw),raw,true,duration);
@@ -97,7 +107,9 @@ public final class MainActivity extends Activity {
         showBrowser();
         if((wasNative && restore) || mightBePaused) {
             // Restore the normally exposed HTML video; browser policy may require a tap.
-            web.evaluateJavascript("(function(){var v=document.querySelectorAll('video');if(v.length===1){var p=v[0].play();if(p)p.catch(function(){});}})()",null);
+            web.evaluateJavascript("(function(){var v="+videoDocument()+".querySelectorAll('video');if(v.length===1){var p=v[0].play();if(p)p.catch(function(){});}})()",null);
+        } else if(wasNative && fixtureMedia!=null) {
+            loadFixture();
         } else if(wasNative && originalPage!=null && MediaAddressPolicy.kind(originalPage)==null) {
             web.loadUrl(originalPage);
         }
@@ -197,6 +209,11 @@ public final class MainActivity extends Activity {
         address.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
         address.setHint("HTTPS 视频网页或 M3U8 / MP4");
         root.addView(address,new LinearLayout.LayoutParams(-1,-2));
+        LinearLayout presets=horizontal();
+        weighted(presets,button("光影课堂",()->{address.setText(WEBSITE);startPage();}));
+        weighted(presets,button("HLS 嵌入测试",()->startFixture(EmbeddedFixture.HLS)));
+        weighted(presets,button("MP4 嵌入测试",()->startFixture(EmbeddedFixture.MP4)));
+        root.addView(presets);
         // Independent ID-to-provider test; the production catalogue is not changed.
         TextView providerLabel=label("影视编号测试（已授权的播放线路模板）");
         root.addView(providerLabel);
@@ -235,7 +252,7 @@ public final class MainActivity extends Activity {
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
         weighted(actions,button("清空",() -> {
-            generation++; cancelAuto(); abandonHandoff(); originalPage=null; web.stopLoading(); web.loadUrl("about:blank");
+            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; web.stopLoading(); web.loadUrl("about:blank");
             showBrowser(); seen.clear(); results.removeAllViews(); report("已清空检测结果，历史日志保留。","RESULTS_CLEARED");
         }));
         root.addView(actions);
@@ -288,8 +305,16 @@ public final class MainActivity extends Activity {
         web.onResume();
     }
 
-    private void startPage() {
-        String raw = address.getText().toString().trim();
+    private void startPage() { fixtureMedia=null; startSession(address.getText().toString().trim()); }
+    private void startFixture(String media) {
+        fixtureMedia=media;
+        address.setText(FIXTURE_PAGE);
+        startSession(FIXTURE_PAGE);
+    }
+    private void loadFixture(){
+        web.loadDataWithBaseURL(FIXTURE_PAGE,EmbeddedFixture.html(fixtureMedia),"text/html","UTF-8",FIXTURE_PAGE);
+    }
+    private void startSession(String raw) {
         if (MediaAddressPolicy.httpsUri(raw) == null) {
             report("请输入有效 HTTPS 地址。","INPUT_INVALID"); return;
         }
@@ -348,7 +373,8 @@ public final class MainActivity extends Activity {
             if(automatic) prepareHandoff(kind,raw,false,-1);
             else status.setText("已识别输入的媒体地址，请点击原生播放验证。");
         } else {
-            web.loadUrl(raw);
+            if(fixtureMedia!=null) { appendLog("EMBED_FIXTURE_OPEN "+safeLocation(fixtureMedia)); loadFixture(); }
+            else web.loadUrl(raw);
             scheduleInspection();
             web.postDelayed(()->{if(!closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，网页继续播放。","NO_CANDIDATE_AFTER_30S"); else if(!closed && session==generation && !nativeActive && !handoffPending) appendLog("AUTO_WAIT_IDENTITY_OR_MANUAL");},30000);
         }
@@ -446,7 +472,7 @@ public final class MainActivity extends Activity {
         confirming=true;
         // Re-read source and position just before switching. Pause only that exact
         // exposed video; no attempt to control a foreign frame.
-        String js="(function(){var a=Array.from(document.querySelectorAll('video')).filter(function(v){return !v.paused&&!v.ended&&v.readyState>=2;});if(a.length!==1)return null;var v=a[0];if(v.currentSrc!=="+org.json.JSONObject.quote(raw)+"||!Number.isFinite(v.duration)||!Number.isFinite(v.currentTime))return null;var t=v.currentTime;v.pause();return {time:t,duration:v.duration};})()";
+        String js="(function(){var a=Array.from("+videoDocument()+".querySelectorAll('video')).filter(function(v){return !v.paused&&!v.ended&&v.readyState>=2;});if(a.length!==1)return null;var v=a[0];if(v.currentSrc!=="+org.json.JSONObject.quote(raw)+"||!Number.isFinite(v.duration)||!Number.isFinite(v.currentTime))return null;var t=v.currentTime;v.pause();return {time:t,duration:v.duration};})()";
         web.evaluateJavascript(js,json->{
             confirming=false;
             if(closed || player!=p || token!=handoffId || !handoffPending) return;
@@ -488,7 +514,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onResume() {
         super.onResume();
-        if (web != null && web.getVisibility() == View.VISIBLE) web.onResume();
+        if (web != null && web.getVisibility() == View.VISIBLE) { web.onResume(); if(autoMode!=null && autoMode.isChecked() && originalPage!=null) {automatic=true;scheduleInspection();} }
     }
     @Override protected void onDestroy() {
         closed = true; generation++;
