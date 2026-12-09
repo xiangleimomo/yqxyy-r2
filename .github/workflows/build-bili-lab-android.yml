@@ -1,7 +1,6 @@
-name: Build Bili English Lab APK
+name: Build Media Diagnostics Lab APK
 on:
   workflow_dispatch:
-  # Isolated laboratory branch only; does not deploy the website.
   push:
     branches: [lab/hls-diagnostics]
     paths:
@@ -10,58 +9,49 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: bili-lab-android-${{ github.ref }}
+  group: media-diagnostics-lab-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build:
+    if: github.ref == 'refs/heads/lab/hls-diagnostics'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - name: Fetch pinned MIT upstream and apply derivative
-        run: |
-          git clone https://github.com/yearzen1/bilibili-pure-apk.git "$RUNNER_TEMP/bili-pure"
-          git -C "$RUNNER_TEMP/bili-pure" checkout --detach d8d98dd3ea3b7b9016d8106a509ee7be6af0224f
-          test "$(git -C "$RUNNER_TEMP/bili-pure" rev-parse HEAD)" = "d8d98dd3ea3b7b9016d8106a509ee7be6af0224f"
-          cp -a android-bili-lab/overlay/. "$RUNNER_TEMP/bili-pure/"
-          mkdir -p "$RUNNER_TEMP/bili-pure/app/src/main/assets"
-          cp android-bili-lab/LICENSE "$RUNNER_TEMP/bili-pure/app/src/main/assets/UPSTREAM_LICENSE.txt"
-      - name: Install SDK
-        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-34" "build-tools;34.0.0"'
+      - name: Install Android SDK
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Build APK from upstream project
-        run: |
-          cd "$RUNNER_TEMP/bili-pure"
-          chmod +x gradlew
-          ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" --no-daemon --stacktrace :app:testDebugUnitTest --tests com.bilibili.pure.MediaAddressPolicyTest
-          ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" --no-daemon --stacktrace :app:assembleDebug
+        with:
+          gradle-version: '8.9'
+      - name: Unit tests and compact APK
+        working-directory: android-bili-lab
+        run: gradle --no-daemon --stacktrace :app:testDebugUnitTest :app:assembleRelease
       - name: Verify and package
         run: |
-          cp "$RUNNER_TEMP/bili-pure/app/build/outputs/apk/debug/app-debug.apk" BiliEnglishPure-v1.0.1.apk
-          "$ANDROID_HOME/build-tools/34.0.0/aapt" dump badging BiliEnglishPure-v1.0.1.apk > "$RUNNER_TEMP/bili-badging.txt"
-          grep -F "name='com.yqxyy.bililab.pure'" "$RUNNER_TEMP/bili-badging.txt"
-          grep -F "versionName='1.0.1'" "$RUNNER_TEMP/bili-badging.txt"
-          zip -q BiliEnglishPure-v1.0.1.zip BiliEnglishPure-v1.0.1.apk
-          sha256sum BiliEnglishPure-v1.0.1.apk BiliEnglishPure-v1.0.1.zip > SHA256SUMS.txt
+          cp android-bili-lab/app/build/outputs/apk/release/app-release.apk MediaLab-v1.0.2.apk
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging MediaLab-v1.0.2.apk > "$RUNNER_TEMP/media-badging.txt"
+          grep -F "name='com.yqxyy.medialab'" "$RUNNER_TEMP/media-badging.txt"
+          grep -F "versionName='1.0.2'" "$RUNNER_TEMP/media-badging.txt"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify MediaLab-v1.0.2.apk
+          wc -c MediaLab-v1.0.2.apk
+          sha256sum MediaLab-v1.0.2.apk > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: BiliEnglishPure-APK
+          name: MediaLab-v1.0.2
           path: |
-            BiliEnglishPure-v1.0.1.apk
-            BiliEnglishPure-v1.0.1.zip
+            MediaLab-v1.0.2.apk
             SHA256SUMS.txt
-      - name: Publish isolated Pure test release
-        if: github.ref == 'refs/heads/main'
+      - name: Publish isolated test download
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=bili-english-pure-v1.0.1
+          TAG=media-diagnostics-lab-v1.0.2
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" BiliEnglishPure-v1.0.1.apk BiliEnglishPure-v1.0.1.zip SHA256SUMS.txt --clobber
+            gh release upload "$TAG" MediaLab-v1.0.2.apk SHA256SUMS.txt --clobber
           else
-            gh release create "$TAG" BiliEnglishPure-v1.0.1.apk BiliEnglishPure-v1.0.1.zip SHA256SUMS.txt --title "B站英语精读 Pure V1.0.1" --notes "基于固定 MIT 上游提交的独立二次开发版，实际播放与字幕待真机测试。" --prerelease
+            gh release create "$TAG" MediaLab-v1.0.2.apk SHA256SUMS.txt --target "$GITHUB_SHA" --title "媒体解析实验室 v1.0.2" --notes "独立轻量检测及原生播放实验版，不包含 B站或正式 APP 功能；真机验证待完成。" --prerelease --latest=false
           fi

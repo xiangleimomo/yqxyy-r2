@@ -1,4 +1,4 @@
-package com.bilibili.pure;
+package com.yqxyy.medialab;
 
 import org.junit.Test;
 import static org.junit.Assert.*;

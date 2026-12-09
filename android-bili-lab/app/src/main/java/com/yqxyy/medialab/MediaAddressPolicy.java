@@ -1,4 +1,4 @@
-package com.bilibili.pure;
+package com.yqxyy.medialab;
 
 import java.net.URI;
 import java.util.Locale;

@@ -1,0 +1,30 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'com.yqxyy.medialab'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.yqxyy.medialab'
+        minSdk 24
+        targetSdk 34
+        versionCode 102
+        versionName '1.0.2'
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            signingConfig signingConfigs.debug
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+    implementation 'androidx.media3:media3-exoplayer-hls:1.4.1'
+    implementation 'androidx.media3:media3-ui:1.4.1'
+    testImplementation 'junit:junit:4.13.2'
+}
