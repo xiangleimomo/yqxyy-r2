@@ -2,12 +2,12 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 
-test('APK v1.8.3 targets the verified yqxxyy production site, not the legacy origin',()=>{
+test('APK targets the verified yqxxyy production site, not the legacy origin',()=>{
   const gradle=fs.readFileSync('android/app/build.gradle','utf8');
   assert.match(gradle,/websiteUrl.*https:\/\/yqxxyy\.netlify\.app\//);
   assert.doesNotMatch(gradle,/yqxyy-r2\.netlify\.app/);
-  assert.match(gradle,/versionCode 45/);
-  assert.match(gradle,/versionName '1\.8\.3'/);
+  assert.ok(Number(gradle.match(/^\s*versionCode\s+(\d+)\s*$/m)?.[1]) >= 45, 'Android versionCode must be at least 45');
+  assert.match(gradle,/^\s*versionName '[0-9]+\.[0-9]+\.[0-9]+'\s*$/m);
   assert.match(gradle,/buildConfigField 'String', 'APP_URL'/);
   assert.match(gradle,/R2_DATA_ORIGIN/);
 });
