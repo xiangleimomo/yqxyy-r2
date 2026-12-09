@@ -4,6 +4,20 @@ const root=path.resolve(__dirname,'..');
  const page=await browser.newPage({viewport:{width:1280,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.route('https://cdn.jsdelivr.net/**',r=>r.fulfill({contentType:'application/javascript',body:r.request().url().includes('supabase-js')?'window.supabase={createClient:()=>({auth:{onAuthStateChange(){},getSession:async()=>({data:{session:null}})}})};':'window.Hls={isSupported:()=>false};'}));
  await page.route('https://yqxyy.netlify.app/**',r=>{const u=new URL(r.request().url()),file=path.resolve(root,'.'+decodeURIComponent(u.pathname==='/'?'/index.html':u.pathname));return !file.startsWith(root+path.sep)||!fs.existsSync(file)?r.fulfill({status:404,body:''}):r.fulfill({path:file,contentType:file.endsWith('.js')?'application/javascript':file.endsWith('.css')?'text/css':file.endsWith('.json')?'application/json':'text/html'});});
+ // Data lives in R2 rather than Git. Exercise the real history route using deterministic, public-only resource fixtures.
+ const data={
+   '/data/series-list.json':[{seriesId:'fixture-story',title:'Fixture story',level:1,status:'published',episodeCount:1}],
+   '/data/movie-series.json':[], '/data/movie-playback.json':{},
+   '/data/movie-hub-catalog.json':{films:[]}, '/data/movie-hub-providers.json':[],
+   '/data/movie-posters.json':{}
+ };
+ await page.route('https://yqxyy.netlify.app/data/**',r=>{
+   const p=new URL(r.request().url()).pathname;
+   if(Object.hasOwn(data,p))return r.fulfill({contentType:'application/json',body:JSON.stringify(data[p])});
+   const match=/^\/data\/public-catalog\/v1\/([a-z-]+)\.json$/.exec(p);
+   if(match){const group=match[1],rows=group==='playback-config'?{providers:[],directRule:null}:[];return r.fulfill({contentType:'application/json',body:JSON.stringify({schemaVersion:1,group,version:'a'.repeat(64),data:rows})});}
+   return r.fulfill({status:404,body:''});
+ });
  await page.goto('https://yqxyy.netlify.app/#/homework');await page.locator('#familyLogin').waitFor();
  await page.evaluate(()=>{
   const profiles={parent:{role:'parent',name:'小韩爸爸'},child:{role:'child',name:'小韩'},new:null};
