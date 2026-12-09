@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=180/);
+ assert.match(html,/v1\.css\?v=180h/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -122,4 +122,14 @@ test('Mobile words filter and sort reviewed vocabulary, with no invented exam le
  assert.deepEqual(C.filterStudyWords(words,[],{...filter,exam:['toeic']},'az'),[]);
  assert.equal(C.matchingWords([...words,words[0]]).length,3);
  const app=read('assets/video-study/v1-app.js');assert.match(app,/if\(phoneStudy\(\)\)return renderMobileWords/);assert.match(app,/if\(phoneStudy\(\)\)return renderMobileShadow/);assert.match(app,/function drawWordMatch/);assert.match(app,/m\.pairs\.slice\(m\.round\*5,m\.round\*5\+5\)/);
+});
+
+test('Formal quiz counts distinct questions, not vocabulary pairing groups',()=>{
+ const app=read('assets/video-study/v1-app.js'),C=require('../assets/video-study/v1-core.js');
+ const quiz=Array.from({length:10},(_,i)=>({id:'q'+i,type:'matching',prompt:'Fixture '+i,pairs:[{id:'a',en:'a',zh:'甲'},{id:'b',en:'b',zh:'乙'}]}));
+ assert.equal(C.validateTenQuestions(quiz).length,10);
+ assert.throws(()=>C.validateTenQuestions(quiz.slice(0,5)),/10道独立/);
+ assert.throws(()=>C.validateTenQuestions(quiz.map((q,i)=>i===9?{...q,prompt:'Fixture 0!'}:q)),/题目重复/);
+ assert.match(app,/课程综合测验（"\+n\+"题）/);
+ assert.match(app,/m\.pairs\.length\+"组"/);
 });

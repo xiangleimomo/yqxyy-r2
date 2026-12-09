@@ -6,6 +6,8 @@ import {publish,INDEX,buildCourse} from '../automation/video-study/publish.mjs';
 const input={authorized:true,course_id:'vs-test',title_zh:'示例',title_en:'Sample',category:'英语学习',cefr_hint:'A2',cover_url:'',duration_seconds:2,video:{type:'bilibili',url:'https://www.bilibili.com/video/BV1234567890/?p=1'},en:[{start_ms:0,end_ms:1000,text:'Hello'}],zh:[]};
 const task=sourceTask(input),manifest=makeManifest(task,{en:'https://u.pone.rs/eng.json',zh:null}),raw=JSON.stringify(manifest);
 const out={schemaVersion:1,reviewStatus:'approved',authorized:true,task_id:task.task_id,course_id:'vs-test',source_url:'https://u.pone.rs/source.json',source_sha256:sha(raw),cefr:'A1',reviewNotes:'Checked original source and teaching references',zh_by_cue:{cue_00001:'你好'},words:[{id:'w1',lemma:'hello',meaning_zh:'你好',frequency:'unknown',primary_cue_id:'cue_00001',cue_ids:['cue_00001']}],grammar:[{point_id:'g1',point_name:'Greeting',cue_ids:['cue_00001']}],quiz:[{id:'q1',type:'meaning_mcq',prompt:'Choose the greeting meaning',cue_ids:['cue_00001'],options:[{id:'a',text:'你好'},{id:'b',text:'再见'},{id:'c',text:'谢谢'},{id:'d',text:'晚安'}],correct_option_ids:['a']}]};
+// Synthetic distinct questions for publishing tests, not real instructional content.
+out.quiz=Array.from({length:10},(_,i)=>({...out.quiz[0],id:'q'+(i+1),prompt:'Fixture question '+(i+1)}));
 test('source identity and missing Chinese supported, sensitive URLs rejected',()=>{assert.equal(task.task_id,sourceTask(input).task_id);assert.equal(manifest.tracks.zh,null);assert.equal(validateManifest(manifest).task_id,task.task_id);assert.throws(()=>sourceTask({...input,authorized:false}));assert.throws(()=>sourceTask({...input,video:{type:'hls',url:'https://example.org/a.m3u8?token=secret'}}));assert.throws(()=>sourceTask({...input,en:[]}))});
 test('Pone-only stage validates admin before any uploads',async()=>{let called=false;const h=makeHandler({env:()=>'',fetcher:async()=>{called=true;throw Error('Unexpected')}});const r=await h(new Request('https://example.org',{method:'POST',body:JSON.stringify(input)}));assert.equal(r.status,401);assert.equal(called,false)});
 test('GPT annotations must be reviewed, complete and aligned',()=>{const src={manifest,en:task.tracks.en.cues,zh:[]};assert.throws(()=>buildCourse({...out,reviewStatus:'draft'},src));assert.throws(()=>buildCourse({...out,zh_by_cue:{}},src));const b=buildCourse(out,src);assert.equal(b.pack.subtitles[0].zh,'你好');assert.equal(b.objects.length,3);assert.match(b.path,/course\.json$/)});
@@ -63,4 +65,12 @@ test('New grammar reference contract rejects missing concrete curriculum link',(
  const item={...out.grammar[0],curriculum_point_id:'L1-09',curriculum_point_name:'Test fixture only',explanation_zh:'Test fixture only'};
  const result=buildCourse({...out,grammar_reference_version:1,grammar:[item]},source);
  assert.equal(result.pack.grammar[0].curriculum_point_id,'L1-09');
+});
+
+test('formal publication rejects short or repeated quizzes',()=>{
+ const src={manifest,en:task.tracks.en.cues,zh:[]};
+ assert.throws(()=>buildCourse({...out,quiz:out.quiz.slice(0,9)},src),/10道独立/);
+ const duplicate=out.quiz.map((q,i)=>i===9?{...q,prompt:out.quiz[0].prompt+'！'}:q);
+ assert.throws(()=>buildCourse({...out,quiz:duplicate},src),/题目重复/);
+ assert.equal(buildCourse(out,src).pack.quiz.length,10);
 });

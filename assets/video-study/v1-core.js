@@ -24,5 +24,21 @@
   const wordLevels=["A1","A2","B1","B2","C1","C2"];
   function filterStudyWords(words,saved,filter,sort){const chosen=words.filter(w=>{const phrase=w.type==="phrase"||/\s/.test(w.lemma||"");const tags=Array.isArray(w.exam_tags)?w.exam_tags:[];return (filter.saved&&saved.includes(w.id)||filter.phrases&&phrase||filter.featured&&!phrase&&w.featured!==false)&&(!filter.levels.length||filter.levels.includes(w.cefr))&&(!filter.exam.length||filter.exam.some(t=>tags.includes(t)))});const rank=w=>wordLevels.indexOf(w.cefr);return chosen.sort((a,b)=>{const alpha=a.lemma.localeCompare(b.lemma,"en",{sensitivity:"base"});if(sort==="az")return alpha;if(sort==="za")return -alpha;const x=rank(a),y=rank(b);if(x<0||y<0)return x===y?alpha:x<0?1:-1;return (sort==="easy"?x-y:y-x)||alpha})}
   function matchingWords(words,limit=10){const en=new Set(),zh=new Set(),out=[];for(const w of words){const a=String(w.lemma||"").trim(),b=[w.pos,w.meaning_zh].filter(Boolean).join(" ").trim();if(!a||!w.meaning_zh||!b||en.has(a.toLowerCase())||zh.has(b))continue;en.add(a.toLowerCase());zh.add(b);out.push({id:w.id,en:a,zh:b});if(out.length>=limit)break}return out}
-  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack,captionMode,captionWords,grammarReference,filterStudyWords,matchingWords};
+  // Each formal question is one independent item; matching sub-pairs and
+  // fallback questions are not included in the total.
+  function validateTenQuestions(quiz){
+    if(!Array.isArray(quiz)||quiz.length!==10)throw Error("正式测验必须有10道独立题目");
+    const canonical=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]+/gu,"");
+    const ids=new Set(),prompts=new Set();
+    for(const q of quiz){
+      const stem=canonical(q?.prompt);
+      if(!q?.id||!stem||ids.has(q.id)||prompts.has(stem))throw Error("正式测验题目重复或缺少题干");
+      ids.add(q.id);prompts.add(stem);
+      if(q.type!=="matching"&&q.type!=="word_speaking"){
+        const labels=(q.options||[]).map(o=>canonical(o.text));
+        if(labels.length!==4||labels.some(x=>!x)||new Set(labels).size!==labels.length)throw Error("正式测验选项重复或缺失");
+      }
+    }return quiz;
+  }
+  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack,captionMode,captionWords,grammarReference,filterStudyWords,matchingWords,validateTenQuestions};
 })();if(typeof module!=="undefined"&&module.exports)module.exports=core;else window.VSCore=core;})();

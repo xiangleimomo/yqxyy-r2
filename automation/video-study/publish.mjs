@@ -29,7 +29,7 @@ export function buildCourse(out,source){
  const ids=new Set(subtitles.map(c=>c.id));
  if(Object.keys(translations).some(id=>!ids.has(id))||Object.keys(highlights).some(id=>!ids.has(id)))throw Error('Annotation refers to unknown cue');
  for(const c of subtitles){if(Object.hasOwn(translations,c.id)){const z=translations[c.id];if(typeof z!=='string'||!z.trim()||z.length>3000)throw Error('Invalid GPT translation');c.zh=z.trim()}if(!zh.length&&!c.zh)throw Error('Missing reviewed Chinese translation for '+c.id);c.highlights=highlights[c.id]||[]}
- const words=out.words,grammar=out.grammar,quiz=out.quiz,quiz_fallbacks=out.quiz_fallbacks||[];
+ const words=out.words,grammar=out.grammar,quiz=C.validateTenQuestions(out.quiz),quiz_fallbacks=out.quiz_fallbacks||[];
  for(const key of ['title_zh','title_en'])if(out[key]!==undefined&&(typeof out[key]!=='string'||out[key].length>180||(key==='title_zh'&&!out[key].trim())))throw Error('Invalid reviewed title');
  if(!Array.isArray(words)||!words.length||words.length>10||!Array.isArray(grammar)||!grammar.length||!Array.isArray(quiz)||!quiz.length)throw Error('GPT teaching materials are incomplete');
  if(words.some(w=>!w.id||!w.meaning_zh||!['high','medium','low','unknown'].includes(w.frequency))||grammar.some(g=>!g.point_id)||quiz.some(q=>!q.id))throw Error('Incomplete teaching item');
