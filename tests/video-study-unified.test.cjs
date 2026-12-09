@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>fs.readFileSync(p,'utf8');
 test('Unified app retains application identity and pins the upstream engine',()=>{
  const g=read('android/app/build.gradle'),p=read('android/prepare-pure.sh');
- assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.6'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
+ assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.7'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
 });
 test('Native player uses origin-scoped bridge and original repository',()=>{
  const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
@@ -20,3 +20,17 @@ test('Verified account selects DASH, public guest selects progressive MP4 withou
 test('Both modes request 1080P and prefer the actual returned quality over advertised options',()=>{const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');assert.match(p,/qn=80,fnval=0/);assert.match(p,/repository\.getPlayUrlDash\(bvid,selectedCid\)/);assert.match(p,/val target=result\.quality\.takeIf/);assert.doesNotMatch(p,/val target=result\.accept_quality/);assert.match(p,/put\("requested_qn",80\)/);assert.match(p,/put\("returned_qn",result\.quality\)/)});
 
 test('Packaged and deployed catalogue must match current source',()=>{const workflow=read('.github/workflows/build-android-app.yml'),deploy=read('.github/workflows/deploy.yml'),catalog=read('js/video-study-catalog.js');assert.match(catalog,/name="source_type"/);assert.match(catalog,/name="source_url"/);assert.match(workflow,/unzip -p YQXYY-Android.apk assets\/site\/js\/video-study-catalog.js/);assert.match(deploy,/cmp js\/video-study-catalog.js \/tmp\/deployed-catalog.js/)});
+
+test('Mobile lesson has a full-screen shell and explicitly sized existing native player slot',()=>{
+ const html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css'),outer=read('css/video-study-integration.css');
+ assert.match(html,/class="study-back"[^>]*target="_top"/);
+ assert.match(html,/id="nativePlayerSlot" hidden/);
+ assert.match(html,/<video id="video" controls playsinline/);
+ assert.match(css,/\.player\{position:relative;flex:0 0 auto;width:100%/);
+ assert.match(css,/\#nativePlayerSlot:not\(\[hidden\]\),#video:not\(\[hidden\]\),#biliFrame:not\(\[hidden\]\)/);
+ assert.match(css,/height:min\(56\.25vw,38dvh\)/);
+ assert.match(css,/\.study-player-details\{display:none\}/);
+ assert.match(css,/\#app:has\(\#sources\[open\]\) \.study-player-details\{display:block/);
+ assert.match(outer,/\#app\.video-study-shell\{position:fixed;inset:0/);
+ assert.match(outer,/body:has\(\#app\.video-study-shell\) \.sf-app-bottom/);
+});
