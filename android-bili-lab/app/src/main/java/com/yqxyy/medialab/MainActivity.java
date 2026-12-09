@@ -197,6 +197,34 @@ public final class MainActivity extends Activity {
         address.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
         address.setHint("HTTPS 视频网页或 M3U8 / MP4");
         root.addView(address,new LinearLayout.LayoutParams(-1,-2));
+        // Independent ID-to-provider test; the production catalogue is not changed.
+        TextView providerLabel=label("影视编号测试（已授权的播放线路模板）");
+        root.addView(providerLabel);
+        EditText template=new EditText(this);
+        template.setSingleLine(true);
+        template.setTextSize(12);
+        template.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
+        template.setHint("HTTPS 模板，包含 {tmdbId}");
+        root.addView(template,new LinearLayout.LayoutParams(-1,-2));
+        LinearLayout identifiers=horizontal();
+        EditText movieId=new EditText(this), season=new EditText(this), episode=new EditText(this);
+        movieId.setHint("TMDB ID"); season.setHint("季（可选）"); episode.setHint("集（可选）");
+        for(EditText field:new EditText[]{movieId,season,episode}) {
+            field.setInputType(InputType.TYPE_CLASS_NUMBER);
+            field.setSingleLine(true);
+            weighted(identifiers,field);
+        }
+        root.addView(identifiers);
+        weighted(identifiers,button("播放",()->{
+            String url=ProviderTemplate.resolve(template.getText().toString(),movieId.getText().toString(),season.getText().toString(),episode.getText().toString());
+            if(url==null) {
+                report("请填写有效编号及授权的 HTTPS 线路模板；剧集需要季和集。","PROVIDER_TEMPLATE_INVALID");
+                return;
+            }
+            address.setText(url);
+            appendLog("PROVIDER_RESOLVED "+safeLocation(url));
+            startPage();
+        }));
         LinearLayout options=horizontal();
         autoMode=new CheckBox(this); autoMode.setText("自动验证 / 播放"); autoMode.setChecked(true);
         options.addView(autoMode,new LinearLayout.LayoutParams(0,-2,1f));
