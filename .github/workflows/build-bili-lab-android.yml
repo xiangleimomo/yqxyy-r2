@@ -32,28 +32,28 @@ jobs:
         run: gradle --no-daemon --stacktrace :app:testDebugUnitTest :app:assembleRelease
       - name: Verify and package
         run: |
-          cp android-bili-lab/app/build/outputs/apk/release/app-release.apk MediaLab-v1.0.4.apk
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging MediaLab-v1.0.4.apk > "$RUNNER_TEMP/media-badging.txt"
+          cp android-bili-lab/app/build/outputs/apk/release/app-release.apk MediaLab-v1.0.5.apk
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging MediaLab-v1.0.5.apk > "$RUNNER_TEMP/media-badging.txt"
           grep -F "name='com.yqxyy.medialab'" "$RUNNER_TEMP/media-badging.txt"
-          grep -F "versionName='1.0.4'" "$RUNNER_TEMP/media-badging.txt"
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify MediaLab-v1.0.4.apk
-          wc -c MediaLab-v1.0.4.apk
-          sha256sum MediaLab-v1.0.4.apk > SHA256SUMS.txt
-          zip -q MediaLab-v1.0.4.zip MediaLab-v1.0.4.apk SHA256SUMS.txt
+          grep -F "versionName='1.0.5'" "$RUNNER_TEMP/media-badging.txt"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify MediaLab-v1.0.5.apk
+          wc -c MediaLab-v1.0.5.apk
+          sha256sum MediaLab-v1.0.5.apk > SHA256SUMS.txt
+          zip -q MediaLab-v1.0.5.zip MediaLab-v1.0.5.apk SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: MediaLab-v1.0.4
+          name: MediaLab-v1.0.5
           path: |
-            MediaLab-v1.0.4.apk
-            MediaLab-v1.0.4.zip
+            MediaLab-v1.0.5.apk
+            MediaLab-v1.0.5.zip
             SHA256SUMS.txt
       - name: Publish isolated test download
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=media-diagnostics-lab-v1.0.4
+          TAG=media-diagnostics-lab-v1.0.5
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" MediaLab-v1.0.4.apk MediaLab-v1.0.4.zip SHA256SUMS.txt --clobber
+            gh release upload "$TAG" MediaLab-v1.0.5.apk MediaLab-v1.0.5.zip SHA256SUMS.txt --clobber
           else
-            gh release create "$TAG" MediaLab-v1.0.4.apk MediaLab-v1.0.4.zip SHA256SUMS.txt --target "$GITHUB_SHA" --title "媒体解析实验室 v1.0.4" --notes "独立轻量检测及原生播放实验版，不包含 B站或正式 APP 功能；真机验证待完成。" --prerelease --latest=false
+            gh release create "$TAG" MediaLab-v1.0.5.apk MediaLab-v1.0.5.zip SHA256SUMS.txt --target "$GITHUB_SHA" --title "媒体解析实验室 v1.0.5" --notes "独立轻量检测及原生播放实验版，不包含 B站或正式 APP 功能；真机验证待完成。" --prerelease --latest=false
           fi

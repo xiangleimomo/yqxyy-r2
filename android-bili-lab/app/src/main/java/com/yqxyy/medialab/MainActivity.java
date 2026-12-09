@@ -47,84 +47,62 @@ public final class MainActivity extends Activity {
     private volatile int generation;
     private boolean closed;
     private CheckBox autoMode;
-    private EditText expectedMinutes;
     private final Handler handler = new Handler(Looper.getMainLooper());
-    private ExoPlayer probe;
-    private boolean automatic, probing;
-    private long targetMs;
-    private int lastCandidateCount, probeIndex;
-    private final List<String> probeQueue = new ArrayList<>();
-    private final List<String> matches = new ArrayList<>();
-    private boolean inconclusive;
-    private long discoveryStarted;
-    private final Runnable settle = this::beginProbes;
+    private boolean automatic, handoffPending, nativeActive, webRetained;
+    private String originalPage, pendingRaw;
+    private int handoffId;
+    private final LinkedHashSet<String> attempted = new LinkedHashSet<>();
+    private final Runnable inspect = this::inspectPlayingMedia;
+    // Inspect only a normally exposed HTML video in the current document.
+    // No cross-origin frame access, script clicks, request modifications or credentials.
+    private static final String READ_PLAYING =
+        "(function(){var a=Array.from(document.querySelectorAll('video')).filter(function(v){return !v.paused&&!v.ended&&v.readyState>=2&&v.currentSrc&&Number.isFinite(v.duration)&&v.duration>0;});if(a.length!==1)return null;var v=a[0];return {url:v.currentSrc,duration:v.duration,time:v.currentTime};})()";
     private void cancelAuto() {
-        automatic=false; probing=false;
-        handler.removeCallbacks(settle);
-        releaseProbe();
+        automatic=false;
+        handler.removeCallbacks(inspect);
     }
-    private void releaseProbe() {
-        ExoPlayer old=probe; probe=null;
-        if(old!=null) old.release();
+    private void scheduleInspection() {
+        handler.removeCallbacks(inspect);
+        if(automatic && !closed && !handoffPending && !nativeActive)
+            handler.postDelayed(inspect,2000);
     }
-    private void scheduleProbe() {
-        if(!automatic || probing || targetMs<=0 || seen.isEmpty()) return;
-        handler.removeCallbacks(settle);
-        long remaining=30000-(android.os.SystemClock.elapsedRealtime()-discoveryStarted);
-        handler.postDelayed(settle,Math.max(0,Math.min(10000,remaining)));
-    }
-    private void beginProbes() {
-        if(closed || !automatic || probing || seen.isEmpty()) return;
-        if(seen.size()>5) {
-            cancelAuto(); report("候选过多，请手动选择。","AUTO_MANUAL_TOO_MANY"); return;
-        }
-        probing=true; probeIndex=0; lastCandidateCount=seen.size(); inconclusive=false;
-        probeQueue.clear(); probeQueue.addAll(seen); matches.clear();
-        report("正在验证候选媒体，请稍候。","PROBE_START count="+probeQueue.size()+" targetMs="+targetMs);
-        nextProbe();
-    }
-    private void nextProbe() {
-        if(closed || !automatic || !probing) return;
-        if(probeIndex>=probeQueue.size()) {
-            if(seen.size()!=lastCandidateCount) {
-                cancelAuto(); report("检测到新候选，请手动选择。","AUTO_MANUAL_NEW_CANDIDATE"); return;
-            }
-            String selected=CandidatePolicy.unique(matches,inconclusive);
-            cancelAuto();
-            if(selected!=null) {
-                appendLog("AUTO_SELECTED_DURATION_MATCH "+safeLocation(selected));
-                play(MediaAddressPolicy.kind(selected),selected);
-            } else report("未能唯一确认匹配视频，请从候选中手动选择。","AUTO_MANUAL matches="+matches.size()+" incomplete="+inconclusive);
-            return;
-        }
-        String raw=probeQueue.get(probeIndex++);
-        ExoPlayer p=new ExoPlayer.Builder(this).build(); probe=p;
-        p.setPlayWhenReady(false);
-        appendLog("PROBE_CANDIDATE #"+probeIndex+" "+safeLocation(raw));
-        p.addListener(new Player.Listener() {
-            @Override public void onPlaybackStateChanged(int state) {
-                if(probe!=p || !probing || state!=Player.STATE_READY) return;
-                long duration=p.getDuration();
-                boolean video=p.getCurrentTracks().isTypeSupported(androidx.media3.common.C.TRACK_TYPE_VIDEO);
-                boolean match=CandidatePolicy.matches(duration,targetMs,video);
-                if(match) matches.add(raw);
-                if(duration<=0) inconclusive=true;
-                appendLog("PROBE_RESULT durationMs="+duration+" video="+video+" match="+match);
-                finishProbe(p);
-            }
-            @Override public void onPlayerError(PlaybackException error) {
-                if(probe!=p || !probing) return;
-                inconclusive=true;
-                appendLog("PROBE_ERROR "+error.getErrorCodeName()); finishProbe(p);
-            }
+    private void inspectPlayingMedia() {
+        if(!automatic || closed || handoffPending || nativeActive) return;
+        final int session=generation;
+        web.evaluateJavascript(READ_PLAYING,json->{
+            if(closed || session!=generation || !automatic || handoffPending || nativeActive) return;
+            try {
+                org.json.JSONObject v=new org.json.JSONObject(json);
+                String raw=v.optString("url");
+                double duration=v.optDouble("duration",-1), time=v.optDouble("time",-1);
+                if(HandoffPolicy.canIdentify(raw,seen,duration,time) && attempted.add(raw)) {
+                    appendLog("AUTO_IDENTIFIED_ACTIVE_VIDEO durationMs="+Math.round(duration*1000));
+                    prepareHandoff(MediaAddressPolicy.kind(raw),raw,true,duration);
+                    return;
+                }
+            } catch(org.json.JSONException ignored) { }
+            scheduleInspection();
         });
-        p.setMediaItem(new MediaItem.Builder().setUri(raw).setMimeType("HLS".equals(MediaAddressPolicy.kind(raw))?MimeTypes.APPLICATION_M3U8:MimeTypes.VIDEO_MP4).build());
-        p.prepare();
-        handler.postDelayed(()->{if(probe==p && probing){inconclusive=true; appendLog("PROBE_TIMEOUT"); finishProbe(p);}},12000);
     }
-    private void finishProbe(ExoPlayer p) {
-        if(probe!=p) return;
-        releaseProbe(); handler.post(this::nextProbe);
+    private void abandonHandoff() {
+        handoffId++;
+        handoffPending=false; nativeActive=false;
+        releasePlayer();
+    }
+    private void fallback(String reason) {
+        boolean restore=webRetained;
+        boolean wasNative=nativeActive;
+        boolean mightBePaused=confirming || (handoffPending && restore);
+        abandonHandoff();
+        showBrowser();
+        if((wasNative && restore) || mightBePaused) {
+            // Restore the normally exposed HTML video; browser policy may require a tap.
+            web.evaluateJavascript("(function(){var v=document.querySelectorAll('video');if(v.length===1){var p=v[0].play();if(p)p.catch(function(){});}})()",null);
+        } else if(wasNative && originalPage!=null && MediaAddressPolicy.kind(originalPage)==null) {
+            web.loadUrl(originalPage);
+        }
+        report("已保留或返回网页播放；必要时点击继续。","HANDOFF_FALLBACK "+reason);
+        scheduleInspection();
     }
     private static final int EXPORT_LOG = 701;
     private final StringBuilder log = new StringBuilder();
@@ -210,7 +188,7 @@ public final class MainActivity extends Activity {
                 }
             }
         } catch (Exception ignored) { }
-        appendLog("APP_START v1.0.4 Android API=" + Build.VERSION.SDK_INT + " WebView=" +
+        appendLog("APP_START v1.0.5 Android API=" + Build.VERSION.SDK_INT + " WebView=" +
             (Build.VERSION.SDK_INT >= 26 && WebView.getCurrentWebViewPackage()!=null ? WebView.getCurrentWebViewPackage().versionName : "unknown"));
         LinearLayout root = vertical();
         root.addView(label("媒体解析实验室 · 轻量版"));
@@ -222,14 +200,14 @@ public final class MainActivity extends Activity {
         LinearLayout options=horizontal();
         autoMode=new CheckBox(this); autoMode.setText("自动验证 / 播放"); autoMode.setChecked(true);
         options.addView(autoMode,new LinearLayout.LayoutParams(0,-2,1f));
-        expectedMinutes=new EditText(this); expectedMinutes.setSingleLine(true);
-        expectedMinutes.setHint("预期时长（分钟）"); expectedMinutes.setInputType(InputType.TYPE_CLASS_NUMBER|InputType.TYPE_NUMBER_FLAG_DECIMAL);
-        options.addView(expectedMinutes,new LinearLayout.LayoutParams(0,-2,1f)); root.addView(options);
-        autoMode.setOnCheckedChangeListener((b,on)->{if(!on) cancelAuto();});
+        weighted(options,button("返回网页",()->{cancelAuto();fallback("USER_RETURN");}));
+        root.addView(options);
+        autoMode.setText("自动切换（可确认当前视频时）");
+        autoMode.setOnCheckedChangeListener((b,on)->{if(!on){cancelAuto(); if(handoffPending) fallback("AUTO_DISABLED");}else{automatic=true; scheduleInspection();}});
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
         weighted(actions,button("清空",() -> {
-            generation++; cancelAuto(); releasePlayer(); web.stopLoading(); web.loadUrl("about:blank");
+            generation++; cancelAuto(); abandonHandoff(); originalPage=null; web.stopLoading(); web.loadUrl("about:blank");
             showBrowser(); seen.clear(); results.removeAllViews(); report("已清空检测结果，历史日志保留。","RESULTS_CLEARED");
         }));
         root.addView(actions);
@@ -288,18 +266,16 @@ public final class MainActivity extends Activity {
             report("请输入有效 HTTPS 地址。","INPUT_INVALID"); return;
         }
         final int session = ++generation;
-        cancelAuto(); releasePlayer();
-        automatic=autoMode.isChecked(); targetMs=0;
-        try { double m=Double.parseDouble(expectedMinutes.getText().toString()); if(m>=0.5 && m<=600) targetMs=Math.round(m*60000); } catch(NumberFormatException ignored){}
-        discoveryStarted=android.os.SystemClock.elapsedRealtime();
-        // Normal WebView autoplay preference only; no scripted click, page injection, or access-control bypass.
-        web.getSettings().setMediaPlaybackRequiresUserGesture(!automatic);
+        cancelAuto(); abandonHandoff();
+        automatic=autoMode.isChecked(); originalPage=raw; attempted.clear();
+        webRetained=false;
+        web.getSettings().setMediaPlaybackRequiresUserGesture(true);
         showBrowser();
         web.stopLoading();
         seen.clear();
         results.removeAllViews();
         webErrors=0;
-        report(automatic?"正在打开网页；若网页要求点击，请手动播放。":"正在打开网页，请在网页内正常播放。","DETECTION_START " + safeLocation(raw)+" auto="+automatic+" targetMs="+targetMs);
+        report("正在打开网页，请正常播放；后台检测不会中断网页。","DETECTION_START " + safeLocation(raw)+" auto="+automatic);
         web.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
                 boolean block = MediaAddressPolicy.httpsUri(req.getUrl().toString()) == null;
@@ -334,17 +310,19 @@ public final class MainActivity extends Activity {
             @Override public void onPageFinished(WebView view, String u) {
                 if (session != generation) return;
                 appendLog("PAGE_FINISHED " + safeLocation(u) + " candidates=" + seen.size());
-                if (seen.isEmpty()) status.setText(automatic?"网页已加载；等待正常媒体请求，必要时手动点击。":"网页已加载。请手动播放，等待媒体请求。");
+                if (seen.isEmpty()) status.setText("网页已加载，请正常播放。");
+                scheduleInspection();
             }
         });
         String kind = MediaAddressPolicy.kind(raw);
         if (kind != null) {
             addResult(kind,raw);
-            if(automatic) play(kind,raw);
+            if(automatic) prepareHandoff(kind,raw,false,-1);
             else status.setText("已识别输入的媒体地址，请点击原生播放验证。");
         } else {
             web.loadUrl(raw);
-            web.postDelayed(()->{if(!closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，可继续播放或导出日志。","NO_CANDIDATE_AFTER_30S");},30000);
+            scheduleInspection();
+            web.postDelayed(()->{if(!closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，网页继续播放。","NO_CANDIDATE_AFTER_30S"); else if(!closed && session==generation && !nativeActive && !handoffPending) appendLog("AUTO_WAIT_IDENTITY_OR_MANUAL");},30000);
         }
     }
 
@@ -362,14 +340,14 @@ public final class MainActivity extends Activity {
                 .setPositiveButton("复制",(d,w)->copy(raw)).setNegativeButton("关闭",null).show();
         }));
         weighted(row,button("复制地址",() -> copy(raw)));
-        weighted(row,button("原生播放",() -> play(kind,raw)));
+        weighted(row,button("原生播放",() -> { cancelAuto(); prepareHandoff(kind,raw,false,-1); }));
         item.addView(row);
         results.addView(item);
         report("发现 " + seen.size() + " 条候选地址，尚未验证可播放性。","CANDIDATE #" + seen.size() + " " + safeLocation(raw));
-        if(automatic && targetMs<=0) {
-            status.setText("已发现候选；网页自动筛选需填写预期时长后重新检测，或手动选择。");
-            appendLog("AUTO_MANUAL_NO_EXPECTED_DURATION");
-        } else scheduleProbe();
+        if(automatic && !handoffPending && !nativeActive) {
+            status.setText("已发现候选，等待确认当前播放视频；跨域播放器可手动选择。");
+            scheduleInspection();
+        }
     }
 
     private void copy(String raw) {
@@ -383,48 +361,89 @@ public final class MainActivity extends Activity {
         Toast.makeText(this,"已复制",Toast.LENGTH_SHORT).show();
     }
 
-    private void play(String kind,String raw) {
-        if (MediaAddressPolicy.kind(raw) == null) return;
-        generation++;
-        cancelAuto();
-        web.stopLoading();
-        web.loadUrl("about:blank");
-        web.onPause();
-        web.setVisibility(View.GONE);
-        releasePlayer();
-        playerView.setVisibility(View.VISIBLE);
-        report("正在使用本机播放器验证 " + kind + " 地址…","NATIVE_START " + safeLocation(raw));
-        ExoPlayer p = new ExoPlayer.Builder(this).build();
-        player = p;
-        playerView.setPlayer(p);
+    private void prepareHandoff(String kind,String raw,boolean auto,double expectedDuration) {
+        if(MediaAddressPolicy.kind(raw)==null || closed) return;
+        if(nativeActive) fallback("REPLACE_NATIVE");
+        abandonHandoff();
+        pendingRaw=raw; handoffPending=true; webRetained=false;
+        final int token=handoffId;
+        report("网页继续播放，正在预加载原生播放器…","HANDOFF_PREPARE "+safeLocation(raw)+" auto="+auto);
+        ExoPlayer p=new ExoPlayer.Builder(this).build();
+        player=p;
+        p.setPlayWhenReady(false);
         p.addListener(new Player.Listener() {
             @Override public void onPlaybackStateChanged(int state) {
-                if (player != p || closed) return;
-                if (state == Player.STATE_READY) report("原生播放器已就绪。","NATIVE_READY durationMs=" + p.getDuration());
-                else if (state == Player.STATE_BUFFERING) report("原生播放器正在缓冲。","NATIVE_BUFFERING");
-                else if (state == Player.STATE_ENDED) report("播放结束。","NATIVE_ENDED");
+                if(player!=p || closed || token!=handoffId) return;
+                if(state==Player.STATE_READY && handoffPending) {
+                    boolean video=p.getCurrentTracks().isTypeSupported(androidx.media3.common.C.TRACK_TYPE_VIDEO);
+                    long duration=p.getDuration();
+                    appendLog("HANDOFF_READY durationMs="+duration+" video="+video);
+                    if(!video || duration<=0 || (auto && !HandoffPolicy.durationMatches(duration,expectedDuration))) {
+                        fallback("NATIVE_VALIDATION_MISMATCH"); return;
+                    }
+                    if(auto) confirmCurrentAndPause(p,raw,token);
+                    else activateNative(p,false,0);
+                } else if(nativeActive) {
+                    if(state==Player.STATE_READY) report("原生播放器已就绪。","NATIVE_READY");
+                    else if(state==Player.STATE_BUFFERING) {
+                        report("原生播放器正在缓冲。","NATIVE_BUFFERING");
+                        handler.postDelayed(()->{if(player==p && nativeActive && p.getPlaybackState()==Player.STATE_BUFFERING) fallback("NATIVE_BUFFER_TIMEOUT");},20000);
+                    } else if(state==Player.STATE_ENDED) report("播放结束。","NATIVE_ENDED");
+                }
             }
             @Override public void onIsPlayingChanged(boolean playing) {
-                if (player == p && !closed) {
-                    if (playing) report("原生播放器正在播放。","NATIVE_PLAYING");
-                    else appendLog("NATIVE_NOT_PLAYING positionMs=" + p.getCurrentPosition());
-                }
+                if(player==p && nativeActive && playing && !closed) report("原生播放器正在播放。","NATIVE_PLAYING");
             }
             @Override public void onPlayerError(PlaybackException error) {
-                if (player != p || closed) return;
-                StringBuilder reason = new StringBuilder(error.getErrorCodeName()).append(" code=").append(error.errorCode);
+                if(player!=p || closed) return;
+                StringBuilder reason=new StringBuilder(error.getErrorCodeName()).append(" code=").append(error.errorCode);
                 Throwable cause=error.getCause();
-                for (int i=0; cause!=null && i<8; i++,cause=cause.getCause()) {
+                for(int i=0;cause!=null&&i<8;i++,cause=cause.getCause()) {
                     reason.append(" / ").append(cause.getClass().getSimpleName());
-                    if (cause instanceof HttpDataSource.InvalidResponseCodeException)
+                    if(cause instanceof HttpDataSource.InvalidResponseCodeException)
                         reason.append(" HTTP=").append(((HttpDataSource.InvalidResponseCodeException)cause).responseCode);
                 }
-                report("原生播放失败（" + reason + "）。","NATIVE_ERROR " + reason);
+                appendLog("NATIVE_ERROR "+reason);
+                fallback(reason.toString());
             }
         });
-        MediaItem media = new MediaItem.Builder().setUri(raw)
-                .setMimeType("HLS".equals(kind) ? MimeTypes.APPLICATION_M3U8 : MimeTypes.VIDEO_MP4).build();
-        p.setMediaItem(media); p.prepare(); p.play();
+        p.setMediaItem(new MediaItem.Builder().setUri(raw)
+            .setMimeType("HLS".equals(kind)?MimeTypes.APPLICATION_M3U8:MimeTypes.VIDEO_MP4).build());
+        p.prepare();
+        handler.postDelayed(()->{if(player==p && handoffPending && token==handoffId) fallback("PREPARE_TIMEOUT");},15000);
+    }
+    private boolean confirming;
+    private void confirmCurrentAndPause(ExoPlayer p,String raw,int token) {
+        if(confirming) return;
+        confirming=true;
+        // Re-read source and position just before switching. Pause only that exact
+        // exposed video; no attempt to control a foreign frame.
+        String js="(function(){var a=Array.from(document.querySelectorAll('video')).filter(function(v){return !v.paused&&!v.ended&&v.readyState>=2;});if(a.length!==1)return null;var v=a[0];if(v.currentSrc!=="+org.json.JSONObject.quote(raw)+"||!Number.isFinite(v.duration)||!Number.isFinite(v.currentTime))return null;var t=v.currentTime;v.pause();return {time:t,duration:v.duration};})()";
+        web.evaluateJavascript(js,json->{
+            confirming=false;
+            if(closed || player!=p || token!=handoffId || !handoffPending) return;
+            try {
+                org.json.JSONObject v=new org.json.JSONObject(json);
+                double time=v.optDouble("time",-1),duration=v.optDouble("duration",-1);
+                webRetained=true;
+                if(time<0 || !HandoffPolicy.durationMatches(p.getDuration(),duration)) {fallback("POSITION_OR_DURATION_CHANGED");return;}
+                activateNative(p,true,Math.round(time*1000));
+            } catch(org.json.JSONException e) {fallback("ACTIVE_MEDIA_CHANGED");}
+        });
+    }
+    private void activateNative(ExoPlayer p,boolean retained,long position) {
+        if(player!=p || !handoffPending) return;
+        handoffPending=false; nativeActive=true; webRetained=retained;
+        if(!retained) {
+            // Manual handoff from an opaque iframe cannot guarantee pausing or
+            // preserving its position. Only now stop the page; fallback reloads it.
+            web.stopLoading(); web.loadUrl("about:blank");
+        }
+        web.onPause(); web.setVisibility(View.GONE);
+        playerView.setPlayer(p); playerView.setVisibility(View.VISIBLE);
+        p.seekTo(position); p.play();
+        report(retained?"原生播放器已接管，已继承进度。":"原生播放器已接管（从头播放）。","HANDOFF_SWITCH positionMs="+position+" retained="+retained);
+        handler.postDelayed(()->{if(player==p && nativeActive && !p.isPlaying() && p.getPlayWhenReady() && p.getPlaybackState()!=Player.STATE_ENDED) fallback("START_TIMEOUT");},20000);
     }
 
     private void releasePlayer() {
@@ -434,6 +453,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onPause() {
         cancelAuto();
+        if(handoffPending) fallback("ACTIVITY_PAUSED");
         if (player != null) player.pause();
         if (web != null) web.onPause();
         super.onPause();
@@ -445,7 +465,7 @@ public final class MainActivity extends Activity {
     @Override protected void onDestroy() {
         closed = true; generation++;
         cancelAuto(); handler.removeCallbacksAndMessages(null);
-        releasePlayer();
+        abandonHandoff();
         if (web != null) {
             web.stopLoading();
             if (web.getParent() instanceof ViewGroup) ((ViewGroup)web.getParent()).removeView(web);
