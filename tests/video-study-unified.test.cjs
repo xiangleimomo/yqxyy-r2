@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>fs.readFileSync(p,'utf8');
 test('Unified app retains application identity and pins the upstream engine',()=>{
  const g=read('android/app/build.gradle'),p=read('android/prepare-pure.sh');
- assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.9'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
+ assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.8\.0'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
 });
 test('Native player uses origin-scoped bridge and original repository',()=>{
  const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=178c/);
+ assert.match(html,/v1\.css\?v=180/);
 });
 
 test('Mobile usage cards group reviewed word and grammar cues and default to collapsed',()=>{
@@ -93,4 +93,17 @@ test('Dual captions use the independent source clock even within one English cue
  assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
  assert.match(storage,/root\.VSCore\.samePrimaryTrack\(pack\.subtitles,en\.value\)/);
  assert.match(storage,/sourceTracks\.zh=\[\]/);
+});
+
+test('Original and translation subtitle modes migrate old settings and mask independently',()=>{
+ const C=require('../assets/video-study/v1-core.js'),app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
+ assert.equal(C.captionMode(true),'show');assert.equal(C.captionMode(false),'hide');assert.equal(C.captionMode('mask'),'mask');
+ assert.deepEqual(C.captionWords("It's a test."),["It's"," ","a"," ","test."]);
+ assert.match(app,/for\(const value of \["show","mask","hide"\]\)/);
+ assert.match(app,/mobilePrefs\.en==="mask"\)text\.append\(maskedEnglish\(c,i\)\)/);
+ assert.match(app,/mobilePrefs\.zh!=="hide"\)text\.append\(subtitleChinese\(c,i\)\)/);
+ assert.match(app,/updateChineseCaption\(next,text\)/);
+ assert.match(app,/node\.dataset\.captionValue===text/);
+ assert.match(css,/\.caption-mask-ink\{visibility:hidden/);
+ assert.match(css,/\.study-cue\.active \.caption-en-masked/);
 });

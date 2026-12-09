@@ -16,5 +16,7 @@
   function subtitlePreviews(en,zh){const result=en.map(()=>[]);let from=0;for(const z of zh){while(from<en.length&&en[from].end_ms<=z.start_ms)from++;let best=-1,score=0;for(let j=from;j<en.length&&en[j].start_ms<z.end_ms;j++){const overlap=Math.min(en[j].end_ms,z.end_ms)-Math.max(en[j].start_ms,z.start_ms);if(overlap>score){best=j;score=overlap}}if(best>=0)result[best].push(z.text)}return result.map(items=>items.join("\n"))}
   function projectSubtitles(en,zh){const preview=subtitlePreviews(en,zh);return en.map((c,i)=>({id:"cue_"+String(i+1).padStart(5,"0"),start_ms:c.start_ms,end_ms:c.end_ms,en:c.text,zh:preview[i],highlights:[]}))}
   function samePrimaryTrack(subtitles,en){return subtitles.length===en.length&&subtitles.every((c,i)=>c.start_ms===en[i].start_ms&&c.end_ms===en[i].end_ms&&c.en===en[i].text)}
-  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack};
+  function captionMode(value){return value===false||value==="hide"?"hide":value==="mask"?"mask":"show"}
+  function captionWords(text){return String(text??"").match(/\s+|\S+/gu)||[]}
+  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack,captionMode,captionWords};
 })();if(typeof module!=="undefined"&&module.exports)module.exports=core;else window.VSCore=core;})();

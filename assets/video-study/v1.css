@@ -177,3 +177,22 @@
  .usage-feedback-actions button{flex:1;max-width:130px;padding:10px 8px;color:#777;border:1px solid #ddd;border-radius:8px;background:#fff}
  .usage-feedback-actions button.on{border-color:var(--purple);color:var(--purple);background:#f4edf7}
 }
+
+/* VoiceTube-style listening practice: mask real text widths without changing card layout. */
+@media(max-width:740px){
+ .caption-en-masked{--caption-mask:#dfdfdf}
+ .study-cue.active .caption-en-masked{--caption-mask:#e5d7ee}
+ .caption-word-mask{display:inline-block;vertical-align:baseline;font:inherit;line-height:1.32;letter-spacing:inherit;border:0;border-radius:4px;padding:0 1px;margin:1px 0;background:var(--caption-mask);color:transparent;white-space:nowrap;max-width:100%;overflow-wrap:anywhere;cursor:pointer}
+ .caption-mask-ink{visibility:hidden;user-select:none;-webkit-user-select:none}
+ .caption-word-mask.revealed{background:transparent;color:inherit}
+ .caption-word-mask.revealed .caption-mask-ink{visibility:visible;color:#292929}
+ .caption-zh-mask{position:relative;display:block;width:100%;text-align:left;border:0;border-radius:6px;padding:0 3px;background:#e8e8e8;color:transparent;font:inherit;line-height:inherit;letter-spacing:inherit;overflow-wrap:anywhere;cursor:pointer}
+ .caption-zh-mask::after{content:"";position:absolute;inset:4px 5px;border-radius:3px;background:repeating-linear-gradient(to bottom,#d5d5d5 0,#d5d5d5 .44em,transparent .44em,transparent 1.58em);opacity:.65;pointer-events:none;mask-image:linear-gradient(to right,#000,transparent 94%)}
+ .caption-setting-wrap{position:relative}
+ .caption-setting-wrap+.caption-setting-wrap{border-top:1px solid #eee}
+ #studySheet:has(.caption-mode-menu){overflow:visible}
+ .caption-mode-menu{position:absolute;right:0;bottom:calc(100% + 7px);width:min(160px,48vw);z-index:5;border-radius:13px;background:#fff;box-shadow:0 5px 20px #0003;overflow:hidden}
+ .caption-mode-option{display:flex;justify-content:space-between;align-items:center;width:100%;padding:15px 16px;background:#fff;border:0;border-radius:0;color:#292929;font:400 16px/1.4 var(--study-zh-font);text-align:left}
+ .caption-mode-option+.caption-mode-option{border-top:1px solid #eee}
+ .caption-mode-check{font-size:21px;line-height:1;color:#333}
+}
