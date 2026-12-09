@@ -48,3 +48,13 @@ test('Mobile subtitles and tools use the existing player and defer dictionary lo
  assert.match(html,/id="studySheet"/);
  assert.match(css,/\.study:has\(\.study-mobile-subs\) #toolbar\{display:none\}/);
 });
+
+test('Official VoiceTube subtitle following is scroll sync, not speech practice',()=>{
+ const app=read('assets/video-study/v1-app.js');
+ assert.match(app,/mobileTool\("follow","字幕跟读",mobileToggleFollow/);
+ assert.match(app,/if\(!phoneStudy\(\)\|\|mobilePrefs\.follow\)n\.scrollIntoView/);
+ assert.match(app,/mobileTool\("marks","单词标示",mobileMarksSheet/);
+ assert.match(app,/word\.cefr===mobilePrefs\.markLevel/);
+ assert.match(app,/word\.type===mobilePrefs\.markType/);
+ assert.match(app,/\["featured","精选句子"\],\["saved","收藏句子"\]/);
+});
