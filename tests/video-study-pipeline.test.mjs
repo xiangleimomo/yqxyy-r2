@@ -56,3 +56,11 @@ test('original Chinese track stays untouched even when GPT provides teaching tra
  assert.equal(without.pack.subtitles[0].zh,'');
  assert.equal(without.pack.subtitles[1].zh,'原始中文');
 });
+
+test('New grammar reference contract rejects missing concrete curriculum link',()=>{
+ const source={manifest,en:task.tracks.en.cues,zh:[]};
+ assert.throws(()=>buildCourse({...out,grammar_reference_version:1},source),/Grammar point requires reviewed curriculum point/);
+ const item={...out.grammar[0],curriculum_point_id:'L1-09',curriculum_point_name:'Test fixture only',explanation_zh:'Test fixture only'};
+ const result=buildCourse({...out,grammar_reference_version:1,grammar:[item]},source);
+ assert.equal(result.pack.grammar[0].curriculum_point_id,'L1-09');
+});

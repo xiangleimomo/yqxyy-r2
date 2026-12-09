@@ -18,5 +18,8 @@
   function samePrimaryTrack(subtitles,en){return subtitles.length===en.length&&subtitles.every((c,i)=>c.start_ms===en[i].start_ms&&c.end_ms===en[i].end_ms&&c.en===en[i].text)}
   function captionMode(value){return value===false||value==="hide"?"hide":value==="mask"?"mask":"show"}
   function captionWords(text){return String(text??"").match(/\s+|\S+/gu)||[]}
-  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack,captionMode,captionWords};
+  // Curriculum reference is separate from per-course point_id (quiz/favorites).
+  // Never present local g01-style IDs as a curriculum identifier.
+  function grammarReference(g){const explicit=String(g?.curriculum_point_id||"").trim(),legacy=String(g?.point_id||"").trim(),id=explicit||(/^L[1-6]-\d{2}(?:[-.][A-Za-z0-9]+)*$/.test(legacy)?legacy:"");const name=String(g?.curriculum_point_name||(!explicit&&id?g?.point_name:"")||"").trim();return id&&name?{id,name}:null}
+  return {norm,score,parseVtt,validate,getHighlight,quizStart,submit,stats,subtitleTrack,subtitleTextAt,subtitlePreviews,projectSubtitles,samePrimaryTrack,captionMode,captionWords,grammarReference};
 })();if(typeof module!=="undefined"&&module.exports)module.exports=core;else window.VSCore=core;})();

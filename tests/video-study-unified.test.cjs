@@ -69,15 +69,16 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(html,/v1\.css\?v=180/);
 });
 
-test('Mobile usage cards group reviewed word and grammar cues and default to collapsed',()=>{
+test('Mobile usage cards show grammar only and default to collapsed',()=>{
  const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
  assert.match(app,/if\(phoneStudy\(\)\)return mobileRenderUsage\(\)/);
- assert.match(app,/entry\(w\.primary_cue_id\)\.words\.push\(w\)/);
- assert.match(app,/const cs=idsRows\(g\.cue_ids\)/);
+ assert.match(app,/return course\.grammar\.map\(g=>/);
+ assert.doesNotMatch(app,/entry\(w\.primary_cue_id\)\.words\.push\(w\)/);
  assert.match(app,/details\.open=mobileUsageOpen\.has\(expandedKey\)/);
  assert.match(app,/playRange\(first\.start_ms,last\.end_ms\)/);
- assert.match(app,/mobileUsageSection\("单词短语"\)/);
- assert.match(app,/mobileUsageSection\("本句说明"\)/);
+ assert.doesNotMatch(app,/mobileUsageSection\("单词短语"\)/);
+ assert.match(app,/body\.append\(grammarExplanation\(g\)\)/);
+ assert.match(app,/usage-label","语法说明"/);
  assert.match(app,/function mobileUsageFeedback/);
  assert.match(css,/\.usage-expand\[open\] \.usage-chevron svg/);
 });
@@ -106,4 +107,12 @@ test('Original and translation subtitle modes migrate old settings and mask inde
  assert.match(app,/node\.dataset\.captionValue===text/);
  assert.match(css,/\.caption-mask-ink\{visibility:hidden/);
  assert.match(css,/\.study-cue\.active \.caption-en-masked/);
+});
+
+test('Grammar curriculum references are not invented from internal point IDs',()=>{
+ const C=require('../assets/video-study/v1-core.js');
+ assert.equal(C.grammarReference({point_id:'g01',point_name:'旧条目'}),null);
+ assert.deepEqual(C.grammarReference({point_id:'g02',curriculum_point_id:'L1-09',curriculum_point_name:'情态动词 Can 表示能力'}),{id:'L1-09',name:'情态动词 Can 表示能力'});
+ assert.equal(C.grammarReference({point_id:'g03',curriculum_point_id:'L1-09'}),null);
+ assert.deepEqual(C.grammarReference({point_id:'L1-09',point_name:'情态动词Can'}),{id:'L1-09',name:'情态动词Can'});
 });
