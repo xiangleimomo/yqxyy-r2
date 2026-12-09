@@ -56,3 +56,49 @@
   .sub>.row button{padding:3px 6px;font-size:11px;background:transparent;border:0;color:#838383}
   .sub>.row button.time{color:var(--purple)}
 }
+
+/* VoiceTube-inspired mobile study controls; the original video surface is untouched. */
+#studyBottom[hidden]{display:none}
+@media(max-width:740px){
+ #content.study-mobile-subs{padding:8px 15px 16px;background:#efefef}
+ .study:has(.study-mobile-subs) #toolbar{display:none}
+ .study-cue{display:grid;grid-template-columns:minmax(0,1fr) 32px;column-gap:7px;cursor:pointer}
+ .sub.study-cue{padding:16px 12px;margin:9px 0;border-radius:12px}
+ .study-cue-text{min-width:0}
+ .study-cue .en{font-size:20px;line-height:1.48;font-weight:650}
+ .study-cue .zh{font-size:16px;line-height:1.58;margin-top:9px}
+ .study-cue .tok.study-mark{background:#e9d8ec;border-radius:4px;color:inherit;box-decoration-break:clone}
+ .study-no-marks .study-cue .tok{background:none;color:inherit}
+ .study-cue:not(.active) .tok.study-mark{background:transparent;color:inherit}
+ [data-study-font=small] .study-cue .en{font-size:17px}[data-study-font=small] .study-cue .zh{font-size:14px}
+ [data-study-font=large] .study-cue .en{font-size:23px}[data-study-font=large] .study-cue .zh{font-size:18px}
+ [data-study-font=xlarge] .study-cue .en{font-size:26px}[data-study-font=xlarge] .study-cue .zh{font-size:20px}
+ .study-cue-actions{display:flex;flex-direction:column;gap:7px;align-items:center;visibility:hidden}
+ .study-cue.active .study-cue-actions{visibility:visible}
+ .study-icon-btn{display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;color:#444;width:42px;height:42px;border-radius:50%;flex-shrink:0}
+ .study-icon-btn svg,.study-tool svg{width:23px;height:23px}
+ .study-cue-actions .study-icon-btn{width:32px;height:34px;color:#858585}
+ .study-heart.saved{color:var(--purple)}.study-heart.saved svg{fill:currentColor}
+ .study-grammar{margin-top:14px;font-size:13px;color:#777}
+ .study-grammar summary{cursor:pointer;list-style:none;width:fit-content;text-decoration:underline;text-underline-offset:3px}
+ .study-grammar summary::-webkit-details-marker{display:none}
+ .study-grammar-body{margin:9px 0 0;padding:10px;border-radius:8px;background:#f8f4fa;color:#47404c;line-height:1.65}
+ .study-grammar-body p{margin:6px 0}
+ .study-grammar-save{font-size:12px;margin-top:8px;padding:5px 9px;color:var(--purple)}
+ #studyBottom:not([hidden]){display:block;flex:0 0 auto;order:4;width:100%;background:#fff;border-top:1px solid #e5e5e5}
+ .study-controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;min-height:57px;padding:4px 6px max(5px,env(safe-area-inset-bottom,0px))}
+ .study-controls .study-main-play{width:42px;height:42px;background:#393939;color:white}
+ .study-controls .study-main-play svg{width:24px;height:24px}
+ .study-controls .on{color:var(--purple);background:#f4edf7}
+ .study-tools{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:6px 3px 1px;border-bottom:1px solid #f0f0f0}
+ .study-tool{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;min-height:51px;padding:3px 1px;border:0;border-radius:7px;color:#414141;background:white;font-size:11px;white-space:nowrap}
+ .study-tool.on{color:var(--purple);background:#f7f0fa}
+ .study-tool-glyph{font-size:21px;font-weight:600;line-height:24px}
+ #studySheet{position:fixed;inset:auto 0 0;margin:0;max-width:none;width:100%;max-height:72dvh;overflow:auto;border-radius:16px 16px 0 0;padding:15px 16px max(18px,env(safe-area-inset-bottom,0px));background:#f3f3f3}
+ .study-sheet-head{display:flex;justify-content:space-between;align-items:center;padding:0 8px 11px;font-size:17px}
+ #studySheetClose{border:0;background:transparent;padding:3px 8px;font-size:22px;color:#666}
+ #studySheetBody{border-radius:12px;background:white;padding:0 12px}
+ .study-sheet-row{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:15px 5px;text-align:left;border:0;border-radius:0;background:transparent;font-size:16px}
+ .study-sheet-row+.study-sheet-row{border-top:1px solid #eee}
+ .study-sheet-value{color:var(--purple)}
+}

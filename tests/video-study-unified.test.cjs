@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>fs.readFileSync(p,'utf8');
 test('Unified app retains application identity and pins the upstream engine',()=>{
  const g=read('android/app/build.gradle'),p=read('android/prepare-pure.sh');
- assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.7'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
+ assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.7\.8'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
 });
 test('Native player uses origin-scoped bridge and original repository',()=>{
  const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
@@ -33,4 +33,18 @@ test('Mobile lesson has a full-screen shell and explicitly sized existing native
  assert.match(css,/\#app:has\(\#sources\[open\]\) \.study-player-details\{display:block/);
  assert.match(outer,/\#app\.video-study-shell\{position:fixed;inset:0/);
  assert.match(outer,/body:has\(\#app\.video-study-shell\) \.sf-app-bottom/);
+});
+
+test('Mobile subtitles and tools use the existing player and defer dictionary lookup while playing',()=>{
+ const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css');
+ assert.match(app,/if\(phoneStudy\(\)\)return mobileRenderSubs\(\)/);
+ assert.match(app,/if\(mobilePlaying\(\)\|\|active!==i\)mobilePlaySentence\(i\);else lookup\(value\)/);
+ assert.match(app,/card\.onclick=\(\)=>mobilePlaySentence\(i\)/);
+ assert.match(app,/function mobilePlaySentence[\s\S]*?if\(playCue\(c\)\)/);
+ assert.match(app,/function mobileRate\(value\)[\s\S]*?biliCommand\("setRate",value\)/);
+ assert.match(app,/function mobileFollow[\s\S]*?showTab\("跟读"\)/);
+ assert.match(app,/details\.open=mobileUsageOpen\.has\(g\.point_id\)/);
+ assert.match(html,/id="studyBottom" hidden/);
+ assert.match(html,/id="studySheet"/);
+ assert.match(css,/\.study:has\(\.study-mobile-subs\) #toolbar\{display:none\}/);
 });
