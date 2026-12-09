@@ -188,10 +188,10 @@ public final class MainActivity extends Activity {
                 }
             }
         } catch (Exception ignored) { }
-        appendLog("APP_START v1.0.5 Android API=" + Build.VERSION.SDK_INT + " WebView=" +
+        appendLog("APP_START v" + BuildConfig.VERSION_NAME + " (" + BuildConfig.VERSION_CODE + ") Android API=" + Build.VERSION.SDK_INT + " WebView=" +
             (Build.VERSION.SDK_INT >= 26 && WebView.getCurrentWebViewPackage()!=null ? WebView.getCurrentWebViewPackage().versionName : "unknown"));
         LinearLayout root = vertical();
-        root.addView(label("媒体解析实验室 · 轻量版"));
+        root.addView(label("媒体解析实验室 · v" + BuildConfig.VERSION_NAME + "（" + BuildConfig.VERSION_CODE + "）"));
         address = new EditText(this);
         address.setSingleLine(true);
         address.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
