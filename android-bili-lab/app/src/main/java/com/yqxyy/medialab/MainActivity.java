@@ -31,6 +31,10 @@ import androidx.media3.common.Player;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.ui.PlayerView;
 import java.util.LinkedHashSet;
+import java.util.ArrayList;
+import java.util.List;
+import android.os.Handler;
+import android.os.Looper;
 
 public final class MainActivity extends Activity {
     private WebView web;
@@ -42,6 +46,86 @@ public final class MainActivity extends Activity {
     private final LinkedHashSet<String> seen = new LinkedHashSet<>();
     private volatile int generation;
     private boolean closed;
+    private CheckBox autoMode;
+    private EditText expectedMinutes;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private ExoPlayer probe;
+    private boolean automatic, probing;
+    private long targetMs;
+    private int lastCandidateCount, probeIndex;
+    private final List<String> probeQueue = new ArrayList<>();
+    private final List<String> matches = new ArrayList<>();
+    private boolean inconclusive;
+    private long discoveryStarted;
+    private final Runnable settle = this::beginProbes;
+    private void cancelAuto() {
+        automatic=false; probing=false;
+        handler.removeCallbacks(settle);
+        releaseProbe();
+    }
+    private void releaseProbe() {
+        ExoPlayer old=probe; probe=null;
+        if(old!=null) old.release();
+    }
+    private void scheduleProbe() {
+        if(!automatic || probing || targetMs<=0 || seen.isEmpty()) return;
+        handler.removeCallbacks(settle);
+        long remaining=30000-(android.os.SystemClock.elapsedRealtime()-discoveryStarted);
+        handler.postDelayed(settle,Math.max(0,Math.min(10000,remaining)));
+    }
+    private void beginProbes() {
+        if(closed || !automatic || probing || seen.isEmpty()) return;
+        if(seen.size()>5) {
+            cancelAuto(); report("候选过多，请手动选择。","AUTO_MANUAL_TOO_MANY"); return;
+        }
+        probing=true; probeIndex=0; lastCandidateCount=seen.size(); inconclusive=false;
+        probeQueue.clear(); probeQueue.addAll(seen); matches.clear();
+        report("正在验证候选媒体，请稍候。","PROBE_START count="+probeQueue.size()+" targetMs="+targetMs);
+        nextProbe();
+    }
+    private void nextProbe() {
+        if(closed || !automatic || !probing) return;
+        if(probeIndex>=probeQueue.size()) {
+            if(seen.size()!=lastCandidateCount) {
+                cancelAuto(); report("检测到新候选，请手动选择。","AUTO_MANUAL_NEW_CANDIDATE"); return;
+            }
+            String selected=CandidatePolicy.unique(matches,inconclusive);
+            cancelAuto();
+            if(selected!=null) {
+                appendLog("AUTO_SELECTED_DURATION_MATCH "+safeLocation(selected));
+                play(MediaAddressPolicy.kind(selected),selected);
+            } else report("未能唯一确认匹配视频，请从候选中手动选择。","AUTO_MANUAL matches="+matches.size()+" incomplete="+inconclusive);
+            return;
+        }
+        String raw=probeQueue.get(probeIndex++);
+        ExoPlayer p=new ExoPlayer.Builder(this).build(); probe=p;
+        p.setPlayWhenReady(false);
+        appendLog("PROBE_CANDIDATE #"+probeIndex+" "+safeLocation(raw));
+        p.addListener(new Player.Listener() {
+            @Override public void onPlaybackStateChanged(int state) {
+                if(probe!=p || !probing || state!=Player.STATE_READY) return;
+                long duration=p.getDuration();
+                boolean video=p.getCurrentTracks().isTypeSupported(androidx.media3.common.C.TRACK_TYPE_VIDEO);
+                boolean match=CandidatePolicy.matches(duration,targetMs,video);
+                if(match) matches.add(raw);
+                if(duration<=0) inconclusive=true;
+                appendLog("PROBE_RESULT durationMs="+duration+" video="+video+" match="+match);
+                finishProbe(p);
+            }
+            @Override public void onPlayerError(PlaybackException error) {
+                if(probe!=p || !probing) return;
+                inconclusive=true;
+                appendLog("PROBE_ERROR "+error.getErrorCodeName()); finishProbe(p);
+            }
+        });
+        p.setMediaItem(new MediaItem.Builder().setUri(raw).setMimeType("HLS".equals(MediaAddressPolicy.kind(raw))?MimeTypes.APPLICATION_M3U8:MimeTypes.VIDEO_MP4).build());
+        p.prepare();
+        handler.postDelayed(()->{if(probe==p && probing){inconclusive=true; appendLog("PROBE_TIMEOUT"); finishProbe(p);}},12000);
+    }
+    private void finishProbe(ExoPlayer p) {
+        if(probe!=p) return;
+        releaseProbe(); handler.post(this::nextProbe);
+    }
     private static final int EXPORT_LOG = 701;
     private final StringBuilder log = new StringBuilder();
     private String pendingExport = "";
@@ -126,7 +210,7 @@ public final class MainActivity extends Activity {
                 }
             }
         } catch (Exception ignored) { }
-        appendLog("APP_START v1.0.3 Android API=" + Build.VERSION.SDK_INT + " WebView=" +
+        appendLog("APP_START v1.0.4 Android API=" + Build.VERSION.SDK_INT + " WebView=" +
             (Build.VERSION.SDK_INT >= 26 && WebView.getCurrentWebViewPackage()!=null ? WebView.getCurrentWebViewPackage().versionName : "unknown"));
         LinearLayout root = vertical();
         root.addView(label("媒体解析实验室 · 轻量版"));
@@ -135,10 +219,17 @@ public final class MainActivity extends Activity {
         address.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
         address.setHint("HTTPS 视频网页或 M3U8 / MP4");
         root.addView(address,new LinearLayout.LayoutParams(-1,-2));
+        LinearLayout options=horizontal();
+        autoMode=new CheckBox(this); autoMode.setText("自动验证 / 播放"); autoMode.setChecked(true);
+        options.addView(autoMode,new LinearLayout.LayoutParams(0,-2,1f));
+        expectedMinutes=new EditText(this); expectedMinutes.setSingleLine(true);
+        expectedMinutes.setHint("预期时长（分钟）"); expectedMinutes.setInputType(InputType.TYPE_CLASS_NUMBER|InputType.TYPE_NUMBER_FLAG_DECIMAL);
+        options.addView(expectedMinutes,new LinearLayout.LayoutParams(0,-2,1f)); root.addView(options);
+        autoMode.setOnCheckedChangeListener((b,on)->{if(!on) cancelAuto();});
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
         weighted(actions,button("清空",() -> {
-            generation++; releasePlayer(); web.stopLoading(); web.loadUrl("about:blank");
+            generation++; cancelAuto(); releasePlayer(); web.stopLoading(); web.loadUrl("about:blank");
             showBrowser(); seen.clear(); results.removeAllViews(); report("已清空检测结果，历史日志保留。","RESULTS_CLEARED");
         }));
         root.addView(actions);
@@ -197,13 +288,18 @@ public final class MainActivity extends Activity {
             report("请输入有效 HTTPS 地址。","INPUT_INVALID"); return;
         }
         final int session = ++generation;
-        releasePlayer();
+        cancelAuto(); releasePlayer();
+        automatic=autoMode.isChecked(); targetMs=0;
+        try { double m=Double.parseDouble(expectedMinutes.getText().toString()); if(m>=0.5 && m<=600) targetMs=Math.round(m*60000); } catch(NumberFormatException ignored){}
+        discoveryStarted=android.os.SystemClock.elapsedRealtime();
+        // Normal WebView autoplay preference only; no scripted click, page injection, or access-control bypass.
+        web.getSettings().setMediaPlaybackRequiresUserGesture(!automatic);
         showBrowser();
         web.stopLoading();
         seen.clear();
         results.removeAllViews();
         webErrors=0;
-        report("正在打开网页，请在网页内正常播放。","DETECTION_START " + safeLocation(raw));
+        report(automatic?"正在打开网页；若网页要求点击，请手动播放。":"正在打开网页，请在网页内正常播放。","DETECTION_START " + safeLocation(raw)+" auto="+automatic+" targetMs="+targetMs);
         web.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
                 boolean block = MediaAddressPolicy.httpsUri(req.getUrl().toString()) == null;
@@ -238,13 +334,14 @@ public final class MainActivity extends Activity {
             @Override public void onPageFinished(WebView view, String u) {
                 if (session != generation) return;
                 appendLog("PAGE_FINISHED " + safeLocation(u) + " candidates=" + seen.size());
-                if (seen.isEmpty()) status.setText("网页已加载。请手动播放，等待媒体请求。");
+                if (seen.isEmpty()) status.setText(automatic?"网页已加载；等待正常媒体请求，必要时手动点击。":"网页已加载。请手动播放，等待媒体请求。");
             }
         });
         String kind = MediaAddressPolicy.kind(raw);
         if (kind != null) {
             addResult(kind,raw);
-            status.setText("已识别输入的媒体地址，请点击原生播放验证。");
+            if(automatic) play(kind,raw);
+            else status.setText("已识别输入的媒体地址，请点击原生播放验证。");
         } else {
             web.loadUrl(raw);
             web.postDelayed(()->{if(!closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，可继续播放或导出日志。","NO_CANDIDATE_AFTER_30S");},30000);
@@ -269,6 +366,10 @@ public final class MainActivity extends Activity {
         item.addView(row);
         results.addView(item);
         report("发现 " + seen.size() + " 条候选地址，尚未验证可播放性。","CANDIDATE #" + seen.size() + " " + safeLocation(raw));
+        if(automatic && targetMs<=0) {
+            status.setText("已发现候选；网页自动筛选需填写预期时长后重新检测，或手动选择。");
+            appendLog("AUTO_MANUAL_NO_EXPECTED_DURATION");
+        } else scheduleProbe();
     }
 
     private void copy(String raw) {
@@ -285,6 +386,7 @@ public final class MainActivity extends Activity {
     private void play(String kind,String raw) {
         if (MediaAddressPolicy.kind(raw) == null) return;
         generation++;
+        cancelAuto();
         web.stopLoading();
         web.loadUrl("about:blank");
         web.onPause();
@@ -331,6 +433,7 @@ public final class MainActivity extends Activity {
         if (p != null) p.release();
     }
     @Override protected void onPause() {
+        cancelAuto();
         if (player != null) player.pause();
         if (web != null) web.onPause();
         super.onPause();
@@ -341,6 +444,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onDestroy() {
         closed = true; generation++;
+        cancelAuto(); handler.removeCallbacksAndMessages(null);
         releasePlayer();
         if (web != null) {
             web.stopLoading();
