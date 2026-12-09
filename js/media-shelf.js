@@ -54,11 +54,25 @@ window.MediaShelf = {
   metadata(row){try{const value=JSON.parse(row?.last_cfi||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{};}catch{return {}; }},
   localKey(){return 'storyfox-media-library:'+(window.SFCloud?.user?.id||'guest');},
   local(){try{return JSON.parse(localStorage.getItem(this.localKey())||'{}');}catch{return {}; }},
-  async states(app){
+  async personalRows(uid,refresh=false){
+    if(this.stateOwner!==uid){this.stateOwner=uid;this.stateCache=null;this.stateFlight=null;}
+    if(!refresh&&this.stateCache&&Date.now()-this.stateCache.at<60000)return this.stateCache.data;
+    if(this.stateFlight)return this.stateFlight;
+    const client=window.SFCloud.client;
+    const promise=(async()=>{
+      let query=client.from('book_personal').select('*').eq('user_id',uid);
+      if(typeof query.abortSignal==='function')query=query.abortSignal(AbortSignal.timeout(8000));
+      const {data,error}=await query;if(error)throw error;
+      if(this.stateOwner===uid&&window.SFCloud?.user?.id===uid)this.stateCache={at:Date.now(),data:data||[]};
+      return data||[];
+    })().finally(()=>{if(this.stateFlight===promise)this.stateFlight=null;});
+    this.stateFlight=promise;return promise;
+  },
+  async states(app,{localOnly=false,refresh=false}={}){
     const uid=window.SFCloud?.user?.id,rows=new Map(Object.entries(this.local()));
-    if(uid&&window.SFCloud.client){
-      const {data,error}=await window.SFCloud.client.from('book_personal').select('*').eq('user_id',uid);
-      if(error)throw error;if(window.SFCloud?.user?.id!==uid)return new Map();
+    if(!localOnly&&uid&&window.SFCloud.client){
+      const data=await this.personalRows(uid,refresh);
+      if(window.SFCloud?.user?.id!==uid)return new Map();
       for(const row of data){if(!/^(anim-|film-)/.test(row.book_id))continue;const local=rows.get(row.book_id);rows.set(row.book_id,{...row,...(Date.parse(local?.last_read_at||'')>Date.parse(row.last_read_at||'1970-01-01')?{last_read_at:local.last_read_at,last_cfi:local.last_cfi}:{} )});}
     }
     // Retain completed Watch entries recorded before personal media shelves existed.
@@ -116,11 +130,10 @@ window.MediaShelf = {
         }));
       }
     }
-    // A personal bookmarks query failure must never blank the public documentary catalogue.
-    let states=new Map();
-    {
-      try{states=await this.states(app);}catch(error){console.warn('Media personal state unavailable',error);states=new Map(Object.entries(this.local()));}
-    }
+    // Public shelves never wait for personal bookmarks; personal-only tabs still require live data.
+    const personalOnly=['favorites','recent'].includes(mode);
+    const stateJob=this.states(app,{refresh:personalOnly}).catch(error=>{console.warn('Media personal state unavailable',error);return null;});
+    let states=personalOnly?(await stateJob||new Map(Object.entries(this.local()))):await this.states(app,{localOnly:true});
     if(location.hash!==route||window.SFCloud?.user?.id!==uid)return;
     if(scope==='movies'&&mode==='recent'){
       const existingHistory=new Set([...states].filter(([,row])=>row.last_read_at).map(([key])=>key));
@@ -155,6 +168,23 @@ window.MediaShelf = {
     this.bindCards(app);
     const shelves=app.el().querySelectorAll('.book-category-shelf');shelves.forEach(shelf=>shelf.addEventListener('toggle',()=>{if(shelf.open)shelves.forEach(other=>{if(other!==shelf)other.open=false;});}));
     app.el().querySelectorAll('[data-media-level]').forEach(button=>button.onclick=()=>this.render(app,scope,{mode,query,level:button.dataset.mediaLevel}));
+    if(!personalOnly){
+      const view=app.el().querySelector('.media-catalog');
+      stateJob.then(next=>{
+        if(!next||!view?.isConnected||location.hash!==route||window.SFCloud?.user?.id!==uid)return;
+        const byKey=new Map(items.map(item=>[item.key,item]));
+        for(const node of view.querySelectorAll('[data-media-key]')){
+          const item=byKey.get(node.dataset.mediaKey);if(!item)continue;
+          const state=this.stateFor(item,next),note=this.progressLabel(state),resume=state?.last_read_at?this.resumeHref(item,state):'';
+          const destination=resume||item.watchHref||item.href,primary=node.querySelector('.book-actions a');
+          if(primary&&!item.disabled){primary.setAttribute('href',destination);primary.textContent=resume?'继续观看':item.key.startsWith('film-series-')?'查看系列':item.scope==='animation'?'进入故事':'开始观看';}
+          let label=node.querySelector('.media-progress-note');
+          if(!note){label?.remove();continue;}
+          if(!label){label=document.createElement('a');label.className='media-progress-note';node.querySelector('.book-card-body')?.append(label);}
+          label.setAttribute('href',destination);label.textContent=note+' · 继续观看';
+        }
+      }).catch(()=>{});
+    }
   },
   record(key,metadata){
     const local=this.local(),row={...local[key],last_read_at:new Date().toISOString(),last_cfi:JSON.stringify(metadata)};local[key]=row;localStorage.setItem(this.localKey(),JSON.stringify(local));
