@@ -1,0 +1,49 @@
+name: Video Study reviewed course to R2
+# Only reviewed outbox items. No Netlify deploy, no AI API calls, no schedule.
+on:
+  push:
+    branches: [main]
+    paths: ['automation/video-study/outbox/*.json']
+  workflow_dispatch:
+    inputs:
+      outbox_path:
+        description: 'Reviewed outbox file path for explicit retry'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: video-study-r2-catalog
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      OUTBOX_PATH: ${{ inputs.outbox_path }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --omit=dev
+      - name: Validate pipeline
+        run: node --test tests/video-study-pipeline.test.mjs
+      - name: Publish reviewed course
+        run: node automation/video-study/publish.mjs
+      - name: Archive metadata-only publication report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-study-publish-${{ github.run_id }}
+          path: /tmp/video-study-publish-report.json
+          if-no-files-found: warn
+          retention-days: 7

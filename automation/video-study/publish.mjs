@@ -1,0 +1,80 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
+import {makeR2} from '../littlefox-daily/core.mjs';
+import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
+import C from '../../assets/video-study/v1-core.js';
+import A from '../../assets/video-study/v1-admin-core.js';
+export const INDEX='data/video-study/catalog-v2.json';
+export function parseIndex(raw){
+ if(raw===null)return {schemaVersion:1,courses:[]};
+ const d=JSON.parse(raw);if(d.schemaVersion!==1||!Array.isArray(d.courses)||d.courses.length>10000)throw Error('Invalid existing R2 catalog; refusing overwrite');
+ const ids=new Set();
+ for(const c of d.courses){if(!isCourse(c.id)||!isTask(c.task_id)||!['published','offline'].includes(c.status)||!levels.includes(c.cefr)||!new RegExp('^/data/video-study/published/'+c.id+'/[a-f0-9]{20}/course\\\\.json$').test(c.course_path)||ids.has(c.id))throw Error('Invalid or duplicate R2 catalog entry');ids.add(c.id)}
+ return d;
+}
+export async function fetchSource(url,digest,http=fetch){
+ if(!isPone(url)||!isTask(digest))throw Error('Untrusted source manifest address or digest');
+ const get=async u=>boundedText(await http(u,{redirect:'error',signal:AbortSignal.timeout(20000)}));
+ const raw=await get(url);if(sha(raw)!==digest)throw Error('Source manifest digest mismatch');
+ const manifest=validateManifest(JSON.parse(raw)),en=validateTrack(await get(manifest.tracks.en.url),manifest.tracks.en,'en'),zh=manifest.tracks.zh?validateTrack(await get(manifest.tracks.zh.url),manifest.tracks.zh,'zh'):[];
+ return {manifest,en,zh};
+}
+export function buildCourse(out,source){
+ const {manifest:m,en,zh}=source;
+ if(out?.schemaVersion!==1||out.reviewStatus!=='approved'||out.authorized!==true||out.task_id!==m.task_id||out.course_id!==m.meta.course_id||!levels.includes(out.cefr)||!String(out.reviewNotes||'').trim())throw Error('Reviewed GPT outbox is required');
+ // Source English and original Chinese are reconstructed from the verified
+ // Pone assets, never from the GitHub outbox. Stable IDs refer to English cues.
+ const subtitles=A.pair(en,zh),translations=out.zh_by_cue||{},highlights=out.highlights_by_cue||{};
+ if(typeof translations!=='object'||Array.isArray(translations)||typeof highlights!=='object'||Array.isArray(highlights))throw Error('Invalid cue annotations');
+ const ids=new Set(subtitles.map(c=>c.id));
+ if(Object.keys(translations).some(id=>!ids.has(id))||Object.keys(highlights).some(id=>!ids.has(id)))throw Error('Annotation refers to unknown cue');
+ for(const c of subtitles){if(Object.hasOwn(translations,c.id)){const z=translations[c.id];if(typeof z!=='string'||!z.trim()||z.length>3000)throw Error('Invalid GPT translation');c.zh=z.trim()}if(!c.zh)throw Error('Missing reviewed Chinese translation for '+c.id);c.highlights=highlights[c.id]||[]}
+ const words=out.words,grammar=out.grammar,quiz=out.quiz,quiz_fallbacks=out.quiz_fallbacks||[];
+ if(!Array.isArray(words)||!words.length||words.length>10||!Array.isArray(grammar)||!grammar.length||!Array.isArray(quiz)||!quiz.length)throw Error('GPT teaching materials are incomplete');
+ if(words.some(w=>!w.id||!w.meaning_zh||!['high','medium','low','unknown'].includes(w.frequency))||grammar.some(g=>!g.point_id)||quiz.some(q=>!q.id))throw Error('Incomplete teaching item');
+ const media=m.meta.video.type==='bilibili'?{bilibili_url:m.meta.video.url}:{video_url:m.meta.video.url};
+ const pack=C.validate({schemaVersion:'1.0',status:'published',course:{id:m.meta.course_id,title_zh:out.title_zh||m.meta.title_zh,title_en:out.title_en||m.meta.title_en,cefr:out.cefr,series:'视频精学',category:m.meta.category},media,subtitles,words,grammar,quiz,quiz_fallbacks,source:{task_id:m.task_id,manifest_url:out.source_url,manifest_sha256:out.source_sha256},review:{status:'approved',notes:out.reviewNotes}});
+ for(const c of subtitles){if(!Array.isArray(c.highlights)||c.highlights.length>1||(c.highlights.length&&!C.getHighlight(c,words)))throw Error('Invalid word highlight '+c.id)}
+ const finalZh=zh.length?zh:subtitles.map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c.zh}));
+ const tracks={en:{language:'en',cues:en},zh:{language:'zh',cues:finalZh,origin:zh.length?'source':'gpt_translation'}};
+ const revision=sha(JSON.stringify({pack,tracks})).slice(0,20),base='data/video-study/published/'+pack.course.id+'/'+revision+'/';
+ pack.media.subtitle_tracks={en:'/'+base+'en.json',zh:'/'+base+'zh.json'};
+ return {pack,base,objects:[{key:base+'en.json',body:JSON.stringify(tracks.en)},{key:base+'zh.json',body:JSON.stringify(tracks.zh)},{key:base+'course.json',body:JSON.stringify(pack)}],path:'/'+base+'course.json'};
+}
+export async function publish(out,{store,http=fetch,publicRead,now=new Date()}){
+ if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
+ const source=await fetchSource(out.source_url,out.source_sha256,http),built=buildCourse(out,source);
+ const oldRaw=await store.get(INDEX),index=parseIndex(oldRaw),old=index.courses.find(c=>c.id===out.course_id);
+ if(old&&old.course_path!==built.path&&out.expected_previous_path!==old.course_path)throw Error('Existing course revision differs; explicit expected_previous_path required');
+ if(old&&old.course_path===built.path){
+  for(const o of built.objects){if(await store.get(o.key)!==o.body)throw Error('Existing revision readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
+  if(publicRead)await publicRead(INDEX,oldRaw);
+  return {status:'already_published_verified',task_id:out.task_id,path:built.path,course_id:out.course_id};
+ }
+ for(const o of built.objects){const prior=await store.get(o.key);if(prior!==null&&prior!==o.body)throw Error('Immutable revision conflict');if(prior===null)await store.put(o.key,o.body);if(await store.get(o.key)!==o.body)throw Error('R2 readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
+ const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:meta.duration_seconds,course_path:built.path,featured:old?.featured||false,sort_order:old?.sort_order||0,status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
+ if(oldRaw!==null){const backup='data/video-study/backups/catalog-'+sha(oldRaw).slice(0,20)+'.json';if(await store.get(backup)===null)await store.put(backup,oldRaw);if(await store.get(backup)!==oldRaw)throw Error('Catalog backup verification failed')}
+ if(await store.get(INDEX)!==oldRaw)throw Error('Catalog changed during publication; retry');
+ const next=JSON.stringify({schemaVersion:1,courses:[...index.courses.filter(c=>c.id!==row.id),row]});
+ await store.put(INDEX,next);if(await store.get(INDEX)!==next)throw Error('Catalog readback mismatch');if(publicRead)await publicRead(INDEX,next);
+ return {status:'published_verified',task_id:out.task_id,course_id:out.course_id,path:built.path,objects:built.objects.length};
+}
+async function main(){
+ const report={status:'started',items:[]};
+ try{
+  const manual=process.env.OUTBOX_PATH||'';
+  const paths=manual?[manual]:execFileSync('git',['diff','--name-only','--diff-filter=A','HEAD^','HEAD','--','automation/video-study/outbox/'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+  if(!paths.length)throw Error('No newly reviewed outbox item');
+  const store=await makeR2(process.env,fetch);
+  const publicRead=async (key,body)=>{for(let i=0;i<3;i++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+sha(body).slice(0,20),{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}await new Promise(r=>setTimeout(r,1500))}throw Error('Public R2 readback failed for '+key)};
+  for(const path of paths){
+   if(!/^automation\/video-study\/outbox\/[a-f0-9]{64}\.json$/.test(path))throw Error('Invalid outbox path');
+   const out=JSON.parse(await readFile(path,'utf8'));if(!path.endsWith('/'+out.task_id+'.json'))throw Error('Outbox filename does not match task');
+   const result=await publish(out,{store,publicRead});report.items.push(result);
+  }
+  report.status='published_verified';
+ }catch(e){report.status='failed';report.error=String(e.message).replace(/https?:\/\/\S+/g,'[URL]').slice(0,400);process.exitCode=1}
+ finally{await writeFile('/tmp/video-study-publish-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report))}
+}
+if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await main();
