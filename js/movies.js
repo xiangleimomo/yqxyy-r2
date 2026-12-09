@@ -398,6 +398,11 @@ window.MovieClassroom = {
       const episode=await window.MovieLibrary?.episode?.(id,{refresh:sourceChoice==='primary'});
       if(generation!==this.generation)return;
       if(episode)library=await this.buildLibrary(app,[episode]);
+      else if(library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord){
+        // The R2 browse index can lag behind an administrator's unpublish.
+        // The selected live published record is authoritative for playback.
+        app.el().innerHTML='<div class="empty">这部影片暂未上架或已下架。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;
+      }
     }
     if(generation!==this.generation)return;
     const {series,playableById}=library;
