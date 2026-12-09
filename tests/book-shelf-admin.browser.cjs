@@ -2,7 +2,7 @@ const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const path=require('node:path');
 (async()=>{
- const browser=await chromium.launch({channel:'msedge',headless:true});
+ const browser=await chromium.launch({channel:process.env.YQXYY_TEST_BROWSER||'msedge',headless:true});
  try{
   const page=await browser.newPage();
   await page.setContent('<main id="app"></main>');

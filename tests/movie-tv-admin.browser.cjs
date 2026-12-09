@@ -2,7 +2,7 @@ const {chromium}=require('playwright');
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
 (async()=>{
-  const browser=await chromium.launch({channel:'chrome',headless:true});
+  const browser=await chromium.launch({channel:process.env.YQXYY_TEST_BROWSER||'chrome',headless:true});
   try{
     const page=await browser.newPage();
     await page.route('https://admin.test/**',route=>route.fulfill({contentType:'text/html',body:'<main id="app"></main>'}));

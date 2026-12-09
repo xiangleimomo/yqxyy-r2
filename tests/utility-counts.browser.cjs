@@ -1,5 +1,5 @@
 const {chromium}=require('playwright'),fs=require('node:fs'),assert=require('node:assert/strict');
-(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+(async()=>{const browser=await chromium.launch({channel:process.env.YQXYY_TEST_BROWSER||'chrome',headless:true});try{
  const page=await browser.newPage();await page.route('http://localhost:8888/**',r=>r.fulfill({contentType:'text/html',body:'<nav><a id="navAnnouncements" href="#/announcements">公告</a><a id="navCheckin"></a><a id="navHonors"></a></nav><aside id="siteAnnouncements"></aside>'}));await page.goto('http://localhost:8888');
  for(const name of ['announcements','utility-counts'])await page.addScriptTag({content:fs.readFileSync('js/'+name+'.js','utf8')});
  await page.evaluate(()=>{

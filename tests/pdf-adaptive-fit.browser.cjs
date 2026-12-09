@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {samplePdf}=require('./helpers/pdf-fixture.cjs');
 const root=path.resolve(__dirname,'..');
 (async()=>{
-  const browser=await chromium.launch({channel:'chrome',headless:true});
+  const browser=await chromium.launch({channel:process.env.YQXYY_TEST_BROWSER||'chrome',headless:true});
   try{
     const page=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true});
     const errors=[];page.on('pageerror',error=>errors.push(error.message));

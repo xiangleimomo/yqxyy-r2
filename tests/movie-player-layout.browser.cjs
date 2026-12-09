@@ -1,7 +1,7 @@
 process.chdir(require('node:path').resolve(__dirname,'..'));
 const {chromium}=require('playwright');
 const fs=require('fs'),assert=require('assert');
-(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+(async()=>{const browser=await chromium.launch({channel:process.env.YQXYY_TEST_BROWSER||'chrome',headless:true});try{
  const page=await browser.newPage();await page.route('https://example.test/**',r=>r.fulfill({body:''}));
  const pixel=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIHWP4z8DwHwAFgAI/ScdnyAAAAABJRU5ErkJggg==','base64');
  await page.route('https://example.test/backdrop.jpg',r=>r.fulfill({contentType:'image/png',body:pixel}));

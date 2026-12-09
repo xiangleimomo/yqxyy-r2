@@ -1,5 +1,5 @@
 const {chromium}=require('playwright'),fs=require('node:fs'),assert=require('node:assert/strict');
-(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+(async()=>{const browser=await chromium.launch({channel:process.env.YQXYY_TEST_BROWSER||'chrome',headless:true});try{
  const page=await browser.newPage();await page.route('https://admin.test/**',r=>r.fulfill({contentType:'text/html',body:'<main id="app"></main>'}));await page.goto('https://admin.test/');
  await page.addScriptTag({content:fs.readFileSync('js/movie-library.js','utf8')});await page.addScriptTag({content:fs.readFileSync('js/movies.js','utf8')});
  await page.evaluate(()=>{
