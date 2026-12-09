@@ -151,12 +151,14 @@ window.MovieClassroom = {
     this.libraryPending={client,promise};
     return promise;
   },
-  async buildLibrary(app,extraRows=[]) {
-    const [staticData,catalogRows,directRule]=await Promise.all([
+  async buildLibrary(app,extraRows=[],livePlayback=false) {
+    const [staticData,catalogRows,directRule,liveProviders]=await Promise.all([
       this.staticResources(app),window.MovieLibrary?.catalog?.().catch(()=>[])||[],
-      this.readDirectRule()
+      this.readDirectRule(livePlayback),
+      livePlayback?(window.MovieSourceAdmin?.providers?.(true)||Promise.resolve([])):Promise.resolve(null)
     ]);
-    const {series,settings,hub,configuredProviders,posters,managedProviders}=staticData;
+    const {series,settings,hub,configuredProviders,posters}=staticData;
+    const managedProviders=livePlayback?liveProviders:staticData.managedProviders;
     // A selected page can enrich the 52-item browse summary without loading
     // every published episode. Explicit episode rows override the summary row.
     const extraIds=new Set(extraRows.map(row=>row.id));
@@ -212,7 +214,8 @@ window.MovieClassroom = {
     }
     return { series:allSeries, playable, playableById: new Map(playable.map(item => [item.id, item])) };
   },
-  async readDirectRule(){
+  async readDirectRule(live=true){
+    if(!live&&window.PublicCatalog)try{return (await window.PublicCatalog.read('playback-config')).directRule||null}catch{/* Use existing live rule if snapshot unavailable. */}
     try{return await window.MovieLibrary?.directRule?.()||null;}
     catch(error){console.warn('Live direct rule unavailable',error);return null;}
   },
@@ -390,32 +393,26 @@ window.MovieClassroom = {
     const desktopWeb = !/Android|iPhone|iPad|iPod|Mobile|YQXYYAndroid|YQXYYTV/i.test(navigator.userAgent || '') &&
       navigator.userAgentData?.mobile !== true &&
       !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    let library=await this.getLibrary(app);
+    let library=await this.getLibrary(app),episode=null;
     if(generation!==this.generation)return;
     if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary||(sourceChoice==='primary'&&library.playableById.get(id)?.databaseRecord)){
       // Both a direct episode link and a clicked movie summary fetch only
       // the selected full row, preserving every manually managed source.
-      const episode=await window.MovieLibrary?.episode?.(id,{refresh:sourceChoice==='primary'});
+      episode=await window.MovieLibrary?.episode?.(id,{refresh:sourceChoice==='primary'});
       if(generation!==this.generation)return;
-      if(episode)library=await this.buildLibrary(app,[episode]);
-      else if(library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord){
+      if(!episode&&(library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord)){
         // The R2 browse index can lag behind an administrator's unpublish.
         // The selected live published record is authoritative for playback.
         app.el().innerHTML='<div class="empty">这部影片暂未上架或已下架。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;
       }
     }
+    // Reuse static catalogues, but always resolve playback lines from live settings.
+    library=await this.buildLibrary(app,episode?[episode]:[],true);
     if(generation!==this.generation)return;
     const {series,playableById}=library;
     let movie = playableById.get(id);
     const group = series.find(item => item.films.some(([filmId]) => filmId === id));
     if (!movie || !group) { app.el().innerHTML = '<div class="empty">这部影片暂未添加授权播放源。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>'; return; }
-    // Re-read the global rule on opening a title, including R2-only legacy titles.
-    if(sourceChoice==='primary'&&movie.directRuleMetadata){
-      const rule=await this.readDirectRule();if(generation!==this.generation)return;
-      movie={...movie,directSources:this.resolveDirectSources(movie,rule)};
-      // Keep the current resolved menu consistent when switching between lines.
-      const stored=playableById.get(id);if(stored)stored.directSources=movie.directSources;
-    }
     let nav=null;
     if(group.dynamicTv){
       try{nav=await this.episodeNavigation(movie,group);}catch(error){console.warn('Episode list unavailable',error);}

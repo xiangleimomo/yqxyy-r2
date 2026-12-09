@@ -12,9 +12,14 @@ window.MovieSourceAdmin = {
     if (error) throw error;
     return data || [];
   },
-  async providers() {
+  async providers(live=false) {
     try {
-      const rows = await this.rows(false);
+      let rows;
+      if(!live&&window.PublicCatalog){
+        try{rows=(await window.PublicCatalog.read('playback-config')).providers.filter(row=>row.enabled===true);}
+        catch{/* Fallback to the existing live provider query. */}
+      }
+      if(!rows)rows=await this.rows(false);
       return rows.map(row => ({
         id: 'managed-' + row.id, name: row.name, mode: 'embed',
         movieUrl: row.movie_url, tvUrl: row.tv_url || '',
@@ -97,7 +102,7 @@ window.MovieSourceAdmin = {
         directSave.disabled=true;directStatus.textContent='正在保存…';
         const {data,error}=await window.SFCloud.client.from('movie_direct_rule').update({movie_url:movie,tv_url:tv,enabled:directForm.elements.namedItem('enabled').checked,updated_at:new Date().toISOString()}).eq('id',1).select('id,movie_url,tv_url,enabled').single();
         if(error)throw error;if(data?.movie_url!==movie||data?.tv_url!==tv||data?.enabled!==directForm.elements.namedItem('enabled').checked)throw Error('数据库未确认保存');
-        window.MovieLibrary.invalidate();directStatus.textContent='已保存。重新打开影片即可使用新规则。';
+        window.PublicCatalog?.preferLive(['playback-config']);window.MovieLibrary.invalidate();directStatus.textContent='已保存。重新打开影片即可使用新规则。';
       }catch(error){directStatus.textContent='保存失败：'+error.message;}finally{directSave.disabled=false;}
     };
     try{await loadDirect();}catch(error){directStatus.textContent='主直链规则加载失败：'+error.message;}
@@ -137,14 +142,14 @@ window.MovieSourceAdmin = {
           try {
             const {error} = await window.SFCloud.client.from('movie_source_providers')
               .update({enabled: !row.enabled, updated_at: new Date().toISOString()}).eq('id',row.id);
-            if(error) throw error; window.MovieClassroom?.invalidateLibrary?.(); await refresh(); show('线路状态已更新。');
+            if(error) throw error; window.PublicCatalog?.preferLive(['playback-config']); window.MovieClassroom?.invalidateLibrary?.(); await refresh(); show('线路状态已更新。');
           } catch (error) { show('操作失败：' + error.message); }
         }));
         actions.append(button('删除', async () => {
           if (!window.confirm('确定删除「' + row.name + '」吗？')) return;
           try {
             const {error} = await window.SFCloud.client.from('movie_source_providers').delete().eq('id',row.id);
-            if(error) throw error; window.MovieClassroom?.invalidateLibrary?.(); await refresh(); reset(); show('线路已删除。');
+            if(error) throw error; window.PublicCatalog?.preferLive(['playback-config']); window.MovieClassroom?.invalidateLibrary?.(); await refresh(); reset(); show('线路已删除。');
           } catch (error) { show('删除失败：' + error.message); }
         }));
         article.append(detail, actions); list.append(article);
@@ -167,7 +172,7 @@ window.MovieSourceAdmin = {
           ? await query.update({...payload,updated_at:new Date().toISOString()}).eq('id',id)
           : await query.insert(payload);
         if(error) throw error;
-        window.MovieClassroom?.invalidateLibrary?.();
+        window.PublicCatalog?.preferLive(['playback-config']); window.MovieClassroom?.invalidateLibrary?.();
         await refresh(); reset(); show('已保存，重新打开影视播放器即可加载新线路。');
       } catch (error) { show('保存失败：' + error.message); }
       finally { save.disabled = false; }
