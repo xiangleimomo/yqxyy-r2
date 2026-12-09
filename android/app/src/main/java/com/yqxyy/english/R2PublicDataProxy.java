@@ -96,7 +96,7 @@ final class R2PublicDataProxy {
             if (status != HttpURLConnection.HTTP_OK && status != HttpURLConnection.HTTP_PARTIAL) {
                 connection.disconnect();
                 connection = null;
-                if (cached != null && status >= 500) return cachedResponse(cached);
+                if (cached != null && status >= 500 && !R2DiskCache.isMutableCatalogue(path)) return cachedResponse(cached);
                 return failure(status == 404 ? 404 : status == 416 ? 416 : 503,
                     status == 404 ? "R2 object not found" : "R2 temporarily unavailable");
             }
@@ -142,7 +142,7 @@ final class R2PublicDataProxy {
             return streamedResponse(type, stream, status, responseLength, connection);
         } catch (Exception error) {
             if (connection != null) connection.disconnect();
-            if (cached != null) return cachedResponse(cached);
+            if (cached != null && !R2DiskCache.isMutableCatalogue(path)) return cachedResponse(cached);
             return failure(503, "R2 unavailable");
         }
     }

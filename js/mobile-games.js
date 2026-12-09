@@ -22,7 +22,18 @@
   const win=frame?.closest('.floating-games');if(!win||!frame.gamePayload)return;
   win.dataset.gamePlaying=String(event.data.playing===true);win.dataset.gameFullscreen=String(event.data.fullscreen===true);refresh();
  });
- new MutationObserver(refresh).observe(document.body,{childList:true,subtree:true});
+ // Only game window insertion/removal can affect the scroll lock; ordinary page
+  // updates (subtitles, quiz cards, cloud badges) must not scan every game frame.
+  const gameSelector='.floating-games';
+  const touchesGame=node=>node.nodeType===1&&(node.matches(gameSelector)||!!node.querySelector(gameSelector));
+  let queued=false;
+  const schedule=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;refresh();});};
+  new MutationObserver(records=>{
+   if(records.some(record=>record.type==='childList'&&(
+    record.target.nodeType===1&&record.target.closest(gameSelector)||
+    [...record.addedNodes,...record.removedNodes].some(touchesGame)
+   )))schedule();
+  }).observe(document.body,{childList:true,subtree:true});
  query.addEventListener('change',refresh);window.addEventListener('resize',refresh);window.visualViewport?.addEventListener('resize',refresh);
  window.addEventListener('keydown',event=>{if(event.key!=='Escape')return;for(const frame of document.querySelectorAll('.mobile-games-fullscreen iframe'))frame.contentWindow?.postMessage({type:'episode-games:mobile-exit'},location.origin)});
  refresh();

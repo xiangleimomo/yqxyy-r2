@@ -2132,7 +2132,8 @@ addPoints(n=1){
   renderWriting(){return this.renderStudyCollection('sentences');},
   async renderStudyCollection(kind){
     const route=location.hash,uid=window.SFCloud?.user?.id,word=kind==='wordbank',e=value=>this.escapeHtml(String(value||''));
-    const series=await this.getJSON('data/series-list.json');if(route!==location.hash||uid!==window.SFCloud?.user?.id)return;
+    // Local saved vocabulary/sentences are immediately usable even offline.
+    const series=Array.isArray(this.cache['data/series-list.json'])?this.cache['data/series-list.json']:[];
     const titles=new Map(series.map(row=>[row.seriesId,row.titleZh||row.title])),labels={animation:'动画故事',movie:'光影课堂',book:'绘本',magazine:'期刊'};
     this.el().innerHTML=window.MediaShelf.nav('animation',word?'wordbank':'writing')+`<section class="study-collection"><h1>${word?'单词表':'英文写作'}</h1><p class="muted">${word?'收藏喜欢的单词和短语':'整理收藏的英文句子'}，支持动画、绘本和期刊来源。</p><div class="study-collection-filters"><input id="studyCollectionSearch" type="search" placeholder="${word?'搜索单词、释义或来源':'搜索句子、译文或来源'}"><select id="studyCollectionSource" aria-label="来源"><option value="">全部来源</option>${Object.entries(labels).map(([key,label])=>`<option value="${key}">${label}</option>`).join('')}</select><select id="studyCollectionCategory" aria-label="我的分类"></select></div><p id="studyCollectionCount" class="muted"></p><div id="studyCollectionItems" class="cards-grid"></div></section>`;
     const host=this.el(),search=host.querySelector('#studyCollectionSearch'),sourceFilter=host.querySelector('#studyCollectionSource'),categoryFilter=host.querySelector('#studyCollectionCategory');
@@ -2147,7 +2148,11 @@ addPoints(n=1){
       host.querySelectorAll('[data-study-remove]').forEach(button=>button.onclick=()=>{const row=rows[Number(button.dataset.studyRemove)];row.deletedAt=new Date().toISOString();row.updatedAt=row.deletedAt;this.storage(kind,rows);draw();});
       host.querySelectorAll('[data-study-category]').forEach(button=>button.onclick=()=>{const row=rows[Number(button.dataset.studyCategory)],name=prompt('分类名称（留空取消分类，最多 60 个字）',row.category||'');if(name===null)return;row.category=name.trim().slice(0,60);row.updatedAt=new Date().toISOString();this.storage(kind,rows);draw();});
     };
+    const current=()=>route===location.hash&&uid===window.SFCloud?.user?.id&&search.isConnected;
+    this.refreshStudyCollection=()=>{if(current())draw();};
     for(const field of [search,sourceFilter,categoryFilter])field.oninput=draw;draw();
+    // Source titles are only supplemental. Never replace the search/filter controls when they arrive.
+    if(!series.length)this.getJSON('data/series-list.json').then(rows=>{if(!current())return;for(const row of rows)titles.set(row.seriesId,row.titleZh||row.title);draw();}).catch(()=>{});
   },
   async renderSearch(q){
     const all=await this.getJSON('data/series-list.json');

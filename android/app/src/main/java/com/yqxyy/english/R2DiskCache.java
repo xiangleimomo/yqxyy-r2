@@ -49,7 +49,16 @@ final class R2DiskCache {
             ? MAX_IMAGE_ENTRY_BYTES : MAX_JSON_ENTRY_BYTES;
     }
 
+    // Mutable publication manifests have their own browser-level short cache.
+    // Revalidate every native request to avoid stacking a ten-minute TTL on it.
+    static boolean isMutableCatalogue(String path) {
+        if (path == null) return false;
+        return (path.startsWith("/data/public-catalog/v1/") && path.endsWith(".json")) ||
+            "/data/video-study/catalog-v2.json".equals(path);
+    }
+
     static long ttlMillis(String path) {
+        if (isMutableCatalogue(path)) return 0L;
         return isImagePath(path == null ? null : path.toLowerCase(java.util.Locale.ROOT))
             ? IMAGE_TTL_MILLIS : JSON_TTL_MILLIS;
     }

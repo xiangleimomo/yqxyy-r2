@@ -26,6 +26,16 @@ public final class R2DiskCacheTest {
             check(entry != null && entry.isFresh(50_001L),
                 "304 revalidation should extend the freshness window");
 
+            String mutable = "/data/public-catalog/v1/movies-kids.json";
+            check(cache.put(mutable, json, "application/json", "\"etag-mutable\"", null, 51_000L),
+                "mutable catalogue should retain bytes and validators");
+            check(!cache.get(mutable, 51_000L).isFresh(51_000L),
+                "public snapshots require native revalidation every request");
+            check(R2DiskCache.isMutableCatalogue("/data/video-study/catalog-v2.json"),
+                "formal study registry is mutable too");
+            check(!R2DiskCache.isMutableCatalogue("/data/series-list.json"),
+                "Little Fox retains its existing native cache TTL");
+
             byte[] image = new byte[]{1, 2, 3, 4, 5};
             check(cache.put("/data/covers/poster.webp", image, "image/webp",
                 null, null, 60_000L), "cover image should be persisted");

@@ -373,7 +373,8 @@ window.SFCloud = {
         this.app.updateUtilityNav();
         const page=this.app.route?.()[0];
         // Background sync must not destroy an active player, reader, or a user's open form.
-        if(['home','mobile-me','checkin','rewards','wordbank'].includes(page)&&!document.querySelector('dialog[open],form:focus-within'))await this.app.render();
+        if(['wordbank','writing'].includes(page))this.app.refreshStudyCollection?.();
+        else if(['home','mobile-me','checkin','rewards'].includes(page)&&!document.querySelector('dialog[open],form:focus-within'))await this.app.render();
         this.schedule();
       }
     }catch(e){/* Offline: retain scoped local cache. */}finally{this.pullPending=false;}
