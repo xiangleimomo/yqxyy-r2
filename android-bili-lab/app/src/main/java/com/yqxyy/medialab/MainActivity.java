@@ -57,6 +57,8 @@ public final class MainActivity extends Activity {
     private final LineSession lines=new LineSession();
     private final Runnable linePoll=this::inspectClassroomLine;
     private int lineRequests;
+    private long unavailableLogged=-1;
+    private static final String READ_OFFER="(function(){if(location.origin!=='https://medialab.invalid')return null;return window.mediaLabOffer||null;})()";
     // Only read the first-party page's declared player state. No access to iframe contents.
     private static final String READ_LINE="(function(){if(location.origin!=='https://yqxxyy.netlify.app')return null;var m=window.MovieClassroom;if(!m||!Number.isSafeInteger(m.generation))return null;var f=document.querySelector('.movie-watch-frame iframe'),v=document.querySelector('.movie-watch-frame video');var mode=f?'embed':v?'direct':'idle';var host='';try{if(f)host=new URL(f.getAttribute('src')||'',location.href).hostname;}catch(e){}return {route:location.hash,revision:m.generation,mode:mode,host:host};})()";
     private void scheduleLinePoll(){
@@ -77,6 +79,7 @@ public final class MainActivity extends Activity {
                     String title="线路会话 #"+lines.epoch()+" · "+("embed".equals(mode)?"第三方嵌入":"direct".equals(mode)?"网站自有播放器":"未选择影片");
                     lineStatus.setText(title+("embed".equals(mode)?" · "+lines.host():""));
                     report("线路已变化，旧结果已清除；仅统计本次可见媒体请求。","LINE_CHANGED epoch="+lines.epoch()+" mode="+mode+" host="+lines.host());
+                    if("embed".equals(mode)) appendLog("HANDOFF_UNAVAILABLE epoch="+lines.epoch()+" reason=NO_REGISTERED_AUTHORIZED_PROVIDER_API");
                     scheduleInspection();
                 }
             }catch(org.json.JSONException ignored){ }
@@ -109,16 +112,19 @@ public final class MainActivity extends Activity {
         if(classroomSession) return;
         final int session=generation;
         final boolean fixture=fixturePage();
-        String script=fixture?READ_PLAYING.replace("document.querySelectorAll",videoDocument()+".querySelectorAll"):READ_PLAYING;
+        String script=fixture?READ_OFFER:READ_PLAYING;
         web.evaluateJavascript(script,json->{
             if(closed || session!=generation || !automatic || handoffPending || nativeActive) return;
             try {
                 org.json.JSONObject v=new org.json.JSONObject(json);
                 String raw=v.optString("url");
                 double duration=v.optDouble("duration",-1), time=v.optDouble("time",-1);
-                // The controlled fixture expressly declares its public media URL.
-                // Chromium may issue its video requests outside shouldInterceptRequest.
-                if(fixture && fixturePage() && raw.equals(fixtureMedia) && !seen.contains(raw)) addResult(MediaAddressPolicy.kind(raw),raw);
+                // Only the cooperating controlled player publishes this offer.
+                if(fixture){
+                    if(!fixturePage() || !OfferPolicy.accepts(v.optString("type"),fixtureMedia,raw,duration,time)) {scheduleInspection();return;}
+                    if(!seen.contains(raw)) addResult(MediaAddressPolicy.kind(raw),raw);
+                    if(!attempted.contains(raw)) appendLog("AUTHORIZED_OFFER_ACCEPTED "+safeLocation(raw)+" durationMs="+Math.round(duration*1000));
+                }
                 if(HandoffPolicy.canIdentify(raw,seen,duration,time) && attempted.add(raw)) {
                     appendLog("AUTO_IDENTIFIED_ACTIVE_VIDEO durationMs="+Math.round(duration*1000));
                     prepareHandoff(MediaAddressPolicy.kind(raw),raw,true,duration);
@@ -130,6 +136,7 @@ public final class MainActivity extends Activity {
     }
     private void abandonHandoff() {
         handoffId++;
+        confirming=false;
         handoffPending=false; nativeActive=false;
         releasePlayer();
     }
@@ -246,7 +253,7 @@ public final class MainActivity extends Activity {
         LinearLayout presets=horizontal();
         weighted(presets,button("光影课堂",()->{address.setText(WEBSITE);startPage();}));
         weighted(presets,button("HLS 嵌入测试",()->startFixture(EmbeddedFixture.HLS)));
-        weighted(presets,button("MP4 嵌入测试",()->startFixture(EmbeddedFixture.MP4)));
+        weighted(presets,button("MP4 交接测试",()->startFixture(EmbeddedFixture.MP4)));
         root.addView(presets);
         // Independent ID-to-provider test; the production catalogue is not changed.
         TextView providerLabel=label("影视编号测试（已授权的播放线路模板）");
@@ -356,6 +363,7 @@ public final class MainActivity extends Activity {
         }
         final int session = ++generation;
         handler.removeCallbacks(linePoll);
+        unavailableLogged=-1;
         classroomSession=LineSession.isClassroom(raw);
         lines.reset(); lineRequests=0;
         lineStatus.setText(classroomSession?"线路会话：正在读取网站播放状态":"线路会话：独立测试");
@@ -392,6 +400,7 @@ public final class MainActivity extends Activity {
                                 results.addView(observation);
                                 appendLog("LINE_OBSERVATION epoch="+epoch+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
                                 status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；尚无授权交接地址。");
+                                if(unavailableLogged!=epoch && "embed".equals(lines.mode())){unavailableLogged=epoch;appendLog("MEDIA_OBSERVED_NOT_OFFERED epoch="+epoch);}
                             } else addResult(kind,u);
                         });
                     }
@@ -527,8 +536,8 @@ public final class MainActivity extends Activity {
         // exposed video; no attempt to control a foreign frame.
         String js="(function(){var a=Array.from("+videoDocument()+".querySelectorAll('video')).filter(function(v){return !v.paused&&!v.ended&&v.readyState>=2;});if(a.length!==1)return null;var v=a[0];if(v.currentSrc!=="+org.json.JSONObject.quote(raw)+"||!Number.isFinite(v.duration)||!Number.isFinite(v.currentTime))return null;var t=v.currentTime;v.pause();return {time:t,duration:v.duration};})()";
         web.evaluateJavascript(js,json->{
-            confirming=false;
             if(closed || player!=p || token!=handoffId || !handoffPending) return;
+            confirming=false;
             try {
                 org.json.JSONObject v=new org.json.JSONObject(json);
                 double time=v.optDouble("time",-1),duration=v.optDouble("duration",-1);
