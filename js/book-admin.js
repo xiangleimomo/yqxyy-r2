@@ -46,6 +46,7 @@ window.BookAdmin = {
       const { data, error } = await window.SFCloud.client.from('story_book_shelf').upsert(rows, { onConflict: 'id' }).select('id');
       if (error) throw error;
       if (data?.length !== rows.length) throw new Error('保存未完成，请重新登录管理员账号后重试。');
+      window.PublicCatalog?.preferLive(['books','magazines']);
     };
     const drawShelf = () => {
       grid.innerHTML = books.map(book => `<article class="book-admin-shelf-card" data-book-id="${e(book.id)}"><button type="button" class="book-drag-handle" draggable="true" aria-label="拖动排序 ${e(book.titleZh || book.title)}" title="拖动调整顺序">⠿</button>${book.coverUrl ? `<img src="${e(book.coverUrl)}" alt="" draggable="false">` : '<span class="book-shelf-placeholder">📖</span>'}<strong>${e(book.titleZh || book.title)}</strong><button type="button" class="book-delete">删除</button></article>`).join('');
@@ -158,11 +159,12 @@ window.BookAdmin = {
         const row = { id, content_kind:base==='#/magazines'?'magazine':'book', title: field('title').value.trim(), title_zh: field('titleZh').value.trim(), level: field('level').value.trim(), description: field('description').value.trim(), source_url: field('source').value.trim(), cover_url: coverUrl, updated_at: new Date().toISOString() };
         const { error } = await window.SFCloud.client.from('story_books').upsert(row, { onConflict: 'id' });
         if (error) throw error;
+        window.PublicCatalog?.preferLive(['books','magazines']);
         if(![...field('existing').options].some(option=>option.value===id)){const option=new Option(row.title_zh||row.title,id);field('existing').append(option);}
         field('existing').value=id;
         if(badgeAssets.length)await window.SFMedals.rpc('work_upload',{resource_key:row.content_kind+':'+id,assets:badgeAssets,rights_confirmed:true});
         field('badge_images').value='';field('badge_rights').checked=false;
-        status.textContent = '发布成功，所有访客刷新书架即可看到。';
+        status.textContent = '保存成功，公开书架目录将自动同步。';
         const saved = { id, kind:row.content_kind, title: row.title, titleZh: row.title_zh, level: row.level, description: row.description, sourceUrl: row.source_url, coverUrl: row.cover_url };
         const index = books.findIndex(book => book.id === id); if (index < 0) books.push(saved); else books[index] = saved;
         field('existing').value = id;

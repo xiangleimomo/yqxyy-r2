@@ -8,7 +8,7 @@ window.BookReader = {
   localPdfFiles: new Map(),
   shelfBase() { return typeof location!=='undefined' && /^#\/(magazines|magazine-reader)(\/|$)/.test(location.hash) ? '#/magazines' : '#/reading'; },
   shelfLabel() { return this.shelfBase()==='#/magazines' ? '期刊' : '绘本'; },
-  async shelfLibrary(app,strict=false) { const kind=this.shelfBase()==='#/magazines'?'magazine':'book'; return (await this.library(app,strict)).filter(book=>(book.kind||'book')===kind); },
+  async shelfLibrary(app,strict=false) { const kind=this.shelfBase()==='#/magazines'?'magazine':'book'; return (await this.library(app,strict,kind)).filter(book=>(book.kind||'book')===kind); },
 
   cleanup() {
     this.readerAudio?.pause();
@@ -59,8 +59,10 @@ window.BookReader = {
     this.rendition = null;
   },
 
-  async library(app, strict = false) {
-    const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), app.getJSON('data/littlefox-episode-pdfs.json')]);
+  async library(app, strict = false, kind = null) {
+    // Public browsing uses the R2 snapshots. Management and owner checks stay on the live database.
+    const publicRead=!strict&&window.PublicCatalog?Promise.all((kind==='book'?['books']:kind==='magazine'?['magazines']:['books','magazines']).map(group=>window.PublicCatalog.read(group))).then(value=>({value}),error=>({error})):null;
+    const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), kind==='magazine'?Promise.resolve([]):app.getJSON('data/littlefox-episode-pdfs.json')]);
     const official = new Map();
     for (const row of episodePdfs) {
       if (Number(row.level) === 0 || row.availability !== 'pdf' || !/^C\d{7}$/.test(row.contentId)) continue;
@@ -71,7 +73,19 @@ window.BookReader = {
     }
     const books = [...bundled, ...official.values()];
     const config = window.STORYFOX_SUPABASE;
-    if (!config?.url || !config.publishableKey) return books;
+    let publicError=null;
+    if(publicRead){
+      const result=await publicRead;
+      if(result.value){
+        const rows=[...new Map(result.value.flatMap(x=>x.rows).sort((a,b)=>String(a.updated_at||'').localeCompare(String(b.updated_at||''))).map(row=>[row.id,row])).values()];
+        const states=new Map();
+        // During separate-group publication, a tombstone in either group wins.
+        for(const state of result.value.flatMap(x=>x.shelf)){const old=states.get(state.id);states.set(state.id,old?.deleted?old:state);}
+        return this.mergeLibrary(books,rows,states);
+      }
+      publicError=result.error;
+    }
+    if (!config?.url || !config.publishableKey) {if(publicError)throw publicError;return books;}
     try {
       const options = { headers: { apikey: config.publishableKey }, signal: AbortSignal.timeout(6000), cache: 'no-store' };
       const [response, stateResponse] = await Promise.all([
@@ -82,14 +96,22 @@ window.BookReader = {
       if (!stateResponse.ok) throw new Error('云端书架设置暂不可用');
       const states = new Map((await stateResponse.json()).map(row => [row.id, row]));
       const rows = await response.json();
-      const merged = new Map(books.map(book => [book.id, book]));
-      for (const row of rows) {
-        if (!/^[a-z0-9-]{1,100}$/.test(row.id) || !/^https:\/\/u\.pone\.rs\/[A-Za-z0-9]+\.pdf$/.test(row.source_url)) continue;
-        merged.set(row.id, { ...merged.get(row.id), id: row.id, kind: row.content_kind||'book', title: row.title, titleZh: row.title_zh, level: row.level, description: row.description, coverUrl: row.cover_url, sourceUrl: row.source_url, ownerId: row.owner_id, uploaderNickname: row.uploader_nickname, audioUrl: row.audio_url, videoUrl: row.video_url, format: 'pdf', downloadUrl: '/book-download/' + row.id + '.pdf' });
-      }
-      return [...merged.values()].filter(book => !states.get(book.id)?.deleted)
-        .sort((a, b) => (states.get(a.id)?.sort_order ?? 2147483647) - (states.get(b.id)?.sort_order ?? 2147483647));
-    } catch (error) { if (strict) throw error; console.warn('Using bundled book catalogue:', error.message); return books; }
+      return this.mergeLibrary(books,rows,states);
+    } catch (error) {
+      // Do not resurrect hidden bundled books if both public and live catalogues fail.
+      if (strict||publicError) throw error;
+      console.warn('Using bundled book catalogue:', error.message); return books;
+    }
+  },
+
+  mergeLibrary(books,rows,states) {
+    const merged = new Map(books.map(book => [book.id, book]));
+    for (const row of rows) {
+      if (!/^[a-z0-9-]{1,100}$/.test(row.id) || !/^https:\/\/u\.pone\.rs\/[A-Za-z0-9]+\.pdf$/.test(row.source_url)) continue;
+      merged.set(row.id, { ...merged.get(row.id), id: row.id, kind: row.content_kind||'book', title: row.title, titleZh: row.title_zh, level: row.level, description: row.description, coverUrl: row.cover_url, sourceUrl: row.source_url, ownerId: row.owner_id, uploaderNickname: row.uploader_nickname, audioUrl: row.audio_url, videoUrl: row.video_url, format: 'pdf', downloadUrl: '/book-download/' + row.id + '.pdf' });
+    }
+    return [...merged.values()].filter(book => !states.get(book.id)?.deleted)
+      .sort((a, b) => (states.get(a.id)?.sort_order ?? 2147483647) - (states.get(b.id)?.sort_order ?? 2147483647));
   },
 
   escape(app, value) {

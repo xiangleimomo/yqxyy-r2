@@ -18,15 +18,15 @@ window.BookCommunity = {
     app.el().querySelector('#bookLogin').onclick = () => window.SFCloud?.open();
     return false;
   },
-  async find(app, query, includeMedia = true) {
+  async find(app, query, includeMedia = true, strict = true) {
     const needle = this.norm(query); if (!needle) return { books: [], media: [] };
-    const [books, series] = await Promise.all([window.BookReader.shelfLibrary(app, true), includeMedia && window.BookReader.shelfBase()!=='#/magazines' ? app.getJSON('data/series-list.json') : []]);
+    const [books, series] = await Promise.all([window.BookReader.shelfLibrary(app, strict), includeMedia && window.BookReader.shelfBase()!=='#/magazines' ? app.getJSON('data/series-list.json') : []]);
     const matches = (...values) => values.some(value => { const text = this.norm(value); return text && (text.includes(needle) || needle.includes(text)); });
     return { books: books.filter(book => matches(book.title, book.titleZh, book.uploaderNickname)), media: series.filter(item => matches(item.title, item.titleZh)) };
   },
   async renderSearch(app, query) {
     const route=location.hash;
-    const result = await this.find(app, query, false), e = value => this.e(app, value);
+    const result = await this.find(app, query, false, false), e = value => this.e(app, value);
     if(location.hash!==route)return;
     document.getElementById('globalSearch').value=query;
     app.el().innerHTML = `${window.BookReader.readingNavigation()}<p class="book-search-result">${e(query)} · ${result.books.length} 本</p>${window.BookReader.bookCards(app, result.books)}${result.books.length?'':`<div class="empty">暂无匹配${window.BookReader.shelfLabel()}。</div>`}`;
@@ -136,7 +136,7 @@ window.BookCommunity = {
         cover=await this.publishCover(cover,status);
         const payload = { content_kind:base==='#/magazines'?'magazine':'book', title: field('title').value.trim(), title_zh: field('title_zh').value.trim(), level: field('level').value.trim(), description: field('description').value.trim(), source_url: field('pdf_url').value.trim(), audio_url: field('audio_url').value.trim(), video_url: field('video_url').value.trim(), cover_url: cover, duplicate_confirmed: confirmed === signature(), badge_assets:badgeAssets, badge_rights_confirmed:field('badge_rights').checked };
         for (const key of ['audio_url','video_url']) if (payload[key]) { const url = new URL(payload[key]); if (url.protocol !== 'https:' || url.username || url.password) throw new Error('音视频请使用不含账号密码的 HTTPS 直链。'); }
-        await this.rpc('publish', payload); location.hash = base+'/mine/uploads';
+        await this.rpc('publish', payload); window.PublicCatalog?.preferLive(['books','magazines']); location.hash = base+'/mine/uploads';
       } catch (error) { status.textContent = '发布未完成：' + error.message; } finally { lock(false); }
     };
   },
@@ -198,12 +198,12 @@ window.BookCommunity = {
   async renderReviews(app, host) {
     const { data, error } = await window.SFCloud.client.from('book_change_requests').select('*').eq('status','pending').order('created_at');
     if (error) throw error;
-    const books = await window.BookReader.shelfLibrary(app), e = value => this.e(app,value);
+    const books = await window.BookReader.shelfLibrary(app,true), e = value => this.e(app,value);
     const pending=data.filter(row=>books.some(book=>book.id===row.book_id));
     const section = document.createElement('section'); section.className = 'book-review-list';
     section.innerHTML = `<h2>家长修改／删除申请 · ${pending.length}</h2>${pending.map(row => { const book = books.find(book => book.id===row.book_id); return `<article data-request="${e(row.id)}"><h3>${e(book?.titleZh || book?.title || row.book_id)}</h3><p>上传者：${e(book?.uploaderNickname)} · ${row.kind==='delete'?'申请删除':'申请修改'}</p><p>${e(row.reason)}</p>${row.kind==='edit'?`<pre>${e(JSON.stringify(row.changes,null,2))}</pre>`:''}<label>审核说明<input name="note" maxlength="1000"></label><button type="button" data-approve="true">通过并生效</button> <button type="button" data-approve="false">拒绝</button><p role="status"></p></article>`; }).join('') || '<p>暂无待审核申请。</p>'}`;
     host.append(section);
-    section.querySelectorAll('[data-approve]').forEach(button => button.onclick = async () => { const article = button.closest('[data-request]'); article.querySelectorAll('button').forEach(node => { node.disabled=true; }); try { await this.rpc('review',{request_id:article.dataset.request,approve:button.dataset.approve==='true',note:article.querySelector('input').value.trim()}); article.replaceChildren(document.createTextNode('审核已完成。')); } catch(error) { article.querySelector('[role=status]').textContent=error.message; article.querySelectorAll('button').forEach(node=>{node.disabled=false;}); } });
+    section.querySelectorAll('[data-approve]').forEach(button => button.onclick = async () => { const article = button.closest('[data-request]'); article.querySelectorAll('button').forEach(node => { node.disabled=true; }); try { await this.rpc('review',{request_id:article.dataset.request,approve:button.dataset.approve==='true',note:article.querySelector('input').value.trim()}); window.PublicCatalog?.preferLive(['books','magazines']); article.replaceChildren(document.createTextNode('审核已完成。')); } catch(error) { article.querySelector('[role=status]').textContent=error.message; article.querySelectorAll('button').forEach(node=>{node.disabled=false;}); } });
   },
   progressKey(id) { const uid = window.SFCloud?.user?.id; return 'storyfox-pdf-progress:' + (uid ? uid + ':' : '') + id; },
   localProgress(id){const key=this.progressKey(id),stamp=Number(localStorage.getItem(key+':updated')||0);if(!stamp)return null;const uid=window.SFCloud?.user?.id;return {stamp,page:Number(localStorage.getItem(key)||0),cfi:localStorage.getItem('storyfox-book-progress:'+(uid?uid+':':'')+id)||''};},
