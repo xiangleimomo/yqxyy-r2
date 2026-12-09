@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=180h/);
+ assert.match(html,/v1\.css\?v=180f/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -132,4 +132,19 @@ test('Formal quiz counts distinct questions, not vocabulary pairing groups',()=>
  assert.throws(()=>C.validateTenQuestions(quiz.map((q,i)=>i===9?{...q,prompt:'Fixture 0!'}:q)),/题目重复/);
  assert.match(app,/课程综合测验（"\+n\+"题）/);
  assert.match(app,/m\.pairs\.length\+"组"/);
+});
+
+test('Opt-in landscape study retains the native player, dual clock and Android back routing',()=>{
+ const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css'),outer=read('css/video-study-integration.css'),native=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),main=read('android/app/src/main/java/com/yqxyy/english/MainActivity.java');
+ assert.match(native,/v\.setFullscreenButtonClickListener/);
+ assert.match(main,/\.subtitle-page-fullscreen,\.vs-study-landscape-shell/);
+ assert.match(app,/const modes=\["both","en","zh","none"\]/);
+ assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
+ assert.match(app,/landscapeLoopIndex>=0&&mobilePlaying\(\)/);
+ assert.match(app,/bridge\.requestVideoFullscreen\(true\)/);
+ assert.match(app,/bridge\.requestVideoFullscreen\(false\)/);
+ assert.match(html,/id="landscapeRail" hidden/);
+ assert.match(html,/id="landscapeCaptions" hidden/);
+ assert.match(css,/#app\.study-landscape\[data-landscape-language="none"\] #landscapeCaptions\{display:none\}/);
+ assert.match(outer,/#app\.vs-study-landscape-shell \.video-study-frame/);
 });

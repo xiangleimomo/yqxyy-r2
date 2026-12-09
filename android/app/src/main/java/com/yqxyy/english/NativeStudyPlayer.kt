@@ -109,6 +109,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         player=p
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
         v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
+        v.setFullscreenButtonClickListener { emit(JSONObject().put("event","fullscreen")) }
         p.addListener(object:Player.Listener {
             override fun onPlaybackStateChanged(state:Int) {
                 if(token==generation&&state==Player.STATE_READY)emit(JSONObject().put("event","ready").put("duration",p.duration))

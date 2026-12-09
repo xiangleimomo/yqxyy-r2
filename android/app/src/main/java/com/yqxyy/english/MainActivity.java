@@ -425,7 +425,7 @@ public class MainActivity extends Activity {
             // Back first closes the HTML caption-preserving fullscreen instead
             // of navigating away from the lesson and losing video position.
             browser.evaluateJavascript(
-                "(function(){if(document.querySelector('.subtitle-page-fullscreen')){" +
+                "(function(){if(document.querySelector('.subtitle-page-fullscreen,.vs-study-landscape-shell')){" +
                 "window.dispatchEvent(new Event('sf-android-back'));return true;}" +
                 "return false;})()",
                 value -> {
