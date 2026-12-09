@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>fs.readFileSync(p,'utf8');
 test('Unified app retains application identity and pins the upstream engine',()=>{
  const g=read('android/app/build.gradle'),p=read('android/prepare-pure.sh');
- assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.8\.1'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
+ assert.match(g,/applicationId 'com\.yqxyy\.english'/);assert.match(g,/versionName '1\.8\.2'/);assert.match(g,/implementation project\(':pure-engine'\)/);assert.match(p,/d8d98dd3ea3b7b9016d8106a509ee7be6af0224f/);
 });
 test('Native player uses origin-scoped bridge and original repository',()=>{
  const p=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=180f/);
+ assert.match(html,/v1\.css\?v=181a/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -147,4 +147,14 @@ test('Opt-in landscape study retains the native player, dual clock and Android b
  assert.match(html,/id="landscapeCaptions" hidden/);
  assert.match(css,/#app\.study-landscape\[data-landscape-language="none"\] #landscapeCaptions\{display:none\}/);
  assert.match(outer,/#app\.vs-study-landscape-shell \.video-study-frame/);
+});
+
+test('Landscape controls auto-hide without moving the video or hiding subtitles',()=>{
+ const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css'),native=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
+ assert.match(css,/grid-template-columns:var\(--landscape-side\) minmax\(0,1fr\) var\(--landscape-side\)/);
+ assert.match(css,/study-landscape-controls-hidden #landscapeRail/);
+ assert.match(app,/setLandscapeControls\(d\.visible===true\)/);
+ assert.match(native,/PlayerView\.ControllerVisibilityListener/);
+ assert.match(native,/controllerShowTimeoutMs=if\(landscape\) 3000 else 5000/);
+ assert.match(app,/video\.controls=landscapeDirectControlsBefore/);
 });

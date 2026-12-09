@@ -268,3 +268,21 @@
 #app.study-landscape[data-landscape-language="none"] #landscapeCaptions{display:none}
 #app.study-landscape[data-landscape-language="none"] .workspace{grid-template-rows:minmax(0,1fr) 0}
 #landscapeEn:empty,#landscapeZh:empty{display:none}
+
+/* Symmetric side gutters keep the video centered in both controller states. */
+#app.study-landscape .workspace{--landscape-side:clamp(54px,11vw,106px);--landscape-safe:max(8px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));grid-template-columns:var(--landscape-side) minmax(0,1fr) var(--landscape-side);padding-inline:var(--landscape-safe)}
+#app.study-landscape #landscapeRail{grid-column:1;grid-row:1}
+#app.study-landscape .player{grid-column:2;grid-row:1}
+#app.study-landscape #landscapeCaptions{grid-column:1/-1;grid-template-columns:calc(var(--landscape-side) - 8px) minmax(0,1fr) calc(var(--landscape-side) - 8px);position:relative;padding-inline:8px}
+#landscapePrev{grid-column:1;grid-row:1;justify-self:center}
+#app.study-landscape .landscape-caption-text{grid-column:2;grid-row:1}
+#landscapeNext{grid-column:3;grid-row:1;justify-self:start}
+#landscapeHeart{grid-column:3;grid-row:1;justify-self:end}
+#landscapeRail,#landscapePrev,#landscapeNext,#landscapeHeart,#landscapeDirectControls{transition:opacity .18s ease}
+#app.study-landscape-controls-hidden #landscapeRail,#app.study-landscape-controls-hidden #landscapePrev,#app.study-landscape-controls-hidden #landscapeNext,#app.study-landscape-controls-hidden #landscapeHeart,#app.study-landscape-controls-hidden #landscapeDirectControls{opacity:0;visibility:hidden;pointer-events:none}
+#landscapeDirectControls[hidden]{display:none!important}
+#landscapeDirectControls{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(transparent 65%,#0006)}
+#landscapeDirectPlay{pointer-events:auto;color:white;background:#0007;border:0;border-radius:50%;width:52px;height:52px;display:grid;place-items:center}
+#landscapeDirectPlay svg{width:28px;height:28px}
+.landscape-direct-timeline{pointer-events:auto;position:absolute;bottom:10px;left:8px;right:8px;display:flex;align-items:center;gap:8px;color:white;font-size:12px}
+#landscapeProgress{flex:1;min-width:0;accent-color:var(--purple)}

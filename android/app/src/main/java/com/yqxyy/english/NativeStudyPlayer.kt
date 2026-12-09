@@ -42,6 +42,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var generation = 0
     private var attached = false
     private var visibleAllowed = true
+    private var landscapeControlsMode = false
     private var lastRequest = 0L
     private var verified = false
     private var mediaAllowed = false
@@ -110,6 +111,9 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
         v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
         v.setFullscreenButtonClickListener { emit(JSONObject().put("event","fullscreen")) }
+        v.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener { visibility ->
+            if (token==generation && landscapeControlsMode) emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
+        })
         p.addListener(object:Player.Listener {
             override fun onPlaybackStateChanged(state:Int) {
                 if(token==generation&&state==Player.STATE_READY)emit(JSONObject().put("event","ready").put("duration",p.duration))
@@ -192,6 +196,13 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val scale=browser.width/viewport
         val left=(x*scale).roundToInt();val top=(y*scale).roundToInt();val width=(w*scale).roundToInt();val height=(h*scale).roundToInt()
         if(left< -2||top< -2||width<1||height<1||left+width>root.width+2||top+height>root.height+2){v.visibility=View.INVISIBLE;return}
+        val landscape=d.optBoolean("landscape",false)
+        if(landscapeControlsMode!=landscape){
+            landscapeControlsMode=landscape
+            v.controllerShowTimeoutMs=if(landscape) 3000 else 5000
+            v.showController()
+            if(landscape)emit(JSONObject().put("event","controller").put("visible",v.isControllerFullyVisible))
+        }
         val old=v.layoutParams as FrameLayout.LayoutParams
         if(old.width!=width||old.height!=height||old.leftMargin!=left||old.topMargin!=top){
             val lp=FrameLayout.LayoutParams(width,height);lp.leftMargin=left;lp.topMargin=top;v.layoutParams=lp
@@ -203,6 +214,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val p=player?:return
         when(d.optString("command")){
             "seek" -> {val seconds=d.optDouble("value",-1.0);if(seconds.isFinite()&&seconds in 0.0..86400.0){val ms=(seconds*1000).toLong();if(p.duration>0&&ms<=p.duration)p.seekTo(ms)}}
+            "showControls" -> if(landscapeControlsMode)view?.showController()
             "pause" -> p.pause()
             "play" -> p.play()
             "setRate" -> {val speed=d.optDouble("value",1.0);if(speed.isFinite()&&speed in 0.5..2.0)p.setPlaybackSpeed(speed.toFloat())}
@@ -273,6 +285,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
-    fun close(){verified=false;mediaAllowed=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun close(){landscapeControlsMode=false;verified=false;mediaAllowed=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }
