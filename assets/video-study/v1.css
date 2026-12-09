@@ -286,3 +286,9 @@
 #landscapeDirectPlay svg{width:28px;height:28px}
 .landscape-direct-timeline{pointer-events:auto;position:absolute;bottom:10px;left:8px;right:8px;display:flex;align-items:center;gap:8px;color:white;font-size:12px}
 #landscapeProgress{flex:1;min-width:0;accent-color:var(--purple)}
+
+/* The normal embedded lesson header is navigation and title only.
+   Standalone course-authoring tools remain available; native player fullscreen
+   and bottom learning controls are independent of the hidden header entries. */
+.study-embedded-lesson .header-actions #studyFullscreenEnter,.study-embedded-lesson .header-actions #settings{display:none!important}
+@media(max-width:740px){.study-embedded-lesson .header-actions:not(:has(#syncNow:not([hidden]))){display:none}.study-embedded-lesson #app:not(:has(#sources[open])) .header-actions{display:none}}

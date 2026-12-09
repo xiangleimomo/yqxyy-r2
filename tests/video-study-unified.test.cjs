@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=181a/);
+ assert.match(html,/v1\.css\?v=182b/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -157,4 +157,11 @@ test('Landscape controls auto-hide without moving the video or hiding subtitles'
  assert.match(native,/PlayerView\.ControllerVisibilityListener/);
  assert.match(native,/controllerShowTimeoutMs=if\(landscape\) 3000 else 5000/);
  assert.match(app,/video\.controls=landscapeDirectControlsBefore/);
+});
+
+test('Embedded lesson hides redundant header fullscreen and course settings only',()=>{
+ const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
+ assert.match(app,/classList\.toggle\("study-embedded-lesson",new URLSearchParams\(location\.search\)\.get\("embed"\)==="1"\)/);
+ assert.match(css,/\.study-embedded-lesson \.header-actions #studyFullscreenEnter,\.study-embedded-lesson \.header-actions #settings\{display:none!important\}/);
+ assert.match(app,/d\.event==="fullscreen"\)\{toggleStudyFullscreen\(\)\}/);
 });
