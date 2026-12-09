@@ -58,3 +58,13 @@ test('Official VoiceTube subtitle following is scroll sync, not speech practice'
  assert.match(app,/word\.type===mobilePrefs\.markType/);
  assert.match(app,/\["featured","精选句子"\],\["saved","收藏句子"\]/);
 });
+
+test('Phone subtitle typography uses explicit local Latin and CJK font stacks and four readable sizes',()=>{
+ const css=read('assets/video-study/v1.css'),html=read('assets/video-study/index.html');
+ assert.match(css,/--study-en-font:Roboto,"Helvetica Neue",Arial,sans-serif/);
+ assert.match(css,/--study-zh-font:"Noto Sans SC","Noto Sans CJK SC"/);
+ assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
+ assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
+ assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
+ assert.match(html,/v1\.css\?v=178b/);
+});

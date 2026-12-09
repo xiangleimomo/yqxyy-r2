@@ -102,3 +102,38 @@
  .study-sheet-row+.study-sheet-row{border-top:1px solid #eee}
  .study-sheet-value{color:var(--purple)}
 }
+
+/* Mobile typography calibrated to the reference app screenshots.
+   Use native local fonts, with no third-party font downloads or player changes. */
+@media(max-width:740px){
+ :root{
+   --study-ui-font:Roboto,"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+   --study-en-font:Roboto,"Helvetica Neue",Arial,sans-serif;
+   --study-zh-font:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+   font-family:var(--study-ui-font);
+   -webkit-text-size-adjust:100%;
+   text-size-adjust:100%;
+ }
+ #app>header,.study,dialog{font-family:var(--study-ui-font)}
+ .study-heading h1{font-weight:600;letter-spacing:.1px}
+ #tabs button{font-family:var(--study-zh-font);font-size:14px;font-weight:500;letter-spacing:.15px;line-height:1.45}
+ #tabs button.on{font-weight:600}
+ .sub .en,.study-cue .en{font-family:var(--study-en-font);font-size:21px;font-weight:600;line-height:1.46;letter-spacing:.15px;word-spacing:0}
+ .sub .zh,.study-cue .zh{font-family:var(--study-zh-font);font-size:17px;font-weight:400;line-height:1.58;letter-spacing:.25px;margin-top:9px;color:#777}
+ .sub .en .tok{font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}
+ .sub:not(.active) .en{color:#808080}
+ .sub.active .en{color:#292929}
+ [data-study-font=small] .study-cue .en{font-size:18px}
+ [data-study-font=small] .study-cue .zh{font-size:15px}
+ [data-study-font=large] .study-cue .en{font-size:24px}
+ [data-study-font=large] .study-cue .zh{font-size:19px}
+ [data-study-font=xlarge] .study-cue .en{font-size:27px}
+ [data-study-font=xlarge] .study-cue .zh{font-size:21px}
+ .word-title{font-family:var(--study-en-font);font-size:23px;font-weight:600;letter-spacing:.15px}
+ .study-grammar,.study-grammar-body,.study-sheet-head,.study-sheet-row{font-family:var(--study-zh-font)}
+ .study-grammar{font-size:13px;line-height:1.5}
+ .study-grammar-body{font-size:14px;line-height:1.65}
+ .study-tool{font-family:var(--study-zh-font);font-size:11px;font-weight:500;line-height:1.35}
+ .study-tool-glyph{font-family:var(--study-en-font);font-weight:600}
+ .study-sheet-row{font-size:16px;font-weight:400;line-height:1.5}
+}
