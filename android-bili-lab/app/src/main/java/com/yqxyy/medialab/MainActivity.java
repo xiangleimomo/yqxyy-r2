@@ -58,7 +58,8 @@ public final class MainActivity extends Activity {
     private final Runnable linePoll=this::inspectClassroomLine;
     private int lineRequests;
     private long unavailableLogged=-1;
-    private static final String READ_OFFER="(function(){if(location.origin!=='https://medialab.invalid')return null;return window.mediaLabOffer||null;})()";
+    private static final String READ_FIXTURE_SOURCE="(function(){if(location.origin!=='https://medialab.invalid')return null;var f=document.getElementById('fixture'),v=f&&f.contentDocument&&f.contentDocument.getElementById('v');return v?(v.currentSrc||v.src||null):null;})()";
+    private boolean simpleFixtureTrial;
     // Only read the first-party page's declared player state. No access to iframe contents.
     private static final String READ_LINE="(function(){if(location.origin!=='https://yqxxyy.netlify.app')return null;var m=window.MovieClassroom;if(!m||!Number.isSafeInteger(m.generation))return null;var f=document.querySelector('.movie-watch-frame iframe'),v=document.querySelector('.movie-watch-frame video');var mode=f?'embed':v?'direct':'idle';var host='';try{if(f)host=new URL(f.getAttribute('src')||'',location.href).hostname;}catch(e){}return {route:location.hash,revision:m.generation,mode:mode,host:host};})()";
     private void scheduleLinePoll(){
@@ -79,7 +80,7 @@ public final class MainActivity extends Activity {
                     String title="线路会话 #"+lines.epoch()+" · "+("embed".equals(mode)?"第三方嵌入":"direct".equals(mode)?"网站自有播放器":"未选择影片");
                     lineStatus.setText(title+("embed".equals(mode)?" · "+lines.host():""));
                     report("线路已变化，旧结果已清除；仅统计本次可见媒体请求。","LINE_CHANGED epoch="+lines.epoch()+" mode="+mode+" host="+lines.host());
-                    if("embed".equals(mode)) appendLog("HANDOFF_UNAVAILABLE epoch="+lines.epoch()+" reason=NO_REGISTERED_AUTHORIZED_PROVIDER_API");
+                    if("embed".equals(mode)) appendLog("HANDOFF_UNAVAILABLE epoch="+lines.epoch()+" reason=NO_INDEPENDENT_MEDIA_PERMISSION_VERIFIED");
                     scheduleInspection();
                 }
             }catch(org.json.JSONException ignored){ }
@@ -112,19 +113,17 @@ public final class MainActivity extends Activity {
         if(classroomSession) return;
         final int session=generation;
         final boolean fixture=fixturePage();
-        String script=fixture?READ_OFFER:READ_PLAYING;
+        String script=fixture?READ_FIXTURE_SOURCE:READ_PLAYING;
         web.evaluateJavascript(script,json->{
             if(closed || session!=generation || !automatic || handoffPending || nativeActive) return;
+            if(fixture){
+                try{Object value=new org.json.JSONTokener(json).nextValue();if(value instanceof String && tryPublicSample((String)value,"controlled_player_source"))return;}catch(org.json.JSONException ignored){}
+                scheduleInspection();return;
+            }
             try {
                 org.json.JSONObject v=new org.json.JSONObject(json);
                 String raw=v.optString("url");
                 double duration=v.optDouble("duration",-1), time=v.optDouble("time",-1);
-                // Only the cooperating controlled player publishes this offer.
-                if(fixture){
-                    if(!fixturePage() || !OfferPolicy.accepts(v.optString("type"),fixtureMedia,raw,duration,time)) {scheduleInspection();return;}
-                    if(!seen.contains(raw)) addResult(MediaAddressPolicy.kind(raw),raw);
-                    if(!attempted.contains(raw)) appendLog("AUTHORIZED_OFFER_ACCEPTED "+safeLocation(raw)+" durationMs="+Math.round(duration*1000));
-                }
                 if(HandoffPolicy.canIdentify(raw,seen,duration,time) && attempted.add(raw)) {
                     appendLog("AUTO_IDENTIFIED_ACTIVE_VIDEO durationMs="+Math.round(duration*1000));
                     prepareHandoff(MediaAddressPolicy.kind(raw),raw,true,duration);
@@ -134,9 +133,17 @@ public final class MainActivity extends Activity {
             scheduleInspection();
         });
     }
+    private boolean tryPublicSample(String raw,String origin){
+        if(!automatic || closed || handoffPending || nativeActive || !fixturePage() || !PublicTrialPolicy.accepts(fixtureMedia,raw) || !attempted.add(raw))return false;
+        if(!seen.contains(raw))addResult(MediaAddressPolicy.kind(raw),raw);
+        appendLog("PUBLIC_TRIAL_START source="+origin+" "+safeLocation(raw));
+        prepareHandoff(MediaAddressPolicy.kind(raw),raw,true,-1);
+        return true;
+    }
     private void abandonHandoff() {
         handoffId++;
         confirming=false;
+        simpleFixtureTrial=false;
         handoffPending=false; nativeActive=false;
         releasePlayer();
     }
@@ -155,7 +162,7 @@ public final class MainActivity extends Activity {
             web.loadUrl(originalPage);
         }
         report("已保留或返回网页播放；必要时点击继续。","HANDOFF_FALLBACK "+reason);
-        scheduleInspection();
+        scheduleInspection(); scheduleLinePoll();
     }
     private static final int EXPORT_LOG = 701;
     private final StringBuilder log = new StringBuilder();
@@ -401,7 +408,10 @@ public final class MainActivity extends Activity {
                                 appendLog("LINE_OBSERVATION epoch="+epoch+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
                                 status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；尚无授权交接地址。");
                                 if(unavailableLogged!=epoch && "embed".equals(lines.mode())){unavailableLogged=epoch;appendLog("MEDIA_OBSERVED_NOT_OFFERED epoch="+epoch);}
-                            } else addResult(kind,u);
+                            } else {
+                                addResult(kind,u);
+                                if(fixtureMedia!=null)tryPublicSample(u,"webview_request");
+                            }
                         });
                     }
                 }
@@ -481,6 +491,7 @@ public final class MainActivity extends Activity {
         if(MediaAddressPolicy.kind(raw)==null || closed) return;
         if(nativeActive) fallback("REPLACE_NATIVE");
         abandonHandoff();
+        simpleFixtureTrial=auto && expectedDuration<0 && fixturePage() && PublicTrialPolicy.accepts(fixtureMedia,raw);
         pendingRaw=raw; handoffPending=true; webRetained=false;
         final int token=handoffId;
         report("网页继续播放，正在预加载原生播放器…","HANDOFF_PREPARE "+safeLocation(raw)+" auto="+auto);
@@ -494,10 +505,11 @@ public final class MainActivity extends Activity {
                     boolean video=p.getCurrentTracks().isTypeSupported(androidx.media3.common.C.TRACK_TYPE_VIDEO);
                     long duration=p.getDuration();
                     appendLog("HANDOFF_READY durationMs="+duration+" video="+video);
-                    if(!video || duration<=0 || (auto && !HandoffPolicy.durationMatches(duration,expectedDuration))) {
+                    if(!video || (!simpleFixtureTrial && (duration<=0 || (auto && !HandoffPolicy.durationMatches(duration,expectedDuration))))) {
                         fallback("NATIVE_VALIDATION_MISMATCH"); return;
                     }
-                    if(auto) confirmCurrentAndPause(p,raw,token);
+                    if(simpleFixtureTrial) pausePublicFixture(p,raw,token);
+                    else if(auto) confirmCurrentAndPause(p,raw,token);
                     else activateNative(p,false,0);
                 } else if(nativeActive) {
                     if(state==Player.STATE_READY) report("原生播放器已就绪。","NATIVE_READY");
@@ -508,7 +520,7 @@ public final class MainActivity extends Activity {
                 }
             }
             @Override public void onIsPlayingChanged(boolean playing) {
-                if(player==p && nativeActive && playing && !closed) report("原生播放器正在播放。","NATIVE_PLAYING");
+                if(player==p && nativeActive && playing && !closed) {report("原生播放器正在播放。","NATIVE_PLAYING");if(simpleFixtureTrial)appendLog("PUBLIC_TRIAL_PLAYING");}
             }
             @Override public void onPlayerError(PlaybackException error) {
                 if(player!=p || closed) return;
@@ -527,6 +539,18 @@ public final class MainActivity extends Activity {
             .setMimeType("HLS".equals(kind)?MimeTypes.APPLICATION_M3U8:MimeTypes.VIDEO_MP4).build());
         p.prepare();
         handler.postDelayed(()->{if(player==p && handoffPending && token==handoffId) fallback("PREPARE_TIMEOUT");},15000);
+    }
+    private void pausePublicFixture(ExoPlayer p,String raw,int token){
+        if(confirming)return;
+        confirming=true;
+        String js="(function(){if(location.origin!=='https://medialab.invalid')return false;var f=document.getElementById('fixture'),v=f&&f.contentDocument&&f.contentDocument.getElementById('v');if(!v||(v.currentSrc||v.src)!=="+org.json.JSONObject.quote(raw)+")return false;v.pause();return true;})()";
+        web.evaluateJavascript(js,json->{
+            if(closed || player!=p || token!=handoffId || !handoffPending)return;
+            confirming=false;
+            if(!"true".equals(json)){fallback("PUBLIC_FIXTURE_CHANGED");return;}
+            appendLog("PUBLIC_TRIAL_READY no_duration_match=true");
+            activateNative(p,true,0);
+        });
     }
     private boolean confirming;
     private void confirmCurrentAndPause(ExoPlayer p,String raw,int token) {
@@ -558,7 +582,7 @@ public final class MainActivity extends Activity {
         web.onPause(); web.setVisibility(View.GONE);
         playerView.setPlayer(p); playerView.setVisibility(View.VISIBLE);
         p.seekTo(position); p.play();
-        report(retained?"原生播放器已接管，已继承进度。":"原生播放器已接管（从头播放）。","HANDOFF_SWITCH positionMs="+position+" retained="+retained);
+        report(simpleFixtureTrial?"公开样片已切换到原生播放器（从头播放），等待实际播放。":retained?"原生播放器已接管，已继承进度。":"原生播放器已接管（从头播放）。","HANDOFF_SWITCH positionMs="+position+" retained="+retained);
         handler.postDelayed(()->{if(player==p && nativeActive && !p.isPlaying() && p.getPlayWhenReady() && p.getPlaybackState()!=Player.STATE_ENDED) fallback("START_TIMEOUT");},20000);
     }
 

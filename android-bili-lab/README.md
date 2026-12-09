@@ -18,3 +18,6 @@
 
 ## v1.0.10
 公开测试 iframe 通过受控 postMessage 协议 MEDIALAB_AUTHORIZED_OFFER_V1 明确发布当前播放地址、时长及进度；父页校验 origin、发送窗口及预设公开样片地址，原生侧再次验证。原生准备完成后重新检查实际播放元素再接管。正式光影课堂保留诊断，不从未知第三方请求推断授权交接；明确记录 HANDOFF_UNAVAILABLE 与 MEDIA_OBSERVED_NOT_OFFERED。没有已注册商业线路授权接口；未实现对这些线路的自动接管。公开样片仍需真机确认。
+
+## v1.0.11
+公开样片简化自动试播：WebView 观察到与选定公开样片完全匹配的请求，或受控样片的 video.src 可见时，直接启动 ExoPlayer 预加载。不再等待 postMessage、时长匹配或正片分类。支持视频轨道就绪后暂停公开样片网页并从头原生播放；真正开始播放记录 PUBLIC_TRIAL_PLAYING，失败回退。未知第三方线路仍仅诊断，不自动提取或重放；已知且有权独立使用的 HTTPS 媒体可直接输入测试。正式网站不修改。
