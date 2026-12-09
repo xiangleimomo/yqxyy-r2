@@ -6,12 +6,14 @@ const path=require('node:path');
  try{
   const page=await browser.newPage();
   await page.setContent('<main id="app"></main>');
+  await page.addScriptTag({path:path.resolve('js/medals.js')});
+  await page.addScriptTag({path:path.resolve('js/book-community.js')});
   await page.addScriptTag({path:path.resolve('js/book-admin.js')});
   await page.evaluate(()=>{
    window.rows=[];window.fail=false;window.admin=true;
    const books=['one','two','three'].map(id=>({id,title:id,sourceUrl:'https://u.pone.rs/test.pdf'}));
    window.BookReader={library:async()=>books,shelfLibrary:async()=>books,shelfBase:()=> '#/reading',shelfLabel:()=> '绘本',readingNavigation:()=>''};
-   window.SFCloud={isAdmin:()=>window.admin,client:{auth:{getUser:async()=>({data:{user:{app_metadata:{site_admin:window.admin}}}}),getSession:async()=>({data:{session:{access_token:'test'}}})},from:()=>({upsert:batch=>({select:async()=>{if(window.fail)return {error:{message:'offline'}};window.rows.push(batch);return {data:batch};}})})}};
+   window.SFCloud={isAdmin:()=>window.admin,client:{auth:{getUser:async()=>({data:{user:{app_metadata:{site_admin:window.admin}}}}),getSession:async()=>({data:{session:{access_token:'test'}}})},from:table=>table==='book_change_requests'?{select:()=>({eq:()=>({order:async()=>({data:[],error:null})})})}:({upsert:batch=>({select:async()=>{if(window.fail)return {error:{message:'offline'}};window.rows.push(batch);return {data:batch};}})})}};
    window.testApp={el:()=>document.getElementById('app'),escapeHtml:value=>value.replace(/[&<>"']/g,'')};
    return BookAdmin.render(testApp);
   });

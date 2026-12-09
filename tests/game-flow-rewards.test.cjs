@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const read=file=>fs.readFileSync(path.join(__dirname,'..',file),'utf8');
 const elements=new Map();
-const appContext=vm.createContext({document:{getElementById(id){if(!elements.has(id))elements.set(id,{value:'',focus(){},select(){}});return elements.get(id)}}});
+const appContext=vm.createContext({document:{getElementById(id){if(!elements.has(id))elements.set(id,{value:'',focus(){},select(){},closest(){return null;}});return elements.get(id)}}});
 vm.runInContext(read('js/app.js').replace(/App\.start\(\);\s*$/,'globalThis.app=App;'),appContext);
 const app=appContext.app;let earned=0;
 app.addPoints=n=>earned+=n;app.recordTypingCorrect=()=>{};

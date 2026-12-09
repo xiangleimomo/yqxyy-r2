@@ -22,11 +22,11 @@ window.SFFamily = {
   if(!box)return;const e=v=>this.escape(v);
   box.innerHTML=`<div><strong>📬 你有 ${tasks.length} 项作业需要完成</strong><ul>${tasks.slice(0,3).map(a=>`<li>${e(a.title)}${a.status==='revision'?' · 需要补做':''}${a.due_on?'（截止 '+e(a.due_on)+'）':''}</li>`).join('')}</ul>${tasks.length>3?'<small>还有 '+(tasks.length-3)+' 项待完成作业</small>':''}</div><a class="btn" href="#/homework">查看作业 →</a>`;box.hidden=false;
  },
- async refreshReminder(){
-  const uid=window.SFCloud?.user?.id;if(!uid){this.clearReminder();return;}if(this.uid===uid&&Date.now()-(this.reminderAt||0)<30000)return;const run=++this.reminderVersion;
+ async refreshReminder(force=true){
+  const uid=window.SFCloud?.user?.id;if(!uid){this.clearReminder();return;}if(!force&&this.uid===uid&&Date.now()-(this.reminderAt||0)<30000)return;const run=++this.reminderVersion;
   try{const data=await this.rpc('dashboard');if(run!==this.reminderVersion||window.SFCloud?.user?.id!==uid)return;this.data=data;this.uid=uid;this.reminderAt=Date.now();this.updateReminder();}catch{/* A failed request must never show another account's cached homework. */}
  },
- refreshCurrent(){if(this.isPage())this.refreshIfVisible();else this.refreshReminder();},
+ refreshCurrent(){if(this.isPage())this.refreshIfVisible();else this.refreshReminder(false);},
  isPage(){return ['homework','family','parent','child'].includes(this.app?.route()[0]);},
  refreshIfVisible(){if(!this.isPage()||document.hidden||this.renderPending||Date.now()-(this.lastRenderAt||0)<1000)return;if(this.app.el().querySelector('form:focus-within,textarea:focus,[data-dirty]')){clearTimeout(this.timer);this.timer=setTimeout(()=>this.refreshIfVisible(),45000);return;}this.render(this.app);},
  escape(value){return this.app.escapeHtml(String(value??''));},
@@ -54,7 +54,7 @@ window.SFFamily = {
  },
  async assignmentRewards(){
   const {data,error}=await window.SFCloud.client.rpc('sf_family_assignment_rewards');
-  if(error)throw Error(error.message);return data||[];
+  if(error)throw Error(error.message);if(!Array.isArray(data))throw Error('奖励信息格式错误');return data;
  },
  async setAssignmentReward(assignmentId,templateId){
   const {error}=await window.SFCloud.client.rpc('sf_family_set_assignment_reward',{p_assignment:assignmentId,p_template:templateId||null});
@@ -115,13 +115,14 @@ window.SFFamily = {
   if(!uid){root.innerHTML='<section class="family-shell"><div class="family-hero"><div><span>HOMEWORK</span><h1>打卡作业</h1><p>家长布置作业，孩子在同一条作业下回复、上传材料并打卡。</p></div></div><div class="family-panel"><h2>登录后查看你的作业</h2><p>每个账号对应自己的身份。身份设置和亲子绑定统一在“我的账户”中管理。</p><button class="btn" id="familyLogin">注册 / 登录</button></div></section>';root.querySelector('#familyLogin').onclick=()=>window.SFCloud?.open();return;}
   this.renderPending=run;root.innerHTML='<section class="family-shell"><p role="status">正在读取作业…</p></section>';
   try{
-   const [data,rewards]=await Promise.all([this.rpc('dashboard'),this.assignmentRewards()]);if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;const rewardByAssignment=new Map(rewards.map(row=>[row.assignment_id,row]));data.assignments.forEach(row=>Object.assign(row,rewardByAssignment.get(row.id)));
+   const [data,rewardResult]=await Promise.all([this.rpc('dashboard'),this.assignmentRewards().then(rows=>({rows}),error=>({error}))]);const rewards=rewardResult.rows||[];if(run!==this.generation||window.SFCloud?.user?.id!==uid)return;const rewardByAssignment=new Map(rewards.map(row=>[row.assignment_id,row]));data.assignments.forEach(row=>Object.assign(row,rewardByAssignment.get(row.id)));
    data.assignments.forEach(a=>a.modules.sort((x,y)=>Object.keys(this.labels).indexOf(x)-Object.keys(this.labels).indexOf(y)));
    this.data=data;this.uid=uid;this.reminderVersion++;this.reminderAt=Date.now();this.updateReminder();
    const parent=data.profile?.role==='parent',active=data.links.filter(l=>l.status==='active');
    root.innerHTML=`<section class="family-shell homework-inbox"><div class="family-hero"><div><span>HOMEWORK</span><h1>打卡作业</h1><p>${data.profile?e(data.profile.name)+' · ':''}每条作业里，上面是家长布置的内容，下面是孩子的完成情况和反馈。</p></div><div class="family-actions"><button class="btn secondary" id="familyRefresh">刷新 / Refresh</button><button class="btn secondary" data-family-settings>账号与绑定设置</button></div></div><div id="familyNotice" role="status" aria-live="polite"></div>${!data.profile?'<section class="family-panel"><h2>先在账户中设置身份</h2><p>一个账号对应一个身份。请在“我的账户”中选择家长或孩子，并完成亲子绑定。</p><button class="btn" data-family-settings>打开账号设置</button></section>':`${!active.length?'<section class="family-panel"><p>还没有已确认的亲子绑定，请在账户设置里完成绑定后使用作业功能。</p><button class="btn" data-family-settings>去绑定账号</button></section>':''}${parent&&active.length?`<details class="family-panel homework-compose" ${!data.assignments.length?'open':''}><summary>✉ 布置新作业</summary><div class="homework-compose-body">${this.assignmentForm(active)}</div></details>`:''}<section class="family-panel"><div class="family-section-head"><h2>作业往来</h2><div class="family-filters">${parent?`<select id="familyChildFilter" aria-label="按孩子筛选"><option value="all">全部孩子</option>${active.map(l=>`<option value="${e(l.child_id)}">${e(l.name)}</option>`).join('')}</select>`:''}<select id="familyStatusFilter" aria-label="按作业状态筛选"><option value="all">全部状态</option><option value="todo">待完成</option><option value="submitted">待确认</option><option value="approved">已完成</option><option value="cancelled">已取消</option></select></div></div><div id="familyAssignments" class="family-assignments"></div></section>${parent&&active.length?`<details class="family-panel homework-history"><summary>查看孩子的课程学习记录</summary><div class="family-section-head"><p>选择孩子查看学习操作与历史完成情况。</p><select id="familyRecordsChild" aria-label="选择孩子查看学习记录"><option value="">选择孩子</option>${active.map(l=>`<option value="${e(l.child_id)}">${e(l.name)}</option>`).join('')}</select></div><div id="familyRecords"></div></details>`:''}`}</section>`;
    root.querySelector('#familyRefresh').onclick=ev=>this.action(ev.currentTarget,async()=>{await this.flush();await this.render(app);});
    root.querySelectorAll('[data-family-settings]').forEach(b=>b.onclick=()=>window.SFCloud?.open());
+   if(rewardResult.error)this.notice('奖励信息暂未同步，作业仍可查看；刷新后重试。',true);
    if(!data.profile)return;
    root.querySelector('#familyChildFilter')?.addEventListener('change',()=>this.renderAssignments());
    root.querySelector('#familyStatusFilter').onchange=()=>this.renderAssignments();
@@ -167,9 +168,10 @@ window.SFFamily = {
   }
   return result;
  },
+ safeAttachmentUrl(value){return typeof value==='string'&&/^https:\/\/u\.pone\.rs\/[A-Za-z0-9]+\.(jpg|jpeg|png|webp|gif|heic|heif|pdf|doc|docx|xls|xlsx|ppt|pptx|txt)$/.test(value);},
  resources(files=[],links=[],text=''){
   const e=v=>this.escape(v);
-  return `${text?`<p class="family-note">${e(text)}</p>`:''}<div class="family-resources">${files.map(f=>f.url?`<a class="family-file" href="${e(f.url)}" target="_blank" rel="noopener noreferrer">📎 ${e(f.name)}${Number(f.size)>0?` <small>${Math.ceil(Number(f.size)/1024)} KB</small>`:''}</a>`:`<button type="button" class="family-file" data-file="${e(f.path)}">📎 ${e(f.name)}${Number(f.size)>0?` <small>${Math.ceil(Number(f.size)/1024)} KB</small>`:''}</button>`).join('')}</div>`;
+  return `${text?`<p class="family-note">${e(text)}</p>`:''}<div class="family-resources">${files.filter(f=>f.url?this.safeAttachmentUrl(f.url):typeof f.path==='string'&&f.path.length>0).map(f=>f.url?`<a class="family-file" href="${e(f.url)}" target="_blank" rel="noopener noreferrer">📎 ${e(f.name)}${Number(f.size)>0?` <small>${Math.ceil(Number(f.size)/1024)} KB</small>`:''}</a>`:`<button type="button" class="family-file" data-file="${e(f.path)}">📎 ${e(f.name)}${Number(f.size)>0?` <small>${Math.ceil(Number(f.size)/1024)} KB</small>`:''}</button>`).join('')}</div>`;
  },
  bindFiles(root){root.querySelectorAll('[data-file]').forEach(b=>b.onclick=()=>this.action(b,async()=>{
   const popup=window.open('about:blank','_blank');if(popup)popup.opener=null;
@@ -179,7 +181,13 @@ window.SFFamily = {
  assignmentForm(links){const e=v=>this.escape(v);return `<form id="familyAssignmentForm"><label>布置给谁<select name="child_id" required>${links.map(l=>`<option value="${e(l.child_id)}">${e(l.name)}</option>`).join('')}</select></label><label>作业方式<select name="kind"><option value="general">自由作业 · 文字 / 附件</option><option value="course">站内课程作业（可选）</option></select></label><label>作业标题<input name="title" maxlength="120" required placeholder="例如：完成数学同步练习第 2 页"></label><label>作业说明<textarea name="note" maxlength="1000" rows="4" placeholder="写清需要做什么、做到哪里，也可以写鼓励的话。"></textarea></label><label>附件${this.fileInput('attachments')}</label><label>完成奖励徽章（可选）<select name="reward_template_id"><option value="">不设置奖励</option></select><small class="muted">孩子提交完成作业后会自动获得该枚徽章。</small></label><label>截止日期（可选，北京时间）<input name="due_on" type="date"></label><div data-course hidden><label>课程系列<select name="series_id"><option value="">请选择课程系列</option></select></label><label>集数<select name="episode_id" disabled><option value="">先选择系列</option></select></label><fieldset id="familyModuleChoices"><legend>学习任务</legend><span class="muted">选择课程后显示可布置的模块。</span></fieldset><label>Quiz 要求（%）<input name="quiz_min" type="number" min="0" max="100" value="80"></label></div><button class="btn" type="submit">发布作业</button></form>`;},
  async bindAssignmentForm(run){
   const form=this.app.el().querySelector('#familyAssignmentForm'),series=form.elements.series_id,episode=form.elements.episode_id,button=form.querySelector('[type=submit]'),kind=form.elements.kind;
-  try{const [mine,collected]=await Promise.all([window.SFMedals.rpc('templates',{mode:'mine'}),window.SFMedals.rpc('templates',{mode:'collections'})]);if(run!==this.generation)return;const options=[...new Map([...mine,...collected].filter(row=>row.asset_id&&row.review_status!=='removed'&&row.review_status!=='rejected').map(row=>[row.id,row])).values()];form.elements.reward_template_id.replaceChildren(new Option('不设置奖励',''),...options.map(row=>new Option(`${row.title} · ${row.medal_type==='work'?'作品徽章':'荣誉纪念章'}`,row.id)));}catch{this.notice('奖励徽章暂时无法读取，仍可先发布不含奖励的作业。',true);}
+  // The optional reward picker must not delay attaching submit and course handlers.
+  const rewardField=form.elements.reward_template_id;rewardField.disabled=true;
+  Promise.all([window.SFMedals.rpc('templates',{mode:'mine'}),window.SFMedals.rpc('templates',{mode:'collections'})]).then(([mine,collected])=>{
+   if(run!==this.generation||!form.isConnected)return;
+   const options=[...new Map([...mine,...collected].filter(row=>row.asset_id&&row.review_status!=='removed'&&row.review_status!=='rejected').map(row=>[row.id,row])).values()];
+   rewardField.replaceChildren(new Option('不设置奖励',''),...options.map(row=>new Option(`${row.title} · ${row.medal_type==='work'?'作品徽章':'荣誉纪念章'}`,row.id)));
+  }).catch(()=>{if(run===this.generation&&form.isConnected)this.notice('奖励徽章暂时无法读取，仍可先发布不含奖励的作业。',true);}).finally(()=>{if(run===this.generation&&form.isConnected)rewardField.disabled=false;});
   let change=0,course,loaded=false;
   kind.onchange=async()=>{
    const courseMode=kind.value==='course';form.querySelector('[data-course]').hidden=!courseMode;button.disabled=courseMode&&!episode.value;

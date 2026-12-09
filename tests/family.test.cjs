@@ -6,10 +6,14 @@ vm.runInContext(fs.readFileSync(path.join(__dirname,'../js/family.js'),'utf8'),c
 vm.runInContext(fs.readFileSync(path.join(__dirname,'../js/app.js'),'utf8').replace(/App\.start\(\);\s*$/,'globalThis.app=App;'),ctx);
 const family=window.SFFamily,app=ctx.app;
 family.app={escapeHtml:v=>String(v).replace(/</g,'&lt;').replace(/>/g,'&gt;')};
-assert.equal(family.parseLinks('夸克网盘 https://pan.quark.cn/s/test 提取码 abcd')[0].url,'https://pan.quark.cn/s/test');
-assert.equal(family.parseLinks('https://example.test/a https://example.test/a').length,1);
-assert.throws(()=>family.parseLinks('https://user:pass@example.test/a'),/无效/);
-assert.equal(family.parseLinks('说明里只有提取码，没有链接').length,0);
+// Freeform homework now uses text and validated Pone files, not external share links.
+assert.equal(family.safeAttachmentUrl('https://u.pone.rs/test123.pdf'),true);
+assert.equal(family.safeAttachmentUrl('https://user:pass@u.pone.rs/test123.pdf'),false);
+assert.equal(family.safeAttachmentUrl('https://example.test/test.pdf'),false);
+assert.equal(family.safeAttachmentUrl('javascript:alert(1)'),false);
+assert.match(family.resources([{url:'https://u.pone.rs/test123.pdf',name:'作业.pdf'}]),/href="https:\/\/u\.pone\.rs\/test123\.pdf"/);
+assert.doesNotMatch(family.resources([{url:'javascript:alert(1)',name:'恶意链接'}]),/javascript:/);
+assert.doesNotMatch(family.resources([], [{url:'https://example.test/a'}], '说明 <script>'),/<script>/);
 
 family.uid='child-one';family.data={profile:{role:'child'},assignments:[{series_id:'test',episode_id:8,status:'assigned'}]};
 (async()=>{

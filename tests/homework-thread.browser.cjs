@@ -9,7 +9,9 @@ const root=path.resolve(__dirname,'..');
   const profiles={parent:{role:'parent',name:'小韩爸爸'},child:{role:'child',name:'小韩'},new:null};
   const assignment={id:'task-1',kind:'general',parent_id:'parent',child_id:'child',parent_name:'小韩爸爸',child_name:'小韩',title:'完成数学同步练习第 2 页',note:'请完成第 2 页，做完后拍照或回复。',links:[{url:'https://pan.quark.cn/s/test'}],links_text:'网盘资料：https://pan.quark.cn/s/test\n提取码：abcd',attachments:[],modules:[],created_at:new Date().toISOString(),status:'assigned',feedback:'',due_on:null,submission:null};
   window.testFamily={profiles,assignment};
-  SFCloud.client.rpc=async(name,{p_action:action,p_payload:p})=>{
+  SFCloud.client.rpc=async(name,{p_action:action,p_payload:p}={})=>{
+   if(name==='sf_family_assignment_rewards')return {data:[],error:null};
+   if(name==='sf_medals')return {data:action==='dashboard'?{role:'child',children:[],works:[],manual_works:[],awards:[]}:[],error:null};
    const uid=SFCloud.user.id;let data={ok:true};
    if(action==='dashboard')data={profile:profiles[uid]?{id:uid,...profiles[uid]}:null,links:uid==='new'?[]:[{parent_id:'parent',child_id:'child',name:uid==='parent'?profiles.child.name:profiles.parent.name,status:'active'}],assignments:uid==='new'||testFamily.noAssignments?[]:[assignment]};
    else if(action==='profile'){if(profiles[uid]&&profiles[uid].role!==p.role)return {error:{message:'不能更改身份'}};profiles[uid]={role:p.role,name:p.name};}
@@ -24,7 +26,7 @@ const root=path.resolve(__dirname,'..');
  });
  await page.locator('#familyAssignments .homework-request').waitFor();
  assert.equal(await page.locator('.utility-nav a[href="#/homework"]').count(),1);
- assert.equal(await page.locator('.main-tabs a').count(),3);
+ for(const href of ['#/home','#/movies','#/reading','#/magazines','#/video-study'])assert.equal(await page.locator('.main-tab[href="'+href+'"]').count(),1);
  assert.equal(await page.locator('.main-tab[href="#/parent"],.main-tab[href="#/child"]').count(),0);
  assert.equal(await page.locator('#app #familyInvite,#app #familyClaim,#app #familyProfile').count(),0);
  await page.locator('#accountLink').click();await page.locator('#familyInvite').waitFor();
@@ -82,7 +84,7 @@ const root=path.resolve(__dirname,'..');
  await page.goto('https://yqxyy.netlify.app/#/homework');await page.locator('#familyLogin').waitFor();
  await page.evaluate(()=>switchFamily('new'));assert.equal(await page.locator('#app #familyProfile').count(),0);
  await page.getByRole('button',{name:'打开账号设置',exact:true}).click();await page.locator('#familyProfile').waitFor();
- await page.locator('#familyProfile [name=name]').fill('新家长');await page.locator('#familyProfile [value=parent]').check();await page.getByRole('button',{name:'保存身份',exact:true}).click();await page.getByText('当前身份：',{exact:false}).waitFor();
+ await page.locator('#familyProfile [name=name]').fill('新家长');await page.locator('#familyProfile [value=parent]').check();await page.getByRole('button',{name:'保存身份',exact:true}).click();await page.locator('.family-profile-summary').waitFor();assert.match(await page.locator('.family-profile-summary').innerText(),/新家长/);
  assert.equal(await page.locator('#app #familyProfile').count(),0);
  assert.deepEqual(errors,[]);console.log('PASS: one homework navigation, account-only role/binding settings, fixed existing identity, child reply below parent request, feedback, new-profile setup and desktop/mobile layout');
  }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
