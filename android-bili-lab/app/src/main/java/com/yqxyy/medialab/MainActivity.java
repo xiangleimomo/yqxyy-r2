@@ -52,6 +52,37 @@ public final class MainActivity extends Activity {
     private String originalPage, pendingRaw;
     private int handoffId;
     private String fixtureMedia;
+    private TextView lineStatus;
+    private volatile boolean classroomSession;
+    private final LineSession lines=new LineSession();
+    private final Runnable linePoll=this::inspectClassroomLine;
+    private int lineRequests;
+    // Only read the first-party page's declared player state. No access to iframe contents.
+    private static final String READ_LINE="(function(){if(location.origin!=='https://yqxxyy.netlify.app')return null;var m=window.MovieClassroom;if(!m||!Number.isSafeInteger(m.generation))return null;var f=document.querySelector('.movie-watch-frame iframe'),v=document.querySelector('.movie-watch-frame video');var mode=f?'embed':v?'direct':'idle';var host='';try{if(f)host=new URL(f.getAttribute('src')||'',location.href).hostname;}catch(e){}return {route:location.hash,revision:m.generation,mode:mode,host:host};})()";
+    private void scheduleLinePoll(){
+        handler.removeCallbacks(linePoll);
+        if(classroomSession && !closed && web.getVisibility()==View.VISIBLE) handler.postDelayed(linePoll,500);
+    }
+    private void inspectClassroomLine(){
+        if(!classroomSession || closed) return;
+        final int page=generation;
+        web.evaluateJavascript(READ_LINE,json->{
+            if(closed || !classroomSession || page!=generation) return;
+            try{
+                org.json.JSONObject obj=new org.json.JSONObject(json);
+                if(lines.update(obj.optString("route"),obj.getLong("revision"),obj.optString("mode"),obj.optString("host"))){
+                    if(handoffPending) abandonHandoff();
+                    seen.clear(); attempted.clear(); results.removeAllViews(); lineRequests=0;
+                    String mode=lines.mode();
+                    String title="线路会话 #"+lines.epoch()+" · "+("embed".equals(mode)?"第三方嵌入":"direct".equals(mode)?"网站自有播放器":"未选择影片");
+                    lineStatus.setText(title+("embed".equals(mode)?" · "+lines.host():""));
+                    report("线路已变化，旧结果已清除；仅统计本次可见媒体请求。","LINE_CHANGED epoch="+lines.epoch()+" mode="+mode+" host="+lines.host());
+                    scheduleInspection();
+                }
+            }catch(org.json.JSONException ignored){ }
+            scheduleLinePoll();
+        });
+    }
     private static final String FIXTURE_PAGE="https://medialab.invalid/embedded-test";
     private static final String WEBSITE="https://yqxxyy.netlify.app/#/movies";
     private boolean fixturePage(){return fixtureMedia!=null && FIXTURE_PAGE.equals(web.getUrl());}
@@ -73,6 +104,9 @@ public final class MainActivity extends Activity {
     }
     private void inspectPlayingMedia() {
         if(!automatic || closed || handoffPending || nativeActive) return;
+        // Website playback stays in its own player until a cooperating authorized
+        // source offers a supported native handoff. Requests alone prove no identity.
+        if(classroomSession) return;
         final int session=generation;
         final boolean fixture=fixturePage();
         String script=fixture?READ_PLAYING.replace("document.querySelectorAll",videoDocument()+".querySelectorAll"):READ_PLAYING;
@@ -252,7 +286,7 @@ public final class MainActivity extends Activity {
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
         weighted(actions,button("清空",() -> {
-            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; web.stopLoading(); web.loadUrl("about:blank");
+            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; classroomSession=false; handler.removeCallbacks(linePoll); lines.reset(); lineStatus.setText("线路会话：已清空"); web.stopLoading(); web.loadUrl("about:blank");
             showBrowser(); seen.clear(); results.removeAllViews(); report("已清空检测结果，历史日志保留。","RESULTS_CLEARED");
         }));
         root.addView(actions);
@@ -263,6 +297,8 @@ public final class MainActivity extends Activity {
         root.addView(logs);
         status = label("仅用于获准访问的媒体。打开网页后正常播放，发现地址后点击原生播放。");
         root.addView(status);
+        lineStatus=label("线路会话：独立测试");
+        root.addView(lineStatus);
         FrameLayout frame = new FrameLayout(this);
         web = new WebView(this);
         WebSettings s = web.getSettings();
@@ -291,7 +327,7 @@ public final class MainActivity extends Activity {
         playerView.setVisibility(View.GONE);
         frame.addView(playerView,new FrameLayout.LayoutParams(-1,-1));
         root.addView(frame,new LinearLayout.LayoutParams(-1,0,3f));
-        root.addView(label("检测结果（最多30条） · 复制 / 原生播放"));
+        root.addView(label("检测结果（每会话最多30条） · 网站请求仅供诊断"));
         results = vertical();
         ScrollView scroll = new ScrollView(this);
         scroll.addView(results);
@@ -319,6 +355,10 @@ public final class MainActivity extends Activity {
             report("请输入有效 HTTPS 地址。","INPUT_INVALID"); return;
         }
         final int session = ++generation;
+        handler.removeCallbacks(linePoll);
+        classroomSession=LineSession.isClassroom(raw);
+        lines.reset(); lineRequests=0;
+        lineStatus.setText(classroomSession?"线路会话：正在读取网站播放状态":"线路会话：独立测试");
         cancelAuto(); abandonHandoff();
         automatic=autoMode.isChecked(); originalPage=raw; attempted.clear();
         webRetained=false;
@@ -339,9 +379,22 @@ public final class MainActivity extends Activity {
                 if ("GET".equalsIgnoreCase(req.getMethod())) {
                     String u = req.getUrl().toString();
                     String kind = MediaAddressPolicy.kind(u);
-                    if (kind != null) runOnUiThread(() -> {
-                        if (!closed && session == generation) addResult(kind,u);
-                    });
+                    if (kind != null) {
+                        final long epoch=lines.epoch();
+                        runOnUiThread(() -> {
+                            if(closed || session!=generation) return;
+                            if(classroomSession){
+                                if(epoch!=lines.epoch() || "idle".equals(lines.mode()) || lineRequests>=30) return;
+                                lineRequests++;
+                                // No raw URL or token from a third-party frame is exported or
+                                // submitted to ExoPlayer. This is an unattributed observation.
+                                TextView observation=label("请求 #"+lineRequests+" · "+safeLocation(u)+"（未确认所属线路）");
+                                results.addView(observation);
+                                appendLog("LINE_OBSERVATION epoch="+epoch+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
+                                status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；尚无授权交接地址。");
+                            } else addResult(kind,u);
+                        });
+                    }
                 }
                 return null;
             }
@@ -364,7 +417,7 @@ public final class MainActivity extends Activity {
                 if (session != generation) return;
                 appendLog("PAGE_FINISHED " + safeLocation(u) + " candidates=" + seen.size());
                 if (seen.isEmpty()) status.setText("网页已加载，请正常播放。");
-                scheduleInspection();
+                scheduleInspection(); scheduleLinePoll();
             }
         });
         String kind = MediaAddressPolicy.kind(raw);
@@ -375,8 +428,8 @@ public final class MainActivity extends Activity {
         } else {
             if(fixtureMedia!=null) { appendLog("EMBED_FIXTURE_OPEN "+safeLocation(fixtureMedia)); loadFixture(); }
             else web.loadUrl(raw);
-            scheduleInspection();
-            web.postDelayed(()->{if(!closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，网页继续播放。","NO_CANDIDATE_AFTER_30S"); else if(!closed && session==generation && !nativeActive && !handoffPending) appendLog("AUTO_WAIT_IDENTITY_OR_MANUAL");},30000);
+            scheduleInspection(); scheduleLinePoll();
+            web.postDelayed(()->{if(!classroomSession && !closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，网页继续播放。","NO_CANDIDATE_AFTER_30S"); else if(!classroomSession && !closed && session==generation && !nativeActive && !handoffPending) appendLog("AUTO_WAIT_IDENTITY_OR_MANUAL");},30000);
         }
     }
 
@@ -506,7 +559,7 @@ public final class MainActivity extends Activity {
         if (p != null) p.release();
     }
     @Override protected void onPause() {
-        cancelAuto();
+        cancelAuto(); handler.removeCallbacks(linePoll);
         if(handoffPending) fallback("ACTIVITY_PAUSED");
         if (player != null) player.pause();
         if (web != null) web.onPause();
@@ -514,7 +567,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onResume() {
         super.onResume();
-        if (web != null && web.getVisibility() == View.VISIBLE) { web.onResume(); if(autoMode!=null && autoMode.isChecked() && originalPage!=null) {automatic=true;scheduleInspection();} }
+        if (web != null && web.getVisibility() == View.VISIBLE) { web.onResume(); if(autoMode!=null && autoMode.isChecked() && originalPage!=null) {automatic=true;scheduleInspection();} scheduleLinePoll(); }
     }
     @Override protected void onDestroy() {
         closed = true; generation++;
