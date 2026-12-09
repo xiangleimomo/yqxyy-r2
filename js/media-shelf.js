@@ -77,11 +77,16 @@ window.MediaShelf = {
     if(scope==='animation'){
       const list=(await app.getJSON('data/series-list.json')).filter(row=>!String(row.seriesId).startsWith('movie-')&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level)));
       items=list.map(row=>this.animation(row));
-      const {series,playableById}=await window.MovieClassroom.getLibrary(app);
-      const directItems=series.filter(group=>group.dynamicCategory==='animation'&&!group.dynamicTv).flatMap(group=>group.films.map(film=>this.movieFilm(group,film,playableById)));
-      const tvSeries=series.filter(group=>group.dynamicTv&&group.libraryCategory==='animation').map(group=>this.movieSeries(group));
-      allItems=[...items,...directItems,...tvSeries];
-      if(mode==='direct')items=[...directItems,...tvSeries];
+      // All animation courses only use the R2 series index. Managed movie
+      // sources are necessary only for direct-viewing and personal mixed shelves.
+      allItems=items;
+      if(['direct','favorites','recent'].includes(mode)){
+        const {series,playableById}=await window.MovieClassroom.getLibrary(app);
+        const directItems=series.filter(group=>group.dynamicCategory==='animation'&&!group.dynamicTv).flatMap(group=>group.films.map(film=>this.movieFilm(group,film,playableById)));
+        const tvSeries=series.filter(group=>group.dynamicTv&&group.libraryCategory==='animation').map(group=>this.movieSeries(group));
+        allItems=[...items,...directItems,...tvSeries];
+        if(mode==='direct')items=[...directItems,...tvSeries];
+      }
     }else{
       const {series,playableById}=await window.MovieClassroom.getLibrary(app);
       // Dynamic rows belong directly in the two top-level tabs, never as an extra “collection” card.
