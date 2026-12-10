@@ -447,7 +447,7 @@ function installViewingPack(p){
  C.validate(p);
  const meta=directContext?.meta;
  if(!meta?.id||!(p.course.id===meta.id||p.media?.library_source_id===meta.id||(meta.source_content_id&&p.course.source_content_id===meta.source_content_id)))throw Error("课件与当前影片/集数标识不一致");
- const media={...p.media,video_url:directContext.url};delete media.bilibili_url;
+ const media={...p.media,video_url:course?.media?.video_url||directContext.url};delete media.bilibili_url;
  install({...p,media},false,true);
  viewingPackAttached=true;
 }
