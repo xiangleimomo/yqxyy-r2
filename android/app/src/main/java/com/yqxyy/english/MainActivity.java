@@ -37,7 +37,7 @@ import android.widget.Toast;
 public class MainActivity extends Activity {
     private static final int PICK_FILE = 1201;
     private static final String UPDATE_URL =
-        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-native-movie-lab-v1.8.4-lab1";
+        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-native-movie-lab-v1.8.4-lab2";
 
     public class UpdateBridge {
         @JavascriptInterface public boolean supportsDlna() { return true; }
@@ -214,13 +214,13 @@ public class MainActivity extends Activity {
         browser.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(
                     WebView view, WebResourceRequest request) {
-                if(movieLab!=null)movieLab.observe(request);
                 // Only known advertising hosts are filtered; do not interfere
                 // with player HTML, scripts, HLS manifests, or media CDNs.
                 if (PlayerAdGuard.isKnownAdHost(request.getUrl().getHost())) {
                     return new WebResourceResponse("text/plain", "UTF-8",
                         new ByteArrayInputStream(new byte[0]));
                 }
+                if(movieLab!=null)movieLab.observe(request);
                 // Serve course catalogue and media straight from public R2,
                 // preserving same-origin URLs for the bundled Android website.
                 WebResourceResponse directR2 = R2PublicDataProxy.intercept(

@@ -143,7 +143,7 @@ jobs:
           node --test tests/movie-backdrop.test.cjs
           node --test tests/android-landscape-poster.test.cjs tests/android-site-origin.test.cjs tests/android-tmdb-providers.test.cjs tests/android-player-bridge.test.cjs tests/movie-tv-batch.test.cjs tests/movie-library-pagination.test.cjs tests/movie-directory-performance.test.cjs tests/movie-lazy-loading.test.cjs tests/site-asset-performance.test.cjs tests/subtitle-position-offset.test.cjs tests/kids-update.test.cjs tests/tmdb-tv-seasons.test.cjs tests/tvmaze-episode-autofill.test.cjs
           mkdir -p /tmp/yqxyy-adguard-tests
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/MovieLabPolicy.java tests/MovieLabPolicyTest.java
+          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/MovieLabPolicy.java android/app/src/main/java/com/yqxyy/english/MovieLabCandidates.java tests/MovieLabPolicyTest.java
           java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.MovieLabPolicyTest
           javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/PlayerAdGuard.java tests/PlayerAdGuardTest.java
           java -cp /tmp/yqxyy-adguard-tests PlayerAdGuardTest
@@ -198,7 +198,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mv YQXYY-Android.apk YQXYY-MovieLab-v1.8.4-lab1.apk
-          zip -q YQXYY-MovieLab-v1.8.4-lab1.zip YQXYY-MovieLab-v1.8.4-lab1.apk
-          TAG=android-native-movie-lab-v1.8.4-lab1
-          gh release create "$TAG" YQXYY-MovieLab-v1.8.4-lab1.apk YQXYY-MovieLab-v1.8.4-lab1.zip --target "$GITHUB_SHA" --title "一起学英语 · 光影实验版 v1.8.4-lab1" --notes "独立包名测试版；保留原光影课堂，嵌入请求脱敏诊断及获准媒体原生试播。非正式更新。" --prerelease --latest=false
+          mv YQXYY-Android.apk YQXYY-MovieLab-v1.8.4-lab2.apk
+          zip -q YQXYY-MovieLab-v1.8.4-lab2.zip YQXYY-MovieLab-v1.8.4-lab2.apk
+          TAG=android-native-movie-lab-v1.8.4-lab2
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" YQXYY-MovieLab-v1.8.4-lab2.apk YQXYY-MovieLab-v1.8.4-lab2.zip --clobber
+          else
+            gh release create "$TAG" YQXYY-MovieLab-v1.8.4-lab2.apk YQXYY-MovieLab-v1.8.4-lab2.zip --target "$GITHUB_SHA" --title "一起学英语 · 光影实验版 v1.8.4-lab2" --notes "独立包名测试版；保留原光影课堂，当前会话完整媒体候选地址、复制及一键原生试播。非正式更新。" --prerelease --latest=false
+          fi

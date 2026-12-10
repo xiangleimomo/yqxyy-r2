@@ -17,14 +17,17 @@ android {
   namespace 'com.yqxyy.english'
   compileSdk 35
   defaultConfig {
-    applicationId 'com.yqxyy.english.movielab'
+    applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    versionCode 47
-    versionName '1.8.4-lab1'
+    versionCode 48
+    versionName '1.8.4'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
+  }
+  buildTypes {
+    debug { applicationIdSuffix '.movielab'; versionNameSuffix '-lab2' }
   }
   buildFeatures { buildConfig true; compose true }
   composeOptions { kotlinCompilerExtensionVersion '1.5.11' }

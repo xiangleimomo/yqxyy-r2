@@ -52,6 +52,7 @@ window.MovieClassroom = {
   },
   cleanup() {
     this.generation++;
+    try{window.YQXMovieLabSession?.postMessage(JSON.stringify({action:'clear'}));}catch(e){}
     this.cloudRequest?.abort(); this.cloudRequest = null;
     this.disposeControls?.(); this.disposeControls=null;
     this.disposeSources?.(); this.disposeSources=null;
@@ -542,6 +543,7 @@ window.MovieClassroom = {
       frame.addEventListener('error',nextEmbeddedSource);
       report('正在加载本站嵌入播放器…');
       this.nativeStartTimer=setTimeout(()=>{if(generation===this.generation&&!frameLoaded)nextEmbeddedSource();},18000);
+      try{window.YQXMovieLabSession?.postMessage(JSON.stringify({action:'begin',route:location.hash,revision:generation,host:new URL(sourceUrl).hostname}));}catch(e){}
       frame.src=sourceUrl;
       return;
     }
