@@ -37,7 +37,7 @@ import android.widget.Toast;
 public class MainActivity extends Activity {
     private static final int PICK_FILE = 1201;
     private static final String UPDATE_URL =
-        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-app-latest";
+        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-native-movie-lab-v1.8.4-lab1";
 
     public class UpdateBridge {
         @JavascriptInterface public boolean supportsDlna() { return true; }
@@ -61,6 +61,7 @@ public class MainActivity extends Activity {
     private static final int ASK_MIC = 1202;
     private WebView browser;
     private NativeStudyPlayer nativeStudy;
+    private MovieNativeLab movieLab;
     private R2DiskCache r2DiskCache;
     private DlnaCast dlna;
     private FrameLayout root;
@@ -174,6 +175,8 @@ public class MainActivity extends Activity {
         setContentView(root);
         nativeStudy = new NativeStudyPlayer(this, browser, root);
         nativeStudy.attach();
+        movieLab=new MovieNativeLab(this,browser,root);
+        movieLab.resume();
 
         WebSettings settings = browser.getSettings();
         settings.setJavaScriptEnabled(true);
@@ -211,6 +214,7 @@ public class MainActivity extends Activity {
         browser.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(
                     WebView view, WebResourceRequest request) {
+                if(movieLab!=null)movieLab.observe(request);
                 // Only known advertising hosts are filtered; do not interfere
                 // with player HTML, scripts, HLS manifests, or media CDNs.
                 if (PlayerAdGuard.isKnownAdHost(request.getUrl().getHost())) {
@@ -268,6 +272,7 @@ public class MainActivity extends Activity {
             }
             @Override public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
                 errorPanel.setVisibility(View.GONE);
+                if(movieLab!=null)movieLab.reset();
                 if(nativeStudy!=null)nativeStudy.close();
                 // Do not keep the device locked in landscape after navigation.
                 if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
@@ -463,6 +468,7 @@ public class MainActivity extends Activity {
     }
     @Override protected void onPause() {
         super.onPause();
+        if(movieLab!=null)movieLab.pause();
         if(nativeStudy!=null)nativeStudy.pause();
         if (browser != null) browser.onPause();
     }
@@ -470,8 +476,10 @@ public class MainActivity extends Activity {
         super.onResume();
         if (browser != null) browser.onResume();
         if(nativeStudy!=null)nativeStudy.resume();
+        if(movieLab!=null)movieLab.resume();
     }
     @Override protected void onDestroy() {
+        if(movieLab!=null)movieLab.destroy();
         if(nativeStudy!=null)nativeStudy.destroy();
         if(dlna!=null)dlna.close();
         if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
