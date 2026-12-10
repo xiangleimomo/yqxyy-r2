@@ -1,0 +1,37 @@
+name: Process R2 content intake
+on:
+  workflow_dispatch:
+    inputs:
+      movie_request_id:
+        description: 'Exact R2 movie request ID (optional); blank lists requests and verifies source inbox'
+        type: string
+        required: false
+      apply:
+        description: 'Apply validated request and register verified original source tasks; otherwise preview only'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: unified-movie-catalogue-r2
+  cancel-in-progress: false
+jobs:
+  process:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      MOVIE_REQUEST_ID: ${{ inputs.movie_request_id }}
+      APPLY_CONTENT: ${{ inputs.apply }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - run: node --test tests/content-intake.test.mjs tests/r2-native-movie-admin.test.mjs tests/process-content-intake.test.mjs
+      - run: node scripts/process-content-intake.mjs
