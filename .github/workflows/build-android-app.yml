@@ -72,6 +72,8 @@ permissions:
 
 jobs:
   build:
+    # Maintenance freeze: restore only after R2 single-source acceptance.
+    if: ${{ false }}
     name: Build Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 35
