@@ -184,7 +184,7 @@ test('Published lesson uses cached catalogue and never flashes course import',()
  assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
  assert.match(app,/M\.runtimeSubtitles\(course\.sourceTracks\.en,course\.sourceTracks\.zh,C\.subtitlePreviews\)/);
  assert.match(html,/id="viewSubtitleStatus"/);
- assert.match(css,/\.movie-watch-mode #tabs,\.animation-watch-mode #tabs\{display:none!important\}/);
+ assert.match(css,/\.movie-watch-mode #tabs,\.animation-watch-mode #tabs\{display:flex\}/);
  });
 
 test('Fullscreen captions float over the stable full-height video; settings and exit are unique',()=>{
@@ -200,4 +200,17 @@ test('Fullscreen captions float over the stable full-height video; settings and 
  assert.match(native,/v\.overlayFrameLayout/);assert.match(native,/refreshFloatingCaptions\(v,d,width,height\)/);
  assert.match(native,/v\.setFullscreenButtonClickListener\(null\)/);
  assert.match(app,/function landscapeSettingsSheet\(/);assert.match(app,/mobileSheetRow\("收藏当前句子"/);
+});
+
+test('Animation and movie Watch share the same portrait subtitle rows, not the old single-caption screen',()=>{
+ const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
+ assert.match(app,/function mobileRenderSubs\(\)\{if\(!course\.subtitles\.length\)/);
+ assert.match(app,/function renderSubs\(\)\{if\(phoneStudy\(\)\)return mobileRenderSubs\(\)/);
+ assert.doesNotMatch(app,/function renderAnimationWatch\(/);
+ assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
+ assert.match(app,/if\(viewingMode\)return viewingSettingsSheet\(\)/);
+ assert.match(app,/animationListEnglish\(c,i\)/);
+ assert.match(app,/animationContext\.openModule\(key\)/);
+ assert.match(app,/if\(!viewingMode\)actions\.append\(mic\)/);
+ assert.match(css,/\.animation-watch-mode #tabs\{display:flex\}/);
 });
