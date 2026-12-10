@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "6ba4ac3e982daecfb69fb5c4a420ec78379201fe6c132603d811aba8e2f54e6b",
+  "course_id": "vs-film-tmdb269149-ep12",
+  "source_url": "https://u.pone.rs/vxcsugah.json",
+  "source_sha256": "8d16a0a059ae48c19b21411b065680db1d52256905c727f924ddc04e79d2f0e8",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 12,
+  "segment_start_ms": 4633560,
+  "segment_end_ms": 4915320,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep12_word_01",
+      "word_id": "ep12_word_01",
+      "lemma": "dozen",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一打，十二个",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "primary_cue_id": "cue_00001",
+      "surface": "dozen"
+    },
+    {
+      "id": "ep12_word_02",
+      "word_id": "ep12_word_02",
+      "lemma": "right on time",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "正好准时",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "primary_cue_id": "cue_00016",
+      "surface": "Right on time"
+    },
+    {
+      "id": "ep12_word_03",
+      "word_id": "ep12_word_03",
+      "lemma": "sorry",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "抱歉的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "primary_cue_id": "cue_00029",
+      "surface": "sorry"
+    },
+    {
+      "id": "ep12_word_04",
+      "word_id": "ep12_word_04",
+      "lemma": "flower",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "花",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "primary_cue_id": "cue_00043",
+      "surface": "flowers"
+    },
+    {
+      "id": "ep12_word_05",
+      "word_id": "ep12_word_05",
+      "lemma": "bug",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小虫",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "primary_cue_id": "cue_00044",
+      "surface": "bugs"
+    },
+    {
+      "id": "ep12_word_06",
+      "word_id": "ep12_word_06",
+      "lemma": "toxic",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有毒的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "primary_cue_id": "cue_00077",
+      "surface": "toxic"
+    },
+    {
+      "id": "ep12_word_07",
+      "word_id": "ep12_word_07",
+      "lemma": "blame",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "责怪",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00084"
+      ],
+      "primary_cue_id": "cue_00084",
+      "surface": "blame"
+    },
+    {
+      "id": "ep12_word_08",
+      "word_id": "ep12_word_08",
+      "lemma": "fix",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "解决",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "primary_cue_id": "cue_00088",
+      "surface": "fix"
+    },
+    {
+      "id": "ep12_word_09",
+      "word_id": "ep12_word_09",
+      "lemma": "horrible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "很糟的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00093"
+      ],
+      "primary_cue_id": "cue_00093",
+      "surface": "horrible"
+    },
+    {
+      "id": "ep12_word_10",
+      "word_id": "ep12_word_10",
+      "lemma": "erase",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "擦掉；删除",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00100"
+      ],
+      "primary_cue_id": "cue_00100",
+      "surface": "erase"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L1-01",
+      "point_name": "人称代词与Be动词",
+      "cue_ids": [
+        "cue_00056",
+        "cue_00077"
+      ],
+      "explanation_zh": "用 are 或 aren’t 描述复数对象属于哪一类；they’re 是 they are 的缩写。",
+      "pattern": "复数主语 + are/aren’t + …",
+      "curriculum_point_id": "L1-01",
+      "curriculum_point_name": "人称代词与Be动词"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "explanation_zh": "are making 表示正在产生的影响，朱迪说花正在让动物失控。",
+      "pattern": "be + 动词-ing",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时"
+    },
+    {
+      "id": "g3",
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00088",
+        "cue_00100"
+      ],
+      "explanation_zh": "have to 后接原形表示必须；let someone 后也接动词原形。",
+      "pattern": "have to do；let someone do",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep12_word_04",
+        "ep12_word_07",
+        "ep12_word_10",
+        "ep12_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep12_word_04",
+          "en": "flower",
+          "zh": "花"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep12_word_07",
+          "en": "blame",
+          "zh": "责怪"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep12_word_10",
+          "en": "erase",
+          "zh": "擦掉；删除"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep12_word_01",
+          "en": "dozen",
+          "zh": "一打，十二个"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep12_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "prompt": "They’re toxic flowers. toxic 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有毒的"
+        },
+        {
+          "id": "B",
+          "text": "美丽的"
+        },
+        {
+          "id": "C",
+          "text": "新鲜的"
+        },
+        {
+          "id": "D",
+          "text": "便宜的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "toxic 表示对人或动物有毒害。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep12_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "prompt": "朱迪说 I have to fix this。她想做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "修一辆车"
+        },
+        {
+          "id": "B",
+          "text": "关上门"
+        },
+        {
+          "id": "C",
+          "text": "解决这个问题"
+        },
+        {
+          "id": "D",
+          "text": "记住这个词"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "fix 在这里是把出了问题的局面纠正过来。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep12_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "十个"
+        },
+        {
+          "id": "B",
+          "text": "十二个"
+        },
+        {
+          "id": "C",
+          "text": "十五个"
+        },
+        {
+          "id": "D",
+          "text": "二十个"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "a dozen 等于十二。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "dozen",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep12_word_04"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "prompt": "听朱迪说夜嚎究竟是什么东西。",
+      "options": [
+        {
+          "id": "A",
+          "text": "flowers"
+        },
+        {
+          "id": "B",
+          "text": "leaves"
+        },
+        {
+          "id": "C",
+          "text": "trees"
+        },
+        {
+          "id": "D",
+          "text": "seeds"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "They're toxic flowers.",
+        "answer": "flowers",
+        "start_char": 14,
+        "end_char": 21
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说夜嚎不是狼，而是有毒的花。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 4810480,
+        "end_ms": 4812120
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep12_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00084"
+      ],
+      "prompt": "听朱迪向尼克表明自己不怪他，补出动作。",
+      "options": [
+        {
+          "id": "A",
+          "text": "stop"
+        },
+        {
+          "id": "B",
+          "text": "trust"
+        },
+        {
+          "id": "C",
+          "text": "follow"
+        },
+        {
+          "id": "D",
+          "text": "blame"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "And I don't blame you.",
+        "answer": "blame",
+        "start_char": 12,
+        "end_char": 17
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说不怪尼克。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 4827040,
+        "end_ms": 4828080
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep12_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "One ___ eggs means twelve eggs.",
+      "options": [
+        {
+          "id": "A",
+          "text": "group of"
+        },
+        {
+          "id": "B",
+          "text": "dozen"
+        },
+        {
+          "id": "C",
+          "text": "piece of"
+        },
+        {
+          "id": "D",
+          "text": "pair of"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "one dozen 对应 twelve。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-06"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "prompt": "The plants ___ growing quickly now.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "be"
+        },
+        {
+          "id": "D",
+          "text": "am"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "plants 是复数，用 are + growing。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-16"
+      ],
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "prompt": "Judy says, “I have to ___ this.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "fixed"
+        },
+        {
+          "id": "B",
+          "text": "fixing"
+        },
+        {
+          "id": "C",
+          "text": "fix"
+        },
+        {
+          "id": "D",
+          "text": "fixes"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "have to 后接原形 fix。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep12_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "erase",
+      "explanation_zh": "erase 在本集里的意思是：擦掉；删除。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "erase",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 erase 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "擦掉；删除"
+        },
+        {
+          "id": "B",
+          "text": "一打，十二个"
+        },
+        {
+          "id": "C",
+          "text": "正好准时"
+        },
+        {
+          "id": "D",
+          "text": "抱歉的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "erase：擦掉；删除。",
+      "cue_ids": []
+    }
+  ]
+}

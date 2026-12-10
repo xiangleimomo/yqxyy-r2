@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "9ab86c83cc8696661cbb00e3031ef355b3d93c97f60039051355fb7be3cb54b5",
+  "course_id": "vs-film-tmdb269149-ep05",
+  "source_url": "https://u.pone.rs/yjlxznfo.json",
+  "source_sha256": "fa0ff4d38d8fa1ba5801f9522b988dbdec532f1474a57a892a288fb41c09eaed",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 5,
+  "segment_start_ms": 1573600,
+  "segment_end_ms": 2225480,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep05_word_01",
+      "word_id": "ep05_word_01",
+      "lemma": "temporary",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "暂时的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "primary_cue_id": "cue_00022",
+      "surface": "temporary"
+    },
+    {
+      "id": "ep05_word_02",
+      "word_id": "ep05_word_02",
+      "lemma": "don’t worry",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "别担心",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "primary_cue_id": "cue_00062",
+      "surface": "Don't worry"
+    },
+    {
+      "id": "ep05_word_03",
+      "word_id": "ep05_word_03",
+      "lemma": "missing",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "失踪的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00164"
+      ],
+      "primary_cue_id": "cue_00164",
+      "surface": "missing"
+    },
+    {
+      "id": "ep05_word_04",
+      "word_id": "ep05_word_04",
+      "lemma": "detective",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "侦探",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00170"
+      ],
+      "primary_cue_id": "cue_00170",
+      "surface": "detectives"
+    },
+    {
+      "id": "ep05_word_05",
+      "word_id": "ep05_word_05",
+      "lemma": "take the case",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "接手这个案子",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00196"
+      ],
+      "primary_cue_id": "cue_00196",
+      "surface": "taking the case"
+    },
+    {
+      "id": "ep05_word_06",
+      "word_id": "ep05_word_06",
+      "lemma": "case file",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "案件档案",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00221"
+      ],
+      "primary_cue_id": "cue_00221",
+      "surface": "case file"
+    },
+    {
+      "id": "ep05_word_07",
+      "word_id": "ep05_word_07",
+      "lemma": "lead",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "线索",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00226"
+      ],
+      "primary_cue_id": "cue_00226",
+      "surface": "Leads"
+    },
+    {
+      "id": "ep05_word_08",
+      "word_id": "ep05_word_08",
+      "lemma": "witness",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "目击者",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00226"
+      ],
+      "primary_cue_id": "cue_00226",
+      "surface": "Witnesses"
+    },
+    {
+      "id": "ep05_word_09",
+      "word_id": "ep05_word_09",
+      "lemma": "sell",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "卖",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00258"
+      ],
+      "primary_cue_id": "cue_00258",
+      "surface": "sold"
+    },
+    {
+      "id": "ep05_word_10",
+      "word_id": "ep05_word_10",
+      "lemma": "get in the car",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "上车",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00305"
+      ],
+      "primary_cue_id": "cue_00305",
+      "surface": "Get in the car"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00174",
+        "cue_00221"
+      ],
+      "explanation_zh": "朱迪用 will 承诺找到失踪的水獭。will 后接动词原形。",
+      "pattern": "will + 动词原形",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00196"
+      ],
+      "explanation_zh": "be + -ing 可表示正在发生或已经决定的安排。这里表示朱迪正在接手这个案子。",
+      "pattern": "am/is/are + 动词-ing",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时"
+    },
+    {
+      "id": "g3",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00062",
+        "cue_00305"
+      ],
+      "explanation_zh": "用 Don’t 加动词原形表示劝阻或禁止。",
+      "pattern": "Don’t + 动词原形",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep05_word_04",
+        "ep05_word_07",
+        "ep05_word_08",
+        "ep05_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep05_word_04",
+          "en": "detective",
+          "zh": "侦探"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep05_word_07",
+          "en": "lead",
+          "zh": "线索"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep05_word_08",
+          "en": "witness",
+          "zh": "目击者"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep05_word_01",
+          "en": "temporary",
+          "zh": "暂时的"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep05_word_05"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00196"
+      ],
+      "prompt": "朱迪 is taking the case，意思是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "接手这个案子"
+        },
+        {
+          "id": "B",
+          "text": "把档案拿走"
+        },
+        {
+          "id": "C",
+          "text": "取消这次调查"
+        },
+        {
+          "id": "D",
+          "text": "走进办公室"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "case 在这里是案件；take the case 表示负责处理。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep05_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00226"
+      ],
+      "prompt": "案件档案里说 Leads, none. 指缺什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "时间"
+        },
+        {
+          "id": "B",
+          "text": "队员"
+        },
+        {
+          "id": "C",
+          "text": "线索"
+        },
+        {
+          "id": "D",
+          "text": "工资"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "lead 用作名词，指能帮助调查的线索。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep05_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "侦探"
+        },
+        {
+          "id": "B",
+          "text": "目击者"
+        },
+        {
+          "id": "C",
+          "text": "警官"
+        },
+        {
+          "id": "D",
+          "text": "顾客"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "witness 指亲眼看到相关事件的人。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "witness",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep05_word_03"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00174"
+      ],
+      "prompt": "听朱迪给失主作的承诺，补出她答应用的动词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "follow"
+        },
+        {
+          "id": "B",
+          "text": "call"
+        },
+        {
+          "id": "C",
+          "text": "find"
+        },
+        {
+          "id": "D",
+          "text": "visit"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "JUDY: I will find him.",
+        "answer": "find",
+        "start_char": 13,
+        "end_char": 17
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪承诺会找到失踪的水獭。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 1946120,
+        "end_ms": 1947080
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep05_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00221"
+      ],
+      "prompt": "听同事说要交给朱迪的资料，补出名词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "time"
+        },
+        {
+          "id": "B",
+          "text": "file"
+        },
+        {
+          "id": "C",
+          "text": "name"
+        },
+        {
+          "id": "D",
+          "text": "map"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Clawhauser will give you\nthe complete case file.",
+        "answer": "file",
+        "start_char": 43,
+        "end_char": 47
+      },
+      "target_text": null,
+      "explanation_zh": "case file 是案件档案。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 2035600,
+        "end_ms": 2038240
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep05_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "The police are looking for a ___ who saw the accident.",
+      "options": [
+        {
+          "id": "A",
+          "text": "case"
+        },
+        {
+          "id": "B",
+          "text": "detective"
+        },
+        {
+          "id": "C",
+          "text": "witness"
+        },
+        {
+          "id": "D",
+          "text": "lead"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "who saw the accident 说明需要找的是目击者。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-08"
+      ],
+      "cue_ids": [
+        "cue_00174"
+      ],
+      "prompt": "Which sentence makes a promise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "I will helping you."
+        },
+        {
+          "id": "B",
+          "text": "I will help you."
+        },
+        {
+          "id": "C",
+          "text": "I will helps you."
+        },
+        {
+          "id": "D",
+          "text": "I will helped you."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "will 后接原形 help。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-14"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "prompt": "Which is a natural warning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Don’t to worry."
+        },
+        {
+          "id": "B",
+          "text": "Not worries."
+        },
+        {
+          "id": "C",
+          "text": "Don’t worrying."
+        },
+        {
+          "id": "D",
+          "text": "Don’t worry."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "Don’t 后接原形 worry。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep05_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "witness",
+      "explanation_zh": "witness 在本集里的意思是：目击者。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "witness",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 witness 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "目击者"
+        },
+        {
+          "id": "B",
+          "text": "暂时的"
+        },
+        {
+          "id": "C",
+          "text": "别担心"
+        },
+        {
+          "id": "D",
+          "text": "失踪的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "witness：目击者。",
+      "cue_ids": []
+    }
+  ]
+}

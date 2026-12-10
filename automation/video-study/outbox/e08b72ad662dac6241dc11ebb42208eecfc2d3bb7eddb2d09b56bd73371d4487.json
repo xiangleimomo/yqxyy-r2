@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e08b72ad662dac6241dc11ebb42208eecfc2d3bb7eddb2d09b56bd73371d4487",
+  "course_id": "vs-film-tmdb269149-ep09",
+  "source_url": "https://u.pone.rs/ftkpvptv.json",
+  "source_sha256": "fe080ead67917378ce0fe6549bafabf8de7062becc1b3c22d08d7d1240929f4a",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 9,
+  "segment_start_ms": 3477840,
+  "segment_end_ms": 3847960,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep09_word_01",
+      "word_id": "ep09_word_01",
+      "lemma": "get to",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "让……难受",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "primary_cue_id": "cue_00002",
+      "surface": "get to"
+    },
+    {
+      "id": "ep09_word_02",
+      "word_id": "ep09_word_02",
+      "lemma": "uniform",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "制服",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "primary_cue_id": "cue_00014",
+      "surface": "uniform"
+    },
+    {
+      "id": "ep09_word_03",
+      "word_id": "ep09_word_03",
+      "lemma": "proud",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "骄傲的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "primary_cue_id": "cue_00022",
+      "surface": "proud"
+    },
+    {
+      "id": "ep09_word_04",
+      "word_id": "ep09_word_04",
+      "lemma": "loyal",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "忠诚的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "primary_cue_id": "cue_00026",
+      "surface": "loyal"
+    },
+    {
+      "id": "ep09_word_05",
+      "word_id": "ep09_word_05",
+      "lemma": "helpful",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "乐于助人的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "primary_cue_id": "cue_00026",
+      "surface": "helpful"
+    },
+    {
+      "id": "ep09_word_06",
+      "word_id": "ep09_word_06",
+      "lemma": "trust",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "信任",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "primary_cue_id": "cue_00034",
+      "surface": "trust"
+    },
+    {
+      "id": "ep09_word_07",
+      "word_id": "ep09_word_07",
+      "lemma": "glad",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "高兴的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "primary_cue_id": "cue_00054",
+      "surface": "glad"
+    },
+    {
+      "id": "ep09_word_08",
+      "word_id": "ep09_word_08",
+      "lemma": "City Hall",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "市政厅",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "primary_cue_id": "cue_00066",
+      "surface": "City Hall"
+    },
+    {
+      "id": "ep09_word_09",
+      "word_id": "ep09_word_09",
+      "lemma": "help",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "帮助",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "primary_cue_id": "cue_00078",
+      "surface": "help"
+    },
+    {
+      "id": "ep09_word_10",
+      "word_id": "ep09_word_10",
+      "lemma": "afraid of",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "害怕……",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00120"
+      ],
+      "primary_cue_id": "cue_00120",
+      "surface": "afraid of"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L1-01",
+      "point_name": "人称代词与Be动词",
+      "cue_ids": [
+        "cue_00006",
+        "cue_00022"
+      ],
+      "explanation_zh": "Nick 说到过去时用 I was，I 不和 were 连用。",
+      "pattern": "I was + 形容词",
+      "curriculum_point_id": "L1-01",
+      "curriculum_point_name": "人称代词与Be动词"
+    },
+    {
+      "id": "g2",
+      "point_id": "L1-07",
+      "point_name": "形容词",
+      "cue_ids": [
+        "cue_00026",
+        "cue_00054"
+      ],
+      "explanation_zh": "loyal、helpful、glad 都是形容词，可描述品质或感受。",
+      "pattern": "be + 形容词",
+      "curriculum_point_id": "L1-07",
+      "curriculum_point_name": "形容词"
+    },
+    {
+      "id": "g3",
+      "point_id": "L1-08",
+      "point_name": "Have与Has",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "explanation_zh": "I have a friend 表示有一位朋友；第三人称单数用 has。",
+      "pattern": "I/you/we/they have；he/she/it has",
+      "curriculum_point_id": "L1-08",
+      "curriculum_point_name": "Have与Has"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep09_word_02",
+        "ep09_word_06",
+        "ep09_word_05",
+        "ep09_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep09_word_02",
+          "en": "uniform",
+          "zh": "制服"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep09_word_06",
+          "en": "trust",
+          "zh": "信任"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep09_word_05",
+          "en": "helpful",
+          "zh": "乐于助人的"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep09_word_08",
+          "en": "City Hall",
+          "zh": "市政厅"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep09_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "prompt": "Never let them see that they get to you. 这里 get to you 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "到你家"
+        },
+        {
+          "id": "B",
+          "text": "让你难受"
+        },
+        {
+          "id": "C",
+          "text": "让你追上他们"
+        },
+        {
+          "id": "D",
+          "text": "帮你做完任务"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "get to someone 在这里指影响对方的感受、让对方难受。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep09_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00120"
+      ],
+      "prompt": "Manchas was afraid of wolves，表示他怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "对狼好奇"
+        },
+        {
+          "id": "B",
+          "text": "羡慕狼"
+        },
+        {
+          "id": "C",
+          "text": "不认识狼"
+        },
+        {
+          "id": "D",
+          "text": "害怕狼"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "be afraid of 表示害怕某人或某物。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep09_word_02"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制服"
+        },
+        {
+          "id": "B",
+          "text": "地址"
+        },
+        {
+          "id": "C",
+          "text": "队伍"
+        },
+        {
+          "id": "D",
+          "text": "地方"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "uniform 是团体成员穿的统一服装。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "uniform",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep09_word_03"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "prompt": "听尼克讲起刚加入童子军时的感受，补出形容词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "proud"
+        },
+        {
+          "id": "B",
+          "text": "tired"
+        },
+        {
+          "id": "C",
+          "text": "sad"
+        },
+        {
+          "id": "D",
+          "text": "angry"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "I was so proud.",
+        "answer": "proud",
+        "start_char": 9,
+        "end_char": 14
+      },
+      "target_text": null,
+      "explanation_zh": "尼克回想自己当时非常自豪。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 3525920,
+        "end_ms": 3527160
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep09_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "prompt": "听朱迪回应尼克的往事时用了哪个形容词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sure"
+        },
+        {
+          "id": "B",
+          "text": "ready"
+        },
+        {
+          "id": "C",
+          "text": "glad"
+        },
+        {
+          "id": "D",
+          "text": "sorry"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Nick, I'm glad you told me.",
+        "answer": "glad",
+        "start_char": 10,
+        "end_char": 14
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说很高兴尼克愿意告诉自己。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 3616040,
+        "end_ms": 3618120
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep09_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "He keeps his promises. I can ___ him.",
+      "options": [
+        {
+          "id": "A",
+          "text": "find"
+        },
+        {
+          "id": "B",
+          "text": "trust"
+        },
+        {
+          "id": "C",
+          "text": "visit"
+        },
+        {
+          "id": "D",
+          "text": "teach"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "守信让人可以信任。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-01"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "prompt": "Nick ___ proud when he put on his new uniform.",
+      "options": [
+        {
+          "id": "A",
+          "text": "am"
+        },
+        {
+          "id": "B",
+          "text": "are"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "were"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "主语 Nick 是第三人称单数，过去式用 was。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-08"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "prompt": "Judy ___ a friend at City Hall.",
+      "options": [
+        {
+          "id": "A",
+          "text": "having"
+        },
+        {
+          "id": "B",
+          "text": "have"
+        },
+        {
+          "id": "C",
+          "text": "had have"
+        },
+        {
+          "id": "D",
+          "text": "has"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "Judy 是第三人称单数，一般现在时用 has。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep09_word_02"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "uniform",
+      "explanation_zh": "uniform 在本集里的意思是：制服。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "uniform",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 uniform 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制服"
+        },
+        {
+          "id": "B",
+          "text": "让……难受"
+        },
+        {
+          "id": "C",
+          "text": "骄傲的"
+        },
+        {
+          "id": "D",
+          "text": "忠诚的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "uniform：制服。",
+      "cue_ids": []
+    }
+  ]
+}

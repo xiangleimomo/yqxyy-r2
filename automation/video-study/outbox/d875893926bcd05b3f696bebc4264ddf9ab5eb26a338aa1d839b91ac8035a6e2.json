@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d875893926bcd05b3f696bebc4264ddf9ab5eb26a338aa1d839b91ac8035a6e2",
+  "course_id": "vs-film-tmdb269149-ep03",
+  "source_url": "https://u.pone.rs/jtpqlxke.json",
+  "source_sha256": "dfc4dc074af50b0c8fc15f3f00b1b5be34242eaf3728e137d7adc85b05d48c9c",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 3,
+  "segment_start_ms": 607920,
+  "segment_end_ms": 1067720,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep03_word_01",
+      "word_id": "ep03_word_01",
+      "lemma": "welcome",
+      "type": "word",
+      "pos": "int.",
+      "meaning_zh": "欢迎",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "primary_cue_id": "cue_00046",
+      "surface": "Welcome"
+    },
+    {
+      "id": "ep03_word_02",
+      "word_id": "ep03_word_02",
+      "lemma": "neighbour",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "邻居",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "primary_cue_id": "cue_00061",
+      "surface": "neighbours"
+    },
+    {
+      "id": "ep03_word_03",
+      "word_id": "ep03_word_03",
+      "lemma": "missing",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "失踪的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "primary_cue_id": "cue_00118",
+      "surface": "missing"
+    },
+    {
+      "id": "ep03_word_04",
+      "word_id": "ep03_word_04",
+      "lemma": "case",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "案件",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "primary_cue_id": "cue_00118",
+      "surface": "cases"
+    },
+    {
+      "id": "ep03_word_05",
+      "word_id": "ep03_word_05",
+      "lemma": "parking duty",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "停车管理任务",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00136"
+      ],
+      "primary_cue_id": "cue_00136",
+      "surface": "Parking duty"
+    },
+    {
+      "id": "ep03_word_06",
+      "word_id": "ep03_word_06",
+      "lemma": "probably",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "大概；很可能",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00141"
+      ],
+      "primary_cue_id": "cue_00141",
+      "surface": "probably"
+    },
+    {
+      "id": "ep03_word_07",
+      "word_id": "ep03_word_07",
+      "lemma": "top of my class",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "全班第一",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00142"
+      ],
+      "primary_cue_id": "cue_00142",
+      "surface": "top of my class"
+    },
+    {
+      "id": "ep03_word_08",
+      "word_id": "ep03_word_08",
+      "lemma": "ticket",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "罚单",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00145"
+      ],
+      "primary_cue_id": "cue_00145",
+      "surface": "tickets"
+    },
+    {
+      "id": "ep03_word_09",
+      "word_id": "ep03_word_09",
+      "lemma": "before noon",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "中午以前",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00161"
+      ],
+      "primary_cue_id": "cue_00161",
+      "surface": "before noon"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00105"
+      ],
+      "explanation_zh": "局长请所有人坐下。sit 用原形，Everybody 在这里说明指令发给谁。",
+      "pattern": "动词原形 + 其他成分",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    },
+    {
+      "id": "g2",
+      "point_id": "L1-11",
+      "point_name": "There be句型",
+      "cue_ids": [
+        "cue_00139"
+      ],
+      "explanation_zh": "there were 表示过去提到的多件事。后面的 cases 是复数，所以用 were。",
+      "pattern": "there were + 复数名词",
+      "curriculum_point_id": "L1-11",
+      "curriculum_point_name": "There be句型"
+    },
+    {
+      "id": "g3",
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00148"
+      ],
+      "explanation_zh": "gonna 是 going to 的口语读法。朱迪用它说出她打算做的事。",
+      "pattern": "am/is/are going to + 动词原形",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep03_word_02",
+        "ep03_word_04",
+        "ep03_word_08",
+        "ep03_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep03_word_02",
+          "en": "neighbour",
+          "zh": "邻居"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep03_word_04",
+          "en": "case",
+          "zh": "案件"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep03_word_08",
+          "en": "ticket",
+          "zh": "罚单"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep03_word_01",
+          "en": "welcome",
+          "zh": "欢迎"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep03_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00145"
+      ],
+      "prompt": "停车管理的场景里，tickets 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "车票"
+        },
+        {
+          "id": "B",
+          "text": "罚单"
+        },
+        {
+          "id": "C",
+          "text": "演出票"
+        },
+        {
+          "id": "D",
+          "text": "菜单"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "朱迪给违规停车的车辆开的是罚单。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep03_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00142"
+      ],
+      "prompt": "朱迪说自己是 top of my class。她想说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自己是班里第一个到的"
+        },
+        {
+          "id": "B",
+          "text": "自己是班上年纪最大的"
+        },
+        {
+          "id": "C",
+          "text": "自己的成绩是全班第一"
+        },
+        {
+          "id": "D",
+          "text": "自己在教室楼上"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "top of the class 指成绩排在班级前列；这里译为全班第一。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep03_word_03"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "失踪的"
+        },
+        {
+          "id": "B",
+          "text": "安静的"
+        },
+        {
+          "id": "C",
+          "text": "拥挤的"
+        },
+        {
+          "id": "D",
+          "text": "迟到的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "missing 指找不到、下落不明。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "missing",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep03_word_05"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00136"
+      ],
+      "prompt": "听朱迪得知自己的岗位时怎样反问，补出第一个词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Training"
+        },
+        {
+          "id": "B",
+          "text": "Parking"
+        },
+        {
+          "id": "C",
+          "text": "Morning"
+        },
+        {
+          "id": "D",
+          "text": "Office"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Parking duty?",
+        "answer": "Parking",
+        "start_char": 0,
+        "end_char": 7
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪惊讶自己分到停车管理。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 966560,
+        "end_ms": 968160
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep03_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00161"
+      ],
+      "prompt": "听朱迪给出了上午的成绩，补出句末的时间。",
+      "options": [
+        {
+          "id": "A",
+          "text": "dinner"
+        },
+        {
+          "id": "B",
+          "text": "work"
+        },
+        {
+          "id": "C",
+          "text": "school"
+        },
+        {
+          "id": "D",
+          "text": "noon"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "-200 tickets before noon!\n-(BEEPS)",
+        "answer": "noon",
+        "start_char": 20,
+        "end_char": 24
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说她在中午前开了两百张罚单。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 1059360,
+        "end_ms": 1061200
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep03_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "Please pay the parking ___ by Friday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "case"
+        },
+        {
+          "id": "B",
+          "text": "ticket"
+        },
+        {
+          "id": "C",
+          "text": "duty"
+        },
+        {
+          "id": "D",
+          "text": "neighbour"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "parking ticket 指停车罚单；pay the ticket 指缴纳罚款。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-11"
+      ],
+      "cue_ids": [
+        "cue_00139"
+      ],
+      "prompt": "The chief said there ___ three cases.",
+      "options": [
+        {
+          "id": "A",
+          "text": "was"
+        },
+        {
+          "id": "B",
+          "text": "were"
+        },
+        {
+          "id": "C",
+          "text": "is"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "three cases 是复数，said 表明这里用过去式 were。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-08"
+      ],
+      "cue_ids": [
+        "cue_00148"
+      ],
+      "prompt": "Judy has a plan. She is going to ___ more tickets.",
+      "options": [
+        {
+          "id": "A",
+          "text": "write"
+        },
+        {
+          "id": "B",
+          "text": "wrote"
+        },
+        {
+          "id": "C",
+          "text": "writes"
+        },
+        {
+          "id": "D",
+          "text": "writing"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "going to 后接动词原形 write。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep03_word_02"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "neighbour",
+      "explanation_zh": "neighbour 在本集里的意思是：邻居。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "neighbour",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 neighbour 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "邻居"
+        },
+        {
+          "id": "B",
+          "text": "欢迎"
+        },
+        {
+          "id": "C",
+          "text": "失踪的"
+        },
+        {
+          "id": "D",
+          "text": "案件"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "neighbour：邻居。",
+      "cue_ids": []
+    }
+  ]
+}

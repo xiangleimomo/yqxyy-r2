@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "263b346d0a39c33636e449c56f743ac5c5a72d23d8c8a5a9ff2cb24186c37e73",
+  "course_id": "vs-film-tmdb269149-ep11",
+  "source_url": "https://u.pone.rs/zklzdpmc.json",
+  "source_sha256": "7505607d6b153c584282f82e7ab5f67ef5873df9faec4c16e589dd3e40c994da",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 11,
+  "segment_start_ms": 4159160,
+  "segment_end_ms": 4633560,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep11_word_01",
+      "word_id": "ep11_word_01",
+      "lemma": "nervous",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "紧张的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "primary_cue_id": "cue_00006",
+      "surface": "nervous"
+    },
+    {
+      "id": "ep11_word_02",
+      "word_id": "ep11_word_02",
+      "lemma": "press conference",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "新闻发布会",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "primary_cue_id": "cue_00007",
+      "surface": "Press Conference"
+    },
+    {
+      "id": "ep11_word_03",
+      "word_id": "ep11_word_03",
+      "lemma": "partner",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "搭档",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "primary_cue_id": "cue_00020",
+      "surface": "partner"
+    },
+    {
+      "id": "ep11_word_04",
+      "word_id": "ep11_word_04",
+      "lemma": "connection",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "关联",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "primary_cue_id": "cue_00038",
+      "surface": "connection"
+    },
+    {
+      "id": "ep11_word_05",
+      "word_id": "ep11_word_05",
+      "lemma": "protect",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "保护",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "primary_cue_id": "cue_00060",
+      "surface": "protect"
+    },
+    {
+      "id": "ep11_word_06",
+      "word_id": "ep11_word_06",
+      "lemma": "fact",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "事实",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "primary_cue_id": "cue_00080",
+      "surface": "facts"
+    },
+    {
+      "id": "ep11_word_07",
+      "word_id": "ep11_word_07",
+      "lemma": "afraid of",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "害怕……",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00092"
+      ],
+      "primary_cue_id": "cue_00092",
+      "surface": "afraid of"
+    },
+    {
+      "id": "ep11_word_08",
+      "word_id": "ep11_word_08",
+      "lemma": "trust",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "信任",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00104"
+      ],
+      "primary_cue_id": "cue_00104",
+      "surface": "trust"
+    },
+    {
+      "id": "ep11_word_09",
+      "word_id": "ep11_word_09",
+      "lemma": "safe",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00106"
+      ],
+      "primary_cue_id": "cue_00106",
+      "surface": "safe"
+    },
+    {
+      "id": "ep11_word_10",
+      "word_id": "ep11_word_10",
+      "lemma": "opportunity",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "机会",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00172"
+      ],
+      "primary_cue_id": "cue_00172",
+      "surface": "opportunity"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L1-01",
+      "point_name": "人称代词与Be动词",
+      "cue_ids": [
+        "cue_00006",
+        "cue_00106"
+      ],
+      "explanation_zh": "用 be 加形容词描述感受或状态。I’m 是 I am，问句把 are 放到主语之前。",
+      "pattern": "主语 + be + 形容词",
+      "curriculum_point_id": "L1-01",
+      "curriculum_point_name": "人称代词与Be动词"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-13",
+      "point_name": "特殊疑问句",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "explanation_zh": "用 what 询问是什么。What is…? 可用来追问两件事的联系。",
+      "pattern": "What + be + 主语…?",
+      "curriculum_point_id": "L2-13",
+      "curriculum_point_name": "特殊疑问句"
+    },
+    {
+      "id": "g3",
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "explanation_zh": "could 在这里询问事情是否可能发生，不是表示过去已经发生。",
+      "pattern": "Could + 主语 + 动词原形…?",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep11_word_01",
+        "ep11_word_03",
+        "ep11_word_06",
+        "ep11_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep11_word_01",
+          "en": "nervous",
+          "zh": "紧张的"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep11_word_03",
+          "en": "partner",
+          "zh": "搭档"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep11_word_06",
+          "en": "fact",
+          "zh": "事实"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep11_word_10",
+          "en": "opportunity",
+          "zh": "机会"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep11_word_04"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "prompt": "记者问 What is the connection? 他在追问什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "怎么联系朱迪本人"
+        },
+        {
+          "id": "B",
+          "text": "失踪案件之间有什么关联"
+        },
+        {
+          "id": "C",
+          "text": "发布会什么时候散场"
+        },
+        {
+          "id": "D",
+          "text": "警局在哪里"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "connection 在这里是不同案件之间的关联。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep11_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00104"
+      ],
+      "prompt": "trust our own friends 在这里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "信任自己的朋友"
+        },
+        {
+          "id": "B",
+          "text": "寻找自己的朋友"
+        },
+        {
+          "id": "C",
+          "text": "写信给朋友"
+        },
+        {
+          "id": "D",
+          "text": "保护陌生人"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "trust 表示相信某人可靠。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep11_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轻松的"
+        },
+        {
+          "id": "B",
+          "text": "惊喜的"
+        },
+        {
+          "id": "C",
+          "text": "紧张的"
+        },
+        {
+          "id": "D",
+          "text": "安静的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "nervous 描述担心、紧张的感受。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "nervous",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep11_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "prompt": "听朱迪上台前怎样形容自己的心情。",
+      "options": [
+        {
+          "id": "A",
+          "text": "nervous"
+        },
+        {
+          "id": "B",
+          "text": "ready"
+        },
+        {
+          "id": "C",
+          "text": "lucky"
+        },
+        {
+          "id": "D",
+          "text": "tired"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Ugh. I'm so nervous.",
+        "answer": "nervous",
+        "start_char": 12,
+        "end_char": 19
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪在上台前说自己很紧张。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 4170200,
+        "end_ms": 4171200
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep11_word_05"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "prompt": "听朱迪说明警方要怎样对待当地居民。",
+      "options": [
+        {
+          "id": "A",
+          "text": "join"
+        },
+        {
+          "id": "B",
+          "text": "watch"
+        },
+        {
+          "id": "C",
+          "text": "protect"
+        },
+        {
+          "id": "D",
+          "text": "call"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "And we at the ZPD are prepared\nand are here to protect you.",
+        "answer": "protect",
+        "start_char": 47,
+        "end_char": 54
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说他们会保护民众。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 4309200,
+        "end_ms": 4312760
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep11_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "The police are here to keep everyone ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "safe"
+        },
+        {
+          "id": "B",
+          "text": "loud"
+        },
+        {
+          "id": "C",
+          "text": "late"
+        },
+        {
+          "id": "D",
+          "text": "busy"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "keep someone safe 指保证某人安全。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-13"
+      ],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "prompt": "How do you ask about a connection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "What the connection is?"
+        },
+        {
+          "id": "B",
+          "text": "What is the connection?"
+        },
+        {
+          "id": "C",
+          "text": "What the connection are?"
+        },
+        {
+          "id": "D",
+          "text": "What connection be?"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "这个直接问句中 is 在主语之前。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-14"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "prompt": "Could this ___ again?",
+      "options": [
+        {
+          "id": "A",
+          "text": "happened"
+        },
+        {
+          "id": "B",
+          "text": "happening"
+        },
+        {
+          "id": "C",
+          "text": "happens"
+        },
+        {
+          "id": "D",
+          "text": "happen"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "could 后接动词原形。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep11_word_03"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "partner",
+      "explanation_zh": "partner 在本集里的意思是：搭档。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "partner",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 partner 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "搭档"
+        },
+        {
+          "id": "B",
+          "text": "紧张的"
+        },
+        {
+          "id": "C",
+          "text": "新闻发布会"
+        },
+        {
+          "id": "D",
+          "text": "关联"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "partner：搭档。",
+      "cue_ids": []
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cfddb7d10a9fcd40069d8e7080742fc4127a2d9ccbcffcfad4519852204a7a51",
+  "course_id": "vs-film-tmdb269149-ep08",
+  "source_url": "https://u.pone.rs/pxgxnwix.json",
+  "source_sha256": "ce431ace2aa72f8a68dd907229502ddef359f2e26c0314b6e72be8fac69add5e",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 8,
+  "segment_start_ms": 3110680,
+  "segment_end_ms": 3477840,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep08_word_01",
+      "word_id": "ep08_word_01",
+      "lemma": "yell",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "大声喊",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "primary_cue_id": "cue_00019",
+      "surface": "yelling"
+    },
+    {
+      "id": "ep08_word_02",
+      "word_id": "ep08_word_02",
+      "lemma": "over and over",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "一遍又一遍",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "primary_cue_id": "cue_00020",
+      "surface": "Over and over"
+    },
+    {
+      "id": "ep08_word_03",
+      "word_id": "ep08_word_03",
+      "lemma": "hold on",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "等一下",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "primary_cue_id": "cue_00052",
+      "surface": "hold on"
+    },
+    {
+      "id": "ep08_word_04",
+      "word_id": "ep08_word_04",
+      "lemma": "head for",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "朝……去",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "primary_cue_id": "cue_00067",
+      "surface": "Head for"
+    },
+    {
+      "id": "ep08_word_05",
+      "word_id": "ep08_word_05",
+      "lemma": "predator",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "捕食者",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "primary_cue_id": "cue_00077",
+      "surface": "predator"
+    },
+    {
+      "id": "ep08_word_06",
+      "word_id": "ep08_word_06",
+      "lemma": "tense",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "紧张的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "primary_cue_id": "cue_00079",
+      "surface": "tense"
+    },
+    {
+      "id": "ep08_word_07",
+      "word_id": "ep08_word_07",
+      "lemma": "let go",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "松手",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "primary_cue_id": "cue_00082",
+      "surface": "let go"
+    },
+    {
+      "id": "ep08_word_08",
+      "word_id": "ep08_word_08",
+      "lemma": "disappear",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "消失",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00099"
+      ],
+      "primary_cue_id": "cue_00099",
+      "surface": "disappear"
+    },
+    {
+      "id": "ep08_word_09",
+      "word_id": "ep08_word_09",
+      "lemma": "witness",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "目击者",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00114"
+      ],
+      "primary_cue_id": "cue_00114",
+      "surface": "witness"
+    },
+    {
+      "id": "ep08_word_10",
+      "word_id": "ep08_word_10",
+      "lemma": "badge",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "警徽",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00123"
+      ],
+      "primary_cue_id": "cue_00123",
+      "surface": "badge"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00067",
+        "cue_00071"
+      ],
+      "explanation_zh": "危急时用动词原形直接发出指令。",
+      "pattern": "动词原形 + …",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00083",
+        "cue_00135"
+      ],
+      "explanation_zh": "gonna 是 going to 的口语形式，表示说话人打算做的事。",
+      "pattern": "be going to + 动词原形",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时"
+    },
+    {
+      "id": "g3",
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00099"
+      ],
+      "explanation_zh": "过去时否定用 did not，后面仍接动词原形。",
+      "pattern": "did not + 动词原形",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep08_word_09",
+        "ep08_word_06",
+        "ep08_word_10",
+        "ep08_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep08_word_09",
+          "en": "witness",
+          "zh": "目击者"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep08_word_06",
+          "en": "tense",
+          "zh": "紧张的"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep08_word_10",
+          "en": "badge",
+          "zh": "警徽"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep08_word_08",
+          "en": "disappear",
+          "zh": "消失"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep08_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "prompt": "尼克喊 do not let go，意思是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不要松手"
+        },
+        {
+          "id": "B",
+          "text": "不要说话"
+        },
+        {
+          "id": "C",
+          "text": "不要耽搁"
+        },
+        {
+          "id": "D",
+          "text": "不要回头"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "let go 指放开抓住的东西。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep08_word_04"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "prompt": "Head for the sky trams! 是让他们做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "望着电车"
+        },
+        {
+          "id": "B",
+          "text": "往空中缆车那边去"
+        },
+        {
+          "id": "C",
+          "text": "等缆车停运"
+        },
+        {
+          "id": "D",
+          "text": "从电车上下来"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "head for 表示朝某处前进。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep08_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留下"
+        },
+        {
+          "id": "B",
+          "text": "松手"
+        },
+        {
+          "id": "C",
+          "text": "出现"
+        },
+        {
+          "id": "D",
+          "text": "消失"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "disappear 表示从视线中消失。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "disappear",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep08_word_04"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "prompt": "听朱迪在追逐中喊要往哪里走，补出地点。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sky trams"
+        },
+        {
+          "id": "B",
+          "text": "train tracks"
+        },
+        {
+          "id": "C",
+          "text": "front doors"
+        },
+        {
+          "id": "D",
+          "text": "high trees"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Head for the sky trams!",
+        "answer": "sky trams",
+        "start_char": 13,
+        "end_char": 22
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪喊大家朝空中缆车去。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 3267680,
+        "end_ms": 3269040
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep08_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "prompt": "听尼克在高处的警告，补全最后的动作。",
+      "options": [
+        {
+          "id": "A",
+          "text": "look down"
+        },
+        {
+          "id": "B",
+          "text": "turn back"
+        },
+        {
+          "id": "C",
+          "text": "let go"
+        },
+        {
+          "id": "D",
+          "text": "sit down"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Rabbit, whatever you do, do not let go!",
+        "answer": "let go",
+        "start_char": 32,
+        "end_char": 38
+      },
+      "target_text": null,
+      "explanation_zh": "关键指令是不要松手。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 3303520,
+        "end_ms": 3305440
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep08_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "I can’t see my keys. They seem to ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "disappear"
+        },
+        {
+          "id": "B",
+          "text": "shout"
+        },
+        {
+          "id": "C",
+          "text": "arrive"
+        },
+        {
+          "id": "D",
+          "text": "return"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "前一句说看不到钥匙，只有 disappear 符合这里想表达的意思。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-07"
+      ],
+      "cue_ids": [
+        "cue_00099"
+      ],
+      "prompt": "The witness did not ___ on purpose.",
+      "options": [
+        {
+          "id": "A",
+          "text": "disappeared"
+        },
+        {
+          "id": "B",
+          "text": "disappears"
+        },
+        {
+          "id": "C",
+          "text": "disappear"
+        },
+        {
+          "id": "D",
+          "text": "disappearing"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "did not 后用 disappear 原形。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-14"
+      ],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "prompt": "Which sentence is an urgent instruction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "We got inside."
+        },
+        {
+          "id": "B",
+          "text": "Get inside!"
+        },
+        {
+          "id": "C",
+          "text": "She is inside."
+        },
+        {
+          "id": "D",
+          "text": "Are you inside?"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "动词原形 Get 开头，可直接发出指令。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep08_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "badge",
+      "explanation_zh": "badge 在本集里的意思是：警徽。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "badge",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 badge 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "警徽"
+        },
+        {
+          "id": "B",
+          "text": "大声喊"
+        },
+        {
+          "id": "C",
+          "text": "一遍又一遍"
+        },
+        {
+          "id": "D",
+          "text": "等一下"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "badge：警徽。",
+      "cue_ids": []
+    }
+  ]
+}

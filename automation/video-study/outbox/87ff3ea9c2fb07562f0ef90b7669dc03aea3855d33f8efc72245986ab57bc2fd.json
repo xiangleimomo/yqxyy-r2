@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "87ff3ea9c2fb07562f0ef90b7669dc03aea3855d33f8efc72245986ab57bc2fd",
+  "course_id": "vs-film-tmdb269149-ep13",
+  "source_url": "https://u.pone.rs/pzsmmlxw.json",
+  "source_sha256": "169023cccd4dc6bdfbbbe7854c2a2838c8984e169f58aa82bce1b5d3f43cc428",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 13,
+  "segment_start_ms": 4915320,
+  "segment_end_ms": 5309840,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep13_word_01",
+      "word_id": "ep13_word_01",
+      "lemma": "plan",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "计划",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "primary_cue_id": "cue_00002",
+      "surface": "plan"
+    },
+    {
+      "id": "ep13_word_02",
+      "word_id": "ep13_word_02",
+      "lemma": "follow",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "追踪",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "primary_cue_id": "cue_00003",
+      "surface": "follow"
+    },
+    {
+      "id": "ep13_word_03",
+      "word_id": "ep13_word_03",
+      "lemma": "release",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "发布；上映",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "primary_cue_id": "cue_00010",
+      "surface": "released"
+    },
+    {
+      "id": "ep13_word_04",
+      "word_id": "ep13_word_04",
+      "lemma": "through",
+      "type": "word",
+      "pos": "prep.",
+      "meaning_zh": "穿过",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "primary_cue_id": "cue_00054",
+      "surface": "through"
+    },
+    {
+      "id": "ep13_word_05",
+      "word_id": "ep13_word_05",
+      "lemma": "trap",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "困住",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "primary_cue_id": "cue_00074",
+      "surface": "trapped"
+    },
+    {
+      "id": "ep13_word_06",
+      "word_id": "ep13_word_06",
+      "lemma": "evidence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "证据",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "primary_cue_id": "cue_00075",
+      "surface": "evidence"
+    },
+    {
+      "id": "ep13_word_07",
+      "word_id": "ep13_word_07",
+      "lemma": "conductor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "列车员",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "primary_cue_id": "cue_00078",
+      "surface": "conductor"
+    },
+    {
+      "id": "ep13_word_08",
+      "word_id": "ep13_word_08",
+      "lemma": "train",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "火车",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00117"
+      ],
+      "primary_cue_id": "cue_00117",
+      "surface": "train"
+    },
+    {
+      "id": "ep13_word_09",
+      "word_id": "ep13_word_09",
+      "lemma": "speed up",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "加速",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "primary_cue_id": "cue_00118",
+      "surface": "Speed up"
+    },
+    {
+      "id": "ep13_word_10",
+      "word_id": "ep13_word_10",
+      "lemma": "survive",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "幸存；未损坏",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00130"
+      ],
+      "primary_cue_id": "cue_00130",
+      "surface": "survived"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "are gonna follow 是 are going to follow 的口语读法，表示行动计划。",
+      "pattern": "be going to + 动词原形",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "explanation_zh": "need to 表示需要做一件事。",
+      "pattern": "need to + 动词原形",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门"
+    },
+    {
+      "id": "g3",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00118",
+        "cue_00120"
+      ],
+      "explanation_zh": "动词原形开头可发出紧急指令。",
+      "pattern": "动词原形 + …",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep13_word_01",
+        "ep13_word_06",
+        "ep13_word_07",
+        "ep13_word_05"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep13_word_01",
+          "en": "plan",
+          "zh": "计划"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep13_word_06",
+          "en": "evidence",
+          "zh": "证据"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep13_word_07",
+          "en": "conductor",
+          "zh": "列车员"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep13_word_05",
+          "en": "trap",
+          "zh": "困住"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep13_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "prompt": "尼克喊 Speed up! 是让朱迪怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "减速"
+        },
+        {
+          "id": "B",
+          "text": "停车"
+        },
+        {
+          "id": "C",
+          "text": "掉头"
+        },
+        {
+          "id": "D",
+          "text": "加速"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "speed up 表示加快速度。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep13_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00130"
+      ],
+      "prompt": "Some of the evidence survived. 是说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "部分证据没有损坏"
+        },
+        {
+          "id": "B",
+          "text": "证据全被毁掉"
+        },
+        {
+          "id": "C",
+          "text": "他们没有证据"
+        },
+        {
+          "id": "D",
+          "text": "已经送走所有证据"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "这里 survived 说的是部分物品保留了下来。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep13_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "证据"
+        },
+        {
+          "id": "B",
+          "text": "计划"
+        },
+        {
+          "id": "C",
+          "text": "方向"
+        },
+        {
+          "id": "D",
+          "text": "秘密"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "evidence 用来说明真实发生的事情。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "evidence",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep13_word_02"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "prompt": "听朱迪说明他们要怎样查夜嚎花。",
+      "options": [
+        {
+          "id": "A",
+          "text": "wait"
+        },
+        {
+          "id": "B",
+          "text": "follow"
+        },
+        {
+          "id": "C",
+          "text": "leave"
+        },
+        {
+          "id": "D",
+          "text": "hide"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "We are gonna follow the Night Howlers.",
+        "answer": "follow",
+        "start_char": 13,
+        "end_char": 19
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪打算追踪夜嚎花。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 4920080,
+        "end_ms": 4921680
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep13_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "prompt": "听两人要把什么带回警局。",
+      "options": [
+        {
+          "id": "A",
+          "text": "map"
+        },
+        {
+          "id": "B",
+          "text": "ticket"
+        },
+        {
+          "id": "C",
+          "text": "evidence"
+        },
+        {
+          "id": "D",
+          "text": "picture"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "We need to get this\nevidence to the ZPD!",
+        "answer": "evidence",
+        "start_char": 20,
+        "end_char": 28
+      },
+      "target_text": null,
+      "explanation_zh": "他们要把证据送给警局。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 5131080,
+        "end_ms": 5132720
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep13_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "The car is moving too slowly. If it’s safe, you can ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "sit down"
+        },
+        {
+          "id": "B",
+          "text": "speed up"
+        },
+        {
+          "id": "C",
+          "text": "turn back"
+        },
+        {
+          "id": "D",
+          "text": "walk away"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "前文说车太慢，因此可以加速。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-16"
+      ],
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "prompt": "We need to ___ the police.",
+      "options": [
+        {
+          "id": "A",
+          "text": "tell"
+        },
+        {
+          "id": "B",
+          "text": "told"
+        },
+        {
+          "id": "C",
+          "text": "tells"
+        },
+        {
+          "id": "D",
+          "text": "telling"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "need to 后接 tell 的原形。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-14"
+      ],
+      "cue_ids": [
+        "cue_00120"
+      ],
+      "prompt": "Which sentence tells someone to do something now?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The train stopped."
+        },
+        {
+          "id": "B",
+          "text": "The train is slow."
+        },
+        {
+          "id": "C",
+          "text": "Stop the train!"
+        },
+        {
+          "id": "D",
+          "text": "Did the train stop?"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "Stop 是动词原形，句子发出指令。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep13_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "train",
+      "explanation_zh": "train 在本集里的意思是：火车。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "train",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 train 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "火车"
+        },
+        {
+          "id": "B",
+          "text": "计划"
+        },
+        {
+          "id": "C",
+          "text": "追踪"
+        },
+        {
+          "id": "D",
+          "text": "发布；上映"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "train：火车。",
+      "cue_ids": []
+    }
+  ]
+}

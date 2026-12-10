@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d90fdcc4db4c5341f7af905128f0cd49ebe677fdee4772674ef2ddf5be4c96ce",
+  "course_id": "vs-film-tmdb269149-ep15",
+  "source_url": "https://u.pone.rs/yjadases.json",
+  "source_sha256": "791af493f79df5565281e67e2694aa90d798c69d58099caae04cd46ea512b19f",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 15,
+  "segment_start_ms": 5561760,
+  "segment_end_ms": 5769520,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep15_word_01",
+      "word_id": "ep15_word_01",
+      "lemma": "get along",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "相处融洽",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "primary_cue_id": "cue_00019",
+      "surface": "got along"
+    },
+    {
+      "id": "ep15_word_02",
+      "word_id": "ep15_word_02",
+      "lemma": "messy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "复杂的；乱糟糟的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "primary_cue_id": "cue_00023",
+      "surface": "messy"
+    },
+    {
+      "id": "ep15_word_03",
+      "word_id": "ep15_word_03",
+      "lemma": "understand",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "理解",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "primary_cue_id": "cue_00027",
+      "surface": "understand"
+    },
+    {
+      "id": "ep15_word_04",
+      "word_id": "ep15_word_04",
+      "lemma": "try",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "尝试、努力",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "primary_cue_id": "cue_00029",
+      "surface": "try"
+    },
+    {
+      "id": "ep15_word_05",
+      "word_id": "ep15_word_05",
+      "lemma": "make the world a better place",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "让世界变得更美好",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "primary_cue_id": "cue_00034",
+      "surface": "make the world a better place"
+    },
+    {
+      "id": "ep15_word_06",
+      "word_id": "ep15_word_06",
+      "lemma": "change",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "改变",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "primary_cue_id": "cue_00036",
+      "surface": "change"
+    },
+    {
+      "id": "ep15_word_07",
+      "word_id": "ep15_word_07",
+      "lemma": "all of us",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "我们所有人",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "primary_cue_id": "cue_00039",
+      "surface": "all of us"
+    },
+    {
+      "id": "ep15_word_08",
+      "word_id": "ep15_word_08",
+      "lemma": "including",
+      "type": "word",
+      "pos": "prep.",
+      "meaning_zh": "包括",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "primary_cue_id": "cue_00043",
+      "surface": "including"
+    },
+    {
+      "id": "ep15_word_09",
+      "word_id": "ep15_word_09",
+      "lemma": "hope",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "希望",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "primary_cue_id": "cue_00072",
+      "surface": "hope"
+    },
+    {
+      "id": "ep15_word_10",
+      "word_id": "ep15_word_10",
+      "lemma": "explanation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "解释",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "primary_cue_id": "cue_00072",
+      "surface": "explanation"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L1-07",
+      "point_name": "形容词",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "explanation_zh": "messy 在这里描述现实情况复杂，不是说一个房间不整洁。",
+      "pattern": "be + 形容词",
+      "curriculum_point_id": "L1-07",
+      "curriculum_point_name": "形容词"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00029",
+        "cue_00034"
+      ],
+      "explanation_zh": "have to do 说必须努力；try to do 说努力尝试做某事。",
+      "pattern": "have to do；try to do",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门"
+    },
+    {
+      "id": "g3",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00033",
+        "cue_00035"
+      ],
+      "explanation_zh": "发出邀请或号召也可用祈使句，用动词原形直接开头。",
+      "pattern": "动词原形 + …",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep15_word_03",
+        "ep15_word_02",
+        "ep15_word_06",
+        "ep15_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep15_word_03",
+          "en": "understand",
+          "zh": "理解"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep15_word_02",
+          "en": "messy",
+          "zh": "复杂的；乱糟糟的"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep15_word_06",
+          "en": "change",
+          "zh": "改变"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep15_word_10",
+          "en": "explanation",
+          "zh": "解释"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep15_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "prompt": "朱迪说 It starts with all of us. 她说改变从谁开始？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从一个警察开始"
+        },
+        {
+          "id": "B",
+          "text": "从大象开始"
+        },
+        {
+          "id": "C",
+          "text": "从我们每个人开始"
+        },
+        {
+          "id": "D",
+          "text": "从下一代开始"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "all of us 把说话人和听众都算在内。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep15_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "prompt": "everyone got along 的意思是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家都迟到了"
+        },
+        {
+          "id": "B",
+          "text": "大家都相处得很好"
+        },
+        {
+          "id": "C",
+          "text": "大家都分开走了"
+        },
+        {
+          "id": "D",
+          "text": "大家都找到搭档了"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "get along 指彼此相处融洽。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep15_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "改变"
+        },
+        {
+          "id": "B",
+          "text": "解释"
+        },
+        {
+          "id": "C",
+          "text": "职业"
+        },
+        {
+          "id": "D",
+          "text": "比赛"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "change 作名词可指改变。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "change",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep15_word_02"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "prompt": "听朱迪怎样描述现实生活。",
+      "options": [
+        {
+          "id": "A",
+          "text": "messy"
+        },
+        {
+          "id": "B",
+          "text": "easy"
+        },
+        {
+          "id": "C",
+          "text": "perfect"
+        },
+        {
+          "id": "D",
+          "text": "quiet"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "Real life is messy.",
+        "answer": "messy",
+        "start_char": 13,
+        "end_char": 18
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说现实生活并不总是井井有条。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 5621200,
+        "end_ms": 5622920
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep15_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "prompt": "听朱迪号召改变从谁开始。",
+      "options": [
+        {
+          "id": "A",
+          "text": "one of you"
+        },
+        {
+          "id": "B",
+          "text": "all of us"
+        },
+        {
+          "id": "C",
+          "text": "none of us"
+        },
+        {
+          "id": "D",
+          "text": "both of you"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "It starts with all of us.",
+        "answer": "all of us",
+        "start_char": 15,
+        "end_char": 24
+      },
+      "target_text": null,
+      "explanation_zh": "朱迪说改变从我们每个人做起。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 5671160,
+        "end_ms": 5674520
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep15_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "I don’t understand why you did that. Can you give me an ___?",
+      "options": [
+        {
+          "id": "A",
+          "text": "invitation"
+        },
+        {
+          "id": "B",
+          "text": "opportunity"
+        },
+        {
+          "id": "C",
+          "text": "explanation"
+        },
+        {
+          "id": "D",
+          "text": "address"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "询问理由时可以请对方给出解释。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-16"
+      ],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "prompt": "We have to ___ to understand each other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "tries"
+        },
+        {
+          "id": "B",
+          "text": "try"
+        },
+        {
+          "id": "C",
+          "text": "trying"
+        },
+        {
+          "id": "D",
+          "text": "tried"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "have to 后用动词原形。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-14"
+      ],
+      "cue_ids": [
+        "cue_00033",
+        "cue_00035"
+      ],
+      "prompt": "Which sentence encourages listeners to act?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Judy looked inside."
+        },
+        {
+          "id": "B",
+          "text": "Try to understand each other."
+        },
+        {
+          "id": "C",
+          "text": "Nick is a police officer."
+        },
+        {
+          "id": "D",
+          "text": "The city has changed."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "Try 开头是向听众发出的号召。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep15_word_06"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "change",
+      "explanation_zh": "change 在本集里的意思是：改变。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "change",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 change 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "改变"
+        },
+        {
+          "id": "B",
+          "text": "相处融洽"
+        },
+        {
+          "id": "C",
+          "text": "复杂的；乱糟糟的"
+        },
+        {
+          "id": "D",
+          "text": "理解"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "change：改变。",
+      "cue_ids": []
+    }
+  ]
+}

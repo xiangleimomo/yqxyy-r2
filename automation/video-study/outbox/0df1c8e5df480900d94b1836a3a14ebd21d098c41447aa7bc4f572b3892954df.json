@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "0df1c8e5df480900d94b1836a3a14ebd21d098c41447aa7bc4f572b3892954df",
+  "course_id": "vs-film-tmdb269149-ep14",
+  "source_url": "https://u.pone.rs/akhvsdsz.json",
+  "source_sha256": "73fa0f84887f07163663a8ea96ad485c54900da4bef462592b924ab03ec45f66",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 14,
+  "segment_start_ms": 5309840,
+  "segment_end_ms": 5561760,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep14_word_01",
+      "word_id": "ep14_word_01",
+      "lemma": "find",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "找到",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "primary_cue_id": "cue_00009",
+      "surface": "find"
+    },
+    {
+      "id": "ep14_word_02",
+      "word_id": "ep14_word_02",
+      "lemma": "run",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "跑",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "primary_cue_id": "cue_00014",
+      "surface": "Run"
+    },
+    {
+      "id": "ep14_word_03",
+      "word_id": "ep14_word_03",
+      "lemma": "get it to",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "把它交给",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "primary_cue_id": "cue_00026",
+      "surface": "Get it to"
+    },
+    {
+      "id": "ep14_word_04",
+      "word_id": "ep14_word_04",
+      "lemma": "same",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "相同的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "primary_cue_id": "cue_00030",
+      "surface": "same"
+    },
+    {
+      "id": "ep14_word_05",
+      "word_id": "ep14_word_05",
+      "lemma": "team",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "团队",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "primary_cue_id": "cue_00030",
+      "surface": "team"
+    },
+    {
+      "id": "ep14_word_06",
+      "word_id": "ep14_word_06",
+      "lemma": "enemy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "敌人",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "primary_cue_id": "cue_00038",
+      "surface": "enemy"
+    },
+    {
+      "id": "ep14_word_07",
+      "word_id": "ep14_word_07",
+      "lemma": "police",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "警方",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "primary_cue_id": "cue_00057",
+      "surface": "police"
+    },
+    {
+      "id": "ep14_word_08",
+      "word_id": "ep14_word_08",
+      "lemma": "museum",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "博物馆",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "primary_cue_id": "cue_00058",
+      "surface": "Museum"
+    },
+    {
+      "id": "ep14_word_09",
+      "word_id": "ep14_word_09",
+      "lemma": "fear",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "恐惧",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "primary_cue_id": "cue_00074",
+      "surface": "Fear"
+    },
+    {
+      "id": "ep14_word_10",
+      "word_id": "ep14_word_10",
+      "lemma": "delicious",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "好吃的",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "primary_cue_id": "cue_00095",
+      "surface": "delicious"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L2-13",
+      "point_name": "特殊疑问句",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "How did…? 用来问过去事情是怎样发生的。did 后用 know 原形。",
+      "pattern": "How did + 主语 + 动词原形…?",
+      "curriculum_point_id": "L2-13",
+      "curriculum_point_name": "特殊疑问句"
+    },
+    {
+      "id": "g2",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00014",
+        "cue_00026"
+      ],
+      "explanation_zh": "紧急指令可省略主语，直接用原形。",
+      "pattern": "动词原形 + …",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    },
+    {
+      "id": "g3",
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "explanation_zh": "should 后接原形，用来建议对方做某事。",
+      "pattern": "should + 动词原形",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep14_word_05",
+        "ep14_word_08",
+        "ep14_word_06",
+        "ep14_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep14_word_05",
+          "en": "team",
+          "zh": "团队"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep14_word_08",
+          "en": "museum",
+          "zh": "博物馆"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep14_word_06",
+          "en": "enemy",
+          "zh": "敌人"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep14_word_10",
+          "en": "delicious",
+          "zh": "好吃的"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep14_word_04"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "prompt": "同一队伍可以说 on the same team。same 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "最大的"
+        },
+        {
+          "id": "B",
+          "text": "相同的"
+        },
+        {
+          "id": "C",
+          "text": "新的"
+        },
+        {
+          "id": "D",
+          "text": "对立的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "same 表示是同一个，而不是不同的。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep14_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "prompt": "Fear always works. fear 在句中指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "勇气"
+        },
+        {
+          "id": "B",
+          "text": "电话"
+        },
+        {
+          "id": "C",
+          "text": "机会"
+        },
+        {
+          "id": "D",
+          "text": "恐惧"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "这里用名词 fear 作主语，意为恐惧。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep14_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "车站"
+        },
+        {
+          "id": "B",
+          "text": "公园"
+        },
+        {
+          "id": "C",
+          "text": "博物馆"
+        },
+        {
+          "id": "D",
+          "text": "警察局"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "museum 是收藏、展示各种物品的场所。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "museum",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep14_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "prompt": "听对方问是怎样找到他们的，补出关键动词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "find"
+        },
+        {
+          "id": "B",
+          "text": "ask"
+        },
+        {
+          "id": "C",
+          "text": "meet"
+        },
+        {
+          "id": "D",
+          "text": "help"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "How did you know where to find us?",
+        "answer": "find",
+        "start_char": 26,
+        "end_char": 30
+      },
+      "target_text": null,
+      "explanation_zh": "对方问的是怎么知道在哪里找到他们。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 5329400,
+        "end_ms": 5331240
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep14_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "prompt": "听尼克用哪个形容词评价蓝莓。",
+      "options": [
+        {
+          "id": "A",
+          "text": "dangerous"
+        },
+        {
+          "id": "B",
+          "text": "different"
+        },
+        {
+          "id": "C",
+          "text": "difficult"
+        },
+        {
+          "id": "D",
+          "text": "delicious"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "They are delicious.\nYou should try some.",
+        "answer": "delicious",
+        "start_char": 9,
+        "end_char": 18
+      },
+      "target_text": null,
+      "explanation_zh": "这里故意用 delicious 来形容蓝莓。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 5534080,
+        "end_ms": 5535920
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep14_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "We saw dinosaur bones in the natural history ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "museum"
+        },
+        {
+          "id": "B",
+          "text": "kitchen"
+        },
+        {
+          "id": "C",
+          "text": "station"
+        },
+        {
+          "id": "D",
+          "text": "school bus"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "自然历史博物馆常展出恐龙化石。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-13"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "prompt": "How did you ___ where they were?",
+      "options": [
+        {
+          "id": "A",
+          "text": "knew"
+        },
+        {
+          "id": "B",
+          "text": "knowing"
+        },
+        {
+          "id": "C",
+          "text": "know"
+        },
+        {
+          "id": "D",
+          "text": "knows"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "did 表示过去了，know 不再变成 knew。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-14"
+      ],
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "prompt": "You should ___ this new fruit.",
+      "options": [
+        {
+          "id": "A",
+          "text": "tries"
+        },
+        {
+          "id": "B",
+          "text": "tried"
+        },
+        {
+          "id": "C",
+          "text": "trying"
+        },
+        {
+          "id": "D",
+          "text": "try"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "should 后用原形 try。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep14_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "museum",
+      "explanation_zh": "museum 在本集里的意思是：博物馆。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "museum",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 museum 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "博物馆"
+        },
+        {
+          "id": "B",
+          "text": "找到"
+        },
+        {
+          "id": "C",
+          "text": "跑"
+        },
+        {
+          "id": "D",
+          "text": "把它交给"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "museum：博物馆。",
+      "cue_ids": []
+    }
+  ]
+}

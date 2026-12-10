@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "9d09d8c2cbb082672f83f5a41eda96ac855e43deff3d00f2984aa50b97fbe334",
+  "course_id": "vs-film-tmdb269149-ep07",
+  "source_url": "https://u.pone.rs/fqyjeyzn.json",
+  "source_sha256": "00ca8b1d0c63889bb1d50b6e7777aba08a548979ca65d7c868979bfcf895e2ce",
+  "cefr": "A2",
+  "reviewNotes": "沿用已审课件与绝对时间轴，校验独立中英轨、已发布电影资源、词汇和语法引用，以及十道测验。",
+  "movie_resource_id": "tmdb-movie-269149",
+  "series_id": "film-tmdb269149",
+  "series_title_zh": "疯狂动物城",
+  "series_title_en": "Zootopia",
+  "episode_number": 7,
+  "segment_start_ms": 2670160,
+  "segment_end_ms": 3110680,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "ep07_word_01",
+      "word_id": "ep07_word_01",
+      "lemma": "warrant",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "搜查令",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "primary_cue_id": "cue_00003",
+      "surface": "warrant"
+    },
+    {
+      "id": "ep07_word_02",
+      "word_id": "ep07_word_02",
+      "lemma": "investigation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "调查",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "primary_cue_id": "cue_00008",
+      "surface": "investigation"
+    },
+    {
+      "id": "ep07_word_03",
+      "word_id": "ep07_word_03",
+      "lemma": "car",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "汽车",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "primary_cue_id": "cue_00046",
+      "surface": "car"
+    },
+    {
+      "id": "ep07_word_04",
+      "word_id": "ep07_word_04",
+      "lemma": "wedding",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "婚礼",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00090"
+      ],
+      "primary_cue_id": "cue_00090",
+      "surface": "wedding"
+    },
+    {
+      "id": "ep07_word_05",
+      "word_id": "ep07_word_05",
+      "lemma": "evidence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "证据",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00113"
+      ],
+      "primary_cue_id": "cue_00113",
+      "surface": "evidence"
+    },
+    {
+      "id": "ep07_word_06",
+      "word_id": "ep07_word_06",
+      "lemma": "request",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "请求",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "primary_cue_id": "cue_00118",
+      "surface": "request"
+    },
+    {
+      "id": "ep07_word_07",
+      "word_id": "ep07_word_07",
+      "lemma": "help",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "帮助",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00140"
+      ],
+      "primary_cue_id": "cue_00140",
+      "surface": "help"
+    },
+    {
+      "id": "ep07_word_08",
+      "word_id": "ep07_word_08",
+      "lemma": "florist",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "花店老板；花商",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00148"
+      ],
+      "primary_cue_id": "cue_00148",
+      "surface": "florist"
+    },
+    {
+      "id": "ep07_word_09",
+      "word_id": "ep07_word_09",
+      "lemma": "pick up",
+      "type": "phrase",
+      "pos": "短语",
+      "meaning_zh": "去接某人",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00151"
+      ],
+      "primary_cue_id": "cue_00151",
+      "surface": "pick him up"
+    },
+    {
+      "id": "ep07_word_10",
+      "word_id": "ep07_word_10",
+      "lemma": "driver",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "司机",
+      "frequency": "unknown",
+      "cefr": null,
+      "cue_ids": [
+        "cue_00163"
+      ],
+      "primary_cue_id": "cue_00163",
+      "surface": "driver"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00089",
+        "cue_00151"
+      ],
+      "explanation_zh": "did not 后用动词原形；sent 是 send 的过去式。两处都在说之前发生的事。",
+      "pattern": "did not + 动词原形；动词过去式",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时"
+    },
+    {
+      "id": "g2",
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00140"
+      ],
+      "explanation_zh": "大先生用 will 承诺帮忙；help 后可以用动词原形。",
+      "pattern": "will + 动词原形",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时"
+    },
+    {
+      "id": "g3",
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "cue_ids": [
+        "cue_00163"
+      ],
+      "explanation_zh": "Talk to 开头给出直接建议，意思是去和某人谈一谈。",
+      "pattern": "动词原形 + 其他成分",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "word_ids": [
+        "ep07_word_04",
+        "ep07_word_10",
+        "ep07_word_06",
+        "ep07_word_01"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "把英文和该词在本集中使用的中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "ep07_word_04",
+          "en": "wedding",
+          "zh": "婚礼"
+        },
+        {
+          "id": "p2",
+          "word_id": "ep07_word_10",
+          "en": "driver",
+          "zh": "司机"
+        },
+        {
+          "id": "p3",
+          "word_id": "ep07_word_06",
+          "en": "request",
+          "zh": "请求"
+        },
+        {
+          "id": "p4",
+          "word_id": "ep07_word_01",
+          "en": "warrant",
+          "zh": "搜查令"
+        }
+      ],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "按本集语境判断词义，不按相似拼写猜测。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep07_word_08"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00148"
+      ],
+      "prompt": "大先生说 Otterton is my florist。水獭做什么工作？",
+      "options": [
+        {
+          "id": "A",
+          "text": "修车"
+        },
+        {
+          "id": "B",
+          "text": "卖花"
+        },
+        {
+          "id": "C",
+          "text": "送信"
+        },
+        {
+          "id": "D",
+          "text": "开车"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "florist 指卖花或经营花店的人。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "word_ids": [
+        "ep07_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00151"
+      ],
+      "prompt": "I sent that car to pick him up. 在这段剧情里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "开车去接他"
+        },
+        {
+          "id": "B",
+          "text": "把他从地上抬起来"
+        },
+        {
+          "id": "C",
+          "text": "把车洗干净"
+        },
+        {
+          "id": "D",
+          "text": "让他去停车"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "pick someone up 在交通语境中表示开车去接人。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "word_ids": [
+        "ep07_word_05"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "先听单词发音，再选词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "奖励"
+        },
+        {
+          "id": "B",
+          "text": "请求"
+        },
+        {
+          "id": "C",
+          "text": "证据"
+        },
+        {
+          "id": "D",
+          "text": "门票"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "evidence 指可以证明情况的证据。",
+      "fallback_question_id": null,
+      "audio_prompt": {
+        "type": "tts",
+        "text": "evidence",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep07_word_07"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00140"
+      ],
+      "prompt": "听大先生承诺给朱迪什么帮助，补出动词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "find"
+        },
+        {
+          "id": "B",
+          "text": "show"
+        },
+        {
+          "id": "C",
+          "text": "ask"
+        },
+        {
+          "id": "D",
+          "text": "help"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "I will help you find the otter.",
+        "answer": "help",
+        "start_char": 7,
+        "end_char": 11
+      },
+      "target_text": null,
+      "explanation_zh": "大先生说愿意帮忙寻找失踪水獭。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 3020840,
+        "end_ms": 3022960
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "word_ids": [
+        "ep07_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [
+        "cue_00163"
+      ],
+      "prompt": "听大先生建议去询问谁，补出人物职业。",
+      "options": [
+        {
+          "id": "A",
+          "text": "owner"
+        },
+        {
+          "id": "B",
+          "text": "driver"
+        },
+        {
+          "id": "C",
+          "text": "friend"
+        },
+        {
+          "id": "D",
+          "text": "buyer"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": {
+        "sentence": "talk to the driver of that car.",
+        "answer": "driver",
+        "start_char": 12,
+        "end_char": 18
+      },
+      "target_text": null,
+      "explanation_zh": "大先生让两人去问司机，不是去找买家。",
+      "fallback_question_id": null,
+      "clip": {
+        "start_ms": 3099840,
+        "end_ms": 3101800
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "word_ids": [
+        "ep07_word_09"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "Dad will ___ at the airport at six.",
+      "options": [
+        {
+          "id": "A",
+          "text": "pick me up"
+        },
+        {
+          "id": "B",
+          "text": "look at my car"
+        },
+        {
+          "id": "C",
+          "text": "give me a pen"
+        },
+        {
+          "id": "D",
+          "text": "sit down"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "在机场接人可用 pick someone up。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-07"
+      ],
+      "cue_ids": [
+        "cue_00089"
+      ],
+      "prompt": "Nick did not ___ whose car it was at first.",
+      "options": [
+        {
+          "id": "A",
+          "text": "knows"
+        },
+        {
+          "id": "B",
+          "text": "known"
+        },
+        {
+          "id": "C",
+          "text": "knew"
+        },
+        {
+          "id": "D",
+          "text": "know"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "did not 后接动词原形 know。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-14"
+      ],
+      "cue_ids": [
+        "cue_00163"
+      ],
+      "prompt": "Which sentence is a direct instruction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "We talked to the driver."
+        },
+        {
+          "id": "B",
+          "text": "Talk to the driver."
+        },
+        {
+          "id": "C",
+          "text": "The driver is here."
+        },
+        {
+          "id": "D",
+          "text": "The driver talked."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "pairs": [],
+      "blank": null,
+      "target_text": null,
+      "explanation_zh": "动词原形 Talk 开头，表示直接指令或建议。",
+      "fallback_question_id": null
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "word_ids": [
+        "ep07_word_10"
+      ],
+      "grammar_point_ids": [],
+      "cue_ids": [],
+      "prompt": "听示范，跟读词语；设备不支持时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "pairs": [],
+      "blank": null,
+      "target_text": "driver",
+      "explanation_zh": "driver 在本集里的意思是：司机。",
+      "fallback_question_id": "q10_fallback",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "driver",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10_fallback",
+      "type": "meaning_mcq",
+      "prompt": "选择 driver 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "司机"
+        },
+        {
+          "id": "B",
+          "text": "搜查令"
+        },
+        {
+          "id": "C",
+          "text": "调查"
+        },
+        {
+          "id": "D",
+          "text": "汽车"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "driver：司机。",
+      "cue_ids": []
+    }
+  ]
+}
