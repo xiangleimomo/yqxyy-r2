@@ -198,11 +198,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mv YQXYY-Android.apk YQXYY-MovieLab-v1.8.4-lab3.apk
-          zip -q YQXYY-MovieLab-v1.8.4-lab3.zip YQXYY-MovieLab-v1.8.4-lab3.apk
-          TAG=android-native-movie-lab-v1.8.4-lab3
+          mv YQXYY-Android.apk YQXYY-MovieLab-v1.8.4-lab4.apk
+          zip -q YQXYY-MovieLab-v1.8.4-lab4.zip YQXYY-MovieLab-v1.8.4-lab4.apk
+          TAG=android-native-movie-lab-v1.8.4-lab4
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" YQXYY-MovieLab-v1.8.4-lab3.apk YQXYY-MovieLab-v1.8.4-lab3.zip --clobber
+            gh release upload "$TAG" YQXYY-MovieLab-v1.8.4-lab4.apk YQXYY-MovieLab-v1.8.4-lab4.zip --clobber
           else
-            gh release create "$TAG" YQXYY-MovieLab-v1.8.4-lab3.apk YQXYY-MovieLab-v1.8.4-lab3.zip --target "$GITHUB_SHA" --title "一起学英语 · 光影实验版 v1.8.4-lab3" --notes "独立包名测试版；保留原光影课堂，40条电影实验线路，当前会话媒体候选地址及原生试播。非正式更新。" --prerelease --latest=false
+            gh release create "$TAG" YQXYY-MovieLab-v1.8.4-lab4.apk YQXYY-MovieLab-v1.8.4-lab4.zip --target "$GITHUB_SHA" --title "一起学英语 · 光影实验版 v1.8.4-lab4" --notes "独立包名测试版；保留原光影课堂，28条独立电影实验线路，无 StreamJuju 聚合回退；当前会话媒体候选地址及原生试播。非正式更新。" --prerelease --latest=false
           fi

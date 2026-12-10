@@ -43,22 +43,26 @@ test('Android HLS first-line failures time out and continue to the next source',
   assert.match(js, /Movie HLS fatal error:/);
 });
 
-test('Movie lab matches exact 40-name source roster and retains original eight native providers',()=>{
+test('Movie lab uses documented independent movie endpoints, preserves original IDs and never uses the aggregate route',()=>{
   const context={window:{YQXMovieLabSession:{postMessage(){}}},navigator:{userAgent:'Mozilla/5.0 YQXYYAndroid/1.5'},URL};
   vm.runInNewContext(js,context);
   const app=context.window.MovieClassroom;
   const sources=app.androidLabMovieSources({tmdbId:671,mediaType:'movie'});
+  const expected=["111moviesnet","vidfast","vidlink","vidbolt","2embed","vidsrcmov","vidsrcfyi","vidrock","vidnest","mappletv","vidzee","vidrift","vidsrcsh","apiplayer","nontongo","vidapiru","vidcoreorg","vixsrc","embedbandit","vidlux","embedapi","vidzen","cinextream","yapgrid","embedmaster","screenscape","autoembed","frembed"];
   const roster=Array.from(fs.readFileSync(path.join(__dirname,'../source-lab/streamjuju-test.html'),'utf8').matchAll(/\{id:"([^"]+)",name:"([^"]+)",kind:"(?:embed|streamjuju)"/g),m=>[m[1],m[2]]);
-  assert.equal(sources.length,40);
-  assert.deepEqual(Array.from(sources,s=>[s.id,s.name]),roster);
-  assert.equal(new Set(Array.from(sources,s=>s.url)).size,40);
-  assert.equal(sources.filter(s=>s.aggregate).length,31);
+  assert.equal(sources.length,28);
+  assert.deepEqual(Array.from(sources,s=>s.id),expected);
+  assert.deepEqual(Array.from(sources,s=>[s.id,s.name]),roster.filter(x=>expected.includes(x[0])));
+  assert.equal(new Set(Array.from(sources,s=>s.url)).size,28);
   assert.equal(app.androidTmdbProviders().length,8);
   for(const s of sources){
     const u=new URL(s.url);
     assert.equal(u.protocol,'https:');
-    assert.ok(u.pathname.includes('671'));
-    if(s.aggregate)assert.equal(u.hash,'#'+s.id);
+    assert.ok(u.pathname.includes('671')||u.searchParams.get('tmdb')==='671');
+    assert.ok(!u.hostname.includes('streamjuju'));
+    assert.equal(s.aggregate,false);
+    assert.equal(s.index,roster.findIndex(x=>x[0]===s.id));
+    assert.equal(s.label.slice(0,2),String(s.index+1).padStart(2,'0'));
   }
   assert.equal(app.androidLabMovieSources({tmdbId:1399,mediaType:'tv'}).length,0);
   assert.equal(app.androidLabMovieSources({tmdbId:0,mediaType:'movie'}).length,0);

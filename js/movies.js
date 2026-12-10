@@ -81,23 +81,50 @@ window.MovieClassroom = {
       {id:'android-autoembed',name:'AutoEmbed',mode:'embed',movieUrl:'https://autoembed.me/movie/tmdb/{tmdbId}',tvUrl:'https://autoembed.me/tv/tmdb/{tmdbId}-{seasonNumber}-{episodeNumber}'}
     ];
   },
-  // Exact experimental roster from source-lab/streamjuju-test.html. The
-  // eight existing native-app direct iframe routes retain their working templates.
-  // Other lines use the existing aggregate navigation, not invented direct URLs.
-  // Movie-only because that is the route verified in our source-lab configuration.
+  // Independent provider player pages only; no StreamJuju aggregate fallback.
+  // Existing eight native app templates remain unchanged. New URLs are the
+  // movie iframe templates published by providers (see android/MOVIE-LAB-SOURCES.md).
+  // Access permissions remain with the provider; no request modification.
   androidLabMovieSources(movie){
     if(!/YQXYYAndroid\//i.test(navigator.userAgent||'')||!window.YQXMovieLabSession)return [];
     const metadata=movie.directRuleMetadata||{};
     const tmdb=Number(movie.tmdbId||metadata.tmdb_id);
     if((movie.mediaType||metadata.media_type)==='tv'||!Number.isSafeInteger(tmdb)||tmdb<1)return [];
-    const roster=[["111moviesnet","111Movies.net"],["vidfast","VidFast"],["vidlink","VidLink"],["vidbolt","VidBolt"],["2embed","2Embed"],["vidsrcmov","vidsrc.mov"],["vidsrcfyi","VidSrc.fyi"],["vidup","VidUp"],["vidrock","VidRock"],["vidnest","Vidnest"],["multiembed","MultiEmbed"],["mappletv","MappleTV"],["moviesapi","MoviesAPI"],["vidzee","VidZee"],["vidrift","VidRift"],["vidsrcsh","VidSrc.sh"],["vidsrcsu","VidSrc.su"],["vidsrcbuzz","VidSrc.buzz"],["apiplayer","APIPlayer"],["nontongo","NontonGo"],["vidapixyz","VidAPI.xyz"],["vidapiru","VidAPI.ru"],["vidcoreorg","VidCore.org"],["vidcoreio","VidCore.io"],["vixsrc","VixSrc (Italian)"],["embedbandit","EmbedBandit"],["vidlux","VidLux"],["vidspark","VidSpark"],["embedapi","Embed-API"],["vidzen","VidZen"],["cinextream","Cinextream"],["yapgrid","YapGrid"],["net79","Net79"],["embedmaster","EmbedMaster"],["screenscape","Screenscape"],["rivestream","RiveStream"],["autoembed","AutoEmbed"],["megaembed","MegaEmbed"],["frembed","Frembed (French)"],["vip","VIP (No ADS)"]];
+    const roster=[
+      ["111moviesnet","111Movies.net",1,"android-111movies",""],
+      ["vidfast","VidFast",2,"android-vidfast",""],
+      ["vidlink","VidLink",3,"android-vidlink",""],
+      ["vidbolt","VidBolt",4,"","https://vidbolt.xyz/movie/{tmdbId}"],
+      ["2embed","2Embed",5,"android-2embed",""],
+      ["vidsrcmov","vidsrc.mov",6,"","https://vidsrc.mov/embed/movie/{tmdbId}"],
+      ["vidsrcfyi","VidSrc.fyi",7,"","https://vidsrc.fyi/embed/movie/{tmdbId}"],
+      ["vidrock","VidRock",9,"android-vidrock",""],
+      ["vidnest","Vidnest",10,"","https://vidnest.streamy.org.uk/movie/{tmdbId}"],
+      ["mappletv","MappleTV",12,"","https://mapple.fun/watch/movie/{tmdbId}"],
+      ["vidzee","VidZee",14,"","https://player.vidzee.wtf/embed/movie/{tmdbId}"],
+      ["vidrift","VidRift",15,"","https://embed.vidrift.net/embed/movie/{tmdbId}"],
+      ["vidsrcsh","VidSrc.sh",16,"android-vidsrc",""],
+      ["apiplayer","APIPlayer",19,"","https://apiplayer.ru/embed/movie/{tmdbId}"],
+      ["nontongo","NontonGo",20,"","https://nontongo.win/embed/movie/{tmdbId}"],
+      ["vidapiru","VidAPI.ru",22,"","https://vaplayer.ru/embed/movie/{tmdbId}"],
+      ["vidcoreorg","VidCore.org",23,"android-vidcore",""],
+      ["vixsrc","VixSrc (Italian)",25,"","https://vixsrc.to/movie/{tmdbId}"],
+      ["embedbandit","EmbedBandit",26,"","https://embedbandit.com/embed/movie?tmdb={tmdbId}"],
+      ["vidlux","VidLux",27,"","https://vidlux.xyz/embed/movie/{tmdbId}"],
+      ["embedapi","Embed-API",29,"","https://watch.embed-api.stream/embed/movie/{tmdbId}"],
+      ["vidzen","VidZen",30,"","https://vidzen.fun/movie/{tmdbId}"],
+      ["cinextream","Cinextream",31,"","https://cinextream.net/api/embed/movie/{tmdbId}"],
+      ["yapgrid","YapGrid",32,"","https://yapgrid.com/embed/movie/{tmdbId}"],
+      ["embedmaster","EmbedMaster",34,"","https://embedmaster.link/movie/{tmdbId}"],
+      ["screenscape","Screenscape",35,"","https://web.screenscape.fun/embed?tmdb={tmdbId}&type=movie&lan=eng"],
+      ["autoembed","AutoEmbed",37,"android-autoembed",""],
+      ["frembed","Frembed (French)",39,"","https://frembed.rest/embed/movie/{tmdbId}"]
+    ];
     const existing=new Map(this.androidTmdbProviders().map(p=>[p.id,p.movieUrl]));
-    const ids={"111moviesnet":"android-111movies","vidfast":"android-vidfast","vidlink":"android-vidlink","2embed":"android-2embed","vidrock":"android-vidrock","vidsrcsh":"android-vidsrc","vidcoreorg":"android-vidcore","autoembed":"android-autoembed"};
-    return roster.map(([id,name],index)=>{
-      const direct=ids[id]?existing.get(ids[id]):id==='vidbolt'?'https://vidbolt.xyz/movie/{tmdbId}':null;
-      const template=direct||'https://streamjuju.cyou/watch/movie/{tmdbId}#'+encodeURIComponent(id);
+    return roster.map(([id,name,number,builtIn,documented])=>{
+      const template=builtIn?existing.get(builtIn):documented;
       const source=this.providerSource({name,mode:'embed',movieUrl:template},{tmdb,mediaType:'movie'});
-      return source?{...source,id,name,index,aggregate:!direct,label:String(index+1).padStart(2,'0')+' · '+name+(direct?'':'（聚合）')}:null;
+      return source?{...source,id,name,index:number-1,aggregate:false,label:String(number).padStart(2,'0')+' · '+name}:null;
     }).filter(Boolean);
   },
   providerSource(provider,metadata,automatic=false){
@@ -511,7 +538,7 @@ window.MovieClassroom = {
     if(labSources.length){
       const labHeading=document.createElement('div');
       labHeading.className='movie-source-lab-heading';
-      labHeading.textContent='实验线路（'+labSources.length+'条，手动测试）';
+      labHeading.textContent='独立实验线路（'+labSources.length+'条，手动测试）';
       lines.append(labHeading);
       labSources.forEach((source,n)=>{
         const button=document.createElement('button');button.type='button';button.textContent=source.label;
