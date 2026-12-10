@@ -52,6 +52,7 @@ window.MovieClassroom = {
   },
   cleanup() {
     this.generation++;
+    this.disposeHandoff?.();this.disposeHandoff=null;
     try{window.YQXMovieHandoff?.postMessage(JSON.stringify({action:'clear'}));}catch(e){}
     this.cloudRequest?.abort(); this.cloudRequest = null;
     this.disposeControls?.(); this.disposeControls=null;
@@ -128,12 +129,12 @@ window.MovieClassroom = {
       ["frembed","Frembed (French)",39,"","https://frembed.rest/embed/movie/{tmdbId}",""]
     ];
     const old=new Map(this.androidTmdbProviders().map(p=>[p.id,p]));
-    const priority=n=>n===25?0:n===9?1:n+2;
+    const priority=n=>n===26?0:n===9?1:n+2;
     return roster.sort((a,b)=>priority(a[2])-priority(b[2])).map(([id,name,number,builtIn,movieUrl,tvUrl])=>{
       const p=builtIn?old.get(builtIn):{name,mode:'embed',movieUrl,tvUrl};
       if(!p)return null;
       const source=this.providerSource(p,{tmdb,mediaType:type,season,episode});
-      return source?{...source,id,number,label:String(number).padStart(2,'0')+' · '+name,autoHandoff:number===25||number===9}:null;
+      return source?{...source,id,number,label:String(number).padStart(2,'0')+' · '+name,autoHandoff:number===26||number===9}:null;
     }).filter(Boolean);
   },
 
@@ -448,6 +449,7 @@ window.MovieClassroom = {
   },
   async renderWatch(app, id, sourceChoice = 'primary', transportChoice = 'auto', cloudSource = null) {
     const generation = this.generation;
+    const embeddedOnly=transportChoice==='embed-only';
     const desktopWeb = !/Android|iPhone|iPad|iPod|Mobile|YQXYYAndroid|YQXYYTV/i.test(navigator.userAgent || '') &&
       navigator.userAgentData?.mobile !== true &&
       !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -586,8 +588,84 @@ window.MovieClassroom = {
           report('第三方线路未能加载，请使用画面内的“播放源”切换其他线路。',true);
         }
       };
-      const handoffSource=production?embeddedAlternatives[providerIndex]:null;
+      const handoffSource=production&&!embeddedOnly?embeddedAlternatives[providerIndex]:null;
       const handoff=(action,extra={})=>{if(!handoffSource?.autoHandoff)return;try{window.YQXMovieHandoff?.postMessage(JSON.stringify({action,route:location.hash,revision:generation,host:new URL(sourceUrl).hostname,englishDub:!!handoffSource.englishDub,tv:movie.mediaType==='tv',...extra}));}catch(e){}};
+      // Reuse the original HTML5 + HLS.js player and learning controls.
+      // The iframe stays intact until that very video element has loaded a frame.
+      if(handoffSource?.autoHandoff){
+        let attempt=null,switched=false,disposeProbe=null;
+        const resetProbe=()=>{const dispose=disposeProbe;disposeProbe=null;dispose?.();};
+        this.disposeHandoff=()=>{resetProbe();this.acceptWebHandoff=null;};
+        this.acceptWebHandoff=(key,url,offer,duration,position)=>{
+          if(generation!==this.generation||!frame.isConnected||switched||attempt!==null||
+            key!==location.hash+'|'+generation+'|'+new URL(sourceUrl).hostname)return false;
+          try{const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password||!u.pathname.toLowerCase().endsWith('.m3u8'))return false;}catch{return false;}
+          attempt=offer;
+          let hls=null,finished=false,timer=null;
+          const video=player;
+          const clear=()=>{clearTimeout(timer);video.removeEventListener('loadeddata',ready);video.removeEventListener('error',failed);};
+          const stop=()=>{clear();hls?.destroy();hls=null;video.pause();video.removeAttribute('src');video.load();video.remove();video.removeAttribute('style');attempt=null;};
+          const failed=()=>{if(finished)return;finished=true;stop();disposeProbe=null;if(generation===this.generation)handoff('result',{offer,ok:false});};
+          const ready=()=>{
+            if(finished)return;
+            if(generation!==this.generation||!frame.isConnected){failed();return;}
+            if(!video.videoWidth||!Number.isFinite(video.duration)||Math.abs(video.duration-duration)>Math.max(15,duration*.05)){failed();return;}
+            // Never guess the English audio track for an edition-specific source.
+            if(handoffSource.englishDub){
+              const tracks=hls?.audioTracks||[];
+              const en=tracks.findIndex(track=>/^(en|eng)(-|$)/i.test(track.lang||track.language||''));
+              if(en<0){failed();return;}
+              hls.audioTrack=en;
+            }
+            finished=true;clear();disposeProbe=null;switched=true;attempt=null;
+            this.acceptWebHandoff=null;this.disposeHandoff=null;
+            this.disposeEmbedMessages?.();this.disposeEmbedMessages=null;
+            this.disposeSources?.();this.disposeSources=null;
+            if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
+            frame.src='about:blank';this.frame=null;
+            stage.replaceChildren(video);video.removeAttribute('style');video.muted=false;
+            this.player=video;this.hls=hls;video._hls=hls;video.dataset.castUrl=url;
+            if(Number.isFinite(position)&&position>0&&position<video.duration-1)video.currentTime=position;
+            window.MediaShelf.bindPlayer(video,'film-'+id,watchMetadata,{resume:true});
+            this.disposeSubtitles=window.MovieSubtitles?.mount(app.el(),video,movie,()=>this.hls,app,url);
+            this.attachMovieControls(app,video,movie,group,nav);
+            this.attachSourceMenu(video.closest('.movie-watch-frame'),lines,false);
+            this.disposeAdSkip=window.DyttAdSkip?.attach(video,url,hls);
+            const back=()=>{
+              if(generation!==this.generation)return;
+              this.cleanup();this.renderWatch(app,id,'provider-'+providerIndex,'embed-only').catch(()=>{});
+            };
+            video.addEventListener('error',back,{once:true});
+            hls.on(window.Hls.Events.ERROR,(_event,data)=>{if(data.fatal)back();});
+            const fallbackButton=document.createElement('button');fallbackButton.type='button';fallbackButton.textContent='返回当前嵌入播放器';fallbackButton.onclick=back;lines.append(fallbackButton);
+            handoff('result',{offer,ok:true});
+            report('已切换至本站播放器，可使用字幕、倍速及学习功能。');
+            video.play()?.catch(()=>{report('本站播放器已就绪，请点击播放。');});
+          };
+          disposeProbe=()=>{finished=true;stop();};
+          video.style.cssText='position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;';
+          video.muted=true;video.preload='auto';
+          video.addEventListener('loadeddata',ready);video.addEventListener('error',failed);
+          stage.append(video);timer=setTimeout(failed,16000);
+          const start=()=>{
+            if(finished)return;
+            if(generation!==this.generation||!frame.isConnected||!window.Hls?.isSupported()){failed();return;}
+            try{
+              hls=new window.Hls({renderTextTracksNatively:false,manifestLoadingTimeOut:8000,levelLoadingTimeOut:8000,fragLoadingTimeOut:10000});
+              hls.on(window.Hls.Events.ERROR,(_event,data)=>{if(data.fatal)failed();});
+              hls.attachMedia(video);hls.loadSource(url);
+            }catch(e){failed();}
+          };
+          if(window.Hls)start();
+          else{
+            if(!this.libraryPromise)this.libraryPromise=new Promise((resolve,reject)=>{
+              const script=document.createElement('script');script.src='assets/vendor/hlsjs-1.5.20/hls.min.js';script.onload=resolve;script.onerror=reject;document.head.append(script);
+            }).catch(error=>{this.libraryPromise=null;throw error;});
+            this.libraryPromise.then(start,failed);
+          }
+          return true;
+        };
+      }
       const onMessage=event=>{
         if(generation!==this.generation||!frame.isConnected||event.source!==frame.contentWindow||event.origin!==new URL(sourceUrl).origin||event.data?.type!=='PLAYER_EVENT')return;
         const state=event.data.data?.event;
@@ -601,13 +679,13 @@ window.MovieClassroom = {
       window.addEventListener('message',onMessage);this.disposeEmbedMessages=()=>window.removeEventListener('message',onMessage);
       let frameLoaded=false;
       frame.addEventListener('load',()=>{
-        if(generation!==this.generation||frame.__yqxHandoffHold)return;
+        if(generation!==this.generation||!frame.isConnected)return;
         frameLoaded=true;
         if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
         report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路${desktopWeb?'（PC端弹窗、顶层跳转和下载受限；第三方画面内部广告仍可能出现）':''}。`);
         if(generation===this.generation)window.MediaShelf.record('film-'+id,watchMetadata);
       });
-      frame.addEventListener('error',()=>{if(!frame.__yqxHandoffHold)nextEmbeddedSource();});
+      frame.addEventListener('error',()=>{if(frame.isConnected)nextEmbeddedSource();});
       report('正在加载本站嵌入播放器…');
       this.nativeStartTimer=setTimeout(()=>{if(generation===this.generation&&!frameLoaded)nextEmbeddedSource();},18000);
       handoff('begin');

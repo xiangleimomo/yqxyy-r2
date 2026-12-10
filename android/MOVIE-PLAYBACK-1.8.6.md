@@ -1,0 +1,3 @@
+# Android movie v1.8.6 correction
+
+Primary movie source is EmbedBandit (lab roster number 26), then VidRock (9). VixSrc (25) is ordinary embed only. EmbedBandit TV URL is unconfirmed, so VidRock leads episode lines. DUB retains edition-specific saved embeds. Native ExoPlayer is only a bounded preflight, never displayed; the existing HTML5 video, HLS.js, subtitles, controls, progress and related navigation are reused. Web video must load media before replacing the iframe; CORS or other server denial retains embed. No new proxy or header manipulation. Late failure returns to the same iframe without looping. Main website/database unchanged. Device playback unverified.

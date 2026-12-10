@@ -1,28 +1,24 @@
 package com.yqxyy.english;
 
 import android.app.Activity;
-import android.app.Dialog;
 import android.os.Handler;
 import android.os.Looper;
 import android.view.View;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
-import android.widget.Button;
-import android.widget.LinearLayout;
-import android.widget.TextView;
 import androidx.webkit.WebViewCompat;
 import androidx.webkit.WebViewFeature;
 import androidx.media3.common.*;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy;
-import androidx.media3.ui.PlayerView;
 import org.json.JSONObject;
 import java.util.*;
 
 /**
  * App-owned player for the user's authorized media integrations.
- * The normal embed stays active until a candidate has passed native checks.
+ * Native preflight only; the original HTML5/HLS.js UI performs playback.
+ * The normal embed stays active until the web video has loaded actual media.
  * No cookies, credentials, altered headers, proxies, DRM handling, or retry
  * around rejected access. All candidate URLs are ephemeral and unlogged.
  */
@@ -36,11 +32,10 @@ final class MovieNativeHandoff {
     private final HashSet<String> attempted=new HashSet<>();
     private volatile String session="";
     private volatile boolean accepting;
-    private boolean destroyed, attached, dub, tv, committed, suppressed;
-    private long openedAt, token, expectedDuration, expectedPosition;
+    private boolean destroyed, attached, dub, tv, committed, suppressed, offered;
+    private long openedAt, offerSerial, activeOffer, expectedDuration, expectedPosition;
     private int probes;
     private ExoPlayer player;
-    private Dialog dialog;
     private final Runnable scan=this::scan;
 
     MovieNativeHandoff(Activity a,WebView w){
@@ -60,6 +55,8 @@ final class MovieNativeHandoff {
                     if("begin".equals(action)){
                         reset();session=next;dub=d.optBoolean("englishDub");tv=d.optBoolean("tv");
                         accepting=true;openedAt=android.os.SystemClock.elapsedRealtime();ui.postDelayed(scan,1000);
+                    }else if("result".equals(action)&&next.equals(session)&&offered&&d.optLong("offer",-1)==activeOffer){
+                        finishOffer(activeOffer,d.optBoolean("ok"));
                     }else if("progress".equals(action)&&next.equals(session)){
                         double duration=d.optDouble("duration",0),position=d.optDouble("position",0);
                         if(Double.isFinite(duration)&&duration>0&&duration<86400)expectedDuration=(long)(duration*1000);
@@ -76,7 +73,7 @@ final class MovieNativeHandoff {
     private static String key(JSONObject d){
         String route=d.optString("route"),host=d.optString("host");long revision=d.optLong("revision",-1);
         if(!route.matches("#/movie/[A-Za-z0-9_.%-]{1,160}")||!host.matches("[A-Za-z0-9.-]{1,253}")||revision<0)return "";
-        if(!host.equals("vixsrc.to")&&!host.equals("vidrock.net")&&!(d.optBoolean("englishDub")&&host.equals("flixcloud.cc")))return "";
+        if(!host.equals("embedbandit.com")&&!host.equals("vidrock.net")&&!(d.optBoolean("englishDub")&&host.equals("flixcloud.cc")))return "";
         return route+"|"+revision+"|"+host;
     }
     void observe(WebResourceRequest request){
@@ -91,7 +88,7 @@ final class MovieNativeHandoff {
     private void scan(){
         if(destroyed||suppressed||committed||session.isEmpty()||!trusted())return;
         if(!accepting||probes>=6||android.os.SystemClock.elapsedRealtime()-openedAt>45000){accepting=false;return;}
-        if(player!=null||web.getVisibility()!=View.VISIBLE){ui.postDelayed(scan,1000);return;}
+        if(player!=null||offered||web.getVisibility()!=View.VISIBLE){ui.postDelayed(scan,1000);return;}
         // Give the iframe time to start its legitimate playback before probing.
         if(android.os.SystemClock.elapsedRealtime()-openedAt<2500){ui.postDelayed(scan,700);return;}
         String raw=null;
@@ -138,18 +135,17 @@ final class MovieNativeHandoff {
                 if(player!=p||!expected.equals(session)||suppressed)return;
                 if(state==Player.STATE_READY&&!committed){
                     if(!eligible(p)){next(p);return;}
-                    committed=true;accepting=false;
-                    final long t=++token;
-                    String js="(function(){var m=window.MovieClassroom,f=m&&m.frame;if(!f||!f.isConnected)return false;var k;try{k=location.hash+'|'+m.generation+'|'+new URL(f.src).hostname}catch(e){return false}if(k!=="+JSONObject.quote(expected)+")return false;f.__yqxHandoffHold={id:"+t+",src:f.getAttribute('src')};f.src='about:blank';return true;})()";
-                    web.evaluateJavascript(js,value->{
-                        if(player!=p||!expected.equals(session)||!trusted()||!"true".equals(value)){restore(t);if(player==p){committed=false;accepting=true;next(p);}return;}
-                        show(p,t);
-                    });
+                    long duration=p.getDuration();
+                    player=null;p.release();
+                    offered=true;final long offer=++offerSerial;activeOffer=offer;
+                    String js="(function(){var m=window.MovieClassroom;if(!m||typeof m.acceptWebHandoff!=='function')return false;return m.acceptWebHandoff("
+                        +JSONObject.quote(expected)+","+JSONObject.quote(raw)+","+offer+","+(duration/1000.0)+","+(expectedPosition/1000.0)+");})()";
+                    web.evaluateJavascript(js,value->{if(offered&&activeOffer==offer&&!"true".equals(value))finishOffer(offer,false);});
+                    ui.postDelayed(()->{if(offered&&activeOffer==offer)finishOffer(offer,false);},19000);
                 }
             }
             @Override public void onPlayerError(PlaybackException error){
                 if(player!=p)return;
-                if(committed){endDialog();return;}
                 // Never modify the rejected request or retry it with credentials.
                 next(p);
             }
@@ -161,30 +157,16 @@ final class MovieNativeHandoff {
     private void next(ExoPlayer p){
         if(player!=p)return;player=null;p.release();ui.removeCallbacks(scan);ui.postDelayed(scan,250);
     }
-    private void show(ExoPlayer p,long t){
-        Dialog d=new Dialog(activity);dialog=d;
-        LinearLayout layout=new LinearLayout(activity);layout.setOrientation(LinearLayout.VERTICAL);
-        TextView status=new TextView(activity);status.setText("光影课堂 · 自有播放器");layout.addView(status);
-        PlayerView view=new PlayerView(activity);view.setPlayer(p);view.setUseController(true);
-        layout.addView(view,new LinearLayout.LayoutParams(-1,0,1));
-        Button back=new Button(activity);back.setText("返回嵌入播放器 / 切换线路");layout.addView(back);
-        back.setOnClickListener(v->d.dismiss());
-        d.setContentView(layout);
-        d.setOnDismissListener(x->{if(dialog==d){dialog=null;suppressed=true;release();restore(t);}});
-        d.show();if(d.getWindow()!=null)d.getWindow().setLayout(-1,-1);
-        if(expectedPosition>0&&expectedPosition<p.getDuration()-1000)p.seekTo(expectedPosition);
-        p.play();
-        ui.postDelayed(()->{if(player==p&&p.getPlaybackState()==Player.STATE_BUFFERING)endDialog();},15000);
-    }
-    private void restore(long t){
-        if(destroyed||!trusted()||t==0)return;
-        web.evaluateJavascript("(function(){var m=window.MovieClassroom,f=m&&m.frame,h=f&&f.__yqxHandoffHold;if(!h||h.id!=="+t+")return;delete f.__yqxHandoffHold;if(f.getAttribute('src')==='about:blank')f.src=h.src;})()",null);
+    private void finishOffer(long offer,boolean ok){
+        if(!offered||activeOffer!=offer)return;
+        offered=false;activeOffer=0;
+        if(ok){committed=true;accepting=false;ui.removeCallbacks(scan);synchronized(candidates){candidates.clear();attempted.clear();}}
+        else{ui.removeCallbacks(scan);ui.postDelayed(scan,250);}
     }
     private void release(){ExoPlayer p=player;player=null;if(p!=null)p.release();}
-    private void endDialog(){Dialog d=dialog;if(d!=null)d.dismiss();else{suppressed=true;release();restore(token);}}
     void reset(){
         accepting=false;session="";ui.removeCallbacks(scan);suppressed=true;
-        endDialog();synchronized(candidates){candidates.clear();attempted.clear();}
+        offered=false;activeOffer=0;release();synchronized(candidates){candidates.clear();attempted.clear();}
         committed=false;suppressed=false;expectedDuration=0;expectedPosition=0;probes=0;
     }
     void pause(){if(player!=null)player.pause();}
