@@ -121,3 +121,19 @@ test('offline course is preserved and not reported as published on retry',async(
  await publish(out,{store,http});const catalog=JSON.parse(values.get(INDEX));catalog.courses[0].status='offline';values.set(INDEX,JSON.stringify(catalog));const n=writes.length;
  const result=await publish(out,{store,http});assert.equal(result.status,'offline_preserved');assert.equal(writes.length,n);assert.equal(JSON.parse(values.get(INDEX)).courses[0].status,'offline');
 });
+
+test('self-contained reviewed course publishes without administrator registration, inbox or remote source manifest',async()=>{
+ const directTask=sourceTask({...input,course_id:'vs-bili-bv1234567890-p1'}),embedded=makeManifest(directTask,{en:'https://u.pone.rs/eng.json',zh:null});
+ const item={...out,schemaVersion:2,course_id:directTask.meta.course_id,task_id:directTask.task_id,source_manifest:embedded,source_sha256:sha(JSON.stringify(embedded)),catalog_metadata:{featured:false,sort_order:7}};
+ delete item.source_url;
+ const values=new Map(),writes=[],calls=[],store={get:async k=>values.get(k)??null,put:async(k,v)=>{writes.push(k);values.set(k,v)}};
+ const http=async u=>{calls.push(u);assert.equal(u,embedded.tracks.en.url);return new Response(JSON.stringify(directTask.tracks.en))};
+ const result=await publish(item,{store,http,publicRead:async(k,v)=>assert.equal(values.get(k),v)});
+ assert.equal(result.status,'published_verified');assert.equal(writes.at(-1),INDEX);assert.deepEqual(calls,[embedded.tracks.en.url]);
+ const row=JSON.parse(values.get(INDEX)).courses[0],pack=JSON.parse(values.get(result.path.slice(1)));
+ assert.equal(row.id,item.course_id);assert.equal(row.sort_order,7);assert.equal(row.title_zh,directTask.meta.title_zh);assert.equal(row.category,input.category);assert.equal(pack.media.bilibili_url,directTask.meta.video.url);assert.equal(pack.course.duration_seconds,2);assert.deepEqual(pack.source.source_manifest,embedded);
+ assert.equal((await publish(item,{store,http})).status,'already_published_verified');assert.equal(writes.length,4);
+ await assert.rejects(publish({...item,source_sha256:'0'.repeat(64)},{store,http}),/digest mismatch/);
+ await assert.rejects(publish({...item,catalog_metadata:{featured:true,sort_order:0,status:'published'}},{store,http}),/catalogue metadata/);
+ await assert.rejects(publish({...item,authorized:false},{store,http}),/Approved course/);
+});

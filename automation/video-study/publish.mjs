@@ -5,6 +5,7 @@ import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
 import {readOutbox,selectCourse,inventory,pendingPaths} from './course-inventory.mjs';
+import {validatePackage} from './course-package.mjs';
 export const INDEX='data/video-study/catalog-v2.json';
 export function parseIndex(raw){
  if(raw===null)return {schemaVersion:1,courses:[]};
@@ -19,6 +20,16 @@ export async function fetchSource(url,digest,http=fetch){
  const raw=await get(url);if(sha(raw)!==digest)throw Error('Source manifest digest mismatch');
  const manifest=validateManifest(JSON.parse(raw)),en=validateTrack(await get(manifest.tracks.en.url),manifest.tracks.en,'en'),zh=manifest.tracks.zh?validateTrack(await get(manifest.tracks.zh.url),manifest.tracks.zh,'zh'):[];
  return {manifest,en,zh};
+}
+export async function fetchPackageSource(out,http=fetch){
+ const embedded=validatePackage(out);
+ if(!embedded)return fetchSource(out.source_url,out.source_sha256,http);
+ // Direct package: no APP submission, Supabase task row, GitHub inbox or prepare artifact required.
+ // Only the actual authorized original tracks are fetched from Pone.
+ const get=async ref=>boundedText(await http(ref.url,{redirect:'error',signal:AbortSignal.timeout(20000)}));
+ const en=validateTrack(await get(embedded.tracks.en),embedded.tracks.en,'en');
+ const zh=embedded.tracks.zh?validateTrack(await get(embedded.tracks.zh),embedded.tracks.zh,'zh'):[];
+ return {manifest:embedded,en,zh};
 }
 export function seriesMetadata(out,meta){
  const v=meta.video||{},m=String(v.url||"").match(/\/video\/(BV[0-9A-Za-z]{10})(?:[/?#]|$)/);
@@ -35,7 +46,7 @@ export function buildCourse(out,source){
  const {manifest:m}=source;let {en,zh}=source;
  const series=seriesMetadata(out,m.meta);
  if(series.segment_start_ms!==undefined){const a=series.segment_start_ms,b=series.segment_end_ms;en=en.filter(c=>c.start_ms>=a&&c.end_ms<=b);zh=zh.filter(c=>c.start_ms<b&&c.end_ms>a).map(c=>({...c,start_ms:Math.max(a,c.start_ms),end_ms:Math.min(b,c.end_ms)}));if(!en.length)throw Error("Episode segment contains no complete English cues")}
- if(out?.schemaVersion!==1||out.reviewStatus!=='approved'||out.authorized!==true||out.task_id!==m.task_id||out.course_id!==m.meta.course_id||!levels.includes(out.cefr)||!String(out.reviewNotes||'').trim())throw Error('Reviewed GPT outbox is required');
+ if(![1,2].includes(out?.schemaVersion)||out.reviewStatus!=='approved'||out.authorized!==true||out.task_id!==m.task_id||out.course_id!==m.meta.course_id||!levels.includes(out.cefr)||!String(out.reviewNotes||'').trim())throw Error('Reviewed GPT outbox is required');
  // Source English and original Chinese are reconstructed from the verified
  // Pone assets, never from the GitHub outbox. Stable IDs refer to English cues.
  const subtitles=C.projectSubtitles(en,zh),translations=out.zh_by_cue||{},highlights=out.highlights_by_cue||{};
@@ -53,6 +64,7 @@ export function buildCourse(out,source){
  for(const c of subtitles){if(!Array.isArray(c.highlights)||c.highlights.length>1||(c.highlights.length&&!C.getHighlight(c,words)))throw Error('Invalid word highlight '+c.id)}
  const finalZh=zh.length?zh:subtitles.map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c.zh}));
  const tracks={en:{language:'en',cues:en},zh:{language:'zh',cues:finalZh,origin:zh.length?'source':'gpt_translation'}};
+ if(out.schemaVersion===2){pack.course.cover_url=m.meta.cover_url;pack.course.duration_seconds=series.segment_start_ms!==undefined?Math.ceil((series.segment_end_ms-series.segment_start_ms)/1000):m.meta.duration_seconds;pack.source.source_manifest=m;}
  const revision=sha(JSON.stringify({pack,tracks})).slice(0,20),base='data/video-study/published/'+pack.course.id+'/'+revision+'/';
  pack.media.subtitle_tracks={en:'/'+base+'en.json',zh:'/'+base+'zh.json'};
  return {pack,base,objects:[{key:base+'en.json',body:JSON.stringify(tracks.en)},{key:base+'zh.json',body:JSON.stringify(tracks.zh)},{key:base+'course.json',body:JSON.stringify(pack)}],path:'/'+base+'course.json'};
@@ -75,7 +87,7 @@ export async function checkPublicMovie(id,{fetcher=fetch}={}){
 }
 export async function publish(out,{store,http=fetch,publicRead,now=new Date(),movieAvailability=checkPublicMovie}){
  if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
- const source=await fetchSource(out.source_url,out.source_sha256,http),built=buildCourse(out,source);
+ const source=await fetchPackageSource(out,http),built=buildCourse(out,source);
  const oldRaw=await store.get(INDEX),index=parseIndex(oldRaw),old=index.courses.find(c=>c.id===out.course_id);
  if(old?.status==='offline')return {status:'offline_preserved',task_id:out.task_id,course_id:out.course_id,path:old.course_path,catalog_updated:false};
  const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.movie_resource_id&&index.courses.some(c=>c.id!==out.course_id&&((c.series_id===grouping.series_id&&c.movie_resource_id&&c.movie_resource_id!==grouping.movie_resource_id)||(c.movie_resource_id===grouping.movie_resource_id&&c.series_id!==grouping.series_id))))throw Error("Shared movie resource must use one series");if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
@@ -90,7 +102,7 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date(),mo
  }
  for(const o of built.objects){const prior=await store.get(o.key);if(prior!==null&&prior!==o.body)throw Error('Immutable revision conflict');if(prior===null)await store.put(o.key,o.body);if(await store.get(o.key)!==o.body)throw Error('R2 readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
  if(availability.ready!==true)return {status:'staged_verified',reason:availability.reason||'movie_not_ready',task_id:out.task_id,course_id:out.course_id,movie_resource_id:grouping.movie_resource_id,path:built.path,objects:built.objects.length,catalog_updated:false};
- const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:out.segment_start_ms!==undefined?Math.ceil((out.segment_end_ms-out.segment_start_ms)/1000):meta.duration_seconds,...seriesMetadata(out,meta),course_path:built.path,featured:old?.featured||false,sort_order:old?.sort_order||0,status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
+ const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:out.segment_start_ms!==undefined?Math.ceil((out.segment_end_ms-out.segment_start_ms)/1000):meta.duration_seconds,...seriesMetadata(out,meta),course_path:built.path,featured:old?.featured??(out.schemaVersion===2?out.catalog_metadata.featured:false),sort_order:old?.sort_order??(out.schemaVersion===2?out.catalog_metadata.sort_order:0),status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
  if(oldRaw!==null){const backup='data/video-study/backups/catalog-'+sha(oldRaw).slice(0,20)+'.json';if(await store.get(backup)===null)await store.put(backup,oldRaw);if(await store.get(backup)!==oldRaw)throw Error('Catalog backup verification failed')}
  if(await store.get(INDEX)!==oldRaw)throw Error('Catalog changed during publication; retry');
  const next=JSON.stringify({schemaVersion:1,courses:[...index.courses.filter(c=>c.id!==row.id),row]});

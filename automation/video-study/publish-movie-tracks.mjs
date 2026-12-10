@@ -1,7 +1,7 @@
 // Publish an explicitly registered original full-film bilingual source, never join lessons.
 import {readFile} from 'node:fs/promises';
 import {makeR2} from '../littlefox-daily/core.mjs';
-import {fetchSource,parseIndex,INDEX,checkPublicMovie} from './publish.mjs';
+import {fetchSource,fetchPackageSource,parseIndex,INDEX,checkPublicMovie} from './publish.mjs';
 import {sha,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 const registrations=JSON.parse(await readFile(new URL('./movie-subtitle-sources.json',import.meta.url),'utf8'));
 const store=await makeR2(process.env,fetch);
@@ -16,7 +16,7 @@ for(const item of registrations){
  if(!out||out.authorized!==true||out.reviewStatus!=='approved'||out.movie_resource_id!==id)throw Error('Full source is not authorized for this movie');
  const rows=index.courses.filter(c=>c.movie_resource_id===id&&c.status==='published');
  if(!(await checkPublicMovie(id)).ready)throw Error('Original movie is not publicly available');
- const {manifest,en,zh}=await fetchSource(out.source_url,out.source_sha256);
+ const {manifest,en,zh}=await (out.schemaVersion===2?fetchPackageSource(out):fetchSource(out.source_url,out.source_sha256));
  console.log(JSON.stringify({movie_resource_id:id,stage:'original_track_readback',en_count:en.length,zh_count:zh.length,source_hashes:{en:manifest.tracks.en.sha256,zh:manifest.tracks.zh?.sha256}}));
  if(manifest.meta.video.type!=='movie'||manifest.meta.video.movie_resource_id!==id||manifest.task_id!==out.task_id)throw Error('Source film identity mismatch');
  if(en.length!==item.en_count||zh.length!==item.zh_count)throw Error('Original full-film track count differs from registered source; refusing to substitute segmented tracks');

@@ -71,3 +71,6 @@ R2 公开基址：https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/
 
 ## 9. 自动补偿闭环
 正式课件由原 push 发布路径及时上架；同一个发布工作流每小时第37分钟自动对照 GitHub 已审核 outbox 与 R2 正式目录，补发缺失的合规课程。每轮最多12项，轮换批次避免异常项长期阻塞其他项；已有正式索引、主动下架、冲突、缺原片及不合规课程不自动覆盖或绕过。失败单独报告，继续其他安全项目。无待发布项时不写正式 R2。手动 `outbox_path=pending` 可立即补偿，仍使用原发布器及真实读回。此机制只针对视频精学，Little Fox 继续使用既有独立发布规则；整片字幕继续独立发布。不得将缺原片或无授权误称技术故障或自动创建资源。
+
+## 10. 自包含课程包直发（替代管理员预登记）
+用户确认：管理员不必先在 APP 新增或上传课程。Dot 对已有授权、真实素材可直接制作完整的 V2 outbox（schemaVersion:2），由 GitHub Actions 根据课件包建立正式 R2 课程目录记录。管理员的 APP 上传、R2 source inbox、GitHub inbox、prepare artifact 仅为可选素材采集入口，不是发布前置条件。新包必须携带 canonical `source_manifest`（原 V1 素材协议，含 meta.course_id、title_zh/title_en、category、cefr_hint、cover_url、duration_seconds、video，以及 EN/ZH Pone 原始轨道 URL、SHA256 和 count），`source_sha256` 为 SHA256(JSON.stringify(source_manifest))，`task_id` 按原协议根据 meta 与轨道哈希计算。`source_url` 可选；不需要先上传独立 manifest，也不查询管理员任务。另需 `catalog_metadata:{featured:false,sort_order:0}`（可按既有明确设置调整，已有课程保留原目录设置）、最终 cefr、教学字段和原审核/授权字段；发布状态由 Actions 自动生成，不接受任意状态覆盖。电影课程还需 series_id、集数、绝对时间及正式 movie_resource_id；B站按 BV+分P 规范 ID。原始轨道仍在 Pone，不把正文提交 GitHub。V1 outbox 继续兼容；不得重做现有68份已发布课件或修改其 ID。新的 V2 包经哈希、来源、教学、资源关联校验后直接由原发布器写 R2 三个对象及目录，自动补偿也识别 V2。缺真实正式原片仍报告，不擅自新增或上架影视资源；不是要求管理员预上传课程。

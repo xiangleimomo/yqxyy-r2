@@ -21,3 +21,13 @@ test('recovery chooses only missing approved entries and rotates batches without
  assert.equal(batches.length,25);assert.equal(new Set(batches).size,25);assert(!batches.includes(make(26).path));assert(!batches.includes(make(27).path));assert(!batches.includes(make(28).path));
  assert.deepEqual(pendingPaths([],{}),[]);
 });
+
+test('automatic recovery recognizes a V2 package without a remote manifest or admin task',async()=>{
+ const {sourceTask,makeManifest,sha}=await import('../supabase/functions/video-study-source/protocol.mjs');
+ const task=sourceTask({authorized:true,course_id:'vs-bili-bv1234567890-p1',title_zh:'Fixture',title_en:'',category:'英语学习',cefr_hint:'A1',cover_url:'',duration_seconds:1,video:{type:'bilibili',url:'https://www.bilibili.com/video/BV1234567890/?p=1'},en:[{start_ms:0,end_ms:900,text:'Hello'}]});
+ const manifest=makeManifest(task,{en:'https://u.pone.rs/eng.json'}),out={schemaVersion:2,authorized:true,reviewStatus:'approved',course_id:task.meta.course_id,task_id:task.task_id,source_manifest:manifest,source_sha256:sha(JSON.stringify(manifest)),catalog_metadata:{featured:false,sort_order:0}};
+ const path='automation/video-study/outbox/'+task.task_id+'.json',items=[{path,out}];
+ const rows=inventory(items,{schemaVersion:1,courses:[]},{schemaVersion:2,rows:[]});
+ assert.equal(rows[0].status,'pending_publication');assert.deepEqual(pendingPaths(rows),[path]);assert.deepEqual(selectCourse(items,out.course_id),[path]);
+ assert.equal(inventory([{path,out:{...out,source_sha256:'0'.repeat(64)}}],{schemaVersion:1,courses:[]},{schemaVersion:2,rows:[]})[0].status,'invalid_or_unapproved');
+});
