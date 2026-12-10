@@ -72,8 +72,8 @@ permissions:
 
 jobs:
   build:
-    # Maintenance freeze: restore only after R2 single-source acceptance.
-    if: ${{ false }}
+    # Maintenance: allow only explicitly authorized APK builds, not ordinary pushes.
+    if: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[build-apk]'))) }}
     name: Build Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 35
@@ -156,6 +156,8 @@ jobs:
           javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/DlnaDiscovery.java tests/DlnaDiscoveryTest.java
           java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.DlnaDiscoveryTest
           javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/MovieLabPolicy.java
+          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/BookPdfSourcePolicy.java tests/BookPdfSourcePolicyTest.java
+          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.BookPdfSourcePolicyTest
       - name: Install website test dependencies
         run: npm ci --no-audit --no-fund
       - name: Browser-check movie editor and in-video subtitles
