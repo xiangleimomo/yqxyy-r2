@@ -436,7 +436,7 @@ if(!quizOptions.length)quizOptions=shuffle(q.options||[]);let opts=[];for(const 
 function cleanupQuizVideo(){if(quizVideo){quizVideo.pause();quizVideo._cleanup?.();quizVideo.removeAttribute("src");quizVideo.load();quizVideo=null}}
 const originalNew=newQuestion;newQuestion=function(){cleanupQuizVideo();originalNew()};
 function summary(){let st=C.stats(session,course.quiz.length),root=$("quizBody"),u=user();root.append(el("h2","","本课练习完成"),el("div","score",`${st.passed}/${st.total}`));let g=el("div","summary-grid");g.append(el("div","card",`首次正确率 ${st.firstRate}%`),el("div","card",`最终完成率 ${st.finalRate}%`),el("div","card",`重练 ${st.retries} 次`));root.append(g,el("h3","","需要巩固的内容"));for(const id of session.missed){let q=course.quiz.find(x=>x.id===id);if(q)root.append(el("article","card",q.prompt+" · "+q.explanation_zh))}let wids=new Set(course.quiz.filter(q=>session.missed.includes(q.id)).flatMap(q=>q.word_ids||[])),gids=new Set(course.quiz.filter(q=>session.missed.includes(q.id)).flatMap(q=>q.grammar_point_ids||[]));for(const w of course.words.filter(w=>wids.has(w.id)))root.append(el("div","card",w.lemma+" · "+w.meaning_zh));for(const g of course.grammar.filter(g=>gids.has(g.point_id)))root.append(el("div","card",g.point_id+" "+g.point_name+" · "+g.explanation_zh));if(!session.missed.length)root.append(note("全部首次答对"));local.set(key()+":lastSummary",{...st,date:Date.now(),missed:session.missed});$("quizFooter").append(button("完成学习",()=>{$("quiz").close();render()},"primary"));try{const next=(embeddedLesson||movieContext?.lessonPack)&&parent!==window&&parent.location.origin===location.origin&&parent.VideoStudyCatalog?.nextEpisode(course.course.id);if(next)$("quizFooter").append(button("学习下一集",()=>{parent.location.hash=parent.VideoStudyCatalog.lessonHref(next)},"primary"))}catch{}}
-function install(p,save=false){if(studyFullscreen)exitStudyFullscreen();if(running||VSAuto.active())throw Error("请先结束跟读");C.validate(p);course=p;try{subtitleOffset=Math.max(-30,Math.min(30,Number(localStorage.getItem(offsetKey()))||0))}catch{subtitleOffset=0}refreshSubtitlePreviews();active=-1;shadowIndex=0;session=null;tab="字幕";mobileSelected=0;mobileLoop=false;mobileToolsOpen=false;mobileUsageOpen.clear();mobileUsageFilter=false;$("title").textContent=`${p.course.title_en||""} · ${p.course.title_zh||""}`;$("meta").textContent=[p.course.series,p.course.source_content_id,p.course.cefr?"CEFR "+p.course.cefr:null,p.status==="published"?"正式课程":"审核测试版"].filter(Boolean).join(" · ");if(save&&!movieContext)local.set("vs-v1:imported",p);if(p.media?.video_url)setMedia(p.media.video_url);else if(p.media?.bilibili_url)setBiliSource(p.media.bilibili_url);$("sources").open=false;document.getElementById("vsPlayEpisode")?.remove();if(Number.isInteger(p.media?.segment_start_ms)&&Number.isInteger(p.media?.segment_end_ms)){const b=button("播放本集",()=>playRange(p.media.segment_start_ms,p.media.segment_end_ms),"primary");b.id="vsPlayEpisode";$("meta").after(b)}VSState.setCourse(p.course.id,()=>{if(!running&&!$("quiz").open&&tab!=="跟读")render()},s=>{$("syncStatus").textContent=s});render()}
+function install(p,save=false){if(studyFullscreen)exitStudyFullscreen();if(running||VSAuto.active())throw Error("请先结束跟读");C.validate(p);course=p;try{subtitleOffset=Math.max(-30,Math.min(30,Number(localStorage.getItem(offsetKey()))||0))}catch{subtitleOffset=0}refreshSubtitlePreviews();active=-1;shadowIndex=0;session=null;tab="字幕";mobileSelected=0;mobileLoop=false;mobileToolsOpen=false;mobileUsageOpen.clear();mobileUsageFilter=false;$("title").textContent=`${p.course.title_en||""} · ${p.course.title_zh||""}`;$("meta").textContent=[p.course.series,p.course.source_content_id,p.course.cefr?"CEFR "+p.course.cefr:null,p.status==="published"?"正式课程":"审核测试版"].filter(Boolean).join(" · ");if(save&&!movieContext)local.set("vs-v1:imported",p);if(p.media?.video_url)setMedia(p.media.video_url);else if(p.media?.bilibili_url)setBiliSource(p.media.bilibili_url);$("sources").open=false;document.getElementById("vsPlayEpisode")?.remove();if(!movieContext?.lessonPack&&Number.isInteger(p.media?.segment_start_ms)&&Number.isInteger(p.media?.segment_end_ms)){const b=button("播放本集",()=>playRange(p.media.segment_start_ms,p.media.segment_end_ms),"primary");b.id="vsPlayEpisode";$("meta").after(b)}VSState.setCourse(p.course.id,()=>{if(!running&&!$("quiz").open&&tab!=="跟读")render()},s=>{$("syncStatus").textContent=s});render()}
 function exportCourseDraft(){if(!course?.subtitles?.length)return notify("请先导入课程并获取字幕");if(course.subtitles.some(c=>!String(c.en||"").trim()))return notify("当前课件缺少英文字幕；请先导入英文字幕再导出标准课程草稿");const draft={schemaVersion:"1.0",status:"draft",course:course.course,media:movieContext?{}:animationContext?{}:course.media||{},sourceTracks:course.sourceTracks||{},subtitles:course.subtitles,words:course.words||[],grammar:course.grammar||[],quiz:course.quiz||[],quiz_fallbacks:course.quiz_fallbacks||[]};const blob=new Blob([JSON.stringify(draft,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=(course.course?.id||"video-study-draft")+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notify("课件草稿已导出；审核后再上传 R2")}
 async function load(url){let token=++loading;formalLessonLoading=embeddedLesson;formalLessonError="";if(embeddedLesson&&!course)render();try{const p=await window.VSStorage.readPack(url);if(token!==loading)return;formalLessonLoading=false;install(p);if(p.sourceTracks?.error)notify(p.sourceTracks.error);else if(!embeddedLesson)notify("课程已载入")}catch(e){if(token===loading){formalLessonLoading=false;if(embeddedLesson){formalLessonError=e.message||"课程读取失败";render();if(course)notify("课程更新失败，请重试")}else{$("sources").open=true;notify("课程加载失败："+e.message+"；请导入标准 JSON")}}}}
 
@@ -453,6 +453,34 @@ function hlsLanguage(track){
  return "";
 }
 function refreshRuntimeStatus(){if(!course)return;$("mediaStatus").textContent=trackStatus();if(viewingMode){$("viewSubtitleStatus").textContent=trackStatus();$("meta").textContent=trackStatus();$("viewSubtitleStatus").hidden=true;}render();}
+async function loadPublishedMovieSubtitles(target){
+ // The movie resource ID comes from the trusted same-origin player context.
+ // Wait for known course tracks before requesting missing HLS tracks.
+ const url=target.media?.video_url;
+ runtimeTrackState={en:"reading",zh:"reading"};refreshRuntimeStatus();
+ try{
+  const tracks=await VSStorage.readMovieTracks(movieContext.movieResourceId);
+  if(course!==target||course.media?.video_url!==url)return;
+  if(tracks){
+   const duration=Number.isFinite(landscapeDuration)&&landscapeDuration>0?landscapeDuration:movieContext.duration;
+   if(Number.isFinite(duration)&&duration>0&&tracks.end_ms>duration*1000+1000)throw Error("电影与已有字幕时间轴不一致");
+   for(const lang of ["en","zh"]){
+    if(tracks[lang].length&&!course.sourceTracks?.[lang]?.length)applyImportedCues(tracks[lang],lang);
+   }
+   for(const lang of ["en","zh"])if(tracks[lang].length)subtitleDiagnostics.push({language:lang,name:"R2已发布电影分集",status:"已复用 "+tracks.episodes+" 集（"+time(tracks.start_ms)+"–"+time(tracks.end_ms)+"）",count:tracks[lang].length});
+  }
+ }catch(e){if(course===target)notify("已有字幕读取失败，继续检测播放源字幕");}
+ finally{
+  animationTracksPending=false;
+  if(course===target&&course.media?.video_url===url){
+   for(const lang of ["en","zh"])runtimeTrackState[lang]=course.sourceTracks?.[lang]?.length?"loaded":"idle";
+   refreshRuntimeStatus();syncSubtitleTime(currentTime());
+   const missing=["en","zh"].some(lang=>!course.sourceTracks?.[lang]?.length);
+   if(nativeReady&&mediaType==="native-direct"&&missing){directSubtitleAttempt=1;requestNativeTracks()}
+   else if(!nativeActive&&missing&&/\.m3u8(?:[?#]|$)/i.test(url||""))void autoHlsTracks(url);
+  }
+ }
+}
 function trackStatus(){
  const en=course?.sourceTracks?.en?.length||course?.subtitles?.filter(c=>c.en).length||0,zh=course?.sourceTracks?.zh?.length||course?.subtitles?.filter(c=>c.zh).length||0;
  const status=(lang,n)=>n?n+"句":runtimeTrackState[lang]==="reading"?"读取中":runtimeTrackState[lang]==="error"?"转换失败":runtimeTrackState[lang]==="missing"?"未取得":"待检测";
@@ -510,7 +538,7 @@ $("studySheetClose").onclick=()=>$("studySheet").close();$("studySheet").addEven
  else{
   const back=document.querySelector(".study-back");back.href="#";back.setAttribute("aria-label","返回原嵌入播放器");back.onclick=e=>{e.preventDefault();nativeClose();movieContext.back();};
   const draft={schemaVersion:"1.0",status:"draft",course:movieContext.meta,media:{video_url:movieContext.url},sourceTracks:{en:[],zh:[]},subtitles:[],words:[],grammar:[],quiz:[],quiz_fallbacks:[]};
-  if(movieContext.lessonPack){const p=JSON.parse(JSON.stringify(movieContext.lessonPack));p.media={...p.media,video_url:movieContext.url};install(p);back.setAttribute("aria-label","返回分集目录");$("courseUrl").value=""}else{install(draft);$("meta").textContent="光影课堂 · "+trackStatus();$("viewSubtitleStatus").textContent=trackStatus();$("courseUrl").value="";}
+  if(movieContext.lessonPack){document.documentElement.classList.add("movie-study-lesson");const p=JSON.parse(JSON.stringify(movieContext.lessonPack));p.media={...p.media,video_url:movieContext.url};install(p);back.setAttribute("aria-label","返回分集目录");$("courseUrl").value=""}else{animationTracksPending=!!movieContext.movieResourceId;install(draft);$("meta").textContent="光影课堂 · "+trackStatus();$("viewSubtitleStatus").textContent=trackStatus();$("courseUrl").value="";if(animationTracksPending)void loadPublishedMovieSubtitles(course);}
  }
 }else{let url=new URLSearchParams(location.search).get("lesson")||"/data/video-study/three-kingdoms/C0013397.json";$("courseUrl").value=url;if(!embeddedLesson)render();let saved=local.get("vs-v1:imported",null);if(saved&&!new URLSearchParams(location.search).has("lesson")){try{install(saved)}catch{load(url)}}else load(url);}
 

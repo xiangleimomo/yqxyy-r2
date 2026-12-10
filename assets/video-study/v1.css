@@ -297,3 +297,9 @@
 .animation-watch-mode .study-cue .sf-karaoke-word{cursor:pointer}.animation-watch-mode .study-cue .is-karaoke-active{color:#7856a5;background:#eee5ff;border-radius:3px}
 .movie-watch-mode .study-heading small,.animation-watch-mode .study-heading small{display:none}
 @media(max-width:740px){.movie-watch-mode #app:not(.study-landscape) .header-actions,.animation-watch-mode #app:not(.study-landscape) .header-actions{display:none!important}}
+
+/* Film lessons use the native/system back action; the video starts at the top. */
+.movie-study-lesson #app>header{display:none!important}
+/* Highlight the active English sentence as a whole, not simulated word timing. */
+.movie-study-lesson .sub.active .en,.movie-watch-mode .sub.active .en{color:var(--purple)}
+.movie-study-lesson .sub.active .en .tok,.movie-watch-mode .sub.active .en .tok,.movie-study-lesson .sub.active .en .caption-word-mask.revealed .caption-mask-ink,.movie-watch-mode .sub.active .en .caption-word-mask.revealed .caption-mask-ink{color:inherit}
