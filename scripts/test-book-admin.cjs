@@ -77,7 +77,7 @@ const path = require('node:path');
       if (response.ok) assert.equal(response.headers.get('cache-control'), 'no-store');
     }
     let reading={data:{rows:[{id:'existing',title:'Updated',source_url:'https://u.pone.rs/newbook.pdf'},{id:'bad',source_url:'javascript:alert(1)'}],shelf:[]}};
-    const context={window:{ContentAdmin:{publicIndex:async()=>reading}},AbortSignal,console};
+    const context={window:{ContentAdmin:{publicIndex:async()=>reading}},AbortSignal,console,URL,location:{origin:'https://site.test',hash:'#/reading'}};
     vm.createContext(context);vm.runInContext(fs.readFileSync('js/books.js','utf8'),context);
     const books=await context.window.BookReader.library({getJSON:async()=>[{id:'existing',title:'Old',seriesIds:['test-series']},{id:'other',title:'Retained'}]});
     assert.equal(books.length,2);assert.equal(books[0].title,'Updated');assert.equal(books[1].title,'Retained');assert.equal(books[0].seriesIds[0],'test-series');
