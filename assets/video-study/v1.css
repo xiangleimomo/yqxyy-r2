@@ -295,3 +295,13 @@
 
 /* Formal lesson loading uses the existing content region; no authoring flash. */
 .lesson-load-state{padding:24px 16px;color:#777;text-align:center}.lesson-load-state button{margin-top:12px}.lesson-skeleton{display:grid;gap:13px;text-align:left}.lesson-skeleton-line{height:18px;width:94%;background:#ddd;border-radius:5px}.lesson-skeleton-line:nth-child(2){width:77%}.lesson-skeleton-line:nth-child(3){width:65%;height:13px;background:#e4e4e4}
+
+/* Watch modes intentionally do not expose empty formal teaching tabs. */
+.movie-watch-mode #tabs,.animation-watch-mode #tabs{display:none!important}
+#viewSubtitleStatus:not([hidden]){display:block;padding:10px 14px;background:#fff;color:#555;font-size:13px;flex:0 0 auto;border-bottom:1px solid #ddd}
+.animation-watch-caption{min-height:88px;padding:12px;text-align:center;background:#fff;border-radius:8px;line-height:1.6}
+.animation-watch-caption .en{font-size:20px;font-weight:600}.animation-watch-caption .zh{font-size:17px;color:#555}
+.animation-watch-caption .is-karaoke-active{color:#7856a5;background:#eee5ff;border-radius:3px}
+.animation-watch-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.animation-watch-actions button{flex:1 0 27%;min-height:40px}
+.movie-watch-mode .study-heading small,.animation-watch-mode .study-heading small{display:none}
+@media(max-width:740px){.movie-watch-mode #app:not(.study-landscape) .header-actions,.animation-watch-mode #app:not(.study-landscape) .header-actions{display:flex!important}.movie-watch-mode #app:not(.study-landscape) #settings,.animation-watch-mode #app:not(.study-landscape) #settings{display:block!important}}

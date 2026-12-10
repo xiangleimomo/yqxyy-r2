@@ -564,10 +564,13 @@ async renderLesson(seriesId, episodeId){
     window.YQXAnimationStudyContext={frame:child,url:choices[0].url,choices,animation:true,route:originalRoute,position:0,
       englishUrl:new URL(this.subtitleVttUrl(d),location.href).href,bilingualUrl:d.ep?.subtitleTracks?.englishChinese?new URL(d.ep.subtitleTracks.englishChinese,location.href).href:'',
       meta:{id:'animation-study-'+String(d.seriesId).replace(/[^a-zA-Z0-9_-]/g,'-')+'-'+d.episodeId,title_en:d.ep.title||'',title_zh:d.ep.titleZh||'',series:d.series.seriesTitleZh||d.series.seriesTitle||'动画故事',source_content_id:d.ep.sourceContentId||''},
+      wordData:{seriesId:d.seriesId,episodeId:d.episodeId,ep:{episodeId:d.ep.episodeId,sourceContentId:d.ep.sourceContentId,video:d.ep.video}},
+      modules:[...(d.ep.modules?.read?[['listenRead','听读']]:[]),...(d.ep.modules?.words||d.ep.modules?.vocabulary?[['words','单词'],['games','游戏']]:[]),...(d.ep.modules?.quiz?[['quiz','Quiz']]:[])],
+      openModule:async tab=>{if(window.YQXAnimationStudyContext?.frame!==child)return;window.YQXAnimationStudyContext=null;child.remove();host.classList.remove('video-study-shell','vs-study-landscape-shell');await this.render();this.openLearningModal(tab,d.seriesId,d.episodeId);},
       ready:()=>child.isConnected&&location.hash===originalRoute,
       failed:()=>{},back:close,complete:()=>this.markComplete(d.seriesId,d.episodeId,'watch')};
     this.disposeHlsPlayers(host);host.classList.add('video-study-shell');host.replaceChildren(child);
-    child.className='video-study-frame';child.title='动画故事 · 视频精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
+    child.className='video-study-frame';child.title='动画故事 · Watch 看视频';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
     child.src='/assets/video-study/?embed=1&animation=1';
     return true;
   },

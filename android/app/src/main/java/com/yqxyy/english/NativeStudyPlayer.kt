@@ -176,8 +176,23 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         if(ccTask?.isActive==true||(!en&&!zh))return
         val token=generation;val url=directUrl
         ccTask=scope.launch{
-            val result=withContext(Dispatchers.IO){HlsSubtitleReader().read(url,en,zh)}
-            if(token==generation&&directMode)emit(JSONObject().put("event","direct_cc").put("tracks",result.tracks).put("diagnostics",result.diagnostics))
+            for(lang in listOf("en","zh")){
+                if((lang=="en"&&!en)||(lang=="zh"&&!zh))continue
+                if(token!=generation||!directMode)return@launch
+                emit(JSONObject().put("event","direct_cc_begin").put("language",lang))
+                val result=withContext(Dispatchers.IO){HlsSubtitleReader().read(url,lang=="en",lang=="zh")}
+                if(token!=generation||!directMode)return@launch
+                val rows=result.tracks.optJSONObject(0)?.optJSONArray("cues")?:JSONArray()
+                var index=0
+                while(index<rows.length()){
+                    val chunk=JSONArray();val end=minOf(index+150,rows.length())
+                    while(index<end){chunk.put(rows.getJSONObject(index));index++}
+                    emit(JSONObject().put("event","direct_cc_chunk").put("language",lang).put("cues",chunk))
+                    yield()
+                    if(token!=generation||!directMode)return@launch
+                }
+                emit(JSONObject().put("event","direct_cc_end").put("language",lang).put("diagnostics",result.diagnostics))
+            }
         }
     }
     private fun load(bvid:String,part:Int) {
