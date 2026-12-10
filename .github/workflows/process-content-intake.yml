@@ -1,5 +1,11 @@
 name: Process R2 content intake
 on:
+  # Source task handoff only; public catalogue edits still require explicit request ID and apply.
+  schedule:
+    - cron: '12,42 * * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/process-content-intake.yml']
   workflow_dispatch:
     inputs:
       content_kind:
@@ -32,7 +38,7 @@ jobs:
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       CONTENT_REQUEST_ID: ${{ inputs.content_request_id }}
       CONTENT_KIND: ${{ inputs.content_kind }}
-      APPLY_CONTENT: ${{ inputs.apply }}
+      APPLY_CONTENT: ${{ github.event_name == 'schedule' && 'true' || (github.event_name == 'workflow_dispatch' && inputs.apply && 'true' || 'false') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -112,3 +112,9 @@
 - 新素材任务由 Actions 校验 Pone 原始文件，登记 GitHub `automation/video-study/inbox/<task_id>.json`。Dot 仅以 GitHub inbox、已审核 outbox 和 R2 正式索引判断制作、发布状态；原 ID 不变，不重复制课。旧 Supabase 任务表不是新任务来源。
 - 正式精学和整片字幕仍由独立的 GitHub Actions 校验、发布并读回 R2。只有 published_verified 或 already_published_verified 表示正式上架。
 - 维护冻结期间暂停 Dot、课程与字幕生产发布、旧数据库导出、APK 自动构建及 Netlify 部署。预检及测试允许执行。不得自行解除冻结；待用户验收新客户端、上传权限、个人归属、家长审核及徽章等兼容路径后，再统一恢复新发布链路。旧数据库表暂时保留，不删用户数据，不启用旧同步。
+
+## 恢复运行（V1.8.21 已实机确认）
+- 恢复新版 `Video Study reviewed course to R2`、`Publish original full-film subtitles to R2`、`Little Fox V2 Reviewed Outbox to R2`。只处理审核通过的源或课件；代码调整不触发重复发布。
+- `Process R2 content intake` 每小时第12、42分钟检查 R2 原始素材收件箱、验证 Pone 并登记 GitHub inbox；无任务不写 GitHub。电影、阅读、公告的正式变更仍按请求 ID 手动 dispatch，显式 apply=true；版本冲突不覆盖。工作流文件更新仅触发预检。
+- 旧 Supabase → R2 同步、旧目录导出、旧 AI 课程生成、历史批量修复继续暂停；旧表因旧网页兼容暂保留。Netlify 不部署；APK 仅显式授权构建。
+- Dot 恢复时只读新 GitHub inbox 与 R2 正式目录；原始素材登记、制作、审核、正式发布与读回验收分开。不得向旧 Supabase 内容表写入，不得手动写正式 R2，不得自动新增电影。

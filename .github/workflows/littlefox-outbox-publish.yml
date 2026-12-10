@@ -2,6 +2,7 @@ name: Little Fox V2 Reviewed Outbox to R2
 # No AI provider calls, no site build, no Netlify or Supabase interactions.
 on:
   push:
+    branches: [main]
     paths:
       - 'automation/littlefox-daily/publish-request.json'
       - 'automation/littlefox-daily/outbox/C*.json'
@@ -13,8 +14,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   reviewed_publish:
-    # Maintenance freeze: restore only after R2 single-source acceptance.
-    if: ${{ false }}
+    # Reviewed publications only; no legacy database export or website deployment.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

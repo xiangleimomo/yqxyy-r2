@@ -17,8 +17,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    # Maintenance freeze: restore only after R2 single-source acceptance.
-    if: ${{ false }}
+    # Reviewed publications only; no legacy database export or website deployment.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

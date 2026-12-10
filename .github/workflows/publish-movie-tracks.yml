@@ -3,9 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'automation/video-study/publish-movie-tracks.mjs'
       - 'automation/video-study/movie-subtitle-sources.json'
-      - '.github/workflows/publish-movie-tracks.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,8 +12,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    # Maintenance freeze: restore only after R2 single-source acceptance.
-    if: ${{ false }}
+    # Reviewed publications only; no legacy database export or website deployment.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
