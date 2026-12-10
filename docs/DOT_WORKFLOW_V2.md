@@ -1,0 +1,67 @@
+# Dot 工作流统一执行规范（V2.0 · R2 单一公共内容源）
+
+适用：Little Fox 日常增量课件、电影整片字幕、电影分集精学、B站视频精学、其他已支持的视频精学任务。生效依据：APP V1.8.21 已通过用户实机验收，GitHub 新发布工作流已经恢复；Dot 仍由用户通知恢复。本文优先于旧任务提示词中关于资源来源、任务登记和发布的冲突内容；不改变用户已审核的教学标准、授权范围和任务优先顺序。此规范不是新增任务或授权，也不自动恢复 Dot。
+
+## 1. 各平台职责（不可跨界）
+
+| 平台 | 职责 |
+|---|---|
+| R2 | 唯一正式公共内容源，资源与课程索引、课件、字幕、公开授权的内容收件箱 |
+| GitHub | 源码、规则、元数据 inbox / prepare-request / 已审核 outbox、验收报告 |
+| GitHub Actions | 验证来源、打包、正式发布 R2、读回验收 |
+| Pone | 经授权的原始字幕和素材文件 |
+| Supabase | 账号、权限、个人业务数据；旧公共内容表仅用于未升级网页的兼容，不是任务或发布依据 |
+| Dot/GPT | 按既有任务制作、核查、提交、跟踪验收，不代替正式发布器 |
+| Netlify / APK | 只在业主明确授权时部署或构建；日常内容更新不触发 |
+
+R2 公开基址：https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/
+- 影视：data/movie-library/v2/index.json（唯一正式影视目录，详情按 detail_path 读取）。
+- 精学：data/video-study/catalog-v2.json。
+- 整片原始字幕：data/video-study/movie-tracks/<movie_resource_id>/bundle.json。
+- Little Fox：data/series-list.json、data/<seriesId>/episodes.json 及同系列正式课件文件。
+- 阅读：data/reading/v2/index.json；公告：data/announcements/v1/index.json。
+- 旧静态影视系列文件仅作展示/旧 ID 兼容，不是另一份正式资源库。
+
+## 2. 恢复前的任务盘点
+
+1. 读取 main 最新本规范、R2_CONTENT_AUTHORITY.md、对应任务 README、既有用户审核的课程制作标准和现存任务记录。
+2. 对每个既有待办核对 GitHub inbox、prepare-requests、outbox、Actions 报告和 R2 正式索引；以实际读回为准，不依据旧聊天中的“已完成”字样或旧 Supabase 状态。
+3. 分类：待素材、待制作、待审核、待发布、预存待条件、发布已验证、失败待修复。已发布且一致的项目跳过；已完成课件但未发布的仅补发布或补关联；已有审核包不重做。没有任务或证据不足时如实报告，不制造任务。
+4. 同一电影系列只允许一个正在制作/发布的批次；同一 Little Fox 新 C-ID 一次只提交一个正式 outbox。先完成当前项读回，再按原有任务顺序继续。不同来源的任务不互相覆盖，禁止以并行推送造成 main 冲突。
+
+## 3. 视频精学素材进入 GitHub
+
+- 新 APP 经管理员鉴权提交授权原始素材，原始 en / zh / manifest 分开上传 Pone，元数据进入 R2 source 收件箱。Actions “Process R2 content intake” 每小时第12、42分钟核验 Pone 并登记 automation/video-study/inbox/<task_id>.json。
+- 只有合法且经过用户授权的原始素材才能上传。未经授权的素材、用户资料、凭据、私人草稿不得放入公开 R2、Pone 或 GitHub。禁止上传整部影片文件、重新托管影片或拼接分集字幕冒充整片字幕。
+- Dot 从 GitHub inbox 读取任务，不再查询 video_study_source_tasks。已有用户授权的 Pone 电影素材和已审核 outbox 可以继续使用，核验原始清单、来源和哈希，无需强制经 APP 再提交一遍。
+- 需要 prepare 时，由真实任务生成 automation/video-study/prepare-requests/<task_id>.json：schemaVersion:1、kind:"video_study_prepare_request"、authorized:true、task_id、course_id、title_zh、source_url、source_sha256、en_count、zh_count；字段从真实任务复制，不编造。
+- “Video Study collect Pone source for GPT” 自动采集或按请求路径重试；读取 video-study-prepared-<run_id>（保留7天）中的 prepared.json / aligned.json / aligned.txt。素材过期就重跑原请求，不能凭空补字幕。
+
+## 4. 电影精学：原片、整片字幕、分集三者独立
+
+- 正式电影身份 tmdb-movie-<TMDB ID>；只依据 R2 影视目录确认原片及关联。一个 TMDB 电影对应一个正式 ID。不得新增重复电影、修改电影分类、替换原播放线路或通过写旧数据库绕过阻塞。未找到正式原片，列明片名、TMDB ID 和待管理员处理事项；在授权、原始字幕版本已核验时可完成课件及预存，但不得冒充正式上架。
+- 整片字幕使用原始独立 EN/ZH 时间轴，明确正片/片尾覆盖范围、版本、字幕条数；绝不拼接分集或为了对齐改写原轨。原始字幕一旦验收即可独立登记 automation/video-study/movie-subtitle-sources.json（唯一 movie_resource_id；直接登记 authorized:true、reviewStatus:"approved"、task_id、source_url、source_sha256、en_count、zh_count、coverage，或引用已授权审核的 source_outbox）。保留其他电影注册项。Actions “Publish original full-film subtitles to R2” 发布并核验 bundle.json；核对完整原轨、ID、条数、哈希、覆盖范围，不需要等全部分集制作完。
+- 电影先按真实剧情划分完整片段，再按原始绝对毫秒时间制作分集课件。同一影片沿用既有 series_id；新系列按 film-tmdb<TMDB ID>，已有分集沿用原 course_id，新增分集按已有规则 vs-film-tmdb<TMDB ID>-epNN。所有分集保持同一 movie_resource_id、明确 episode_number / segment_start_ms / segment_end_ms；不切割、重新上传视频。
+- B站源身份 BV+分P；新任务采用 vs-bili-<小写BV>-p<分P>，已发布 ID 不改。电影素材主任务与分集课程 ID 区分，分集任务身份依现有协议派生。其他 HLS/儿童动画精学只使用已支持且经授权的来源，不自行发明新目录、协议或把 TV 剧集冒充电影。
+- 课程内容沿用现有审核标准：面向中国中小学生；词汇、短语、语法按用户既定范围及原文证据；词条首次出现及引用、语法知识点编号、字幕时间、翻译、跟读和测验结构严格按已审核规范。视频精学每节10道独立题，按用户已确认的题型与备用题规则及当前校验器，不机械凑题、不套用 Little Fox 五题标准；未核实的词频、CEFR、语法编号不杜撰。
+- 使用真实校验通过的 reviewed outbox：automation/video-study/outbox/<task_id>.json；保留原始授权、真实源 SHA256、审核状态和课程/分集字段。完整原始字幕不入 Git。发布器自动构建正式 en.json / zh.json / course.json；不手写正式 R2 对象。
+- “Video Study reviewed course to R2” 自动处理审核 outbox；失败时按原 outbox 路径重试，电影可按 series:<series_id> 批量顺序重试。不重做已验收课件、不重复提交触发、不强制覆盖。正式状态仅 published_verified / already_published_verified，另核对 R2 catalog-v2.json 与实际三个资源文件的 ID、时间、字幕及课程数据。staged_verified 表示预存未上架；partially_published_verified 需逐集核对，不能当整部完成。整片字幕独立以 full_film_subtitles_verified 及 R2 bundle 读回为准。
+
+## 5. Little Fox 日常更新
+
+- 使用现有 “Little Fox Collect Handoff for ChatGPT”（工作日北京时间15:03；15:13、15:23恢复检查）。采集器读取官网发布、验证源数据与 C-ID；以当前启用代码及真实 R2 集数连续性为准，不启动旧 AI 日常生成器、不擅自变更 C-ID 搜索策略。
+- 读取 automation/littlefox-daily/inbox/YYYY-MM-DD.json 的已验收素材包信息，及时获取 littlefox-source-<run_id> Artifact（保留1天）。ready_for_chatgpt 才制作；already_published 跳过；blocked / awaiting_video 如实报告并按原采集器重试；no_release_detected 不编造课程。
+- 按 Little Fox 原有课程及分级标准制作阅读、词汇、字幕关联与 Quiz。Quiz 遵循 docs/LITTLE_FOX_QUIZ_V2_STANDARD.md 与当前分级政策（不是视频精学十题制；不为原本不设 Quiz 的等级擅自补题）。保留官方 C-ID、绝对 episodeId 与来源证据。
+- 单个新课件提交 automation/littlefox-daily/outbox/Cxxxxxxx.json；schemaVersion:1、reviewStatus:"approved"、status:"ready_for_publish" 及完整既有 schema；由 “Little Fox V2 Reviewed Outbox to R2” 执行。不要复用旧 publish-request.json 的修复参数，日常不得 forceRepublish、repairVideo、repairStorybookIndex 或补历史缺集，除非该项明确获准。每次核验报告、R2 episodes.json 及对应课件；published_verified / already_published 仍需核实真实数据后才完成。
+- 旧 “Little Fox Daily Incremental Course to R2” 是暂停的历史工作流，不使用外部 AI API，不恢复旧机制。历史批量修复另行授权。
+
+## 6. 正式资源变更、错误及验收回执
+
+- 管理员的影视、绘本、公告编辑需通过新管理入口产生授权 R2 请求。当前仅按确切 content_kind + content_request_id 走 Process R2 content intake 手动 apply=true；先预检，版本冲突停止、刷新核对。Dot 不得替管理员批量上架或擅自 apply 非自身明确获准的资源变更。定时收件仅登记源任务，不发布公共目录变更。
+- 网络/素材丢失、哈希错误、版本冲突、授权不明、目录缺失均报告具体阶段和证据，不猜测、不伪造成功、不删除旧资源、不改用户个人数据、不进行无界重试。可安全重试同一已有请求；涉及业务数据或代码修复另报用户。
+- 每轮汇报：任务类型、电影/系列名称、正式 ID、原始字幕 EN/ZH 数量和覆盖、课件计划/已制作/已审核/正式发布/预存/失败数量、重复跳过数、Actions run URL、实际 R2 路径和读回结果、剩余任务及原因。状态必须可追溯，不只写“全部完成”。
+- 仅在 GitHub Actions 成功且 R2 实际读回一致时向用户报告正式发布；没有验证就标注未验收。不会因为修改文档或课程资源而触发 APK 构建、Netlify 部署或恢复旧 Supabase 同步。当前网页未升级，旧内容表保留兼容，禁止清表、复启旧同步及使用旧内容表作为生产权威。
+
+## 7. 恢复声明
+
+本规范只统一工作规则，不主动恢复任何 Dot 定时任务、不触发新的内容发布。收到用户恢复通知后，先更新现有任务指令，再逐个复核任务状态、按原有优先级恢复。旧提示词与本规范冲突之处以本规范为准；教学细则以用户此前确认的标准及当前 schema/校验器为准，不任意修改。

@@ -1,5 +1,7 @@
 # yqxyy · Little Fox 工作日自动增量制课（GitHub Actions → R2）
 
+> **历史方案，已暂停。** 现行执行规范为 [DOT_WORKFLOW_V2.md](./DOT_WORKFLOW_V2.md)：工作日15:03/15:13/15:23北京时间采集交接，GPT 制课审核，reviewed outbox 发布 R2。以下旧 AI API 生成器、14:00 定时与直接发布说明仅供追溯，不得恢复。
+
 生效规则：**网站前端代码、Netlify 部署、Supabase 数据库一律不参与日常制课同步**。本功能专门运行在 GitHub Actions 计算环境中，代码路径为 `automation/littlefox-daily/`，工作流为 `.github/workflows/littlefox-daily-r2.yml`。大文件使用已有的 Pone 托管方案，课程结构及索引在 R2。
 
 ## 执行时间、职责与存储

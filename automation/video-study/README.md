@@ -1,5 +1,8 @@
 # 视频精读 V2 — GitHub Actions 原始素材采集 → GPT 制课 → R2 发布
 
+> **当前执行入口（V1.8.21 恢复阶段）：** [Dot 工作流统一规范 V2.0](../../docs/DOT_WORKFLOW_V2.md)。涉及任务登记、数据源、发布、恢复状态，以新规范和当前启用的 GitHub Actions 为准；历史内容仅供追溯，不恢复旧流程。
+
+
 ## 总体原则
 - Pone 是原始字幕文件仓库：`source.json`, `en.json`、`zh.json` 分开存放。
 - Supabase 仅负责身份、权限和个人学习数据；旧 `video_study_source_tasks` 为迁移兼容，不再作为新素材任务入口。
@@ -93,7 +96,7 @@
 
 ## 动画大电影分集（Android 1.8.16）
 
-一部影片沿用光影课堂现有且已授权的影视资源 ID（例如实际 movie_library 记录 ID）；电影未公开时仍可制作、审核并预存已获公开存储授权的课件，但不可进入公开课程大厅，不要另建电影、复制临时 M3U8 或切割视频。所有分集在现有 R2 `data/video-study/catalog-v2.json` 中使用同一个 `movie_resource_id`、同一个 `series_id`、独立的 `vs-...` 课程 ID、`episode_number`、`segment_start_ms` 和 `segment_end_ms`（绝对毫秒）。正式包 `media.movie_resource_id` 与目录一致，`media.segment_start_ms/end_ms` 与目录一致，`course.series_id` 与目录一致；字幕及测验引用仍遵守原课程规范。发布工具接受 reviewed outbox 的 `movie_resource_id`，不会把素材中的临时直链写进正式包。客户端通过原电影播放入口取得当前线路，片源变化仅在原影视资源管理。先验证独立课件与字幕对象，再更新既有目录；不另建目录，不触发 Netlify。先核实电影剪辑版本与字幕时间轴一致。没有实际授权影片 ID 或正确字幕时不要上架。R2 公开桶中的未列入索引对象并非私密文件，只有经审核及明确授权的素材才允许预存。
+一部影片沿用光影课堂现有且已授权的影视资源 ID（R2 统一影视目录中的正式 tmdb-movie-ID）；电影未公开时仍可制作、审核并预存已获公开存储授权的课件，但不可进入公开课程大厅，不要另建电影、复制临时 M3U8 或切割视频。所有分集在现有 R2 `data/video-study/catalog-v2.json` 中使用同一个 `movie_resource_id`、同一个 `series_id`、独立的 `vs-...` 课程 ID、`episode_number`、`segment_start_ms` 和 `segment_end_ms`（绝对毫秒）。正式包 `media.movie_resource_id` 与目录一致，`media.segment_start_ms/end_ms` 与目录一致，`course.series_id` 与目录一致；字幕及测验引用仍遵守原课程规范。发布工具接受 reviewed outbox 的 `movie_resource_id`，不会把素材中的临时直链写进正式包。客户端通过原电影播放入口取得当前线路，片源变化仅在原影视资源管理。先验证独立课件与字幕对象，再更新既有目录；不另建目录，不触发 Netlify。先核实电影剪辑版本与字幕时间轴一致。没有实际授权影片 ID 或正确字幕时不要上架。R2 公开桶中的未列入索引对象并非私密文件，只有经审核及明确授权的素材才允许预存。
 
 ### 电影系列批量发布
 - 电影素材清单的 `meta.video` 可使用 `{"type":"movie","movie_resource_id":"真实电影资源ID"}`，不要求 M3U8；正式 outbox 的资源 ID 必须与素材清单一致。旧 B 站与 HLS 清单继续兼容。
@@ -101,7 +104,7 @@
 - Push 触发按整个 push 的提交范围读取新增或修改的 outbox，避免多提交批量推送遗漏。保留原有审核、SHA256、目录备份和读回校验。
 
 ### 电影资源未上架时的无阻塞交接
-- Dot 不再等待 `movie_library.published=true` 才制课或提交 outbox。原电影资源已存在、授权及字幕版本核对无误后，继续完成素材清单与审核课件，照常提交 main。不要为解除课件阻塞擅自发布原电影。
+- Dot 不再等待旧数据库记录才制课或提交 outbox。原电影资源已存在、授权及字幕版本核对无误后，继续完成素材清单与审核课件，照常提交 main。不要为解除课件阻塞擅自发布原电影。
 - Actions 复用原有正式 revision 路径上传并读回 en.json、zh.json、course.json；以 R2 v2 统一公开目录核实原电影可见。若未公开或目录查询失败，只报告 `staged_verified`，不修改公开课程索引，不展示给学生；这不是正式上架，也不代表线路实际可播放。
 - 原电影经管理员正常登记、通过 GitHub Actions 发布 R2 目录且版本/播放条件核对通过后，再重试同一系列 `series:<series_id>`；复用已验证的相同 revision，不重复制课、不重复写已有对象，再更新 catalog-v2.json。既有课程的离线状态不会被擅自改变。
 - 混合批次报告 `partially_published_verified`，每集分别返回真实状态。仅 `published_verified` / `already_published_verified` 表示已进入公开目录；`staged_verified` 表示预存成功、等待电影公开条件。
@@ -111,7 +114,7 @@
 - 管理员通过鉴权入口提交明确获公开授权的请求，写入 `data/content-intake/v1/{movie,source,reading,announcement}/`，不写入公共内容数据库。GitHub Actions `Process content intake` 默认预检，显式 apply 才执行正式发布、读回校验和回执；原始字幕由 Pone 保存。收件箱不等于公开上架，禁止写入用户身份、密钥、私有草稿或未授权内容。
 - 新素材任务由 Actions 校验 Pone 原始文件，登记 GitHub `automation/video-study/inbox/<task_id>.json`。Dot 仅以 GitHub inbox、已审核 outbox 和 R2 正式索引判断制作、发布状态；原 ID 不变，不重复制课。旧 Supabase 任务表不是新任务来源。
 - 正式精学和整片字幕仍由独立的 GitHub Actions 校验、发布并读回 R2。只有 published_verified 或 already_published_verified 表示正式上架。
-- 维护冻结期间暂停 Dot、课程与字幕生产发布、旧数据库导出、APK 自动构建及 Netlify 部署。预检及测试允许执行。不得自行解除冻结；待用户验收新客户端、上传权限、个人归属、家长审核及徽章等兼容路径后，再统一恢复新发布链路。旧数据库表暂时保留，不删用户数据，不启用旧同步。
+- 历史维护冻结已部分解除，当前状态见下节及统一规范；Dot 仍须用户通知恢复。旧数据库表暂时保留，不删用户数据，不启用旧同步。
 
 ## 恢复运行（V1.8.21 已实机确认）
 - 恢复新版 `Video Study reviewed course to R2`、`Publish original full-film subtitles to R2`、`Little Fox V2 Reviewed Outbox to R2`。只处理审核通过的源或课件；代码调整不触发重复发布。

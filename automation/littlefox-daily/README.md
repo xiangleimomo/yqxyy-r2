@@ -1,5 +1,9 @@
 # Little Fox incremental worker
 
+> **当前执行入口（V1.8.21 恢复阶段）：** [Dot 工作流统一规范 V2.0](../../docs/DOT_WORKFLOW_V2.md)。涉及任务登记、数据源、发布、恢复状态，以新规范和当前启用的 GitHub Actions 为准；历史内容仅供追溯，不恢复旧流程。
+
+**当前启用的是 `littlefox-collect-handoff.yml` + GPT 审核 + `littlefox-outbox-publish.yml`。下面 `run.mjs` / `littlefox-daily-r2.yml` 的 AI 生成器属于历史暂停方案，不再执行；当前采集算法以启用代码和实际源验证为准。**
+
 **Only scheduled GitHub Actions -> official current episodes -> verified lessons -> R2.** No Netlify build, Supabase queries, video rehosting, old 720p scanning, or repository data commits.
 
 Entrypoint: `node automation/littlefox-daily/run.mjs`.
