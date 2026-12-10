@@ -90,3 +90,7 @@
 - 从原生播放器全屏按钮或课程标题栏进入，沿用同一播放实例，不重新加载视频。Android 沉浸横屏退出及系统返回恢复原课程。
 - 字幕语言独立保存：双语、英文、中文、无字幕。无字幕时释放字幕区。左侧语速、四档字号、单句循环；底部上一句/下一句与收藏。原始英文及中文各按播放时钟查询；不强制拼接。
 - B站普通 iframe 若没有可靠原生联动，不进入学习全屏；不冒充支持。竖屏布局保持原样。
+
+## 动画大电影分集（Android 1.8.16）
+
+一部影片沿用光影课堂现有、已授权且已发布的影视资源 ID（例如实际 movie_library 记录 ID），不要另建电影、复制临时 M3U8 或切割视频。所有分集在现有 R2 `data/video-study/catalog-v2.json` 中使用同一个 `movie_resource_id`、同一个 `series_id`、独立的 `vs-...` 课程 ID、`episode_number`、`segment_start_ms` 和 `segment_end_ms`（绝对毫秒）。正式包 `media.movie_resource_id` 与目录一致，`media.segment_start_ms/end_ms` 与目录一致，`course.series_id` 与目录一致；字幕及测验引用仍遵守原课程规范。发布工具接受 reviewed outbox 的 `movie_resource_id`，不会把素材中的临时直链写进正式包。客户端通过原电影播放入口取得当前线路，片源变化仅在原影视资源管理。先验证独立课件与字幕对象，再更新既有目录；不另建目录，不触发 Netlify。先核实电影剪辑版本与字幕时间轴一致。没有实际授权影片 ID 或正确字幕时不要上架。

@@ -26,6 +26,7 @@ export function seriesMetadata(out,meta){
  if(out.series_title_en!==undefined){if(typeof out.series_title_en!=="string"||out.series_title_en.length>180)throw Error("Invalid series English title");result.series_title_en=out.series_title_en.trim()}
  if(out.series_cover_url!==undefined){if(typeof out.series_cover_url!=="string"||!(/^(https:\/\/|\/data\/)/).test(out.series_cover_url)||out.series_cover_url.length>2000)throw Error("Invalid series cover");result.series_cover_url=out.series_cover_url}}
  if(out.segment_start_ms!==undefined||out.segment_end_ms!==undefined){if(!result.series_id||!Number.isInteger(out.segment_start_ms)||!Number.isInteger(out.segment_end_ms)||out.segment_start_ms<0||out.segment_end_ms<=out.segment_start_ms||out.segment_end_ms>86400000||(meta.duration_seconds>0&&out.segment_end_ms>meta.duration_seconds*1000+1000))throw Error("Invalid episode segment");result.segment_start_ms=out.segment_start_ms;result.segment_end_ms=out.segment_end_ms}
+ if(out.movie_resource_id!==undefined){if(!C.movieResourceId(out.movie_resource_id)||!result.series_id||result.segment_start_ms===undefined||v.type==="bilibili")throw Error("Invalid shared movie resource");result.movie_resource_id=out.movie_resource_id}
  return result;
 }
 export function buildCourse(out,source){
@@ -45,7 +46,7 @@ export function buildCourse(out,source){
  if(!Array.isArray(words)||!words.length||words.length>10||!Array.isArray(grammar)||!grammar.length||!Array.isArray(quiz)||!quiz.length)throw Error('GPT teaching materials are incomplete');
  if(words.some(w=>!w.id||!w.meaning_zh||!['high','medium','low','unknown'].includes(w.frequency))||grammar.some(g=>!g.point_id)||quiz.some(q=>!q.id))throw Error('Incomplete teaching item');
  if(out.grammar_reference_version===1&&grammar.some(g=>typeof g.curriculum_point_id!=='string'||!g.curriculum_point_id.trim()||typeof g.curriculum_point_name!=='string'||!g.curriculum_point_name.trim()||typeof g.explanation_zh!=='string'||!g.explanation_zh.trim()))throw Error('Grammar point requires reviewed curriculum point ID, name and explanation');
- const media=m.meta.video.type==='bilibili'?{bilibili_url:m.meta.video.url}:{video_url:m.meta.video.url};
+ const media=series.movie_resource_id?{movie_resource_id:series.movie_resource_id}:m.meta.video.type==='bilibili'?{bilibili_url:m.meta.video.url}:{video_url:m.meta.video.url};
  const pack=C.validate({schemaVersion:'1.0',status:'published',course:{id:m.meta.course_id,title_zh:out.title_zh||m.meta.title_zh,title_en:out.title_en||m.meta.title_en,cefr:out.cefr,series:series.series_title_zh||'视频精学',category:m.meta.category,...series},media:{...media,...(series.segment_start_ms!==undefined?{segment_start_ms:series.segment_start_ms,segment_end_ms:series.segment_end_ms}:{})},subtitles,words,grammar,quiz,quiz_fallbacks,source:{task_id:m.task_id,manifest_url:out.source_url,manifest_sha256:out.source_sha256},review:{status:'approved',notes:out.reviewNotes}});
  for(const c of subtitles){if(!Array.isArray(c.highlights)||c.highlights.length>1||(c.highlights.length&&!C.getHighlight(c,words)))throw Error('Invalid word highlight '+c.id)}
  const finalZh=zh.length?zh:subtitles.map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c.zh}));
@@ -58,7 +59,7 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date()}){
  if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
  const source=await fetchSource(out.source_url,out.source_sha256,http),built=buildCourse(out,source);
  const oldRaw=await store.get(INDEX),index=parseIndex(oldRaw),old=index.courses.find(c=>c.id===out.course_id);
- const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
+ const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.movie_resource_id&&index.courses.some(c=>c.id!==out.course_id&&((c.series_id===grouping.series_id&&c.movie_resource_id&&c.movie_resource_id!==grouping.movie_resource_id)||(c.movie_resource_id===grouping.movie_resource_id&&c.series_id!==grouping.series_id))))throw Error("Shared movie resource must use one series");if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
  if(old&&old.course_path!==built.path&&out.expected_previous_path!==old.course_path)throw Error('Existing course revision differs; explicit expected_previous_path required');
  if(old&&old.course_path===built.path){
   for(const o of built.objects){if(await store.get(o.key)!==o.body)throw Error('Existing revision readback mismatch');if(publicRead)await publicRead(o.key,o.body)}

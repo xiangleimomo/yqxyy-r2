@@ -72,7 +72,7 @@ final class MovieNativeHandoff {
     }
     private static String key(JSONObject d){
         String route=d.optString("route"),host=d.optString("host");long revision=d.optLong("revision",-1);
-        if(!route.matches("#/movie/[A-Za-z0-9_.%-]{1,160}")||!host.matches("[A-Za-z0-9.-]{1,253}")||revision<0)return "";
+        if(!route.matches("#/movie/[A-Za-z0-9_.%-]{1,160}(?:/vs-[a-z0-9_-]{1,97})?")||!host.matches("[A-Za-z0-9.-]{1,253}")||revision<0)return "";
         if(!host.equals("embedbandit.com")&&!host.equals("vidrock.net")&&!(d.optBoolean("englishDub")&&host.equals("flixcloud.cc")))return "";
         return route+"|"+revision+"|"+host;
     }

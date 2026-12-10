@@ -525,6 +525,14 @@ window.MovieClassroom = {
     const usingBackup = index >= 0 && index < backups.length;
     const selectedChoice = direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
     const {url: sourceUrl, embedded} = this.playbackSource(movie, usingBackup ? backups[index] : false);
+    const sharedLesson=this.movieLesson?.route===location.hash&&this.movieLesson.id===id?this.movieLesson:null;
+    if(sharedLesson&&!embedded&&sourceUrl){
+      const child=document.createElement('iframe');child.className='video-study-frame';child.title='电影分集精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
+      const back=()=>{location.hash=sharedLesson.back;};
+      this.movieStudyContext={frame:child,url:new URL(sourceUrl,location.href).href,duration:null,position:sharedLesson.pack.media.segment_start_ms/1000,lessonPack:sharedLesson.pack,ready:()=>generation===this.generation,failed:()=>{if(generation===this.generation){this.cleanup();app.el().textContent='影片线路加载失败，请返回选集重试。';const a=document.createElement('a');a.href=sharedLesson.back;a.textContent='返回选集';app.el().append(a)}},back};
+      this.disposeHandoff=()=>{if(this.movieStudyContext?.frame===child)this.movieStudyContext=null;child.remove();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
+      child.src='/assets/video-study/?embed=1&movie=1';app.el().classList.add('video-study-shell');app.el().replaceChildren(child);return;
+    }
     const e = value => this.escape(app, value);
     const sourceControl = '';
     const directLink = !embedded && this.mediaUrl(sourceUrl) !== sourceUrl ? `<a class="btn secondary" href="${e(sourceUrl)}" target="_blank" rel="noopener noreferrer">直接打开播放</a>` : '';
@@ -589,6 +597,7 @@ window.MovieClassroom = {
         }
       };
       const handoffSource=production&&!embeddedOnly?embeddedAlternatives[providerIndex]:null;
+      if(sharedLesson){const back=document.createElement('a');back.href=sharedLesson.back;back.className='btn secondary';back.textContent='返回分集目录';app.el().append(back);}
       const handoff=(action,extra={})=>{if(!handoffSource?.autoHandoff)return;try{window.YQXMovieHandoff?.postMessage(JSON.stringify({action,route:location.hash,revision:generation,host:new URL(sourceUrl).hostname,englishDub:!!handoffSource.englishDub,tv:movie.mediaType==='tv',...extra}));}catch(e){}};
       // Use the real video-study screen with its existing native player slot,
       // subtitle clock and learning controls. Keep the embed until native ready.
@@ -634,10 +643,10 @@ window.MovieClassroom = {
             handoff('result',{offer,ok:true});
             return true;
           };
-          this.movieStudyContext={frame:child,url,duration,position,englishDub:!!handoffSource.englishDub,
+          this.movieStudyContext={frame:child,url,duration,position,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,
             subtitleLookup:{query:movie.mediaType==="tv"?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||""):(movie.title||movie.titleZh||""),year:movie.year||"",mediaType:movie.mediaType==="tv"?"tv":"movie",season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
             meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:handoffSource.label,english_dub:!!handoffSource.englishDub},
-            ready,failed,back:fallback};
+            ready,failed,back:sharedLesson?()=>{location.hash=sharedLesson.back;}:fallback};
           deadline=setTimeout(failed,18000);
           child.src='/assets/video-study/?embed=1&movie=1';app.el().append(child);
           return true;
@@ -853,7 +862,7 @@ window.MovieClassroom = {
   // Keep the entry route stable while switching episodes, including across seasons.
   watchOrigin:'', lastRoute:'', watchReturn:'', pendingEpisode:null,
   trackRoute(hash){
-    const previous=this.lastRoute;this.lastRoute=hash;
+    const previous=this.lastRoute;this.lastRoute=hash;if(this.movieLesson?.route!==hash)this.movieLesson=null;
     if(hash.startsWith('#/movie/')&&!previous.startsWith('#/movie/'))this.watchOrigin=previous;
     if(!hash.startsWith('#/movie/')){this.watchOrigin='';this.watchReturn='';this.pendingEpisode=null;}
   },

@@ -70,7 +70,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private fun adminRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment=="/video-study/admin"}==true
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
-    private fun movieRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/movie/[A-Za-z0-9_.%-]{1,160}"))==true}==true
+    private fun movieRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/movie/[A-Za-z0-9_.%-]{1,160}(?:/vs-[a-z0-9_-]{1,97})?"))==true}==true
     private fun animationRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/(?:series|lesson)/[A-Za-z0-9_-]+(?:/[0-9]+)?"))==true}==true
     private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && (u.fragment?.startsWith("/video-study/") == true || movieRoute() || animationRoute()) } == true
     private fun emit(data: JSONObject) { try { reply?.postMessage(data.toString()) } catch (_: Exception) {} }
