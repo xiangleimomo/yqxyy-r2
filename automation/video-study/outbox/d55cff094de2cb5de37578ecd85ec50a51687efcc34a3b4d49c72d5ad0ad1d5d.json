@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d55cff094de2cb5de37578ecd85ec50a51687efcc34a3b4d49c72d5ad0ad1d5d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb57800-ep16",
+      "title_zh": "新的家园",
+      "title_en": "A New Home",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/dfp1BZF7FxbBUyzHvMOI9t8NWDD.jpg",
+      "duration_seconds": 4885,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-57800"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/njkzwnou.json",
+        "sha256": "29983a3d1afd20ceff726b0c9dedf9ce4e38e73eca7380d772b2ba9aebc117b1",
+        "count": 1148
+      },
+      "zh": {
+        "url": "https://u.pone.rs/jiajjrvl.json",
+        "sha256": "5c781c5d23572fb7b5dafd88016d79a032d2dac2806f0dc54dd905b2dbf97c19",
+        "count": 1335
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d55cff094de2cb5de37578ecd85ec50a51687efcc34a3b4d49c72d5ad0ad1d5d",
+  "course_id": "vs-film-tmdb57800-ep16",
+  "source_sha256": "6b3079eeab5abd224976deef881ec36cf7b44f355d5d98fac1fc6f8b772ac2cc",
+  "cefr": "A2",
+  "title_zh": "新的家园",
+  "title_en": "A New Home",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-57800",
+  "series_id": "film-tmdb57800",
+  "series_title_zh": "冰河世纪4：大陆漂移",
+  "series_title_en": "Ice Age: Continental Drift",
+  "episode_number": 16,
+  "segment_start_ms": 4429466,
+  "segment_end_ms": 4719464,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00008": "当然。欢迎加入我们。",
+    "cue_00021": "等你俩下了这艘船，我希望你们俩",
+    "cue_00022": "好好玩。",
+    "cue_00037": "你们俩都会好好的。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "hero",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "英雄",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "hero",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hero",
+        "frq_rank": 1912,
+        "bnc_rank": 2477
+      },
+      "phonetic": "'hiәrәu",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1912,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "you bet",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "当然；没问题",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "You bet",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "you bet"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "thank you",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "谢谢你",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "Thank you",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "thank you"
+      },
+      "phonetic": "θæŋk ju:",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "check out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "去看看；考察一下",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "check this place out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "check out"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "can’t wait",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "等不及；迫不及待",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "can't wait",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "brave",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "勇敢的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "brave",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "brave",
+        "frq_rank": 4854,
+        "bnc_rank": 3800
+      },
+      "phonetic": "breiv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4854,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "explore",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "探索",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "explore",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "explore",
+        "frq_rank": 1594,
+        "bnc_rank": 1882
+      },
+      "phonetic": "ik'splɒ:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1594,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "deal",
+      "type": "word",
+      "pos": "interj.",
+      "meaning_zh": "说定了",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "Deal",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "deal",
+        "frq_rank": 674,
+        "bnc_rank": 595
+      },
+      "phonetic": "di:l",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 674,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "explanation_zh": "曼尼鼓励孩子们出去探索，should 是建议，不是过去时。后面的 go 和 explore 用原形。",
+      "pattern": "主语 + should + 动词原形"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "explanation_zh": "艾莉安慰曼尼，说两个孩子接下来会好好的。are going to be 表示对以后情况的判断。",
+      "pattern": "主语 + be + going to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w06",
+        "w07",
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "hero",
+          "zh": "英雄"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "brave",
+          "zh": "勇敢的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "explore",
+          "zh": "探索"
+        },
+        {
+          "id": "p4",
+          "word_id": "w03",
+          "en": "thank you",
+          "zh": "谢谢你"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "到了新地方后，有人迫不及待要 check this place out。他想做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "结账离开"
+        },
+        {
+          "id": "B",
+          "text": "把名字写在地图上"
+        },
+        {
+          "id": "C",
+          "text": "去现场看看这个新地方"
+        },
+        {
+          "id": "D",
+          "text": "把这个地方关起来"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "check out 有不同意思；这里跟新地方有关，表示去看看、探索一下。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "谈好探索和回来的时间后，桃子说 Deal. 这句是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "说定了"
+        },
+        {
+          "id": "B",
+          "text": "我还不想回答"
+        },
+        {
+          "id": "C",
+          "text": "我不同意"
+        },
+        {
+          "id": "D",
+          "text": "请再说慢一点"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这里 Deal 是口语中的同意，表示双方说定了。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "害羞的"
+        },
+        {
+          "id": "B",
+          "text": "着急的"
+        },
+        {
+          "id": "C",
+          "text": "勇敢的"
+        },
+        {
+          "id": "D",
+          "text": "礼貌的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "曼尼肯定路易帮助别人的勇气。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "brave",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "You bet"
+        },
+        {
+          "id": "B",
+          "text": "You set"
+        },
+        {
+          "id": "C",
+          "text": "Not yet"
+        },
+        {
+          "id": "D",
+          "text": "I forget"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "迭戈欣然接纳希拉，所以用 You bet 表示当然愿意。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You bet. Welcome to our herd.",
+        "answer": "You bet",
+        "start_char": 0,
+        "end_char": 7
+      },
+      "clip": {
+        "start_ms": 4445315,
+        "end_ms": 4447693
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "explain"
+        },
+        {
+          "id": "B",
+          "text": "explore"
+        },
+        {
+          "id": "C",
+          "text": "expect"
+        },
+        {
+          "id": "D",
+          "text": "export"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "曼尼建议他们出去探索。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You heard me.\nYou two should go out and explore.",
+        "answer": "explore",
+        "start_char": 40,
+        "end_char": 47
+      },
+      "clip": {
+        "start_ms": 4540702,
+        "end_ms": 4544039
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "奶奶夸希德这次救了人。You’re a ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "visitor"
+        },
+        {
+          "id": "B",
+          "text": "cook"
+        },
+        {
+          "id": "C",
+          "text": "tourist"
+        },
+        {
+          "id": "D",
+          "text": "hero"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "hero 是英雄；这里称赞希德挺身而出。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你们应该出去试试。”You should ___ outside and try.",
+      "options": [
+        {
+          "id": "A",
+          "text": "go"
+        },
+        {
+          "id": "B",
+          "text": "goes"
+        },
+        {
+          "id": "C",
+          "text": "going"
+        },
+        {
+          "id": "D",
+          "text": "to go"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "should 后直接跟 go 原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "想安慰朋友“事情接下来会好起来”。哪句正确？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Things were fine last week."
+        },
+        {
+          "id": "B",
+          "text": "Things are going to be fine."
+        },
+        {
+          "id": "C",
+          "text": "Things go there every day."
+        },
+        {
+          "id": "D",
+          "text": "Are things fine now?"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "are going to be 表示对未来情况的判断。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "explore：探索。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "explore",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "explore",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 explore 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "探索"
+        },
+        {
+          "id": "B",
+          "text": "英雄"
+        },
+        {
+          "id": "C",
+          "text": "当然；没问题"
+        },
+        {
+          "id": "D",
+          "text": "谢谢你"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "explore：探索。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00004": [
+      {
+        "word_id": "w01",
+        "surface": "hero",
+        "start_char": 9,
+        "end_char": 13
+      }
+    ],
+    "cue_00023": [
+      {
+        "word_id": "w06",
+        "surface": "brave",
+        "start_char": 9,
+        "end_char": 14
+      }
+    ],
+    "cue_00025": [
+      {
+        "word_id": "w07",
+        "surface": "explore",
+        "start_char": 40,
+        "end_char": 47
+      }
+    ],
+    "cue_00030": [
+      {
+        "word_id": "w08",
+        "surface": "Deal",
+        "start_char": 0,
+        "end_char": 4
+      }
+    ]
+  }
+}
