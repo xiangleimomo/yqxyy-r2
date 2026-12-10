@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {sourceTask,makeManifest,sha,validateManifest} from '../supabase/functions/video-study-source/protocol.mjs';
 import {makeHandler} from '../supabase/functions/video-study-source/handler.mjs';
-import {publish,INDEX,buildCourse,selectSeries} from '../automation/video-study/publish.mjs';
+import {publish,INDEX,buildCourse,selectSeries,checkPublicMovie} from '../automation/video-study/publish.mjs';
 const input={authorized:true,course_id:'vs-test',title_zh:'示例',title_en:'Sample',category:'英语学习',cefr_hint:'A2',cover_url:'',duration_seconds:2,video:{type:'bilibili',url:'https://www.bilibili.com/video/BV1234567890/?p=1'},en:[{start_ms:0,end_ms:1000,text:'Hello'}],zh:[]};
 const task=sourceTask(input),manifest=makeManifest(task,{en:'https://u.pone.rs/eng.json',zh:null}),raw=JSON.stringify(manifest);
 const out={schemaVersion:1,reviewStatus:'approved',authorized:true,task_id:task.task_id,course_id:'vs-test',source_url:'https://u.pone.rs/source.json',source_sha256:sha(raw),cefr:'A1',reviewNotes:'Checked original source and teaching references',zh_by_cue:{cue_00001:'你好'},words:[{id:'w1',lemma:'hello',meaning_zh:'你好',frequency:'unknown',primary_cue_id:'cue_00001',cue_ids:['cue_00001']}],grammar:[{point_id:'g1',point_name:'Greeting',cue_ids:['cue_00001']}],quiz:[{id:'q1',type:'meaning_mcq',prompt:'Choose the greeting meaning',cue_ids:['cue_00001'],options:[{id:'a',text:'你好'},{id:'b',text:'再见'},{id:'c',text:'谢谢'},{id:'d',text:'晚安'}],correct_option_ids:['a']}]};
@@ -91,3 +91,25 @@ test('formal publication rejects short or repeated quizzes',()=>{
  assert.throws(()=>selectSeries([...items,items[0]],'film-tmdb269149'));
  assert.throws(()=>selectSeries(items,'../outbox'));
  });
+
+test('unpublished movie stages verified objects without exposing it in catalogue; ready retry activates same revision',async()=>{
+ const id='tmdb-movie-269149',t=sourceTask({...input,video:{type:'movie',movie_resource_id:id}}),m=makeManifest(t,{en:'https://u.pone.rs/eng.json',zh:null}),raw=JSON.stringify(m);
+ const item={...out,task_id:t.task_id,source_sha256:sha(raw),movie_resource_id:id,series_id:'film-tmdb269149',series_title_zh:'测试电影',episode_number:1,segment_start_ms:0,segment_end_ms:1000};
+ const values=new Map(),writes=[],store={get:async k=>values.get(k)??null,put:async(k,v)=>{writes.push(k);values.set(k,v)}};
+ const http=async u=>new Response(u===item.source_url?raw:JSON.stringify(t.tracks.en));
+ const deps={store,http,publicRead:async(k,v)=>assert.equal(values.get(k),v)};
+ const first=await publish(item,{...deps,movieAvailability:async()=>({ready:false,reason:'movie_not_published_or_not_visible'})});
+ assert.equal(first.status,'staged_verified');assert.equal(first.catalog_updated,false);assert.equal(values.has(INDEX),false);assert.equal(writes.length,3);
+ const second=await publish(item,{...deps,movieAvailability:async()=>({ready:true})});
+ assert.equal(second.status,'published_verified');assert.equal(second.path,first.path);assert.equal(writes.length,4);assert.equal(JSON.parse(values.get(INDEX)).courses[0].movie_resource_id,id);
+ const third=await publish(item,{...deps,movieAvailability:async()=>({ready:true})});
+ assert.equal(third.status,'already_published_verified');assert.equal(writes.length,4);
+});
+test('public movie readiness fails closed for hidden, unavailable or missing playback sources',async()=>{
+ const id='tmdb-movie-269149',config={url:'https://example.supabase.co',key:'sb_publishable_fixture'};
+ const lookup=rows=>checkPublicMovie(id,{config,fetcher:async u=>{const q=new URL(u).searchParams;assert.equal(q.get('id'),'eq.'+id);assert.equal(q.get('published'),'eq.true');return Response.json(rows)}});
+ assert.deepEqual(await lookup([]),{ready:false,reason:'movie_not_published_or_not_visible'});
+ assert.deepEqual(await lookup([{id,published:true,playback_sources:[]}]),{ready:false,reason:'movie_no_playback_source'});
+ assert.deepEqual(await lookup([{id,published:true,playback_sources:[{}]}]),{ready:true});
+ assert.deepEqual(await checkPublicMovie(id,{config,fetcher:async()=>new Response('',{status:503})}),{ready:false,reason:'movie_lookup_unavailable'});
+});

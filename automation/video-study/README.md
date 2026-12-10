@@ -93,9 +93,15 @@
 
 ## 动画大电影分集（Android 1.8.16）
 
-一部影片沿用光影课堂现有、已授权且已发布的影视资源 ID（例如实际 movie_library 记录 ID），不要另建电影、复制临时 M3U8 或切割视频。所有分集在现有 R2 `data/video-study/catalog-v2.json` 中使用同一个 `movie_resource_id`、同一个 `series_id`、独立的 `vs-...` 课程 ID、`episode_number`、`segment_start_ms` 和 `segment_end_ms`（绝对毫秒）。正式包 `media.movie_resource_id` 与目录一致，`media.segment_start_ms/end_ms` 与目录一致，`course.series_id` 与目录一致；字幕及测验引用仍遵守原课程规范。发布工具接受 reviewed outbox 的 `movie_resource_id`，不会把素材中的临时直链写进正式包。客户端通过原电影播放入口取得当前线路，片源变化仅在原影视资源管理。先验证独立课件与字幕对象，再更新既有目录；不另建目录，不触发 Netlify。先核实电影剪辑版本与字幕时间轴一致。没有实际授权影片 ID 或正确字幕时不要上架。
+一部影片沿用光影课堂现有且已授权的影视资源 ID（例如实际 movie_library 记录 ID）；电影未公开时仍可制作、审核并预存已获公开存储授权的课件，但不可进入公开课程大厅，不要另建电影、复制临时 M3U8 或切割视频。所有分集在现有 R2 `data/video-study/catalog-v2.json` 中使用同一个 `movie_resource_id`、同一个 `series_id`、独立的 `vs-...` 课程 ID、`episode_number`、`segment_start_ms` 和 `segment_end_ms`（绝对毫秒）。正式包 `media.movie_resource_id` 与目录一致，`media.segment_start_ms/end_ms` 与目录一致，`course.series_id` 与目录一致；字幕及测验引用仍遵守原课程规范。发布工具接受 reviewed outbox 的 `movie_resource_id`，不会把素材中的临时直链写进正式包。客户端通过原电影播放入口取得当前线路，片源变化仅在原影视资源管理。先验证独立课件与字幕对象，再更新既有目录；不另建目录，不触发 Netlify。先核实电影剪辑版本与字幕时间轴一致。没有实际授权影片 ID 或正确字幕时不要上架。R2 公开桶中的未列入索引对象并非私密文件，只有经审核及明确授权的素材才允许预存。
 
 ### 电影系列批量发布
 - 电影素材清单的 `meta.video` 可使用 `{"type":"movie","movie_resource_id":"真实电影资源ID"}`，不要求 M3U8；正式 outbox 的资源 ID 必须与素材清单一致。旧 B 站与 HLS 清单继续兼容。
 - 在 R2 发布工作流的 `outbox_path` 输入 `series:film-tmdb269149` 可按集数顺序重试该系列已提交的所有正式 outbox。仅处理现有文件，缺失课件不会自动生成；遇到错误停止并记录已完成项。
 - Push 触发按整个 push 的提交范围读取新增或修改的 outbox，避免多提交批量推送遗漏。保留原有审核、SHA256、目录备份和读回校验。
+
+### 电影资源未上架时的无阻塞交接
+- Dot 不再等待 `movie_library.published=true` 才制课或提交 outbox。原电影资源已存在、授权及字幕版本核对无误后，继续完成素材清单与审核课件，照常提交 main。不要为解除课件阻塞擅自发布原电影。
+- Actions 复用原有正式 revision 路径上传并读回 en.json、zh.json、course.json；以公开 Supabase API 核实原电影可见且至少有播放线路记录。若未公开、无线路或查询失败，只报告 `staged_verified`，不修改公开课程索引，不展示给学生；这不是正式上架，也不代表线路实际可播放。
+- 原电影经管理员正常上架且版本/播放条件核对通过后，再重试同一系列 `series:<series_id>`；复用已验证的相同 revision，不重复制课、不重复写已有对象，再更新 catalog-v2.json。既有课程的离线状态不会被擅自改变。
+- 混合批次报告 `partially_published_verified`，每集分别返回真实状态。仅 `published_verified` / `already_published_verified` 表示已进入公开目录；`staged_verified` 表示预存成功、等待电影公开条件。

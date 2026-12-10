@@ -1,6 +1,7 @@
 import {readFile,writeFile,readdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
+import vm from 'node:vm';
 import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
@@ -56,18 +57,48 @@ export function buildCourse(out,source){
  pack.media.subtitle_tracks={en:'/'+base+'en.json',zh:'/'+base+'zh.json'};
  return {pack,base,objects:[{key:base+'en.json',body:JSON.stringify(tracks.en)},{key:base+'zh.json',body:JSON.stringify(tracks.zh)},{key:base+'course.json',body:JSON.stringify(pack)}],path:'/'+base+'course.json'};
 }
-export async function publish(out,{store,http=fetch,publicRead,now=new Date()}){
+// Course storage and public catalogue activation are separate. Public API uses
+// the same published-only movie lookup as the app; an unavailable lookup fails closed.
+export async function checkPublicMovie(id,{fetcher=fetch,config}={}){
+ if(!C.movieResourceId(id))throw Error('Invalid movie resource ID');
+ try{
+  if(!config){
+   const source=await readFile(new URL('../../js/supabase-config.js',import.meta.url),'utf8'),context={window:{}};
+   vm.runInNewContext(source,context,{timeout:1000});
+   const {url,publishableKey}=context.window.STORYFOX_SUPABASE||{};
+   config={url,key:publishableKey};
+  }
+  const {url,key}=config;
+  if(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(url||'')||!/^sb_publishable_[\w-]+$/.test(key||''))return {ready:false,reason:'movie_lookup_unavailable'};
+  const request=new URL('/rest/v1/movie_library',url);
+  request.searchParams.set('select','id,published,playback_sources');
+  request.searchParams.set('id','eq.'+id);
+  request.searchParams.set('published','eq.true');
+  const response=await fetcher(request.toString(),{headers:{apikey:key,Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});
+  if(!response.ok)return {ready:false,reason:'movie_lookup_unavailable'};
+  const rows=JSON.parse(await boundedText(response,1024*1024));
+  if(!Array.isArray(rows))return {ready:false,reason:'movie_lookup_unavailable'};
+  if(rows.length!==1||rows[0]?.id!==id||rows[0].published!==true)return {ready:false,reason:'movie_not_published_or_not_visible'};
+  if(!Array.isArray(rows[0].playback_sources)||!rows[0].playback_sources.length)return {ready:false,reason:'movie_no_playback_source'};
+  return {ready:true};
+ }catch{return {ready:false,reason:'movie_lookup_unavailable'}}
+}
+export async function publish(out,{store,http=fetch,publicRead,now=new Date(),movieAvailability=checkPublicMovie}){
  if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
  const source=await fetchSource(out.source_url,out.source_sha256,http),built=buildCourse(out,source);
  const oldRaw=await store.get(INDEX),index=parseIndex(oldRaw),old=index.courses.find(c=>c.id===out.course_id);
  const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.movie_resource_id&&index.courses.some(c=>c.id!==out.course_id&&((c.series_id===grouping.series_id&&c.movie_resource_id&&c.movie_resource_id!==grouping.movie_resource_id)||(c.movie_resource_id===grouping.movie_resource_id&&c.series_id!==grouping.series_id))))throw Error("Shared movie resource must use one series");if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
  if(old&&old.course_path!==built.path&&out.expected_previous_path!==old.course_path)throw Error('Existing course revision differs; explicit expected_previous_path required');
- if(old&&old.course_path===built.path){
+ const availability=grouping.movie_resource_id?await movieAvailability(grouping.movie_resource_id):{ready:true};
+ // Keep any existing public revision untouched when the movie is not ready.
+ // Reviewed and explicitly authorized course objects can still be stored and verified.
+ if(old&&old.course_path===built.path&&availability.ready===true){
   for(const o of built.objects){if(await store.get(o.key)!==o.body)throw Error('Existing revision readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
   if(publicRead)await publicRead(INDEX,oldRaw);
   return {status:'already_published_verified',task_id:out.task_id,path:built.path,course_id:out.course_id};
  }
  for(const o of built.objects){const prior=await store.get(o.key);if(prior!==null&&prior!==o.body)throw Error('Immutable revision conflict');if(prior===null)await store.put(o.key,o.body);if(await store.get(o.key)!==o.body)throw Error('R2 readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
+ if(availability.ready!==true)return {status:'staged_verified',reason:availability.reason||'movie_not_ready',task_id:out.task_id,course_id:out.course_id,movie_resource_id:grouping.movie_resource_id,path:built.path,objects:built.objects.length,catalog_updated:false};
  const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:out.segment_start_ms!==undefined?Math.ceil((out.segment_end_ms-out.segment_start_ms)/1000):meta.duration_seconds,...seriesMetadata(out,meta),course_path:built.path,featured:old?.featured||false,sort_order:old?.sort_order||0,status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
  if(oldRaw!==null){const backup='data/video-study/backups/catalog-'+sha(oldRaw).slice(0,20)+'.json';if(await store.get(backup)===null)await store.put(backup,oldRaw);if(await store.get(backup)!==oldRaw)throw Error('Catalog backup verification failed')}
  if(await store.get(INDEX)!==oldRaw)throw Error('Catalog changed during publication; retry');
@@ -104,7 +135,7 @@ async function main(){
    const out=JSON.parse(await readFile(path,'utf8'));if(!path.endsWith('/'+out.task_id+'.json'))throw Error('Outbox filename does not match task');
    const result=await publish(out,{store,publicRead});report.items.push(result);
   }
-  report.status='published_verified';
+  report.status=report.items.some(x=>x.status==='staged_verified')?(report.items.every(x=>x.status==='staged_verified')?'staged_verified':'partially_published_verified'):'published_verified';
  }catch(e){report.status='failed';report.error=String(e.message).replace(/https?:\/\/\S+/g,'[URL]').slice(0,400);process.exitCode=1}
  finally{await writeFile('/tmp/video-study-publish-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report))}
 }
