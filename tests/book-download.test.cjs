@@ -1,16 +1,14 @@
-const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const source=fs.readFileSync(require('node:path').join(__dirname,'../netlify/edge-functions/book-download.js'),'utf8').replace('export default async function','async function').replace('export const config','const config');
-(async()=>{
- let calls=[],status=200;
- const run=vm.runInNewContext(source+';bookDownload',{URL,Headers,Response,fetch:async(url,options)=>{calls.push({url,options});return new Response(options.method==='HEAD'?null:'%PDF-test',{status,headers:{'content-type':'application/pdf','content-length':'9'}});}});
- let r=await run(new Request('https://site.test/book-download/pdf-reading-test.pdf',{headers:{range:'bytes=0-20',cookie:'private'}}));
- assert.equal(r.status,200);assert.equal(await r.text(),'%PDF-test');
- assert.equal(calls[0].url,'https://u.pone.rs/zkaylinz.pdf');assert.equal(calls[0].options.headers,undefined,'Never forward Range or credentials');
- assert.equal(r.headers.get('content-type'),'application/pdf');
- r=await run(new Request('https://site.test/book-download/pdf-reading-test.pdf',{method:'HEAD'}));assert.equal(await r.text(),'');
- const before=calls.length;
- assert.equal((await run(new Request('https://site.test/book-download/unknown.pdf'))).status,404);
- assert.equal((await run(new Request('https://site.test/book-download/pdf-reading-test.pdf',{method:'POST'}))).status,405);assert.equal(calls.length,before);
- status=206;assert.equal((await run(new Request('https://site.test/book-download/pdf-reading-test.pdf'))).status,502);
- console.log('PASS: fixed-source complete download, no forwarded Range/cookies, HEAD, unknown book/method rejection and partial-upstream failure');
-})().catch(e=>{console.error(e);process.exitCode=1;});
+const {test}=require('node:test'),assert=require('node:assert/strict');
+test('R2 book relay reads unified shelf, respects hidden bundled and official IDs, never forwards credentials',async()=>{
+ const download=(await import('../netlify/edge-functions/book-download.js')).default,original=global.fetch;let calls=[],status=200,hidden=[],rows=[],fail=false;
+ global.fetch=async(url,options={})=>{calls.push({url:String(url),options});if(String(url).endsWith('/data/reading/v2/index.json'))return fail?new Response('',{status:503}):Response.json({schemaVersion:2,data:{rows,shelf:hidden.map(id=>({id,deleted:true}))}});return new Response(options.method==='HEAD'?null:'%PDF-test',{status,headers:{'content-type':'application/pdf','content-length':'9'}})};
+ const request=(id,options={})=>new Request('https://site.test/book-download/'+id+'.pdf',options);
+ try{
+  let r=await download(request('pdf-reading-test',{headers:{range:'bytes=0-20',cookie:'private'}}));assert.equal(r.status,200);assert.equal(await r.text(),'%PDF-test');assert.equal(calls[1].url,'https://u.pone.rs/zkaylinz.pdf');assert.equal(calls[1].options.headers,undefined);
+  rows=[{id:'new-book',source_url:'https://u.pone.rs/newbook.pdf'}];r=await download(request('new-book',{method:'HEAD'}));assert.equal(r.status,200);assert.equal(await r.text(),'');
+  hidden=['pdf-reading-test','littlefox-c0006421'];assert.equal((await download(request('pdf-reading-test'))).status,404);assert.equal((await download(request('littlefox-c0006421'))).status,404);
+  assert.equal((await download(request('unknown'))).status,404);assert.equal((await download(request('new-book',{method:'POST'}))).status,405);
+  fail=true;assert.equal((await download(request('new-book'))).status,502);fail=false;status=206;assert.equal((await download(request('new-book'))).status,502);
+  assert(!calls.some(x=>x.url.includes('supabase.co')));
+ }finally{global.fetch=original}
+});

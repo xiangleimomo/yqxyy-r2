@@ -19,8 +19,7 @@ function privateDB(env,fetcher){
   for(const [k,v] of Object.entries(params))url.searchParams.set(k,v);
   const r=await fetcher(url.toString(),{method,headers:{apikey:secret,Authorization:'Bearer '+secret,'Content-Type':'application/json',Prefer:prefer},...(body===undefined?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(10000)});
   if(!r.ok)throw Error('Private relationship operation failed HTTP '+r.status);
-  if(r.status===204)return [];
-  return r.json();
+  const raw=await r.text();return raw?JSON.parse(raw):[];
  };
 }
 export async function submitOwnedBook({env,fetcher,store,user,authorization,request}){
@@ -44,20 +43,40 @@ export async function submitOwnedBook({env,fetcher,store,user,authorization,requ
  const result=await intake(store,'reading',edit);
  return {request_id:result.id,status:'queued',book_id:id};
 }
+function reviewEdit(v,r){
+ const book=v.data.rows.find(x=>x.id===r.book_id);
+ if(!book||v.data.shelf.some(x=>x.id===r.book_id&&x.deleted))throw Error('正式 R2 书目不存在，请核对后处理');
+ const common={schemaVersion:1,authorized:true,expected_version:v.version};
+ if(r.kind==='delete')return publicRequest('reading',{...common,operation:'shelf',rows:[{id:r.book_id,deleted:true}]});
+ if(r.kind!=='edit')throw Error('Invalid private review kind');
+ const patch=Object.fromEntries(Object.entries(r.changes||{}).filter(([k])=>['title','title_zh','level','description','source_url','cover_url','audio_url','video_url'].includes(k)));
+ // Timestamp is from the stored request, not client or retry clock.
+ return publicRequest('reading',{...common,operation:'upsert',row:{...book,...patch,updated_at:r.created_at}});
+}
 export async function reviewBook({env,fetcher,store,user,request}){
  if(user?.app_metadata?.site_admin!==true||!uuid(request?.request_id))throw Error('Invalid admin review');
  const db=privateDB(env,fetcher),id=request.request_id,note=String(request.note||'').slice(0,1000);
- const [r]=await db('book_change_requests',{id:'eq.'+id,select:'id,book_id,kind,changes,status,publication_request_id,review_note'});
- if(!r||r.status!=='pending')throw Error('申请不存在或已处理');
+ const [r]=await db('book_change_requests',{id:'eq.'+id,select:'id,book_id,kind,changes,status,publication_request_id,review_note,created_at'});
+ if(!r)throw Error('申请不存在');
+ if(r.status!=='pending')return {status:r.status,request_id:r.publication_request_id||null};
  if(r.publication_request_id){
-  if(!isHash(r.publication_request_id))throw Error('Invalid private review reference');
-  const raw=await store.get(PREFIX+'receipts/'+r.publication_request_id+'.json');
-  if(raw===null)return {status:'queued',request_id:r.publication_request_id};
+  const ref=r.publication_request_id;
+  if(!isHash(ref))throw Error('Invalid private review reference');
+  const raw=await store.get(PREFIX+'receipts/'+ref+'.json');
+  if(raw===null){
+   const queued=await store.get(PREFIX+'reading/'+ref+'.json');
+   if(queued!==null){if(await digest(queued)!==ref)throw Error('审核请求哈希不一致');return {status:'queued',request_id:ref};}
+   const edit=reviewEdit(await current(fetcher),r);
+   if(await digest(JSON.stringify(edit))!==ref)throw Error('审核预留版本已变化，需要管理员检查未发布请求');
+   const staged=await intake(store,'reading',edit);
+   if(staged.id!==ref)throw Error('审核请求身份不一致');
+   return {status:'queued',request_id:ref};
+  }
   const receipt=JSON.parse(raw);
-  if(receipt.status!=='published_verified'||receipt.kind!=='reading'||receipt.request_id!==r.publication_request_id)throw Error('Invalid reading publication receipt');
-  const updated=await db('book_change_requests',{id:'eq.'+id,status:'eq.pending',publication_request_id:'eq.'+r.publication_request_id},'PATCH',{status:'approved',reviewed_at:new Date().toISOString()});
+  if(receipt.status!=='published_verified'||receipt.kind!=='reading'||receipt.request_id!==ref)throw Error('Invalid reading publication receipt');
+  const updated=await db('book_change_requests',{id:'eq.'+id,status:'eq.pending',publication_request_id:'eq.'+ref},'PATCH',{status:'approved',reviewed_at:new Date().toISOString()});
   if(updated.length!==1)throw Error('审核结果状态已变化');
-  return {status:'approved',request_id:r.publication_request_id};
+  return {status:'approved',request_id:ref};
  }
  if(request.finalize===true)return {status:'pending'};
  if(typeof request.approve!=='boolean')throw Error('请明确审核结果');
@@ -65,17 +84,10 @@ export async function reviewBook({env,fetcher,store,user,request}){
   const updated=await db('book_change_requests',{id:'eq.'+id,status:'eq.pending',publication_request_id:'is.null'},'PATCH',{status:'rejected',review_note:note,reviewed_at:new Date().toISOString()});
   if(updated.length!==1)throw Error('审核状态已变化');return {status:'rejected'};
  }
- const v=await current(fetcher),book=v.data.rows.find(x=>x.id===r.book_id);
- if(!book)throw Error('正式 R2 书目不存在，请核对后处理');
- const common={schemaVersion:1,authorized:true,expected_version:v.version};
- let edit;
- if(r.kind==='delete')edit={...common,operation:'shelf',rows:[{id:r.book_id,deleted:true}]};
- else if(r.kind==='edit'){
-  const patch=Object.fromEntries(Object.entries(r.changes||{}).filter(([k])=>['title','title_zh','level','description','source_url','cover_url','audio_url','video_url'].includes(k)));
-  edit={...common,operation:'upsert',row:{...book,...patch,updated_at:new Date().toISOString()}};
- }else throw Error('Invalid private review kind');
+ const edit=reviewEdit(await current(fetcher),r),ref=await digest(JSON.stringify(edit));
+ const updated=await db('book_change_requests',{id:'eq.'+id,status:'eq.pending',publication_request_id:'is.null'},'PATCH',{publication_request_id:ref,review_note:note});
+ if(updated.length!==1)throw Error('审核状态已变化，请刷新；未登记发布请求');
  const result=await intake(store,'reading',edit);
- const updated=await db('book_change_requests',{id:'eq.'+id,status:'eq.pending',publication_request_id:'is.null'},'PATCH',{publication_request_id:result.id,review_note:note});
- if(updated.length!==1)throw Error('审核状态已变化，请核对 R2 待处理请求');
- return {status:'queued',request_id:result.id};
+ if(result.id!==ref)throw Error('审核请求身份不一致');
+ return {status:'queued',request_id:ref};
 }

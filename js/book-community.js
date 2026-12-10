@@ -162,7 +162,7 @@ window.BookCommunity = {
     const [books, personal, requests] = await Promise.all([window.BookReader.shelfLibrary(app, true), window.SFCloud.client.from('book_personal').select('*').eq('user_id', uid), ['favorites','recent'].includes(mode) ? {data:[]} : window.SFCloud.client.from('book_change_requests').select('*').eq('user_id', uid).order('created_at', { ascending: false })]);
     if(window.SFCloud?.user?.id!==uid||location.hash!==route)return;
     if (personal.error || requests.error) throw new Error(personal.error?.message || requests.error.message);
-    const ownRequests=requests.data.filter(row=>books.some(book=>book.id===row.book_id));
+    const ownRequests=requests.data;
     const states = new Map(personal.data.map(row => [row.book_id, row])), e = value => this.e(app, value);
     for(const book of books){const local=this.localProgress(book.id),remote=states.get(book.id);if(local&&(!remote?.last_read_at||local.stamp>Date.parse(remote.last_read_at)))states.set(book.id,{...remote,last_read_at:new Date(local.stamp).toISOString(),last_page:local.page,last_cfi:local.cfi});}
     let shown = books.filter(book => mode === 'uploads' ? book.ownerId === uid : mode === 'favorites' ? states.get(book.id)?.favorite : mode === 'recent' ? states.get(book.id)?.last_read_at : book.ownerId === uid || states.has(book.id));
@@ -203,7 +203,7 @@ window.BookCommunity = {
     const { data, error } = await window.SFCloud.client.from('book_change_requests').select('*').eq('status','pending').order('created_at');
     if (error) throw error;
     const books = await window.BookReader.shelfLibrary(app,true), e = value => this.e(app,value);
-    const pending=data.filter(row=>books.some(book=>book.id===row.book_id));
+    const pending=data.filter(row=>row.publication_request_id||books.some(book=>book.id===row.book_id));
     const section = document.createElement('section'); section.className = 'book-review-list';
     section.innerHTML = `<h2>家长修改／删除申请 · ${pending.length}</h2>${pending.map(row => { const book = books.find(book => book.id===row.book_id); return `<article data-request="${e(row.id)}"><h3>${e(book?.titleZh || book?.title || row.book_id)}</h3><p>上传者：${e(book?.uploaderNickname)} · ${row.kind==='delete'?'申请删除':'申请修改'}</p><p>${e(row.reason)}</p>${row.kind==='edit'?`<pre>${e(JSON.stringify(row.changes,null,2))}</pre>`:''}<label>审核说明<input name="note" maxlength="1000"></label>${row.publication_request_id?'<button type="button" data-approve="true">核验发布回执</button>':'<button type="button" data-approve="true">通过并提交发布</button> <button type="button" data-approve="false">拒绝</button>'}<p role="status"></p></article>`; }).join('') || '<p>暂无待审核申请。</p>'}`;
     host.append(section);

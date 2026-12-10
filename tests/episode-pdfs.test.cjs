@@ -37,16 +37,17 @@ const path = require('node:path');
     let calls = [];
     global.fetch = async (url,options)=>{
       calls.push({url,options});
+      if(String(url).endsWith('/data/reading/v2/index.json'))return Response.json({schemaVersion:2,data:{rows:[],shelf:[]}});
       return new Response('%PDF-test',{headers:{'content-type':'application/pdf'}});
     };
     const response=await download(new Request('https://site.test/book-download/littlefox-c0006421.pdf',{headers:{cookie:'private',authorization:'Bearer private'}}));
     assert.equal(response.status,200); assert.equal(await response.text(),'%PDF-test');
-    assert.equal(calls.length,1);assert.equal(calls[0].url,'https://res.littlefox.com/en/supplement/load_pdf/C0006421');
-    assert.equal(calls[0].options.headers,undefined);
+    assert.equal(calls.length,2);assert.equal(calls[1].url,'https://res.littlefox.com/en/supplement/load_pdf/C0006421');
+    assert.equal(calls[1].options.headers,undefined);
     assert.equal((await download(new Request('https://site.test/book-download/littlefox-c0006421.pdf',{method:'POST'}))).status,405);
-    global.fetch=async()=>new Response('<html>not a PDF</html>',{headers:{'content-type':'text/html'}});
+    global.fetch=async url=>String(url).endsWith('/data/reading/v2/index.json')?Response.json({schemaVersion:2,data:{rows:[],shelf:[]}}):new Response('<html>not a PDF</html>',{headers:{'content-type':'text/html'}});
     assert.equal((await download(new Request('https://site.test/book-download/littlefox-c0006421.pdf'))).status,502);
-    global.fetch=async()=>new Response('<div>A PHP Error was encountered</div>',{headers:{'content-type':'application/pdf'}});
+    global.fetch=async url=>String(url).endsWith('/data/reading/v2/index.json')?Response.json({schemaVersion:2,data:{rows:[],shelf:[]}}):new Response('<div>A PHP Error was encountered</div>',{headers:{'content-type':'application/pdf'}});
     assert.equal((await download(new Request('https://site.test/book-download/littlefox-c0000108.pdf'))).status,404,'A mislabeled PHP error is not a PDF');
   } finally { global.fetch=originalFetch; }
   console.log(`PASS: ${rows.length} episode/content-ID mappings, verified-only library, deduplication, and fixed-origin PDF relay`);
