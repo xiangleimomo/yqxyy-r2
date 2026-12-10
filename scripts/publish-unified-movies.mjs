@@ -51,9 +51,11 @@ export function buildCatalogue(rows,config){
  const body=JSON.stringify({schemaVersion:2,version:digest(JSON.stringify(data)),...data});
  return {body,objects,movies:movies.length,total:rows.length,shows:shows.size};
 }
-export async function publishCatalogue({store,rows,config,publicRead}){
+export async function publishCatalogue({store,rows,config,publicRead,verifyAll=true}){
  const built=buildCatalogue(rows,config),old=await store.get(INDEX);
  if(old!==null){const v=JSON.parse(old);if(v.schemaVersion!==2||!Number.isSafeInteger(v.total)||built.total<Math.floor(v.total*.75))throw Error('Unexpected catalogue change; refusing overwrite')}
+ // Scheduled checks avoid re-reading all immutable objects when the exact released index is unchanged.
+ if(!verifyAll&&old===built.body){if(publicRead)await publicRead(INDEX,built.body);return {status:'unchanged_verified',total:built.total,movies:built.movies,shows:built.shows,objects:built.objects.length,version:JSON.parse(built.body).version}}
  for(const obj of built.objects){const before=await store.get(obj.key);if(before!==null&&before!==obj.body)throw Error('Immutable catalogue object conflict');if(before===null)await store.put(obj.key,obj.body);if(await store.get(obj.key)!==obj.body)throw Error('Catalogue detail readback mismatch');if(publicRead)await publicRead(obj.key,obj.body)}
  if(old!==built.body){
   if(old!==null){const backup='data/movie-library/v2/backups/'+digest(old)+'.json';if(await store.get(backup)===null)await store.put(backup,old);if(await store.get(backup)!==old)throw Error('Backup verification failed')}
@@ -77,6 +79,6 @@ async function main(){
   for(let n=0;n<3;n++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+digest(body).slice(0,20),{signal:AbortSignal.timeout(25000),cache:'no-store'});if(r.ok&&await r.text()===body)return}catch{}}
   throw Error('Public R2 catalogue readback failed '+key);
  };
- console.log('UNIFIED_MOVIE_CATALOGUE '+JSON.stringify(await publishCatalogue({store,rows,config,publicRead})));
+ console.log('UNIFIED_MOVIE_CATALOGUE '+JSON.stringify(await publishCatalogue({store,rows,config,publicRead,verifyAll:process.env.GITHUB_EVENT_NAME!=='schedule'})));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await main();

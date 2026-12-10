@@ -102,8 +102,8 @@
 
 ### 电影资源未上架时的无阻塞交接
 - Dot 不再等待 `movie_library.published=true` 才制课或提交 outbox。原电影资源已存在、授权及字幕版本核对无误后，继续完成素材清单与审核课件，照常提交 main。不要为解除课件阻塞擅自发布原电影。
-- Actions 复用原有正式 revision 路径上传并读回 en.json、zh.json、course.json；以公开 Supabase API 核实原电影可见且至少有播放线路记录。若未公开、无线路或查询失败，只报告 `staged_verified`，不修改公开课程索引，不展示给学生；这不是正式上架，也不代表线路实际可播放。
-- 原电影经管理员正常上架且版本/播放条件核对通过后，再重试同一系列 `series:<series_id>`；复用已验证的相同 revision，不重复制课、不重复写已有对象，再更新 catalog-v2.json。既有课程的离线状态不会被擅自改变。
+- Actions 复用原有正式 revision 路径上传并读回 en.json、zh.json、course.json；以 R2 v2 统一公开目录核实原电影可见。若未公开或目录查询失败，只报告 `staged_verified`，不修改公开课程索引，不展示给学生；这不是正式上架，也不代表线路实际可播放。
+- 原电影经管理员正常登记、通过 GitHub Actions 发布 R2 目录且版本/播放条件核对通过后，再重试同一系列 `series:<series_id>`；复用已验证的相同 revision，不重复制课、不重复写已有对象，再更新 catalog-v2.json。既有课程的离线状态不会被擅自改变。
 - 混合批次报告 `partially_published_verified`，每集分别返回真实状态。仅 `published_verified` / `already_published_verified` 表示已进入公开目录；`staged_verified` 表示预存成功、等待电影公开条件。
 
 ## 统一公开资源规则（R2 v2）
@@ -111,3 +111,5 @@
 - 新版课程 `Video Study reviewed course to R2` 唯一负责正式课件上传，读取 R2 统一目录检查 `movie_resource_id`；不再要求 Supabase 的电影记录或特定播放源数量。目录未就绪可保留已授权、已核验的课件预存，不进入课程大厅。
 - 原始完整字幕从 Pone 清单直接独立发布，不需要已发布分集。登记 `movie-subtitle-sources.json`：movie_resource_id、source_url、source_sha256、task_id、authorized:true、reviewStatus:approved、en_count、zh_count、coverage；旧 source_outbox 引用兼容。只有真实且经授权的整片字幕可以登记。GitHub Actions 校验并上传 R2，APP 不写 R2。
 - 新增或修改电影后先完成 R2 目录同步读回，然后以 `tmdb-movie-数字` 提交素材。正式资源不可用时返回具体错误，勿另造电影或重复制作课程。播放配置随目录发布更新；不再绕过 R2 直接用管理数据库供普通用户浏览。
+
+- 影视管理后台保存后，目录同步工作流每小时第17分钟自动核查；索引未改变时只读回总索引，不重复上传详情。急需发布可手动运行同一工作流。未通过读回验证不算正式发布。旧版客户端及旧目录仅保留兼容，课程发布及新版 APP 均以 R2 v2 为准。

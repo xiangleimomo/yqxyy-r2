@@ -16,3 +16,11 @@ test('detail objects verified before index, no repeated write on unchanged data'
  assert.equal((await publishCatalogue(args)).status,'verified');assert.equal(writes.at(-1),INDEX);
  const n=writes.length;await publishCatalogue(args);assert.equal(writes.length,n);
 });
+
+test('scheduled unchanged export reads and verifies only the released index',async()=>{
+ const m=new Map(),gets=[],writes=[],store={get:async k=>{gets.push(k);return m.get(k)??null},put:async(k,b)=>{writes.push(k);m.set(k,b)}};
+ const args={store,rows:[film,tv],config};
+ await publishCatalogue(args);gets.length=0;writes.length=0;
+ const checked=[];const result=await publishCatalogue({...args,verifyAll:false,publicRead:async(k,b)=>{checked.push(k);assert.equal(m.get(k),b)}});
+ assert.equal(result.status,'unchanged_verified');assert.deepEqual(gets,[INDEX]);assert.deepEqual(checked,[INDEX]);assert.equal(writes.length,0);
+});

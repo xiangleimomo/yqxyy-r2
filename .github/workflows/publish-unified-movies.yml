@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths: ['scripts/publish-unified-movies.mjs', 'tests/unified-movie-catalogue.test.mjs', '.github/workflows/publish-unified-movies.yml']
   workflow_dispatch:
+  # Admin changes are exported hourly. No APK or Netlify build on this schedule.
+  schedule:
+    - cron: '17 * * * *'
 permissions:
   contents: read
 concurrency:
