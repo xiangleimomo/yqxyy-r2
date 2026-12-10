@@ -36,8 +36,12 @@ import android.widget.Toast;
 
 public class MainActivity extends Activity {
     private static final int PICK_FILE = 1201;
-    private static final String UPDATE_URL =
+    private static final String PRODUCTION_UPDATE_URL =
+        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-app-latest";
+    private static final String LAB_UPDATE_URL =
         "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-native-movie-lab-v1.8.4-lab2";
+    private static final String UPDATE_URL = "com.yqxyy.english.movielab".equals(BuildConfig.APPLICATION_ID)
+        ? LAB_UPDATE_URL : PRODUCTION_UPDATE_URL;
 
     public class UpdateBridge {
         @JavascriptInterface public boolean supportsDlna() { return true; }

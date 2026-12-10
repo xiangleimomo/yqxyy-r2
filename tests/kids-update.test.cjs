@@ -31,5 +31,8 @@ test('Android version bridge is read-only except for a trusted release URL',()=>
   assert.match(java,/@JavascriptInterface public String getVersionName/);
   assert.match(java,/@JavascriptInterface public String getBuildSha/);
   assert.match(java,/github\.com\/xiangleimomo\/yqxyy-r2\/releases\/tag\/android-app-latest/);
+  assert.match(java,/github\.com\/xiangleimomo\/yqxyy-r2\/releases\/tag\/android-native-movie-lab-v1\.8\.4-lab2/);
+  assert.match(java,/"com\.yqxyy\.english\.movielab"\.equals\(BuildConfig\.APPLICATION_ID\)\s*\? LAB_UPDATE_URL : PRODUCTION_UPDATE_URL/);
+  assert.match(gradle,/applicationIdSuffix '\.movielab'/);
   assert.match(gradle,/APP_BUILD_SHA/);
 });
