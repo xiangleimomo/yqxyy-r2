@@ -10,5 +10,19 @@ function parseHlsSubtitleTracks(text,baseUrl){const rows=[];for(const line of St
 function parseHlsSegments(text,baseUrl){const rows=[];let duration=null,offset=0;for(const line of String(text||"").split(/\r?\n/).map(x=>x.trim()).filter(Boolean)){if(line.startsWith("#EXTINF:")){duration=Number(line.slice(8).split(",")[0]);continue}if(line.startsWith("#"))continue;if(duration==null)continue;try{rows.push({url:new URL(line,baseUrl).href,duration,offset});offset+=duration}catch{}duration=null}return rows}
 function mergeEnglishCues(existing,imported,prefix="import"){const old=Array.isArray(existing)?existing:[],used=new Set();const next=(imported||[]).map((cue,i)=>{let best=null,bestScore=0;for(const previous of old){if(!previous.id||used.has(previous.id))continue;const overlap=Math.max(0,Math.min(previous.end_ms,cue.end_ms)-Math.max(previous.start_ms,cue.start_ms));const shorter=Math.max(1,Math.min(previous.end_ms-previous.start_ms,cue.end_ms-cue.start_ms));const delta=Math.abs(previous.start_ms-cue.start_ms);const score=overlap>0?1+overlap+overlap/shorter*.001:delta<=350?.5-delta/1000:0;if(score>bestScore){best=previous;bestScore=score}}if(best){used.add(best.id);return{...best,start_ms:cue.start_ms,end_ms:cue.end_ms,en:cue.text,highlights:[]}}return{id:prefix+"_"+String(i+1).padStart(5,"0"),start_ms:cue.start_ms,end_ms:cue.end_ms,en:cue.text,zh:"",highlights:[]}});const retained=old.filter(c=>!used.has(c.id));return[...next,...retained].sort((a,b)=>a.start_ms-b.start_ms)}
 function pairCues(english,chinese){return (english||[]).map(c=>{const matches=(chinese||[]).filter(z=>Math.min(c.end_ms,z.end_ms)-Math.max(c.start_ms,z.start_ms)>40);return{start_ms:c.start_ms,end_ms:c.end_ms,en:c.text,zh:[...new Set(matches.map(z=>z.text))].join("\n"),highlights:[]}})}
-const api={parseTime,parseText,normalizeJSON,identifySource,parseHlsAttributes,parseHlsSubtitleTracks,parseHlsSegments,pairCues,mergeEnglishCues};root.VSMediaCore=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
+function normalizeRuntimeTrack(rows){
+ const seen=new Set(),out=[];
+ for(const c of Array.isArray(rows)?rows:[]){
+  const start=Number(c.start_ms),end=Number(c.end_ms),text=String(c.text||"").trim();
+  if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start<0||end<=start||!text||text.length>4000)continue;
+  const key=start+"|"+end+"|"+text;if(seen.has(key))continue;seen.add(key);out.push({start_ms:start,end_ms:end,text});
+ }
+ return out.sort((a,b)=>a.start_ms-b.start_ms||a.end_ms-b.end_ms).slice(0,20000);
+}
+function runtimeSubtitles(en,zh,previews){
+ en=normalizeRuntimeTrack(en);zh=normalizeRuntimeTrack(zh);
+ const paired=previews(en,zh);
+ return (en.length?en:zh).map((c,i)=>({id:(en.length?"runtime_en_":"runtime_zh_")+c.start_ms+"_"+i,start_ms:c.start_ms,end_ms:c.end_ms,en:en.length?c.text:"",zh:en.length?paired[i]||"":c.text,highlights:[]}));
+}
+const api={parseTime,parseText,normalizeJSON,identifySource,parseHlsAttributes,parseHlsSubtitleTracks,parseHlsSegments,pairCues,mergeEnglishCues,normalizeRuntimeTrack,runtimeSubtitles};root.VSMediaCore=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

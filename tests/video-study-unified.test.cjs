@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=183c/);
+ assert.match(html,/v1\.css\?v=[A-Za-z0-9_-]+/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -91,7 +91,7 @@ test('Dual captions use the independent source clock even within one English cue
  assert.equal(C.subtitleTextAt(zh,799),'甲');assert.equal(C.subtitleTextAt(zh,800),'乙');assert.equal(C.subtitleTextAt(zh,1900),'');
  assert.equal(C.samePrimaryTrack(C.projectSubtitles(en,zh),en),true);
  assert.match(app,/syncSourceChinese\(t,i\);if\(i===active\)return/);
- assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
+ assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,\(t-subtitleOffset\)\*1000\)/);
  assert.match(storage,/root\.VSCore\.samePrimaryTrack\(pack\.subtitles,en\.value\)/);
  assert.match(storage,/sourceTracks\.zh=\[\]/);
 });
@@ -139,7 +139,7 @@ test('Opt-in landscape study retains the native player, dual clock and Android b
  assert.match(native,/v\.setFullscreenButtonClickListener/);
  assert.match(main,/\.subtitle-page-fullscreen,\.vs-study-landscape-shell/);
  assert.match(app,/const modes=\["both","en","zh","none"\]/);
- assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
+ assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,\(t-subtitleOffset\)\*1000\)/);
  assert.match(app,/landscapeLoopIndex>=0&&mobilePlaying\(\)/);
  assert.match(app,/bridge\.requestVideoFullscreen\(true\)/);
  assert.match(app,/bridge\.requestVideoFullscreen\(false\)/);
@@ -177,4 +177,51 @@ test('Published lesson uses cached catalogue and never flashes course import',()
  assert.match(storage,/packFlights\.get\(path\)/);
  assert.match(storage,/root\.parent\.VSStorage\.readPack\(path\)/);
  assert.match(storage,/while\(packCache\.size>6\)/);
+});
+
+ test('Viewing mode keeps full teaching tabs only for formal courses and uses a dedicated runtime status',()=>{
+ const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css');
+ assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
+ assert.match(app,/M\.runtimeSubtitles\(course\.sourceTracks\.en,course\.sourceTracks\.zh,C\.subtitlePreviews\)/);
+ assert.match(html,/id="viewSubtitleStatus"/);
+ assert.match(css,/\.movie-watch-mode #tabs,\.animation-watch-mode #tabs\{display:flex\}/);
+ });
+
+test('Fullscreen captions float over the stable full-height video; settings and exit are unique',()=>{
+ const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css'),native=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
+ const rail=html.match(/<aside id="landscapeRail"[\s\S]*?<\/aside>/)[0];
+ assert.equal((rail.match(/<button /g)||[]).length,5);assert.doesNotMatch(rail,/landscapeExit/);
+ assert.match(html,/<aside id="landscapeActions"[^>]*>[\s\S]*?id="landscapeSettings"[\s\S]*?id="landscapeExit"/);
+ assert.equal((html.match(/id="landscapeExit"/g)||[]).length,1);
+ assert.match(css,/#app\.study-landscape #landscapeCaptions\{position:absolute;z-index:1/);
+ assert.match(css,/grid-template-rows:minmax\(0,1fr\);/);
+ assert.doesNotMatch(css,/grid-template-rows:minmax\(0,1fr\) auto/);
+ assert.match(app,/\["landscapeOffset","offset"\]/);assert.match(app,/captionEn:.*captionZh:/);
+ assert.match(native,/v\.overlayFrameLayout/);assert.match(native,/refreshFloatingCaptions\(v,d,width,height\)/);
+ assert.match(native,/v\.setFullscreenButtonClickListener\(null\)/);
+ assert.match(app,/function landscapeSettingsSheet\(/);assert.match(app,/mobileSheetRow\("收藏当前句子"/);
+});
+
+test('Animation and movie Watch share the same portrait subtitle rows, not the old single-caption screen',()=>{
+ const app=read('assets/video-study/v1-app.js'),css=read('assets/video-study/v1.css');
+ assert.match(app,/function mobileRenderSubs\(\)\{if\(!course\.subtitles\.length\)/);
+ assert.match(app,/function renderSubs\(\)\{if\(phoneStudy\(\)\)return mobileRenderSubs\(\)/);
+ assert.doesNotMatch(app,/function renderAnimationWatch\(/);
+ assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
+ assert.match(app,/if\(viewingMode\)return viewingSettingsSheet\(\)/);
+ assert.match(app,/animationListEnglish\(c,i\)/);
+ assert.match(app,/animationContext\.openModule\(key\)/);
+ assert.match(app,/if\(!viewingMode\)actions\.append\(mic\)/);
+ assert.match(css,/\.animation-watch-mode #tabs\{display:flex\}/);
+});
+
+test('Native movie subtitle discovery uses actual player manifest and distinguishes missing body',()=>{
+ const k=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),j=read('android/app/src/main/java/com/yqxyy/english/HlsSubtitleReader.java'),app=read('assets/video-study/v1-app.js');
+ assert.match(k,/currentManifest as\? HlsManifest/);
+ assert.match(k,/multivariantPlaylist\?\.subtitles/);
+ assert.match(j,/String manifest=get\(url\);url=effectiveUrl/);
+ assert.match(j,/已发现轨道但字幕正文读取失败/);
+ assert.match(app,/function movieSubtitleLookupSheet\(/);
+ assert.match(app,/确认该字幕版本与当前视频匹配/);
+ assert.match(app,/mediaType:tv\?"tv":"movie",season,episode/);
 });

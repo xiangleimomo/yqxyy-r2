@@ -7,13 +7,22 @@ import android.os.Looper
 import android.view.View
 import android.webkit.WebView
 import android.widget.FrameLayout
+import android.widget.LinearLayout
+import android.widget.TextView
+import android.view.Gravity
+import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
 import androidx.media3.common.MediaItem
+import androidx.media3.common.C
+import androidx.media3.common.MimeTypes
 import androidx.media3.common.Player
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DefaultDataSource
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.hls.HlsManifest
 import androidx.media3.exoplayer.source.ProgressiveMediaSource
 import androidx.media3.exoplayer.source.MergingMediaSource
 import androidx.media3.ui.PlayerView
@@ -43,22 +52,33 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var attached = false
     private var visibleAllowed = true
     private var landscapeControlsMode = false
+    private var floatingCaptions: LinearLayout? = null
+    private var floatingEn: TextView? = null
+    private var floatingZh: TextView? = null
+    private var lastCaptionState = ""
+    private var nativeSettingsVisible = false
     private var lastRequest = 0L
     private var verified = false
     private var mediaAllowed = false
+    private var directMode = false
+    private var directRouteKey = ""
+    private var directUrl = ""
+    private var directHls = false
     private var loginOpen = false
     private var adminLoginReply: JavaScriptReplyProxy? = null
     private var adminTask: Job? = null
     private fun adminRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment=="/video-study/admin"}==true
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
-    private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && u.fragment?.startsWith("/video-study/") == true } == true
+    private fun movieRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/movie/[A-Za-z0-9_.%-]{1,160}"))==true}==true
+    private fun animationRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/(?:series|lesson)/[A-Za-z0-9_-]+(?:/[0-9]+)?"))==true}==true
+    private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && (u.fragment?.startsWith("/video-study/") == true || movieRoute() || animationRoute()) } == true
     private fun emit(data: JSONObject) { try { reply?.postMessage(data.toString()) } catch (_: Exception) {} }
     private fun error(message: String) { emit(JSONObject().put("event","error").put("message",message)) }
     private val tick = object: Runnable {
         override fun run() {
             if(adminTask?.isActive==true&&!adminRoute())adminTask?.cancel()
-            if (player != null && (!trusted() || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
+            if (player != null && (!trusted() || (directMode && directRouteKey!=browser.url.orEmpty().substringAfter('#')) || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
             player?.let { p -> emit(JSONObject().put("event","time").put("position",p.currentPosition).put("playing",p.isPlaying)) }
             if(attached) handler.postDelayed(this,150)
         }
@@ -68,8 +88,12 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         WebViewCompat.addWebMessageListener(browser,"YQXStudyNative",setOf(origin)) { _, message, sourceOrigin, isMainFrame, proxy ->
             if(sourceOrigin.toString().trimEnd('/') != origin || !trusted()) return@addWebMessageListener
             val raw=message.data ?: return@addWebMessageListener
-            if(raw.length>2048)return@addWebMessageListener
+            if(raw.length>12000)return@addWebMessageListener
             val d=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
+            val action=d.optString("action")
+            if(action!="load_direct"&&action!="layout"&&raw.length>2048)return@addWebMessageListener
+            if((movieRoute()||animationRoute())&&(isMainFrame||action !in setOf("load_direct","layout","command","close","direct_cc")))return@addWebMessageListener
+            if(directMode&&action in setOf("login","logout","cc"))return@addWebMessageListener
             if(d.optString("action").startsWith("admin_")){
                 if(!isMainFrame||!adminRoute())return@addWebMessageListener
                 when(d.optString("action")){
@@ -89,7 +113,17 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     lastRequest=now
                     close();reply=proxy;lastLayout=now;load(bv,part)
                 }
-                "layout" -> if(reply===proxy || player!=null){layout(d)}
+                "load_direct" -> {
+                    if(isMainFrame||adminRoute())return@addWebMessageListener
+                    val url=d.optString("url")
+                    val kind=MovieLabPolicy.kind(url)
+                    if(kind!="HLS"&&kind!="MP4")return@addWebMessageListener
+                    val movie=movieRoute()
+                    if(movie&&kind!="HLS")return@addWebMessageListener
+                    close();reply=proxy;lastLayout=android.os.SystemClock.elapsedRealtime()
+                    loadDirect(url,kind,d.optBoolean("englishDub"),d.optBoolean("autoplay",true))
+                }
+                "layout" -> if(reply===proxy || (!directMode&&player!=null)){layout(d)}
                 "login" -> if(reply!=null&&!loginOpen){player?.pause();loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
                 "logout" -> if(reply!=null&&!loginOpen){
                     player?.pause();mediaAllowed=false;verified=false
@@ -97,12 +131,85 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     clearLocalBiliSession()
                     emit(JSONObject().put("event","login_return").put("message","已退出本机B站账号，切换游客模式"))
                 }
-                "command" -> if(player!=null)command(d)
+                "command" -> if(player!=null&&(!directMode||reply===proxy))command(d)
                 "cc" -> if(player!=null)subtitles()
-                "close" -> close()
+                "direct_cc" -> if(directMode&&directHls&&reply===proxy)readDirectSubtitles(d.optBoolean("en",true),d.optBoolean("zh",true))
+                "close" -> if(!directMode||reply===proxy)close()
             }
         }
         attached=true;handler.post(tick)
+    }
+    // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
+    // Do not share the Bilibili OkHttp client, credentials or request headers.
+    private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean){
+        directMode=true;directRouteKey=browser.url.orEmpty().substringAfter('#');directUrl=url;directHls=kind=="HLS";mediaAllowed=true
+        val token=++generation
+        val p=ExoPlayer.Builder(activity).build();player=p
+        val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
+        v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
+        v.setFullscreenButtonClickListener{emit(JSONObject().put("event","fullscreen"))}
+        v.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener{visibility->
+            if(token==generation&&landscapeControlsMode)emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
+        })
+        p.setTrackSelectionParameters(p.trackSelectionParameters.buildUpon().setPreferredAudioLanguage("en").setTrackTypeDisabled(C.TRACK_TYPE_TEXT,true).build())
+        p.addListener(object:Player.Listener{
+            override fun onTracksChanged(tracks:androidx.media3.common.Tracks){
+                if(token!=generation)return
+                val rows=JSONArray();for(group in tracks.groups)if(group.type==C.TRACK_TYPE_TEXT)for(i in 0 until group.length){val f=group.getTrackFormat(i);rows.put(JSONObject().put("language",f.language.orEmpty()).put("name",f.label.orEmpty()).put("mime",f.sampleMimeType.orEmpty()))}
+                emit(JSONObject().put("event","direct_tracks").put("tracks",rows))
+            }
+            override fun onPlaybackStateChanged(state:Int){
+                if(token!=generation||state!=Player.STATE_READY)return
+                if(!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
+                    p.pause();error("媒体没有可播放的视频轨道");return
+                }
+                if(englishDub){
+                    val english=p.currentTracks.groups.any{group->
+                        group.type==C.TRACK_TYPE_AUDIO&&(0 until group.length).any{i->
+                            group.isTrackSelected(i)&&group.getTrackFormat(i).language.orEmpty().matches(Regex("(?i)(en|eng)(-.*)?"))
+                        }
+                    }
+                    if(!english){p.pause();error("无法确认英文音轨，保留原英配线路");return}
+                }
+                emit(JSONObject().put("event","ready").put("duration",p.duration))
+            }
+            override fun onVideoSizeChanged(size:androidx.media3.common.VideoSize){
+                if(token==generation&&size.width>0&&size.height>0)emit(JSONObject().put("event","resolution").put("width",size.width).put("height",size.height))
+            }
+            override fun onPlayerError(e:PlaybackException){
+                if(token==generation)error("直链播放失败："+e.errorCodeName)
+            }
+        })
+        val mime=if(kind=="HLS")MimeTypes.APPLICATION_M3U8 else MimeTypes.VIDEO_MP4
+        p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
+        p.playWhenReady=autoplay;p.prepare()
+    }
+    private fun readDirectSubtitles(en:Boolean,zh:Boolean){
+        if(ccTask?.isActive==true||(!en&&!zh))return
+        val token=generation;val url=directUrl
+        val playerTracks=(player?.currentManifest as? HlsManifest)?.multivariantPlaylist?.subtitles.orEmpty().mapNotNull{r->
+            val language=HlsSubtitleReader.language(r.format.language.orEmpty(),r.name)
+            val uri=r.url?.toString();if(language.isEmpty()||uri.isNullOrBlank())null else language to uri
+        }.groupBy({it.first},{it.second})
+        ccTask=scope.launch{
+            for(lang in listOf("en","zh")){
+                if((lang=="en"&&!en)||(lang=="zh"&&!zh))continue
+                if(token!=generation||!directMode)return@launch
+                emit(JSONObject().put("event","direct_cc_begin").put("language",lang))
+                val result=withContext(Dispatchers.IO){HlsSubtitleReader().read(url,lang=="en",lang=="zh",playerTracks)}
+                if(token!=generation||!directMode)return@launch
+                val rows=result.tracks.optJSONObject(0)?.optJSONArray("cues")?:JSONArray()
+                var index=0
+                while(index<rows.length()){
+                    val chunk=JSONArray();val end=minOf(index+150,rows.length())
+                    while(index<end){chunk.put(rows.getJSONObject(index));index++}
+                    emit(JSONObject().put("event","direct_cc_chunk").put("language",lang).put("cues",chunk))
+                    yield()
+                    if(token!=generation||!directMode)return@launch
+                }
+                emit(JSONObject().put("event","direct_cc_end").put("language",lang).put("diagnostics",result.diagnostics))
+            }
+        }
     }
     private fun load(bvid:String,part:Int) {
         val token=++generation
@@ -187,6 +294,52 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             }catch(e:CancellationException){throw e}catch(e:Exception){if(token==generation)error("视频加载失败："+e.javaClass.simpleName+"；请检查视频权限或网络")}
         }
     }
+    private fun dp(value:Float):Int=(value*activity.resources.displayMetrics.density).roundToInt()
+    private fun removeFloatingCaptions(){
+        floatingCaptions?.let{(it.parent as? android.view.ViewGroup)?.removeView(it)}
+        floatingCaptions=null;floatingEn=null;floatingZh=null;lastCaptionState=""
+    }
+    private fun ensureFloatingCaptions(v:PlayerView):LinearLayout?{
+        floatingCaptions?.let{return it}
+        val overlay=v.overlayFrameLayout?:return null
+        val box=LinearLayout(activity).apply{
+            orientation=LinearLayout.VERTICAL;gravity=Gravity.CENTER;isClickable=false;isFocusable=false
+            setPadding(dp(8f),dp(3f),dp(8f),dp(3f))
+        }
+        fun line(bold:Boolean)=TextView(activity).apply{
+            gravity=Gravity.CENTER;setTextColor(Color.WHITE);typeface=Typeface.create(Typeface.DEFAULT,if(bold)Typeface.BOLD else Typeface.NORMAL)
+            setShadowLayer(dp(2f).toFloat(),0f,dp(1f).toFloat(),Color.BLACK);includeFontPadding=false
+            isClickable=false;isFocusable=false;maxLines=5;ellipsize=android.text.TextUtils.TruncateAt.END
+        }
+        floatingEn=line(true);floatingZh=line(false)
+        box.addView(floatingEn,LinearLayout.LayoutParams(-2,-2));box.addView(floatingZh,LinearLayout.LayoutParams(-2,-2))
+        overlay.addView(box,FrameLayout.LayoutParams(-2,-2,Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL))
+        floatingCaptions=box
+        return box
+    }
+    private fun refreshFloatingCaptions(v:PlayerView,d:JSONObject,width:Int,height:Int){
+        val box=ensureFloatingCaptions(v)?:return
+        val en=d.optString("captionEn").take(800);val zh=d.optString("captionZh").take(800)
+        if(en.isBlank()&&zh.isBlank()){box.visibility=View.GONE;return}
+        val font=d.optInt("captionFont",2).coerceIn(0,3)
+        val bottom=d.optInt("captionPosition",16).coerceIn(8,44)
+        val alpha=d.optDouble("captionAlpha",.45).takeIf{it.isFinite()}?.coerceIn(0.0,.7)?:.45
+        val color=if(d.optString("captionColor")=="yellow")Color.rgb(255,227,106) else Color.WHITE
+        val controls=d.optBoolean("controlsVisible",true)
+        val size=player?.videoSize
+        val ratio=if(size!=null&&size.width>0&&size.height>0)size.width.toFloat()*size.pixelWidthHeightRatio/size.height else 0f
+        val letterbox=if(ratio>0)maxOf(0,(height-width/ratio).roundToInt()/2) else 0
+        // Keep subtitles inside the picture when there is vertical letterboxing.
+        val margin=letterbox+dp(bottom.toFloat()+if(controls)44f else 0f)
+        val state=listOf(en,zh,font,margin,alpha,color,width,height).joinToString("|")
+        if(state==lastCaptionState&&box.visibility==View.VISIBLE)return
+        lastCaptionState=state
+        floatingEn?.apply{text=en;visibility=if(en.isBlank())View.GONE else View.VISIBLE;textSize=listOf(14f,17f,20f,24f)[font];setTextColor(color);maxWidth=maxOf(1,width-dp(20f))}
+        floatingZh?.apply{text=zh;visibility=if(zh.isBlank())View.GONE else View.VISIBLE;textSize=listOf(13f,15f,18f,21f)[font];setTextColor(color);maxWidth=maxOf(1,width-dp(20f))}
+        box.background=GradientDrawable().apply{setColor(Color.argb((alpha*255).roundToInt(),0,0,0));cornerRadius=dp(5f).toFloat()}
+        box.layoutParams=FrameLayout.LayoutParams(-2,-2,Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL).apply{bottomMargin=margin}
+        box.visibility=View.VISIBLE
+    }
     private fun layout(d:JSONObject){
         lastLayout=android.os.SystemClock.elapsedRealtime()
         val v=view?:return
@@ -200,12 +353,27 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         if(landscapeControlsMode!=landscape){
             landscapeControlsMode=landscape
             v.controllerShowTimeoutMs=if(landscape) 3000 else 5000
+            nativeSettingsVisible=false
+            // Fullscreen exit and settings are in the WebView side gutter.
+            // Restore the original native controls when returning to portrait.
+            if(landscape){
+                v.setFullscreenButtonClickListener(null)
+                v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.visibility=View.GONE
+            }else{
+                removeFloatingCaptions()
+                v.setFullscreenButtonClickListener{emit(JSONObject().put("event","fullscreen"))}
+                v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.visibility=View.VISIBLE
+            }
             v.showController()
             if(landscape)emit(JSONObject().put("event","controller").put("visible",v.isControllerFullyVisible))
         }
         val old=v.layoutParams as FrameLayout.LayoutParams
         if(old.width!=width||old.height!=height||old.leftMargin!=left||old.topMargin!=top){
             val lp=FrameLayout.LayoutParams(width,height);lp.leftMargin=left;lp.topMargin=top;v.layoutParams=lp
+        }
+        if(landscape){
+            if(!nativeSettingsVisible)v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.visibility=View.GONE
+            refreshFloatingCaptions(v,d,width,height)
         }
         v.visibility=View.VISIBLE
     }
@@ -215,6 +383,10 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         when(d.optString("command")){
             "seek" -> {val seconds=d.optDouble("value",-1.0);if(seconds.isFinite()&&seconds in 0.0..86400.0){val ms=(seconds*1000).toLong();if(p.duration>0&&ms<=p.duration)p.seekTo(ms)}}
             "showControls" -> if(landscapeControlsMode)view?.showController()
+            "nativeSettings" -> if(landscapeControlsMode){view?.let{v->
+                nativeSettingsVisible=true;v.showController()
+                v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.let{b->b.visibility=View.VISIBLE;b.performClick();b.postDelayed({nativeSettingsVisible=false;if(landscapeControlsMode)b.visibility=View.GONE},1200)}
+            }}
             "pause" -> p.pause()
             "play" -> p.play()
             "setRate" -> {val speed=d.optDouble("value",1.0);if(speed.isFinite()&&speed in 0.5..2.0)p.setPlaybackSpeed(speed.toFloat())}
@@ -285,6 +457,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
-    fun close(){landscapeControlsMode=false;verified=false;mediaAllowed=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun close(){removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }

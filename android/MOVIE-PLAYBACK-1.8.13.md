@@ -1,0 +1,2 @@
+# v1.8.13
+Ordinary direct viewing (animation stories, movie, children, documentary) now uses the shared intensive-reading subtitle list and bottom controls; exactly one subtitle tab, no unmade teaching tabs. Animation word timing still paints the active list row, original completion and course-module links in settings. Formal lessons retain all six modules. Fullscreen v1.8.12 retained. Existing bounded clips and third-party embedded routes unchanged. No DB, R2 or website deployment; verify device behavior.

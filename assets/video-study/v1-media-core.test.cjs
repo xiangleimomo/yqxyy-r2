@@ -25,3 +25,13 @@ const merged = M.mergeEnglishCues(existing, [
 assert.equal(merged.find(x => x.id === "cue-1").en, "Updated line");
 assert.equal(merged.find(x => x.id === "cue-1").zh, "旧译");
 assert.ok(merged.some(x => x.id === "cue-2"), "unmatched course cue must remain so course references do not break");
+
+// Runtime tracks are independent; a later English track replaces Chinese-only display rows.
+{
+ const en=[{start_ms:1000,end_ms:3000,text:"Hello"},{start_ms:3000,end_ms:5000,text:"World"}];
+ const zh=[{start_ms:1100,end_ms:2800,text:"你好"},{start_ms:3200,end_ms:4900,text:"世界"}];
+ const preview=(e,z)=>e.map(c=>z.filter(x=>x.start_ms<c.end_ms&&x.end_ms>c.start_ms).map(x=>x.text).join(" "));
+ assert.equal(M.runtimeSubtitles([],zh,preview).length,2);
+ const both=M.runtimeSubtitles([...en,en[0]],zh,preview);assert.equal(both.length,2);assert.equal(both[0].en,"Hello");assert.equal(both[0].zh,"你好");
+ assert.deepEqual(both,M.runtimeSubtitles(en,zh,preview));
+}

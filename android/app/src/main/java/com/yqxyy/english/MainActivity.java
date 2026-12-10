@@ -47,6 +47,17 @@ public class MainActivity extends Activity {
         @JavascriptInterface public String getBuildSha() {
             return BuildConfig.APP_BUILD_SHA;
         }
+        @JavascriptInterface public void requestUpdateCheck(String requestId) {
+            if(requestId==null||!requestId.matches("[0-9]{1,20}"))return;
+            runOnUiThread(()->{if(!isTrustedAppPage())return;new Thread(()->{
+                String result="null";
+                try{okhttp3.OkHttpClient client=new okhttp3.OkHttpClient.Builder().callTimeout(8,java.util.concurrent.TimeUnit.SECONDS).build();
+                    okhttp3.Request request=new okhttp3.Request.Builder().url("https://api.github.com/repos/xiangleimomo/yqxyy-r2/releases/tags/android-app-latest").header("Accept","application/vnd.github+json").build();
+                    try(okhttp3.Response response=client.newCall(request).execute()){if(response.isSuccessful()&&response.body()!=null){org.json.JSONObject raw=new org.json.JSONObject(response.body().string());org.json.JSONArray assets=raw.optJSONArray("assets");boolean apk=false;if(assets!=null)for(int i=0;i<assets.length();i++)if("YQXYY-Android.apk".equals(assets.optJSONObject(i).optString("name")))apk=true;result=new org.json.JSONObject().put("body",raw.optString("body")).put("assets",apk?new org.json.JSONArray().put(new org.json.JSONObject().put("name","YQXYY-Android.apk")):new org.json.JSONArray()).toString();}}
+                }catch(Exception ignored){}
+                final String payload=result;runOnUiThread(()->{if(!isFinishing()&&isTrustedAppPage())browser.evaluateJavascript("window.YQXYYUpdates?.receiveNative("+org.json.JSONObject.quote(requestId)+","+payload+")",null);});
+            },"app-update-check").start();});
+        }
         @JavascriptInterface public void openUpdatePage() {
             runOnUiThread(() -> openExternally(Uri.parse(UPDATE_URL)));
         }
@@ -61,6 +72,7 @@ public class MainActivity extends Activity {
     private static final int ASK_MIC = 1202;
     private WebView browser;
     private NativeStudyPlayer nativeStudy;
+    private MovieNativeHandoff movieHandoff;
     private R2DiskCache r2DiskCache;
     private DlnaCast dlna;
     private FrameLayout root;
@@ -174,6 +186,7 @@ public class MainActivity extends Activity {
         setContentView(root);
         nativeStudy = new NativeStudyPlayer(this, browser, root);
         nativeStudy.attach();
+        movieHandoff=new MovieNativeHandoff(this,browser);
 
         WebSettings settings = browser.getSettings();
         settings.setJavaScriptEnabled(true);
@@ -217,6 +230,7 @@ public class MainActivity extends Activity {
                     return new WebResourceResponse("text/plain", "UTF-8",
                         new ByteArrayInputStream(new byte[0]));
                 }
+                if(movieHandoff!=null)movieHandoff.observe(request);
                 // Serve course catalogue and media straight from public R2,
                 // preserving same-origin URLs for the bundled Android website.
                 WebResourceResponse directR2 = R2PublicDataProxy.intercept(
@@ -268,6 +282,7 @@ public class MainActivity extends Activity {
             }
             @Override public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
                 errorPanel.setVisibility(View.GONE);
+                if(movieHandoff!=null)movieHandoff.reset();
                 if(nativeStudy!=null)nativeStudy.close();
                 // Do not keep the device locked in landscape after navigation.
                 if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
@@ -463,6 +478,7 @@ public class MainActivity extends Activity {
     }
     @Override protected void onPause() {
         super.onPause();
+        if(movieHandoff!=null)movieHandoff.pause();
         if(nativeStudy!=null)nativeStudy.pause();
         if (browser != null) browser.onPause();
     }
@@ -470,8 +486,10 @@ public class MainActivity extends Activity {
         super.onResume();
         if (browser != null) browser.onResume();
         if(nativeStudy!=null)nativeStudy.resume();
+        if(movieHandoff!=null)movieHandoff.resume();
     }
     @Override protected void onDestroy() {
+        if(movieHandoff!=null)movieHandoff.destroy();
         if(nativeStudy!=null)nativeStudy.destroy();
         if(dlna!=null)dlna.close();
         if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);

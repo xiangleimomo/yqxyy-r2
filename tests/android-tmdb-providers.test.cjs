@@ -42,3 +42,56 @@ test('Android HLS first-line failures time out and continue to the next source',
   assert.match(js, /if \(!desktopWeb && movie\.playerMode !== 'dulo-direct'\) nextAfterDirectFailure\(\)/);
   assert.match(js, /Movie HLS fatal error:/);
 });
+
+test('Production Android movie policy: EmbedBandit then VidRock, 28 movie lines, only documented episode lines, DUB edition isolation',()=>{
+ const context={window:{YQXMovieHandoff:{postMessage(){}}},navigator:{userAgent:'Mozilla/5.0 YQXYYAndroid/1.8.6'},URL};
+ vm.runInNewContext(js,context);const app=context.window.MovieClassroom;
+ const movie={id:'tmdb-movie-671',tmdbId:671,mediaType:'movie'};
+ const group={dynamicCategory:'animated'};
+ const sources=app.androidProductionSources(movie,group);
+ assert.equal(sources.length,28);
+ assert.deepEqual(Array.from(sources.slice(0,2),x=>x.id),['embedbandit','vidrock']);
+ assert.equal(sources.filter(x=>x.autoHandoff).length,2);
+ assert.equal(new Set(Array.from(sources,x=>x.url)).size,28);
+ assert.equal(app.androidProductionSources(movie,{dynamicCategory:'animation'}),null);
+ const episodes=app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv',directRuleMetadata:{season_number:2,episode_number:5}},{libraryCategory:'kids',dynamicTv:true});
+ assert.equal(episodes.length,23);
+ assert.deepEqual(Array.from(episodes.slice(0,2),x=>x.id),['embedbandit','vidrock']);
+ assert.equal(episodes.filter(x=>x.autoHandoff).length,2);
+ const epURL=new URL(episodes[0].url);
+ assert.equal(epURL.pathname,'/embed/tv');
+ assert.equal(epURL.searchParams.get('tmdb'),'1399');
+ assert.equal(epURL.searchParams.get('season'),'2');
+ assert.equal(epURL.searchParams.get('episode'),'5');
+ for(const category of ['animated','kids','documentary']){
+   const row={id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv',directRuleMetadata:{season_number:2,episode_number:5},directSources:[{kind:'auto',url:'https://example.invalid/legacy.m3u8'}]};
+   const lines=app.androidProductionSources(row,{libraryCategory:category,dynamicTv:true});
+   assert.deepEqual(Array.from(lines,x=>x.id),Array.from(episodes,x=>x.id));
+   assert.equal(lines[0].url,episodes[0].url);
+   assert.ok(!lines.some(x=>x.url.includes('example.invalid')));
+ }
+ assert.doesNotMatch(js,/kidsOriginalPrimary|openKidsOriginalPrimary/);
+ assert.ok(episodes.every(x=>x.url.includes('1399')&&x.url.includes('2')&&x.url.includes('5')));
+ assert.equal(app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv'},{libraryCategory:'documentary',dynamicTv:true}).length,0);
+ const dub=app.androidProductionSources({...movie,originalEmbedSources:[{url:'https://flixcloud.cc/example1',label:'Reanime · DUB · HD-1 · EP1'},{url:'https://flixcloud.cc/example2',label:'Reanime · DUB · HD-2 · EP1'}]},group);
+ assert.equal(dub.length,2);
+ assert.ok(dub[0].label.includes('HD-2'));assert.ok(dub.every(x=>x.englishDub&&x.autoHandoff));
+ assert.equal(classroom('Mozilla/5.0 Chrome/120').androidProductionSources(movie,group),null);
+});
+
+test('Movie handoff opens the real study UI with ephemeral session and retains iframe until ready',()=>{
+ const native=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/MovieNativeHandoff.java'),'utf8');
+ const study=fs.readFileSync(path.join(__dirname,'../assets/video-study/v1-app.js'),'utf8');
+ const player=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),'utf8');
+ assert.match(js,/this\.acceptWebHandoff=\(key,url,offer,duration,position\)/);
+ assert.match(js,/\/assets\/video-study\/\?embed=1&movie=1/);
+ assert.match(js,/this\.movieStudyContext=/);
+ assert.match(js,/this\.renderWatch\(app,id,'provider-'\+providerIndex,'embed-only'\)/);
+ assert.match(native,/m\.acceptWebHandoff/);assert.doesNotMatch(native,/new Dialog|new PlayerView/);
+ assert.match(player,/"load_direct" ->/);assert.match(player,/private fun loadDirect/);
+ assert.match(player,/setTrackTypeDisabled\(C\.TRACK_TYPE_TEXT,true\)/);
+ assert.match(study,/action:"load_direct"/);assert.match(study,/const bridgeMedia=\(\)=>mediaType==="bilibili"\|\|mediaType==="native-direct"/);
+ assert.match(study,/for\(const lang of \["en","zh"\]\)/);
+ assert.match(study,/sourceTracks:course\.sourceTracks/);
+ assert.match(study,/media:movieContext\?\{\}/);
+});

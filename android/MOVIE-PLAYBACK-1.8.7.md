@@ -1,0 +1,5 @@
+# Android v1.8.7: shared video-study playback
+
+Android HTTPS HLS/MP4 direct courses and qualified movie handoffs now use the existing video-study ExoPlayer slot, shared clock, subtitle display, seek, speed, sentence loop and shadowing. The normal embed is kept until the direct study player is ready; failure returns to or retains the embed. Website and other embedded routes unchanged. EmbedBandit and VidRock priorities remain as v1.8.6. DUB requires an identified English audio track.
+
+HLS subtitle discovery uses the existing authorized manifest parser and language matching, retaining existing course tracks and importing English/Chinese independently into sourceTracks. Missing or unreadable tracks are explicitly reported; no machine-generated subtitle or translation is fabricated. Browser CORS, inaccessible tracks, timestamp discontinuities, and full-length movie performance require validation. Native playback does not imply browser subtitle fetch permission. Movie course drafts retain metadata and independent subtitle tracks, not transient playback URLs. Teaching items stay empty pending course production; no automatic publishing or database mutation.
