@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "2e52d469597f74382abad4378b1e85d39ccb6aa08aff97dce73421a1fd636b79",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb8355-ep13",
+      "title_zh": "空中救援和新生命",
+      "title_en": "A Rescue and a New Baby",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+      "duration_seconds": 5585,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-8355"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mdnkryyh.json",
+        "sha256": "14224c2fe3e0a8ecab05111c251d7887e3626d4676eadd399a73e891d081f309",
+        "count": 2113
+      },
+      "zh": {
+        "url": "https://u.pone.rs/hfzfodxt.json",
+        "sha256": "b3792375d02433ff161883cb39127fcea055988211b2b7988b0ab47f1f8b2b7a",
+        "count": 817
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "2e52d469597f74382abad4378b1e85d39ccb6aa08aff97dce73421a1fd636b79",
+  "course_id": "vs-film-tmdb8355-ep13",
+  "source_sha256": "b5b9bab4eb3ae7f1eca6669dcbca7c970de90e03fced9393766d44d15735a66b",
+  "cefr": "A2",
+  "title_zh": "空中救援和新生命",
+  "title_en": "A Rescue and a New Baby",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-8355",
+  "series_id": "film-tmdb8355",
+  "series_title_zh": "冰河世纪3：恐龙的黎明",
+  "series_title_en": "Ice Age: Dawn of the Dinosaurs",
+  "episode_number": 13,
+  "segment_start_ms": 3852014,
+  "segment_end_ms": 4403565,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00004": "巴克：那句话是什么意思——",
+    "cue_00005": "“有我帮你”？我倒希望有人护在我前面。",
+    "cue_00018": "走开！走开！",
+    "cue_00023": "希德：别担心。",
+    "cue_00024": "只是熔岩。",
+    "cue_00028": "孩子们，准备好去冒险了吗？",
+    "cue_00029": "——是，长官。——是，长官。",
+    "cue_00068": "艾莉：不好意思，舞步挺漂亮的。",
+    "cue_00069": "我在这儿生孩子呢。",
+    "cue_00079": "迭戈，我害怕。",
+    "cue_00080": "我可以抓住你的爪子吗？",
+    "cue_00108": "希德在那边。",
+    "cue_00118": "你做得很好。",
+    "cue_00143": "我们被打中了！被打中了！",
+    "cue_00144": "求救，求救！",
+    "cue_00170": "希德：不，不，等等！",
+    "cue_00204": "我想我们该给她取名……",
+    "cue_00205": "艾莉。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "lava",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "熔岩",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "lava",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lava",
+        "frq_rank": 9085,
+        "bnc_rank": 8301
+      },
+      "phonetic": "'lɑ:vә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 9085,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "boiling",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "滚烫的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "boiling",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "boiling",
+        "frq_rank": 7674,
+        "bnc_rank": 7730
+      },
+      "phonetic": "'bɒiliŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7674,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "adventure",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "冒险",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "adventure",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "adventure",
+        "frq_rank": 2862,
+        "bnc_rank": 3561
+      },
+      "phonetic": "әd'ventʃә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2862,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "protect",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "保护",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00048",
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "surface": "protect",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "protect",
+        "frq_rank": 749,
+        "bnc_rank": 1151
+      },
+      "phonetic": "prә'tekt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 749,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "paw",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "动物的爪子",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00080",
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "surface": "paw",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "paw",
+        "frq_rank": 8033,
+        "bnc_rank": 10382
+      },
+      "phonetic": "pɒ:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8033,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "keep breathing",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "继续呼吸",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00124",
+      "cue_ids": [
+        "cue_00124"
+      ],
+      "surface": "keep breathing",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "snap out of it",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "回过神来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00153",
+      "cue_ids": [
+        "cue_00153"
+      ],
+      "surface": "Snap out of it",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "snap out of it"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "say good-bye",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "道别",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00174",
+      "cue_ids": [
+        "cue_00174"
+      ],
+      "surface": "say good-bye",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "explanation_zh": "艾莉请求握住迭戈的爪子。Can I hold …? 是口语里常见的请求。",
+      "pattern": "Can I + 动词原形 …?"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00124"
+      ],
+      "explanation_zh": "keep 后跟动词 -ing 形式，强调继续做原来在做的事。",
+      "pattern": "keep + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "lava",
+          "zh": "熔岩"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "adventure",
+          "zh": "冒险"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "protect",
+          "zh": "保护"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "paw",
+          "zh": "动物的爪子"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "迭戈让艾莉 keep breathing，这是让她干什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "等一等再呼吸"
+        },
+        {
+          "id": "B",
+          "text": "继续呼吸"
+        },
+        {
+          "id": "C",
+          "text": "停止呼吸"
+        },
+        {
+          "id": "D",
+          "text": "把注意力放到翼龙上"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "keep doing 指持续同一个动作，breathing 表示呼吸。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00124"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "希德说还来不及 say good-bye。他原本想做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "问个问题"
+        },
+        {
+          "id": "B",
+          "text": "打声招呼"
+        },
+        {
+          "id": "C",
+          "text": "做个决定"
+        },
+        {
+          "id": "D",
+          "text": "跟对方道别"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "say good-bye 是分别时说再见。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00174"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "冒险"
+        },
+        {
+          "id": "B",
+          "text": "日记"
+        },
+        {
+          "id": "C",
+          "text": "会议"
+        },
+        {
+          "id": "D",
+          "text": "假期"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "巴克问两个伙伴是不是准备好去冒险。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "adventure",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "provide"
+        },
+        {
+          "id": "B",
+          "text": "protect"
+        },
+        {
+          "id": "C",
+          "text": "pretend"
+        },
+        {
+          "id": "D",
+          "text": "prevent"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "迭戈主动要保护艾莉。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Listen, I'll protect Ellie.",
+        "answer": "protect",
+        "start_char": 13,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 3987483,
+        "end_ms": 3989360
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "paw"
+        },
+        {
+          "id": "B",
+          "text": "pour"
+        },
+        {
+          "id": "C",
+          "text": "pull"
+        },
+        {
+          "id": "D",
+          "text": "pool"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "艾莉想抓住迭戈的爪子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Can I hold your paw?",
+        "answer": "paw",
+        "start_char": 16,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 4064727,
+        "end_ms": 4066020
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "希德形容下面的熔岩滚烫：Deadly, ___ lava!",
+      "options": [
+        {
+          "id": "A",
+          "text": "boring"
+        },
+        {
+          "id": "B",
+          "text": "broken"
+        },
+        {
+          "id": "C",
+          "text": "boiling"
+        },
+        {
+          "id": "D",
+          "text": "bitter"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "boiling 这里形容温度很高。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "想请求“我能拿一下吗？”Can I ___ it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "taking"
+        },
+        {
+          "id": "B",
+          "text": "take"
+        },
+        {
+          "id": "C",
+          "text": "took"
+        },
+        {
+          "id": "D",
+          "text": "takes"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Can I 后接原形 take。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "补全“继续走，别停”。Keep ___, don’t stop.",
+      "options": [
+        {
+          "id": "A",
+          "text": "went"
+        },
+        {
+          "id": "B",
+          "text": "going"
+        },
+        {
+          "id": "C",
+          "text": "go"
+        },
+        {
+          "id": "D",
+          "text": "goes"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "keep 后面的动作要用 -ing 形式 going。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00124"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "adventure：冒险。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "adventure",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "adventure",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 adventure 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "冒险"
+        },
+        {
+          "id": "B",
+          "text": "熔岩"
+        },
+        {
+          "id": "C",
+          "text": "滚烫的"
+        },
+        {
+          "id": "D",
+          "text": "保护"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "adventure：冒险。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00024": [
+      {
+        "word_id": "w01",
+        "surface": "lava",
+        "start_char": 10,
+        "end_char": 14
+      }
+    ],
+    "cue_00025": [
+      {
+        "word_id": "w02",
+        "surface": "boiling",
+        "start_char": 8,
+        "end_char": 15
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w03",
+        "surface": "adventure",
+        "start_char": 24,
+        "end_char": 33
+      }
+    ],
+    "cue_00048": [
+      {
+        "word_id": "w04",
+        "surface": "protect",
+        "start_char": 13,
+        "end_char": 20
+      }
+    ],
+    "cue_00080": [
+      {
+        "word_id": "w05",
+        "surface": "paw",
+        "start_char": 16,
+        "end_char": 19
+      }
+    ]
+  }
+}
