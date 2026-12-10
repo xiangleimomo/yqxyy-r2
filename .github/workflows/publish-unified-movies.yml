@@ -1,0 +1,29 @@
+name: Publish unified movie resource catalogue to R2
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/publish-unified-movies.mjs', 'tests/unified-movie-catalogue.test.mjs', '.github/workflows/publish-unified-movies.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: unified-movie-catalogue-r2
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - run: node --test tests/unified-movie-catalogue.test.mjs
+      - run: node scripts/publish-unified-movies.mjs
