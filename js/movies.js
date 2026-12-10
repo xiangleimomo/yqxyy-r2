@@ -590,79 +590,55 @@ window.MovieClassroom = {
       };
       const handoffSource=production&&!embeddedOnly?embeddedAlternatives[providerIndex]:null;
       const handoff=(action,extra={})=>{if(!handoffSource?.autoHandoff)return;try{window.YQXMovieHandoff?.postMessage(JSON.stringify({action,route:location.hash,revision:generation,host:new URL(sourceUrl).hostname,englishDub:!!handoffSource.englishDub,tv:movie.mediaType==='tv',...extra}));}catch(e){}};
-      // Reuse the original HTML5 + HLS.js player and learning controls.
-      // The iframe stays intact until that very video element has loaded a frame.
+      // Use the real video-study screen with its existing native player slot,
+      // subtitle clock and learning controls. Keep the embed until native ready.
       if(handoffSource?.autoHandoff){
-        let attempt=null,switched=false,disposeProbe=null;
-        const resetProbe=()=>{const dispose=disposeProbe;disposeProbe=null;dispose?.();};
-        this.disposeHandoff=()=>{resetProbe();this.acceptWebHandoff=null;};
+        let attempt=null,studyFrame=null,switched=false,deadline=null;
+        const disposeAttempt=()=>{
+          clearTimeout(deadline);deadline=null;
+          if(this.movieStudyContext?.frame===studyFrame)this.movieStudyContext=null;
+          const old=studyFrame;studyFrame=null;attempt=null;
+          old?.remove();
+        };
+        this.disposeHandoff=()=>{disposeAttempt();this.acceptWebHandoff=null;app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
         this.acceptWebHandoff=(key,url,offer,duration,position)=>{
           if(generation!==this.generation||!frame.isConnected||switched||attempt!==null||
             key!==location.hash+'|'+generation+'|'+new URL(sourceUrl).hostname)return false;
           try{const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password||!u.pathname.toLowerCase().endsWith('.m3u8'))return false;}catch{return false;}
           attempt=offer;
-          let hls=null,finished=false,timer=null;
-          const video=player;
-          const clear=()=>{clearTimeout(timer);video.removeEventListener('loadeddata',ready);video.removeEventListener('error',failed);};
-          const stop=()=>{clear();hls?.destroy();hls=null;video.pause();video.removeAttribute('src');video.load();video.remove();video.removeAttribute('style');attempt=null;};
-          const failed=()=>{if(finished)return;finished=true;stop();disposeProbe=null;if(generation===this.generation)handoff('result',{offer,ok:false});};
+          const child=document.createElement('iframe');
+          child.className='video-study-frame';child.title='光影课堂 · 视频精学';
+          child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
+          child.style.cssText='position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;';
+          studyFrame=child;
+          const fallback=()=>{
+            if(generation!==this.generation)return;
+            this.cleanup();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');
+            this.renderWatch(app,id,'provider-'+providerIndex,'embed-only').catch(()=>{});
+          };
+          const failed=()=>{
+            if(generation!==this.generation||studyFrame!==child)return;
+            if(switched){fallback();return;}
+            disposeAttempt();handoff('result',{offer,ok:false});
+          };
           const ready=()=>{
-            if(finished)return;
-            if(generation!==this.generation||!frame.isConnected){failed();return;}
-            if(!video.videoWidth||!Number.isFinite(video.duration)||Math.abs(video.duration-duration)>Math.max(15,duration*.05)){failed();return;}
-            // Never guess the English audio track for an edition-specific source.
-            if(handoffSource.englishDub){
-              const tracks=hls?.audioTracks||[];
-              const en=tracks.findIndex(track=>/^(en|eng)(-|$)/i.test(track.lang||track.language||''));
-              if(en<0){failed();return;}
-              hls.audioTrack=en;
-            }
-            finished=true;clear();disposeProbe=null;switched=true;attempt=null;
-            this.acceptWebHandoff=null;this.disposeHandoff=null;
+            if(generation!==this.generation||studyFrame!==child||switched||!frame.isConnected)return false;
+            switched=true;clearTimeout(deadline);deadline=null;
+            this.acceptWebHandoff=null;
             this.disposeEmbedMessages?.();this.disposeEmbedMessages=null;
             this.disposeSources?.();this.disposeSources=null;
             if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
             frame.src='about:blank';this.frame=null;
-            stage.replaceChildren(video);video.removeAttribute('style');video.muted=false;
-            this.player=video;this.hls=hls;video._hls=hls;video.dataset.castUrl=url;
-            if(Number.isFinite(position)&&position>0&&position<video.duration-1)video.currentTime=position;
-            window.MediaShelf.bindPlayer(video,'film-'+id,watchMetadata,{resume:true});
-            this.disposeSubtitles=window.MovieSubtitles?.mount(app.el(),video,movie,()=>this.hls,app,url);
-            this.attachMovieControls(app,video,movie,group,nav);
-            this.attachSourceMenu(video.closest('.movie-watch-frame'),lines,false);
-            this.disposeAdSkip=window.DyttAdSkip?.attach(video,url,hls);
-            const back=()=>{
-              if(generation!==this.generation)return;
-              this.cleanup();this.renderWatch(app,id,'provider-'+providerIndex,'embed-only').catch(()=>{});
-            };
-            video.addEventListener('error',back,{once:true});
-            hls.on(window.Hls.Events.ERROR,(_event,data)=>{if(data.fatal)back();});
-            const fallbackButton=document.createElement('button');fallbackButton.type='button';fallbackButton.textContent='返回当前嵌入播放器';fallbackButton.onclick=back;lines.append(fallbackButton);
+            for(const element of [...app.el().children])if(element!==child)element.remove();
+            child.removeAttribute('style');app.el().classList.add('video-study-shell');
             handoff('result',{offer,ok:true});
-            report('已切换至本站播放器，可使用字幕、倍速及学习功能。');
-            video.play()?.catch(()=>{report('本站播放器已就绪，请点击播放。');});
+            return true;
           };
-          disposeProbe=()=>{finished=true;stop();};
-          video.style.cssText='position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;';
-          video.muted=true;video.preload='auto';
-          video.addEventListener('loadeddata',ready);video.addEventListener('error',failed);
-          stage.append(video);timer=setTimeout(failed,16000);
-          const start=()=>{
-            if(finished)return;
-            if(generation!==this.generation||!frame.isConnected||!window.Hls?.isSupported()){failed();return;}
-            try{
-              hls=new window.Hls({renderTextTracksNatively:false,manifestLoadingTimeOut:8000,levelLoadingTimeOut:8000,fragLoadingTimeOut:10000});
-              hls.on(window.Hls.Events.ERROR,(_event,data)=>{if(data.fatal)failed();});
-              hls.attachMedia(video);hls.loadSource(url);
-            }catch(e){failed();}
-          };
-          if(window.Hls)start();
-          else{
-            if(!this.libraryPromise)this.libraryPromise=new Promise((resolve,reject)=>{
-              const script=document.createElement('script');script.src='assets/vendor/hlsjs-1.5.20/hls.min.js';script.onload=resolve;script.onerror=reject;document.head.append(script);
-            }).catch(error=>{this.libraryPromise=null;throw error;});
-            this.libraryPromise.then(start,failed);
-          }
+          this.movieStudyContext={frame:child,url,duration,position,englishDub:!!handoffSource.englishDub,
+            meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:handoffSource.label,english_dub:!!handoffSource.englishDub},
+            ready,failed,back:fallback};
+          deadline=setTimeout(failed,18000);
+          child.src='/assets/video-study/?embed=1&movie=1';app.el().append(child);
           return true;
         };
       }

@@ -17,8 +17,8 @@ import java.util.*;
 
 /**
  * App-owned player for the user's authorized media integrations.
- * Native preflight only; the original HTML5/HLS.js UI performs playback.
- * The normal embed stays active until the web video has loaded actual media.
+ * Native preflight only; the existing video-study screen uses the same ExoPlayer engine.
+ * The normal embed stays active until the study player reports ready.
  * No cookies, credentials, altered headers, proxies, DRM handling, or retry
  * around rejected access. All candidate URLs are ephemeral and unlogged.
  */

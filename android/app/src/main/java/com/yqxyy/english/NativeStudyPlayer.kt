@@ -8,6 +8,8 @@ import android.view.View
 import android.webkit.WebView
 import android.widget.FrameLayout
 import androidx.media3.common.MediaItem
+import androidx.media3.common.C
+import androidx.media3.common.MimeTypes
 import androidx.media3.common.Player
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.util.UnstableApi
@@ -46,19 +48,22 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var lastRequest = 0L
     private var verified = false
     private var mediaAllowed = false
+    private var directMode = false
+    private var directRouteKey = ""
     private var loginOpen = false
     private var adminLoginReply: JavaScriptReplyProxy? = null
     private var adminTask: Job? = null
     private fun adminRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment=="/video-study/admin"}==true
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
-    private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && u.fragment?.startsWith("/video-study/") == true } == true
+    private fun movieRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/movie/[A-Za-z0-9_.%-]{1,160}"))==true}==true
+    private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && (u.fragment?.startsWith("/video-study/") == true || movieRoute()) } == true
     private fun emit(data: JSONObject) { try { reply?.postMessage(data.toString()) } catch (_: Exception) {} }
     private fun error(message: String) { emit(JSONObject().put("event","error").put("message",message)) }
     private val tick = object: Runnable {
         override fun run() {
             if(adminTask?.isActive==true&&!adminRoute())adminTask?.cancel()
-            if (player != null && (!trusted() || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
+            if (player != null && (!trusted() || (directMode && directRouteKey!=browser.url.orEmpty().substringAfter('#')) || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
             player?.let { p -> emit(JSONObject().put("event","time").put("position",p.currentPosition).put("playing",p.isPlaying)) }
             if(attached) handler.postDelayed(this,150)
         }
@@ -68,8 +73,12 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         WebViewCompat.addWebMessageListener(browser,"YQXStudyNative",setOf(origin)) { _, message, sourceOrigin, isMainFrame, proxy ->
             if(sourceOrigin.toString().trimEnd('/') != origin || !trusted()) return@addWebMessageListener
             val raw=message.data ?: return@addWebMessageListener
-            if(raw.length>2048)return@addWebMessageListener
+            if(raw.length>12000)return@addWebMessageListener
             val d=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
+            val action=d.optString("action")
+            if(action!="load_direct"&&raw.length>2048)return@addWebMessageListener
+            if(movieRoute()&&(isMainFrame||action !in setOf("load_direct","layout","command","close")))return@addWebMessageListener
+            if(directMode&&action in setOf("login","logout","cc"))return@addWebMessageListener
             if(d.optString("action").startsWith("admin_")){
                 if(!isMainFrame||!adminRoute())return@addWebMessageListener
                 when(d.optString("action")){
@@ -89,7 +98,17 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     lastRequest=now
                     close();reply=proxy;lastLayout=now;load(bv,part)
                 }
-                "layout" -> if(reply===proxy || player!=null){layout(d)}
+                "load_direct" -> {
+                    if(isMainFrame||adminRoute())return@addWebMessageListener
+                    val url=d.optString("url")
+                    val kind=MovieLabPolicy.kind(url)
+                    if(kind!="HLS"&&kind!="MP4")return@addWebMessageListener
+                    val movie=movieRoute()
+                    if(movie&&kind!="HLS")return@addWebMessageListener
+                    close();reply=proxy;lastLayout=android.os.SystemClock.elapsedRealtime()
+                    loadDirect(url,kind,d.optBoolean("englishDub"),d.optBoolean("autoplay",true))
+                }
+                "layout" -> if(reply===proxy || (!directMode&&player!=null)){layout(d)}
                 "login" -> if(reply!=null&&!loginOpen){player?.pause();loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
                 "logout" -> if(reply!=null&&!loginOpen){
                     player?.pause();mediaAllowed=false;verified=false
@@ -97,12 +116,52 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     clearLocalBiliSession()
                     emit(JSONObject().put("event","login_return").put("message","已退出本机B站账号，切换游客模式"))
                 }
-                "command" -> if(player!=null)command(d)
+                "command" -> if(player!=null&&(!directMode||reply===proxy))command(d)
                 "cc" -> if(player!=null)subtitles()
-                "close" -> close()
+                "close" -> if(!directMode||reply===proxy)close()
             }
         }
         attached=true;handler.post(tick)
+    }
+    // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
+    // Do not share the Bilibili OkHttp client, credentials or request headers.
+    private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean){
+        directMode=true;directRouteKey=browser.url.orEmpty().substringAfter('#');mediaAllowed=true
+        val token=++generation
+        val p=ExoPlayer.Builder(activity).build();player=p
+        val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
+        v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
+        v.setFullscreenButtonClickListener{emit(JSONObject().put("event","fullscreen"))}
+        v.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener{visibility->
+            if(token==generation&&landscapeControlsMode)emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
+        })
+        p.setTrackSelectionParameters(p.trackSelectionParameters.buildUpon().setPreferredAudioLanguage("en").setTrackTypeDisabled(C.TRACK_TYPE_TEXT,true).build())
+        p.addListener(object:Player.Listener{
+            override fun onPlaybackStateChanged(state:Int){
+                if(token!=generation||state!=Player.STATE_READY)return
+                if(!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
+                    p.pause();error("媒体没有可播放的视频轨道");return
+                }
+                if(englishDub){
+                    val english=p.currentTracks.groups.any{group->
+                        group.type==C.TRACK_TYPE_AUDIO&&(0 until group.length).any{i->
+                            group.isTrackSelected(i)&&group.getTrackFormat(i).language.orEmpty().matches(Regex("(?i)(en|eng)(-.*)?"))
+                        }
+                    }
+                    if(!english){p.pause();error("无法确认英文音轨，保留原英配线路");return}
+                }
+                emit(JSONObject().put("event","ready").put("duration",p.duration))
+            }
+            override fun onVideoSizeChanged(size:androidx.media3.common.VideoSize){
+                if(token==generation&&size.width>0&&size.height>0)emit(JSONObject().put("event","resolution").put("width",size.width).put("height",size.height))
+            }
+            override fun onPlayerError(e:PlaybackException){
+                if(token==generation)error("直链播放失败："+e.errorCodeName)
+            }
+        })
+        val mime=if(kind=="HLS")MimeTypes.APPLICATION_M3U8 else MimeTypes.VIDEO_MP4
+        p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
+        p.playWhenReady=autoplay;p.prepare()
     }
     private fun load(bvid:String,part:Int) {
         val token=++generation
@@ -285,6 +344,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
-    fun close(){landscapeControlsMode=false;verified=false;mediaAllowed=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun close(){landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }

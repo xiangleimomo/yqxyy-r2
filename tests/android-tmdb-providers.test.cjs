@@ -67,12 +67,19 @@ test('Production Android movie policy: EmbedBandit then VidRock, 28 movie lines,
  assert.equal(classroom('Mozilla/5.0 Chrome/120').androidProductionSources(movie,group),null);
 });
 
-test('Web handoff uses existing video UI, HLS and controls; same iframe fallback; no native dialog',()=>{
+test('Movie handoff opens the real study UI with ephemeral session and retains iframe until ready',()=>{
  const native=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/MovieNativeHandoff.java'),'utf8');
+ const study=fs.readFileSync(path.join(__dirname,'../assets/video-study/v1-app.js'),'utf8');
+ const player=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),'utf8');
  assert.match(js,/this\.acceptWebHandoff=\(key,url,offer,duration,position\)/);
- assert.match(js,/video\.addEventListener\('loadeddata',ready\)/);
- assert.match(js,/this\.disposeSubtitles=window\.MovieSubtitles\?\.mount\(app\.el\(\),video/);
- assert.match(js,/this\.attachMovieControls\(app,video,movie,group,nav\)/);
+ assert.match(js,/\/assets\/video-study\/\?embed=1&movie=1/);
+ assert.match(js,/this\.movieStudyContext=/);
  assert.match(js,/this\.renderWatch\(app,id,'provider-'\+providerIndex,'embed-only'\)/);
  assert.match(native,/m\.acceptWebHandoff/);assert.doesNotMatch(native,/new Dialog|new PlayerView/);
+ assert.match(player,/"load_direct" ->/);assert.match(player,/private fun loadDirect/);
+ assert.match(player,/setTrackTypeDisabled\(C\.TRACK_TYPE_TEXT,true\)/);
+ assert.match(study,/action:"load_direct"/);assert.match(study,/const bridgeMedia=\(\)=>mediaType==="bilibili"\|\|mediaType==="native-direct"/);
+ assert.match(study,/for\(const lang of \["en","zh"\]\)/);
+ assert.match(study,/sourceTracks:course\.sourceTracks/);
+ assert.match(study,/media:movieContext\?\{\}/);
 });
