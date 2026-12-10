@@ -139,7 +139,7 @@ test('Opt-in landscape study retains the native player, dual clock and Android b
  assert.match(native,/v\.setFullscreenButtonClickListener/);
  assert.match(main,/\.subtitle-page-fullscreen,\.vs-study-landscape-shell/);
  assert.match(app,/const modes=\["both","en","zh","none"\]/);
- assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
+ assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,\(t-subtitleOffset\)\*1000\)/);
  assert.match(app,/landscapeLoopIndex>=0&&mobilePlaying\(\)/);
  assert.match(app,/bridge\.requestVideoFullscreen\(true\)/);
  assert.match(app,/bridge\.requestVideoFullscreen\(false\)/);
