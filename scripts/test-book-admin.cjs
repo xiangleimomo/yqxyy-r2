@@ -87,7 +87,12 @@ const path = require('node:path');
     delete context.window.ContentAdmin;
     context.window.BookCommunity = {searchForm:()=>'',bindSearch:()=>{}};
     const element = { innerHTML: '', querySelectorAll: () => [] };
-    const app = { getJSON: async file => JSON.parse(fs.readFileSync(file, 'utf8')), el: () => element, escapeHtml: value => value.replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char])) };
+    const app = { getJSON: async file => {
+      if(file==='data/books.json')return [{id:'disney-the-lion-king',title:'The Lion King',titleZh:'狮子王',sourceUrl:'https://u.pone.rs/example.pdf',downloadUrl:'/book-download/disney-the-lion-king.pdf',format:'pdf'},{id:'series-example',title:'Series book',sourceUrl:'https://u.pone.rs/example2.pdf',downloadUrl:'/book-download/series-example.pdf',format:'pdf',seriesIds:['test-series']}];
+      if(file==='data/littlefox-episode-pdfs.json')return [];
+      if(file==='data/test-series/series.json')return {seriesTitle:'Test series',storyBookLibrary:{url:'#/series-books/test-series'}};
+      throw Error('Unexpected fixture '+file);
+    }, el: () => element, escapeHtml: value => value.replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char])) };
     await context.window.BookReader.renderList(app);
     assert.equal((element.innerHTML.match(/class="book-card"/g) || []).length, 1);
     assert.ok(element.innerHTML.includes('狮子王'));
