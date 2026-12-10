@@ -245,56 +245,41 @@
 }
 
 /* Landscape learning fullscreen is opt-in. Portrait subtitle cards are untouched. */
-#landscapeRail[hidden],#landscapeCaptions[hidden]{display:none!important}
-#studyFullscreenEnter{display:inline-grid;place-items:center;padding:5px;background:transparent}
-#studyFullscreenEnter svg,#landscapeRail svg,#landscapeCaptions svg{width:24px;height:24px}
-@media(max-width:740px){#studyFullscreenEnter{border:0;color:white}#studyFullscreenEnter svg{width:20px;height:20px}}
+
+#landscapeRail[hidden],#landscapeCaptions[hidden],#landscapeActions[hidden],#landscapeDirectControls[hidden]{display:none!important}
+#studyFullscreenEnter svg,#landscapeRail svg,#landscapeActions svg{width:24px;height:24px}
 #app.study-landscape{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;overflow:hidden;background:#000;color:#fff;display:flex;flex-direction:column;font-family:Roboto,"Noto Sans SC","Noto Sans CJK SC",sans-serif}
 #app.study-landscape>header,#app.study-landscape #sources,#app.study-landscape .study,#app.study-landscape .study-player-details{display:none!important}
-#app.study-landscape .workspace{display:grid;grid-template-columns:clamp(58px,12vw,110px) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:0;width:100%;height:100%;min-height:0;flex:1;padding:0 max(10px,env(safe-area-inset-right)) 0 max(4px,env(safe-area-inset-left));overflow:hidden;align-items:stretch;background:#000}
-#app.study-landscape #landscapeRail{display:flex;grid-column:1;grid-row:1;flex-direction:column;align-items:center;justify-content:space-evenly;min-height:0;padding:4px}
-#app.study-landscape .player{position:relative;grid-row:1;grid-column:2;width:100%;height:100%;min-height:0;background:#000;overflow:hidden}
+#app.study-landscape .workspace{--landscape-side:clamp(56px,9vw,90px);--landscape-safe:max(4px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--caption-bottom:16px;--caption-alpha:.45;--caption-color:#fff;--video-inset:0px;position:relative;display:grid;grid-template-columns:var(--landscape-side) minmax(0,1fr) var(--landscape-side);grid-template-rows:minmax(0,1fr);gap:0;width:100%;height:100%;min-height:0;flex:1;padding:0 var(--landscape-safe);overflow:hidden;align-items:stretch;background:#000}
+#app.study-landscape .player{position:relative;grid-column:2;grid-row:1;width:100%;height:100%;min-height:0;background:#000;overflow:hidden;z-index:0}
 #app.study-landscape #nativePlayerSlot:not([hidden]),#app.study-landscape #video:not([hidden]),#app.study-landscape #biliFrame:not([hidden]){width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;background:#000}
-#app.study-landscape #landscapeCaptions{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:clamp(42px,11vw,100px) minmax(0,1fr) 48px 48px;align-items:center;gap:8px;min-height:72px;padding:12px 12px max(12px,env(safe-area-inset-bottom));background:#000}
-#landscapeRail button,#landscapeCaptions button{color:#fff;background:transparent;border:0;border-radius:8px;padding:6px;min-height:32px;display:grid;place-items:center;font-size:17px;font-weight:600}
-#landscapeRail button.on{color:#c795e5;background:#302039}#landscapeHeart.saved{color:#c795e5}#landscapeHeart.saved svg{fill:currentColor}
-.landscape-caption-text{text-align:center;min-width:0;max-height:30dvh;overflow:auto;font-size:clamp(16px,3.7dvh,25px);line-height:1.35;font-weight:600;overflow-wrap:anywhere}
-#landscapeZh{font-size:.9em;font-weight:500;margin-top:6px}
+#app.study-landscape #landscapeRail{grid-column:1;grid-row:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;min-height:0;padding:4px;z-index:3}
+#app.study-landscape #landscapeActions{grid-column:3;grid-row:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;padding:4px 0 max(8px,env(safe-area-inset-bottom));z-index:3}
+#landscapeRail button,#landscapeActions button{color:#fff;background:transparent;border:0;border-radius:8px;padding:6px;min-height:36px;min-width:40px;display:grid;place-items:center;font-size:17px;font-weight:600}
+#landscapeRail button.on{color:#c795e5;background:#302039}
+#app.study-landscape #landscapeCaptions{position:absolute;z-index:1;left:calc(var(--landscape-side) + var(--landscape-safe) + 6px);right:calc(var(--landscape-side) + var(--landscape-safe) + 6px);bottom:calc(var(--caption-bottom) + var(--video-inset) + 44px);display:flex;justify-content:center;align-items:center;min-height:0;padding:0;background:transparent;pointer-events:none;transition:bottom .18s ease}
+#app.study-landscape-controls-hidden #landscapeCaptions{bottom:calc(var(--caption-bottom) + var(--video-inset))}
+#app.study-landscape[data-landscape-native="true"] #landscapeCaptions{visibility:hidden}
+.landscape-caption-text{text-align:center;max-width:100%;width:max-content;max-height:35dvh;overflow:hidden;padding:3px 9px;border-radius:5px;background:rgba(0,0,0,var(--caption-alpha));color:var(--caption-color);font-size:clamp(16px,3.7dvh,25px);line-height:1.35;font-weight:600;overflow-wrap:anywhere;text-shadow:0 1px 3px #000}
+.landscape-caption-text:has(#landscapeEn:empty):has(#landscapeZh:empty){visibility:hidden}
+#landscapeZh{font-size:.9em;font-weight:500;margin-top:4px}
 #app[data-landscape-font="0"] .landscape-caption-text{font-size:clamp(13px,2.9dvh,19px)}
 #app[data-landscape-font="1"] .landscape-caption-text{font-size:clamp(15px,3.3dvh,22px)}
 #app[data-landscape-font="3"] .landscape-caption-text{font-size:clamp(19px,4.4dvh,29px)}
 #app[data-landscape-language="en"] #landscapeZh,#app[data-landscape-language="zh"] #landscapeEn{display:none}
 #app[data-landscape-language="zh"] #landscapeZh{margin-top:0}
 #app.study-landscape[data-landscape-language="none"] #landscapeCaptions{display:none}
-#app.study-landscape[data-landscape-language="none"] .workspace{grid-template-rows:minmax(0,1fr) 0}
 #landscapeEn:empty,#landscapeZh:empty{display:none}
-
-/* Symmetric side gutters keep the video centered in both controller states. */
-#app.study-landscape .workspace{--landscape-side:clamp(54px,11vw,106px);--landscape-safe:max(8px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));grid-template-columns:var(--landscape-side) minmax(0,1fr) var(--landscape-side);padding-inline:var(--landscape-safe)}
-#app.study-landscape #landscapeRail{grid-column:1;grid-row:1}
-#app.study-landscape .player{grid-column:2;grid-row:1}
-#app.study-landscape #landscapeCaptions{grid-column:1/-1;grid-template-columns:calc(var(--landscape-side) - 8px) minmax(0,1fr) calc(var(--landscape-side) - 8px);position:relative;padding-inline:8px}
-#landscapePrev{grid-column:1;grid-row:1;justify-self:center}
-#app.study-landscape .landscape-caption-text{grid-column:2;grid-row:1}
-#landscapeNext{grid-column:3;grid-row:1;justify-self:start}
-#landscapeHeart{grid-column:3;grid-row:1;justify-self:end}
-#landscapeRail,#landscapePrev,#landscapeNext,#landscapeHeart,#landscapeDirectControls{transition:opacity .18s ease}
-#app.study-landscape-controls-hidden #landscapeRail,#app.study-landscape-controls-hidden #landscapePrev,#app.study-landscape-controls-hidden #landscapeNext,#app.study-landscape-controls-hidden #landscapeHeart,#app.study-landscape-controls-hidden #landscapeDirectControls{opacity:0;visibility:hidden;pointer-events:none}
-#landscapeDirectControls[hidden]{display:none!important}
-#landscapeDirectControls{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(transparent 65%,#0006)}
+#landscapeRail,#landscapeActions,#landscapeDirectControls{transition:opacity .18s ease}
+#app.study-landscape-controls-hidden #landscapeRail,#app.study-landscape-controls-hidden #landscapeActions,#app.study-landscape-controls-hidden #landscapeDirectControls{opacity:0;visibility:hidden;pointer-events:none}
+#landscapeDirectControls{position:absolute;inset:0;z-index:2;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(transparent 65%,#0006)}
 #landscapeDirectPlay{pointer-events:auto;color:white;background:#0007;border:0;border-radius:50%;width:52px;height:52px;display:grid;place-items:center}
 #landscapeDirectPlay svg{width:28px;height:28px}
 .landscape-direct-timeline{pointer-events:auto;position:absolute;bottom:10px;left:8px;right:8px;display:flex;align-items:center;gap:8px;color:white;font-size:12px}
 #landscapeProgress{flex:1;min-width:0;accent-color:var(--purple)}
-
-/* The normal embedded lesson header is navigation and title only.
-   Standalone course-authoring tools remain available; native player fullscreen
-   and bottom learning controls are independent of the hidden header entries. */
-.study-embedded-lesson .header-actions #studyFullscreenEnter,.study-embedded-lesson .header-actions #settings{display:none!important}
-@media(max-width:740px){.study-embedded-lesson .header-actions:not(:has(#syncNow:not([hidden]))){display:none}.study-embedded-lesson #app:not(:has(#sources[open])) .header-actions{display:none}}
-
-/* Formal lesson loading uses the existing content region; no authoring flash. */
-.lesson-load-state{padding:24px 16px;color:#777;text-align:center}.lesson-load-state button{margin-top:12px}.lesson-skeleton{display:grid;gap:13px;text-align:left}.lesson-skeleton-line{height:18px;width:94%;background:#ddd;border-radius:5px}.lesson-skeleton-line:nth-child(2){width:77%}.lesson-skeleton-line:nth-child(3){width:65%;height:13px;background:#e4e4e4}
+/* The settings sheet remains above both subtitle and native video; the native
+   PlayerView is temporarily hidden by the existing layout visibility policy. */
+#app.study-landscape ~ #studySheet{max-height:85dvh}
 
 /* Watch modes intentionally do not expose empty formal teaching tabs. */
 .movie-watch-mode #tabs,.animation-watch-mode #tabs{display:none!important}

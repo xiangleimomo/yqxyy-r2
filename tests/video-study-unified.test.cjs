@@ -91,7 +91,7 @@ test('Dual captions use the independent source clock even within one English cue
  assert.equal(C.subtitleTextAt(zh,799),'甲');assert.equal(C.subtitleTextAt(zh,800),'乙');assert.equal(C.subtitleTextAt(zh,1900),'');
  assert.equal(C.samePrimaryTrack(C.projectSubtitles(en,zh),en),true);
  assert.match(app,/syncSourceChinese\(t,i\);if\(i===active\)return/);
- assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,t\*1000\)/);
+ assert.match(app,/C\.subtitleTextAt\(course\.sourceTracks\.zh,\(t-subtitleOffset\)\*1000\)/);
  assert.match(storage,/root\.VSCore\.samePrimaryTrack\(pack\.subtitles,en\.value\)/);
  assert.match(storage,/sourceTracks\.zh=\[\]/);
 });
@@ -186,3 +186,18 @@ test('Published lesson uses cached catalogue and never flashes course import',()
  assert.match(html,/id="viewSubtitleStatus"/);
  assert.match(css,/\.movie-watch-mode #tabs,\.animation-watch-mode #tabs\{display:none!important\}/);
  });
+
+test('Fullscreen captions float over the stable full-height video; settings and exit are unique',()=>{
+ const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css'),native=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
+ const rail=html.match(/<aside id="landscapeRail"[\s\S]*?<\/aside>/)[0];
+ assert.equal((rail.match(/<button /g)||[]).length,5);assert.doesNotMatch(rail,/landscapeExit/);
+ assert.match(html,/<aside id="landscapeActions"[^>]*>[\s\S]*?id="landscapeSettings"[\s\S]*?id="landscapeExit"/);
+ assert.equal((html.match(/id="landscapeExit"/g)||[]).length,1);
+ assert.match(css,/#app\.study-landscape #landscapeCaptions\{position:absolute;z-index:1/);
+ assert.match(css,/grid-template-rows:minmax\(0,1fr\);/);
+ assert.doesNotMatch(css,/grid-template-rows:minmax\(0,1fr\) auto/);
+ assert.match(app,/\["landscapeOffset","offset"\]/);assert.match(app,/captionEn:.*captionZh:/);
+ assert.match(native,/v\.overlayFrameLayout/);assert.match(native,/refreshFloatingCaptions\(v,d,width,height\)/);
+ assert.match(native,/v\.setFullscreenButtonClickListener\(null\)/);
+ assert.match(app,/function landscapeSettingsSheet\(/);assert.match(app,/mobileSheetRow\("收藏当前句子"/);
+});
