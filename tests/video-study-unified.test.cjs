@@ -179,9 +179,9 @@ test('Published lesson uses cached catalogue and never flashes course import',()
  assert.match(storage,/while\(packCache\.size>6\)/);
 });
 
- test('Viewing mode keeps full teaching tabs only for formal courses and uses a dedicated runtime status',()=>{
+ test('Viewing mode exposes the same six teaching tabs and uses a dedicated runtime status',()=>{
  const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css');
- assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
+ assert.doesNotMatch(app,/if\(viewingMode\)tabs\.splice\(1\)/);
  assert.match(app,/M\.runtimeSubtitles\(course\.sourceTracks\.en,course\.sourceTracks\.zh,C\.subtitlePreviews\)/);
  assert.match(html,/id="viewSubtitleStatus"/);
  assert.match(css,/\.movie-watch-mode #tabs,\.animation-watch-mode #tabs\{display:flex\}/);
@@ -207,11 +207,11 @@ test('Animation and movie Watch share the same portrait subtitle rows, not the o
  assert.match(app,/function mobileRenderSubs\(\)\{if\(!course\.subtitles\.length\)/);
  assert.match(app,/function renderSubs\(\)\{if\(phoneStudy\(\)\)return mobileRenderSubs\(\)/);
  assert.doesNotMatch(app,/function renderAnimationWatch\(/);
- assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
+ assert.doesNotMatch(app,/if\(viewingMode\)tabs\.splice\(1\)/);
  assert.match(app,/if\(viewingMode\)return viewingSettingsSheet\(\)/);
  assert.match(app,/animationListEnglish\(c,i\)/);
  assert.match(app,/animationContext\.openModule\(key\)/);
- assert.match(app,/if\(!viewingMode\)actions\.append\(mic\)/);
+ assert.match(app,/if\(c\.en\)actions\.append\(mic\)/);
  assert.match(css,/\.animation-watch-mode #tabs\{display:flex\}/);
 });
 
@@ -225,3 +225,15 @@ test('Native movie subtitle discovery uses actual player manifest and distinguis
  assert.match(app,/确认该字幕版本与当前视频匹配/);
  assert.match(app,/mediaType:tv\?"tv":"movie",season,episode/);
 });
+
+ test('Shared viewing lessons keep original media and require an exact course identity',()=>{
+ const app=read('assets/video-study/v1-app.js');
+ assert.match(app,/tabs=\["字幕","用法","单词","对话","跟读","测验"\]/);
+ assert.match(app,/function showTab\(t\)\{if\(!tabs\.includes\(t\)\)return/);
+ assert.match(app,/function installViewingPack\(p\)/);
+ assert.match(app,/p\.media\?\.library_source_id===meta\.id/);
+ assert.match(app,/install\(\{\.\.\.p,media\},false,true\)/);
+ assert.match(app,/if\(viewingPackAttached\)/);
+ assert.match(app,/renderPendingModule\("对话"\)/);
+ assert.match(app,/导入配套课件/);
+ });
