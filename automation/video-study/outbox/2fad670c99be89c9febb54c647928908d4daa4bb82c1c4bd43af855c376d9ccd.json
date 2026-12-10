@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "2fad670c99be89c9febb54c647928908d4daa4bb82c1c4bd43af855c376d9ccd",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb8355-ep07",
+      "title_zh": "向巴克求助",
+      "title_en": "Asking Buck for Help",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+      "duration_seconds": 5585,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-8355"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mdnkryyh.json",
+        "sha256": "14224c2fe3e0a8ecab05111c251d7887e3626d4676eadd399a73e891d081f309",
+        "count": 2113
+      },
+      "zh": {
+        "url": "https://u.pone.rs/hfzfodxt.json",
+        "sha256": "b3792375d02433ff161883cb39127fcea055988211b2b7988b0ab47f1f8b2b7a",
+        "count": 817
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "2fad670c99be89c9febb54c647928908d4daa4bb82c1c4bd43af855c376d9ccd",
+  "course_id": "vs-film-tmdb8355-ep07",
+  "source_sha256": "68ec0696c2eb21fa6c0456a949f6379ebc8df0d3bad831cbe52ff1abf134de4e",
+  "cefr": "A2",
+  "title_zh": "向巴克求助",
+  "title_en": "Asking Buck for Help",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-8355",
+  "series_id": "film-tmdb8355",
+  "series_title_zh": "冰河世纪3：恐龙的黎明",
+  "series_title_en": "Ice Age: Dawn of the Dinosaurs",
+  "episode_number": 7,
+  "segment_start_ms": 1935474,
+  "segment_end_ms": 2465942,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00014": "老兄，你太厉害了。",
+    "cue_00015": "你就像我素未谋面的兄弟。",
+    "cue_00025": "我叫巴克。",
+    "cue_00026": "巴克敏斯特的简称。",
+    "cue_00032": "我们的朋友被一只恐龙抓走了。",
+    "cue_00034": "欢迎来到我的世界。",
+    "cue_00035": "现在，呃，回家吧。",
+    "cue_00037": "没找到希德，我们就不回去。",
+    "cue_00038": "艾莉，等等。",
+    "cue_00040": "曼尼，我们都走到这儿了。",
+    "cue_00041": "我们要找到他。",
+    "cue_00055": "不，其实不是。",
+    "cue_00056": "我刚才看见它们经过这儿。",
+    "cue_00082": "这个就是他留给我的。",
+    "cue_00083": "哇，他给了你那个眼罩？",
+    "cue_00200": "规则二：沿小路正中间走。",
+    "cue_00206": "巴克：那是规则四。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "take cover",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "找地方躲起来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Take cover",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "take cover"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "awesome",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "很棒的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "awesome",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "awesome",
+        "frq_rank": 6337,
+        "bnc_rank": 9785
+      },
+      "phonetic": "'ɒ:sәm",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6337,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "dinosaur",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "恐龙",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "dinosaur",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dinosaur",
+        "frq_rank": 5326,
+        "bnc_rank": 7298
+      },
+      "phonetic": "'dainәsɒ:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5326,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "care for",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "照料",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "care for",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "care for"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "tropical",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "热带的",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00068",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "surface": "tropical",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "tropical",
+        "frq_rank": 4182,
+        "bnc_rank": 3874
+      },
+      "phonetic": "'trɒpikl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4182,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "give",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "给",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00082",
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "surface": "gave",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "give",
+        "frq_rank": 98,
+        "bnc_rank": 71
+      },
+      "phonetic": "giv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 98,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "see it coming",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "预料到这件事",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00133",
+      "cue_ids": [
+        "cue_00133"
+      ],
+      "surface": "see that coming",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "trail",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小路；行进路线",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00200",
+      "cue_ids": [
+        "cue_00200"
+      ],
+      "surface": "trail",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "trail",
+        "frq_rank": 1646,
+        "bnc_rank": 4331
+      },
+      "phonetic": "treil",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1646,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "explanation_zh": "was taken 是过去时的被动语态；by a dinosaur 说明是谁抓走了他们的朋友。",
+      "pattern": "主语 + was/were + 过去分词 + by …"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "explanation_zh": "are going to go 表示已经有出发的意图，不表示已经走了。",
+      "pattern": "主语 + be + going to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "awesome",
+          "zh": "很棒的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "dinosaur",
+          "zh": "恐龙"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "tropical",
+          "zh": "热带的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "trail",
+          "zh": "小路；行进路线"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "伙伴听到 Take cover! 时，最该采取什么行动？",
+      "options": [
+        {
+          "id": "A",
+          "text": "找遮挡物躲起来"
+        },
+        {
+          "id": "B",
+          "text": "去找一本书的封面"
+        },
+        {
+          "id": "C",
+          "text": "打开行李箱"
+        },
+        {
+          "id": "D",
+          "text": "走到路中央"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "take cover 是遇到危险时叫人找掩护，不指拿走某个盖子。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "危险突然发生后，巴克说对方没 see that coming。他在说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方没预料到危险"
+        },
+        {
+          "id": "B",
+          "text": "对方看不清远处"
+        },
+        {
+          "id": "C",
+          "text": "对方没找到走来的路"
+        },
+        {
+          "id": "D",
+          "text": "对方没有见过他"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "see something coming 在这里指事先预料到，不是用眼睛看到它靠近。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00133"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "难题"
+        },
+        {
+          "id": "B",
+          "text": "小路"
+        },
+        {
+          "id": "C",
+          "text": "树枝"
+        },
+        {
+          "id": "D",
+          "text": "背包"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "巴克的规则是走小路中间。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00200"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "trail",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "awful"
+        },
+        {
+          "id": "B",
+          "text": "awesome"
+        },
+        {
+          "id": "C",
+          "text": "awkward"
+        },
+        {
+          "id": "D",
+          "text": "often"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "伙伴对巴克表现赞叹，awesome 表示很棒。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Dude, you're awesome.",
+        "answer": "awesome",
+        "start_char": 13,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 1988861,
+        "end_ms": 1990780
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "look for"
+        },
+        {
+          "id": "B",
+          "text": "wait for"
+        },
+        {
+          "id": "C",
+          "text": "pay for"
+        },
+        {
+          "id": "D",
+          "text": "care for"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "巴克说恐龙在那个地方照料刚出生的宝宝。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That's where they care for the newborns.",
+        "answer": "care for",
+        "start_char": 18,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 2084082,
+        "end_ms": 2086626
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“他给了我这个。”He ___ me this.",
+      "options": [
+        {
+          "id": "A",
+          "text": "saw"
+        },
+        {
+          "id": "B",
+          "text": "kept"
+        },
+        {
+          "id": "C",
+          "text": "gave"
+        },
+        {
+          "id": "D",
+          "text": "called"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "give 表示给，过去式是 gave。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "哪句突出“朋友被发现了”，而不是“朋友主动发现了什么”？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Our friend found a clue."
+        },
+        {
+          "id": "B",
+          "text": "Our friend was found."
+        },
+        {
+          "id": "C",
+          "text": "Our friend is looking."
+        },
+        {
+          "id": "D",
+          "text": "Our friend will look."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "was found 表示朋友是被发现的一方。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "用 be going to 表达“我们打算明早出发”。",
+      "options": [
+        {
+          "id": "A",
+          "text": "We left yesterday."
+        },
+        {
+          "id": "B",
+          "text": "We leave every morning."
+        },
+        {
+          "id": "C",
+          "text": "We are going to leave tomorrow morning."
+        },
+        {
+          "id": "D",
+          "text": "We were leaving at noon."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "are going to leave 表达计划，tomorrow morning 点明时间。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "tropical：热带的。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "tropical",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "tropical",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 tropical 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热带的"
+        },
+        {
+          "id": "B",
+          "text": "找地方躲起来"
+        },
+        {
+          "id": "C",
+          "text": "很棒的"
+        },
+        {
+          "id": "D",
+          "text": "恐龙"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "tropical：热带的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00014": [
+      {
+        "word_id": "w02",
+        "surface": "awesome",
+        "start_char": 13,
+        "end_char": 20
+      }
+    ],
+    "cue_00032": [
+      {
+        "word_id": "w03",
+        "surface": "dinosaur",
+        "start_char": 26,
+        "end_char": 34
+      }
+    ],
+    "cue_00068": [
+      {
+        "word_id": "w05",
+        "surface": "tropical",
+        "start_char": 46,
+        "end_char": 54
+      }
+    ],
+    "cue_00082": [
+      {
+        "word_id": "w06",
+        "surface": "gave",
+        "start_char": 18,
+        "end_char": 22
+      }
+    ],
+    "cue_00200": [
+      {
+        "word_id": "w08",
+        "surface": "trail",
+        "start_char": 35,
+        "end_char": 40
+      }
+    ]
+  }
+}
