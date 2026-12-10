@@ -635,6 +635,7 @@ window.MovieClassroom = {
             return true;
           };
           this.movieStudyContext={frame:child,url,duration,position,englishDub:!!handoffSource.englishDub,
+            subtitleLookup:{query:movie.mediaType==="tv"?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||""):(movie.title||movie.titleZh||""),year:movie.year||"",mediaType:movie.mediaType==="tv"?"tv":"movie",season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
             meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:handoffSource.label,english_dub:!!handoffSource.englishDub},
             ready,failed,back:fallback};
           deadline=setTimeout(failed,18000);

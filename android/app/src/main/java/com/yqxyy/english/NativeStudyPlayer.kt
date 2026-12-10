@@ -22,6 +22,7 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DefaultDataSource
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.hls.HlsManifest
 import androidx.media3.exoplayer.source.ProgressiveMediaSource
 import androidx.media3.exoplayer.source.MergingMediaSource
 import androidx.media3.ui.PlayerView
@@ -186,12 +187,16 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private fun readDirectSubtitles(en:Boolean,zh:Boolean){
         if(ccTask?.isActive==true||(!en&&!zh))return
         val token=generation;val url=directUrl
+        val playerTracks=(player?.currentManifest as? HlsManifest)?.multivariantPlaylist?.subtitles.orEmpty().mapNotNull{r->
+            val language=HlsSubtitleReader.language(r.format.language.orEmpty(),r.name)
+            val uri=r.url?.toString();if(language.isEmpty()||uri.isNullOrBlank())null else language to uri
+        }.groupBy({it.first},{it.second})
         ccTask=scope.launch{
             for(lang in listOf("en","zh")){
                 if((lang=="en"&&!en)||(lang=="zh"&&!zh))continue
                 if(token!=generation||!directMode)return@launch
                 emit(JSONObject().put("event","direct_cc_begin").put("language",lang))
-                val result=withContext(Dispatchers.IO){HlsSubtitleReader().read(url,lang=="en",lang=="zh")}
+                val result=withContext(Dispatchers.IO){HlsSubtitleReader().read(url,lang=="en",lang=="zh",playerTracks)}
                 if(token!=generation||!directMode)return@launch
                 val rows=result.tracks.optJSONObject(0)?.optJSONArray("cues")?:JSONArray()
                 var index=0

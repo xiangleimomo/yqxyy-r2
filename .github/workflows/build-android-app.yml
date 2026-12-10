@@ -194,7 +194,7 @@ jobs:
           path: YQXYY-Android.apk
           retention-days: 30
       - name: Publish direct download
-        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/release/android-movie-1.8.13'
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/release/android-movie-1.8.14'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -218,14 +218,14 @@ jobs:
           fi
 
       - name: Publish main-package movie update without website deployment
-        if: github.ref == 'refs/heads/release/android-movie-1.8.13'
+        if: github.ref == 'refs/heads/release/android-movie-1.8.14'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          TAG=android-movie-v1.8.13
+          TAG=android-movie-v1.8.14
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-Android.apk YQXYY-Android.zip --clobber
           else
-            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --target "$GITHUB_SHA" --title "一起学英语 Android v1.8.13 · 光影课堂更新" --notes "正式APP包名；普通观看统一复用精读字幕列表；保留正式精读全部模块与原有全屏三层布局。原有数据和网站不变，需真机验证。" --prerelease --latest=false
+            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --target "$GITHUB_SHA" --title "一起学英语 Android v1.8.14 · 光影课堂更新" --notes "正式APP包名；实际HLS主列表字幕检测、重定向修复及原有外挂英文字幕入口。原有数据和网站不变，需真机验证。" --prerelease --latest=false
           fi

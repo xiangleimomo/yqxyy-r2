@@ -211,7 +211,45 @@ function offsetControls(body,redraw){
  const wrap=el("div","study-sheet-row");wrap.append(el("span","","字幕偏移 "+offsetLabel()),button("−0.5",()=>{changeSubtitleOffset(subtitleOffset-.5);redraw()}),button("+0.5",()=>{changeSubtitleOffset(subtitleOffset+.5);redraw()}),button("重置",()=>{changeSubtitleOffset(0);redraw()}));body.append(wrap);body.append(note("正值延后字幕，负值提前；按课程独立保存。"));
 }
 function offsetSheet(){mobileSheet("字幕偏移",body=>{function draw(){body.replaceChildren();offsetControls(body,draw)}draw()})}
-function subtitleDiagnosticsSheet(){mobileSheet("字幕检测记录",body=>{body.append(note(trackStatus()));for(const x of nativeTextTracks)body.append(note("ExoPlayer: "+[x.language,x.name,x.mime].filter(Boolean).join(" · ")));for(const x of subtitleDiagnostics)body.append(note([x.language,x.name,x.status,x.count].filter(Boolean).join(" · ")));if(!nativeTextTracks.length&&!subtitleDiagnostics.length)body.append(note("尚未取得轨道检测结果"));body.append(button("重新检测字幕",()=>requestNativeTracks()),button("导入字幕文件",()=>{$("studySheet").close();$("sources").open=true;$("subtitleFile").click()}));})}
+function subtitleDiagnosticsSheet(){mobileSheet("字幕检测记录",body=>{body.append(note(trackStatus()));for(const x of nativeTextTracks)body.append(note("ExoPlayer: "+[x.language,x.name,x.mime].filter(Boolean).join(" · ")));for(const x of subtitleDiagnostics)body.append(note([x.language,x.name,x.status,x.count].filter(Boolean).join(" · ")));if(!nativeTextTracks.length&&!subtitleDiagnostics.length)body.append(note("尚未取得轨道检测结果"));body.append(note("M3U8 媒体分片本身可能没有独立字幕；内嵌 CC 也不一定能导出完整时间轴。"),button("重新检测字幕",()=>{$("studySheet").close();requestNativeTracks()}),button("导入字幕文件",()=>{$("studySheet").close();$("sources").open=true;$("subtitleFile").click()}));if(movieContext)body.append(button("查找外挂英文字幕",movieSubtitleLookupSheet));})}
+function movieSubtitleLookupSheet(){
+ if(!movieContext)return;
+ mobileSheet("查找外挂英文字幕",body=>{
+  const meta=movieContext.subtitleLookup||{},title=el("input"),year=el("input"),results=el("div","row"),status=note("请核对影片、季集及字幕版本，只使用获准的字幕。");
+  title.value=meta.query||"";title.placeholder="英文片名或 IMDb 编号";title.setAttribute("aria-label","片名 / IMDb 编号");
+  year.type="number";year.min="1900";year.max="2100";year.value=meta.year||"";year.placeholder="年份（选填）";year.setAttribute("aria-label","年份");
+  const tv=meta.mediaType==="tv",season=Number(meta.season),episode=Number(meta.episode);
+  if(tv&&(!Number.isSafeInteger(season)||season<1||!Number.isSafeInteger(episode)||episode<1)){body.append(note("缺少可靠季集信息，请手动导入字幕。"));return}
+  const target=course;
+  const api=async payload=>{
+   const response=await fetch("/.netlify/functions/source-explorer-api",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:AbortSignal.timeout(20000)});
+   const data=await response.json();if(!response.ok||data.error)throw Error(data.error||"字幕服务暂不可用");return data;
+  };
+  let request=0;
+  async function search(imdbId){
+   const serial=++request;results.replaceChildren();status.textContent="正在查找匹配版本…";
+   try{
+    const query=title.value.trim();if(!query&&!imdbId)throw Error("请输入片名");
+    const data=await api({action:"subtitles",query,year:year.value||undefined,imdbId,mediaType:tv?"tv":"movie",season,episode});
+    if(serial!==request||course!==target||!results.isConnected)return;
+    status.textContent=data.message||"请选择与当前片源匹配的字幕版本。";
+    for(const film of data.films||[])results.append(button(film.name+" · "+film.year,()=>search(film.id)));
+    for(const file of data.list||[])results.append(button(file.label||"英文字幕",async()=>{
+     if(!confirm("确认该字幕版本与当前视频匹配，并且你有权使用该字幕？"))return;
+     const current=++request;status.textContent="正在读取所选字幕…";
+     try{
+      const result=await api({action:"subtitle-download",fileId:file.id,provider:file.provider,imdbId:file.imdbId||data.film?.id,mediaType:tv?"tv":"movie",season,episode});
+      if(current!==request||course!==target||!results.isConnected)return;
+      const rows=M.parseText(result.text);if(!rows.length)throw Error("所选字幕无有效正文");
+      if(Number.isFinite(landscapeDuration)&&landscapeDuration>0&&rows.at(-1).end_ms>landscapeDuration*1000+15000)throw Error("字幕超出当前视频时长，请选其他版本");
+      applyImportedCues(rows,"en");$("studySheet").close();notify("已导入所选英文字幕，请核对同步");
+     }catch(e){if(current===request)status.textContent=e.message}
+    }));
+   }catch(e){if(serial===request)status.textContent=e.message}
+  }
+  body.append(title,year);if(tv)body.append(note("第"+season+"季 · 第"+episode+"集"));body.append(button("查找字幕",()=>search()),status,results);
+ })
+}
 function mobileCaptionSheet(){mobileSheet("字幕设置",body=>{
  const labels={show:"显示",mask:"遮挡",hide:"隐藏"};let openKey=null;
  function draw(){body.replaceChildren();for(const [k,label] of [["en","原文字幕"],["zh","翻译字幕"]]){
@@ -253,7 +291,7 @@ function viewingSettingsSheet(){
    body.replaceChildren();
    body.append(mobileSheetRow("字幕设置","语言 / 遮挡",mobileCaptionSheet),mobileSheetRow("字幕偏移",offsetLabel(),offsetSheet),mobileSheetRow("字幕字号","",mobileFontSheet),mobileSheetRow("播放倍速",(bridgeMedia()?mediaRate:video.playbackRate)+"×",mobileRateSheet),mobileSheetRow("单句循环",mobileLoop?"开启":"关闭",()=>{mobileToggleLoop();draw()}),mobileSheetRow("字幕自动滚动",mobilePrefs.follow?"开启":"关闭",()=>{mobileToggleFollow();draw()}));
    if(animationContext)body.append(mobileSheetRow("逐词高亮",mobilePrefs.marks?"开启":"关闭",()=>{mobilePrefs.marks=!mobilePrefs.marks;mobileSavePrefs();render();draw()}));
-   body.append(mobileSheetRow("字幕检测记录",trackStatus(),subtitleDiagnosticsSheet),mobileSheetRow("导入外挂字幕","SRT / VTT / JSON",()=>open(()=>{$("sources").open=true;$("subtitleFile").click()})));
+   body.append(mobileSheetRow("字幕检测记录",trackStatus(),subtitleDiagnosticsSheet),mobileSheetRow("导入外挂字幕","SRT / VTT / JSON",()=>open(()=>{$("sources").open=true;$("subtitleFile").click()})));if(movieContext)body.append(mobileSheetRow("查找外挂英文字幕","手动核对版本",movieSubtitleLookupSheet));
    if(animationContext){
     body.append(note("动画故事"),mobileSheetRow("完成观看","",()=>{animationContext.complete();notify("已记录观看完成")}),mobileSheetRow("画质 / 线路","",()=>open(()=>{$("sources").open=true})));
     for(const [key,label] of animationContext.modules||[])body.append(mobileSheetRow(label,"原有课程",()=>open(()=>{nativeClose();animationContext.openModule(key)})));
@@ -411,7 +449,7 @@ function hlsLanguage(track){
  if(/^(zh|zho|chi|cmn)([-_]|$)/.test(lang)||/Chinese|中文|简体|繁體|繁体/i.test(name))return "zh";
  return "";
 }
-function refreshRuntimeStatus(){if(!course)return;$("mediaStatus").textContent=trackStatus();if(viewingMode){$("viewSubtitleStatus").textContent=trackStatus();$("meta").textContent=trackStatus();$("viewSubtitleStatus").hidden=!!course.subtitles.length&&runtimeTrackState.en!=="reading"&&runtimeTrackState.zh!=="reading";}render();}
+function refreshRuntimeStatus(){if(!course)return;$("mediaStatus").textContent=trackStatus();if(viewingMode){$("viewSubtitleStatus").textContent=trackStatus();$("meta").textContent=trackStatus();$("viewSubtitleStatus").hidden=true;}render();}
 function trackStatus(){
  const en=course?.sourceTracks?.en?.length||course?.subtitles?.filter(c=>c.en).length||0,zh=course?.sourceTracks?.zh?.length||course?.subtitles?.filter(c=>c.zh).length||0;
  const status=(lang,n)=>n?n+"句":runtimeTrackState[lang]==="reading"?"读取中":runtimeTrackState[lang]==="error"?"转换失败":runtimeTrackState[lang]==="missing"?"未取得":"待检测";

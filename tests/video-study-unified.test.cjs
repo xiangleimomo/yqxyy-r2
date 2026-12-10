@@ -214,3 +214,14 @@ test('Animation and movie Watch share the same portrait subtitle rows, not the o
  assert.match(app,/if\(!viewingMode\)actions\.append\(mic\)/);
  assert.match(css,/\.animation-watch-mode #tabs\{display:flex\}/);
 });
+
+test('Native movie subtitle discovery uses actual player manifest and distinguishes missing body',()=>{
+ const k=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),j=read('android/app/src/main/java/com/yqxyy/english/HlsSubtitleReader.java'),app=read('assets/video-study/v1-app.js');
+ assert.match(k,/currentManifest as\? HlsManifest/);
+ assert.match(k,/multivariantPlaylist\?\.subtitles/);
+ assert.match(j,/String manifest=get\(url\);url=effectiveUrl/);
+ assert.match(j,/已发现轨道但字幕正文读取失败/);
+ assert.match(app,/function movieSubtitleLookupSheet\(/);
+ assert.match(app,/确认该字幕版本与当前视频匹配/);
+ assert.match(app,/mediaType:tv\?"tv":"movie",season,episode/);
+});
