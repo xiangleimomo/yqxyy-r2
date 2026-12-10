@@ -20,29 +20,23 @@ window.SiteAnnouncements = {
   },
   async rows(admin=false) {
     if(this.local()) { try { const rows=JSON.parse(localStorage.getItem(this.key)||'[]'); return Array.isArray(rows)?rows:[]; } catch { return []; } }
-    const client=window.SFCloud?.client;
-    if(!client) return [];
-    if(admin)return this.liveRows(client,true);
-    const uid=window.SFCloud?.user?.id||null,epoch=this.rowsEpoch||0,entry=this.rowsCache,flight=this.rowsFlight;
-    if(entry?.client===client&&entry.uid===uid&&Date.now()-entry.at<30000)return entry.data.slice();
-    if(flight?.client===client&&flight.uid===uid&&flight.epoch===epoch)return (await flight.promise).slice();
-    const promise=this.liveRows(client,false).then(data=>{
-      if(epoch===(this.rowsEpoch||0)&&window.SFCloud?.client===client&&(window.SFCloud?.user?.id||null)===uid)this.rowsCache={client,uid,at:Date.now(),data};
-      return data;
-    }).finally(()=>{if(this.rowsFlight?.promise===promise)this.rowsFlight=null;});
-    this.rowsFlight={client,uid,epoch,promise};return (await promise).slice();
-  },
-  async liveRows(client,admin){
-    let query=client.from('site_announcements').select(admin?'*':'id,title,body,kind,reward_note,starts_at,ends_at,pinned,published,created_at').order('pinned',{ascending:false}).order('created_at',{ascending:false});
-    if(!admin)query=query.eq('published',true);
-    const {data,error}=await query;if(error)throw new Error('公告服务暂不可用，请稍后重试。');return data||[];
+    if(admin&&!window.SFCloud?.isAdmin?.())throw Error('仅管理员可管理公告');
+    const now=Date.now();if(!admin&&this.rowsCache&&now-this.rowsCache.at<30000)return this.rowsCache.data.slice();
+    if(this.rowsFlight)return (await this.rowsFlight).slice();
+    const pending=window.ContentAdmin.publicIndex('announcement').then(index=>{
+      this.editorVersion=index.version;const data=index.data.rows.filter(row=>row.published===true);
+      this.rowsCache={at:Date.now(),data};return data;
+    });
+    this.rowsFlight=pending;try{return (await pending).slice()}finally{if(this.rowsFlight===pending)this.rowsFlight=null;}
   },
   async save(row) {
     if(!window.SFCloud?.isAdmin?.())throw new Error('仅管理员可以发布公告。');
     if(this.local()) { const rows=await this.rows(true); const i=rows.findIndex(r=>r.id===row.id); const next={...row,id:row.id||crypto.randomUUID(),created_at:rows[i]?.created_at||new Date().toISOString()}; if(i<0)rows.unshift(next);else rows[i]=next;localStorage.setItem(this.key,JSON.stringify(rows));return; }
-    const {error}=await window.SFCloud.client.from('site_announcements').upsert(row.id?row:Object.fromEntries(Object.entries(row).filter(([k])=>k!=='id')));
-    if(error)throw new Error('公告保存失败，请检查管理员权限或后台配置。');
-    this.rowsEpoch=(this.rowsEpoch||0)+1;this.rowsCache=null;this.rowsFlight=null;
+    const version=this.editorVersion;if(!version)throw Error('请刷新 R2 公告目录');
+    if(!row.published&&!row.id)throw Error('未发布草稿请保存在本地；不能上传至公开 R2');
+    const old=this.rowsCache?.data?.find(x=>x.id===row.id);
+    const result=await window.ContentAdmin.submitPublic('announcement',version,row.published?'upsert':'unpublish',row.published?{row:{...row,id:row.id||crypto.randomUUID(),created_at:old?.created_at||new Date().toISOString()}}:{id:row.id});
+    return result;
   },
   mount() {
     const host=document.getElementById('siteAnnouncements');
@@ -90,13 +84,13 @@ window.SiteAnnouncements = {
     let rows;try{rows=await this.rows(admin);}catch(error){shell.insertAdjacentHTML('beforeend',`<p role="alert">${e(error.message)}</p>`);return;}
     if(route!==location.hash)return;
     if(admin){
-      shell.insertAdjacentHTML('beforeend',`<form id="announcementForm"><input name="id" type="hidden"><label>公告类型<select name="kind">${Object.entries(this.types).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label><label>标题<input name="title" required maxlength="120"></label><label>正文<textarea name="body" required maxlength="5000" rows="5"></textarea></label><label>活动奖励说明（可选）<textarea name="reward_note" maxlength="500" placeholder="例如：本周完成 5 天打卡，可获得活动勋章"></textarea></label><p class="muted">奖励说明用于公告展示；实际勋章发放请使用现有奖励管理功能。</p><label>开始展示时间（可选）<input name="starts_at" type="datetime-local"></label><label>结束展示时间（可选）<input name="ends_at" type="datetime-local"></label><label><input name="pinned" type="checkbox">置顶</label><label><input name="published" type="checkbox">向全体用户发布（不勾选则保存草稿）</label><p role="status" id="announcementStatus"></p><button type="submit" class="btn">保存公告</button> <button type="reset" class="btn secondary">新建 / 清空</button></form>`);
+      shell.insertAdjacentHTML('beforeend',`<form id="announcementForm"><input name="id" type="hidden"><label>公告类型<select name="kind">${Object.entries(this.types).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label><label>标题<input name="title" required maxlength="120"></label><label>正文<textarea name="body" required maxlength="5000" rows="5"></textarea></label><label>活动奖励说明（可选）<textarea name="reward_note" maxlength="500" placeholder="例如：本周完成 5 天打卡，可获得活动勋章"></textarea></label><p class="muted">奖励说明用于公告展示；实际勋章发放请使用现有奖励管理功能。</p><label>开始展示时间（可选）<input name="starts_at" type="datetime-local"></label><label>结束展示时间（可选）<input name="ends_at" type="datetime-local"></label><label><input name="pinned" type="checkbox">置顶</label><label><input name="published" type="checkbox">向全体用户发布（取消勾选撤下已发布公告）</label><p role="status" id="announcementStatus"></p><button type="submit" class="btn">保存公告</button> <button type="reset" class="btn secondary">新建 / 清空</button></form>`);
       const form=shell.querySelector('form'),field=name=>form.elements.namedItem(name),status=shell.querySelector('[role=status]');
       form.onsubmit=async event=>{event.preventDefault();const button=form.querySelector('[type=submit]');button.disabled=true;try{
         const date=name=>field(name).value?new Date(field(name).value).toISOString():null;
         const row={id:field('id').value||undefined,title:field('title').value.trim(),body:field('body').value.trim(),kind:field('kind').value,reward_note:field('reward_note').value.trim(),starts_at:date('starts_at'),ends_at:date('ends_at'),pinned:field('pinned').checked,published:field('published').checked};
         if(!row.title||!row.body)throw new Error('请填写标题和正文。');if(row.starts_at&&row.ends_at&&row.ends_at<=row.starts_at)throw new Error('结束时间须晚于开始时间。');
-        await this.save(row);await this.refreshUnread(true);await this.mount();if(location.hash===route)await this.render(app,true);
+        const result=await this.save(row);if(result){status.textContent=window.ContentAdmin.pendingText(result);return;}await this.refreshUnread(true);await this.mount();if(location.hash===route)await this.render(app,true);
       }catch(error){status.textContent=error.message;}finally{button.disabled=false;}};
       shell.addEventListener('click',event=>{const button=event.target.closest('[data-edit-announcement]');if(!button)return;const row=rows.find(r=>r.id===button.dataset.editAnnouncement);if(!row)return;
         for(const key of ['id','title','body','kind','reward_note'])field(key).value=row[key]||'';

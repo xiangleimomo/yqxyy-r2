@@ -19,6 +19,15 @@ window.ContentAdmin={
   if(result.status!=='queued'||!/^[a-f0-9]{64}$/.test(result.request_id||''))throw Error('提交回执无效');
   return result;
  },
+ async publicIndex(kind){
+  const path=kind==='reading'?'/data/reading/v2/index.json':kind==='announcement'?'/data/announcements/v1/index.json':null;
+  if(!path)throw Error('未知公开目录');
+  const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(15000)});
+  if(!r.ok)throw Error('R2公开目录 HTTP '+r.status);
+  const data=await r.json();
+  if(data.schemaVersion!==(kind==='reading'?2:1)||!/^[a-f0-9]{64}$/.test(data.version||'')||!Array.isArray(data.data?.rows)||kind==='reading'&&!Array.isArray(data.data.shelf))throw Error('R2公开目录格式错误');
+  return data;
+ },
  async submitPublic(kind,version,operation,payload){
   if(!['reading','announcement'].includes(kind)||!/^[a-f0-9]{64}$/.test(version||''))throw Error('请重新加载正式 R2 目录');
   if(!window.confirm('确认具有公开使用授权，并提交 GitHub Actions 审核发布？'))throw Error('已取消提交');

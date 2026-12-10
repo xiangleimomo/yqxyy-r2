@@ -60,8 +60,8 @@ window.BookReader = {
   },
 
   async library(app, strict = false, kind = null, includeOfficial = true) {
-    // Public browsing uses the R2 snapshots. Management and owner checks stay on the live database.
-    const publicRead=!strict&&window.PublicCatalog?Promise.all((kind==='book'?['books']:kind==='magazine'?['magazines']:['books','magazines']).map(group=>window.PublicCatalog.read(group))).then(value=>({value}),error=>({error})):null;
+    // Shared public book content is R2-only. Ownership is private user data.
+    const publicRead=window.ContentAdmin?window.ContentAdmin.publicIndex('reading'):Promise.resolve(null);
     const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), (kind==='magazine'||!includeOfficial)?Promise.resolve([]):app.getJSON('data/littlefox-episode-pdfs.json')]);
     const official = new Map();
     for (const row of episodePdfs) {
@@ -72,43 +72,31 @@ window.BookReader = {
       official.set(id, { id, title: `Episode ${row.episodeId} · ${row.title}`, titleZh: row.titleZh ? `第${row.episodeId}集 · ${row.titleZh}` : `Episode ${row.episodeId} · ${row.title}`, level: row.level, description: 'Little Fox 官方剧集绘本', coverUrl: row.coverUrl, format: 'pdf', kind: 'book', sourceContentId: row.contentId, episodeId: row.episodeId, seriesIds: [row.seriesId], sourceUrl: row.pdfUrl, downloadUrl: '/book-download/' + id + '.pdf' });
     }
     const books = [...bundled, ...official.values()];
-    const config = window.STORYFOX_SUPABASE;
-    let publicError=null;
-    if(publicRead){
-      const result=await publicRead;
-      if(result.value){
-        const rows=[...new Map(result.value.flatMap(x=>x.rows).sort((a,b)=>String(a.updated_at||'').localeCompare(String(b.updated_at||''))).map(row=>[row.id,row])).values()];
-        const states=new Map();
-        // During separate-group publication, a tombstone in either group wins.
-        for(const state of result.value.flatMap(x=>x.shelf)){const old=states.get(state.id);states.set(state.id,old?.deleted?old:state);}
-        return this.mergeLibrary(books,rows,states);
-      }
-      publicError=result.error;
+    const index=await publicRead;
+    if(!index){
+      if(window.STORYFOX_SUPABASE)throw Error('公开阅读目录模块未加载');
+      return books; // standalone local fixture only
     }
-    if (!config?.url || !config.publishableKey) {if(publicError)throw publicError;return books;}
-    try {
-      const options = { headers: { apikey: config.publishableKey }, signal: AbortSignal.timeout(6000), cache: 'no-store' };
-      const [response, stateResponse] = await Promise.all([
-        fetch(config.url + '/rest/v1/story_books?select=*&order=updated_at.asc', options),
-        fetch(config.url + '/rest/v1/story_book_shelf?select=*', options)
-      ]);
-      if (!response.ok) throw new Error('云端绘本目录暂不可用');
-      if (!stateResponse.ok) throw new Error('云端书架设置暂不可用');
-      const states = new Map((await stateResponse.json()).map(row => [row.id, row]));
-      const rows = await response.json();
-      return this.mergeLibrary(books,rows,states);
-    } catch (error) {
-      // Do not resurrect hidden bundled books if both public and live catalogues fail.
-      if (strict||publicError) throw error;
-      console.warn('Using bundled book catalogue:', error.message); return books;
+    const states=new Map(index.data.shelf.map(s=>[s.id,s]));
+    const merged=this.mergeLibrary(books,index.data.rows,states);
+    // Only the current account's ownership IDs are queried; public metadata
+    // never comes from the former story_books table.
+    if(strict&&window.SFCloud?.user?.id&&window.SFCloud?.client){
+      const uid=window.SFCloud.user.id;
+      const {data,error}=await window.SFCloud.client.from('book_ownership').select('book_id').eq('user_id',uid);
+      if(error)throw error;
+      if(window.SFCloud?.user?.id!==uid)throw Error('账号已切换');
+      const ids=new Set((data||[]).map(x=>x.book_id));
+      for(const item of merged)if(ids.has(item.id))item.ownerId=uid;
     }
+    return merged;
   },
 
   mergeLibrary(books,rows,states) {
     const merged = new Map(books.map(book => [book.id, book]));
     for (const row of rows) {
       if (!/^[a-z0-9-]{1,100}$/.test(row.id) || !/^https:\/\/u\.pone\.rs\/[A-Za-z0-9]+\.pdf$/.test(row.source_url)) continue;
-      merged.set(row.id, { ...merged.get(row.id), id: row.id, kind: row.content_kind||'book', title: row.title, titleZh: row.title_zh, level: row.level, description: row.description, coverUrl: row.cover_url, sourceUrl: row.source_url, ownerId: row.owner_id, uploaderNickname: row.uploader_nickname, audioUrl: row.audio_url, videoUrl: row.video_url, format: 'pdf', downloadUrl: '/book-download/' + row.id + '.pdf' });
+      merged.set(row.id, { ...merged.get(row.id), id: row.id, kind: row.content_kind||'book', title: row.title, titleZh: row.title_zh, level: row.level, description: row.description, coverUrl: row.cover_url, sourceUrl: row.source_url, uploaderNickname: row.uploader_nickname, audioUrl: row.audio_url, videoUrl: row.video_url, format: 'pdf', downloadUrl: '/book-download/' + row.id + '.pdf' });
     }
     return [...merged.values()].filter(book => !states.get(book.id)?.deleted)
       .sort((a, b) => (states.get(a.id)?.sort_order ?? 2147483647) - (states.get(b.id)?.sort_order ?? 2147483647));

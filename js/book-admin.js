@@ -6,6 +6,7 @@ window.BookAdmin = {
       app.el().innerHTML = `<section class="empty"><h2>仅管理员可以管理${label}</h2><a href="${base}">返回书架</a></section>`;
       return;
     }
+    const editorVersion=(await window.ContentAdmin.publicIndex('reading')).version;
     const books = await window.BookReader.shelfLibrary(app, true);
     if(route!==location.hash||uid!==window.SFCloud?.user?.id||!window.SFCloud?.isAdmin())return;
     const e = value => app.escapeHtml(String(value || ''));
@@ -44,10 +45,7 @@ window.BookAdmin = {
     };
     const saveShelf = async rows => {
       await auth();
-      const { data, error } = await window.SFCloud.client.from('story_book_shelf').upsert(rows, { onConflict: 'id' }).select('id');
-      if (error) throw error;
-      if (data?.length !== rows.length) throw new Error('保存未完成，请重新登录管理员账号后重试。');
-      window.PublicCatalog?.preferLive(['books','magazines']);
+      return window.ContentAdmin.submitPublic('reading',editorVersion,'shelf',{rows});
     };
     const drawShelf = () => {
       grid.innerHTML = books.map(book => `<article class="book-admin-shelf-card" data-book-id="${e(book.id)}"><button type="button" class="book-drag-handle" draggable="true" aria-label="拖动排序 ${e(book.titleZh || book.title)}" title="拖动调整顺序">⠿</button>${book.coverUrl ? `<img src="${e(book.coverUrl)}" alt="" draggable="false">` : '<span class="book-shelf-placeholder">📖</span>'}<strong>${e(book.titleZh || book.title)}</strong><button type="button" class="book-delete">删除</button></article>`).join('');
@@ -71,8 +69,8 @@ window.BookAdmin = {
           reordered.splice(to, 0, reordered.splice(from, 1)[0]);
           dragged = null; lock(true); shelfStatus.textContent = '正在保存书架顺序…';
           try {
-            await saveShelf(reordered.map((book, index) => ({ id: book.id, sort_order: index })));
-            books.splice(0, books.length, ...reordered); shelfStatus.textContent = '顺序已保存，所有用户刷新后生效。';
+            const result=await saveShelf(reordered.map((book, index) => ({ id: book.id, sort_order: index })));
+            shelfStatus.textContent=window.ContentAdmin.pendingText(result);
           } catch (error) { shelfStatus.textContent = '排序保存失败：' + error.message; }
           finally { drawShelf(); lock(false); }
         };
@@ -82,11 +80,8 @@ window.BookAdmin = {
           if (!confirm(`确定从全站书架删除《${book.titleZh || book.title}》？此操作只移除绘本入口，原 PDF 文件保留。`)) return;
           lock(true); shelfStatus.textContent = '正在删除绘本…';
           try {
-            await saveShelf([{ id, deleted: true }]);
-            books.splice(books.findIndex(book => book.id === id), 1);
-            field('existing').querySelector(`option[value="${id}"]`)?.remove();
-            if (field('existing').value === '' || field('existing').value === id) { field('existing').value = ''; field('existing').onchange(); }
-            shelfStatus.textContent = '绘本已删除。';
+            const result=await saveShelf([{id,deleted:true}]);
+            shelfStatus.textContent=window.ContentAdmin.pendingText(result);
           } catch (error) { shelfStatus.textContent = '删除失败：' + error.message; }
           finally { drawShelf(); lock(false); }
         };
@@ -154,27 +149,18 @@ window.BookAdmin = {
       lock(true);
       try {
         await auth();
-        const badgeAssets=await window.SFMedals.uploadWorkImages(form,status);
+        if(field('badge_images')?.files?.length)throw Error('新书与作品徽章须分别验收；维护期间先提交书目，不同时登记徽章。');
         coverUrl=await window.BookCommunity.publishCover(coverUrl,status);
         const id = field('existing').value || 'book-' + crypto.randomUUID();
         const row = { id, content_kind:base==='#/magazines'?'magazine':'book', title: field('title').value.trim(), title_zh: field('titleZh').value.trim(), level: field('level').value.trim(), description: field('description').value.trim(), source_url: field('source').value.trim(), cover_url: coverUrl, updated_at: new Date().toISOString() };
-        const { error } = await window.SFCloud.client.from('story_books').upsert(row, { onConflict: 'id' });
-        if (error) throw error;
-        window.PublicCatalog?.preferLive(['books','magazines']);
-        if(![...field('existing').options].some(option=>option.value===id)){const option=new Option(row.title_zh||row.title,id);field('existing').append(option);}
-        field('existing').value=id;
-        if(badgeAssets.length)await window.SFMedals.rpc('work_upload',{resource_key:row.content_kind+':'+id,assets:badgeAssets,rights_confirmed:true});
-        field('badge_images').value='';field('badge_rights').checked=false;
-        status.textContent = '保存成功，公开书架目录将自动同步。';
-        const saved = { id, kind:row.content_kind, title: row.title, titleZh: row.title_zh, level: row.level, description: row.description, sourceUrl: row.source_url, coverUrl: row.cover_url };
-        const index = books.findIndex(book => book.id === id); if (index < 0) books.push(saved); else books[index] = saved;
-        field('existing').value = id;
-        drawShelf();
+        const result=await window.ContentAdmin.submitPublic('reading',editorVersion,'upsert',{row});
+        status.textContent=window.ContentAdmin.pendingText(result);
+
       } catch (error) { status.textContent = '发布失败：' + (error.message || '请重试。'); }
       finally { lock(false); }
     };
     drawShelf();
     preview();
-    await window.BookCommunity.renderReviews(app,app.el().querySelector('.book-admin'));
+    const note=document.createElement('p');note.className='muted';note.textContent='维护期间家长上传及修改审核、作品徽章关联正在迁移；已有书籍与个人记录保留。';app.el().querySelector('.book-admin').append(note);
   }
 };
