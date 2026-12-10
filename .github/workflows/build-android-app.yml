@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - 'android/**'
+      - '.github/workflows/build-android-app.yml'
+      - 'tests/private-load-performance.test.cjs'
       - 'assets/video-study/**'
       - 'js/video-study-catalog.js'
       - 'netlify/functions/video-study-upload.mjs'

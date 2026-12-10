@@ -20,6 +20,7 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
+    // v1.8.21 maintenance build: R2 catalogue authority.
     versionCode 68
     versionName '1.8.21'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
