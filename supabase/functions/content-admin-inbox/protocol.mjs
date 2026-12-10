@@ -47,9 +47,43 @@ export function movieRequest(r){
  });
  return {schemaVersion:1,authorized:true,operation:'upsert',expected_version:r.expected_version,rows};
 }
+const bookId=id=>typeof id==='string'&&/^[a-z0-9-]{1,100}$/.test(id);
+const announcementId=id=>typeof id==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id);
+function string(v,n,required=false){if(typeof v!=='string'||v.length>n||required&&!v.trim())throw Error('Invalid public content text');return v.trim()}
+function date(v){if(v===null||v===undefined||v==='')return null;if(typeof v!=='string'||!Number.isFinite(Date.parse(v)))throw Error('Invalid public date');return new Date(v).toISOString()}
+export function publicRequest(kind,r){
+ if(!['reading','announcement'].includes(kind)||!r||r.schemaVersion!==1||r.authorized!==true||!isHash(r.expected_version))throw Error('Invalid authorized public content edit');
+ const base={schemaVersion:1,authorized:true,operation:r.operation,expected_version:r.expected_version};
+ if(kind==='reading'&&r.operation==='shelf'){
+  if(!Array.isArray(r.rows)||!r.rows.length||r.rows.length>10000)throw Error('Invalid shelf edit');
+  const ids=new Set(),rows=r.rows.map(x=>{if(!bookId(x.id)||ids.has(x.id)||(!Object.hasOwn(x,'deleted')&&!Object.hasOwn(x,'sort_order')))throw Error('Duplicate or invalid shelf ID');ids.add(x.id);
+   const v={id:x.id};if(Object.hasOwn(x,'deleted')){if(typeof x.deleted!=='boolean')throw Error('Invalid shelf visibility');v.deleted=x.deleted}if(Object.hasOwn(x,'sort_order')){if(!Number.isSafeInteger(x.sort_order))throw Error('Invalid shelf order');v.sort_order=x.sort_order}return v});
+  return {...base,rows};
+ }
+ if(kind==='reading'&&r.operation==='upsert'){
+  const x=r.row;
+  if(!x||!bookId(x.id)||!['book','magazine'].includes(x.content_kind)||!/^https:\/\/u\.pone\.rs\/[A-Za-z0-9]+\.pdf$/.test(x.source_url||''))throw Error('Invalid public book or PDF URL');
+  const row={id:x.id,content_kind:x.content_kind,title:string(x.title,180,true),title_zh:string(x.title_zh||'',180),level:string(x.level||'',40),description:string(x.description||'',1000),source_url:x.source_url,cover_url:x.cover_url?https(x.cover_url):'',updated_at:date(x.updated_at)};
+  if(!row.updated_at)throw Error('Missing book update timestamp');
+  for(const k of ['audio_url','video_url'])if(Object.hasOwn(x,k))row[k]=x[k]?https(x[k]):'';
+  if(Object.hasOwn(x,'uploader_nickname'))row.uploader_nickname=string(x.uploader_nickname||'',40);
+  return {...base,row};
+ }
+ if(kind==='announcement'&&r.operation==='unpublish'){
+  if(!announcementId(r.id))throw Error('Invalid announcement ID');return {...base,id:r.id};
+ }
+ if(kind==='announcement'&&r.operation==='upsert'){
+  const x=r.row;
+  if(!x||!announcementId(x.id)||!['notice','activity','greeting'].includes(x.kind)||x.published!==true||typeof x.pinned!=='boolean')throw Error('Only authorized public announcements may be submitted');
+  const row={id:x.id,title:string(x.title,120,true),body:string(x.body,5000,true),kind:x.kind,reward_note:string(x.reward_note||'',500),pinned:x.pinned,published:true,starts_at:date(x.starts_at),ends_at:date(x.ends_at),created_at:date(x.created_at)};
+  if(!row.created_at||row.starts_at&&row.ends_at&&row.ends_at<=row.starts_at)throw Error('Invalid announcement date range');
+  return {...base,row};
+ }
+ throw Error('Unsupported public content operation');
+}
 export async function intake(store,kind,value){
- if(!['movie','source'].includes(kind))throw Error('Unknown intake kind');
- const normalized=kind==='movie'?movieRequest(value):sourceRecord(value),body=JSON.stringify(normalized);
+ if(!['movie','source','reading','announcement'].includes(kind))throw Error('Unknown intake kind');
+ const normalized=kind==='movie'?movieRequest(value):kind==='source'?sourceRecord(value):publicRequest(kind,value),body=JSON.stringify(normalized);
  if(enc.encode(body).length>512*1024)throw Error('Intake metadata too large');
  const id=kind==='source'?normalized.task_id:await digest(body),key=PREFIX+kind+'/'+id+'.json';
  const prior=await store.get(key);
@@ -65,7 +99,7 @@ export async function intake(store,kind,value){
  const saved=await store.get(key);
  if(saved===null)throw Error('Intake readback failed');
  const record=JSON.parse(saved);
- if(kind==='movie'&&saved!==body)throw Error('Movie intake readback mismatch');
+ if(kind!=='source'&&saved!==body)throw Error('Content intake readback mismatch');
  if(kind==='source'){sourceRecord(record);if(record.task_id!==id||record.course_id!==normalized.course_id)throw Error('Source intake readback mismatch')}
  return {id,key,record,already_exists:saved!==body,status:'queued'};
 }

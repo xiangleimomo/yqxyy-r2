@@ -19,6 +19,13 @@ window.ContentAdmin={
   if(result.status!=='queued'||!/^[a-f0-9]{64}$/.test(result.request_id||''))throw Error('提交回执无效');
   return result;
  },
+ async submitPublic(kind,version,operation,payload){
+  if(!['reading','announcement'].includes(kind)||!/^[a-f0-9]{64}$/.test(version||''))throw Error('请重新加载正式 R2 目录');
+  if(!window.confirm('确认具有公开使用授权，并提交 GitHub Actions 审核发布？'))throw Error('已取消提交');
+  const result=await this.call('submit_public',{kind,request:{schemaVersion:1,authorized:true,expected_version:version,operation,...payload}});
+  if(result.status!=='queued'||!/^[a-f0-9]{64}$/.test(result.request_id||''))throw Error('提交回执无效');
+  return result;
+ },
  async status(id){return this.call('status',{id})},
  pendingText(result){return '已提交 R2 待发布请求，尚未上架。请求 ID：'+result.request_id+'。维护期间在 GitHub Actions 手动验收发布。'}
 };

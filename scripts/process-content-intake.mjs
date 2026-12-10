@@ -10,6 +10,7 @@ import {makeR2} from '../automation/littlefox-daily/core.mjs';
 import {loadReleased,applyEdit} from './r2-native-movie-admin.mjs';
 import {buildCatalogue,publishCatalogue,INDEX} from './publish-unified-movies.mjs';
 import {fetchSource} from '../automation/video-study/publish.mjs';
+import {processPublic} from './process-public-content.mjs';
 const origin='https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev';
 const keyFor=id=>PREFIX+'receipts/'+id+'.json';
 export async function processMovie({store,inbox,id,apply=false,publicRead}){
@@ -61,15 +62,16 @@ async function main(){
  const {R2_ENDPOINT:endpoint,R2_BUCKET:bucket,R2_ACCESS_KEY_ID:accessKeyId,R2_SECRET_ACCESS_KEY:secretAccessKey}=process.env;
  const client=new AwsClient({accessKeyId,secretAccessKey,service:'s3',region:'auto'});
  const inbox=makeStore({client,endpoint,bucket}),store=await makeR2(process.env,fetch);
- const apply=process.env.APPLY_CONTENT==='true',id=process.env.MOVIE_REQUEST_ID||'';
+ const apply=process.env.APPLY_CONTENT==='true',id=process.env.CONTENT_REQUEST_ID||process.env.MOVIE_REQUEST_ID||'',kind=process.env.CONTENT_KIND||'movie';
  // Maintenance intentionally does not schedule publication. Each apply run is
  // explicitly initiated; the old DB exporter remains frozen.
  const publicRead=async(key,body)=>{
   for(let i=0;i<3;i++){try{const r=await fetch(origin+'/'+key+'?verify='+await digest(body),{cache:'no-store',signal:AbortSignal.timeout(25000),redirect:'error'});if(r.ok&&await r.text()===body)return}catch{}}
   throw Error('Public readback mismatch: '+key);
  };
- if(id)console.log('MOVIE_REQUEST '+JSON.stringify(await processMovie({store,inbox,id,apply,publicRead})));
- else console.log('MOVIE_QUEUE '+JSON.stringify((await inbox.list('movie')).map(k=>k.slice((PREFIX+'movie/').length,-5))));
+ if(!['movie','reading','announcement'].includes(kind))throw Error('Unknown public content kind');
+ if(id)console.log('CONTENT_REQUEST '+JSON.stringify(await (kind==='movie'?processMovie({store,inbox,id,apply,publicRead}):processPublic({store,inbox,id,kind,apply,publicRead}))));
+ else for(const k of ['movie','reading','announcement'])console.log('CONTENT_QUEUE '+JSON.stringify({kind:k,ids:(await inbox.list(k)).map(key=>key.slice((PREFIX+k+'/').length,-5))}));
  const dir='automation/video-study/inbox',name=id=>dir+'/'+id+'.json';
  const results=await collectSources({inbox,apply,readExisting:async id=>{try{return JSON.parse(await readFile(name(id),'utf8'))}catch(e){if(e.code==='ENOENT')return null;throw e}},save:async(id,record)=>{await mkdir(dir,{recursive:true});await writeFile(name(id),JSON.stringify(record,null,2)+'\n',{flag:'wx'})}});
  if(apply&&results.some(r=>r.status==='ready_for_commit')){

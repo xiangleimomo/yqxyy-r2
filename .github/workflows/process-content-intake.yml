@@ -2,8 +2,13 @@ name: Process R2 content intake
 on:
   workflow_dispatch:
     inputs:
-      movie_request_id:
-        description: 'Exact R2 movie request ID (optional); blank lists requests and verifies source inbox'
+      content_kind:
+        description: 'Public catalogue type'
+        type: choice
+        options: [movie, reading, announcement]
+        default: movie
+      content_request_id:
+        description: 'Exact R2 content request ID (optional); blank lists queues and verifies source inbox'
         type: string
         required: false
       apply:
@@ -25,7 +30,8 @@ jobs:
       R2_BUCKET: ${{ secrets.R2_BUCKET }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      MOVIE_REQUEST_ID: ${{ inputs.movie_request_id }}
+      CONTENT_REQUEST_ID: ${{ inputs.content_request_id }}
+      CONTENT_KIND: ${{ inputs.content_kind }}
       APPLY_CONTENT: ${{ inputs.apply }}
     steps:
       - uses: actions/checkout@v4
@@ -33,5 +39,5 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --omit=dev --no-audit --no-fund
-      - run: node --test tests/content-intake.test.mjs tests/r2-native-movie-admin.test.mjs tests/process-content-intake.test.mjs
+      - run: node --test tests/content-intake.test.mjs tests/r2-native-movie-admin.test.mjs tests/process-content-intake.test.mjs tests/process-public-content.test.mjs
       - run: node scripts/process-content-intake.mjs

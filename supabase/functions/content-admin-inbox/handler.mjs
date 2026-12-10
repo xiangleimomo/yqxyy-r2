@@ -53,6 +53,11 @@ export function makeHandler({env,store,fetcher=fetch}){
     const result=await intake(store,'source',{authorized:true,task_id:task.task_id,course_id:task.meta.course_id,title_zh:task.meta.title_zh,source_url,source_sha256:sha(manifest),en_count:task.tracks.en.cues.length,zh_count:task.tracks.zh?.cues.length||0});
     return json({task:result.record,already_exists:result.already_exists,status:'queued'});
    }
+   if(d.action==='submit_public'){
+    if(!['reading','announcement'].includes(d.kind))return json({error:'不支持的公开内容类别'},400);
+    const result=await intake(store,d.kind,d.request);
+    return json({request_id:result.id,status:'queued',already_exists:result.already_exists});
+   }
    if(d.action!=='submit_movie')return json({error:'不支持的管理操作'},400);
    // New film metadata is explicitly authorized for public storage; no user identity,
    // private draft data, cookies, or credentials are persisted.
