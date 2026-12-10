@@ -114,3 +114,10 @@ test('public movie readiness reads only the unified R2 catalogue and not Supabas
  assert.deepEqual(await lookup([row]),{ready:true});
  assert.deepEqual(await checkPublicMovie(id,{fetcher:async()=>new Response('',{status:503})}),{ready:false,reason:'movie_lookup_unavailable'});
 });
+
+test('offline course is preserved and not reported as published on retry',async()=>{
+ const values=new Map(),writes=[],store={get:async k=>values.get(k)??null,put:async(k,v)=>{writes.push(k);values.set(k,v)}};
+ const http=async u=>new Response(u===out.source_url?raw:JSON.stringify(task.tracks.en));
+ await publish(out,{store,http});const catalog=JSON.parse(values.get(INDEX));catalog.courses[0].status='offline';values.set(INDEX,JSON.stringify(catalog));const n=writes.length;
+ const result=await publish(out,{store,http});assert.equal(result.status,'offline_preserved');assert.equal(writes.length,n);assert.equal(JSON.parse(values.get(INDEX)).courses[0].status,'offline');
+});

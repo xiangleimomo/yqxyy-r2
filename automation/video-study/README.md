@@ -121,3 +121,6 @@
 - `Process R2 content intake` 每小时第12、42分钟检查 R2 原始素材收件箱、验证 Pone 并登记 GitHub inbox；无任务不写 GitHub。电影、阅读、公告的正式变更仍按请求 ID 手动 dispatch，显式 apply=true；版本冲突不覆盖。工作流文件更新仅触发预检。
 - 旧 Supabase → R2 同步、旧目录导出、旧 AI 课程生成、历史批量修复继续暂停；旧表因旧网页兼容暂保留。Netlify 不部署；APK 仅显式授权构建。
 - Dot 恢复时只读新 GitHub inbox 与 R2 正式目录；原始素材登记、制作、审核、正式发布与读回验收分开。不得向旧 Supabase 内容表写入，不得手动写正式 R2，不得自动新增电影。
+
+## 课程检测与定向补发布
+发布后 `Reconcile reviewed courses with R2` 扫描全部 GitHub outbox 和 R2 正式索引，区分缺课件、缺原片、冲突及已下架状态。查看 `video-study-inventory` 报告；漏触发的已审核课程可用 `outbox_path=course:<course_id>` 定向重试。已下架课程返回 `offline_preserved`，不算发布成功。见统一规范第8节。

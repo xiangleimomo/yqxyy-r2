@@ -65,3 +65,6 @@ R2 公开基址：https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/
 ## 7. 恢复声明
 
 本规范只统一工作规则，不主动恢复任何 Dot 定时任务、不触发新的内容发布。收到用户恢复通知后，先更新现有任务指令，再逐个复核任务状态、按原有优先级恢复。旧提示词与本规范冲突之处以本规范为准；教学细则以用户此前确认的标准及当前 schema/校验器为准，不任意修改。
+
+## 8. 发布检测与漏触发补偿
+每次视频精学发布结束后，`Reconcile reviewed courses with R2` 全量读取 GitHub outbox 与 R2 影视、精学正式索引（只读），输出 `video-study-inventory` 报告。`published_indexed` 仅代表目录身份匹配，不替代文件读回；`pending_publication` 表示已有审核文件但不在 R2 正式目录，`blocked_movie_not_in_r2` 表示缺正式原片；`offline_preserved` 不得重上架；`published_identity_conflict`/`duplicate_outbox_identity`/`invalid_or_unapproved` 需核对，不得强制覆盖。若本次 push 未触发或漏检，按报告的准确 ID 手动运行原发布工作流，outbox_path 可填写 `course:<course_id>`、原 outbox 路径或 `series:<series_id>`，无需重做课件。发布仍依 R2 实际读回确认，审计不写 R2、不新增电影、不自动重发历史课程。

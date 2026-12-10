@@ -4,6 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
+import {readOutbox,selectCourse} from './course-inventory.mjs';
 export const INDEX='data/video-study/catalog-v2.json';
 export function parseIndex(raw){
  if(raw===null)return {schemaVersion:1,courses:[]};
@@ -76,6 +77,7 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date(),mo
  if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
  const source=await fetchSource(out.source_url,out.source_sha256,http),built=buildCourse(out,source);
  const oldRaw=await store.get(INDEX),index=parseIndex(oldRaw),old=index.courses.find(c=>c.id===out.course_id);
+ if(old?.status==='offline')return {status:'offline_preserved',task_id:out.task_id,course_id:out.course_id,path:old.course_path,catalog_updated:false};
  const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.movie_resource_id&&index.courses.some(c=>c.id!==out.course_id&&((c.series_id===grouping.series_id&&c.movie_resource_id&&c.movie_resource_id!==grouping.movie_resource_id)||(c.movie_resource_id===grouping.movie_resource_id&&c.series_id!==grouping.series_id))))throw Error("Shared movie resource must use one series");if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
  if(old&&old.course_path!==built.path&&out.expected_previous_path!==old.course_path)throw Error('Existing course revision differs; explicit expected_previous_path required');
  const availability=grouping.movie_resource_id?await movieAvailability(grouping.movie_resource_id):{ready:true};
@@ -103,6 +105,7 @@ export function selectSeries(items,seriesId){
 }
 async function outboxPaths(manual){
  const dir='automation/video-study/outbox/';
+ if(manual.startsWith('course:'))return selectCourse(await readOutbox(),manual.slice(7));
  if(manual.startsWith('series:')){
   const items=[];for(const name of await readdir(dir)){if(/^[a-f0-9]{64}\.json$/.test(name)){const path=dir+name;items.push({path,out:JSON.parse(await readFile(path,'utf8'))})}}
   return selectSeries(items,manual.slice(7));
@@ -124,7 +127,8 @@ async function main(){
    const out=JSON.parse(await readFile(path,'utf8'));if(!path.endsWith('/'+out.task_id+'.json'))throw Error('Outbox filename does not match task');
    const result=await publish(out,{store,publicRead});report.items.push(result);
   }
-  report.status=report.items.some(x=>x.status==='staged_verified')?(report.items.every(x=>x.status==='staged_verified')?'staged_verified':'partially_published_verified'):'published_verified';
+  const verified=report.items.filter(x=>['published_verified','already_published_verified'].includes(x.status)).length;
+  report.status=verified===report.items.length?'published_verified':verified>0?'partially_published_verified':report.items.every(x=>x.status==='staged_verified')?'staged_verified':report.items.every(x=>x.status==='offline_preserved')?'offline_preserved':'not_published';
  }catch(e){report.status='failed';report.error=String(e.message).replace(/https?:\/\/\S+/g,'[URL]').slice(0,400);process.exitCode=1}
  finally{await writeFile('/tmp/video-study-publish-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report))}
 }

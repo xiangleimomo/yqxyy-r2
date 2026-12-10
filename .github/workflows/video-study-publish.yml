@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       outbox_path:
-        description: 'Reviewed outbox path or series:<series_id> for ordered batch retry'
+        description: 'Reviewed outbox path, course:<course_id>, or series:<series_id>'
         required: true
         type: string
 permissions:
