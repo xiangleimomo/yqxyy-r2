@@ -1,0 +1,28 @@
+name: Migrate verified public reading catalogues to R2
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/bootstrap-reading-catalog.mjs','tests/reading-bootstrap.test.mjs','.github/workflows/bootstrap-reading-catalog.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: r2-reading-maintenance
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - run: node --test tests/reading-bootstrap.test.mjs
+      - run: node scripts/bootstrap-reading-catalog.mjs
