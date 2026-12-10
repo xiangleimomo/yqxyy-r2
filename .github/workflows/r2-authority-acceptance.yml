@@ -13,6 +13,13 @@ on:
       - 'supabase/functions/medals-catalog/**'
       - 'tests/book-download.test.cjs'
       - 'tests/owned-books.test.mjs'
+      - 'scripts/test-book-admin.cjs'
+      - 'scripts/test-medal-catalog.mjs'
+      - 'js/book-community.js'
+      - 'js/book-admin.js'
+      - 'js/medals.js'
+      - 'netlify/lib/book-cloud.js'
+      - 'netlify/edge-functions/book-download.js'
       - 'tests/BookPdfSourcePolicyTest.java'
       - 'android/app/src/main/java/com/yqxyy/english/*Pdf*.java'
   workflow_dispatch:

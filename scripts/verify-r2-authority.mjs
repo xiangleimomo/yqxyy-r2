@@ -32,3 +32,14 @@ try{
 }finally{
  await inbox.remove(probe);if(await inbox.get(probe)!==null)throw Error('Temporary probe cleanup failed');
 }
+
+// Deployed gateways must be reachable and fail closed before touching storage.
+const project='https://aswyecjfjayvrlijmwzl.supabase.co';
+for(const slug of ['content-admin-inbox','medals-catalog']){
+ const url=project+'/functions/v1/'+slug,origin='https://yqxxyy.netlify.app';
+ const pre=await fetch(url,{method:'OPTIONS',headers:{Origin:origin,'Access-Control-Request-Method':'POST'},signal:AbortSignal.timeout(20000)});
+ if(pre.status!==204||pre.headers.get('access-control-allow-origin')!==origin)throw Error('Gateway CORS smoke failed: '+slug+' '+pre.status);
+ const denied=await fetch(url,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:'{}',signal:AbortSignal.timeout(20000)});
+ if(denied.status!==401)throw Error('Unauthenticated gateway smoke failed: '+slug+' '+denied.status);
+ console.log('GATEWAY_AUTH_SMOKE '+JSON.stringify({slug,cors:pre.status,anonymous:denied.status}));
+}
