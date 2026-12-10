@@ -1,0 +1,31 @@
+name: Publish original full-film subtitles to R2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation/video-study/publish-movie-tracks.mjs'
+      - 'automation/video-study/movie-subtitle-sources.json'
+      - '.github/workflows/publish-movie-tracks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: video-study-original-movie-tracks
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --omit=dev
+      - run: node automation/video-study/publish-movie-tracks.mjs
