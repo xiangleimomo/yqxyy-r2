@@ -81,6 +81,25 @@ window.MovieClassroom = {
       {id:'android-autoembed',name:'AutoEmbed',mode:'embed',movieUrl:'https://autoembed.me/movie/tmdb/{tmdbId}',tvUrl:'https://autoembed.me/tv/tmdb/{tmdbId}-{seasonNumber}-{episodeNumber}'}
     ];
   },
+  // Exact experimental roster from source-lab/streamjuju-test.html. The
+  // eight existing native-app direct iframe routes retain their working templates.
+  // Other lines use the existing aggregate navigation, not invented direct URLs.
+  // Movie-only because that is the route verified in our source-lab configuration.
+  androidLabMovieSources(movie){
+    if(!/YQXYYAndroid\//i.test(navigator.userAgent||'')||!window.YQXMovieLabSession)return [];
+    const metadata=movie.directRuleMetadata||{};
+    const tmdb=Number(movie.tmdbId||metadata.tmdb_id);
+    if((movie.mediaType||metadata.media_type)==='tv'||!Number.isSafeInteger(tmdb)||tmdb<1)return [];
+    const roster=[["111moviesnet","111Movies.net"],["vidfast","VidFast"],["vidlink","VidLink"],["vidbolt","VidBolt"],["2embed","2Embed"],["vidsrcmov","vidsrc.mov"],["vidsrcfyi","VidSrc.fyi"],["vidup","VidUp"],["vidrock","VidRock"],["vidnest","Vidnest"],["multiembed","MultiEmbed"],["mappletv","MappleTV"],["moviesapi","MoviesAPI"],["vidzee","VidZee"],["vidrift","VidRift"],["vidsrcsh","VidSrc.sh"],["vidsrcsu","VidSrc.su"],["vidsrcbuzz","VidSrc.buzz"],["apiplayer","APIPlayer"],["nontongo","NontonGo"],["vidapixyz","VidAPI.xyz"],["vidapiru","VidAPI.ru"],["vidcoreorg","VidCore.org"],["vidcoreio","VidCore.io"],["vixsrc","VixSrc (Italian)"],["embedbandit","EmbedBandit"],["vidlux","VidLux"],["vidspark","VidSpark"],["embedapi","Embed-API"],["vidzen","VidZen"],["cinextream","Cinextream"],["yapgrid","YapGrid"],["net79","Net79"],["embedmaster","EmbedMaster"],["screenscape","Screenscape"],["rivestream","RiveStream"],["autoembed","AutoEmbed"],["megaembed","MegaEmbed"],["frembed","Frembed (French)"],["vip","VIP (No ADS)"]];
+    const existing=new Map(this.androidTmdbProviders().map(p=>[p.id,p.movieUrl]));
+    const ids={"111moviesnet":"android-111movies","vidfast":"android-vidfast","vidlink":"android-vidlink","2embed":"android-2embed","vidrock":"android-vidrock","vidsrcsh":"android-vidsrc","vidcoreorg":"android-vidcore","autoembed":"android-autoembed"};
+    return roster.map(([id,name],index)=>{
+      const direct=ids[id]?existing.get(ids[id]):id==='vidbolt'?'https://vidbolt.xyz/movie/{tmdbId}':null;
+      const template=direct||'https://streamjuju.cyou/watch/movie/{tmdbId}#'+encodeURIComponent(id);
+      const source=this.providerSource({name,mode:'embed',movieUrl:template},{tmdb,mediaType:'movie'});
+      return source?{...source,id,name,index,aggregate:!direct,label:String(index+1).padStart(2,'0')+' · '+name+(direct?'':'（聚合）')}:null;
+    }).filter(Boolean);
+  },
   providerSource(provider,metadata,automatic=false){
     const tmdb=Number(metadata.tmdb),tv=metadata.mediaType==='tv';
     if(!Number.isSafeInteger(tmdb)||tmdb<1)return null;
@@ -429,6 +448,10 @@ window.MovieClassroom = {
     if(pending)this.pendingEpisode=null;
     const directSources=movie.directSources||[];
     const embeddedAlternatives=movie.embeddedSources||[];
+    const labSources=this.androidLabMovieSources(movie);
+    const labIndex=/^lab-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(4)):-1;
+    const labSource=transportChoice==='embed'?labSources[labIndex]:null;
+    if(labSource)movie={...movie,embedUrl:labSource.url,sourceLabel:labSource.label,backupSources:[],playerMode:'embed-fallback'};
     const providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
     if(transportChoice==='embed'&&embeddedAlternatives[providerIndex])movie={...movie,embedUrl:embeddedAlternatives[providerIndex].url,sourceLabel:embeddedAlternatives[providerIndex].label,backupSources:[],playerMode:'embed-fallback'};
     const embedSources=(movie.backupSources||[]).map((source,index)=>({...source,index})).filter(source=>source.embedded);
@@ -472,7 +495,7 @@ window.MovieClassroom = {
       button.setAttribute('aria-pressed',String(!!direct&&directIndex===n));
       button.onclick=()=>{this.cleanup();this.renderWatch(app,id,`direct-${n}`);};lines.append(button);
     });
-    const embedButton=document.createElement('button');embedButton.type='button';embedButton.className='btn secondary';embedButton.textContent='第三方播放器';embedButton.setAttribute('aria-pressed',String(embedded&&!usingBackup&&providerIndex<0));
+    const embedButton=document.createElement('button');embedButton.type='button';embedButton.className='btn secondary';embedButton.textContent='第三方播放器';embedButton.setAttribute('aria-pressed',String(embedded&&!usingBackup&&providerIndex<0&&!labSource));
     embedButton.onclick=()=>{this.cleanup();this.renderWatch(app,id,'primary','embed');};
     const primaryDirect=lines.querySelector(':scope > button');
     (primaryDirect||heading).after(embedButton);
@@ -485,6 +508,17 @@ window.MovieClassroom = {
     }
     embedSources.forEach(source=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方备用 ${source.index+1}`;button.setAttribute('aria-pressed',String(embedded&&index===source.index));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,source.index===0?'backup':`backup-${source.index}`,'embed');};lines.append(button);});
     embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方线路 ${n+1}`;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,`provider-${n}`,'embed');};lines.append(button);});
+    if(labSources.length){
+      const labHeading=document.createElement('div');
+      labHeading.className='movie-source-lab-heading';
+      labHeading.textContent='实验线路（'+labSources.length+'条，手动测试）';
+      lines.append(labHeading);
+      labSources.forEach((source,n)=>{
+        const button=document.createElement('button');button.type='button';button.textContent=source.label;
+        button.setAttribute('aria-pressed',String(!!labSource&&labIndex===n));
+        button.onclick=()=>{this.cleanup();this.renderWatch(app,id,'lab-'+n,'embed');};lines.append(button);
+      });
+    }
     window.MediaShelf.bindCards(app);
     const report = (message, failed=false) => { if (generation !== this.generation) return; const status = document.getElementById('moviePlayerStatus'); if (status) { status.textContent = message; status.classList.toggle('failed', failed); } };
     if (embedded) {
@@ -511,6 +545,7 @@ window.MovieClassroom = {
       this.frame=frame;
       const nextEmbeddedSource=()=>{
         if(generation!==this.generation)return;
+        if(labSource){report(labSource.label+' 暂未就绪；保留当前线路，请手动切换。',true);return;}
         if(desktopWeb){report('当前第三方线路暂未就绪，可继续等待或手动选择其他播放源。',true);return;}
         if(hasBackup&&index+1<backups.length){
           const next=index+1,choice=next===0?'backup':`backup-${next}`;
@@ -526,6 +561,7 @@ window.MovieClassroom = {
         if(generation!==this.generation||!frame.isConnected||event.source!==frame.contentWindow||event.origin!==new URL(sourceUrl).origin||event.data?.type!=='PLAYER_EVENT')return;
         const state=event.data.data?.event;
         if(state==='unavailable'||state==='error'){
+          if(labSource){report(labSource.label+' 报告播放失败；保留当前线路，请手动切换。',true);return;}
           report('第三方报告本片暂不可用，请尝试备用线路。',true);
           if((hasBackup&&index+1<backups.length)||providerIndex+1<embeddedAlternatives.length)nextEmbeddedSource();
         }

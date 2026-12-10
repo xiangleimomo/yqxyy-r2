@@ -42,3 +42,32 @@ test('Android HLS first-line failures time out and continue to the next source',
   assert.match(js, /if \(!desktopWeb && movie\.playerMode !== 'dulo-direct'\) nextAfterDirectFailure\(\)/);
   assert.match(js, /Movie HLS fatal error:/);
 });
+
+test('Movie lab matches exact 40-name source roster and retains original eight native providers',()=>{
+  const context={window:{YQXMovieLabSession:{postMessage(){}}},navigator:{userAgent:'Mozilla/5.0 YQXYYAndroid/1.5'},URL};
+  vm.runInNewContext(js,context);
+  const app=context.window.MovieClassroom;
+  const sources=app.androidLabMovieSources({tmdbId:671,mediaType:'movie'});
+  const roster=Array.from(fs.readFileSync(path.join(__dirname,'../source-lab/streamjuju-test.html'),'utf8').matchAll(/\{id:"([^"]+)",name:"([^"]+)",kind:"(?:embed|streamjuju)"/g),m=>[m[1],m[2]]);
+  assert.equal(sources.length,40);
+  assert.deepEqual(Array.from(sources,s=>[s.id,s.name]),roster);
+  assert.equal(new Set(Array.from(sources,s=>s.url)).size,40);
+  assert.equal(sources.filter(s=>s.aggregate).length,31);
+  assert.equal(app.androidTmdbProviders().length,8);
+  for(const s of sources){
+    const u=new URL(s.url);
+    assert.equal(u.protocol,'https:');
+    assert.ok(u.pathname.includes('671'));
+    if(s.aggregate)assert.equal(u.hash,'#'+s.id);
+  }
+  assert.equal(app.androidLabMovieSources({tmdbId:1399,mediaType:'tv'}).length,0);
+  assert.equal(app.androidLabMovieSources({tmdbId:0,mediaType:'movie'}).length,0);
+  assert.equal(classroom('Mozilla/5.0 YQXYYAndroid/1.5').androidLabMovieSources({tmdbId:671}).length,0);
+  context.navigator.userAgent='Mozilla/5.0 Chrome/120';
+  assert.equal(app.androidLabMovieSources({tmdbId:671}).length,0);
+});
+test('Manual lab lines stay on the selected provider instead of falling back automatically',()=>{
+  assert.match(js,/if\(labSource\)\{report\(labSource.label\+' 暂未就绪/);
+  assert.match(js,/if\(labSource\)\{report\(labSource.label\+' 报告播放失败/);
+  assert.match(js,/this\.renderWatch\(app,id,'lab-'\+n,'embed'\)/);
+});
