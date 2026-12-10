@@ -116,6 +116,7 @@ jobs:
           node --check netlify/functions/video-study-upload.mjs
           node --test assets/video-study/v1-admin-core.test.cjs tests/video-study-bundle.test.mjs
           node --check assets/video-study/v1-app.js
+          node --check js/app-updates.js
           node assets/video-study/v1-core.test.cjs
           node --test tests/video-study-unified.test.cjs
           node --check js/mobile-app.js
@@ -192,7 +193,7 @@ jobs:
           path: YQXYY-Android.apk
           retention-days: 30
       - name: Publish direct download
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/release/android-movie-1.8.8'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -200,6 +201,10 @@ jobs:
           TAG=android-app-latest
           VERSION=$(sed -n "s/.*versionName '\\([^']*\\)'.*/\\1/p" android/app/build.gradle | head -1)
           test -n "$VERSION"
+          CURRENT=$(gh release view "$TAG" --json body --jq .body 2>/dev/null | sed -n 's/^Version: v//p' | head -1 || true)
+          if [ -n "$CURRENT" ] && [ "$VERSION" != "$CURRENT" ] && [ "$(printf '%s\n%s\n' "$VERSION" "$CURRENT" | sort -V | tail -1)" = "$CURRENT" ]; then
+            echo "Keep newer official version $CURRENT"; exit 0
+          fi
           NOTES=$(printf 'Version: v%s\nCommit: %s\n\n安卓测试版；基于 GitHub 最新代码构建，课程资料仍从 R2 获取。\n安装包采用测试签名，跨次构建如提示签名不符需卸载旧测试版。' "$VERSION" "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "YQXYY-Android.apk" "YQXYY-Android.zip" --clobber
@@ -212,14 +217,14 @@ jobs:
           fi
 
       - name: Publish main-package movie update without website deployment
-        if: github.ref == 'refs/heads/release/android-movie-1.8.7'
+        if: github.ref == 'refs/heads/release/android-movie-1.8.8'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          TAG=android-movie-v1.8.7
+          TAG=android-movie-v1.8.8
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-Android.apk YQXYY-Android.zip --clobber
           else
-            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --target "$GITHUB_SHA" --title "一起学英语 Android v1.8.7 · 光影课堂更新" --notes "正式APP包名；光影课堂直链复用视频精学 ExoPlayer 和双语字幕时间轴；嵌入播放保留。原有数据和网站不变，需真机验证。" --prerelease --latest=false
+            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --target "$GITHUB_SHA" --title "一起学英语 Android v1.8.8 · 光影课堂更新" --notes "正式APP包名；光影课堂与动画故事直链采用视频精学；原生字幕检测、字幕偏移与更新检查。原有数据和网站不变，需真机验证。" --prerelease --latest=false
           fi

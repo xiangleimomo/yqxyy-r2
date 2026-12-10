@@ -50,6 +50,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var mediaAllowed = false
     private var directMode = false
     private var directRouteKey = ""
+    private var directUrl = ""
+    private var directHls = false
     private var loginOpen = false
     private var adminLoginReply: JavaScriptReplyProxy? = null
     private var adminTask: Job? = null
@@ -57,7 +59,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private val repository by lazy { BilibiliRepository() }
     private val origin = Uri.parse(BuildConfig.APP_URL).let { "${it.scheme}://${it.authority}" }
     private fun movieRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/movie/[A-Za-z0-9_.%-]{1,160}"))==true}==true
-    private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && (u.fragment?.startsWith("/video-study/") == true || movieRoute()) } == true
+    private fun animationRoute():Boolean=browser.url?.let{val u=Uri.parse(it); "${u.scheme}://${u.authority}"==origin&&u.fragment?.matches(Regex("/(?:series|lesson)/[A-Za-z0-9_-]+(?:/[0-9]+)?"))==true}==true
+    private fun trusted(): Boolean = browser.url?.let { val u=Uri.parse(it); "${u.scheme}://${u.authority}" == origin && (u.fragment?.startsWith("/video-study/") == true || movieRoute() || animationRoute()) } == true
     private fun emit(data: JSONObject) { try { reply?.postMessage(data.toString()) } catch (_: Exception) {} }
     private fun error(message: String) { emit(JSONObject().put("event","error").put("message",message)) }
     private val tick = object: Runnable {
@@ -77,7 +80,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             val d=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
             val action=d.optString("action")
             if(action!="load_direct"&&raw.length>2048)return@addWebMessageListener
-            if(movieRoute()&&(isMainFrame||action !in setOf("load_direct","layout","command","close")))return@addWebMessageListener
+            if((movieRoute()||animationRoute())&&(isMainFrame||action !in setOf("load_direct","layout","command","close","direct_cc")))return@addWebMessageListener
             if(directMode&&action in setOf("login","logout","cc"))return@addWebMessageListener
             if(d.optString("action").startsWith("admin_")){
                 if(!isMainFrame||!adminRoute())return@addWebMessageListener
@@ -118,6 +121,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 }
                 "command" -> if(player!=null&&(!directMode||reply===proxy))command(d)
                 "cc" -> if(player!=null)subtitles()
+                "direct_cc" -> if(directMode&&directHls&&reply===proxy)readDirectSubtitles(d.optBoolean("en",true),d.optBoolean("zh",true))
                 "close" -> if(!directMode||reply===proxy)close()
             }
         }
@@ -126,7 +130,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
     // Do not share the Bilibili OkHttp client, credentials or request headers.
     private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean){
-        directMode=true;directRouteKey=browser.url.orEmpty().substringAfter('#');mediaAllowed=true
+        directMode=true;directRouteKey=browser.url.orEmpty().substringAfter('#');directUrl=url;directHls=kind=="HLS";mediaAllowed=true
         val token=++generation
         val p=ExoPlayer.Builder(activity).build();player=p
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
@@ -137,6 +141,11 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         })
         p.setTrackSelectionParameters(p.trackSelectionParameters.buildUpon().setPreferredAudioLanguage("en").setTrackTypeDisabled(C.TRACK_TYPE_TEXT,true).build())
         p.addListener(object:Player.Listener{
+            override fun onTracksChanged(tracks:androidx.media3.common.Tracks){
+                if(token!=generation)return
+                val rows=JSONArray();for(group in tracks.groups)if(group.type==C.TRACK_TYPE_TEXT)for(i in 0 until group.length){val f=group.getTrackFormat(i);rows.put(JSONObject().put("language",f.language.orEmpty()).put("name",f.label.orEmpty()).put("mime",f.sampleMimeType.orEmpty()))}
+                emit(JSONObject().put("event","direct_tracks").put("tracks",rows))
+            }
             override fun onPlaybackStateChanged(state:Int){
                 if(token!=generation||state!=Player.STATE_READY)return
                 if(!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
@@ -162,6 +171,14 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val mime=if(kind=="HLS")MimeTypes.APPLICATION_M3U8 else MimeTypes.VIDEO_MP4
         p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
         p.playWhenReady=autoplay;p.prepare()
+    }
+    private fun readDirectSubtitles(en:Boolean,zh:Boolean){
+        if(ccTask?.isActive==true||(!en&&!zh))return
+        val token=generation;val url=directUrl
+        ccTask=scope.launch{
+            val result=withContext(Dispatchers.IO){HlsSubtitleReader().read(url,en,zh)}
+            if(token==generation&&directMode)emit(JSONObject().put("event","direct_cc").put("tracks",result.tracks).put("diagnostics",result.diagnostics))
+        }
     }
     private fun load(bvid:String,part:Int) {
         val token=++generation
@@ -344,6 +361,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
-    fun close(){landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun close(){landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }

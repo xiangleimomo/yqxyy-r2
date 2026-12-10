@@ -114,6 +114,7 @@ const App = {
     box.hidden=false; input.setAttribute('aria-expanded','true');
   },
   async render(){
+    window.YQXAnimationStudyContext=null;
     const [page, a, b] = this.route();
     window.MovieClassroom?.trackRoute?.(location.hash||'#/home');
     window.SFMedals?.cleanup();
@@ -441,6 +442,7 @@ async renderLesson(seriesId, episodeId){
     this.rememberEpisode(seriesId,episodeId);
     const assets=await this.loadLessonAssets(seriesId,episodeId,tab);
     const lessonData = {seriesId, episodeId, series, ep, ...assets, phrases:[], grammar:[], review:{}};
+    if(tab==='watch'&&this.openNativeAnimationStudy(lessonData))return;
     this.disposeHlsPlayers(this.el());
     this.el().innerHTML = `
       <div class="breadcrumb"><a href="${series.movieId?'#/movies':'#/home'}">${series.movieId?'光影课堂':'动画故事'}</a><span>›</span><a href="#/series/${seriesId}">${series.seriesTitle}</a><span>›</span><span>Episode ${this.displayEpisodeNumber(ep)}</span></div>
@@ -480,6 +482,7 @@ async renderLesson(seriesId, episodeId){
     }
     const assets=await this.loadLessonAssets(seriesId,episodeId,tab);
     const d={seriesId, episodeId, series, ep, ...assets, phrases:[], grammar:[], review:{}};
+    if(tab==='watch'&&this.openNativeAnimationStudy(d))return;
 
     if(!this.windowLayer){
       this.windowLayer=document.createElement('div');
@@ -551,6 +554,23 @@ async renderLesson(seriesId, episodeId){
     return '';
   },
   completeButton(d,module){return `<button class="btn small mark-complete" data-series="${d.seriesId}" data-episode="${d.episodeId}" data-module="${module}">完成本模块</button>`},
+  openNativeAnimationStudy(d){
+    if(!/YQXYYAndroid\//i.test(navigator.userAgent||'')||!window.YQXStudyNative||d.series?.movieId||String(d.seriesId).startsWith('movie-'))return false;
+    const v=d.ep.video||{},valid=url=>{try{const u=new URL(url,location.href);return u.protocol==='https:'&&!u.username&&!u.password&&/\.(m3u8|mp4)$/i.test(u.pathname)?u.href:null}catch{return null}};
+    const choices=[{label:'1080P',url:valid(v.hlsUrl)},{label:'720P',url:valid(v.hls720Url)},{label:'备用 HLS',url:valid(v.backupHlsUrl)},{label:'MP4',url:valid(v.mp4Url||v.directUrl)}].filter((x,i,a)=>x.url&&a.findIndex(y=>y.url===x.url)===i);
+    if(!choices.length||Number(v.clipEnd)>Number(v.clipStart||0)&&Number(v.clipEnd)>0)return false;
+    const originalRoute=location.hash,host=this.el(),child=document.createElement('iframe');
+    const close=()=>{if(window.YQXAnimationStudyContext?.frame!==child)return;window.YQXAnimationStudyContext=null;child.remove();host.classList.remove('video-study-shell','vs-study-landscape-shell');const target='#/series/'+d.seriesId;if(location.hash===target)this.render();else location.hash=target;};
+    window.YQXAnimationStudyContext={frame:child,url:choices[0].url,choices,animation:true,route:originalRoute,position:0,
+      englishUrl:new URL(this.subtitleVttUrl(d),location.href).href,bilingualUrl:d.ep?.subtitleTracks?.englishChinese?new URL(d.ep.subtitleTracks.englishChinese,location.href).href:'',
+      meta:{id:'animation-study-'+String(d.seriesId).replace(/[^a-zA-Z0-9_-]/g,'-')+'-'+d.episodeId,title_en:d.ep.title||'',title_zh:d.ep.titleZh||'',series:d.series.seriesTitleZh||d.series.seriesTitle||'动画故事',source_content_id:d.ep.sourceContentId||''},
+      ready:()=>child.isConnected&&location.hash===originalRoute,
+      failed:()=>{},back:close,complete:()=>this.markComplete(d.seriesId,d.episodeId,'watch')};
+    this.disposeHlsPlayers(host);host.classList.add('video-study-shell');host.replaceChildren(child);
+    child.className='video-study-frame';child.title='动画故事 · 视频精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
+    child.src='/assets/video-study/?embed=1&animation=1';
+    return true;
+  },
   watchPanel(d){
     const v=d.ep.video || {};
     if(!v.embedUrl && !v.directUrl && !v.hlsUrl) return `<div class="empty">本集视频暂未添加。</div>`;

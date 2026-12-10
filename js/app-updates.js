@@ -31,8 +31,19 @@
     const sha=body.match(/(?:^|\n)Commit:\s*([0-9a-f]{40})/i)?.[1]||'';
     return {version,sha};
   }
+  const pending=new Map();
+  function nativeRelease(){
+    const bridge=window.YQXYYAndroidApp;if(typeof bridge?.requestUpdateCheck!=="function")return Promise.resolve(null);
+    return new Promise(resolve=>{const id=String(Date.now());const timer=setTimeout(()=>{pending.delete(id);resolve(null)},10000);pending.set(id,value=>{clearTimeout(timer);resolve(value)});try{bridge.requestUpdateCheck(id)}catch{pending.delete(id);clearTimeout(timer);resolve(null)}});
+  }
+  async function getRelease(){
+    const native=await nativeRelease();if(native)return native;
+    const response=await fetch(RELEASE_API,{headers:{Accept:'application/vnd.github+json'},cache:'no-store',signal:AbortSignal.timeout(12000)});
+    if(!response.ok)throw Error('GitHub 返回 HTTP '+response.status);return response.json();
+  }
   window.YQXYYUpdates={
     newer,parseRelease,openRelease,
+    receiveNative(id,release){const done=pending.get(id);pending.delete(id);done?.(release);},
     attach(panel){
       if(!panel)return;
       const info=panel.querySelector('#sfAppVersion');
@@ -50,10 +61,7 @@
         if(!panel.isConnected)return;
         button.disabled=true;status.textContent='正在检查 GitHub 最新发布版本…';
         try{
-          const response=await fetch(RELEASE_API,{headers:{Accept:'application/vnd.github+json'},
-            cache:'no-store',signal:AbortSignal.timeout(12000)});
-          if(!response.ok)throw Error('GitHub 返回 HTTP '+response.status);
-          const release=await response.json(),remote=parseRelease(release);
+          const release=await getRelease(),remote=parseRelease(release);
           const differentCommit=remote.sha && current.sha && current.sha!=='unknown' && remote.sha!==current.sha;
           const update=remote.version&&(newer(remote.version,current.version)||
             (remote.version===current.version&&differentCommit));
@@ -69,7 +77,8 @@
           }
         }catch(error){
           status.textContent='暂时无法联网检查更新，可打开 GitHub 官方发布页。';
-          button.textContent='查看下载页';button.onclick=openRelease;
+          button.textContent='重新检查';button.onclick=check;
+          const fallback=document.createElement('a');fallback.href=RELEASE_PAGE;fallback.target='_blank';fallback.rel='noopener';fallback.textContent='查看下载页';fallback.className='btn secondary';if(!panel.querySelector('.sf-update-fallback')){fallback.classList.add('sf-update-fallback');button.after(fallback)}
         }finally{button.disabled=false;}
       };
       button.onclick=check;

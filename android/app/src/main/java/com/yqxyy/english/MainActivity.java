@@ -47,6 +47,17 @@ public class MainActivity extends Activity {
         @JavascriptInterface public String getBuildSha() {
             return BuildConfig.APP_BUILD_SHA;
         }
+        @JavascriptInterface public void requestUpdateCheck(String requestId) {
+            if(requestId==null||!requestId.matches("[0-9]{1,20}"))return;
+            runOnUiThread(()->{if(!isTrustedAppPage())return;new Thread(()->{
+                String result="null";
+                try{okhttp3.OkHttpClient client=new okhttp3.OkHttpClient.Builder().callTimeout(8,java.util.concurrent.TimeUnit.SECONDS).build();
+                    okhttp3.Request request=new okhttp3.Request.Builder().url("https://api.github.com/repos/xiangleimomo/yqxyy-r2/releases/tags/android-app-latest").header("Accept","application/vnd.github+json").build();
+                    try(okhttp3.Response response=client.newCall(request).execute()){if(response.isSuccessful()&&response.body()!=null){org.json.JSONObject raw=new org.json.JSONObject(response.body().string());org.json.JSONArray assets=raw.optJSONArray("assets");boolean apk=false;if(assets!=null)for(int i=0;i<assets.length();i++)if("YQXYY-Android.apk".equals(assets.optJSONObject(i).optString("name")))apk=true;result=new org.json.JSONObject().put("body",raw.optString("body")).put("assets",apk?new org.json.JSONArray().put(new org.json.JSONObject().put("name","YQXYY-Android.apk")):new org.json.JSONArray()).toString();}}
+                }catch(Exception ignored){}
+                final String payload=result;runOnUiThread(()->{if(!isFinishing()&&isTrustedAppPage())browser.evaluateJavascript("window.YQXYYUpdates?.receiveNative("+org.json.JSONObject.quote(requestId)+","+payload+")",null);});
+            },"app-update-check").start();});
+        }
         @JavascriptInterface public void openUpdatePage() {
             runOnUiThread(() -> openExternally(Uri.parse(UPDATE_URL)));
         }
