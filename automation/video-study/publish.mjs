@@ -4,7 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
-import {readOutbox,selectCourse} from './course-inventory.mjs';
+import {readOutbox,selectCourse,inventory,pendingPaths} from './course-inventory.mjs';
 export const INDEX='data/video-study/catalog-v2.json';
 export function parseIndex(raw){
  if(raw===null)return {schemaVersion:1,courses:[]};
@@ -118,16 +118,37 @@ async function main(){
  const report={status:'started',items:[]};
  try{
   const manual=(process.env.OUTBOX_PATH||'').trim();
-  const paths=await outboxPaths(manual);
-  if(!paths.length)throw Error('No newly added or updated reviewed outbox item');
   const store=await makeR2(process.env,fetch);
+  const requestedRecovery=manual==='pending'||process.env.GITHUB_EVENT_NAME==='schedule';
+  let paths=requestedRecovery?[]:await outboxPaths(manual);
+  const recovery=requestedRecovery||(!manual&&!paths.length);
+  report.mode=recovery?'reconcile_pending':'explicit_or_push';
+  if(recovery){
+   const [items,raw,movieRaw]=await Promise.all([readOutbox(),store.get(INDEX),store.get('data/movie-library/v2/index.json')]);
+   if(raw===null||movieRaw===null)throw Error('Authoritative R2 index missing; recovery stopped');
+   const movies=JSON.parse(movieRaw);if(!/^[a-f0-9]{64}$/.test(movies.version||''))throw Error('Invalid R2 movie index version');
+   const rows=inventory(items,parseIndex(raw),movies),counts={};
+   for(const row of rows)counts[row.status]=(counts[row.status]||0)+1;
+   report.inventory_counts=counts;
+   report.exceptions=rows.filter(x=>!['published_indexed','pending_publication','offline_preserved'].includes(x.status));
+   paths=pendingPaths(rows,{limit:12,rotation:Math.floor(Date.now()/3600000)});
+   report.pending_count=counts.pending_publication||0;
+   report.selected_count=paths.length;
+   if(!paths.length){report.status=report.exceptions.length?'blocked_needs_attention':'no_pending_publication';if(report.exceptions.length)process.exitCode=1;return;}
+  }
   const publicRead=async (key,body)=>{for(let i=0;i<3;i++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+sha(body).slice(0,20),{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}await new Promise(r=>setTimeout(r,1500))}throw Error('Public R2 readback failed for '+key)};
   for(const path of paths){
    if(!/^automation\/video-study\/outbox\/[a-f0-9]{64}\.json$/.test(path))throw Error('Invalid outbox path');
    const out=JSON.parse(await readFile(path,'utf8'));if(!path.endsWith('/'+out.task_id+'.json'))throw Error('Outbox filename does not match task');
-   const result=await publish(out,{store,publicRead});report.items.push(result);
+   try{
+    const result=await publish(out,{store,publicRead});report.items.push(result);
+   }catch(error){
+    if(!recovery)throw error;
+    report.items.push({status:'failed',task_id:out.task_id,course_id:out.course_id,error:String(error.message).replace(/https?:\/\/\S+/g,'[URL]').slice(0,400)});
+   }
   }
   const verified=report.items.filter(x=>['published_verified','already_published_verified'].includes(x.status)).length;
+  if(report.items.some(x=>x.status==='failed')||report.exceptions?.length)process.exitCode=1;
   report.status=verified===report.items.length?'published_verified':verified>0?'partially_published_verified':report.items.every(x=>x.status==='staged_verified')?'staged_verified':report.items.every(x=>x.status==='offline_preserved')?'offline_preserved':'not_published';
  }catch(e){report.status='failed';report.error=String(e.message).replace(/https?:\/\/\S+/g,'[URL]').slice(0,400);process.exitCode=1}
  finally{await writeFile('/tmp/video-study-publish-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report))}

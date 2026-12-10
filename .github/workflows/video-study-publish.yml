@@ -1,14 +1,17 @@
 name: Video Study reviewed course to R2
-# Only reviewed outbox items. No Netlify deploy, no AI API calls, no schedule.
+# Only reviewed outbox items. No Netlify deploy or AI API calls. Hourly missed-publication recovery.
 on:
   push:
     branches: [main]
-    paths: ['automation/video-study/outbox/*.json']
+    paths: ['automation/video-study/outbox/*.json','.github/workflows/video-study-publish.yml']
+  schedule:
+    - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
       outbox_path:
-        description: 'Reviewed outbox path, course:<course_id>, or series:<series_id>'
+        description: 'Reviewed outbox path, course:<course_id>, series:<series_id>, or pending'
         required: true
+        default: pending
         type: string
 permissions:
   contents: read
@@ -37,7 +40,7 @@ jobs:
           cache: npm
       - run: npm ci --omit=dev
       - name: Validate pipeline
-        run: node --test tests/video-study-pipeline.test.mjs
+        run: node --test tests/video-study-pipeline.test.mjs tests/course-inventory.test.mjs
       - name: Publish reviewed course
         run: node automation/video-study/publish.mjs
       - name: Archive metadata-only publication report

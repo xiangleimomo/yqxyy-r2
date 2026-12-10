@@ -68,3 +68,6 @@ R2 公开基址：https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/
 
 ## 8. 发布检测与漏触发补偿
 每次视频精学发布结束后，`Reconcile reviewed courses with R2` 全量读取 GitHub outbox 与 R2 影视、精学正式索引（只读），输出 `video-study-inventory` 报告。`published_indexed` 仅代表目录身份匹配，不替代文件读回；`pending_publication` 表示已有审核文件但不在 R2 正式目录，`blocked_movie_not_in_r2` 表示缺正式原片；`offline_preserved` 不得重上架；`published_identity_conflict`/`duplicate_outbox_identity`/`invalid_or_unapproved` 需核对，不得强制覆盖。若本次 push 未触发或漏检，按报告的准确 ID 手动运行原发布工作流，outbox_path 可填写 `course:<course_id>`、原 outbox 路径或 `series:<series_id>`，无需重做课件。发布仍依 R2 实际读回确认，审计不写 R2、不新增电影、不自动重发历史课程。
+
+## 9. 自动补偿闭环
+正式课件由原 push 发布路径及时上架；同一个发布工作流每小时第37分钟自动对照 GitHub 已审核 outbox 与 R2 正式目录，补发缺失的合规课程。每轮最多12项，轮换批次避免异常项长期阻塞其他项；已有正式索引、主动下架、冲突、缺原片及不合规课程不自动覆盖或绕过。失败单独报告，继续其他安全项目。无待发布项时不写正式 R2。手动 `outbox_path=pending` 可立即补偿，仍使用原发布器及真实读回。此机制只针对视频精学，Little Fox 继续使用既有独立发布规则；整片字幕继续独立发布。不得将缺原片或无授权误称技术故障或自动创建资源。

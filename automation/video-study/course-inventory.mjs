@@ -26,6 +26,14 @@ export function inventory(items,catalog,movies){
   return {...base,status};
  });
 }
+export function pendingPaths(rows,{limit=12,rotation=0}={}){
+ if(!Number.isSafeInteger(limit)||limit<1||limit>100||!Number.isSafeInteger(rotation)||rotation<0)throw Error('Invalid recovery batch');
+ const selected=rows.filter(x=>x.status==='pending_publication').sort((a,b)=>String(a.series_id||a.course_id).localeCompare(String(b.series_id||b.course_id))||(a.episode_number||0)-(b.episode_number||0)||a.path.localeCompare(b.path));
+ // Rotate whole batches so a permanently invalid item cannot starve later courses.
+ const batches=Math.ceil(selected.length/limit);
+ const start=batches?rotation%batches*limit:0;
+ return selected.slice(start,start+limit).map(x=>x.path);
+}
 export function selectCourse(items,id){
  if(!isCourse(id))throw Error('Invalid course selector');
  const selected=items.filter(x=>x.out?.course_id===id);

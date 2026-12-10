@@ -124,3 +124,6 @@
 
 ## 课程检测与定向补发布
 发布后 `Reconcile reviewed courses with R2` 扫描全部 GitHub outbox 和 R2 正式索引，区分缺课件、缺原片、冲突及已下架状态。查看 `video-study-inventory` 报告；漏触发的已审核课程可用 `outbox_path=course:<course_id>` 定向重试。已下架课程返回 `offline_preserved`，不算发布成功。见统一规范第8节。
+
+### 漏发布自动补偿
+每小时第37分钟原发布工作流检查所有审核 outbox，最多12项缺失且合规的课程按同一发布锁补发并实际读回；逐项失败报告，不因单个异常阻断其他课程。无任务不写目录。手动填写 `pending` 也可运行。保留主动下架与缺资源拦截，详见统一规范第9节。
