@@ -1,0 +1,24 @@
+// Supabase verifies identity only. Content requests use the authenticated
+// R2 intake gateway; formal publication is solely GitHub Actions.
+window.ContentAdmin={
+ async call(action,payload={},timeout=30000){
+  const cloud=window.SFCloud,config=window.STORYFOX_SUPABASE;
+  if(!cloud?.isAdmin?.()||!cloud.client||!config?.url||!config.publishableKey)throw Error('仅管理员可提交公开资源');
+  const uid=cloud.user?.id,session=await cloud.client.auth.getSession();
+  if(session.error||!session.data.session?.access_token)throw Error('管理员登录已过期');
+  const r=await fetch(config.url+'/functions/v1/content-admin-inbox',{method:'POST',headers:{apikey:config.publishableKey,Authorization:'Bearer '+session.data.session.access_token,'Content-Type':'application/json'},body:JSON.stringify({action,...payload}),signal:AbortSignal.timeout(timeout)});
+  let data;try{data=await r.json()}catch{throw Error('内容提交服务 HTTP '+r.status)}
+  if(cloud.user?.id!==uid)throw Error('账号已切换，请重新核对提交状态');
+  if(!r.ok)throw Error(data.error||'内容提交失败');
+  return data;
+ },
+ async submitMovie(version,operation,payload){
+  if(!/^[a-f0-9]{64}$/.test(version||''))throw Error('请重新加载正式 R2 目录');
+  if(!window.confirm('确认本次内容变更具有公开使用授权，并提交 GitHub Actions 审核发布？'))throw Error('已取消提交');
+  const result=await this.call('submit_movie',{request:{schemaVersion:1,authorized:true,expected_version:version,operation,...payload}});
+  if(result.status!=='queued'||!/^[a-f0-9]{64}$/.test(result.request_id||''))throw Error('提交回执无效');
+  return result;
+ },
+ async status(id){return this.call('status',{id})},
+ pendingText(result){return '已提交 R2 待发布请求，尚未上架。请求 ID：'+result.request_id+'。维护期间在 GitHub Actions 手动验收发布。'}
+};

@@ -51,7 +51,7 @@ async function readPack(path){
 }
 async function submitSource(payload,token){
  if(!token)throw Error("请先登录管理员账号");
- const r=await fetch(project+"/functions/v1/video-study-source",{method:"POST",headers:{apikey:key,Authorization:"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(payload),signal:AbortSignal.timeout(145000)});
+ const r=await fetch(project+"/functions/v1/content-admin-inbox",{method:"POST",headers:{apikey:key,Authorization:"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify({action:'submit_source',payload}),signal:AbortSignal.timeout(145000)});
  let d;try{d=await r.json()}catch{throw Error("素材服务异常 HTTP "+r.status)}
  if(!r.ok)throw Error(d.error||"素材上传失败");
  if(!isPone(d.task?.source_url)||!/^[a-f0-9]{64}$/.test(d.task?.task_id||""))throw Error("任务登记结果不合法");

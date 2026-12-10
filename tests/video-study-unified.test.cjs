@@ -11,7 +11,7 @@ test('Native player uses origin-scoped bridge and original repository',()=>{
 });
 test('Catalog and admin share R2 package and require published status / admin RLS',()=>{
  const p=read('js/video-study-catalog.js'),sql=read('supabase/migrations/20261209000600_video_study_catalog.sql');
- assert.match(p,/eq\("status","published"\)/);assert.match(p,/VSCore\.validate/);assert.match(p,/video-study\/lesson/);
+ assert.match(p,/filter\(x=>x.status==="published"\)/);assert.doesNotMatch(p,/\.from\("video_study_catalog"\)/);assert.match(p,/VSCore\.validate/);assert.match(p,/video-study\/lesson/);
  assert.match(sql,/enable row level security/);assert.match(sql,/app_metadata/);assert.match(sql,/using \(status='published'\)/);
 });
 
@@ -168,7 +168,7 @@ test('Embedded lesson hides redundant header fullscreen and course settings only
 
 test('Published lesson uses cached catalogue and never flashes course import',()=>{
  const app=read('assets/video-study/v1-app.js'),catalog=read('js/video-study-catalog.js'),storage=read('assets/video-study/v1-storage.js');
- assert.match(catalog,/Promise\.allSettled\(\[publicLegacyRows\(\),window\.VSStorage\.readCatalog\(\)\]\)/);
+ assert.match(catalog,/window\.VSStorage\.readCatalog\(\)/);assert.doesNotMatch(catalog,/publicLegacyRows|\.from\("video_study_source_tasks"\)/);
  assert.match(catalog,/const fresh=!isPreview&&freshRows\(\)/);
  assert.match(catalog,/if\(ready\)draw\(\)/);
  assert.match(catalog,/prefetchLesson\(row\)/);

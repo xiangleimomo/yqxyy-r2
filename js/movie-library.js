@@ -213,6 +213,12 @@ window.MovieLibrary={
   e(app,value){return app.escapeHtml(String(value??''));},
   admin(){return !!window.SFCloud?.isAdmin?.()&&!!window.SFCloud?.client;},
   async rows(includeDrafts=false){
+    if(window.PublicCatalog){
+      const index=await this.r2Index(),paths=[...new Set([index.movie_detail_path,...index.shows.map(x=>x.detail_path)])],rows=[];
+      for(let i=0;i<paths.length;i+=6)rows.push(...(await Promise.all(paths.slice(i,i+6).map(path=>this.r2Rows(path)))).flat());
+      if(rows.length!==index.total||new Set(rows.map(r=>r.id)).size!==rows.length)throw Error('R2正式目录数量不一致');
+      return rows;
+    }
     const client=window.SFCloud?.client;if(!client)return [];
     // Keep complete pagination (including shows with >1,000 episodes) but
     // never fetch editor identity, timestamps or other private metadata for
@@ -305,6 +311,7 @@ window.MovieLibrary={
   info(rows){return new Map(rows.map(row=>[row.id,row]));},
   // A single public setting is read from Supabase, not from R2 or bundled code.
   async directRule(){
+    if(window.PublicCatalog)return (await this.r2Index()).playback.directRule||null;
     const client=window.SFCloud?.client;if(!client)return null;
     const {data,error}=await client.from('movie_direct_rule').select('id,movie_url,tv_url,enabled,updated_at').eq('id',1).maybeSingle();
     if(error)throw error;
@@ -576,11 +583,13 @@ window.MovieLibrary={
   async renderAdmin(app){
     if(!this.admin()){app.el().innerHTML='<section class="empty"><h2>仅管理员可管理影视资源</h2><a href="#/movies">返回光影课堂</a></section>';return;}
     const route=location.hash,uid=window.SFCloud?.user?.id;
-    const [rule,initialRows]=await Promise.all([this.directRule().catch(error=>{console.warn('Direct rule unavailable',error);return null;}),this.rows(true)]);
+    const index=await this.r2Index(),editorVersion=index.version;
+    const rule=index.playback.directRule||null,initialRows=await this.rows(true);
+    if((await this.r2Index()).version!==editorVersion)throw Error('影视目录发生更新，请重新打开管理页');
     if(location.hash!==route||window.SFCloud?.user?.id!==uid||!this.admin())return;
     this.editorDirectRule=rule;
     const e=value=>this.e(app,value);let rows=initialRows,selected=null,cover='',tvSeasons=[],tvSummary=null,tvRequest=0,editingExisting=false;
-    const formHtml=()=>`<section class="book-admin movie-library-admin"><header><h1>影视资源管理</h1><p><a class="btn secondary" href="#/movie-source-admin">管理全站播放源</a></p><p>先选择电影或电视剧。电影为一张海报对应一个播放地址；电视剧为一张海报对应多集，可按 TMDB 规律生成或一次粘贴整季播放链接。</p><p class="muted">后台保存不等于公开发布。GitHub Actions 每小时同步至 R2；紧急更新可手动运行 <a href="https://github.com/xiangleimomo/yqxyy-r2/actions/workflows/publish-unified-movies.yml" target="_blank" rel="noopener noreferrer">影视目录发布</a>，以读回核验结果为准。</p></header><div class="movie-admin-search"><input id="movieMetaSearch" maxlength="80" placeholder="输入中英文影片名称"><button class="btn" id="movieMetaSearchButton">搜索影片</button></div><div id="movieMetaResults" class="movie-meta-results"></div><form id="movieLibraryForm"><input name="id" type="hidden"><div class="book-admin-columns"><div><label>发布栏目<select name="category">${Object.entries(this.categories).map(([key,label])=>`<option value="${key}">${label}</option>`).join('')}</select></label><label>影片名称<input name="title" required maxlength="220"></label><label>中文名称<input name="title_zh" maxlength="220"></label><label>上映年份<input name="year" type="number" min="1888" max="2200"></label><label>TMDB ID<input name="tmdb_id" type="number" min="1" required readonly></label><label>影片类型<select name="media_type"><option value="movie">电影</option><option value="tv">电视剧</option></select></label><div class="movie-tv-fields" hidden><label>第几季<input name="season_number" type="number" min="1" value="1"></label><label>起始集<input name="episode_number" type="number" min="1" value="1"></label><label>终止集（自动采集，可修改）<input name="episode_end" type="number" min="1" max="9999" value="1"></label><button type="button" class="btn secondary" id="movieTvLoadCount">自动采集本剧集数</button><p class="movie-tv-auto-info" role="status">选择电视剧后自动查询整剧各季集数；播放地址仍使用 TMDB ID。</p><label>批量播放链接（每行一集，可留空自动生成）<textarea name="tv_episode_urls" rows="6" placeholder="https://example.com/episode1.m3u8&#10;https://example.com/episode2.m3u8&#10;或 S2E1|https://example.com/episode1.m3u8"></textarea></label><p class="muted">按顺序粘贴网址会从起始集连续编号；也支持 S1E1|网址、S2E1|网址，跨季一次导入。留空则按 TMDB 编号和起止集数生成，每批最多 200 集。</p><div class="movie-tv-preview" role="status"></div></div><label>影片简介<textarea name="overview" maxlength="4000"></textarea></label><label>封面地址<input name="poster_url" type="url" maxlength="2048"></label><label>手动上传封面<input name="cover_file" type="file" accept="image/jpeg,image/png,image/webp"></label><label>排序<input name="sort_order" type="number" value="0"></label><label><input name="published" type="checkbox" checked> 立即发布</label></div><aside><h2>封面预览</h2><div id="movieLibraryPreview"></div></aside></div><p id="movieLibraryStatus" role="status" aria-live="polite"></p><button class="btn" type="submit">发布影片</button> <button class="btn secondary" type="button" id="movieLibraryReset">新建</button></form></section><section class="book-admin movie-library-admin"><h2>已发布资源</h2><div class="movie-admin-list">${this.adminListHtml(rows,app)}</div></section>`;
+    const formHtml=()=>`<section class="book-admin movie-library-admin"><header><h1>影视资源管理</h1><p><a class="btn secondary" href="#/movie-source-admin">管理全站播放源</a></p><p>先选择电影或电视剧。电影为一张海报对应一个播放地址；电视剧为一张海报对应多集，可按 TMDB 规律生成或一次粘贴整季播放链接。</p><p class="muted">所有修改提交 R2 待处理请求，不写入 Supabase。维护期间手动运行 <a href="https://github.com/xiangleimomo/yqxyy-r2/actions/workflows/process-content-intake.yml" target="_blank" rel="noopener noreferrer">影视目录发布</a>，以读回核验结果为准。</p></header><div class="movie-admin-search"><input id="movieMetaSearch" maxlength="80" placeholder="输入中英文影片名称"><button class="btn" id="movieMetaSearchButton">搜索影片</button></div><div id="movieMetaResults" class="movie-meta-results"></div><form id="movieLibraryForm"><input name="id" type="hidden"><div class="book-admin-columns"><div><label>发布栏目<select name="category">${Object.entries(this.categories).map(([key,label])=>`<option value="${key}">${label}</option>`).join('')}</select></label><label>影片名称<input name="title" required maxlength="220"></label><label>中文名称<input name="title_zh" maxlength="220"></label><label>上映年份<input name="year" type="number" min="1888" max="2200"></label><label>TMDB ID<input name="tmdb_id" type="number" min="1" required readonly></label><label>影片类型<select name="media_type"><option value="movie">电影</option><option value="tv">电视剧</option></select></label><div class="movie-tv-fields" hidden><label>第几季<input name="season_number" type="number" min="1" value="1"></label><label>起始集<input name="episode_number" type="number" min="1" value="1"></label><label>终止集（自动采集，可修改）<input name="episode_end" type="number" min="1" max="9999" value="1"></label><button type="button" class="btn secondary" id="movieTvLoadCount">自动采集本剧集数</button><p class="movie-tv-auto-info" role="status">选择电视剧后自动查询整剧各季集数；播放地址仍使用 TMDB ID。</p><label>批量播放链接（每行一集，可留空自动生成）<textarea name="tv_episode_urls" rows="6" placeholder="https://example.com/episode1.m3u8&#10;https://example.com/episode2.m3u8&#10;或 S2E1|https://example.com/episode1.m3u8"></textarea></label><p class="muted">按顺序粘贴网址会从起始集连续编号；也支持 S1E1|网址、S2E1|网址，跨季一次导入。留空则按 TMDB 编号和起止集数生成，每批最多 200 集。</p><div class="movie-tv-preview" role="status"></div></div><label>影片简介<textarea name="overview" maxlength="4000"></textarea></label><label>封面地址<input name="poster_url" type="url" maxlength="2048"></label><label>手动上传封面<input name="cover_file" type="file" accept="image/jpeg,image/png,image/webp"></label><label>排序<input name="sort_order" type="number" value="0"></label><label><input name="published" type="checkbox" checked> 立即发布</label></div><aside><h2>封面预览</h2><div id="movieLibraryPreview"></div></aside></div><p id="movieLibraryStatus" role="status" aria-live="polite"></p><button class="btn" type="submit">发布影片</button> <button class="btn secondary" type="button" id="movieLibraryReset">新建</button></form></section><section class="book-admin movie-library-admin"><h2>已发布资源</h2><div class="movie-admin-list">${this.adminListHtml(rows,app)}</div></section>`;
     app.el().innerHTML=formHtml();const form=app.el().querySelector('#movieLibraryForm'),field=name=>form.elements.namedItem(name),status=form.querySelector('#movieLibraryStatus'),publishButton=form.querySelector('button[type="submit"]');form.noValidate=true;const show=(message,kind='')=>{status.textContent=message;status.className='movie-library-status '+kind;};
     const applyTvCount=(force=false)=>{
       const season=Number(field('season_number').value)||1;
@@ -692,7 +701,7 @@ window.MovieLibrary={
         episode_number:type==='tv'?Number(field('episode_number').value)||1:1,
         poster_url:field('poster_url').value.trim(),overview:field('overview').value.trim(),
         sort_order:Number(field('sort_order').value)||0,published:field('published').checked,
-        created_by:window.SFCloud.user.id,updated_at:new Date().toISOString()
+        updated_at:new Date().toISOString()
       };
       if(!row.title){show('请填写影片名称。','error');return;}
       publishButton.disabled=true;
@@ -713,30 +722,15 @@ window.MovieLibrary={
           row.playback_sources=this.editorSources(form,row);
           payload=[row];
         }
-        show('准备发布 '+payload.length+' 项，正在检查并保存…','loading');
-        await this.verifyPlayback(tmdb);
-        const table=window.SFCloud.client.from('movie_library');
-        const query=table.upsert(payload.length===1?payload[0]:payload,{onConflict:'id'})
-          .select('id,published,playback_sources');
-        const {data,error}=payload.length===1?await query.single():await query;
-        if(error)throw error;
-        const saved=Array.isArray(data)?data:[data];
-        if(saved.length!==payload.length)throw Error('后台返回的条目数量不完整，请核对后重试。');
-        for(const expected of payload){
-          const actual=saved.find(item=>item?.id===expected.id);
-          if(!actual||!Array.isArray(actual.playback_sources)||
-             actual.playback_sources.length!==expected.playback_sources.length||
-             actual.playback_sources.some((source,i)=>
-               ['kind','url','label','sourcePage'].some(key=>source[key]!==expected.playback_sources[i][key])))
-            throw Error('后台未确认保存：'+expected.id);
-        }
-        this.invalidate();
-        show('已保存 '+payload.length+' 项，待 GitHub Actions 同步 R2 公开目录。','success');
-        // renderAdmin already fetches authoritative rows once.
-        await this.renderAdmin(app);
+        show('正在验证并提交 R2 请求…','loading');
+        const operation=row.published?'upsert':'unpublish';
+        if(operation==='unpublish'&&payload.some(r=>!rows.some(x=>x.id===r.id)))throw Error('未发布的新资源不能作为公开草稿保存；请核对后勾选发布');
+        if(operation==='upsert')await this.verifyPlayback(tmdb);
+        const result=await window.ContentAdmin.submitMovie(editorVersion,operation,operation==='upsert'?{rows:payload}:{ids:payload.map(r=>r.id)});
+        show(window.ContentAdmin.pendingText(result),'success');
       }catch(error){show('发布失败：'+error.message,'error');}
       finally{publishButton.disabled=false;}
     };
-    app.el().querySelectorAll('.movie-edit').forEach(button=>button.onclick=()=>fill(rows.find(row=>row.id===button.closest('[data-id]').dataset.id)));app.el().querySelectorAll('.movie-delete').forEach(button=>button.onclick=async()=>{const id=button.closest('[data-id]').dataset.id,row=rows.find(item=>item.id===id);if(!window.confirm(`确认删除《${row.title_zh||row.title}》吗？删除后将在 R2 目录同步完成时从前台移除。`))return;const {error}=await window.SFCloud.client.from('movie_library').delete().eq('id',id);if(error){status.textContent='删除失败：'+error.message;return;}this.invalidate();await this.renderAdmin(app);});preview();
+    app.el().querySelectorAll('.movie-edit').forEach(button=>button.onclick=()=>fill(rows.find(row=>row.id===button.closest('[data-id]').dataset.id)));app.el().querySelectorAll('.movie-delete').forEach(button=>button.onclick=async()=>{const id=button.closest('[data-id]').dataset.id,row=rows.find(item=>item.id===id);if(!window.confirm(`确认删除《${row.title_zh||row.title}》吗？删除后将在 R2 目录同步完成时从前台移除。`))return;try{const result=await window.ContentAdmin.submitMovie(editorVersion,'unpublish',{ids:[id]});status.textContent=window.ContentAdmin.pendingText(result);}catch(error){status.textContent='下架提交失败：'+error.message;}});preview();
   }
 };

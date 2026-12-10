@@ -8,19 +8,20 @@ window.VideoStudyCatalog=(()=>{
  let catalogSnapshot=null,catalogFlight=null,catalogIssue="",catalogEpoch=0;
  function cachedPublicR2(){try{const x=JSON.parse(sessionStorage.getItem(publicCacheKey)||"null");return x&&Date.now()-x.at<300000&&Array.isArray(x.items)?x.items.filter(r=>r.status==="published"&&window.VSStorage.isR2(r.course_path)):[]}catch{return []}}
  function savePublicR2(items){try{sessionStorage.setItem(publicCacheKey,JSON.stringify({at:Date.now(),items:items.filter(x=>x.status==="published")}))}catch{}}
- function invalidateCatalogue(){window.PublicCatalog?.preferLive(['video-study-legacy']);catalogEpoch++;catalogSnapshot=null;catalogFlight=null;catalogIssue="";try{sessionStorage.removeItem(publicCacheKey)}catch{}}
+ function invalidateCatalogue(){catalogEpoch++;catalogSnapshot=null;catalogFlight=null;catalogIssue="";try{sessionStorage.removeItem(publicCacheKey)}catch{}}
  function catalogueScope(){return cloud()?.user?.id||"guest"}
  function cachedRows(){return catalogSnapshot?.scope===catalogueScope()?catalogSnapshot.items:cachedPublicR2()}
  function freshRows(){return catalogSnapshot?.scope===catalogueScope()&&Date.now()-catalogSnapshot.at<catalogSnapshot.ttl?catalogSnapshot.items:null}
- async function legacyRows(admin){const c=cloud()?.client;if(!c)throw Error("旧课程目录暂不可用");let q=c.from("video_study_catalog").select("*");if(!admin)q=q.eq("status","published");q=q.order("sort_order",{ascending:true}).order("updated_at",{ascending:false});if(typeof q.abortSignal==="function")q=q.abortSignal(AbortSignal.timeout(8000));const r=await q;if(r.error)throw r.error;return r.data||[]}
- async function publicLegacyRows(){if(window.PublicCatalog)return window.PublicCatalog.read("video-study-legacy");return legacyRows(false)}
- function mergeRows(legacy,published,admin){const ids=new Set(published.map(x=>x.id));return [...legacy.filter(x=>!ids.has(x.id)),...published.filter(x=>admin||x.status==="published")]}
- async function rows(admin=false){if(admin){const [legacy,published]=await Promise.all([legacyRows(true),window.VSStorage.readCatalog()]);return mergeRows(legacy,published,true)}
+ async function rows(admin=false){
+  if(admin)return window.VSStorage.readCatalog();
   const fresh=freshRows();if(fresh)return fresh;const scope=catalogueScope(),epoch=catalogEpoch;
   if(catalogFlight?.scope===scope&&catalogFlight.epoch===epoch)return catalogFlight.promise;
-  const promise=(async()=>{const [legacy,r2]=await Promise.allSettled([publicLegacyRows(),window.VSStorage.readCatalog()]);const errors=[legacy,r2].filter(x=>x.status==="rejected");if(errors.length===2)throw Error("课程目录读取失败，请检查网络后重试");const result=mergeRows(legacy.status==="fulfilled"?legacy.value:[],r2.status==="fulfilled"?r2.value:cachedPublicR2(),false);
-   if(epoch===catalogEpoch&&scope===catalogueScope()){catalogIssue=errors.length?"部分课程暂未读取，稍后可刷新重试。":"";if(r2.status==="fulfilled")savePublicR2(r2.value);catalogSnapshot={scope,items:result,at:Date.now(),ttl:errors.length?5000:catalogTTL,registryOK:r2.status==="fulfilled",legacyOK:legacy.status==="fulfilled"}}
-   return result
+  const promise=(async()=>{
+   try{
+    const result=(await window.VSStorage.readCatalog()).filter(x=>x.status==="published");
+    if(epoch===catalogEpoch&&scope===catalogueScope()){catalogIssue="";savePublicR2(result);catalogSnapshot={scope,items:result,at:Date.now(),ttl:catalogTTL,registryOK:true,legacyOK:true}}
+    return result;
+   }catch(e){const fallback=cachedPublicR2();if(!fallback.length)throw Error("R2课程目录读取失败，请检查网络后重试");catalogIssue="正在显示近期R2缓存，稍后刷新。";return fallback}
   })();catalogFlight={scope,epoch,promise};try{return await promise}finally{if(catalogFlight?.promise===promise)catalogFlight=null}
  }
  function prefetchLesson(row){if(row?.status==="published"&&window.VSStorage.isRevisionPath(row.course_path))window.VSStorage.readPack(row.course_path).catch(()=>{})}
@@ -152,8 +153,7 @@ window.VideoStudyCatalog=(()=>{
  async function refreshTasks(){
   taskRefresh.disabled=true;
   try{
-   await auth();const q=await c.from("video_study_source_tasks").select("*").order("created_at",{ascending:false}).limit(100);
-   if(q.error)throw q.error;let published=[],warning="";try{published=await window.VSStorage.readCatalog()}catch(e){warning=e.message}
+   await auth();const q={data:(await window.ContentAdmin.call("list_sources")).tasks};let published=[],warning="";try{published=await window.VSStorage.readCatalog()}catch(e){warning=e.message}
    const byTask=new Map(published.map(x=>[x.task_id,x]));taskList.replaceChildren();
    if(warning){const w=document.createElement("p");w.textContent=warning;taskList.append(w)}
    if(!q.data?.length){taskList.append(document.createTextNode("暂无待制作任务"));return}
@@ -171,18 +171,13 @@ window.VideoStudyCatalog=(()=>{
   if(!/^vs-[a-z0-9_-]{1,97}$/.test(field("id").value))throw Error("新课程ID须以vs-开头");
   if(!field("title_zh").value.trim())throw Error("请填写中文标题");
   if(items.some(x=>x.id===field("id").value))throw Error("课程ID已存在");
-  if(!confirm("仅将原始素材上传至公开Pone，并提交GPT制作？不会上架课程或写入R2。"))return;
+  if(!confirm("确认原始素材授权公开使用？素材上传 Pone，任务元数据提交 R2 收件箱，由 GitHub Actions 验收后登记 GitHub；不会自动上架课件。"))return;
   say("正在上传素材并读回核验…");
   const task=await window.VSStorage.submitSource({authorized:true,course_id:field("id").value.trim(),title_zh:field("title_zh").value.trim(),title_en:field("title_en").value.trim(),category:field("category").value,cefr_hint:field("cefr").value,cover_url:field("cover_url").value.trim(),duration_seconds:Number(field("duration_seconds").value)||0,video:s,en:tracks.en,zh:tracks.zh},await auth());
-  $("vsPaths").textContent="素材索引："+task.source_url;say("Pone素材已验证并登记任务；待GPT制作，尚未上架。");await refreshTasks();
+  $("vsPaths").textContent="素材索引："+task.source_url;say("Pone素材已验证，任务进入R2收件箱；待GitHub Actions登记，尚未上架。");await refreshTasks();
  }catch(e){say(e.message)}finally{lock(false)}};
- async function save(state,preview=false){if(busy||!form.reportValidity())return;lock(true);try{await auth();const selected=items.find(x=>x.id===field("existing").value);if(!selected||selected.registry==="r2")throw Error("新版课程由GitHub Actions发布和管理；此操作仅适用于已存在的旧课程");const row={};for(const n of ["id","title_zh","title_en","category","cefr","cover_url","course_path"])row[n]=field(n).value.trim();if(!validPath(row.course_path))throw Error("请先上传课程包或填写有效R2/Pone地址");if(items.some(x=>x.id===row.id)&&field("existing").value!==row.id)throw Error("课程ID已存在，请从已有课程列表选择，不覆盖其他课程");if(row.cover_url&&!safeCover(row.cover_url))throw Error("封面须为HTTPS路径");row.duration_seconds=Number(field("duration_seconds").value)||0;row.sort_order=Number(field("sort_order").value)||0;row.featured=field("featured").checked;row.status=state;row.updated_at=new Date().toISOString();
- if(state!=="offline"){const p=await readPack(row.course_path);if(p.status!=="published"||p.course.id!==row.id)throw Error("课程包审核状态或课程ID不一致");if(field("source_url").value){const value=field("source_url").value.trim();if(value!==(p.media?.bilibili_url||p.media?.video_url)){const s=current(),actual=p.media?.bilibili_url?A.source("bilibili",p.media.bilibili_url):A.source("hls",p.media.video_url);if(sourceKey(s)!==sourceKey(actual))throw Error("视频地址已变更，请先重新生成或上传课程包")}}if(!p.media?.bilibili_url&&!p.media?.video_url)throw Error("课程包缺少视频源")}
- if(state==="published")row.published_at=items.find(x=>x.id===row.id)?.published_at||row.updated_at;
- const q=await c.from("video_study_catalog").upsert(row,{onConflict:"id"}).select("id");if(q.error||!q.data?.length)throw q.error||Error("保存失败");invalidateCatalogue();say("已保存："+state);await reload(row.id);await change();if(preview)location.hash="#/video-study/preview/"+row.id
- }catch(e){say(e.message||"操作失败")}finally{lock(false)}}
- for(const b of form.querySelectorAll("[data-state]"))b.onclick=()=>save(b.dataset.state);
- $("vsPreview").onclick=()=>{if(busy)return;const old=items.find(x=>x.id===field("existing").value);if(old&&old.course_path===field("course_path").value){location.hash="#/video-study/preview/"+old.id;return}if(old?.status==="published"){say("当前有已上架版本。请明确保存草稿或审核上架后再预览新版本，避免预览意外下架。");return}save("draft",true)};
+ for(const b of form.querySelectorAll("[data-state]")){b.hidden=true;b.disabled=true}
+ $("vsPreview").onclick=()=>{const old=items.find(x=>x.id===field("existing").value);if(old)location.hash="#/video-study/preview/"+old.id;else say("仅可预览已由 GitHub Actions 发布的课程。")};
  try{await reload();await change();await refreshTasks()}catch(e){say(e.message||"目录读取失败")}
  }
  return {render,groups,nextEpisode,lessonHref,openMovieLesson};
