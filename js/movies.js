@@ -117,7 +117,7 @@ window.MovieClassroom = {
       ["vidapiru","VidAPI.ru",22,"","https://vaplayer.ru/embed/movie/{tmdbId}","https://vaplayer.ru/embed/tv/{tmdbId}/{seasonNumber}/{episodeNumber}"],
       ["vidcoreorg","VidCore.org",23,"android-vidcore","",""],
       ["vixsrc","VixSrc (Italian)",25,"","https://vixsrc.to/movie/{tmdbId}","https://vixsrc.to/tv/{tmdbId}/{seasonNumber}/{episodeNumber}"],
-      ["embedbandit","EmbedBandit",26,"","https://embedbandit.com/embed/movie?tmdb={tmdbId}",""],
+      ["embedbandit","EmbedBandit",26,"","https://embedbandit.com/embed/movie?tmdb={tmdbId}","https://embedbandit.com/embed/tv?tmdb={tmdbId}&season={seasonNumber}&episode={episodeNumber}"],
       ["vidlux","VidLux",27,"","https://vidlux.xyz/embed/movie/{tmdbId}","https://vidlux.xyz/embed/tv/{tmdbId}/{seasonNumber}/{episodeNumber}"],
       ["embedapi","Embed-API",29,"","https://watch.embed-api.stream/embed/movie/{tmdbId}","https://watch.embed-api.stream/embed/tv/{tmdbId}/{seasonNumber}/{episodeNumber}"],
       ["vidzen","VidZen",30,"","https://vidzen.fun/movie/{tmdbId}",""],

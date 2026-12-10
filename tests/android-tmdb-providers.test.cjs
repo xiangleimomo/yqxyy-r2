@@ -55,10 +55,22 @@ test('Production Android movie policy: EmbedBandit then VidRock, 28 movie lines,
  assert.equal(new Set(Array.from(sources,x=>x.url)).size,28);
  assert.equal(app.androidProductionSources(movie,{dynamicCategory:'animation'}),null);
  const episodes=app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv',directRuleMetadata:{season_number:2,episode_number:5}},{libraryCategory:'kids',dynamicTv:true});
- assert.equal(episodes.length,22);
- assert.equal(episodes[0].id,'vidrock');
- assert.equal(episodes.filter(x=>x.autoHandoff).length,1);
- assert.ok(!episodes.some(x=>x.id==='embedbandit'));
+ assert.equal(episodes.length,23);
+ assert.deepEqual(Array.from(episodes.slice(0,2),x=>x.id),['embedbandit','vidrock']);
+ assert.equal(episodes.filter(x=>x.autoHandoff).length,2);
+ const epURL=new URL(episodes[0].url);
+ assert.equal(epURL.pathname,'/embed/tv');
+ assert.equal(epURL.searchParams.get('tmdb'),'1399');
+ assert.equal(epURL.searchParams.get('season'),'2');
+ assert.equal(epURL.searchParams.get('episode'),'5');
+ for(const category of ['animated','kids','documentary']){
+   const row={id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv',directRuleMetadata:{season_number:2,episode_number:5},directSources:[{kind:'auto',url:'https://example.invalid/legacy.m3u8'}]};
+   const lines=app.androidProductionSources(row,{libraryCategory:category,dynamicTv:true});
+   assert.deepEqual(Array.from(lines,x=>x.id),Array.from(episodes,x=>x.id));
+   assert.equal(lines[0].url,episodes[0].url);
+   assert.ok(!lines.some(x=>x.url.includes('example.invalid')));
+ }
+ assert.doesNotMatch(js,/kidsOriginalPrimary|openKidsOriginalPrimary/);
  assert.ok(episodes.every(x=>x.url.includes('1399')&&x.url.includes('2')&&x.url.includes('5')));
  assert.equal(app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv'},{libraryCategory:'documentary',dynamicTv:true}).length,0);
  const dub=app.androidProductionSources({...movie,originalEmbedSources:[{url:'https://flixcloud.cc/example1',label:'Reanime · DUB · HD-1 · EP1'},{url:'https://flixcloud.cc/example2',label:'Reanime · DUB · HD-2 · EP1'}]},group);
