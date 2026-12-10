@@ -64,43 +64,16 @@ async function readCatalog(){
  const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.courses))throw Error("R2课程目录格式错误");
  return data.courses.filter(x=>/^vs-[a-z0-9_-]{1,97}$/.test(x.id)&&isR2(x.course_path)&&["published","offline"].includes(x.status)).map(x=>({...x,registry:"r2"}));
 }
-// A whole movie can reuse its already-published episode subtitle objects.
-// Only the exact resource ID, public catalogue entries and immutable revision
-// paths are accepted. The absolute movie clock is preserved.
+// Whole-film playback reads its independently registered original bilingual
+// track bundle, never a concatenation of lesson excerpts or a title match.
 async function readMovieTracks(id){
- if(!root.VSCore.movieResourceId(id))throw Error("电影资源ID不合法");
- const rows=(await readCatalog()).filter(x=>x.status==="published"&&x.movie_resource_id===id&&isRevisionPath(x.course_path));
- if(!rows.length)return null;
- rows.sort((a,b)=>a.episode_number-b.episode_number);
- const series=rows[0].series_id;
- if(!series||rows.some((r,i)=>r.series_id!==series||r.episode_number!==i+1||!Number.isSafeInteger(r.segment_start_ms)||!Number.isSafeInteger(r.segment_end_ms)||r.segment_start_ms<0||r.segment_end_ms<=r.segment_start_ms||!r.course_path.startsWith("/data/video-study/published/"+r.id+"/")||(i>0&&r.segment_start_ms!==rows[i-1].segment_end_ms)))throw Error("电影分集目录或时间轴不连续");
- const result={en:[],zh:[],episodes:rows.length,start_ms:rows[0].segment_start_ms,end_ms:rows.at(-1).segment_end_ms,errors:[]};
- const tracks={en:[],zh:[]};
- // Four episodes at a time; no full lesson downloads, no source re-scraping.
- for(let i=0;i<rows.length;i+=4)await Promise.all(rows.slice(i,i+4).map(async r=>{
-  await Promise.all(["en","zh"].map(async lang=>{
-   try{
-    const path=r.course_path.replace(/course\.json$/,lang+".json");
-    const cues=root.VSCore.subtitleTrack(await readJson(path),lang);
-    if(!cues.length||cues.some(c=>c.start_ms<r.segment_start_ms||c.end_ms>r.segment_end_ms))throw Error("分集字幕超出时间轴");
-    tracks[lang].push({episode:r.episode_number,cues});
-   }catch{result.errors.push(lang+" EP"+r.episode_number);}
-  }));
- }));
- for(const lang of ["en","zh"]){
-  if(tracks[lang].length!==rows.length)continue; // Do not silently present a broken track as complete.
-  const joined=[];
-  for(const item of tracks[lang].sort((a,b)=>a.episode-b.episode)){
-   for(const c of item.cues){
-    const previous=joined.at(-1);
-    // A Chinese cue clipped at the episode boundary may exist on both sides.
-    if(previous&&previous.text===c.text&&previous.end_ms===c.start_ms&&c.start_ms===rows[item.episode-1].segment_start_ms)previous.end_ms=c.end_ms;
-    else joined.push({...c});
-   }
-  }
-  result[lang]=root.VSCore.subtitleTrack({language:lang,cues:joined},lang);
- }
- return result;
+ if(!root.VSCore.movieResourceId(id)||!/^[A-Za-z0-9_-]{1,160}$/.test(id))throw Error("电影资源ID不合法");
+ const path="/data/video-study/movie-tracks/"+id+"/bundle.json";
+ const value=await readJson(path);
+ if(value?.schemaVersion!==1||value.movie_resource_id!==id||value.source_kind!=="original_full_film"||!Number.isSafeInteger(value.start_ms)||!Number.isSafeInteger(value.end_ms)||value.end_ms<=value.start_ms||!/^[a-f0-9]{64}$/.test(value.source_sha256||"")||!["en","zh"].every(lang=>/^[a-f0-9]{64}$/.test(value.track_sha256?.[lang]||"")))throw Error("整片字幕包身份或格式不匹配");
+ const en=root.VSCore.subtitleTrack(value.en,"en"),zh=root.VSCore.subtitleTrack(value.zh,"zh");
+ if(!en.length||!zh.length||[...en,...zh].some(c=>c.start_ms<value.start_ms||c.end_ms>value.end_ms))throw Error("整片双语字幕包不完整");
+ return {en,zh,start_ms:value.start_ms,end_ms:value.end_ms,coverage:value.coverage,source:"original_full_film"};
 }
 const api={isPone,isR2,isRevisionPath,validPath,readPack,submitSource,readCatalog,readMovieTracks};
 root.VSStorage=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
