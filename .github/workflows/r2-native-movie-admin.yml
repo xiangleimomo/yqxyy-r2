@@ -1,0 +1,28 @@
+name: R2 native movie administration preflight
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/r2-native-movie-admin.mjs','tests/r2-native-movie-admin.test.mjs','.github/workflows/r2-native-movie-admin.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: unified-movie-catalogue-r2
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - run: node --test tests/r2-native-movie-admin.test.mjs
+      - run: node scripts/r2-native-movie-admin.mjs
