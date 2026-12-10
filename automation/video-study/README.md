@@ -2,16 +2,16 @@
 
 ## 总体原则
 - Pone 是原始字幕文件仓库：`source.json`, `en.json`、`zh.json` 分开存放。
-- Supabase `video_study_source_tasks` 只保存任务元数据、Pone 清单地址、SHA256、字幕数量和状态；不保存字幕正文。
+- Supabase 仅负责身份、权限和个人学习数据；旧 `video_study_source_tasks` 为迁移兼容，不再作为新素材任务入口。
 - Git 仓库只保存元数据请求和审核通过的教学课件 outbox；不提交完整原始字幕。
 - GitHub Actions 负责从 Pone 采集、校验、打包，以及最终 R2 发布；不调用 AI API。
 - GPT 负责阅读素材包、制作及审核教学内容。
-- R2 只保存正式课程文件和目录；不触发 Netlify 部署。
+- R2 保存公开正式资源以及明确获公开授权的内容收件箱；收件箱不等于上架。不触发 Netlify 部署。
 
 ## 第一阶段：GitHub Actions 从 Pone 采集原始素材
 1. APP 将英文字幕、可选中文字幕分别上传 Pone，再上传 `source.json`；上传程序逐字读回验证。
-2. Supabase 只登记 `task_id`、`course_id`、标题、`source_url`、`source_sha256` 和字幕数量。
-3. ChatGPT 从 Supabase 读取待制作任务的元数据，向 `automation/video-study/prepare-requests/<task_id>.json` 写入一份只含元数据的请求文件。该文件不包含任何字幕正文。
+2. 新管理入口由 `content-admin-inbox` 核验管理员权限及 Pone 清单，将公开授权的素材元数据写入 R2 收件箱；GitHub Actions `Process content intake` 验证并登记 `automation/video-study/inbox/<task_id>.json`。
+3. ChatGPT 从 GitHub inbox 读取经核验的待制作任务元数据，向 `automation/video-study/prepare-requests/<task_id>.json` 写入一份只含元数据的请求文件。该文件不包含任何字幕正文。
 4. 新请求文件提交到 main 后，自动触发 `.github/workflows/video-study-prepare.yml`。
 5. Actions 根据请求地址下载 Pone 的清单及中英文字幕，校验：
    - Pone 域名及文件地址；
@@ -46,7 +46,7 @@
 - 不伪造 CEFR 或词频来源；题目必须有本集字幕证据。
 
 ## 现有程序
-- Pone 上传：`supabase/functions/video-study-source/handler.mjs`
+- 新 Pone 上传及素材入口：`supabase/functions/content-admin-inbox/handler.mjs`（旧 video-study-source 仅兼容迁移期间旧客户端）。
 - 素材校验协议：`supabase/functions/video-study-source/protocol.mjs`
 - 第一阶段采集：`automation/video-study/prepare.mjs`
 - 第一阶段工作流：`.github/workflows/video-study-prepare.yml`
@@ -107,9 +107,8 @@
 - 混合批次报告 `partially_published_verified`，每集分别返回真实状态。仅 `published_verified` / `already_published_verified` 表示已进入公开目录；`staged_verified` 表示预存成功、等待电影公开条件。
 
 ## 统一公开资源规则（R2 v2）
-- 管理员在 Supabase 编辑影视元数据和播放配置；GitHub Actions 的 `Publish unified movie resource catalogue to R2` 负责发布经过校验的 `data/movie-library/v2/index.json` 与不可变详情对象。公开 APP/网页读取 R2；旧系列文件只用于原有展示与 ID 兼容，不独立决定上架。用户账号、权限、学习进度和素材任务管理仍留在 Supabase。
-- 新版课程 `Video Study reviewed course to R2` 唯一负责正式课件上传，读取 R2 统一目录检查 `movie_resource_id`；不再要求 Supabase 的电影记录或特定播放源数量。目录未就绪可保留已授权、已核验的课件预存，不进入课程大厅。
-- 原始完整字幕从 Pone 清单直接独立发布，不需要已发布分集。登记 `movie-subtitle-sources.json`：movie_resource_id、source_url、source_sha256、task_id、authorized:true、reviewStatus:approved、en_count、zh_count、coverage；旧 source_outbox 引用兼容。只有真实且经授权的整片字幕可以登记。GitHub Actions 校验并上传 R2，APP 不写 R2。
-- 新增或修改电影后先完成 R2 目录同步读回，然后以 `tmdb-movie-数字` 提交素材。正式资源不可用时返回具体错误，勿另造电影或重复制作课程。播放配置随目录发布更新；不再绕过 R2 直接用管理数据库供普通用户浏览。
-
-- 影视管理后台保存后，目录同步工作流每小时第17分钟自动核查；索引未改变时只读回总索引，不重复上传详情。急需发布可手动运行同一工作流。未通过读回验证不算正式发布。旧版客户端及旧目录仅保留兼容，课程发布及新版 APP 均以 R2 v2 为准。
+- R2 为唯一公开内容权威：影视 `data/movie-library/v2/index.json`、精学 `data/video-study/catalog-v2.json`、阅读 `data/reading/v2/index.json`、公告 `data/announcements/v1/index.json`。旧数据库和快照仅保留迁移兼容，不得再恢复旧 Supabase → R2 定时同步。
+- 管理员通过鉴权入口提交明确获公开授权的请求，写入 `data/content-intake/v1/{movie,source,reading,announcement}/`，不写入公共内容数据库。GitHub Actions `Process content intake` 默认预检，显式 apply 才执行正式发布、读回校验和回执；原始字幕由 Pone 保存。收件箱不等于公开上架，禁止写入用户身份、密钥、私有草稿或未授权内容。
+- 新素材任务由 Actions 校验 Pone 原始文件，登记 GitHub `automation/video-study/inbox/<task_id>.json`。Dot 仅以 GitHub inbox、已审核 outbox 和 R2 正式索引判断制作、发布状态；原 ID 不变，不重复制课。旧 Supabase 任务表不是新任务来源。
+- 正式精学和整片字幕仍由独立的 GitHub Actions 校验、发布并读回 R2。只有 published_verified 或 already_published_verified 表示正式上架。
+- 维护冻结期间暂停 Dot、课程与字幕生产发布、旧数据库导出、APK 自动构建及 Netlify 部署。预检及测试允许执行。不得自行解除冻结；待用户验收新客户端、上传权限、个人归属、家长审核及徽章等兼容路径后，再统一恢复新发布链路。旧数据库表暂时保留，不删用户数据，不启用旧同步。
