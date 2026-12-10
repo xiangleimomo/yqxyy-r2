@@ -20,8 +20,8 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    versionCode 46
-    versionName '1.8.4'
+    versionCode 52
+    versionName '1.8.5'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
@@ -45,6 +45,7 @@ dependencies {
   implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.7.0'
   implementation 'androidx.webkit:webkit:1.12.1'
   implementation 'androidx.media3:media3-exoplayer:1.4.1'
+  implementation 'androidx.media3:media3-exoplayer-hls:1.4.1'
   implementation 'androidx.media3:media3-ui:1.4.1'
   implementation 'androidx.media3:media3-datasource-okhttp:1.4.1'
   implementation 'com.squareup.okhttp3:okhttp:4.12.0'

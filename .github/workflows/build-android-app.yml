@@ -153,6 +153,7 @@ jobs:
           java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.R2DiskCacheTest
           javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/DlnaDiscovery.java tests/DlnaDiscoveryTest.java
           java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.DlnaDiscoveryTest
+          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/MovieLabPolicy.java
       - name: Install website test dependencies
         run: npm ci --no-audit --no-fund
       - name: Browser-check movie editor and in-video subtitles
@@ -208,4 +209,17 @@ jobs:
               --title "一起学英语 Android APP v$VERSION" \
               --notes "$NOTES" \
               --prerelease
+          fi
+
+      - name: Publish main-package movie update without website deployment
+        if: github.ref == 'refs/heads/release/android-movie-1.8.5'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG=android-movie-v1.8.5
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" YQXYY-Android.apk YQXYY-Android.zip --clobber
+          else
+            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --target "$GITHUB_SHA" --title "一起学英语 Android v1.8.5 · 光影课堂更新" --notes "正式APP包名；电影、儿童动画、纪录片优先线路及自有播放器切换。原有数据和网站不变，需真机验证。" --prerelease --latest=false
           fi

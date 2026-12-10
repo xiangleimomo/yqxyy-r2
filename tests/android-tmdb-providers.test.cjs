@@ -42,3 +42,25 @@ test('Android HLS first-line failures time out and continue to the next source',
   assert.match(js, /if \(!desktopWeb && movie\.playerMode !== 'dulo-direct'\) nextAfterDirectFailure\(\)/);
   assert.match(js, /Movie HLS fatal error:/);
 });
+
+test('Production Android movie policy: 25 then 9, 28 movie lines, only documented episode lines, DUB edition isolation',()=>{
+ const context={window:{YQXMovieHandoff:{postMessage(){}}},navigator:{userAgent:'Mozilla/5.0 YQXYYAndroid/1.8.5'},URL};
+ vm.runInNewContext(js,context);const app=context.window.MovieClassroom;
+ const movie={id:'tmdb-movie-671',tmdbId:671,mediaType:'movie'};
+ const group={dynamicCategory:'animated'};
+ const sources=app.androidProductionSources(movie,group);
+ assert.equal(sources.length,28);
+ assert.deepEqual(Array.from(sources.slice(0,2),x=>x.number),[25,9]);
+ assert.equal(sources.filter(x=>x.autoHandoff).length,2);
+ assert.equal(new Set(Array.from(sources,x=>x.url)).size,28);
+ assert.equal(app.androidProductionSources(movie,{dynamicCategory:'animation'}),null);
+ const episodes=app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv',directRuleMetadata:{season_number:2,episode_number:5}},{libraryCategory:'kids',dynamicTv:true});
+ assert.equal(episodes.length,22);
+ assert.deepEqual(Array.from(episodes.slice(0,2),x=>x.number),[25,9]);
+ assert.ok(episodes.every(x=>x.url.includes('1399')&&x.url.includes('2')&&x.url.includes('5')));
+ assert.equal(app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv'},{libraryCategory:'documentary',dynamicTv:true}).length,0);
+ const dub=app.androidProductionSources({...movie,originalEmbedSources:[{url:'https://flixcloud.cc/example1',label:'Reanime · DUB · HD-1 · EP1'},{url:'https://flixcloud.cc/example2',label:'Reanime · DUB · HD-2 · EP1'}]},group);
+ assert.equal(dub.length,2);
+ assert.ok(dub[0].label.includes('HD-2'));assert.ok(dub.every(x=>x.englishDub&&x.autoHandoff));
+ assert.equal(classroom('Mozilla/5.0 Chrome/120').androidProductionSources(movie,group),null);
+});
