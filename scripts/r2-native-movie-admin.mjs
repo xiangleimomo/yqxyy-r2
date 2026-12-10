@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {buildCatalogue,publishCatalogue,INDEX} from './publish-unified-movies.mjs';
 import {makeR2} from '../automation/littlefox-daily/core.mjs';
+import {movieRequest} from '../supabase/functions/content-admin-inbox/protocol.mjs';
 const digest=s=>createHash('sha256').update(s).digest('hex');
 const pathRE=/^\/data\/movie-library\/v2\/objects\/([a-f0-9]{64})\.json$/;
 const fields=['id','category','media_type','tmdb_id','title','title_zh','year','poster_url','overview','season_number','episode_number','published','sort_order','playback_sources'];
@@ -39,11 +40,15 @@ export async function loadReleased(store){
  return {raw,index:v,rows,config:v.playback};
 }
 export function applyEdit(state,request){
- if(!request||request.schemaVersion!==1||request.expected_version!==state.index.version)throw Error('Stale catalogue version: refresh before editing');
- if(request.authorized!==true)throw Error('Public resource authorization required');
- if(request.operation!=='upsert')throw Error('Only reviewed upserts enabled; destructive operations require a separate migration');
- if(!Array.isArray(request.rows)||request.rows.length<1||request.rows.length>200)throw Error('Expected 1–200 published rows');
- const proposed=request.rows.map(normalizeRow),ids=new Set(),identities=new Set(),byId=new Map(state.rows.map(r=>[r.id,r])),byIdentity=new Map(state.rows.map(r=>[identity(r),r.id]));
+ if(!request||request.expected_version!==state.index.version)throw Error('Stale catalogue version: refresh before editing');
+ const normalized=movieRequest(request);
+ if(normalized.operation==='playback')return {rows:state.rows,config:normalized.config,edited:['playback']};
+ if(normalized.operation==='unpublish'){
+  const ids=new Set(normalized.ids),rows=state.rows.filter(r=>!ids.has(r.id));
+  if(state.rows.length-rows.length!==ids.size)throw Error('Cannot unpublish unknown resource ID');
+  return {rows,config:state.config,edited:normalized.ids};
+ }
+ const proposed=normalized.rows.map(normalizeRow),ids=new Set(),identities=new Set(),byId=new Map(state.rows.map(r=>[r.id,r])),byIdentity=new Map(state.rows.map(r=>[identity(r),r.id]));
  for(const r of proposed){
   if(ids.has(r.id)||identities.has(identity(r)))throw Error('Duplicate edit identity');
   if(byIdentity.has(identity(r))&&byIdentity.get(identity(r))!==r.id)throw Error('Resource identity already exists with another ID');

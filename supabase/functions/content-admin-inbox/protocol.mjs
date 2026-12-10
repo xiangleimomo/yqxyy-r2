@@ -10,9 +10,25 @@ export function sourceRecord(r){
  return {schemaVersion:1,task_id:r.task_id,course_id:r.course_id,title_zh:r.title_zh,source_url:r.source_url,source_sha256:r.source_sha256,en_count:r.en_count,zh_count:r.zh_count,authorized:true};
 }
 const movieFields=['id','category','media_type','tmdb_id','title','title_zh','year','poster_url','overview','season_number','episode_number','published','sort_order'];
-function https(raw){if(typeof raw!=='string'||raw.length>4096||/\s/.test(raw))throw Error('Invalid public URL');const u=new URL(raw);if(u.protocol!=='https:'||u.username||u.password)throw Error('HTTPS public URL required');return raw}
+function https(raw){if(typeof raw!=='string'||raw.length>4096||/\s/.test(raw))throw Error('Invalid public URL');const u=new URL(raw);if(u.protocol!=='https:'||u.username||u.password||[...u.searchParams.keys()].some(k=>/token|auth|secret|signature|credential|session|password|policy|key|expires/i.test(k)))throw Error('HTTPS public URL without credentials required');return raw}
 export function movieRequest(r){
- if(!r||r.schemaVersion!==1||r.authorized!==true||r.operation!=='upsert'||!isHash(r.expected_version)||!Array.isArray(r.rows)||r.rows.length<1||r.rows.length>200)throw Error('Invalid authorized public movie edit');
+ if(!r||r.schemaVersion!==1||r.authorized!==true||!isHash(r.expected_version))throw Error('Invalid authorized public movie edit');
+ if(r.operation==='unpublish'){
+  if(!Array.isArray(r.ids)||r.ids.length<1||r.ids.length>200||new Set(r.ids).size!==r.ids.length||r.ids.some(id=>typeof id!=='string'||!/^tmdb-(?:movie-\d+|tv-\d+-s\d+-e\d+)$/.test(id)))throw Error('Invalid resource IDs');
+  return {schemaVersion:1,authorized:true,operation:r.operation,expected_version:r.expected_version,ids:r.ids};
+ }
+ if(r.operation==='playback'){
+  const c=r.config;
+  const template=(s,tv)=>{https(s);const expected=tv?['tmdbId','seasonNumber','episodeNumber']:['tmdbId'],tokens=[...s.matchAll(/\{([^}]+)\}/g)].map(x=>x[1]);if(expected.some(x=>!tokens.includes(x))||tokens.some(x=>!expected.includes(x)))throw Error('Invalid playback template');return s};
+  if(!c||!Array.isArray(c.providers)||c.providers.length>50||!c.directRule||c.directRule.id!==1||typeof c.directRule.enabled!=='boolean')throw Error('Invalid playback config');
+  const directRule={id:1,movie_url:template(c.directRule.movie_url,false),tv_url:template(c.directRule.tv_url,true),enabled:c.directRule.enabled};
+  const ids=new Set(),providers=c.providers.map(x=>{
+   if(!Number.isSafeInteger(x.id)||x.id<1||ids.has(x.id)||typeof x.name!=='string'||!x.name.trim()||x.name.length>80||typeof x.enabled!=='boolean')throw Error('Invalid playback provider');ids.add(x.id);
+   return {id:x.id,name:x.name.trim(),movie_url:template(x.movie_url,false),tv_url:x.tv_url?template(x.tv_url,true):'',enabled:x.enabled,sort_order:Number.isSafeInteger(x.sort_order)?x.sort_order:100};
+  });
+  return {schemaVersion:1,authorized:true,operation:r.operation,expected_version:r.expected_version,config:{directRule,providers}};
+ }
+ if(r.operation!=='upsert'||!Array.isArray(r.rows)||r.rows.length<1||r.rows.length>200)throw Error('Invalid authorized public movie edit');
  const seen=new Set();
  const rows=r.rows.map(x=>{
   if(!x||!['animated','kids','documentary','animation'].includes(x.category)||!['movie','tv'].includes(x.media_type)||!Number.isSafeInteger(x.tmdb_id)||x.tmdb_id<1||x.published!==true||!Number.isSafeInteger(x.season_number)||x.season_number<1||!Number.isSafeInteger(x.episode_number)||x.episode_number<1)throw Error('Invalid movie identity');

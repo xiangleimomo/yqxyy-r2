@@ -22,8 +22,8 @@ test('preview adds new resource and edits same movie without duplicate or writes
 test('rejects stale request, duplicate identity, unauthorized row, arbitrary URL and reassigned ID',async()=>{
  const x=setup(),s=await loadReleased(x.store);
  assert.throws(()=>applyEdit(s,req('bad',[film])),/Stale/);
- assert.throws(()=>applyEdit(s,req(x.version,[film,film])),/Duplicate/);
- assert.throws(()=>applyEdit(s,{...req(x.version,[film]),authorized:false}),/authorization/);
+ assert.throws(()=>applyEdit(s,req(x.version,[film,film])),/Duplicate/i);
+ assert.throws(()=>applyEdit(s,{...req(x.version,[film]),authorized:false}),/authorized/i);
  assert.throws(()=>normalizeRow({...film,id:'other'}),/Noncanonical/);
  assert.throws(()=>normalizeRow({...film,playback_sources:[{kind:'direct',label:'test',url:'http://example.org/x'}]}),/HTTPS/);
 });
@@ -33,4 +33,13 @@ test('formal publication commits updated index after immutable files, preserving
 });
 test('detects tampered detail and refuses any mutation',async()=>{
  const x=setup(),p=JSON.parse(x.m.get(INDEX)).movie_detail_path.slice(1);x.m.set(p,'{}');await assert.rejects(loadReleased(x.store),/digest mismatch/);assert.equal(x.writes.length,0);
+});
+
+test('unpublish keeps other identities and playback changes never rewrite resource rows',async()=>{
+ const other={...film,id:'tmdb-movie-862',tmdb_id:862},x=setup([film,other]),s=await loadReleased(x.store);
+ const r=applyEdit(s,{schemaVersion:1,expected_version:x.version,authorized:true,operation:'unpublish',ids:[film.id]});
+ assert.deepEqual(r.rows.map(x=>x.id),[other.id]);assert.equal(x.writes.length,0);
+ const config={directRule:{id:1,enabled:true,movie_url:'https://example.test/{tmdbId}',tv_url:'https://example.test/{tmdbId}/{seasonNumber}/{episodeNumber}'},providers:[]};
+ const next=applyEdit(s,{schemaVersion:1,expected_version:x.version,authorized:true,operation:'playback',config});
+ assert.equal(next.rows.length,2);assert.equal(next.config.directRule.enabled,true);
 });
