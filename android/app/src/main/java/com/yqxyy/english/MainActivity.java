@@ -39,7 +39,7 @@ public class MainActivity extends Activity {
     private static final String PRODUCTION_UPDATE_URL =
         "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-app-latest";
     private static final String LAB_UPDATE_URL =
-        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-native-movie-lab-v1.8.4-lab4";
+        "https://github.com/xiangleimomo/yqxyy-r2/releases/tag/android-native-movie-lab-v1.8.4-lab5";
     private static final String UPDATE_URL = "com.yqxyy.english.movielab".equals(BuildConfig.APPLICATION_ID)
         ? LAB_UPDATE_URL : PRODUCTION_UPDATE_URL;
 
@@ -281,7 +281,9 @@ public class MainActivity extends Activity {
                 // Do not keep the device locked in landscape after navigation.
                 if (appLandscapeFullscreen) setAppLandscapeFullscreen(false);
             }
+            @Override public void onReceivedHttpError(WebView view,WebResourceRequest request,WebResourceResponse response){if(movieLab!=null)movieLab.webFailure(request.getUrl().toString(),response.getStatusCode(),true);}
             @Override public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
+                if(movieLab!=null)movieLab.webFailure(request.getUrl().toString(),error.getErrorCode(),false);
                 if (request.isForMainFrame()) errorPanel.setVisibility(View.VISIBLE);
             }
         });
@@ -401,6 +403,7 @@ public class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if(requestCode==MovieNativeLab.EXPORT_REQUEST){if(resultCode==RESULT_OK&&movieLab!=null)movieLab.exportResult(data);return;}
         if (requestCode == NativeStudyPlayer.LOGIN_REQUEST) {
             if(nativeStudy!=null)nativeStudy.loginResult(resultCode == RESULT_OK);
             return;

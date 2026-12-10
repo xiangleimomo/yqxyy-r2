@@ -584,9 +584,11 @@ window.MovieClassroom = {
           report('第三方线路未能加载，请使用画面内的“播放源”切换其他线路。',true);
         }
       };
+      const labState=state=>{try{window.YQXMovieLabSession?.postMessage(JSON.stringify({action:'state',state,route:location.hash,revision:generation,host:new URL(sourceUrl).hostname}));}catch(e){}};
       const onMessage=event=>{
         if(generation!==this.generation||!frame.isConnected||event.source!==frame.contentWindow||event.origin!==new URL(sourceUrl).origin||event.data?.type!=='PLAYER_EVENT')return;
         const state=event.data.data?.event;
+        if(['play','playing','unavailable','error'].includes(state))labState(state);
         if(state==='unavailable'||state==='error'){
           if(labSource){report(labSource.label+' 报告播放失败；保留当前线路，请手动切换。',true);return;}
           report('第三方报告本片暂不可用，请尝试备用线路。',true);
@@ -598,12 +600,12 @@ window.MovieClassroom = {
       let frameLoaded=false;
       frame.addEventListener('load',()=>{
         if(generation!==this.generation)return;
-        frameLoaded=true;
+        frameLoaded=true;labState('frame_loaded');
         if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
         report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路${desktopWeb?'（PC端弹窗、顶层跳转和下载受限；第三方画面内部广告仍可能出现）':''}。`);
         if(generation===this.generation)window.MediaShelf.record('film-'+id,watchMetadata);
       });
-      frame.addEventListener('error',nextEmbeddedSource);
+      frame.addEventListener('error',()=>{labState('frame_error');nextEmbeddedSource();});
       report('正在加载本站嵌入播放器…');
       this.nativeStartTimer=setTimeout(()=>{if(generation===this.generation&&!frameLoaded)nextEmbeddedSource();},18000);
       try{window.YQXMovieLabSession?.postMessage(JSON.stringify({action:'begin',route:location.hash,revision:generation,host:new URL(sourceUrl).hostname}));}catch(e){}

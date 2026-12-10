@@ -10,8 +10,22 @@ public final class MovieLabPolicy {
  }
  public static String kind(String raw){
   URI u=uri(raw);if(u==null||u.getPath()==null)return null;
-  String p=u.getPath().toLowerCase(Locale.ROOT);return p.endsWith(".m3u8")?"HLS":p.endsWith(".mp4")?"MP4":null;
+  String p=u.getPath().toLowerCase(Locale.ROOT);return p.endsWith(".m3u8")?"HLS":p.endsWith(".mpd")?"DASH":p.endsWith(".mp4")&&!isFragment(p)?"MP4":null;
  }
+ private static boolean isFragment(String p){
+  String name=p.substring(p.lastIndexOf('/')+1);
+  return name.matches("(?:init|initialization)(?:[-_.].*)?\\.mp4")||name.matches("(?:seg(?:ment)?|chunk|fragment)[-_.]?[0-9].*\\.mp4");
+ }
+ public static String category(String raw){
+  URI u=uri(raw);if(u==null||u.getPath()==null)return "OTHER";
+  String p=u.getPath().toLowerCase(Locale.ROOT),k=kind(raw);
+  if(k!=null)return k;
+  if(p.endsWith(".m4s")||p.endsWith(".ts")||p.endsWith(".cmfv")||p.endsWith(".cmfa")||p.endsWith(".mp4")&&isFragment(p))return "SEGMENT_OR_INIT";
+  if(p.endsWith(".js")||p.endsWith(".css")||p.matches(".*\\.(?:png|jpe?g|webp|gif|svg|ico|woff2?|ttf)$"))return "STATIC";
+  if(p.endsWith(".json")||p.endsWith(".php")||p.contains("/api/")||p.substring(p.lastIndexOf('/')+1).indexOf('.')<0)return "API_OR_EXTENSIONLESS";
+  return "OTHER";
+ }
+ public static String host(String raw){URI u=uri(raw);return u==null?"unknown":u.getHost().toLowerCase(Locale.ROOT);}
  public static String observation(String raw){
   String k=kind(raw);URI u=uri(raw);return k==null||u==null?null:k+" · "+u.getHost().toLowerCase(Locale.ROOT);
  }
