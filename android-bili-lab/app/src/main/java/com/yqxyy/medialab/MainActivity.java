@@ -61,10 +61,31 @@ public final class MainActivity extends Activity {
     private TextView selectedLine;
     private String activeLine="";
     private volatile boolean externalDiagnostic;
+    private static final String EMBED_PAGE="https://medialab.invalid/authorized-embed";
+    private String selectedEmbed;
+    private boolean embedMode;
+    private String savedAddress(int i){return getPreferences(MODE_PRIVATE).getString("address."+ProviderRoster.IDS[i],"");}
+    private void saveLineAddress(){
+        int i=providerPicker.getSelectedItemPosition();if(i<0)return;
+        String raw=address.getText().toString().trim();
+        String resolved=LineAddress.resolve(raw,ProviderRoster.TMDB);
+        if(resolved==null){report("请输入获准使用的 HTTPS 页面或媒体地址。","LINE_ADDRESS_INVALID");return;}
+        new AlertDialog.Builder(this).setTitle("保存授权测试地址").setMessage("请确认你有权嵌入该页面或独立播放该媒体。保存后选择线路可一键加载。")
+            .setPositiveButton("确认并保存",(d,w)->{getPreferences(MODE_PRIVATE).edit().putString("address."+ProviderRoster.IDS[i],raw).apply();if(providerPicker.getSelectedItemPosition()==i)updateSelection();appendLog("LINE_ADDRESS_SAVED provider="+ProviderRoster.IDS[i]);})
+            .setNegativeButton("取消",null).show();
+    }
+    private void startSavedLine(){
+        int i=providerPicker.getSelectedItemPosition();if(i<0)return;
+        String saved=savedAddress(i);
+        if(saved.isEmpty()){report("此线路未配置获准使用的地址。","LINE_NOT_CONFIGURED provider="+ProviderRoster.IDS[i]);return;}
+        address.setText(saved);startPage();
+    }
+    private void loadAuthorizedEmbed(){web.loadDataWithBaseURL(EMBED_PAGE,LineAddress.embedHtml(selectedEmbed),"text/html","UTF-8",EMBED_PAGE);}
+
     private void resetForLine(){
         generation++;cancelAuto();abandonHandoff();handler.removeCallbacks(linePoll);
         classroomSession=false;externalDiagnostic=false;originalPage=null;fixtureMedia=null;lines.reset();lineRequests=0;
-        activeLine="";seen.clear();attempted.clear();results.removeAllViews();web.stopLoading();web.loadUrl("about:blank");showBrowser();
+        activeLine="";embedMode=false;selectedEmbed=null;seen.clear();attempted.clear();results.removeAllViews();web.stopLoading();web.loadUrl("about:blank");showBrowser();
         address.setText("");lineStatus.setText("线路会话：尚未开始");
     }
     private void recordOutcome(String result){
@@ -77,7 +98,7 @@ public final class MainActivity extends Activity {
     private void updateSelection(){
         int i=providerPicker.getSelectedItemPosition();if(i<0)return;
         String prior=getPreferences(MODE_PRIVATE).getString("result."+ProviderRoster.IDS[i],"未测试");
-        selectedLine.setText((i+1)+" / "+ProviderRoster.IDS.length+" · "+ProviderRoster.NAMES[i]+" · "+prior+"\n"+(ProviderRoster.EMBED[i]?"原测试区列有嵌入格式；请使用获准嵌入的地址":"原测试区为聚合线路，独立嵌入文档待核实"));
+        selectedLine.setText((i+1)+" / "+ProviderRoster.IDS.length+" · "+ProviderRoster.NAMES[i]+" · "+prior+"\n"+(savedAddress(i).isEmpty()?"未配置授权地址":"已配置 · 可一键嵌入/试播"));
     }
     private long unavailableLogged=-1;
     private static final String READ_FIXTURE_SOURCE="(function(){if(location.origin!=='https://medialab.invalid')return null;var f=document.getElementById('fixture'),v=f&&f.contentDocument&&f.contentDocument.getElementById('v');return v?(v.currentSrc||v.src||null):null;})()";
@@ -181,7 +202,7 @@ public final class MainActivity extends Activity {
         } else if(wasNative && fixtureMedia!=null) {
             loadFixture();
         } else if(wasNative && originalPage!=null && MediaAddressPolicy.kind(originalPage)==null) {
-            web.loadUrl(originalPage);
+            if(embedMode && selectedEmbed!=null)loadAuthorizedEmbed();else web.loadUrl(originalPage);
         }
         report("已保留或返回网页播放；必要时点击继续。","HANDOFF_FALLBACK "+reason);
         scheduleInspection(); scheduleLinePoll();
@@ -288,6 +309,10 @@ public final class MainActivity extends Activity {
         address.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_VARIATION_URI);
         address.setHint("获准嵌入网页或独立播放的 HTTPS 媒体地址");
         root.addView(address,new LinearLayout.LayoutParams(-1,-2));
+        LinearLayout config=horizontal();
+        weighted(config,button("保存本线路",this::saveLineAddress));
+        weighted(config,button("加载已保存线路",this::startSavedLine));
+        root.addView(config);
         LinearLayout presets=horizontal();
         weighted(presets,button("公开 HLS 样片",()->startFixture(EmbeddedFixture.HLS)));
         weighted(presets,button("公开 MP4 样片",()->startFixture(EmbeddedFixture.MP4)));
@@ -307,7 +332,7 @@ public final class MainActivity extends Activity {
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
         weighted(actions,button("清空",() -> {
-            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; classroomSession=false; externalDiagnostic=false; activeLine=""; handler.removeCallbacks(linePoll); lines.reset(); lineStatus.setText("线路会话：已清空"); web.stopLoading(); web.loadUrl("about:blank");
+            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; classroomSession=false; externalDiagnostic=false; activeLine=""; embedMode=false;selectedEmbed=null; handler.removeCallbacks(linePoll); lines.reset(); lineStatus.setText("线路会话：已清空"); web.stopLoading(); web.loadUrl("about:blank");
             showBrowser(); seen.clear(); results.removeAllViews(); report("已清空检测结果，历史日志保留。","RESULTS_CLEARED");
         }));
         root.addView(actions);
@@ -356,7 +381,7 @@ public final class MainActivity extends Activity {
         setContentView(root);
         providerPicker.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener(){
             private int last=-1;
-            @Override public void onItemSelected(android.widget.AdapterView<?> parent,View view,int position,long id){if(last>=0&&last!=position){resetForLine();appendLog("LINE_SELECTED "+ProviderRoster.IDS[position]);}last=position;updateSelection();}
+            @Override public void onItemSelected(android.widget.AdapterView<?> parent,View view,int position,long id){if(last>=0&&last!=position){resetForLine();appendLog("LINE_SELECTED "+ProviderRoster.IDS[position]);}last=position;address.setText(savedAddress(position));updateSelection();}
             @Override public void onNothingSelected(android.widget.AdapterView<?> parent){}
         });
         updateSelection();
@@ -370,16 +395,17 @@ public final class MainActivity extends Activity {
 
     private void startPage() {
         fixtureMedia=null;
-        String raw=address.getText().toString().trim();
-        if(MediaAddressPolicy.httpsUri(raw)==null){report("请先填写获准使用的 HTTPS 地址。","INPUT_INVALID");return;}
+        String raw=LineAddress.resolve(address.getText().toString().trim(),ProviderRoster.TMDB);
+        if(raw==null){report("请先填写获准使用的 HTTPS 地址。","INPUT_INVALID");return;}
         int i=providerPicker.getSelectedItemPosition();if(i<0)return;
         activeLine=ProviderRoster.IDS[i];
+        embedMode=MediaAddressPolicy.kind(raw)==null;selectedEmbed=embedMode?raw:null;
         startSession(raw);
         lineStatus.setText("线路 "+ProviderRoster.NAMES[i]+" · 会话 #"+generation);
         appendLog("LINE_TEST_START session="+generation+" provider="+activeLine+" tmdb="+ProviderRoster.TMDB);
     }
     private void startFixture(String media) {
-        activeLine="";fixtureMedia=media;
+        activeLine="";embedMode=false;selectedEmbed=null;fixtureMedia=media;
         address.setText(FIXTURE_PAGE);
         startSession(FIXTURE_PAGE);
     }
@@ -429,11 +455,12 @@ public final class MainActivity extends Activity {
                                 TextView observation=label("请求 #"+lineRequests+" · "+safeLocation(u)+"（未确认所属线路）");
                                 results.addView(observation);
                                 appendLog("LINE_OBSERVATION session="+session+" provider="+activeLine+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
-                                status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；尚无授权交接地址。");
+                                status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；仅供诊断，未验证独立播放。");
                                 if(unavailableLogged!=epoch && "embed".equals(lines.mode())){unavailableLogged=epoch;appendLog("MEDIA_OBSERVED_NOT_OFFERED epoch="+epoch);}
                             } else {
-                                addResult(kind,u);
-                                if(fixtureMedia!=null)tryPublicSample(u,"webview_request");
+                                // Never expose unrelated requests; only an explicit direct input or exact selected open sample.
+                                if(fixtureMedia!=null){if(PublicTrialPolicy.accepts(fixtureMedia,u)){addResult(kind,u);tryPublicSample(u,"webview_request");}}
+                                else if(u.equals(originalPage))addResult(kind,u);
                             }
                         });
                     }
@@ -458,7 +485,7 @@ public final class MainActivity extends Activity {
             @Override public void onPageFinished(WebView view, String u) {
                 if (session != generation) return;
                 appendLog("PAGE_FINISHED " + safeLocation(u) + " candidates=" + seen.size());
-                if (seen.isEmpty()) status.setText("网页已加载，请正常播放。");
+                if (seen.isEmpty() && lineRequests==0) status.setText("页面加载事件已收到；请确认画面并正常播放。");
                 scheduleInspection(); scheduleLinePoll();
             }
         });
@@ -469,9 +496,10 @@ public final class MainActivity extends Activity {
             else status.setText("已识别输入的媒体地址，请点击原生播放验证。");
         } else {
             if(fixtureMedia!=null) { appendLog("EMBED_FIXTURE_OPEN "+safeLocation(fixtureMedia)); loadFixture(); }
+            else if(embedMode){appendLog("AUTHORIZED_EMBED_OPEN "+safeLocation(raw));loadAuthorizedEmbed();}
             else web.loadUrl(raw);
             scheduleInspection(); scheduleLinePoll();
-            web.postDelayed(()->{if(!classroomSession && !closed && session==generation && seen.isEmpty()) report("30秒未发现候选地址，网页继续播放。","NO_CANDIDATE_AFTER_30S"); else if(!classroomSession && !closed && session==generation && !nativeActive && !handoffPending) appendLog("AUTO_WAIT_IDENTITY_OR_MANUAL");},30000);
+            web.postDelayed(()->{if(!classroomSession && !closed && session==generation && seen.isEmpty() && lineRequests==0) report("30秒未观察到媒体请求，网页继续播放。","NO_CANDIDATE_AFTER_30S"); else if(!classroomSession && !closed && session==generation && !nativeActive && !handoffPending) appendLog("AUTO_WAIT_IDENTITY_OR_MANUAL");},30000);
         }
     }
 
