@@ -38,6 +38,7 @@ import android.os.Looper;
 
 public final class MainActivity extends Activity {
     private WebView web;
+    private FrameLayout playbackFrame;
     private PlayerView playerView;
     private ExoPlayer player;
     private EditText address;
@@ -64,7 +65,7 @@ public final class MainActivity extends Activity {
     private static final String EMBED_PAGE="https://medialab.invalid/authorized-embed";
     private String selectedEmbed;
     private boolean embedMode;
-    private String savedAddress(int i){return getPreferences(MODE_PRIVATE).getString("address."+ProviderRoster.IDS[i],"");}
+    private String savedAddress(int i){return getPreferences(MODE_PRIVATE).getString("address."+ProviderRoster.IDS[i],ProviderRoster.defaultPage(i));}
     private void saveLineAddress(){
         int i=providerPicker.getSelectedItemPosition();if(i<0)return;
         String raw=address.getText().toString().trim();
@@ -98,7 +99,7 @@ public final class MainActivity extends Activity {
     private void updateSelection(){
         int i=providerPicker.getSelectedItemPosition();if(i<0)return;
         String prior=getPreferences(MODE_PRIVATE).getString("result."+ProviderRoster.IDS[i],"未测试");
-        selectedLine.setText((i+1)+" / "+ProviderRoster.IDS.length+" · "+ProviderRoster.NAMES[i]+" · "+prior+"\n"+(savedAddress(i).isEmpty()?"未配置授权地址":"已配置 · 可一键嵌入/试播"));
+        selectedLine.setText((i+1)+" / "+ProviderRoster.IDS.length+" · "+ProviderRoster.NAMES[i]+" · "+prior+"\n"+(ProviderRoster.isDirectPreset(i)?"独立嵌入格式 · 实播待验证":"聚合页线路 · 独立嵌入能力待验证"));
     }
     private long unavailableLogged=-1;
     private static final String READ_FIXTURE_SOURCE="(function(){if(location.origin!=='https://medialab.invalid')return null;var f=document.getElementById('fixture'),v=f&&f.contentDocument&&f.contentDocument.getElementById('v');return v?(v.currentSrc||v.src||null):null;})()";
@@ -307,11 +308,11 @@ public final class MainActivity extends Activity {
         root.addView(nav);
         address=new EditText(this);address.setSingleLine(true);
         address.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_VARIATION_URI);
-        address.setHint("获准嵌入网页或独立播放的 HTTPS 媒体地址");
+        address.setHint("已选线路的播放页地址，可修改");
         root.addView(address,new LinearLayout.LayoutParams(-1,-2));
         LinearLayout config=horizontal();
         weighted(config,button("保存本线路",this::saveLineAddress));
-        weighted(config,button("加载已保存线路",this::startSavedLine));
+        weighted(config,button("重载所选线路",this::startSavedLine));
         root.addView(config);
         LinearLayout presets=horizontal();
         weighted(presets,button("公开 HLS 样片",()->startFixture(EmbeddedFixture.HLS)));
@@ -327,7 +328,7 @@ public final class MainActivity extends Activity {
         options.addView(autoMode,new LinearLayout.LayoutParams(0,-2,1f));
         weighted(options,button("返回网页",()->{cancelAuto();fallback("USER_RETURN");}));
         root.addView(options);
-        autoMode.setText("自动切换（可确认当前视频时）");
+        autoMode.setText("公开样片自动试播");
         autoMode.setOnCheckedChangeListener((b,on)->{if(!on){cancelAuto(); if(handoffPending) fallback("AUTO_DISABLED");}else{automatic=true; scheduleInspection();}});
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
@@ -341,11 +342,33 @@ public final class MainActivity extends Activity {
         weighted(logs,button("清空日志",()->new AlertDialog.Builder(this).setMessage("确定清除历史检测日志？")
             .setPositiveButton("清空",(d,w)->{log.setLength(0); appendLog("LOG_RESET");}).setNegativeButton("取消",null).show()));
         root.addView(logs);
-        status = label("独立线路清单；填写获准嵌入的地址并正常播放，手动记录结果。");
+        status = label("选择线路自动嵌入；点击播放器开始播放。候选地址可在本机查看，并手动原生试播。");
         root.addView(status);
         lineStatus=label("线路会话：独立测试");
         root.addView(lineStatus);
         FrameLayout frame = new FrameLayout(this);
+        playbackFrame=frame;
+        createBrowser();
+        playerView = new PlayerView(this);
+        playerView.setUseController(true);
+        playerView.setVisibility(View.GONE);
+        frame.addView(playerView,new FrameLayout.LayoutParams(-1,-1));
+        root.addView(frame,new LinearLayout.LayoutParams(-1,0,3f));
+        root.addView(label("检测结果（每会话最多30条不同地址） · 完整地址仅本机可见；日志脱敏"));
+        results = vertical();
+        ScrollView scroll = new ScrollView(this);
+        scroll.addView(results);
+        root.addView(scroll,new LinearLayout.LayoutParams(-1,0,2f));
+        setContentView(root);
+        providerPicker.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener(){
+            private int last=-1;
+            @Override public void onItemSelected(android.widget.AdapterView<?> parent,View view,int position,long id){if(last>=0&&last!=position){resetForLine();appendLog("LINE_SELECTED "+ProviderRoster.IDS[position]);}last=position;address.setText(savedAddress(position));updateSelection();if(!savedAddress(position).isEmpty())startPage();}
+            @Override public void onNothingSelected(android.widget.AdapterView<?> parent){}
+        });
+        updateSelection();
+    }
+
+    private void createBrowser(){
         web = new WebView(this);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -367,26 +390,12 @@ public final class MainActivity extends Activity {
             }
         });
         web.setDownloadListener((u,ua,d,m,l) -> report("下载请求未执行。","DOWNLOAD_IGNORED " + safeLocation(u)));
-        frame.addView(web,new FrameLayout.LayoutParams(-1,-1));
-        playerView = new PlayerView(this);
-        playerView.setUseController(true);
-        playerView.setVisibility(View.GONE);
-        frame.addView(playerView,new FrameLayout.LayoutParams(-1,-1));
-        root.addView(frame,new LinearLayout.LayoutParams(-1,0,3f));
-        root.addView(label("检测结果（每会话最多30条） · 外部请求脱敏；公开样片/授权输入显示完整地址"));
-        results = vertical();
-        ScrollView scroll = new ScrollView(this);
-        scroll.addView(results);
-        root.addView(scroll,new LinearLayout.LayoutParams(-1,0,2f));
-        setContentView(root);
-        providerPicker.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener(){
-            private int last=-1;
-            @Override public void onItemSelected(android.widget.AdapterView<?> parent,View view,int position,long id){if(last>=0&&last!=position){resetForLine();appendLog("LINE_SELECTED "+ProviderRoster.IDS[position]);}last=position;address.setText(savedAddress(position));updateSelection();}
-            @Override public void onNothingSelected(android.widget.AdapterView<?> parent){}
-        });
-        updateSelection();
+        playbackFrame.addView(web,0,new FrameLayout.LayoutParams(-1,-1));
     }
-
+    private void recreateBrowser(){
+        if(web!=null){web.stopLoading();playbackFrame.removeView(web);web.destroy();}
+        createBrowser();
+    }
     private void showBrowser() {
         playerView.setVisibility(View.GONE);
         web.setVisibility(View.VISIBLE);
@@ -427,8 +436,8 @@ public final class MainActivity extends Activity {
         automatic=autoMode.isChecked(); originalPage=raw; attempted.clear();
         webRetained=false;
         web.getSettings().setMediaPlaybackRequiresUserGesture(true);
+        recreateBrowser();
         showBrowser();
-        web.stopLoading();
         seen.clear();
         results.removeAllViews();
         webErrors=0;
@@ -446,17 +455,16 @@ public final class MainActivity extends Activity {
                     if (kind != null) {
                         final long epoch=lines.epoch();
                         runOnUiThread(() -> {
-                            if(closed || session!=generation) return;
+                            if(closed || session!=generation || view!=web) return;
                             if(classroomSession || externalDiagnostic){
-                                if((classroomSession && (epoch!=lines.epoch() || "idle".equals(lines.mode()))) || lineRequests>=30) return;
+                                if(classroomSession && (epoch!=lines.epoch() || "idle".equals(lines.mode())))return;
+                                if(seen.contains(u) || seen.size()>=30)return;
                                 lineRequests++;
-                                // No raw URL or token from a third-party frame is exported or
-                                // submitted to ExoPlayer. This is an unattributed observation.
-                                TextView observation=label("请求 #"+lineRequests+" · "+safeLocation(u)+"（未确认所属线路）");
-                                results.addView(observation);
+                                // Passive observation only. Full URL lives in the current UI session;
+                                // no request headers, cookies, raw URLs in logs, or access-control bypass.
+                                addResult(kind,u);
                                 appendLog("LINE_OBSERVATION session="+session+" provider="+activeLine+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
-                                status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；仅供诊断，未验证独立播放。");
-                                if(unavailableLogged!=epoch && "embed".equals(lines.mode())){unavailableLogged=epoch;appendLog("MEDIA_OBSERVED_NOT_OFFERED epoch="+epoch);}
+                                status.setText("本次发现 "+lineRequests+" 条不同候选地址，点击查看或原生试播；未确认正片身份。");
                             } else {
                                 // Never expose unrelated requests; only an explicit direct input or exact selected open sample.
                                 if(fixtureMedia!=null){if(PublicTrialPolicy.accepts(fixtureMedia,u)){addResult(kind,u);tryPublicSample(u,"webview_request");}}
@@ -506,7 +514,8 @@ public final class MainActivity extends Activity {
     private void addResult(String kind,String raw) {
         if (seen.size() >= 30 || !seen.add(raw)) return;
         LinearLayout item = vertical();
-        TextView title = label(kind + " · " + MediaAddressPolicy.display(raw));
+        final int resultSession=generation;
+        TextView title = label(kind + " · " + safeLocation(raw));
         title.setMaxLines(3);
         item.addView(title);
         LinearLayout row = horizontal();
@@ -517,12 +526,12 @@ public final class MainActivity extends Activity {
                 .setPositiveButton("复制",(d,w)->copy(raw)).setNegativeButton("关闭",null).show();
         }));
         weighted(row,button("复制地址",() -> copy(raw)));
-        weighted(row,button("原生播放",() -> { cancelAuto(); prepareHandoff(kind,raw,false,-1); }));
+        weighted(row,button("原生试播",() -> { if(resultSession!=generation)return;cancelAuto();appendLog("MANUAL_NATIVE_TRIAL session="+generation+" provider="+activeLine+" "+safeLocation(raw));prepareHandoff(kind,raw,false,-1); }));
         item.addView(row);
         results.addView(item);
         report("发现 " + seen.size() + " 条候选地址，尚未验证可播放性。","CANDIDATE #" + seen.size() + " " + safeLocation(raw));
-        if(automatic && !handoffPending && !nativeActive) {
-            status.setText("已发现候选，等待确认当前播放视频；跨域播放器可手动选择。");
+        if(automatic && !externalDiagnostic && !handoffPending && !nativeActive) {
+            status.setText("已发现候选，等待确认当前播放视频；也可手动试播。");
             scheduleInspection();
         }
     }
@@ -556,7 +565,7 @@ public final class MainActivity extends Activity {
                     boolean video=p.getCurrentTracks().isTypeSupported(androidx.media3.common.C.TRACK_TYPE_VIDEO);
                     long duration=p.getDuration();
                     appendLog("HANDOFF_READY durationMs="+duration+" video="+video);
-                    if(!video || (!simpleFixtureTrial && (duration<=0 || (auto && !HandoffPolicy.durationMatches(duration,expectedDuration))))) {
+                    if(!video || (auto && !simpleFixtureTrial && !HandoffPolicy.durationMatches(duration,expectedDuration))) {
                         fallback("NATIVE_VALIDATION_MISMATCH"); return;
                     }
                     if(simpleFixtureTrial) pausePublicFixture(p,raw,token);
@@ -571,7 +580,7 @@ public final class MainActivity extends Activity {
                 }
             }
             @Override public void onIsPlayingChanged(boolean playing) {
-                if(player==p && nativeActive && playing && !closed) {report("原生播放器正在播放。","NATIVE_PLAYING");if(simpleFixtureTrial)appendLog("PUBLIC_TRIAL_PLAYING");}
+                if(player==p && nativeActive && playing && !closed) {report("原生播放器正在播放。","NATIVE_PLAYING session="+generation+" provider="+activeLine);if(simpleFixtureTrial)appendLog("PUBLIC_TRIAL_PLAYING");}
             }
             @Override public void onPlayerError(PlaybackException error) {
                 if(player!=p || closed) return;
@@ -582,7 +591,7 @@ public final class MainActivity extends Activity {
                     if(cause instanceof HttpDataSource.InvalidResponseCodeException)
                         reason.append(" HTTP=").append(((HttpDataSource.InvalidResponseCodeException)cause).responseCode);
                 }
-                appendLog("NATIVE_ERROR "+reason);
+                appendLog("NATIVE_ERROR session="+generation+" provider="+activeLine+" "+reason);
                 fallback(reason.toString());
             }
         });
