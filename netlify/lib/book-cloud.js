@@ -10,5 +10,5 @@ export async function cloudSource(id,signal){
  if(index.data.shelf.some(x=>x.id===id&&x.deleted))return {hidden:true,source:null};
  const rows=index.data.rows.filter(x=>x.id===id);
  if(rows.length>1)throw Error('Duplicate book ID');
- return {hidden:false,source:validPdf(rows[0]?.source_url)?rows[0].source_url:null};
+ return {hidden:false,invalid:rows.length===1&&!validPdf(rows[0]?.source_url),source:validPdf(rows[0]?.source_url)?rows[0].source_url:null};
 }

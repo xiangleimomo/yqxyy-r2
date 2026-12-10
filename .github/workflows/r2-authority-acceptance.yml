@@ -10,6 +10,11 @@ on:
       - 'scripts/process-public-content.mjs'
       - 'js/content-admin.js'
       - 'supabase/functions/content-admin-inbox/**'
+      - 'supabase/functions/medals-catalog/**'
+      - 'tests/book-download.test.cjs'
+      - 'tests/owned-books.test.mjs'
+      - 'tests/BookPdfSourcePolicyTest.java'
+      - 'android/app/src/main/java/com/yqxyy/english/*Pdf*.java'
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,6 +37,15 @@ jobs:
           node-version: '22'
       - run: npm ci --omit=dev --no-audit --no-fund
       - name: Full content intake and publication regression
-        run: node --test tests/content-intake.test.mjs tests/r2-native-movie-admin.test.mjs tests/process-content-intake.test.mjs tests/process-public-content.test.mjs tests/reading-bootstrap.test.mjs tests/unified-movie-catalogue.test.mjs tests/video-study-pipeline.test.mjs tests/video-study-unified.test.cjs tests/video-study-series.test.cjs tests/movie-directory-performance.test.cjs tests/public-playback-config.test.cjs tests/content-authority-client.test.cjs tests/site-asset-performance.test.cjs
+        run: node --test tests/content-intake.test.mjs tests/r2-native-movie-admin.test.mjs tests/process-content-intake.test.mjs tests/process-public-content.test.mjs tests/reading-bootstrap.test.mjs tests/unified-movie-catalogue.test.mjs tests/video-study-pipeline.test.mjs tests/video-study-unified.test.cjs tests/video-study-series.test.cjs tests/movie-directory-performance.test.cjs tests/public-playback-config.test.cjs tests/content-authority-client.test.cjs tests/site-asset-performance.test.cjs tests/owned-books.test.mjs tests/book-download.test.cjs
+      - name: Verify book upload and medal catalogue integrations
+        run: |
+          node scripts/test-medal-catalog.mjs
+          node scripts/test-book-admin.cjs
+      - name: Verify native PDF source policy
+        run: |
+          mkdir -p /tmp/pdf-policy
+          javac -d /tmp/pdf-policy android/app/src/main/java/com/yqxyy/english/BookPdfSourcePolicy.java tests/BookPdfSourcePolicyTest.java
+          java -cp /tmp/pdf-policy com.yqxyy.english.BookPdfSourcePolicyTest
       - name: Verify real R2 catalogues and isolated conditional intake probe
         run: node scripts/verify-r2-authority.mjs

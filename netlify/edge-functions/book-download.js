@@ -8,7 +8,7 @@ export default async function bookDownload(request) {
   try {
     const officialId = /^littlefox-c(\d{7})$/.exec(match[1]);
     const lookup = await cloudSource(match[1],request.signal);
-    if(lookup.hidden)return new Response('Book not found',{status:404,headers:{'Cache-Control':'no-store'}});
+    if(lookup.hidden||lookup.invalid)return new Response('Book not found',{status:404,headers:{'Cache-Control':'no-store'}});
     const dynamic=lookup.source;
     const source = officialId ? 'https://res.littlefox.com/en/supplement/load_pdf/C' + officialId[1] : dynamic || SOURCES[match[1]];
     if (!officialId && !validPdf(source)) return new Response('Book not found', { status: 404 });
