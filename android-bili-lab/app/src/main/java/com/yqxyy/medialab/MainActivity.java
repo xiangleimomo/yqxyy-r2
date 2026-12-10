@@ -57,6 +57,28 @@ public final class MainActivity extends Activity {
     private final LineSession lines=new LineSession();
     private final Runnable linePoll=this::inspectClassroomLine;
     private int lineRequests;
+    private Spinner providerPicker;
+    private TextView selectedLine;
+    private String activeLine="";
+    private volatile boolean externalDiagnostic;
+    private void resetForLine(){
+        generation++;cancelAuto();abandonHandoff();handler.removeCallbacks(linePoll);
+        classroomSession=false;externalDiagnostic=false;originalPage=null;fixtureMedia=null;lines.reset();lineRequests=0;
+        activeLine="";seen.clear();attempted.clear();results.removeAllViews();web.stopLoading();web.loadUrl("about:blank");showBrowser();
+        address.setText("");lineStatus.setText("线路会话：尚未开始");
+    }
+    private void recordOutcome(String result){
+        if(activeLine.isEmpty()){Toast.makeText(this,"请先打开本线路测试页面",Toast.LENGTH_SHORT).show();return;}
+        appendLog("LINE_MANUAL_RESULT session="+generation+" provider="+activeLine+" tmdb="+ProviderRoster.TMDB+" result="+result);
+        getPreferences(MODE_PRIVATE).edit().putString("result."+activeLine,result).apply();
+        updateSelection();
+        Toast.makeText(this,"已记录测试结果",Toast.LENGTH_SHORT).show();
+    }
+    private void updateSelection(){
+        int i=providerPicker.getSelectedItemPosition();if(i<0)return;
+        String prior=getPreferences(MODE_PRIVATE).getString("result."+ProviderRoster.IDS[i],"未测试");
+        selectedLine.setText((i+1)+" / "+ProviderRoster.IDS.length+" · "+ProviderRoster.NAMES[i]+" · "+prior+"\n"+(ProviderRoster.EMBED[i]?"原测试区列有嵌入格式；请使用获准嵌入的地址":"原测试区为聚合线路，独立嵌入文档待核实"));
+    }
     private long unavailableLogged=-1;
     private static final String READ_FIXTURE_SOURCE="(function(){if(location.origin!=='https://medialab.invalid')return null;var f=document.getElementById('fixture'),v=f&&f.contentDocument&&f.contentDocument.getElementById('v');return v?(v.currentSrc||v.src||null):null;})()";
     private boolean simpleFixtureTrial;
@@ -110,7 +132,7 @@ public final class MainActivity extends Activity {
         if(!automatic || closed || handoffPending || nativeActive) return;
         // Website playback stays in its own player until a cooperating authorized
         // source offers a supported native handoff. Requests alone prove no identity.
-        if(classroomSession) return;
+        if(classroomSession || externalDiagnostic) return;
         final int session=generation;
         final boolean fixture=fixturePage();
         String script=fixture?READ_FIXTURE_SOURCE:READ_PLAYING;
@@ -252,44 +274,29 @@ public final class MainActivity extends Activity {
             (Build.VERSION.SDK_INT >= 26 && WebView.getCurrentWebViewPackage()!=null ? WebView.getCurrentWebViewPackage().versionName : "unknown"));
         LinearLayout root = vertical();
         root.addView(label("媒体解析实验室 · v" + BuildConfig.VERSION_NAME + "（" + BuildConfig.VERSION_CODE + "）"));
-        address = new EditText(this);
-        address.setSingleLine(true);
-        address.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
-        address.setHint("HTTPS 视频网页或 M3U8 / MP4");
+        root.addView(label("统一测试编号：TMDB "+ProviderRoster.TMDB+" · 哈利·波特与魔法石（仅用于片目识别）"));
+        providerPicker=new Spinner(this);
+        ArrayAdapter<String> adapter=new ArrayAdapter<>(this,android.R.layout.simple_spinner_item,ProviderRoster.NAMES);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        providerPicker.setAdapter(adapter);root.addView(providerPicker);
+        selectedLine=label("选择测试线路");root.addView(selectedLine);
+        LinearLayout nav=horizontal();
+        weighted(nav,button("上一条",()->providerPicker.setSelection(Math.max(0,providerPicker.getSelectedItemPosition()-1))));
+        weighted(nav,button("下一条",()->providerPicker.setSelection(Math.min(ProviderRoster.IDS.length-1,providerPicker.getSelectedItemPosition()+1))));
+        root.addView(nav);
+        address=new EditText(this);address.setSingleLine(true);
+        address.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_VARIATION_URI);
+        address.setHint("获准嵌入网页或独立播放的 HTTPS 媒体地址");
         root.addView(address,new LinearLayout.LayoutParams(-1,-2));
         LinearLayout presets=horizontal();
-        weighted(presets,button("光影课堂",()->{address.setText(WEBSITE);startPage();}));
-        weighted(presets,button("HLS 嵌入测试",()->startFixture(EmbeddedFixture.HLS)));
-        weighted(presets,button("MP4 交接测试",()->startFixture(EmbeddedFixture.MP4)));
+        weighted(presets,button("公开 HLS 样片",()->startFixture(EmbeddedFixture.HLS)));
+        weighted(presets,button("公开 MP4 样片",()->startFixture(EmbeddedFixture.MP4)));
         root.addView(presets);
-        // Independent ID-to-provider test; the production catalogue is not changed.
-        TextView providerLabel=label("影视编号测试（已授权的播放线路模板）");
-        root.addView(providerLabel);
-        EditText template=new EditText(this);
-        template.setSingleLine(true);
-        template.setTextSize(12);
-        template.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
-        template.setHint("HTTPS 模板，包含 {tmdbId}");
-        root.addView(template,new LinearLayout.LayoutParams(-1,-2));
-        LinearLayout identifiers=horizontal();
-        EditText movieId=new EditText(this), season=new EditText(this), episode=new EditText(this);
-        movieId.setHint("TMDB ID"); season.setHint("季（可选）"); episode.setHint("集（可选）");
-        for(EditText field:new EditText[]{movieId,season,episode}) {
-            field.setInputType(InputType.TYPE_CLASS_NUMBER);
-            field.setSingleLine(true);
-            weighted(identifiers,field);
-        }
-        root.addView(identifiers);
-        weighted(identifiers,button("播放",()->{
-            String url=ProviderTemplate.resolve(template.getText().toString(),movieId.getText().toString(),season.getText().toString(),episode.getText().toString());
-            if(url==null) {
-                report("请填写有效编号及授权的 HTTPS 线路模板；剧集需要季和集。","PROVIDER_TEMPLATE_INVALID");
-                return;
-            }
-            address.setText(url);
-            appendLog("PROVIDER_RESOLVED "+safeLocation(url));
-            startPage();
-        }));
+        LinearLayout outcomes=horizontal();
+        weighted(outcomes,button("播放正常",()->recordOutcome("播放正常")));
+        weighted(outcomes,button("播放失败",()->recordOutcome("播放失败")));
+        weighted(outcomes,button("待核实",()->recordOutcome("待核实")));
+        root.addView(outcomes);
         LinearLayout options=horizontal();
         autoMode=new CheckBox(this); autoMode.setText("自动验证 / 播放"); autoMode.setChecked(true);
         options.addView(autoMode,new LinearLayout.LayoutParams(0,-2,1f));
@@ -300,7 +307,7 @@ public final class MainActivity extends Activity {
         LinearLayout actions = horizontal();
         weighted(actions,button("打开 / 重新检测",this::startPage));
         weighted(actions,button("清空",() -> {
-            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; classroomSession=false; handler.removeCallbacks(linePoll); lines.reset(); lineStatus.setText("线路会话：已清空"); web.stopLoading(); web.loadUrl("about:blank");
+            generation++; cancelAuto(); abandonHandoff(); originalPage=null; fixtureMedia=null; classroomSession=false; externalDiagnostic=false; activeLine=""; handler.removeCallbacks(linePoll); lines.reset(); lineStatus.setText("线路会话：已清空"); web.stopLoading(); web.loadUrl("about:blank");
             showBrowser(); seen.clear(); results.removeAllViews(); report("已清空检测结果，历史日志保留。","RESULTS_CLEARED");
         }));
         root.addView(actions);
@@ -309,7 +316,7 @@ public final class MainActivity extends Activity {
         weighted(logs,button("清空日志",()->new AlertDialog.Builder(this).setMessage("确定清除历史检测日志？")
             .setPositiveButton("清空",(d,w)->{log.setLength(0); appendLog("LOG_RESET");}).setNegativeButton("取消",null).show()));
         root.addView(logs);
-        status = label("仅用于获准访问的媒体。打开网页后正常播放，发现地址后点击原生播放。");
+        status = label("独立线路清单；填写获准嵌入的地址并正常播放，手动记录结果。");
         root.addView(status);
         lineStatus=label("线路会话：独立测试");
         root.addView(lineStatus);
@@ -341,12 +348,18 @@ public final class MainActivity extends Activity {
         playerView.setVisibility(View.GONE);
         frame.addView(playerView,new FrameLayout.LayoutParams(-1,-1));
         root.addView(frame,new LinearLayout.LayoutParams(-1,0,3f));
-        root.addView(label("检测结果（每会话最多30条） · 网站请求仅供诊断"));
+        root.addView(label("检测结果（每会话最多30条） · 外部请求脱敏；公开样片/授权输入显示完整地址"));
         results = vertical();
         ScrollView scroll = new ScrollView(this);
         scroll.addView(results);
         root.addView(scroll,new LinearLayout.LayoutParams(-1,0,2f));
         setContentView(root);
+        providerPicker.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener(){
+            private int last=-1;
+            @Override public void onItemSelected(android.widget.AdapterView<?> parent,View view,int position,long id){if(last>=0&&last!=position){resetForLine();appendLog("LINE_SELECTED "+ProviderRoster.IDS[position]);}last=position;updateSelection();}
+            @Override public void onNothingSelected(android.widget.AdapterView<?> parent){}
+        });
+        updateSelection();
     }
 
     private void showBrowser() {
@@ -355,9 +368,18 @@ public final class MainActivity extends Activity {
         web.onResume();
     }
 
-    private void startPage() { fixtureMedia=null; startSession(address.getText().toString().trim()); }
+    private void startPage() {
+        fixtureMedia=null;
+        String raw=address.getText().toString().trim();
+        if(MediaAddressPolicy.httpsUri(raw)==null){report("请先填写获准使用的 HTTPS 地址。","INPUT_INVALID");return;}
+        int i=providerPicker.getSelectedItemPosition();if(i<0)return;
+        activeLine=ProviderRoster.IDS[i];
+        startSession(raw);
+        lineStatus.setText("线路 "+ProviderRoster.NAMES[i]+" · 会话 #"+generation);
+        appendLog("LINE_TEST_START session="+generation+" provider="+activeLine+" tmdb="+ProviderRoster.TMDB);
+    }
     private void startFixture(String media) {
-        fixtureMedia=media;
+        activeLine="";fixtureMedia=media;
         address.setText(FIXTURE_PAGE);
         startSession(FIXTURE_PAGE);
     }
@@ -371,7 +393,8 @@ public final class MainActivity extends Activity {
         final int session = ++generation;
         handler.removeCallbacks(linePoll);
         unavailableLogged=-1;
-        classroomSession=LineSession.isClassroom(raw);
+        classroomSession=false;
+        externalDiagnostic=fixtureMedia==null && MediaAddressPolicy.kind(raw)==null;
         lines.reset(); lineRequests=0;
         lineStatus.setText(classroomSession?"线路会话：正在读取网站播放状态":"线路会话：独立测试");
         cancelAuto(); abandonHandoff();
@@ -398,14 +421,14 @@ public final class MainActivity extends Activity {
                         final long epoch=lines.epoch();
                         runOnUiThread(() -> {
                             if(closed || session!=generation) return;
-                            if(classroomSession){
-                                if(epoch!=lines.epoch() || "idle".equals(lines.mode()) || lineRequests>=30) return;
+                            if(classroomSession || externalDiagnostic){
+                                if((classroomSession && (epoch!=lines.epoch() || "idle".equals(lines.mode()))) || lineRequests>=30) return;
                                 lineRequests++;
                                 // No raw URL or token from a third-party frame is exported or
                                 // submitted to ExoPlayer. This is an unattributed observation.
                                 TextView observation=label("请求 #"+lineRequests+" · "+safeLocation(u)+"（未确认所属线路）");
                                 results.addView(observation);
-                                appendLog("LINE_OBSERVATION epoch="+epoch+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
+                                appendLog("LINE_OBSERVATION session="+session+" provider="+activeLine+" #"+lineRequests+" "+safeLocation(u)+" identity=unverified");
                                 status.setText("当前会话观察到 "+lineRequests+" 次媒体请求；尚无授权交接地址。");
                                 if(unavailableLogged!=epoch && "embed".equals(lines.mode())){unavailableLogged=epoch;appendLog("MEDIA_OBSERVED_NOT_OFFERED epoch="+epoch);}
                             } else {
