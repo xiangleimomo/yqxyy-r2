@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {sourceTask,makeManifest,sha,validateManifest} from '../supabase/functions/video-study-source/protocol.mjs';
 import {makeHandler} from '../supabase/functions/video-study-source/handler.mjs';
-import {publish,INDEX,buildCourse} from '../automation/video-study/publish.mjs';
+import {publish,INDEX,buildCourse,selectSeries} from '../automation/video-study/publish.mjs';
 const input={authorized:true,course_id:'vs-test',title_zh:'示例',title_en:'Sample',category:'英语学习',cefr_hint:'A2',cover_url:'',duration_seconds:2,video:{type:'bilibili',url:'https://www.bilibili.com/video/BV1234567890/?p=1'},en:[{start_ms:0,end_ms:1000,text:'Hello'}],zh:[]};
 const task=sourceTask(input),manifest=makeManifest(task,{en:'https://u.pone.rs/eng.json',zh:null}),raw=JSON.stringify(manifest);
 const out={schemaVersion:1,reviewStatus:'approved',authorized:true,task_id:task.task_id,course_id:'vs-test',source_url:'https://u.pone.rs/source.json',source_sha256:sha(raw),cefr:'A1',reviewNotes:'Checked original source and teaching references',zh_by_cue:{cue_00001:'你好'},words:[{id:'w1',lemma:'hello',meaning_zh:'你好',frequency:'unknown',primary_cue_id:'cue_00001',cue_ids:['cue_00001']}],grammar:[{point_id:'g1',point_name:'Greeting',cue_ids:['cue_00001']}],quiz:[{id:'q1',type:'meaning_mcq',prompt:'Choose the greeting meaning',cue_ids:['cue_00001'],options:[{id:'a',text:'你好'},{id:'b',text:'再见'},{id:'c',text:'谢谢'},{id:'d',text:'晚安'}],correct_option_ids:['a']}]};
@@ -74,3 +74,20 @@ test('formal publication rejects short or repeated quizzes',()=>{
  assert.throws(()=>buildCourse({...out,quiz:duplicate},src),/题目重复/);
  assert.equal(buildCourse(out,src).pack.quiz.length,10);
 });
+
+ test('movie source uses resource ID without requiring or retaining an M3U8',()=>{
+ const id='tmdb-movie-269149',movieTask=sourceTask({...input,video:{type:'movie',movie_resource_id:id}}),movieManifest=makeManifest(movieTask,{en:'https://u.pone.rs/eng.json',zh:null});
+ assert.deepEqual(validateManifest(movieManifest).meta.video,{type:'movie',movie_resource_id:id});
+ assert.throws(()=>sourceTask({...input,video:{type:'movie',movie_resource_id:id,url:'https://example.org/a.m3u8'}}));
+ const item={...out,task_id:movieTask.task_id,source_sha256:sha(JSON.stringify(movieManifest)),movie_resource_id:id,series_id:'film-tmdb269149',series_title_zh:'测试电影',episode_number:1,segment_start_ms:0,segment_end_ms:1000};
+ const src={manifest:movieManifest,en:movieTask.tracks.en.cues,zh:[]};
+ const built=buildCourse(item,src);assert.equal(built.pack.media.movie_resource_id,id);assert.equal(built.pack.media.video_url,undefined);
+ assert.throws(()=>buildCourse({...item,movie_resource_id:'wrong-resource'},src),/must match/);
+ assert.throws(()=>buildCourse({...item,movie_resource_id:undefined},src),/must match/);
+ });
+ test('batch selects only the requested series in episode order',()=>{
+ const items=[{path:'b',out:{series_id:'film-tmdb269149',episode_number:2}},{path:'other',out:{series_id:'other',episode_number:1}},{path:'a',out:{series_id:'film-tmdb269149',episode_number:1}}];
+ assert.deepEqual(selectSeries(items,'film-tmdb269149'),['a','b']);assert.deepEqual(selectSeries(items,'missing'),[]);
+ assert.throws(()=>selectSeries([...items,items[0]],'film-tmdb269149'));
+ assert.throws(()=>selectSeries(items,'../outbox'));
+ });

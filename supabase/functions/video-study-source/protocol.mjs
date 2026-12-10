@@ -7,6 +7,10 @@ export const categories=['英语学习','影视片段','动画','知识科普','
 export const levels=['A1','A2','B1','B2','C1','C2'];
 function str(s,max,required=false){if(typeof s!=='string'||s.length>max||(required&&!s.trim()))throw Error('Invalid text metadata');return s.trim()}
 export function video(s){
+ if(s?.type==='movie'){
+  if(typeof s.movie_resource_id!=='string'||!(/^[A-Za-z0-9_.-]{1,160}$/).test(s.movie_resource_id)||['.','..'].includes(s.movie_resource_id)||s.url!==undefined)throw Error('Invalid shared movie resource');
+  return {type:'movie',movie_resource_id:s.movie_resource_id};
+ }
  if(!s||!['bilibili','hls'].includes(s.type)||typeof s.url!=='string'||s.url.length>2000)throw Error('Invalid video source');
  const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password||u.hash)throw Error('Video must be a public HTTPS URL');
  if(s.type==='bilibili'){

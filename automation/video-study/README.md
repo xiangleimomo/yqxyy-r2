@@ -27,7 +27,7 @@
 1. 以 Artifact 中的 `prepared.json`、`aligned.json` 和 `aligned.txt` 为本课唯一字幕依据。
 2. 保留英文 cue ID 和时间轴；中文未对齐的 cue 必须核验或补译，不能猜测。
 3. 生成适合本集的 CEFR 等级、1–10 个重点词汇、1–5 个语法点、固定 10 道独立测验题；遵循现有 V1 字段及校验规则。
-4. 依据本集字幕制作，不补写未出现的剧情。当前长视频分段教学尚未实现，不得将局部字幕冒充完整影片内容。
+4. 依据本集字幕制作，不补写未出现的剧情。电影分集支持已核实的原电影资源 ID 和绝对时间轴，不得将局部字幕冒充完整影片内容。
 5. GPT 审核通过后，提交 `automation/video-study/outbox/<task_id>.json`。该文件只放课程教学数据和必要的短引用，不放完整原始字幕。
 
 ## 第三阶段：GitHub Actions 发布正式课程
@@ -94,3 +94,8 @@
 ## 动画大电影分集（Android 1.8.16）
 
 一部影片沿用光影课堂现有、已授权且已发布的影视资源 ID（例如实际 movie_library 记录 ID），不要另建电影、复制临时 M3U8 或切割视频。所有分集在现有 R2 `data/video-study/catalog-v2.json` 中使用同一个 `movie_resource_id`、同一个 `series_id`、独立的 `vs-...` 课程 ID、`episode_number`、`segment_start_ms` 和 `segment_end_ms`（绝对毫秒）。正式包 `media.movie_resource_id` 与目录一致，`media.segment_start_ms/end_ms` 与目录一致，`course.series_id` 与目录一致；字幕及测验引用仍遵守原课程规范。发布工具接受 reviewed outbox 的 `movie_resource_id`，不会把素材中的临时直链写进正式包。客户端通过原电影播放入口取得当前线路，片源变化仅在原影视资源管理。先验证独立课件与字幕对象，再更新既有目录；不另建目录，不触发 Netlify。先核实电影剪辑版本与字幕时间轴一致。没有实际授权影片 ID 或正确字幕时不要上架。
+
+### 电影系列批量发布
+- 电影素材清单的 `meta.video` 可使用 `{"type":"movie","movie_resource_id":"真实电影资源ID"}`，不要求 M3U8；正式 outbox 的资源 ID 必须与素材清单一致。旧 B 站与 HLS 清单继续兼容。
+- 在 R2 发布工作流的 `outbox_path` 输入 `series:film-tmdb269149` 可按集数顺序重试该系列已提交的所有正式 outbox。仅处理现有文件，缺失课件不会自动生成；遇到错误停止并记录已完成项。
+- Push 触发按整个 push 的提交范围读取新增或修改的 outbox，避免多提交批量推送遗漏。保留原有审核、SHA256、目录备份和读回校验。

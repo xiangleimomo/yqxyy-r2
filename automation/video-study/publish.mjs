@@ -1,4 +1,4 @@
-import {readFile,writeFile} from 'node:fs/promises';
+import {readFile,writeFile,readdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {makeR2} from '../littlefox-daily/core.mjs';
@@ -27,6 +27,7 @@ export function seriesMetadata(out,meta){
  if(out.series_cover_url!==undefined){if(typeof out.series_cover_url!=="string"||!(/^(https:\/\/|\/data\/)/).test(out.series_cover_url)||out.series_cover_url.length>2000)throw Error("Invalid series cover");result.series_cover_url=out.series_cover_url}}
  if(out.segment_start_ms!==undefined||out.segment_end_ms!==undefined){if(!result.series_id||!Number.isInteger(out.segment_start_ms)||!Number.isInteger(out.segment_end_ms)||out.segment_start_ms<0||out.segment_end_ms<=out.segment_start_ms||out.segment_end_ms>86400000||(meta.duration_seconds>0&&out.segment_end_ms>meta.duration_seconds*1000+1000))throw Error("Invalid episode segment");result.segment_start_ms=out.segment_start_ms;result.segment_end_ms=out.segment_end_ms}
  if(out.movie_resource_id!==undefined){if(!C.movieResourceId(out.movie_resource_id)||!result.series_id||result.segment_start_ms===undefined||v.type==="bilibili")throw Error("Invalid shared movie resource");result.movie_resource_id=out.movie_resource_id}
+ if(v.type==='movie'&&result.movie_resource_id!==v.movie_resource_id)throw Error('Reviewed movie resource must match the source manifest');
  return result;
 }
 export function buildCourse(out,source){
@@ -74,11 +75,27 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date()}){
  await store.put(INDEX,next);if(await store.get(INDEX)!==next)throw Error('Catalog readback mismatch');if(publicRead)await publicRead(INDEX,next);
  return {status:'published_verified',task_id:out.task_id,course_id:out.course_id,path:built.path,objects:built.objects.length};
 }
+export function selectSeries(items,seriesId){
+ if(!/^[a-z0-9_-]{1,100}$/.test(seriesId))throw Error('Invalid series selector');
+ const selected=items.filter(x=>x.out.series_id===seriesId).sort((a,b)=>a.out.episode_number-b.out.episode_number);
+ const numbers=new Set();for(const {out} of selected){if(!Number.isInteger(out.episode_number)||out.episode_number<1||numbers.has(out.episode_number))throw Error('Invalid or duplicate series episode number');numbers.add(out.episode_number)}
+ return selected.map(x=>x.path);
+}
+async function outboxPaths(manual){
+ const dir='automation/video-study/outbox/';
+ if(manual.startsWith('series:')){
+  const items=[];for(const name of await readdir(dir)){if(/^[a-f0-9]{64}\.json$/.test(name)){const path=dir+name;items.push({path,out:JSON.parse(await readFile(path,'utf8'))})}}
+  return selectSeries(items,manual.slice(7));
+ }
+ if(manual)return [manual];
+ let before='HEAD^';if(process.env.GITHUB_EVENT_NAME==='push'&&process.env.GITHUB_EVENT_PATH){const event=JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));if(/^[a-f0-9]{40}$/.test(event.before||'')&&!/^0+$/.test(event.before))before=event.before;}
+ return execFileSync('git',['diff','--name-only','--diff-filter=AM',before,'HEAD','--',dir],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+}
 async function main(){
  const report={status:'started',items:[]};
  try{
-  const manual=process.env.OUTBOX_PATH||'';
-  const paths=manual?[manual]:execFileSync('git',['diff','--name-only','--diff-filter=AM','HEAD^','HEAD','--','automation/video-study/outbox/'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+  const manual=(process.env.OUTBOX_PATH||'').trim();
+  const paths=await outboxPaths(manual);
   if(!paths.length)throw Error('No newly added or updated reviewed outbox item');
   const store=await makeR2(process.env,fetch);
   const publicRead=async (key,body)=>{for(let i=0;i<3;i++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+sha(body).slice(0,20),{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}await new Promise(r=>setTimeout(r,1500))}throw Error('Public R2 readback failed for '+key)};

@@ -79,7 +79,7 @@ export async function prepareTask(request,http=fetch){
       '- 课程：'+request.title_zh,
       '- 课程编号：'+request.course_id,
       '- 任务编号：'+request.task_id,
-      '- 视频来源：'+manifest.meta.video.type+' / '+manifest.meta.video.url,
+      '- 视频来源：'+manifest.meta.video.type+' / '+(manifest.meta.video.movie_resource_id||manifest.meta.video.url),
       '- 英文字幕：'+en.length+' 条',
       '- 中文字幕：'+zh.length+' 条',
       '- 中文预览覆盖：'+matched+'/'+en.length+'（仅预览分配率，不代表语义对齐）',
@@ -95,7 +95,7 @@ export async function prepareTask(request,http=fetch){
       '- 保留英文 cue ID 和原始时间轴，阅读独立中英文原始轨道制作教学内容。中文预览可能为空或不完整，不代表原始字幕缺失。仅在没有原始中文轨道时才补译全部英文 cue；已有中文时不得覆盖原始轨道。',
       '- 按仓库 automation/video-study/README.md 的最新字段规范制作课程；正式测验固定10道彼此不同的独立题目，不把配对组数、替代题或错题重练计入10道。',
       '- 完整原始字幕只用于本次制作，不得提交到 Git 仓库；Git 只提交审核通过的教学课件 outbox。',
-      '- 当前长视频分段教学尚未实现，不得将局部字幕描述为完整影片内容。',
+      '- 电影分集使用已核实的原电影资源ID及绝对时间轴；不得将局部字幕描述为完整影片内容。',
       ''
     ].join('\n')
   };
