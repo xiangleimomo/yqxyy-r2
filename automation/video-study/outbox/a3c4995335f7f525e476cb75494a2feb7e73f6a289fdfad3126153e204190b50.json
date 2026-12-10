@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a3c4995335f7f525e476cb75494a2feb7e73f6a289fdfad3126153e204190b50",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb8355-ep11",
+      "title_zh": "鲁迪在附近",
+      "title_en": "Rudy Is Nearby",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+      "duration_seconds": 5585,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-8355"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mdnkryyh.json",
+        "sha256": "14224c2fe3e0a8ecab05111c251d7887e3626d4676eadd399a73e891d081f309",
+        "count": 2113
+      },
+      "zh": {
+        "url": "https://u.pone.rs/hfzfodxt.json",
+        "sha256": "b3792375d02433ff161883cb39127fcea055988211b2b7988b0ab47f1f8b2b7a",
+        "count": 817
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a3c4995335f7f525e476cb75494a2feb7e73f6a289fdfad3126153e204190b50",
+  "course_id": "vs-film-tmdb8355-ep11",
+  "source_sha256": "d1b85c449c43e2489b0e2efa89f4acffeb83e18e4c840ce7c750cac3a7f07d22",
+  "cefr": "A2",
+  "title_zh": "鲁迪在附近",
+  "title_en": "Rudy Is Nearby",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-8355",
+  "series_id": "film-tmdb8355",
+  "series_title_zh": "冰河世纪3：恐龙的黎明",
+  "series_title_en": "Ice Age: Dawn of the Dinosaurs",
+  "episode_number": 11,
+  "segment_start_ms": 3274959,
+  "segment_end_ms": 3649270,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00005": "睡个好觉，孩子们。",
+    "cue_00006": "我们明天还有好多事。",
+    "cue_00025": "怎么了？",
+    "cue_00026": "你还好吗？",
+    "cue_00027": "呃……对不起。",
+    "cue_00031": "这不是你的错。",
+    "cue_00035": "我们就不会在这里了。",
+    "cue_00036": "巴克：对他好一点？",
+    "cue_00106": "迭戈：呃，巴克？",
+    "cue_00110": "鲁迪正在逼近。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "sleep well",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "睡个好觉",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "Sleep well",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sleep well"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "busy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "忙碌的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "busy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "busy",
+        "frq_rank": 1924,
+        "bnc_rank": 1753
+      },
+      "phonetic": "'bizi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1924,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "go on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "发生",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "going on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "go on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "fault",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "过错；责任",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "fault",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fault",
+        "frq_rank": 2849,
+        "bnc_rank": 2076
+      },
+      "phonetic": "fɒ:lt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2849,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "smell",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "闻到",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00067",
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "surface": "smell",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "smell",
+        "frq_rank": 2390,
+        "bnc_rank": 2651
+      },
+      "phonetic": "smel",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2390,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "scene",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "现场",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00075",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "surface": "scene",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "scene",
+        "frq_rank": 738,
+        "bnc_rank": 1112
+      },
+      "phonetic": "si:n",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 738,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "clue",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "线索",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00107",
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "surface": "clue",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "clue",
+        "frq_rank": 3331,
+        "bnc_rank": 3489
+      },
+      "phonetic": "klu:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3331,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "close in",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "逐渐逼近",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00110",
+      "cue_ids": [
+        "cue_00110"
+      ],
+      "surface": "closing in",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "close in"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "explanation_zh": "What’s going on? 的 What’s 等于 What is，后接 going，询问此刻发生了什么。",
+      "pattern": "What + is + 动词-ing …?"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "explanation_zh": "missed 是 miss 的过去式，表示刚才漏看了线索，不表示以后会漏看。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "busy",
+          "zh": "忙碌的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "fault",
+          "zh": "过错；责任"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "smell",
+          "zh": "闻到"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "clue",
+          "zh": "线索"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "迭戈说巴克可能错过了一个 clue。他发现的东西有什么用？",
+      "options": [
+        {
+          "id": "A",
+          "text": "能帮助弄清发生了什么"
+        },
+        {
+          "id": "B",
+          "text": "只是用来装食物"
+        },
+        {
+          "id": "C",
+          "text": "能代表一颗果子"
+        },
+        {
+          "id": "D",
+          "text": "可以当作枕头"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "clue 指有助于找到人或弄清事情的线索。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "巴克说鲁迪 is closing in。他们面临什么情况？",
+      "options": [
+        {
+          "id": "A",
+          "text": "鲁迪已经走远"
+        },
+        {
+          "id": "B",
+          "text": "鲁迪正越来越近"
+        },
+        {
+          "id": "C",
+          "text": "鲁迪关上了门"
+        },
+        {
+          "id": "D",
+          "text": "鲁迪决定放弃"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "close in 强调与目标的距离正在缩小。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00110"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "食物"
+        },
+        {
+          "id": "B",
+          "text": "方法"
+        },
+        {
+          "id": "C",
+          "text": "过错"
+        },
+        {
+          "id": "D",
+          "text": "顺序"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "艾莉安慰曼尼说这不是他的错。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fault",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "smile"
+        },
+        {
+          "id": "B",
+          "text": "smell"
+        },
+        {
+          "id": "C",
+          "text": "small"
+        },
+        {
+          "id": "D",
+          "text": "spell"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "巴克说闻到了某种气味。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I smell something.",
+        "answer": "smell",
+        "start_char": 2,
+        "end_char": 7
+      },
+      "clip": {
+        "start_ms": 3499537,
+        "end_ms": 3500997
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "easy"
+        },
+        {
+          "id": "B",
+          "text": "buzzy"
+        },
+        {
+          "id": "C",
+          "text": "busy"
+        },
+        {
+          "id": "D",
+          "text": "fussy"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "希德说第二天有很多事要做。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We have a busy day tomorrow.",
+        "answer": "busy",
+        "start_char": 10,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 3298837,
+        "end_ms": 3300547
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "希德在睡觉前对孩子说：Sleep ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "there"
+        },
+        {
+          "id": "B",
+          "text": "now"
+        },
+        {
+          "id": "C",
+          "text": "well"
+        },
+        {
+          "id": "D",
+          "text": "too"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "sleep well 是祝对方睡个好觉。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "听见外面有动静，你想问“正在发生什么？”选哪句？",
+      "options": [
+        {
+          "id": "A",
+          "text": "What went on last week?"
+        },
+        {
+          "id": "B",
+          "text": "What’s going on?"
+        },
+        {
+          "id": "C",
+          "text": "What do you do every week?"
+        },
+        {
+          "id": "D",
+          "text": "What will happen tomorrow?"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "What is going on 问当前发生的事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他昨天错过了那次机会。”He ___ the chance yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "miss"
+        },
+        {
+          "id": "B",
+          "text": "is missing"
+        },
+        {
+          "id": "C",
+          "text": "missed"
+        },
+        {
+          "id": "D",
+          "text": "will miss"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "yesterday 指过去，规则动词 miss 变 missed。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "clue：线索。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "clue",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "clue",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 clue 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "线索"
+        },
+        {
+          "id": "B",
+          "text": "睡个好觉"
+        },
+        {
+          "id": "C",
+          "text": "忙碌的"
+        },
+        {
+          "id": "D",
+          "text": "发生"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "clue：线索。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00006": [
+      {
+        "word_id": "w02",
+        "surface": "busy",
+        "start_char": 10,
+        "end_char": 14
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w04",
+        "surface": "fault",
+        "start_char": 16,
+        "end_char": 21
+      }
+    ],
+    "cue_00067": [
+      {
+        "word_id": "w05",
+        "surface": "smell",
+        "start_char": 2,
+        "end_char": 7
+      }
+    ],
+    "cue_00075": [
+      {
+        "word_id": "w06",
+        "surface": "scene",
+        "start_char": 26,
+        "end_char": 31
+      }
+    ],
+    "cue_00107": [
+      {
+        "word_id": "w07",
+        "surface": "clue",
+        "start_char": 28,
+        "end_char": 32
+      }
+    ]
+  }
+}
