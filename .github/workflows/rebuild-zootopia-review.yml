@@ -1,0 +1,43 @@
+name: Zootopia course rebuild review
+on:
+  push:
+    branches: [main]
+    paths: ['automation/video-study/rebuild-zootopia.mjs', 'automation/video-study/lexical-evidence.py', 'automation/video-study/curriculum-v1.json', '.github/workflows/rebuild-zootopia-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: video-study-zootopia-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: npm ci --omit=dev
+      - name: Get pinned lexical sources
+        run: |
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv -o /tmp/ecdict.csv
+          test "$(git hash-object /tmp/ecdict.csv)" = "0e527e22e0e0d22f012b0ed251a8dddd5891773b"
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/cefrj-vocabulary-profile-1.5.csv -o /tmp/cefr.csv
+          test "$(git hash-object /tmp/cefr.csv)" = "e89799a7f91a8ae5540e722874edf9158ef8685b"
+          python -m pip install wordfreq==3.1.1
+          python automation/video-study/lexical-evidence.py /tmp/ecdict.csv /tmp/cefr.csv /tmp/video-study-lexical.json
+      - name: Verify and build revised candidate outboxes
+        run: node automation/video-study/rebuild-zootopia.mjs
+      - name: Save candidate packages and review report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zootopia-rebuild-review
+          path: /tmp/video-study-rebuild
+          retention-days: 7
+          if-no-files-found: warn
