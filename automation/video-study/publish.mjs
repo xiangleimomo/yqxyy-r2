@@ -1,7 +1,6 @@
 import {readFile,writeFile,readdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
-import vm from 'node:vm';
 import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
@@ -59,27 +58,17 @@ export function buildCourse(out,source){
 }
 // Course storage and public catalogue activation are separate. Public API uses
 // the same published-only movie lookup as the app; an unavailable lookup fails closed.
-export async function checkPublicMovie(id,{fetcher=fetch,config}={}){
+// Same released R2 catalogue as APP/web. Playback availability is checked
+// separately from a course's resource identity; no Supabase runtime dependency.
+export async function checkPublicMovie(id,{fetcher=fetch}={}){
  if(!C.movieResourceId(id))throw Error('Invalid movie resource ID');
  try{
-  if(!config){
-   const source=await readFile(new URL('../../js/supabase-config.js',import.meta.url),'utf8'),context={window:{}};
-   vm.runInNewContext(source,context,{timeout:1000});
-   const {url,publishableKey}=context.window.STORYFOX_SUPABASE||{};
-   config={url,key:publishableKey};
-  }
-  const {url,key}=config;
-  if(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(url||'')||!/^sb_publishable_[\w-]+$/.test(key||''))return {ready:false,reason:'movie_lookup_unavailable'};
-  const request=new URL('/rest/v1/movie_library',url);
-  request.searchParams.set('select','id,published,playback_sources');
-  request.searchParams.set('id','eq.'+id);
-  request.searchParams.set('published','eq.true');
-  const response=await fetcher(request.toString(),{headers:{apikey:key,Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});
+  const response=await fetcher('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/data/movie-library/v2/index.json',{redirect:'error',signal:AbortSignal.timeout(20000),cache:'no-store'});
   if(!response.ok)return {ready:false,reason:'movie_lookup_unavailable'};
-  const rows=JSON.parse(await boundedText(response,1024*1024));
-  if(!Array.isArray(rows))return {ready:false,reason:'movie_lookup_unavailable'};
-  if(rows.length!==1||rows[0]?.id!==id||rows[0].published!==true)return {ready:false,reason:'movie_not_published_or_not_visible'};
-  if(!Array.isArray(rows[0].playback_sources)||!rows[0].playback_sources.length)return {ready:false,reason:'movie_no_playback_source'};
+  const v=JSON.parse(await boundedText(response,8*1024*1024));
+  if(v?.schemaVersion!==2||!/^[a-f0-9]{64}$/.test(v.version||'')||!Array.isArray(v.rows))return {ready:false,reason:'movie_lookup_unavailable'};
+  const rows=v.rows.filter(r=>r.id===id&&r.media_type==='movie'&&r.published===true);
+  if(rows.length!==1||!Number.isSafeInteger(rows[0].tmdb_id)||rows[0].tmdb_id<1||!/^\/data\/movie-library\/v2\/objects\/[a-f0-9]{64}\.json$/.test(rows[0].detail_path||''))return {ready:false,reason:'movie_not_published_or_not_visible'};
   return {ready:true};
  }catch{return {ready:false,reason:'movie_lookup_unavailable'}}
 }

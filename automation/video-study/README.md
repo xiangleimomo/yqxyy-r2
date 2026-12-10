@@ -105,3 +105,9 @@
 - Actions 复用原有正式 revision 路径上传并读回 en.json、zh.json、course.json；以公开 Supabase API 核实原电影可见且至少有播放线路记录。若未公开、无线路或查询失败，只报告 `staged_verified`，不修改公开课程索引，不展示给学生；这不是正式上架，也不代表线路实际可播放。
 - 原电影经管理员正常上架且版本/播放条件核对通过后，再重试同一系列 `series:<series_id>`；复用已验证的相同 revision，不重复制课、不重复写已有对象，再更新 catalog-v2.json。既有课程的离线状态不会被擅自改变。
 - 混合批次报告 `partially_published_verified`，每集分别返回真实状态。仅 `published_verified` / `already_published_verified` 表示已进入公开目录；`staged_verified` 表示预存成功、等待电影公开条件。
+
+## 统一公开资源规则（R2 v2）
+- 管理员在 Supabase 编辑影视元数据和播放配置；GitHub Actions 的 `Publish unified movie resource catalogue to R2` 负责发布经过校验的 `data/movie-library/v2/index.json` 与不可变详情对象。公开 APP/网页读取 R2；旧系列文件只用于原有展示与 ID 兼容，不独立决定上架。用户账号、权限、学习进度和素材任务管理仍留在 Supabase。
+- 新版课程 `Video Study reviewed course to R2` 唯一负责正式课件上传，读取 R2 统一目录检查 `movie_resource_id`；不再要求 Supabase 的电影记录或特定播放源数量。目录未就绪可保留已授权、已核验的课件预存，不进入课程大厅。
+- 原始完整字幕从 Pone 清单直接独立发布，不需要已发布分集。登记 `movie-subtitle-sources.json`：movie_resource_id、source_url、source_sha256、task_id、authorized:true、reviewStatus:approved、en_count、zh_count、coverage；旧 source_outbox 引用兼容。只有真实且经授权的整片字幕可以登记。GitHub Actions 校验并上传 R2，APP 不写 R2。
+- 新增或修改电影后先完成 R2 目录同步读回，然后以 `tmdb-movie-数字` 提交素材。正式资源不可用时返回具体错误，勿另造电影或重复制作课程。播放配置随目录发布更新；不再绕过 R2 直接用管理数据库供普通用户浏览。

@@ -105,11 +105,12 @@ test('unpublished movie stages verified objects without exposing it in catalogue
  const third=await publish(item,{...deps,movieAvailability:async()=>({ready:true})});
  assert.equal(third.status,'already_published_verified');assert.equal(writes.length,4);
 });
-test('public movie readiness fails closed for hidden, unavailable or missing playback sources',async()=>{
- const id='tmdb-movie-269149',config={url:'https://example.supabase.co',key:'sb_publishable_fixture'};
- const lookup=rows=>checkPublicMovie(id,{config,fetcher:async u=>{const q=new URL(u).searchParams;assert.equal(q.get('id'),'eq.'+id);assert.equal(q.get('published'),'eq.true');return Response.json(rows)}});
+test('public movie readiness reads only the unified R2 catalogue and not Supabase',async()=>{
+ const id='tmdb-movie-269149',hash='a'.repeat(64),row={id,published:true,media_type:'movie',tmdb_id:269149,detail_path:'/data/movie-library/v2/objects/'+hash+'.json'};
+ const lookup=rows=>checkPublicMovie(id,{fetcher:async u=>{assert.match(u,/\.r2\.dev\/data\/movie-library\/v2\/index\.json$/);return Response.json({schemaVersion:2,version:hash,rows})}});
  assert.deepEqual(await lookup([]),{ready:false,reason:'movie_not_published_or_not_visible'});
- assert.deepEqual(await lookup([{id,published:true,playback_sources:[]}]),{ready:false,reason:'movie_no_playback_source'});
- assert.deepEqual(await lookup([{id,published:true,playback_sources:[{}]}]),{ready:true});
- assert.deepEqual(await checkPublicMovie(id,{config,fetcher:async()=>new Response('',{status:503})}),{ready:false,reason:'movie_lookup_unavailable'});
+ assert.deepEqual(await lookup([{...row,published:false}]),{ready:false,reason:'movie_not_published_or_not_visible'});
+ assert.deepEqual(await lookup([{...row,media_type:'tv'}]),{ready:false,reason:'movie_not_published_or_not_visible'});
+ assert.deepEqual(await lookup([row]),{ready:true});
+ assert.deepEqual(await checkPublicMovie(id,{fetcher:async()=>new Response('',{status:503})}),{ready:false,reason:'movie_lookup_unavailable'});
 });

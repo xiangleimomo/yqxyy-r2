@@ -15,10 +15,7 @@ window.MovieSourceAdmin = {
   async providers(live=false) {
     try {
       let rows;
-      if(!live&&window.PublicCatalog){
-        try{rows=(await window.PublicCatalog.read('playback-config')).providers.filter(row=>row.enabled===true);}
-        catch{/* Fallback to the existing live provider query. */}
-      }
+      if(window.PublicCatalog)rows=(await window.MovieLibrary.r2Index()).playback.providers.filter(row=>row.enabled===true);
       if(!rows)rows=await this.rows(false);
       return rows.map(row => ({
         id: 'managed-' + row.id, name: row.name, mode: 'embed',

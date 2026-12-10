@@ -22,5 +22,5 @@ test("film lesson header is hidden while playback range and theme active cue rem
  assert.match(app,/classList.add\("movie-study-lesson"\)/);assert.match(app,/if\(!movieContext\?\.lessonPack&&Number\.isInteger\(p\.media\?\.segment_start_ms\)/);
  assert.match(css,/\.movie-study-lesson #app>header\{display:none!important\}/);
  assert.match(css,/\.movie-watch-mode \.sub\.active \.en\{color:var\(--purple\)\}/);
- assert.match(movies,/movieResourceId:id/);assert.match(app,/VSStorage\.readMovieTracks\(movieContext\.movieResourceId\)/);
+ assert.match(movies,/movieResourceId:resourceId/);assert.match(app,/VSStorage\.readMovieTracks\(movieContext\.movieResourceId\)/);
 });

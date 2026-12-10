@@ -123,3 +123,24 @@ test('formal film metadata merges into original shelf, not a second card or a TV
    assert.equal(old.films[0][0],'toy-story-3');
  }finally{classroom.staticResources=origStatic;library.catalog=origCatalog;classroom.readDirectRule=origRule}
 });
+
+test('production library reads canonical R2 index and detail only, no DB fallback',async()=>{
+ const oldFetch=global.fetch,oldPC=window.PublicCatalog,oldCloud=window.SFCloud;
+ const hash='a'.repeat(64),path='/data/movie-library/v2/objects/'+hash+'.json';
+ const film={id:'tmdb-movie-10193',tmdb_id:10193,media_type:'movie',category:'animated',published:true,title:'Toy Story 3',detail_path:path};
+ const tv={id:'tmdb-tv-123-s1-e1',tmdb_id:123,media_type:'tv',category:'kids',published:true,title:'TV',season_number:1,episode_number:1,detail_path:path};
+ const v={schemaVersion:2,version:hash,rows:[film,tv],shows:[{key:'kids:123',tmdb_id:123,category:'kids',detail_path:path,seasons:[{season_number:1,episode_count:1}],episodes:[{id:tv.id,season_number:1,episode_number:1}]}],movie_detail_path:path,total:2,playback:{providers:[],directRule:null}};
+ const calls=[];window.PublicCatalog={};window.SFCloud={client:{from(){throw Error('Unexpected DB query')}}};
+ global.fetch=async url=>{calls.push(url);return {ok:true,json:async()=>url===library.r2Path?v:{schemaVersion:2,rows:[{...film,playback_sources:[]},{...tv,playback_sources:[]}]}}};
+ library.invalidate();
+ try{
+  assert.equal((await library.catalog()).length,2);
+  assert.equal((await library.seasons(123,'kids'))[0].episode_count,1);
+  assert.equal((await library.episodePage(123,'kids',1))[0].id,tv.id);
+  assert.equal((await library.episodeIndex(123,'kids'))[0].id,tv.id);
+  assert.equal((await library.episode(film.id)).id,film.id);
+  assert.equal(await library.episode('missing'),null);assert.deepEqual(calls,[library.r2Path,path]);
+  library.invalidate();global.fetch=async()=>({ok:false,status:503});
+  await assert.rejects(()=>library.catalog(),/R2影视目录读取失败/);
+ }finally{global.fetch=oldFetch;window.PublicCatalog=oldPC;window.SFCloud=oldCloud;library.invalidate()}
+});

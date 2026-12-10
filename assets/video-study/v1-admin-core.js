@@ -3,6 +3,11 @@
 const M=typeof module!=="undefined"&&module.exports?require("./v1-media-core.js"):root.VSMediaCore;
 const C=typeof module!=="undefined"&&module.exports?require("./v1-core.js"):root.VSCore;
 function source(type,value){
+ if(type==="movie"){
+  const id=String(value||"").trim();
+  if(!/^tmdb-movie-[1-9][0-9]*$/.test(id))throw Error("请输入正式电影资源ID：tmdb-movie-数字");
+  return {type,movie_resource_id:id};
+ }
  const s=M.identifySource(value);
  if(type==="bilibili"){
   if(s.type!=="bilibili"||!Number.isSafeInteger(s.p)||s.p<1||s.p>1000)throw Error("请输入正确的BV号或B站视频链接");

@@ -8,17 +8,19 @@ const store=await makeR2(process.env,fetch);
 const index=parseIndex(await store.get(INDEX));
 for(const item of registrations){
  const id=item.movie_resource_id;
- if(!/^[a-zA-Z0-9_-]{1,160}$/.test(id)||!/^automation\/video-study\/outbox\/[a-f0-9]{64}\.json$/.test(item.source_outbox))throw Error('Invalid source registration');
- const out=JSON.parse(await readFile(item.source_outbox,'utf8'));
- if(out.authorized!==true||out.reviewStatus!=='approved'||out.movie_resource_id!==id)throw Error('Full source is not authorized for this movie');
+ if(!/^[a-zA-Z0-9_-]{1,160}$/.test(id))throw Error('Invalid source registration');
+ // An original full-film source can be released independently of any lesson.
+ // Existing outbox references remain compatible; direct registrations require
+ // explicit approval and the exact Pone manifest hash/task identity.
+ const out=item.source_outbox?(/^automation\/video-study\/outbox\/[a-f0-9]{64}\.json$/.test(item.source_outbox)?JSON.parse(await readFile(item.source_outbox,'utf8')):null):item;
+ if(!out||out.authorized!==true||out.reviewStatus!=='approved'||out.movie_resource_id!==id)throw Error('Full source is not authorized for this movie');
  const rows=index.courses.filter(c=>c.movie_resource_id===id&&c.status==='published');
- if(!rows.some(c=>c.id===out.course_id&&c.task_id===out.task_id))throw Error('Source is not registered in the public course catalogue');
  if(!(await checkPublicMovie(id)).ready)throw Error('Original movie is not publicly available');
  const {manifest,en,zh}=await fetchSource(out.source_url,out.source_sha256);
  console.log(JSON.stringify({movie_resource_id:id,stage:'original_track_readback',en_count:en.length,zh_count:zh.length,source_hashes:{en:manifest.tracks.en.sha256,zh:manifest.tracks.zh?.sha256}}));
  if(manifest.meta.video.type!=='movie'||manifest.meta.video.movie_resource_id!==id||manifest.task_id!==out.task_id)throw Error('Source film identity mismatch');
  if(en.length!==item.en_count||zh.length!==item.zh_count)throw Error('Original full-film track count differs from registered source; refusing to substitute segmented tracks');
- if(en[0].start_ms>Math.min(...rows.map(c=>c.segment_start_ms))+1000||en.at(-1).end_ms<Math.max(...rows.map(c=>c.segment_end_ms))-1000)throw Error('Source does not cover the published film segments');
+ if(rows.length&&(en[0].start_ms>Math.min(...rows.map(c=>c.segment_start_ms))+1000||en.at(-1).end_ms<Math.max(...rows.map(c=>c.segment_end_ms))-1000))throw Error('Source does not cover the published film segments');
  const start=Math.min(en[0].start_ms,zh[0].start_ms),end=Math.max(...en.map(c=>c.end_ms),...zh.map(c=>c.end_ms));
  const body=JSON.stringify({schemaVersion:1,movie_resource_id:id,source_kind:'original_full_film',coverage:item.coverage,source_sha256:out.source_sha256,track_sha256:{en:manifest.tracks.en.sha256,zh:manifest.tracks.zh.sha256},start_ms:start,end_ms:end,en:{language:'en',cues:en},zh:{language:'zh',cues:zh}});
  const key='data/video-study/movie-tracks/'+id+'/bundle.json',before=await store.get(key);

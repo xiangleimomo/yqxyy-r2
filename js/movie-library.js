@@ -19,13 +19,56 @@ window.MovieLibrary={
   pagePending:new Map(),
   episodeCache:new Map(),
   episodePending:new Map(),
+  // Production public reads are exclusively R2. The DB methods below are
+  // retained for administrative/legacy compatibility; no network fallback
+  // when the released catalogue is missing.
+  r2Path:'/data/movie-library/v2/index.json',
+  r2Cache:null,r2Flight:null,r2Details:new Map(),
+  r2ObjectPath(path){return typeof path==='string'&&/^\/data\/movie-library\/v2\/objects\/[a-f0-9]{64}\.json$/.test(path);},
+  async r2Read(path){
+    if(path!==this.r2Path&&!this.r2ObjectPath(path))throw Error('影视目录路径无效');
+    const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(15000)});
+    if(!r.ok)throw Error('R2影视目录读取失败 HTTP '+r.status);
+    return r.json();
+  },
+  async r2Index(){
+    if(this.r2Cache&&Date.now()-this.r2Cache.at<60000)return this.r2Cache.data;
+    if(this.r2Flight)return this.r2Flight;
+    const epoch=this.cacheVersion;
+    const flight=(async()=>{
+      const v=await this.r2Read(this.r2Path);
+      const valid=r=>r&&r.published===true&&typeof r.id==='string'&&/^[A-Za-z0-9_-]{1,160}$/.test(r.id)&&Number.isSafeInteger(r.tmdb_id)&&r.tmdb_id>0&&Object.hasOwn(this.categories,r.category)&&['movie','tv'].includes(r.media_type)&&this.r2ObjectPath(r.detail_path);
+      if(v?.schemaVersion!==2||!/^[a-f0-9]{64}$/.test(v.version||'')||!Array.isArray(v.rows)||!Array.isArray(v.shows)||!this.r2ObjectPath(v.movie_detail_path)||!Array.isArray(v.playback?.providers)||!v.rows.every(valid)||new Set(v.rows.map(r=>r.id)).size!==v.rows.length)throw Error('R2统一影视目录格式错误');
+      const ids=new Map(),shows=new Map(),movieIds=new Set();
+      for(const r of v.rows)if(r.media_type==='movie'){
+        if(movieIds.has(r.tmdb_id)||r.detail_path!==v.movie_detail_path)throw Error('R2电影身份重复或详情路径不一致');
+        movieIds.add(r.tmdb_id);ids.set(r.id,r.detail_path);
+      }
+      for(const s of v.shows){
+        if(!this.r2ObjectPath(s.detail_path)||s.key!==s.category+':'+s.tmdb_id||shows.has(s.key)||!Array.isArray(s.seasons)||!Array.isArray(s.episodes))throw Error('R2剧集目录格式错误');
+        shows.set(s.key,s);
+        for(const e of s.episodes){if(typeof e.id!=='string'||ids.has(e.id)||!Number.isSafeInteger(e.season_number)||!Number.isSafeInteger(e.episode_number))throw Error('R2剧集身份重复');ids.set(e.id,s.detail_path)}
+      }
+      if(ids.size!==v.total||v.rows.some(r=>ids.get(r.id)!==r.detail_path))throw Error('R2目录数量或引用不一致');
+      const data={...v,ids,showMap:shows};
+      if(this.cacheVersion===epoch)this.r2Cache={at:Date.now(),data};
+      return data;
+    })();
+    this.r2Flight=flight;try{return await flight}finally{if(this.r2Flight===flight)this.r2Flight=null}
+  },
+  async r2Rows(path){
+    if(!this.r2ObjectPath(path))throw Error('影视详情路径无效');
+    if(this.r2Details.has(path))return this.r2Details.get(path);
+    const pending=this.r2Read(path).then(v=>{
+      if(v?.schemaVersion!==2||!Array.isArray(v.rows)||v.rows.some(r=>!r||r.published!==true||typeof r.id!=='string'||!Array.isArray(r.playback_sources))||new Set(v.rows.map(r=>r.id)).size!==v.rows.length)throw Error('R2影视详情格式错误');
+      return v.rows;
+    });
+    this.r2Details.set(path,pending);
+    while(this.r2Details.size>12)this.r2Details.delete(this.r2Details.keys().next().value);
+    try{return await pending}catch(e){if(this.r2Details.get(path)===pending)this.r2Details.delete(path);throw e}
+  },
   async catalog(){
-    if(window.PublicCatalog){
-      try{
-        const rows=(await Promise.all(Object.keys(this.categories).map(category=>window.PublicCatalog.read('movies-'+category)))).flat();
-        return rows.sort((a,b)=>Number(a.sort_order||0)-Number(b.sort_order||0)||String(a.id).localeCompare(String(b.id)));
-      }catch(error){console.warn('R2 movie catalogue unavailable; using live public view',error);}
-    }
+    if(window.PublicCatalog)return (await this.r2Index()).rows;
     return this.databaseCatalog();
   },
   async databaseCatalog(){
@@ -68,6 +111,7 @@ window.MovieLibrary={
     return promise;
   },
   async seasons(tmdbId,category){
+    if(window.PublicCatalog){const s=(await this.r2Index()).showMap.get(category+':'+tmdbId);return (s?.seasons||[]).map(x=>({...x,category,tmdb_id:Number(tmdbId)}));}
     const client=window.SFCloud?.client;if(!client)return [];
     const key=category+':'+tmdbId,cached=this.seasonCache.get(key);
     if(cached?.client===client&&Date.now()<cached.expiresAt)return cached.rows;
@@ -91,6 +135,12 @@ window.MovieLibrary={
     return promise;
   },
   async episodePage(tmdbId,category,season,page=0,pageSize=40){
+    if(window.PublicCatalog){
+      const s=(await this.r2Index()).showMap.get(category+':'+tmdbId);if(!s)return [];
+      const rows=(await this.r2Rows(s.detail_path)).filter(r=>r.media_type==='tv'&&r.tmdb_id===Number(tmdbId)&&r.category===category&&r.season_number===Number(season)).sort((a,b)=>a.episode_number-b.episode_number);
+      const size=Math.max(1,Math.min(80,Math.floor(Number(pageSize)||40))),offset=Math.max(0,Math.floor(Number(page)||0))*size;
+      return rows.slice(offset,offset+size);
+    }
     const client=window.SFCloud?.client;if(!client)return [];
     const safePage=Math.max(0,Math.floor(Number(page)||0));
     const size=Math.max(1,Math.min(80,Math.floor(Number(pageSize)||40)));
@@ -124,6 +174,7 @@ window.MovieLibrary={
   },
   // Only the selected show's episode numbers, not its playback payloads.
   async episodeIndex(tmdbId,category){
+    if(window.PublicCatalog)return (await this.r2Index()).showMap.get(category+':'+tmdbId)?.episodes||[];
     const client=window.SFCloud?.client;if(!client)return [];
     const rows=[];
     for(let offset=0;;offset+=500){
@@ -136,6 +187,10 @@ window.MovieLibrary={
     return rows;
   },
   async episode(id,{refresh=false}={}){
+    if(window.PublicCatalog){
+      const index=await this.r2Index(),path=index.ids.get(id);if(!path)return null;
+      return (await this.r2Rows(path)).find(r=>r.id===id)||null;
+    }
     const client=window.SFCloud?.client;if(!client)return null;
     const entry=this.episodeCache.get(id);
     if(!refresh&&entry?.client===client&&Date.now()<entry.expiresAt)return entry.row;
@@ -197,7 +252,7 @@ window.MovieLibrary={
     return promise;
   },
   invalidate(){
-    window.PublicCatalog?.preferLive(Object.keys(this.categories).map(category=>'movies-'+category));
+    this.r2Cache=null;this.r2Flight=null;this.r2Details.clear();
     this.cacheVersion++;
     this.cache=null;
     this.pending=null;

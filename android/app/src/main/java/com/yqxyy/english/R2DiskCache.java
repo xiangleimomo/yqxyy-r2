@@ -54,7 +54,7 @@ final class R2DiskCache {
     static boolean isMutableCatalogue(String path) {
         if (path == null) return false;
         return (path.startsWith("/data/public-catalog/v1/") && path.endsWith(".json")) ||
-            "/data/video-study/catalog-v2.json".equals(path) || (path.startsWith("/data/video-study/movie-tracks/") && path.endsWith("/bundle.json"));
+            "/data/movie-library/v2/index.json".equals(path) || "/data/video-study/catalog-v2.json".equals(path) || (path.startsWith("/data/video-study/movie-tracks/") && path.endsWith("/bundle.json"));
     }
 
     static long ttlMillis(String path) {

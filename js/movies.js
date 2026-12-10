@@ -211,11 +211,12 @@ window.MovieClassroom = {
   },
   async buildLibrary(app,extraRows=[],livePlayback=false) {
     const [staticData,catalogRows,directRule,liveProviders]=await Promise.all([
-      this.staticResources(app),window.MovieLibrary?.catalog?.().catch(()=>[])||[],
+      this.staticResources(app),window.PublicCatalog?window.MovieLibrary.catalog():(window.MovieLibrary?.catalog?.().catch(()=>[])||[]),
       this.readDirectRule(livePlayback),
       livePlayback?(window.MovieSourceAdmin?.providers?.(true)||Promise.resolve([])):Promise.resolve(null)
     ]);
-    const {series,settings,hub,configuredProviders,posters}=staticData;
+    const {settings,hub,configuredProviders,posters}=staticData;
+    let series=staticData.series;
     const managedProviders=livePlayback?liveProviders:staticData.managedProviders;
     // A selected page can enrich the 52-item browse summary without loading
     // every published episode. Explicit episode rows override the summary row.
@@ -228,11 +229,18 @@ window.MovieClassroom = {
     // Television rows must never be deduplicated against a film.
     const formalMovies=new Map(dynamicRows.filter(row=>row.media_type==='movie'&&Number.isSafeInteger(Number(row.tmdb_id))&&Number(row.tmdb_id)>0).map(row=>[Number(row.tmdb_id),row]));
     const staticTmdb=new Map(hub.films.map(f=>[f.id,Number(f.tmdbId)]));
+    // Legacy shelf files are presentation/aliases only in the unified public catalogue.
+    // An unpublished/removed formal movie must not reappear from a static shelf.
+    if(window.PublicCatalog)series=series.map(group=>{
+      const films=group.films.filter(([id])=>formalMovies.has(staticTmdb.get(id)));
+      const keep=new Set(films.map(([id])=>id));
+      return {...group,films,sources:(group.sources||[]).filter(s=>keep.has(s.id))};
+    }).filter(group=>group.films.length);
     const aliases=new Map(),matched=new Set(),dynamicInfo=window.MovieLibrary?.info?.(dynamicRows)||new Map();
     for(const group of series)for(const [id] of group.films||[]){
       const row=formalMovies.get(staticTmdb.get(id));
-      if(!row||row.id===id)continue;
-      aliases.set(id,row.id);matched.add(row.id);dynamicInfo.set(id,row);
+      if(!row)continue;
+      matched.add(row.id);if(row.id!==id)aliases.set(id,row.id);dynamicInfo.set(id,row);
     }
     const dynamicGroups=window.MovieLibrary?.asGroups?.(dynamicRows.filter(row=>!matched.has(row.id)))||[],allSeries=[...dynamicGroups,...series];
     // Index original sources once. Previously every one of the thousands
@@ -292,7 +300,7 @@ window.MovieClassroom = {
     return {series:allSeries,playable,playableById};
   },
   async readDirectRule(live=true){
-    if(!live&&window.PublicCatalog)try{return (await window.PublicCatalog.read('playback-config')).directRule||null}catch{/* Use existing live rule if snapshot unavailable. */}
+    if(window.PublicCatalog)return (await window.MovieLibrary.r2Index()).playback.directRule||null;
     try{return await window.MovieLibrary?.directRule?.()||null;}
     catch(error){console.warn('Live direct rule unavailable',error);return null;}
   },
