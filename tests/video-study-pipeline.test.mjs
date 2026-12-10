@@ -135,5 +135,6 @@ test('self-contained reviewed course publishes without administrator registratio
  assert.equal((await publish(item,{store,http})).status,'already_published_verified');assert.equal(writes.length,4);
  await assert.rejects(publish({...item,source_sha256:'0'.repeat(64)},{store,http}),/digest mismatch/);
  await assert.rejects(publish({...item,catalog_metadata:{featured:true,sort_order:0,status:'published'}},{store,http}),/catalogue metadata/);
+ const extra={...embedded,unexpected:'private-data'};await assert.rejects(publish({...item,source_manifest:extra,source_sha256:sha(JSON.stringify(extra))},{store,http}),/Unexpected source manifest fields/);
  await assert.rejects(publish({...item,authorized:false},{store,http}),/Approved course/);
 });

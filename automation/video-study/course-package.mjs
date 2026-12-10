@@ -5,6 +5,8 @@ export function validatePackage(out){
  if(out.schemaVersion===1){if(!isPone(out.source_url))throw Error('Invalid Pone source manifest');return null}
  if(out.source_url!==undefined&&!isPone(out.source_url))throw Error('Invalid optional Pone manifest URL');
  const manifest=validateManifest(out.source_manifest);
+ const exact=(obj,keys)=>obj&&typeof obj==='object'&&!Array.isArray(obj)&&Object.keys(obj).length===keys.length&&keys.every(k=>Object.hasOwn(obj,k));
+ if(!exact(manifest,['schemaVersion','kind','task_id','authorized','meta','tracks'])||!exact(manifest.tracks,['en','zh'])||!exact(manifest.tracks.en,['url','sha256','count'])||(manifest.tracks.zh!==null&&!exact(manifest.tracks.zh,['url','sha256','count'])))throw Error('Unexpected source manifest fields');
  if(sha(JSON.stringify(manifest))!==out.source_sha256||manifest.task_id!==out.task_id||manifest.meta.course_id!==out.course_id)throw Error('Embedded source identity or digest mismatch');
  // Catalogue display defaults are part of the reviewed package, not an admin preregistration.
  const fields=out.catalog_metadata;

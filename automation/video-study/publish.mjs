@@ -64,7 +64,7 @@ export function buildCourse(out,source){
  for(const c of subtitles){if(!Array.isArray(c.highlights)||c.highlights.length>1||(c.highlights.length&&!C.getHighlight(c,words)))throw Error('Invalid word highlight '+c.id)}
  const finalZh=zh.length?zh:subtitles.map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c.zh}));
  const tracks={en:{language:'en',cues:en},zh:{language:'zh',cues:finalZh,origin:zh.length?'source':'gpt_translation'}};
- if(out.schemaVersion===2){pack.course.cover_url=m.meta.cover_url;pack.course.duration_seconds=series.segment_start_ms!==undefined?Math.ceil((series.segment_end_ms-series.segment_start_ms)/1000):m.meta.duration_seconds;pack.source.source_manifest=m;}
+ if(out.schemaVersion===2){pack.course.cover_url=m.meta.cover_url;pack.course.duration_seconds=series.segment_start_ms!==undefined?Math.ceil((series.segment_end_ms-series.segment_start_ms)/1000):m.meta.duration_seconds;delete pack.source.manifest_url;pack.source.source_manifest=m;}
  const revision=sha(JSON.stringify({pack,tracks})).slice(0,20),base='data/video-study/published/'+pack.course.id+'/'+revision+'/';
  pack.media.subtitle_tracks={en:'/'+base+'en.json',zh:'/'+base+'zh.json'};
  return {pack,base,objects:[{key:base+'en.json',body:JSON.stringify(tracks.en)},{key:base+'zh.json',body:JSON.stringify(tracks.zh)},{key:base+'course.json',body:JSON.stringify(pack)}],path:'/'+base+'course.json'};
