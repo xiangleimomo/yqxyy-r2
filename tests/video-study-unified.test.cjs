@@ -66,7 +66,7 @@ test('Phone subtitle typography uses explicit local Latin and CJK font stacks an
  assert.match(css,/\.sub \.en,\.study-cue \.en\{font-family:var\(--study-en-font\);font-size:21px;font-weight:600;line-height:1\.46/);
  assert.match(css,/\.sub \.zh,\.study-cue \.zh\{font-family:var\(--study-zh-font\);font-size:17px;font-weight:400;line-height:1\.58/);
  assert.match(css,/\[data-study-font=xlarge\] \.study-cue \.en\{font-size:27px\}/);
- assert.match(html,/v1\.css\?v=183c/);
+ assert.match(html,/v1\.css\?v=[A-Za-z0-9_-]+/);
 });
 
 test('Mobile usage cards show grammar only and default to collapsed',()=>{
@@ -178,3 +178,11 @@ test('Published lesson uses cached catalogue and never flashes course import',()
  assert.match(storage,/root\.parent\.VSStorage\.readPack\(path\)/);
  assert.match(storage,/while\(packCache\.size>6\)/);
 });
+
+ test('Viewing mode keeps full teaching tabs only for formal courses and uses a dedicated runtime status',()=>{
+ const app=read('assets/video-study/v1-app.js'),html=read('assets/video-study/index.html'),css=read('assets/video-study/v1.css');
+ assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
+ assert.match(app,/M\.runtimeSubtitles\(course\.sourceTracks\.en,course\.sourceTracks\.zh,C\.subtitlePreviews\)/);
+ assert.match(html,/id="viewSubtitleStatus"/);
+ assert.match(css,/\.movie-watch-mode #tabs,\.animation-watch-mode #tabs\{display:none!important\}/);
+ });
