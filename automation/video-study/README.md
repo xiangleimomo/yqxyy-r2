@@ -130,3 +130,6 @@
 
 ## 自包含 V2 课程包（新默认）
 新制作采用统一规范第10节：把原管理员登记的课程元数据、媒体来源和 Pone 原始轨道清单嵌入 `source_manifest`，提供 `schemaVersion:2`、`source_sha256`、`catalog_metadata` 和原教学字段。无需 APP 预上传、独立 Pone manifest 文件、R2 source inbox 或 GitHub inbox。原有 V1 包继续按远端 manifest 验证。正式课件由 Actions 生成，目录自动登记；原片正式资源校验、审核、授权及不可变修订保护不变。管理员上传仅作为可选采集入口。
+
+## 动画大电影：共享原片 ID（无视频直链）
+新 V2 包 `source_manifest.meta.video` 为 `{type:'movie',movie_resource_id:'tmdb-movie-<id>'}`，不含 url；顶层 movie_resource_id 可省略，发布器自动继承并写正式目录和 media。APP 复用原电影当前播放线路，课件只记录系列、集数和绝对时间。详见统一规范第11节。Pone 原始字幕轨道仍需有效 URL/哈希，不能与视频 URL 混淆。

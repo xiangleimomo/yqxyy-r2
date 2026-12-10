@@ -138,3 +138,22 @@ test('self-contained reviewed course publishes without administrator registratio
  const extra={...embedded,unexpected:'private-data'};await assert.rejects(publish({...item,source_manifest:extra,source_sha256:sha(JSON.stringify(extra))},{store,http}),/Unexpected source manifest fields/);
  await assert.rejects(publish({...item,authorized:false},{store,http}),/Approved course/);
 });
+
+test('direct V2 film uses existing animated movie ID, never a playback URL or duplicate course registration',async()=>{
+ const movieId='tmdb-movie-269149',courseId='vs-film-tmdb269149-ep01';
+ const mt=sourceTask({...input,course_id:courseId,video:{type:'movie',movie_resource_id:movieId}}),embedded=makeManifest(mt,{en:'https://u.pone.rs/eng.json',zh:null});
+ const item={...out,schemaVersion:2,course_id:courseId,task_id:mt.task_id,source_manifest:embedded,source_sha256:sha(JSON.stringify(embedded)),catalog_metadata:{featured:false,sort_order:0},series_id:'film-tmdb269149',series_title_zh:'测试电影',episode_number:1,segment_start_ms:0,segment_end_ms:1000};
+ delete item.source_url;delete item.movie_resource_id;
+ const values=new Map(),writes=[],reads=[],store={get:async k=>values.get(k)??null,put:async(k,v)=>{writes.push(k);values.set(k,v)}};
+ const http=async u=>{reads.push(u);assert.equal(u,embedded.tracks.en.url);return new Response(JSON.stringify(mt.tracks.en))};
+ const deps={store,http,movieAvailability:async id=>{assert.equal(id,movieId);return {ready:true}},publicRead:async(k,v)=>assert.equal(values.get(k),v)};
+ const result=await publish(item,deps);assert.equal(result.status,'published_verified');
+ const pack=JSON.parse(values.get(result.path.slice(1))),row=JSON.parse(values.get(INDEX)).courses[0];
+ assert.equal(pack.media.movie_resource_id,movieId);assert.equal(row.movie_resource_id,movieId);assert.equal(pack.media.segment_start_ms,0);assert.equal(pack.media.segment_end_ms,1000);
+ assert.equal('video_url' in pack.media,false);assert.equal('bilibili_url' in pack.media,false);assert.deepEqual(reads,[embedded.tracks.en.url]);
+ assert.equal((await publish({...item,movie_resource_id:movieId},deps)).status,'already_published_verified');assert.equal(writes.length,4);
+ await assert.rejects(publish({...item,movie_resource_id:'tmdb-movie-123'},deps),/identity mismatch/);
+ await assert.rejects(publish({...item,segment_end_ms:0},deps),/absolute segment/);
+ const wrong={...embedded,meta:{...embedded.meta,video:{...embedded.meta.video,url:'https://example.test/movie.m3u8'}}};
+ await assert.rejects(publish({...item,source_manifest:wrong,source_sha256:sha(JSON.stringify(wrong))},deps));
+});

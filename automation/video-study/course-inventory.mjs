@@ -2,7 +2,7 @@
 import {readFile,readdir,writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {isCourse} from '../../supabase/functions/video-study-source/protocol.mjs';
-import {validPackage} from './course-package.mjs';
+import {validPackage,packageMovieId} from './course-package.mjs';
 export async function readOutbox(){
  const dir='automation/video-study/outbox/';
  return Promise.all((await readdir(dir)).filter(n=>/^[a-f0-9]{64}\.json$/.test(n)).sort().map(async n=>{const path=dir+n;try{return {path,out:JSON.parse(await readFile(path,'utf8'))}}catch{return {path,out:null}}}));
@@ -13,15 +13,15 @@ export function inventory(items,catalog,movies){
  for(const c of catalog.courses){if(!isCourse(c.id)||byId.has(c.id)||!['published','offline'].includes(c.status))throw Error('Invalid or duplicate course index identity');byId.set(c.id,c)}
  for(const {out} of items)if(out&&isCourse(out.course_id))counts.set(out.course_id,(counts.get(out.course_id)||0)+1);
  return items.map(({path,out})=>{
-  const base={path,course_id:out?.course_id||null,task_id:out?.task_id||null,movie_resource_id:out?.movie_resource_id||null,series_id:out?.series_id||null,episode_number:out?.episode_number||null};
+  const base={path,course_id:out?.course_id||null,task_id:out?.task_id||null,movie_resource_id:packageMovieId(out)||null,series_id:out?.series_id||null,episode_number:out?.episode_number||null};
   let status;
   if(!validPackage(out)||path!=='automation/video-study/outbox/'+out.task_id+'.json')status='invalid_or_unapproved';
   else if(counts.get(out.course_id)!==1)status='duplicate_outbox_identity';
   else {const current=byId.get(out.course_id);
    if(current?.status==='offline')status='offline_preserved';
-   else if(current)status=current.task_id!==out.task_id||((current.movie_resource_id||null)!==(out.movie_resource_id||null))?'published_identity_conflict':'published_indexed';
-   else if(out.movie_resource_id&&!filmIds.has(out.movie_resource_id))status='blocked_movie_not_in_r2';
-   else if(catalog.courses.some(c=>c.id!==out.course_id&&((out.series_id&&c.series_id===out.series_id&&c.episode_number===out.episode_number)||(out.movie_resource_id&&c.movie_resource_id===out.movie_resource_id&&c.series_id!==out.series_id))))status='published_identity_conflict';
+   else if(current)status=current.task_id!==out.task_id||((current.movie_resource_id||null)!==base.movie_resource_id)?'published_identity_conflict':'published_indexed';
+   else if(base.movie_resource_id&&!filmIds.has(base.movie_resource_id))status='blocked_movie_not_in_r2';
+   else if(catalog.courses.some(c=>c.id!==out.course_id&&((out.series_id&&c.series_id===out.series_id&&c.episode_number===out.episode_number)||(base.movie_resource_id&&c.movie_resource_id===base.movie_resource_id&&c.series_id!==out.series_id))))status='published_identity_conflict';
    else status='pending_publication';
   }
   return {...base,status};

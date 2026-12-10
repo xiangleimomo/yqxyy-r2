@@ -31,3 +31,15 @@ test('automatic recovery recognizes a V2 package without a remote manifest or ad
  assert.equal(rows[0].status,'pending_publication');assert.deepEqual(pendingPaths(rows),[path]);assert.deepEqual(selectCourse(items,out.course_id),[path]);
  assert.equal(inventory([{path,out:{...out,source_sha256:'0'.repeat(64)}}],{schemaVersion:1,courses:[]},{schemaVersion:2,rows:[]})[0].status,'invalid_or_unapproved');
 });
+
+test('direct V2 movie without playback URL or duplicate top-level movie ID is recognized for recovery',async()=>{
+ const {sourceTask,makeManifest,sha}=await import('../supabase/functions/video-study-source/protocol.mjs');
+ const id='tmdb-movie-269149',course='vs-film-tmdb269149-ep01';
+ const task=sourceTask({authorized:true,course_id:course,title_zh:'Fixture',title_en:'',category:'影视片段',cefr_hint:'A1',cover_url:'',duration_seconds:1,video:{type:'movie',movie_resource_id:id},en:[{start_ms:0,end_ms:900,text:'Hello'}]});
+ const manifest=makeManifest(task,{en:'https://u.pone.rs/eng.json'}),out={schemaVersion:2,authorized:true,reviewStatus:'approved',course_id:course,task_id:task.task_id,source_manifest:manifest,source_sha256:sha(JSON.stringify(manifest)),catalog_metadata:{featured:false,sort_order:0},series_id:'film-tmdb269149',episode_number:1,segment_start_ms:0,segment_end_ms:1000};
+ const items=[{path:'automation/video-study/outbox/'+task.task_id+'.json',out}],catalog={schemaVersion:1,courses:[]};
+ assert.equal(inventory(items,catalog,{schemaVersion:2,rows:[]})[0].status,'blocked_movie_not_in_r2');
+ const movies={schemaVersion:2,rows:[{id,media_type:'movie',published:true}]};
+ const rows=inventory(items,catalog,movies);assert.equal(rows[0].status,'pending_publication');assert.equal(rows[0].movie_resource_id,id);
+ assert.equal(inventory(items,{schemaVersion:1,courses:[{id:course,task_id:task.task_id,status:'published',movie_resource_id:id}]},movies)[0].status,'published_indexed');
+});

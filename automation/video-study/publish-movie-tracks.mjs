@@ -3,6 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {makeR2} from '../littlefox-daily/core.mjs';
 import {fetchSource,fetchPackageSource,parseIndex,INDEX,checkPublicMovie} from './publish.mjs';
 import {sha,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
+import {packageMovieId} from './course-package.mjs';
 const registrations=JSON.parse(await readFile(new URL('./movie-subtitle-sources.json',import.meta.url),'utf8'));
 const store=await makeR2(process.env,fetch);
 const index=parseIndex(await store.get(INDEX));
@@ -13,7 +14,7 @@ for(const item of registrations){
  // Existing outbox references remain compatible; direct registrations require
  // explicit approval and the exact Pone manifest hash/task identity.
  const out=item.source_outbox?(/^automation\/video-study\/outbox\/[a-f0-9]{64}\.json$/.test(item.source_outbox)?JSON.parse(await readFile(item.source_outbox,'utf8')):null):item;
- if(!out||out.authorized!==true||out.reviewStatus!=='approved'||out.movie_resource_id!==id)throw Error('Full source is not authorized for this movie');
+ if(!out||out.authorized!==true||out.reviewStatus!=='approved'||packageMovieId(out)!==id)throw Error('Full source is not authorized for this movie');
  const rows=index.courses.filter(c=>c.movie_resource_id===id&&c.status==='published');
  if(!(await checkPublicMovie(id)).ready)throw Error('Original movie is not publicly available');
  const {manifest,en,zh}=await (out.schemaVersion===2?fetchPackageSource(out):fetchSource(out.source_url,out.source_sha256));

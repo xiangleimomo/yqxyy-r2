@@ -5,7 +5,7 @@ import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
 import {readOutbox,selectCourse,inventory,pendingPaths} from './course-inventory.mjs';
-import {validatePackage} from './course-package.mjs';
+import {validatePackage,packageMovieId} from './course-package.mjs';
 export const INDEX='data/video-study/catalog-v2.json';
 export function parseIndex(raw){
  if(raw===null)return {schemaVersion:1,courses:[]};
@@ -38,7 +38,8 @@ export function seriesMetadata(out,meta){
  if(out.series_title_en!==undefined){if(typeof out.series_title_en!=="string"||out.series_title_en.length>180)throw Error("Invalid series English title");result.series_title_en=out.series_title_en.trim()}
  if(out.series_cover_url!==undefined){if(typeof out.series_cover_url!=="string"||!(/^(https:\/\/|\/data\/)/).test(out.series_cover_url)||out.series_cover_url.length>2000)throw Error("Invalid series cover");result.series_cover_url=out.series_cover_url}}
  if(out.segment_start_ms!==undefined||out.segment_end_ms!==undefined){if(!result.series_id||!Number.isInteger(out.segment_start_ms)||!Number.isInteger(out.segment_end_ms)||out.segment_start_ms<0||out.segment_end_ms<=out.segment_start_ms||out.segment_end_ms>86400000||(meta.duration_seconds>0&&out.segment_end_ms>meta.duration_seconds*1000+1000))throw Error("Invalid episode segment");result.segment_start_ms=out.segment_start_ms;result.segment_end_ms=out.segment_end_ms}
- if(out.movie_resource_id!==undefined){if(!C.movieResourceId(out.movie_resource_id)||!result.series_id||result.segment_start_ms===undefined||v.type==="bilibili")throw Error("Invalid shared movie resource");result.movie_resource_id=out.movie_resource_id}
+ const movieId=packageMovieId(out);
+ if(movieId!==undefined){if(!C.movieResourceId(movieId)||!result.series_id||result.segment_start_ms===undefined||v.type==="bilibili")throw Error("Invalid shared movie resource");result.movie_resource_id=movieId}
  if(v.type==='movie'&&result.movie_resource_id!==v.movie_resource_id)throw Error('Reviewed movie resource must match the source manifest');
  return result;
 }
