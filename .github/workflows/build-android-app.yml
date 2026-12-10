@@ -2,6 +2,7 @@ name: Build YQXYY Android APK
 
 on:
   workflow_dispatch:
+  # Content-only R2 publishing and workflow maintenance must not build an APK.
   push:
     paths:
       - 'android/**'
@@ -11,9 +12,6 @@ on:
       - 'netlify/lib/video-study-bundle.mjs'
       - 'tests/video-study-bundle.test.mjs'
       - 'tests/video-study-storage.test.mjs'
-      - 'tests/video-study-pipeline.test.mjs'
-      - 'supabase/functions/video-study-source/**'
-      - 'automation/video-study/publish.mjs'
       - 'supabase/functions/video-study-storage/**'
       - 'css/video-study-integration.css'
       - 'index.html'
@@ -64,7 +62,6 @@ on:
       - 'tests/android-tmdb-providers.test.cjs'
       - 'tests/android-site-origin.test.cjs'
       - 'tests/video-study-unified.test.cjs'
-      - '.github/workflows/build-android-app.yml'
 
 concurrency:
   group: yqxyy-android-app-${{ github.ref }}

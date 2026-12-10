@@ -1,0 +1,27 @@
+name: Video Study publication pipeline tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation/video-study/*.mjs'
+      - 'supabase/functions/video-study-source/**'
+      - 'tests/video-study-pipeline.test.mjs'
+      - 'tests/video-study-prepare.test.mjs'
+      - '.github/workflows/video-study-publish.yml'
+      - '.github/workflows/video-study-pipeline-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate publication and preparation without R2 writes
+        run: |
+          node --check automation/video-study/publish.mjs
+          node --test tests/video-study-pipeline.test.mjs tests/video-study-prepare.test.mjs
