@@ -97,3 +97,29 @@ test('invalidating during an in-flight public query never caches obsolete data',
   assert.equal(calls.length,4);
   assert.strictEqual(await library.published(),await newer);
 });
+
+test('formal film metadata merges into original shelf, not a second card or a TV episode',async()=>{
+ const origStatic=classroom.staticResources,origCatalog=library.catalog,origRule=classroom.readDirectRule;
+ const old={id:'toy-story',films:[['toy-story-3','Toy Story 3','玩具总动员3',2010]],sources:[]};
+ const row={id:'tmdb-movie-10193',media_type:'movie',tmdb_id:10193,category:'animated',title:'Toy Story 3',title_zh:'玩具总动员3',year:2010,published:true};
+ const tv={...row,id:'tmdb-tv-10193-s1-e1',media_type:'tv',category:'kids',season_number:1,episode_number:1};
+ const unique={...row,id:'tmdb-movie-123',tmdb_id:123};
+ classroom.staticResources=async()=>({series:[old],settings:{mode:'vidmario'},hub:{films:[{id:'toy-story-3',tmdbId:10193}]},configuredProviders:[],posters:{},managedProviders:[]});
+ library.catalog=async()=>[row,tv,unique];
+ classroom.readDirectRule=async()=>null;
+ try{
+   const result=await classroom.buildLibrary({});
+   assert.equal(result.series.flatMap(g=>g.films).filter(f=>['toy-story-3',row.id].includes(f[0])).length,1);
+   assert.equal(result.playable.filter(m=>m.mediaType==='movie'&&m.tmdbId===10193).length,1);
+   assert.strictEqual(result.playableById.get(row.id),result.playableById.get('toy-story-3'));
+   assert.equal(result.playableById.get('toy-story-3').movieResourceId,row.id);
+   assert.equal(result.playableById.get('toy-story-3').databaseRecord,true);
+   assert.equal(result.playableById.get('toy-story-3').catalogSummary,true);
+   assert.ok(result.playableById.has(tv.id));assert.ok(result.playableById.has(unique.id));
+   const full={...row,playback_sources:[{kind:'direct',url:'https://example.com/movie.m3u8',label:'existing'}]};
+   const selected=await classroom.buildLibrary({},[full]);
+   assert.equal(selected.playableById.get(row.id).catalogSummary,false);
+   assert.ok(selected.playableById.get(row.id).manualDirectSources.some(s=>s.url==='https://example.com/movie.m3u8'));
+   assert.equal(old.films[0][0],'toy-story-3');
+ }finally{classroom.staticResources=origStatic;library.catalog=origCatalog;classroom.readDirectRule=origRule}
+});

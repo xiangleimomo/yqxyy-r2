@@ -222,7 +222,19 @@ window.MovieClassroom = {
     const extraIds=new Set(extraRows.map(row=>row.id));
     const catalogIds=new Set(catalogRows.map(row=>row.id));
     const dynamicRows=[...catalogRows.filter(row=>!extraIds.has(row.id)),...extraRows];
-    const dynamicGroups=window.MovieLibrary?.asGroups?.(dynamicRows)||[],allSeries=[...dynamicGroups,...series],dynamicInfo=window.MovieLibrary?.info?.(dynamicRows)||new Map();
+    // Static shelves and the formal database share TMDB movie identities.
+    // Keep the original shelf cards/routes/history, but use the formal row
+    // for metadata, current playback settings, and course/subtitle linkage.
+    // Television rows must never be deduplicated against a film.
+    const formalMovies=new Map(dynamicRows.filter(row=>row.media_type==='movie'&&Number.isSafeInteger(Number(row.tmdb_id))&&Number(row.tmdb_id)>0).map(row=>[Number(row.tmdb_id),row]));
+    const staticTmdb=new Map(hub.films.map(f=>[f.id,Number(f.tmdbId)]));
+    const aliases=new Map(),matched=new Set(),dynamicInfo=window.MovieLibrary?.info?.(dynamicRows)||new Map();
+    for(const group of series)for(const [id] of group.films||[]){
+      const row=formalMovies.get(staticTmdb.get(id));
+      if(!row||row.id===id)continue;
+      aliases.set(id,row.id);matched.add(row.id);dynamicInfo.set(id,row);
+    }
+    const dynamicGroups=window.MovieLibrary?.asGroups?.(dynamicRows.filter(row=>!matched.has(row.id)))||[],allSeries=[...dynamicGroups,...series];
     // Index original sources once. Previously every one of the thousands
     // of episodes rescanned every series (quadratic work on Android).
     const sourceById=new Map();
@@ -255,7 +267,8 @@ window.MovieClassroom = {
       movie.mediaType=tv?'tv':'movie';
       // Browse summaries intentionally omit source arrays and descriptions.
       // Fetch the selected movie by primary key before choosing actual sources.
-      movie.catalogSummary=catalogIds.has(movie.id)&&!extraIds.has(movie.id);
+      movie.movieResourceId=aliases.get(movie.id)||movie.id;
+      movie.catalogSummary=catalogIds.has(movie.movieResourceId)&&!extraIds.has(movie.movieResourceId);
       movie.databaseRecord=dynamicInfo.has(movie.id);
       movie.tmdbTitle=String(metadata.title||source.title||movie.title||'').trim();
       movie.backdropUrl=metadata.backdropUrl||metadata.backdrop_url||source.backdropUrl||source.backdrop_url||this.tmdbBackdrops[tmdb]||'';
@@ -271,7 +284,12 @@ window.MovieClassroom = {
       movie.manualDirectSources=[...preferredTvSource,...savedSources.filter(item=>item.kind==='direct'&&!preferredTvSource.includes(item)),...historical];
       movie.directSources=this.resolveDirectSources(movie,directRule);
     }
-    return { series:allSeries, playable, playableById: new Map(playable.map(item => [item.id, item])) };
+    const playableById=new Map(playable.map(item=>[item.id,item]));
+    for(const [oldId,formalId] of aliases){
+      const movie=playableById.get(oldId);
+      if(movie&&!playableById.has(formalId))playableById.set(formalId,movie);
+    }
+    return {series:allSeries,playable,playableById};
   },
   async readDirectRule(live=true){
     if(!live&&window.PublicCatalog)try{return (await window.PublicCatalog.read('playback-config')).directRule||null}catch{/* Use existing live rule if snapshot unavailable. */}
@@ -458,7 +476,7 @@ window.MovieClassroom = {
     if(!library.playableById.has(id)||library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord){
       // Both a direct episode link and a clicked movie summary fetch only
       // the selected full row, preserving every manually managed source.
-      episode=await window.MovieLibrary?.episode?.(id,{refresh:true});
+      episode=await window.MovieLibrary?.episode?.(library.playableById.get(id)?.movieResourceId||id,{refresh:true});
       if(generation!==this.generation)return;
       if(!episode&&(library.playableById.get(id)?.catalogSummary||library.playableById.get(id)?.databaseRecord)){
         // The R2 browse index can lag behind an administrator's unpublish.
@@ -475,6 +493,10 @@ window.MovieClassroom = {
     if(movie?.databaseRecord&&!episode){
       app.el().innerHTML='<div class="empty">这部影片暂未上架或已下架。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;
     }
+    // Formal lesson deep links resolve to the retained original card/series.
+    // Keep the old ID for history and existing navigation, the formal ID for data.
+    const resourceId=movie?.movieResourceId||id;
+    if(movie)id=movie.id;
     const group = series.find(item => item.films.some(([filmId]) => filmId === id));
     if (!movie || !group) { app.el().innerHTML = '<div class="empty">这部影片暂未添加授权播放源。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>'; return; }
     let nav=null;
@@ -525,11 +547,11 @@ window.MovieClassroom = {
     const usingBackup = index >= 0 && index < backups.length;
     const selectedChoice = direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
     const {url: sourceUrl, embedded} = this.playbackSource(movie, usingBackup ? backups[index] : false);
-    const sharedLesson=this.movieLesson?.route===location.hash&&this.movieLesson.id===id?this.movieLesson:null;
+    const sharedLesson=this.movieLesson?.route===location.hash&&[id,resourceId].includes(this.movieLesson.id)?this.movieLesson:null;
     if(sharedLesson&&!embedded&&sourceUrl){
       const child=document.createElement('iframe');child.className='video-study-frame';child.title='电影分集精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
       const back=()=>{location.hash=sharedLesson.back;};
-      this.movieStudyContext={frame:child,url:new URL(sourceUrl,location.href).href,duration:null,position:sharedLesson.pack.media.segment_start_ms/1000,lessonPack:sharedLesson.pack,ready:()=>generation===this.generation,failed:()=>{if(generation===this.generation){this.cleanup();app.el().textContent='影片线路加载失败，请返回选集重试。';const a=document.createElement('a');a.href=sharedLesson.back;a.textContent='返回选集';app.el().append(a)}},back};
+      this.movieStudyContext={frame:child,url:new URL(sourceUrl,location.href).href,duration:null,position:sharedLesson.pack.media.segment_start_ms/1000,movieResourceId:resourceId,lessonPack:sharedLesson.pack,ready:()=>generation===this.generation,failed:()=>{if(generation===this.generation){this.cleanup();app.el().textContent='影片线路加载失败，请返回选集重试。';const a=document.createElement('a');a.href=sharedLesson.back;a.textContent='返回选集';app.el().append(a)}},back};
       this.disposeHandoff=()=>{if(this.movieStudyContext?.frame===child)this.movieStudyContext=null;child.remove();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
       child.src='/assets/video-study/?embed=1&movie=1';app.el().classList.add('video-study-shell');app.el().replaceChildren(child);return;
     }
@@ -643,7 +665,7 @@ window.MovieClassroom = {
             handoff('result',{offer,ok:true});
             return true;
           };
-          this.movieStudyContext={frame:child,url,duration,position,movieResourceId:id,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,
+          this.movieStudyContext={frame:child,url,duration,position,movieResourceId:resourceId,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,
             subtitleLookup:{query:movie.mediaType==="tv"?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||""):(movie.title||movie.titleZh||""),year:movie.year||"",mediaType:movie.mediaType==="tv"?"tv":"movie",season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
             meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:handoffSource.label,english_dub:!!handoffSource.englishDub},
             ready,failed,back:sharedLesson?()=>{location.hash=sharedLesson.back;}:fallback};
