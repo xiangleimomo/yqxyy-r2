@@ -1,0 +1,37 @@
+name: R2 single content authority acceptance
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/verify-r2-authority.mjs'
+      - 'tests/content-authority-client.test.cjs'
+      - '.github/workflows/r2-authority-acceptance.yml'
+      - 'scripts/process-content-intake.mjs'
+      - 'scripts/process-public-content.mjs'
+      - 'js/content-admin.js'
+      - 'supabase/functions/content-admin-inbox/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: r2-authority-acceptance
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - name: Full content intake and publication regression
+        run: node --test tests/content-intake.test.mjs tests/r2-native-movie-admin.test.mjs tests/process-content-intake.test.mjs tests/process-public-content.test.mjs tests/reading-bootstrap.test.mjs tests/unified-movie-catalogue.test.mjs tests/video-study-pipeline.test.mjs tests/video-study-unified.test.cjs tests/video-study-series.test.cjs tests/movie-directory-performance.test.cjs tests/public-playback-config.test.cjs tests/content-authority-client.test.cjs tests/site-asset-performance.test.cjs
+      - name: Verify real R2 catalogues and isolated conditional intake probe
+        run: node scripts/verify-r2-authority.mjs
