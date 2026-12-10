@@ -1,0 +1,2 @@
+# v1.8.9
+Restores the previously configured, enabled children's TV automatic HLS rule as first source. Uses the existing catalogue directSources and validates the exact season/episode, not a fabricated EmbedBandit TV iframe. Only children TV, no DUB replacement, no changes to movies/documentaries or embedded alternatives. Uses existing study ExoPlayer with native subtitles and offset; failure opens the first embed. Official update release published after build. Device validation pending.

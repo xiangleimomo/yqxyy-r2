@@ -83,3 +83,17 @@ test('Movie handoff opens the real study UI with ephemeral session and retains i
  assert.match(study,/sourceTracks:course\.sourceTracks/);
  assert.match(study,/media:movieContext\?\{\}/);
 });
+
+test('Children TV restores only the configured original automatic HLS source; no guessed embed TV URL',()=>{
+ const context={window:{YQXMovieHandoff:{postMessage(){}},YQXStudyNative:{postMessage(){}}},navigator:{userAgent:'Mozilla/5.0 YQXYYAndroid/1.8.9'},URL};
+ vm.runInNewContext(js,context);const app=context.window.MovieClassroom;
+ const source={kind:'auto',url:'https://api.obj3.top/hls/tv/1399/2/5/master.m3u8'};
+ const movie={mediaType:'tv',directRuleMetadata:{tmdb_id:1399,season_number:2,episode_number:5},directSources:[source]};
+ assert.equal(app.kidsOriginalPrimary(movie,{libraryCategory:'kids'}),source);
+ assert.equal(app.kidsOriginalPrimary(movie,{libraryCategory:'documentary'}),null);
+ assert.equal(app.kidsOriginalPrimary({...movie,directSources:[{...source,url:'https://api.obj3.top/hls/tv/1399/2/6/master.m3u8'}]},{libraryCategory:'kids'}),null);
+ assert.equal(app.kidsOriginalPrimary({...movie,directSources:[]},{libraryCategory:'kids'}),null);
+ assert.equal(app.kidsOriginalPrimary({...movie,originalEmbedSources:[{label:'DUB'}]},{libraryCategory:'kids'}),null);
+ assert.match(js,/this\.openKidsOriginalPrimary\(app,id,movie,kidsPrimary,watchMetadata,generation\)/);
+ assert.match(js,/this\.renderWatch\(app,id,'provider-0','embed-only'\)/);
+});

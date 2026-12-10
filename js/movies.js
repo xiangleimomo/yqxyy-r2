@@ -138,6 +138,36 @@ window.MovieClassroom = {
     }).filter(Boolean);
   },
 
+  kidsOriginalPrimary(movie,group){
+    if(!/YQXYYAndroid\//i.test(navigator.userAgent||'')||!window.YQXStudyNative)return null;
+    if((group?.libraryCategory||group?.dynamicCategory)!=='kids'||movie.mediaType!=='tv')return null;
+    if((movie.originalEmbedSources||[]).some(x=>/\bDUB\b/i.test(x.label||'')))return null;
+    const row=movie.directRuleMetadata||{};
+    if(![row.tmdb_id,row.season_number,row.episode_number].every(x=>Number.isSafeInteger(Number(x))&&Number(x)>0))return null;
+    return (movie.directSources||[]).find(source=>{
+      if(source.kind!=='auto')return false;
+      try{const u=new URL(source.url);return u.protocol==='https:'&&u.hostname==='api.obj3.top'&&!u.port&&!u.username&&!u.password&&!u.search&&!u.hash&&u.pathname==='/hls/tv/'+Number(row.tmdb_id)+'/'+Number(row.season_number)+'/'+Number(row.episode_number)+'/master.m3u8';}catch{return false;}
+    })||null;
+  },
+  openKidsOriginalPrimary(app,id,movie,source,watchMetadata,generation){
+    if(generation!==this.generation)return;
+    const host=app.el(),child=document.createElement('iframe');
+    let ready=false,deadline=null;
+    const fallback=()=>{
+      if(generation!==this.generation)return;
+      this.cleanup();host.classList.remove('video-study-shell','vs-study-landscape-shell');
+      this.renderWatch(app,id,'provider-0','embed-only').catch(()=>{});
+    };
+    this.disposeHandoff=()=>{clearTimeout(deadline);if(this.movieStudyContext?.frame===child)this.movieStudyContext=null;child.remove();host.classList.remove('video-study-shell','vs-study-landscape-shell');};
+    this.movieStudyContext={frame:child,url:source.url,duration:0,position:0,englishDub:false,
+      meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:'原分集主源'},
+      ready:()=>{if(generation!==this.generation||!child.isConnected)return false;ready=true;clearTimeout(deadline);window.MediaShelf?.record('film-'+id,watchMetadata);return true;},
+      failed:fallback,back:fallback};
+    host.classList.add('video-study-shell');host.replaceChildren(child);
+    child.className='video-study-frame';child.title='儿童动画 · 视频精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
+    child.src='/assets/video-study/?embed=1&movie=1';
+    deadline=setTimeout(()=>{if(!ready)fallback()},18000);
+  },
   providerSource(provider,metadata,automatic=false){
     const tmdb=Number(metadata.tmdb),tv=metadata.mediaType==='tv';
     if(!Number.isSafeInteger(tmdb)||tmdb<1)return null;
@@ -488,6 +518,10 @@ window.MovieClassroom = {
     if(pending)this.pendingEpisode=null;
     const productionSources=this.androidProductionSources(movie,group);
     const production=productionSources!==null;
+    const kidsPrimary=production?this.kidsOriginalPrimary(movie,group):null;
+    if(kidsPrimary&&(sourceChoice==='primary'&&!embeddedOnly||sourceChoice==='kids-original')){
+      this.openKidsOriginalPrimary(app,id,movie,kidsPrimary,watchMetadata,generation);return;
+    }
     if(production&&!productionSources.length){app.el().innerHTML='<div class="empty">本片尚无已配置的新版播放线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;}
     const directSources=production?[]:movie.directSources||[];
     const embeddedAlternatives=production?productionSources:movie.embeddedSources||[];
@@ -542,6 +576,7 @@ window.MovieClassroom = {
     embedButton.onclick=()=>{this.cleanup();this.renderWatch(app,id,'primary','embed');};
     const primaryDirect=lines.querySelector(':scope > button');
     if(!production)(primaryDirect||heading).after(embedButton);
+    if(kidsPrimary){const original=document.createElement('button');original.type='button';original.className='btn secondary';original.textContent='26E · 原分集主源';original.onclick=()=>{this.cleanup();this.renderWatch(app,id,'kids-original').catch(()=>{});};lines.append(original);}
     const cloudTmdb = Number(movie.tmdbId || movie.directRuleMetadata?.tmdb_id);
     if(desktopWeb&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv'&&Number.isSafeInteger(cloudTmdb)&&cloudTmdb>0){
       const cloudButton=document.createElement('button');cloudButton.type='button';cloudButton.className='btn secondary';cloudButton.textContent='云端解析源';cloudButton.dataset.movieCloudSource='true';
