@@ -27,14 +27,57 @@ window.VideoStudyCatalog=(()=>{
  function showLesson(app,path){if(!validPath(path))throw Error("课程路径不合法");app.el().classList.add("video-study-shell");app.el().innerHTML='<iframe class="video-study-frame" title="视频精学" allow="autoplay; fullscreen; picture-in-picture; microphone" allowfullscreen></iframe>';app.el().querySelector("iframe").src="/assets/video-study/?embed=1&lesson="+encodeURIComponent(path)}
  const dur=n=>n>0?Math.floor(n/60)+":"+String(n%60).padStart(2,"0"):"";
  const safeCover=s=>{try{const u=new URL(s,location.origin);return u.protocol==="https:"&&s?u.href:""}catch{return ""}};
+ // Explicit series metadata takes priority; BV grouping is a fallback only.
+ function groups(items){
+  const map=new Map();
+  for(const x of items){
+   if(x.status!=="published")continue;
+   const explicit=/^[a-z0-9_-]{1,100}$/.test(x.series_id||"");
+   const bv=/^BV[0-9A-Za-z]{10}$/.test(x.bvid||"")?x.bvid:null;
+   const key=explicit?"s-"+x.series_id:bv?"bv-"+bv:"c-"+x.id;
+   if(!map.has(key))map.set(key,{id:key,episodes:[]});
+   map.get(key).episodes.push(x);
+  }
+  return [...map.values()].map(g=>{
+   g.episodes.sort((a,b)=>(Number(a.episode_number)||Number(a.bili_page)||1)-(Number(b.episode_number)||Number(b.bili_page)||1)||(Number(a.segment_start_ms)||0)-(Number(b.segment_start_ms)||0)||(Number(a.sort_order)||0)-(Number(b.sort_order)||0)||a.id.localeCompare(b.id));
+   const x=g.episodes[0];
+   return {...g,title_zh:x.series_title_zh||x.title_zh||x.title_en,title_en:x.series_title_en||x.title_en||"",cover_url:x.series_cover_url||x.cover_url,category:x.category,featured:g.episodes.some(e=>e.featured)};
+  });
+ }
+ const groupHref=g=>"#/video-study/series/"+encodeURIComponent(g.id);
+ const lessonHref=x=>"#/video-study/lesson/"+encodeURIComponent(x.id);
+ function completion(x){try{const state=JSON.parse(localStorage.getItem("vs-v1-state:"+catalogueScope()+":"+x.id)||"null");const s=state?.items?.lastSummary?.v;return !!(s?.total>0&&s.passed===s.total)}catch{return false}}
+ function visited(g){try{return localStorage.getItem("vs-series-last:"+catalogueScope()+":"+g.id)}catch{return null}}
+ function remember(row,items){const g=groups(items).find(g=>g.episodes.some(e=>e.id===row.id));if(g)try{localStorage.setItem("vs-series-last:"+catalogueScope()+":"+g.id,row.id)}catch{}}
+ function nextEpisode(id){const g=groups(cachedRows()).find(g=>g.episodes.some(e=>e.id===id));if(!g)return null;return g.episodes[g.episodes.findIndex(e=>e.id===id)+1]||null}
+ function cardCover(x){const cover=document.createElement("div");cover.className="vs-cover";const src=safeCover(x.cover_url);if(src){const im=new Image();im.loading="lazy";im.alt="";im.src=src;im.onerror=()=>{im.remove();cover.prepend(document.createTextNode("视频精学"))};cover.append(im)}else cover.textContent="视频精学";return cover}
+ async function seriesPage(app,id,route){
+  app.el().innerHTML='<section class="vs-catalog"><header><h1>系列选集</h1><a href="#/video-study">返回大厅</a></header><div role="status">正在读取系列…</div></section>';
+  let items;try{items=await rows()}catch{if(location.hash===route)app.el().querySelector('[role="status"]').textContent="系列暂不可用，请返回大厅重试";return}
+  if(route!==location.hash)return;
+  const g=groups(items).find(g=>g.id===id);
+  if(!g){app.el().querySelector('[role="status"]').textContent="系列暂无已上架课程";return}
+  const root=app.el().querySelector(".vs-catalog");root.querySelector('[role="status"]').remove();
+  const hero=document.createElement("div");hero.className="vs-series-hero";const info=document.createElement("div");const n=g.episodes.filter(completion).length;
+  info.innerHTML="<h2>"+esc(g.title_zh)+"</h2><p>"+esc(g.title_en)+"</p><p>已完成 "+n+" / "+g.episodes.length+" 集</p>";
+  const current=g.episodes.find(x=>x.id===visited(g)&&!completion(x))||g.episodes.find(x=>!completion(x))||g.episodes[0];
+  const resume=document.createElement("a");resume.className="vs-series-resume";resume.href=lessonHref(current);resume.textContent=n===g.episodes.length?"重新学习":"继续学习";info.append(resume);hero.append(cardCover(g),info);root.append(hero);
+  const h=document.createElement("h2");h.textContent="全部选集";root.append(h);const list=document.createElement("div");list.className="vs-episodes";
+  g.episodes.forEach((x,i)=>{const a=document.createElement("a");a.className="vs-episode";a.href=lessonHref(x);const no=x.episode_number||x.bili_page||i+1;a.innerHTML='<span class="vs-episode-no">'+String(no).padStart(2,"0")+'</span><span class="vs-episode-title"><strong>'+esc(x.title_zh||x.title_en)+'</strong><small>'+esc(x.title_en||"")+'</small></span><span>'+esc(completion(x)?"已完成":dur(x.duration_seconds)||"开始学习")+'</span>';a.addEventListener("pointerdown",()=>prefetchLesson(x),{passive:true});list.append(a)});root.append(list);
+ }
  async function render(app,mode,id){const route=location.hash;
   if(mode==="admin")return admin(app);
-  if(mode==="lesson"||mode==="preview"){const isPreview=mode==="preview"&&cloud()?.isAdmin?.();let row;try{const fresh=!isPreview&&freshRows();if(!fresh){app.el().innerHTML='<div class="vs-route-loading" role="status"><span class="vs-loading-spinner"></span></div>'}const r=fresh||await rows(!!isPreview);if(route!==location.hash)return;row=r.find(x=>x.id===id)}catch(e){if(route===location.hash)app.el().innerHTML='<p class="vs-empty">课程暂时无法打开。<a href="#/video-study">返回课程大厅</a></p>';return}if(!row||(!isPreview&&(row.status!=="published"||(row.registry==="r2"&&catalogSnapshot?.registryOK===false)))){app.el().innerHTML='<p class="vs-empty">'+(catalogIssue?"课程目录暂未完整读取，请返回重试。":"课程尚未上架或已下架。")+'<a href="#/video-study">返回课程大厅</a></p>';return}if(!isPreview)prefetchLesson(row);return showLesson(app,row.course_path)}
+  if(mode==="series")return seriesPage(app,id,route);
+  if(mode==="lesson"||mode==="preview"){const isPreview=mode==="preview"&&cloud()?.isAdmin?.();let row;try{const fresh=!isPreview&&freshRows();if(!fresh){app.el().innerHTML='<div class="vs-route-loading" role="status"><span class="vs-loading-spinner"></span></div>'}const r=fresh||await rows(!!isPreview);if(route!==location.hash)return;row=r.find(x=>x.id===id)}catch(e){if(route===location.hash)app.el().innerHTML='<p class="vs-empty">课程暂时无法打开。<a href="#/video-study">返回课程大厅</a></p>';return}if(!row||(!isPreview&&(row.status!=="published"||(row.registry==="r2"&&catalogSnapshot?.registryOK===false)))){app.el().innerHTML='<p class="vs-empty">'+(catalogIssue?"课程目录暂未完整读取，请返回重试。":"课程尚未上架或已下架。")+'<a href="#/video-study">返回课程大厅</a></p>';return}if(!isPreview){prefetchLesson(row);remember(row,cachedRows())}return showLesson(app,row.course_path)}
   app.el().innerHTML='<section class="vs-catalog"><header><h1>视频精学</h1>'+ (cloud()?.isAdmin?.()?'<a href="#/video-study/admin">课程管理</a>':'')+'</header><div class="vs-admin-actions"><input id="vsSearch" type="search" placeholder="搜索中英文课程"><select id="vsLevel">'+levels.map(l=>'<option>'+l+'</option>').join("")+'</select></div><div class="vs-filter" id="vsFilter"></div><div class="vs-list" id="vsList" aria-busy="true"><div class="vs-skeleton"><i></i><span></span></div><div class="vs-skeleton"><i></i><span></span></div></div><div id="vsCatalogStatus" role="status"></div></section>';
   const root=app.el(),list=root.querySelector("#vsList"),filter=root.querySelector("#vsFilter"),search=root.querySelector("#vsSearch"),level=root.querySelector("#vsLevel");let cat=categories[0],items=cachedRows(),ready=!!freshRows()||items.length>0;const catalogStatus=root.querySelector("#vsCatalogStatus");
-  function draw(){if(!ready)return;list.setAttribute("aria-busy","false");const term=search.value.trim().toLowerCase();let matched=items.filter(x=>(cat===categories[0]||cat===categories[1]||x.category===cat)&&(level.value===levels[0]||x.cefr===level.value)&&(!term||(x.title_zh+" "+x.title_en).toLowerCase().includes(term)));if(cat===categories[1])matched.sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||"")));else if(cat===categories[0])matched.sort((a,b)=>Number(b.featured)-Number(a.featured)||a.sort_order-b.sort_order);
+  function draw(){if(!ready)return;list.setAttribute("aria-busy","false");const term=search.value.trim().toLowerCase();let matched=items.filter(x=>(cat===categories[0]||cat===categories[1]||x.category===cat)&&(level.value===levels[0]||x.cefr===level.value)&&(!term||[x.title_zh,x.title_en,x.series_title_zh,x.series_title_en,x.bvid].join(" ").toLowerCase().includes(term)));if(cat===categories[1])matched.sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||"")));else if(cat===categories[0])matched.sort((a,b)=>Number(b.featured)-Number(a.featured)||a.sort_order-b.sort_order);
     list.replaceChildren();if(!matched.length){list.textContent="暂无符合条件的已上架课程";return}
-    for(const x of matched){const a=document.createElement("a");a.className="vs-item";a.href="#/video-study/lesson/"+encodeURIComponent(x.id);a.addEventListener("pointerdown",()=>{if(freshRows())prefetchLesson(x)},{passive:true});a.addEventListener("focus",()=>{if(freshRows())prefetchLesson(x)});const cover=document.createElement("div");cover.className="vs-cover";const src=safeCover(x.cover_url);if(src){const im=new Image();im.loading="lazy";im.alt="";im.src=src;im.onerror=()=>{im.remove();cover.prepend(document.createTextNode("视频精学"))};cover.append(im)}else cover.textContent="视频精学";if(x.duration_seconds){const time=document.createElement("span");time.textContent=dur(x.duration_seconds);cover.append(time)}const detail=document.createElement("div");detail.innerHTML='<strong>'+esc(x.title_zh||x.title_en)+'</strong><small>'+esc(x.title_en)+'</small><span class="vs-level '+(/^[BC]/.test(x.cefr)?"intermediate":"")+'">'+esc(x.cefr)+'</span> <small>'+esc(x.category)+'</small>';a.append(cover,detail);list.append(a)}
+    list.classList.add("vs-series-grid");
+    const matchingIds=new Set(matched.map(x=>x.id)),allGroups=groups(items).filter(g=>g.episodes.some(x=>matchingIds.has(x.id)));
+    const order=new Map(matched.map((x,i)=>[x.id,i]));allGroups.sort((a,b)=>Math.min(...a.episodes.map(x=>order.get(x.id)??Infinity))-Math.min(...b.episodes.map(x=>order.get(x.id)??Infinity)));
+    for(const g of allGroups){const a=document.createElement("a");a.className="vs-item vs-series-card";a.href=groupHref(g);const detail=document.createElement("div");const done=g.episodes.filter(completion).length;detail.innerHTML='<strong>'+esc(g.title_zh)+'</strong><small>'+esc(g.title_en)+'</small><small>'+g.episodes.length+' 集 · 已完成 '+done+' 集</small>';const progress=document.createElement("progress");progress.max=g.episodes.length;progress.value=done;progress.setAttribute("aria-label","系列学习进度");detail.append(progress);a.append(cardCover(g),detail);list.append(a)}
+
   }
   for(const c of categories){const b=document.createElement("button");b.textContent=c;b.classList.toggle("active",c===cat);b.onclick=()=>{cat=c;for(const n of filter.children)n.classList.toggle("active",n===b);draw()};filter.append(b)}
   search.oninput=draw;level.onchange=draw;
@@ -125,5 +168,5 @@ window.VideoStudyCatalog=(()=>{
  $("vsPreview").onclick=()=>{if(busy)return;const old=items.find(x=>x.id===field("existing").value);if(old&&old.course_path===field("course_path").value){location.hash="#/video-study/preview/"+old.id;return}if(old?.status==="published"){say("当前有已上架版本。请明确保存草稿或审核上架后再预览新版本，避免预览意外下架。");return}save("draft",true)};
  try{await reload();await change();await refreshTasks()}catch(e){say(e.message||"目录读取失败")}
  }
- return {render};
+ return {render,groups,nextEpisode,lessonHref};
 })();

@@ -13,3 +13,6 @@
 审核：语法、词汇与原文有实质关联；测验答案准确；翻译完整；不伪造 CEFR 或词频来源；明确授权；禁止把未核实素材推送到发布队列。
 ## 发布状态
 以 Actions artifact video-study-publish-<run_id> 中 published_verified / already_published_verified 与 R2 索引为证据。仅提交 outbox 不代表已发布。
+
+## 系列及电影分集（向后兼容）
+继续使用 catalog-v2.json，不增加新目录、不修改旧课程 ID。审核 outbox 可选字段：series_id（稳定小写 ID）、series_title_zh、series_title_en、series_cover_url、episode_number（正整数，同系列唯一）、segment_start_ms / segment_end_ms（同一视频的绝对毫秒区间，须在字幕空隙划分）。每一集必须使用独立 course_id 与 source task；BV 多 P 自动记录 bvid / bili_page，跨 BV 合集请使用相同显式 series_id。影片分段仅保留完整落在区间的英文 cue，中文按区间截取；词汇、语法、测验应以分段后的 cue_00001 起始编号编制，时间轴保持视频绝对时间。原课程无需迁移，缺系列信息的课程单独成组。选择“播放本集”按区间播放；原生播放器手动拖动不视为硬性剪辑。发布流程自动更新目录，后续新增分集不需要部署。此前“长视频分段教学尚未实现”仅适用于旧版本。本地完成状态来自现有 lastSummary；不新增数据库表，跨设备系列聚合暂未实现。

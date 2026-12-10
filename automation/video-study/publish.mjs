@@ -19,8 +19,19 @@ export async function fetchSource(url,digest,http=fetch){
  const manifest=validateManifest(JSON.parse(raw)),en=validateTrack(await get(manifest.tracks.en.url),manifest.tracks.en,'en'),zh=manifest.tracks.zh?validateTrack(await get(manifest.tracks.zh.url),manifest.tracks.zh,'zh'):[];
  return {manifest,en,zh};
 }
+export function seriesMetadata(out,meta){
+ const v=meta.video||{},m=String(v.url||"").match(/\/video\/(BV[0-9A-Za-z]{10})(?:[/?#]|$)/);
+ const result={};if(v.type==="bilibili"&&m){result.bvid=m[1];result.bili_page=Number(new URL(v.url).searchParams.get("p"))||1}
+ if(out.series_id!==undefined){if(typeof out.series_id!=="string"||!(/^[a-z0-9_-]{1,100}$/).test(out.series_id)||typeof out.series_title_zh!=="string"||!out.series_title_zh.trim()||out.series_title_zh.length>180||!Number.isInteger(out.episode_number)||out.episode_number<1||out.episode_number>10000)throw Error("Invalid series metadata");result.series_id=out.series_id;result.series_title_zh=out.series_title_zh.trim();result.episode_number=out.episode_number;
+ if(out.series_title_en!==undefined){if(typeof out.series_title_en!=="string"||out.series_title_en.length>180)throw Error("Invalid series English title");result.series_title_en=out.series_title_en.trim()}
+ if(out.series_cover_url!==undefined){if(typeof out.series_cover_url!=="string"||!(/^(https:\/\/|\/data\/)/).test(out.series_cover_url)||out.series_cover_url.length>2000)throw Error("Invalid series cover");result.series_cover_url=out.series_cover_url}}
+ if(out.segment_start_ms!==undefined||out.segment_end_ms!==undefined){if(!result.series_id||!Number.isInteger(out.segment_start_ms)||!Number.isInteger(out.segment_end_ms)||out.segment_start_ms<0||out.segment_end_ms<=out.segment_start_ms||out.segment_end_ms>86400000||(meta.duration_seconds>0&&out.segment_end_ms>meta.duration_seconds*1000+1000))throw Error("Invalid episode segment");result.segment_start_ms=out.segment_start_ms;result.segment_end_ms=out.segment_end_ms}
+ return result;
+}
 export function buildCourse(out,source){
- const {manifest:m,en,zh}=source;
+ const {manifest:m}=source;let {en,zh}=source;
+ const series=seriesMetadata(out,m.meta);
+ if(series.segment_start_ms!==undefined){const a=series.segment_start_ms,b=series.segment_end_ms;en=en.filter(c=>c.start_ms>=a&&c.end_ms<=b);zh=zh.filter(c=>c.start_ms<b&&c.end_ms>a).map(c=>({...c,start_ms:Math.max(a,c.start_ms),end_ms:Math.min(b,c.end_ms)}));if(!en.length)throw Error("Episode segment contains no complete English cues")}
  if(out?.schemaVersion!==1||out.reviewStatus!=='approved'||out.authorized!==true||out.task_id!==m.task_id||out.course_id!==m.meta.course_id||!levels.includes(out.cefr)||!String(out.reviewNotes||'').trim())throw Error('Reviewed GPT outbox is required');
  // Source English and original Chinese are reconstructed from the verified
  // Pone assets, never from the GitHub outbox. Stable IDs refer to English cues.
@@ -35,7 +46,7 @@ export function buildCourse(out,source){
  if(words.some(w=>!w.id||!w.meaning_zh||!['high','medium','low','unknown'].includes(w.frequency))||grammar.some(g=>!g.point_id)||quiz.some(q=>!q.id))throw Error('Incomplete teaching item');
  if(out.grammar_reference_version===1&&grammar.some(g=>typeof g.curriculum_point_id!=='string'||!g.curriculum_point_id.trim()||typeof g.curriculum_point_name!=='string'||!g.curriculum_point_name.trim()||typeof g.explanation_zh!=='string'||!g.explanation_zh.trim()))throw Error('Grammar point requires reviewed curriculum point ID, name and explanation');
  const media=m.meta.video.type==='bilibili'?{bilibili_url:m.meta.video.url}:{video_url:m.meta.video.url};
- const pack=C.validate({schemaVersion:'1.0',status:'published',course:{id:m.meta.course_id,title_zh:out.title_zh||m.meta.title_zh,title_en:out.title_en||m.meta.title_en,cefr:out.cefr,series:'视频精学',category:m.meta.category},media,subtitles,words,grammar,quiz,quiz_fallbacks,source:{task_id:m.task_id,manifest_url:out.source_url,manifest_sha256:out.source_sha256},review:{status:'approved',notes:out.reviewNotes}});
+ const pack=C.validate({schemaVersion:'1.0',status:'published',course:{id:m.meta.course_id,title_zh:out.title_zh||m.meta.title_zh,title_en:out.title_en||m.meta.title_en,cefr:out.cefr,series:series.series_title_zh||'视频精学',category:m.meta.category,...series},media:{...media,...(series.segment_start_ms!==undefined?{segment_start_ms:series.segment_start_ms,segment_end_ms:series.segment_end_ms}:{})},subtitles,words,grammar,quiz,quiz_fallbacks,source:{task_id:m.task_id,manifest_url:out.source_url,manifest_sha256:out.source_sha256},review:{status:'approved',notes:out.reviewNotes}});
  for(const c of subtitles){if(!Array.isArray(c.highlights)||c.highlights.length>1||(c.highlights.length&&!C.getHighlight(c,words)))throw Error('Invalid word highlight '+c.id)}
  const finalZh=zh.length?zh:subtitles.map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c.zh}));
  const tracks={en:{language:'en',cues:en},zh:{language:'zh',cues:finalZh,origin:zh.length?'source':'gpt_translation'}};
@@ -47,6 +58,7 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date()}){
  if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
  const source=await fetchSource(out.source_url,out.source_sha256,http),built=buildCourse(out,source);
  const oldRaw=await store.get(INDEX),index=parseIndex(oldRaw),old=index.courses.find(c=>c.id===out.course_id);
+ const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
  if(old&&old.course_path!==built.path&&out.expected_previous_path!==old.course_path)throw Error('Existing course revision differs; explicit expected_previous_path required');
  if(old&&old.course_path===built.path){
   for(const o of built.objects){if(await store.get(o.key)!==o.body)throw Error('Existing revision readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
@@ -54,7 +66,7 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date()}){
   return {status:'already_published_verified',task_id:out.task_id,path:built.path,course_id:out.course_id};
  }
  for(const o of built.objects){const prior=await store.get(o.key);if(prior!==null&&prior!==o.body)throw Error('Immutable revision conflict');if(prior===null)await store.put(o.key,o.body);if(await store.get(o.key)!==o.body)throw Error('R2 readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
- const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:meta.duration_seconds,course_path:built.path,featured:old?.featured||false,sort_order:old?.sort_order||0,status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
+ const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:out.segment_start_ms!==undefined?Math.ceil((out.segment_end_ms-out.segment_start_ms)/1000):meta.duration_seconds,...seriesMetadata(out,meta),course_path:built.path,featured:old?.featured||false,sort_order:old?.sort_order||0,status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
  if(oldRaw!==null){const backup='data/video-study/backups/catalog-'+sha(oldRaw).slice(0,20)+'.json';if(await store.get(backup)===null)await store.put(backup,oldRaw);if(await store.get(backup)!==oldRaw)throw Error('Catalog backup verification failed')}
  if(await store.get(INDEX)!==oldRaw)throw Error('Catalog changed during publication; retry');
  const next=JSON.stringify({schemaVersion:1,courses:[...index.courses.filter(c=>c.id!==row.id),row]});
