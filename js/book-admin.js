@@ -161,6 +161,6 @@ window.BookAdmin = {
     };
     drawShelf();
     preview();
-    const note=document.createElement('p');note.className='muted';note.textContent='维护期间家长上传及修改审核、作品徽章关联正在迁移；已有书籍与个人记录保留。';app.el().querySelector('.book-admin').append(note);
+    await window.BookCommunity.renderReviews(app,app.el().querySelector('.book-admin'));
   }
 };

@@ -6,8 +6,9 @@ export function applyPublic(kind,current,request){
  const data=structuredClone(current.data);
  if(kind==='reading'){
   validateReading(data);
-  if(request.operation==='upsert'){
+  if(['upsert','create'].includes(request.operation)){
    const row=request.row,old=data.rows.find(x=>x.id===row.id);
+   if(request.operation==='create'&&old)throw Error('Book ID already published');
    if(old&&old.content_kind!==row.content_kind)throw Error('Cannot change book identity/category');
    if(data.shelf.some(x=>x.id===row.id&&x.deleted))throw Error('Hidden resource requires explicit restoration');
    if(data.rows.some(x=>x.id!==row.id&&x.content_kind===row.content_kind&&(x.source_url===row.source_url||normalize(x.title)===normalize(row.title)||normalize(row.title_zh)&&normalize(x.title_zh)===normalize(row.title_zh))))throw Error('Duplicate book identity or source');

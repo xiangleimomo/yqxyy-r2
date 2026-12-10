@@ -60,7 +60,7 @@ export function publicRequest(kind,r){
    const v={id:x.id};if(Object.hasOwn(x,'deleted')){if(typeof x.deleted!=='boolean')throw Error('Invalid shelf visibility');v.deleted=x.deleted}if(Object.hasOwn(x,'sort_order')){if(!Number.isSafeInteger(x.sort_order))throw Error('Invalid shelf order');v.sort_order=x.sort_order}return v});
   return {...base,rows};
  }
- if(kind==='reading'&&r.operation==='upsert'){
+ if(kind==='reading'&&['upsert','create'].includes(r.operation)){
   const x=r.row;
   if(!x||!bookId(x.id)||!['book','magazine'].includes(x.content_kind)||!/^https:\/\/u\.pone\.rs\/[A-Za-z0-9]+\.pdf$/.test(x.source_url||''))throw Error('Invalid public book or PDF URL');
   const row={id:x.id,content_kind:x.content_kind,title:string(x.title,180,true),title_zh:string(x.title_zh||'',180),level:string(x.level||'',40),description:string(x.description||'',1000),source_url:x.source_url,cover_url:x.cover_url?https(x.cover_url):'',updated_at:date(x.updated_at)};

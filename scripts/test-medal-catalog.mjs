@@ -6,10 +6,9 @@ let items;
 const fetcher=async(url,options)=>{
  if(url.endsWith('/auth/v1/user'))return Response.json({id:'user'});
  if(url.endsWith('/rpc/sf_medals'))return Response.json(options.headers.authorization.includes('admin')?{admin:true,role:'parent'}:{admin:false,role:'parent'});
- if(url==='https://yqxyy.netlify.app/data/medal-resources.json')return Response.json(resources);
+ if(url==='https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/data/medal-resources.json')return Response.json(resources);
  if(url.endsWith('/rpc/sf_medals_service')){assert.equal(options.headers.apikey,'private-server-key');items=JSON.parse(options.body).p_payload.items;return Response.json({ok:true});}
- if(url.includes('/story_books?'))return Response.json([{id:'new-magazine',title:'新期刊',content_kind:'magazine'}]);
- if(url.includes('/story_book_shelf?'))return Response.json([]);throw Error('Unexpected request');
+ if(url.endsWith('/data/reading/v2/index.json'))return Response.json({schemaVersion:2,data:{rows:[{id:'new-magazine',title:'新期刊',content_kind:'magazine'}],shelf:[]}});throw Error('Unexpected request');
 };
 assert.equal((await handleMedalCatalog(new Request('https://relay.test',{method:'POST'}),{env,fetcher})).status,401);
 assert.equal((await handleMedalCatalog(request({key:'series:test',include_episodes:true}),{env,fetcher})).status,403);

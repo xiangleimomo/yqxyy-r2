@@ -3,7 +3,7 @@
 window.ContentAdmin={
  async call(action,payload={},timeout=30000){
   const cloud=window.SFCloud,config=window.STORYFOX_SUPABASE;
-  if(!cloud?.isAdmin?.()||!cloud.client||!config?.url||!config.publishableKey)throw Error('仅管理员可提交公开资源');
+  if(!cloud?.client||!cloud.user||(!cloud.isAdmin?.()&&action!=='submit_owned_book')||!config?.url||!config.publishableKey)throw Error('请登录具有相应内容权限的账号');
   const uid=cloud.user?.id,session=await cloud.client.auth.getSession();
   if(session.error||!session.data.session?.access_token)throw Error('管理员登录已过期');
   const r=await fetch(config.url+'/functions/v1/content-admin-inbox',{method:'POST',headers:{apikey:config.publishableKey,Authorization:'Bearer '+session.data.session.access_token,'Content-Type':'application/json'},body:JSON.stringify({action,...payload}),signal:AbortSignal.timeout(timeout)});

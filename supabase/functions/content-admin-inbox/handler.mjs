@@ -1,5 +1,6 @@
 import {intake,isHash,PREFIX,sourceRecord} from './protocol.mjs';
 import {sourceTask,makeManifest,sha,isPone,boundedText} from './source-protocol.mjs';
+import {submitOwnedBook,reviewBook} from './owned-books.mjs';
 export function makeHandler({env,store,fetcher=fetch}){
  const allowed=new Set(['https://yqxxyy.netlify.app','https://yqxyy-r2.netlify.app','https://yqxyy.netlify.app']);
  return async req=>{
@@ -12,9 +13,13 @@ export function makeHandler({env,store,fetcher=fetch}){
   if(!/^Bearer \S+$/.test(authorization))return json({error:'请登录'},401);
   try{
    const r=await fetcher(env('SUPABASE_URL')+'/auth/v1/user',{headers:{authorization,apikey:env('SUPABASE_ANON_KEY')},signal:AbortSignal.timeout(10000)});
-   if(!r.ok||(await r.json()).app_metadata?.site_admin!==true)return json({error:'仅管理员可提交内容'},403);
+   if(!r.ok)return json({error:'登录已失效'},401);
+   const user=await r.json();
    const text=await boundedText(new Response(req.body,{headers:req.headers}),4*1024*1024);
    const d=JSON.parse(text);
+   if(d.action==='submit_owned_book')return json(await submitOwnedBook({env,fetcher,store,user,authorization,request:d.request}));
+   if(user.app_metadata?.site_admin!==true)return json({error:'仅管理员可提交内容'},403);
+   if(d.action==='review_book')return json(await reviewBook({env,fetcher,store,user,request:d.request}));
    if(d.action==='status'){
     if(!isHash(d.id))throw Error('Invalid request ID');
     const raw=await store.get(PREFIX+'receipts/'+d.id+'.json');

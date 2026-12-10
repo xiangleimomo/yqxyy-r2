@@ -98,6 +98,7 @@ window.BookCommunity = {
     app.el().innerHTML = `${window.BookReader.readingNavigation()}<section class="book-admin"><h1>上传${label}</h1><p>上传者：${e(access.nickname)}。发布后不能自行修改或删除，可提交管理员审核申请。</p><form id="parentBookForm"><label>${label}名称<input name="title" required maxlength="180"></label><label>中文名称（可选）<input name="title_zh" maxlength="180"></label><button type="button" class="btn secondary" id="checkBookDuplicate">先检索已有资源</button><div id="bookDuplicateResults"></div><label>分级<input name="level" maxlength="40"></label><label>简介<textarea name="description" maxlength="1000"></textarea></label>${[['pdf','PDF '+label,'application/pdf,.pdf'],['audio','配套音频（可选）','audio/mpeg,audio/mp4,audio/ogg,audio/wav,.mp3,.m4a,.aac'],['video','配套视频（可选）','video/mp4,video/webm,video/quicktime']].map(([kind,label,accept]) => `<fieldset><legend>${label}</legend><input type="file" name="${kind}_file" accept="${accept}"><button type="button" class="btn secondary" data-upload="${kind}">上传${kind === 'pdf' ? label : kind === 'audio' ? '音频' : '视频'}</button><label>已有${kind === 'pdf' ? ' PDF' : kind === 'audio' ? '音频' : '视频'}链接（可选）<input type="url" name="${kind}_link" placeholder="https://..."></label><input type="hidden" name="${kind}_url"></fieldset>`).join('')}<p class="muted">可以上传文件，也可以填写已有的文件直链；PDF 链接需为本站支持的 PDF 直链。</p><label>另选封面（可选）<input name="cover_file" type="file" accept="image/jpeg,image/png,image/webp"></label>${window.SFMedals.uploadFields()}<div id="parentBookPreview"></div><p id="parentBookStatus" role="status" aria-live="polite"></p><button class="btn" id="parentBookPublish">核对后发布</button></form></section>`;
     const form = app.el().querySelector('#parentBookForm'), field = name => form.elements.namedItem(name), status = form.querySelector('#parentBookStatus');
     let cover = '', busy = false, confirmed = '', coverVersion = 0;
+    const bookId='book-'+crypto.randomUUID();
     const signature = () => field('title').value.trim() + '\n' + field('title_zh').value.trim();
     const lock = value => { busy = value; for (const input of form.querySelectorAll('button,input,textarea')) input.disabled = value; };
     const preview = () => { form.querySelector('#parentBookPreview').innerHTML = `${cover ? `<img src="${e(cover)}" alt="封面预览">` : ''}<strong>${e(field('title_zh').value || field('title').value)}</strong><span>上传者：${e(access.nickname)}</span>`; };
@@ -132,11 +133,14 @@ window.BookCommunity = {
         lock(true);
         if (!window.BookAdmin.validPdf(field('pdf_url').value.trim())) throw new Error('请上传有效 PDF，或填写本站支持的 PDF 直链。');
         if (confirmed !== signature()) await check();
-        const badgeAssets=await window.SFMedals.uploadWorkImages(form,status);
+        if(field('badge_images')?.files?.length)throw Error('请先完成书目发布，作品徽章在正式上架后单独关联。');
         cover=await this.publishCover(cover,status);
-        const payload = { content_kind:base==='#/magazines'?'magazine':'book', title: field('title').value.trim(), title_zh: field('title_zh').value.trim(), level: field('level').value.trim(), description: field('description').value.trim(), source_url: field('pdf_url').value.trim(), audio_url: field('audio_url').value.trim(), video_url: field('video_url').value.trim(), cover_url: cover, duplicate_confirmed: confirmed === signature(), badge_assets:badgeAssets, badge_rights_confirmed:field('badge_rights').checked };
+        const payload = { content_kind:base==='#/magazines'?'magazine':'book', title: field('title').value.trim(), title_zh: field('title_zh').value.trim(), level: field('level').value.trim(), description: field('description').value.trim(), source_url: field('pdf_url').value.trim(), audio_url: field('audio_url').value.trim(), video_url: field('video_url').value.trim(), cover_url: cover, duplicate_confirmed: confirmed === signature(), badge_assets:[], badge_rights_confirmed:false };
         for (const key of ['audio_url','video_url']) if (payload[key]) { const url = new URL(payload[key]); if (url.protocol !== 'https:' || url.username || url.password) throw new Error('音视频请使用不含账号密码的 HTTPS 直链。'); }
-        await this.rpc('publish', payload); window.PublicCatalog?.preferLive(['books','magazines']); location.hash = base+'/mine/uploads';
+        if(!window.confirm('确认本书及配套素材具有公开使用授权，并提交 GitHub Actions 发布？'))return;
+        const index=await window.ContentAdmin.publicIndex('reading');
+        const result=await window.ContentAdmin.call('submit_owned_book',{request:{authorized:true,expected_version:index.version,row:{...payload,id:bookId,updated_at:new Date().toISOString()}}});
+        status.textContent=window.ContentAdmin.pendingText(result);
       } catch (error) { status.textContent = '发布未完成：' + error.message; } finally { lock(false); }
     };
   },
@@ -201,9 +205,17 @@ window.BookCommunity = {
     const books = await window.BookReader.shelfLibrary(app,true), e = value => this.e(app,value);
     const pending=data.filter(row=>books.some(book=>book.id===row.book_id));
     const section = document.createElement('section'); section.className = 'book-review-list';
-    section.innerHTML = `<h2>家长修改／删除申请 · ${pending.length}</h2>${pending.map(row => { const book = books.find(book => book.id===row.book_id); return `<article data-request="${e(row.id)}"><h3>${e(book?.titleZh || book?.title || row.book_id)}</h3><p>上传者：${e(book?.uploaderNickname)} · ${row.kind==='delete'?'申请删除':'申请修改'}</p><p>${e(row.reason)}</p>${row.kind==='edit'?`<pre>${e(JSON.stringify(row.changes,null,2))}</pre>`:''}<label>审核说明<input name="note" maxlength="1000"></label><button type="button" data-approve="true">通过并生效</button> <button type="button" data-approve="false">拒绝</button><p role="status"></p></article>`; }).join('') || '<p>暂无待审核申请。</p>'}`;
+    section.innerHTML = `<h2>家长修改／删除申请 · ${pending.length}</h2>${pending.map(row => { const book = books.find(book => book.id===row.book_id); return `<article data-request="${e(row.id)}"><h3>${e(book?.titleZh || book?.title || row.book_id)}</h3><p>上传者：${e(book?.uploaderNickname)} · ${row.kind==='delete'?'申请删除':'申请修改'}</p><p>${e(row.reason)}</p>${row.kind==='edit'?`<pre>${e(JSON.stringify(row.changes,null,2))}</pre>`:''}<label>审核说明<input name="note" maxlength="1000"></label>${row.publication_request_id?'<button type="button" data-approve="true">核验发布回执</button>':'<button type="button" data-approve="true">通过并提交发布</button> <button type="button" data-approve="false">拒绝</button>'}<p role="status"></p></article>`; }).join('') || '<p>暂无待审核申请。</p>'}`;
     host.append(section);
-    section.querySelectorAll('[data-approve]').forEach(button => button.onclick = async () => { const article = button.closest('[data-request]'); article.querySelectorAll('button').forEach(node => { node.disabled=true; }); try { await this.rpc('review',{request_id:article.dataset.request,approve:button.dataset.approve==='true',note:article.querySelector('input').value.trim()}); window.PublicCatalog?.preferLive(['books','magazines']); article.replaceChildren(document.createTextNode('审核已完成。')); } catch(error) { article.querySelector('[role=status]').textContent=error.message; article.querySelectorAll('button').forEach(node=>{node.disabled=false;}); } });
+    section.querySelectorAll('[data-approve]').forEach(button => button.onclick=async()=>{
+      const article=button.closest('[data-request]'),row=pending.find(x=>x.id===article.dataset.request);
+      article.querySelectorAll('button').forEach(node=>node.disabled=true);
+      try{
+        const result=await window.ContentAdmin.call('review_book',{request:{request_id:row.id,approve:button.dataset.approve==='true',finalize:!!row.publication_request_id,note:article.querySelector('input').value.trim()}});
+        if(result.status==='queued'){article.querySelector('[role=status]').textContent=window.ContentAdmin.pendingText(result)+'；发布后刷新审核状态。';article.querySelectorAll('button').forEach(node=>node.disabled=false);}
+        else article.replaceChildren(document.createTextNode('审核已完成：'+result.status));
+      }catch(error){article.querySelector('[role=status]').textContent=error.message;article.querySelectorAll('button').forEach(node=>node.disabled=false);}
+    });
   },
   progressKey(id) { const uid = window.SFCloud?.user?.id; return 'storyfox-pdf-progress:' + (uid ? uid + ':' : '') + id; },
   localProgress(id){const key=this.progressKey(id),stamp=Number(localStorage.getItem(key+':updated')||0);if(!stamp)return null;const uid=window.SFCloud?.user?.id;return {stamp,page:Number(localStorage.getItem(key)||0),cfi:localStorage.getItem('storyfox-book-progress:'+(uid?uid+':':'')+id)||''};},
