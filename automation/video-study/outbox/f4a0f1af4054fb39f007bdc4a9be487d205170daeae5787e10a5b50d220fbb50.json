@@ -1,0 +1,876 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f4a0f1af4054fb39f007bdc4a9be487d205170daeae5787e10a5b50d220fbb50",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep05",
+      "title_zh": "与出版商见面",
+      "title_en": "Meeting the Publisher",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f4a0f1af4054fb39f007bdc4a9be487d205170daeae5787e10a5b50d220fbb50",
+  "course_id": "vs-film-tmdb522478-ep05",
+  "source_sha256": "87fda4fb6a8c7683209cb646e863185ac6bf7ad4f34b2b72b5d1e6f99ff1c86b",
+  "cefr": "A2",
+  "title_zh": "与出版商见面",
+  "title_en": "Meeting the Publisher",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 5,
+  "segment_start_ms": 875162,
+  "segment_end_ms": 1245200,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00007": "你比我想象中还漂亮。——哦。",
+    "cue_00014": "永远冲在最前面。",
+    "cue_00022": "真是太成功了。——哦。",
+    "cue_00042": "……介绍一下我们的出版计划。",
+    "cue_00045": "有气泡的和无气泡的。",
+    "cue_00049": "我喜欢，味道好极了。",
+    "cue_00053": "我们打算先印五千本，",
+    "cue_00064": "因为我们从你的下一本书里看到了很大的潜力。",
+    "cue_00067": "我们对你的书做了一些调查。",
+    "cue_00079": "关于他，我们有两个选项。",
+    "cue_00091": "他是有点淘气，但没什么恶意。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "lovely",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "可爱的；漂亮的",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "lovelier",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lovely",
+        "frq_rank": 3284,
+        "bnc_rank": 1496
+      },
+      "phonetic": "'lʌvli",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3284,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "out front",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "在最前面",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "out front",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "out front"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "triumph",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "巨大的成功",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "triumph",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "triumph",
+        "frq_rank": 4638,
+        "bnc_rank": 3546
+      },
+      "phonetic": "'traiәmf",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4638,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "strategy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "计划；策略",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "strategy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "strategy",
+        "frq_rank": 844,
+        "bnc_rank": 1127
+      },
+      "phonetic": "'strætidʒi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 844,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "sparkling",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有气泡的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "Sparkling",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sparkling",
+        "frq_rank": 9080,
+        "bnc_rank": 7884
+      },
+      "phonetic": "'spɑ:liŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 9080,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "delicious",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "美味的",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00049",
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "surface": "delicious",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "delicious",
+        "frq_rank": 4985,
+        "bnc_rank": 5437
+      },
+      "phonetic": "di'liʃәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4985,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "potential",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "潜力",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "potential",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "potential",
+        "frq_rank": 1260,
+        "bnc_rank": 1438
+      },
+      "phonetic": "pә'tenʃәl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1260,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "research",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "研究；调查",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00067",
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "surface": "research",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "research",
+        "frq_rank": 362,
+        "bnc_rank": 357
+      },
+      "phonetic": "ri'sә:tʃ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 362,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "option",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "选项",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00079",
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "surface": "options",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "option",
+        "frq_rank": 1102,
+        "bnc_rank": 1086
+      },
+      "phonetic": "'ɒpʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1102,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "mischievous",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "淘气的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00091",
+      "cue_ids": [
+        "cue_00091"
+      ],
+      "surface": "mischievous",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mischievous",
+        "frq_rank": 13916,
+        "bnc_rank": 11564
+      },
+      "phonetic": "'mistʃivәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 13916,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "lovely 变比较级时，去 y 加 -ier。than 用来引出比较的另一方。",
+      "pattern": "lovelier + than + 比较对象"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "explanation_zh": "want to 后接动词原形；start by 后接动词-ing，指以某个动作作为开始。",
+      "pattern": "want to start by + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w06",
+        "w08",
+        "w09",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w06",
+          "en": "delicious",
+          "zh": "美味的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "research",
+          "zh": "研究；调查"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "option",
+          "zh": "选项"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "strategy",
+          "zh": "计划；策略"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "他们给彼得列出 two options。这表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有两个可以选的称呼"
+        },
+        {
+          "id": "B",
+          "text": "已经出了两本书"
+        },
+        {
+          "id": "C",
+          "text": "彼得要选两个座位"
+        },
+        {
+          "id": "D",
+          "text": "有两家书店拒绝了"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "option 是可以选择的一种方案。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "服务员用 Sparkling and still 介绍水，对比的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "冷水和热水"
+        },
+        {
+          "id": "B",
+          "text": "有气泡的水和无气泡的水"
+        },
+        {
+          "id": "C",
+          "text": "大杯和小杯"
+        },
+        {
+          "id": "D",
+          "text": "甜的水和咸的水"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "sparkling water 有气泡；still water 没有气泡。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "美味的"
+        },
+        {
+          "id": "B",
+          "text": "吵闹的"
+        },
+        {
+          "id": "C",
+          "text": "明亮的"
+        },
+        {
+          "id": "D",
+          "text": "困难的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "兔子用 delicious 来形容水的味道。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "delicious",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "strategy"
+        },
+        {
+          "id": "B",
+          "text": "strawberry"
+        },
+        {
+          "id": "C",
+          "text": "street"
+        },
+        {
+          "id": "D",
+          "text": "stranger"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "奈杰尔要向比娅介绍出版计划。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "...through our strategy.",
+        "answer": "strategy",
+        "start_char": 15,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 990198,
+        "end_ms": 991484
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "result"
+        },
+        {
+          "id": "B",
+          "text": "resource"
+        },
+        {
+          "id": "C",
+          "text": "reason"
+        },
+        {
+          "id": "D",
+          "text": "research"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "出版商说做过关于这本书的调查。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We've done some research on your book.",
+        "answer": "research",
+        "start_char": 16,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 1066482,
+        "end_ms": 1069725
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“这支新队伍很有潜力。”The new team has great ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "potential"
+        },
+        {
+          "id": "B",
+          "text": "pressure"
+        },
+        {
+          "id": "C",
+          "text": "purpose"
+        },
+        {
+          "id": "D",
+          "text": "patience"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "great potential 表示很大的发展潜力。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“这座花园比我想象的更漂亮。”The garden is ___ than I imagined.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lovely"
+        },
+        {
+          "id": "B",
+          "text": "lovelier"
+        },
+        {
+          "id": "C",
+          "text": "loveliest"
+        },
+        {
+          "id": "D",
+          "text": "more lovelier"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "than 提示比较级，lovely 的比较级是 lovelier。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我们想先读第一章。”We want to start by ___ the first chapter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "read"
+        },
+        {
+          "id": "B",
+          "text": "reads"
+        },
+        {
+          "id": "C",
+          "text": "reading"
+        },
+        {
+          "id": "D",
+          "text": "have read"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "start by 后面接动词-ing。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "strategy：计划；策略。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "strategy",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "strategy",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 strategy 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "计划；策略"
+        },
+        {
+          "id": "B",
+          "text": "可爱的；漂亮的"
+        },
+        {
+          "id": "C",
+          "text": "在最前面"
+        },
+        {
+          "id": "D",
+          "text": "巨大的成功"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "strategy：计划；策略。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00007": [
+      {
+        "word_id": "w01",
+        "surface": "lovelier",
+        "start_char": 14,
+        "end_char": 22
+      }
+    ],
+    "cue_00022": [
+      {
+        "word_id": "w03",
+        "surface": "triumph",
+        "start_char": 4,
+        "end_char": 11
+      }
+    ],
+    "cue_00042": [
+      {
+        "word_id": "w04",
+        "surface": "strategy",
+        "start_char": 15,
+        "end_char": 23
+      }
+    ],
+    "cue_00045": [
+      {
+        "word_id": "w05",
+        "surface": "Sparkling",
+        "start_char": 0,
+        "end_char": 9
+      }
+    ],
+    "cue_00049": [
+      {
+        "word_id": "w06",
+        "surface": "delicious",
+        "start_char": 16,
+        "end_char": 25
+      }
+    ],
+    "cue_00064": [
+      {
+        "word_id": "w07",
+        "surface": "potential",
+        "start_char": 48,
+        "end_char": 57
+      }
+    ],
+    "cue_00067": [
+      {
+        "word_id": "w08",
+        "surface": "research",
+        "start_char": 16,
+        "end_char": 24
+      }
+    ],
+    "cue_00079": [
+      {
+        "word_id": "w09",
+        "surface": "options",
+        "start_char": 12,
+        "end_char": 19
+      }
+    ],
+    "cue_00091": [
+      {
+        "word_id": "w10",
+        "surface": "mischievous",
+        "start_char": 14,
+        "end_char": 25
+      }
+    ]
+  }
+}
