@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "538f50f34d2654aef53c0235cf92a1fa8eb72d8254cb22049b224af4b85788b0",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep03",
+      "title_zh": "上班路过接待台",
+      "title_en": "Arriving at Work",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "538f50f34d2654aef53c0235cf92a1fa8eb72d8254cb22049b224af4b85788b0",
+  "course_id": "vs-film-tmdb585-ep03",
+  "source_sha256": "4671f0086f3c16af2387f32e6af1a19796f614bbc89229da1207e629f816d5b9",
+  "cefr": "A2",
+  "title_zh": "上班路过接待台",
+  "title_en": "Arriving at Work",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 3,
+  "segment_start_ms": 554760,
+  "segment_end_ms": 803240,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "接待员：您好，怪兽电力公司，请稍等。",
+    "cue_00006": "它还是往左歪。",
+    "cue_00010": "喂，别打扰了。你俩会让他分心。",
+    "cue_00015": "您好，怪兽电力公司，请稍等。您好，怪兽电力公司，我帮您接通。",
+    "cue_00018": "——生日快乐。——大眼儿熊，你还记得！",
+    "cue_00025": "大眼儿熊当然订得到。下班见。",
+    "cue_00039": "我没被吓着。我有点过敏。",
+    "cue_00054": "你昨晚没交文件。",
+    "cue_00058": "是。我下次尽量不这么粗心。",
+    "cue_00063": "请助理人员到各自岗位报到。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "hold",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "稍等；别挂电话",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "hold",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hold",
+        "frq_rank": 213,
+        "bnc_rank": 178
+      },
+      "phonetic": "hәuld",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 213,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "lean",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "倾斜",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "leaning",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lean",
+        "frq_rank": 1520,
+        "bnc_rank": 1867
+      },
+      "phonetic": "li:n",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1520,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "wish someone good luck",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "祝某人好运",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "wish you good luck",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "focus",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "专注",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "focus",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "focus",
+        "frq_rank": 688,
+        "bnc_rank": 1918
+      },
+      "phonetic": "'fәukәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 688,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "connect",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "接通",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "connect",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "connect",
+        "frq_rank": 1636,
+        "bnc_rank": 2042
+      },
+      "phonetic": "kә'nekt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1636,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "remember",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "记得",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "remembered",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "remember",
+        "frq_rank": 379,
+        "bnc_rank": 346
+      },
+      "phonetic": "ri'membә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 379,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "allergy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "过敏",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00039",
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "surface": "allergies",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "allergy",
+        "frq_rank": 7220,
+        "bnc_rank": 12351
+      },
+      "phonetic": "'ælәdʒi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7220,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "paperwork",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "文件、表格等文书",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "paperwork",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "paperwork",
+        "frq_rank": 6838,
+        "bnc_rank": 8494
+      },
+      "phonetic": "'peipәwә:k",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6838,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "careless",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "粗心的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "careless",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "careless",
+        "frq_rank": 9928,
+        "bnc_rank": 7681
+      },
+      "phonetic": "'kєәlis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 9928,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "explanation_zh": "remembered 是过去式，西莉亚说麦克今天到场前就记着她的生日。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "explanation_zh": "I will see you 表示双方接下来下班时见面。will 后用 see 原形。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w07",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "focus",
+          "zh": "专注"
+        },
+        {
+          "id": "p2",
+          "word_id": "w07",
+          "en": "allergy",
+          "zh": "过敏"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "paperwork",
+          "zh": "文件、表格等文书"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "careless",
+          "zh": "粗心的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "电话接待说 Please hold。对方应该怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "先不要挂电话，稍等"
+        },
+        {
+          "id": "B",
+          "text": "把电话放到地上"
+        },
+        {
+          "id": "C",
+          "text": "重新拨一遍号码"
+        },
+        {
+          "id": "D",
+          "text": "马上去停车场"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "电话里的 hold 通常是让来电者稍候，不挂断。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克说别人可能让毛怪 lose his focus。麦克担心什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "毛怪忘记文件颜色"
+        },
+        {
+          "id": "B",
+          "text": "毛怪分心，难以专注"
+        },
+        {
+          "id": "C",
+          "text": "毛怪丢了一张照片"
+        },
+        {
+          "id": "D",
+          "text": "毛怪错过生日"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "lose focus 在这里表示不能专心。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "粗心的"
+        },
+        {
+          "id": "B",
+          "text": "吵闹的"
+        },
+        {
+          "id": "C",
+          "text": "耐心的"
+        },
+        {
+          "id": "D",
+          "text": "不满意的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克承认自己交文件不够仔细。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "careless",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "correct"
+        },
+        {
+          "id": "B",
+          "text": "contact"
+        },
+        {
+          "id": "C",
+          "text": "connect"
+        },
+        {
+          "id": "D",
+          "text": "collect"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "接待员表示要转接电话。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Monsters, Inc. Please hold.\nMonsters, Inc. I'll connect you.",
+        "answer": "connect",
+        "start_char": 48,
+        "end_char": 55
+      },
+      "clip": {
+        "start_ms": 595280,
+        "end_ms": 598920
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "remembered"
+        },
+        {
+          "id": "B",
+          "text": "recorded"
+        },
+        {
+          "id": "C",
+          "text": "reviewed"
+        },
+        {
+          "id": "D",
+          "text": "returned"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "西莉亚惊喜地发现麦克记得生日。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-Happy birthday.\n-Googly-woogly, you remembered.",
+        "answer": "remembered",
+        "start_char": 37,
+        "end_char": 47
+      },
+      "clip": {
+        "start_ms": 606000,
+        "end_ms": 610280
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "罗兹提醒麦克昨晚没交文书：You didn’t file your ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lunch"
+        },
+        {
+          "id": "B",
+          "text": "paperwork"
+        },
+        {
+          "id": "C",
+          "text": "clothes"
+        },
+        {
+          "id": "D",
+          "text": "phone"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "paperwork 指必须处理或交回的表格、报告等文书。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“她昨天记得给我打电话。”She ___ to call me yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "remembered"
+        },
+        {
+          "id": "B",
+          "text": "remembers"
+        },
+        {
+          "id": "C",
+          "text": "remembering"
+        },
+        {
+          "id": "D",
+          "text": "remember"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "yesterday 是过去，因此用 remembered。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我明天会见你。”I will ___ you tomorrow.",
+      "options": [
+        {
+          "id": "A",
+          "text": "seen"
+        },
+        {
+          "id": "B",
+          "text": "saw"
+        },
+        {
+          "id": "C",
+          "text": "seeing"
+        },
+        {
+          "id": "D",
+          "text": "see"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "will 后接动词原形 see。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "allergy：过敏。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "allergy",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "allergy",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 allergy 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "过敏"
+        },
+        {
+          "id": "B",
+          "text": "稍等；别挂电话"
+        },
+        {
+          "id": "C",
+          "text": "倾斜"
+        },
+        {
+          "id": "D",
+          "text": "祝某人好运"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "allergy：过敏。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00001": [
+      {
+        "word_id": "w01",
+        "surface": "hold",
+        "start_char": 38,
+        "end_char": 42
+      }
+    ],
+    "cue_00006": [
+      {
+        "word_id": "w02",
+        "surface": "leaning",
+        "start_char": 16,
+        "end_char": 23
+      }
+    ],
+    "cue_00010": [
+      {
+        "word_id": "w04",
+        "surface": "focus",
+        "start_char": 56,
+        "end_char": 61
+      }
+    ],
+    "cue_00015": [
+      {
+        "word_id": "w05",
+        "surface": "connect",
+        "start_char": 48,
+        "end_char": 55
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w06",
+        "surface": "remembered",
+        "start_char": 37,
+        "end_char": 47
+      }
+    ],
+    "cue_00039": [
+      {
+        "word_id": "w07",
+        "surface": "allergies",
+        "start_char": 24,
+        "end_char": 33
+      }
+    ],
+    "cue_00054": [
+      {
+        "word_id": "w08",
+        "surface": "paperwork",
+        "start_char": 21,
+        "end_char": 30
+      }
+    ],
+    "cue_00058": [
+      {
+        "word_id": "w09",
+        "surface": "careless",
+        "start_char": 31,
+        "end_char": 39
+      }
+    ]
+  }
+}

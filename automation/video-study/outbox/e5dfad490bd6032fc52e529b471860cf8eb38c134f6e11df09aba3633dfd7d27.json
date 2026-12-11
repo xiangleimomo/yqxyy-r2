@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e5dfad490bd6032fc52e529b471860cf8eb38c134f6e11df09aba3633dfd7d27",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep04",
+      "title_zh": "惊吓车间的一天",
+      "title_en": "A Day on the Scare Floor",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e5dfad490bd6032fc52e529b471860cf8eb38c134f6e11df09aba3633dfd7d27",
+  "course_id": "vs-film-tmdb585-ep04",
+  "source_sha256": "d380f97c42b5552c0d634eef4003302054b6176183c2ffc8e5e063394159aa30",
+  "cefr": "A2",
+  "title_zh": "惊吓车间的一天",
+  "title_en": "A Day on the Scare Floor",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 4,
+  "segment_start_ms": 803240,
+  "segment_end_ms": 1244100,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00017": "好样的。下一扇门马上就来。",
+    "cue_00020": "你还落后呢，兰道。",
+    "cue_00028": "先生，我们今天说不定真能完成指标。",
+    "cue_00037": "——我差点吓死了。——哥们，稳住。",
+    "cue_00063": "詹姆斯，刚才的表现真令人印象深刻。",
+    "cue_00072": "——乔治今儿表现怎么样？——他干得不错。",
+    "cue_00087": "队员：借过，让一让。",
+    "cue_00088": "清空污染区域。",
+    "cue_00089": "队员：正在处理2319号警报。",
+    "cue_00101": "杰瑞：休息一会儿。得暂停车间，重置系统。",
+    "cue_00112": "——经验不足？——他们水平太差。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "coming right up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "马上就来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "coming right up",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "behind",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "落后",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "behind",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "behind",
+        "frq_rank": 421,
+        "bnc_rank": 489
+      },
+      "phonetic": "bi'haind",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 421,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "quota",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "规定的工作量；指标",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "quota",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "quota",
+        "frq_rank": 6055,
+        "bnc_rank": 4604
+      },
+      "phonetic": "'kwәutә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6055,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "keep it together",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "稳住，别慌",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "Keep it together",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "impressive",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "令人印象深刻的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00063",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "surface": "impressive",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "impressive",
+        "frq_rank": 3258,
+        "bnc_rank": 2680
+      },
+      "phonetic": "im'presiv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3258,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "alert",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "警报",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00079",
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "surface": "alert",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "alert",
+        "frq_rank": 5318,
+        "bnc_rank": 4966
+      },
+      "phonetic": "ә'lә:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5318,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "stand aside",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "站到一边；让开",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00087",
+      "cue_ids": [
+        "cue_00087"
+      ],
+      "surface": "Stand aside",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "stand aside"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "reset",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "重置",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00101",
+      "cue_ids": [
+        "cue_00101"
+      ],
+      "surface": "reset",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "reset",
+        "frq_rank": 12795,
+        "bnc_rank": 15213
+      },
+      "phonetic": ".ri:'set",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 12795,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "inexperienced",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "经验不足的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00112",
+      "cue_ids": [
+        "cue_00112"
+      ],
+      "surface": "Inexperienced",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "inexperienced",
+        "frq_rank": 10631,
+        "bnc_rank": 8557
+      },
+      "phonetic": ".inik'spiәriәnst",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10631,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "explanation_zh": "may 后用原形 make，表示“有可能达标”，而不是已经达标。",
+      "pattern": "主语 + may + 动词原形"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00087"
+      ],
+      "explanation_zh": "Stand aside 是请人让到一边，Stand 用原形构成祈使句。",
+      "pattern": "动词原形 + 其他成分"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "behind",
+          "zh": "落后"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "quota",
+          "zh": "规定的工作量；指标"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "alert",
+          "zh": "警报"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "inexperienced",
+          "zh": "经验不足的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "一个怪兽慌了神，伙伴说 Keep it together。他想让对方干什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把两件东西拿在一起"
+        },
+        {
+          "id": "B",
+          "text": "稳住情绪，别慌"
+        },
+        {
+          "id": "C",
+          "text": "离开公司"
+        },
+        {
+          "id": "D",
+          "text": "马上停下机器"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "keep it together 这里指保持镇定。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "负责人说今天也许能 make our quota，这表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "完成规定的工作量"
+        },
+        {
+          "id": "B",
+          "text": "发明新的机器"
+        },
+        {
+          "id": "C",
+          "text": "取消今天的班次"
+        },
+        {
+          "id": "D",
+          "text": "提前过星期天"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "quota 是需要达到的目标量。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "昂贵的"
+        },
+        {
+          "id": "B",
+          "text": "让人印象深刻的"
+        },
+        {
+          "id": "C",
+          "text": "不熟悉的"
+        },
+        {
+          "id": "D",
+          "text": "难读的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "老板在夸毛怪刚才的表现。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "impressive",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "alert"
+        },
+        {
+          "id": "B",
+          "text": "alone"
+        },
+        {
+          "id": "C",
+          "text": "alter"
+        },
+        {
+          "id": "D",
+          "text": "around"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "广播响起，提示现在进入警报状态。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "COMPUTER VOICE: Red alert.",
+        "answer": "alert",
+        "start_char": 20,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 1069840,
+        "end_ms": 1071120
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "repair"
+        },
+        {
+          "id": "B",
+          "text": "reset"
+        },
+        {
+          "id": "C",
+          "text": "receive"
+        },
+        {
+          "id": "D",
+          "text": "repeat"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "车间要暂时停一下，把系统重置。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00101"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "JERRY: Take a break. We gotta\nshut down and reset the system.",
+        "answer": "reset",
+        "start_char": 44,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 1144160,
+        "end_ms": 1148880
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "对手的成绩还没追上：You’re still ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "above"
+        },
+        {
+          "id": "B",
+          "text": "behind"
+        },
+        {
+          "id": "C",
+          "text": "ready"
+        },
+        {
+          "id": "D",
+          "text": "online"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "behind 在比赛或工作进度中可以指落后。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我们今天可能完成目标。”We may ___ the target today.",
+      "options": [
+        {
+          "id": "A",
+          "text": "reaching"
+        },
+        {
+          "id": "B",
+          "text": "reaches"
+        },
+        {
+          "id": "C",
+          "text": "reached"
+        },
+        {
+          "id": "D",
+          "text": "reach"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "may 后接动词原形 reach。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "你想让伙伴“请靠边站”。哪句是直接指示？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stand aside, please."
+        },
+        {
+          "id": "B",
+          "text": "They stood aside."
+        },
+        {
+          "id": "C",
+          "text": "I stand over there."
+        },
+        {
+          "id": "D",
+          "text": "Are you standing there?"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Stand 用动词原形开头。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00087"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "impressive：令人印象深刻的。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "impressive",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "impressive",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 impressive 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "令人印象深刻的"
+        },
+        {
+          "id": "B",
+          "text": "马上就来"
+        },
+        {
+          "id": "C",
+          "text": "落后"
+        },
+        {
+          "id": "D",
+          "text": "规定的工作量；指标"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "impressive：令人印象深刻的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00020": [
+      {
+        "word_id": "w02",
+        "surface": "behind",
+        "start_char": 13,
+        "end_char": 19
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w03",
+        "surface": "quota",
+        "start_char": 25,
+        "end_char": 30
+      }
+    ],
+    "cue_00063": [
+      {
+        "word_id": "w05",
+        "surface": "impressive",
+        "start_char": 25,
+        "end_char": 35
+      }
+    ],
+    "cue_00079": [
+      {
+        "word_id": "w06",
+        "surface": "alert",
+        "start_char": 20,
+        "end_char": 25
+      }
+    ],
+    "cue_00101": [
+      {
+        "word_id": "w08",
+        "surface": "reset",
+        "start_char": 44,
+        "end_char": 49
+      }
+    ],
+    "cue_00112": [
+      {
+        "word_id": "w09",
+        "surface": "Inexperienced",
+        "start_char": 1,
+        "end_char": 14
+      }
+    ]
+  }
+}
