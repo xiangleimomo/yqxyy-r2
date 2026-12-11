@@ -1,0 +1,804 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f40281593b50745f1e26737e5086164238366bd7950e7f3b5b9b15c0c1d1b8bb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb14836-ep18",
+      "title_zh": "邀请邻居来花园",
+      "title_en": "Everyone in the Garden",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg",
+      "duration_seconds": 6024,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-14836"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/klmhyumz.json",
+        "sha256": "cdee92d8eabe1f33860de07ddc36ba9cad49ecec895aae700ed16cf3b3929351",
+        "count": 1391
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nzzsosfp.json",
+        "sha256": "aa18a9a36343085fd53ef9b9d06a3eb055693ce1a79d1fb7ea5384972184d4da",
+        "count": 903
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f40281593b50745f1e26737e5086164238366bd7950e7f3b5b9b15c0c1d1b8bb",
+  "course_id": "vs-film-tmdb14836-ep18",
+  "source_sha256": "ee3bce63f5aab59ef79dae4a2221b62fc24c750ed6abfa2f7b4c7745de742a80",
+  "cefr": "B1",
+  "title_zh": "邀请邻居来花园",
+  "title_en": "Everyone in the Garden",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-14836",
+  "series_id": "film-tmdb14836",
+  "series_title_zh": "鬼妈妈",
+  "series_title_en": "Coraline",
+  "episode_number": 18,
+  "segment_start_ms": 5511201,
+  "segment_end_ms": 5661656,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "真的对不起，我没有相信你",
+    "cue_00002": "说的那些吓人的事，凯罗琳。",
+    "cue_00004": "嗯，奶奶给我看了这张照片……",
+    "cue_00005": "就在我说你疯了之后。",
+    "cue_00006": "是她和她妹妹，在妹妹失踪前照的。",
+    "cue_00011": "明天带她到我家来吧。",
+    "cue_00012": "我们可以一起告诉她。",
+    "cue_00019": "哦，瞧啊，小四，是「粉红女郎」！",
+    "cue_00020": "其实只是柠檬水。",
+    "cue_00021": "安格斯最近怎么样？",
+    "cue_00022": "哦，好多了，亲爱的。",
+    "cue_00023": "可它总有一天要用上那对翅膀。",
+    "cue_00024": "哎呀，要打嗝了。",
+    "cue_00035": "它们说你救了大家，卡罗琳。",
+    "cue_00036": "它们一准备好，",
+    "cue_00037": "就想演出一场特别节目来谢谢你。",
+    "cue_00042": "我是凯罗琳·琼斯。",
+    "cue_00043": "我有好多事要告诉您！"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "change your mind",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "改变主意",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "change\nyour mind",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "disappear",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "失踪；消失",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "disappeared",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "disappear",
+        "frq_rank": 1578,
+        "bnc_rank": 1663
+      },
+      "phonetic": ".disә'piә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1578,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "decide",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "决定",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "decided",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "decide",
+        "frq_rank": 456,
+        "bnc_rank": 375
+      },
+      "phonetic": "di'said",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 456,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "lemonade",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "柠檬水",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "lemonade",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lemonade",
+        "frq_rank": 11562,
+        "bnc_rank": 15571
+      },
+      "phonetic": ".lemә'neid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 11562,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "delicious",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "美味的",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "delicious",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "delicious",
+        "frq_rank": 4985,
+        "bnc_rank": 5437
+      },
+      "phonetic": "di'liʃәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4985,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "dirt",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "泥土",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "dirt",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dirt",
+        "frq_rank": 2737,
+        "bnc_rank": 5597
+      },
+      "phonetic": "dә:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2737,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "performance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "演出",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "performance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "performance",
+        "frq_rank": 675,
+        "bnc_rank": 688
+      },
+      "phonetic": "pә'fɒ:mәns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 675,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "grow up",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "长大",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00039",
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "surface": "grew up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "grow up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "so much",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "这么多",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "so much",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "so much"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "before 后面说她失踪这件事，用来说明照片是失踪之前的。",
+      "pattern": "主句 + before + 时间从句"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "explanation_zh": "decided 后加 to stalk 表示决定做某件事。这里只用来学习 decide 的搭配，不是赞同台词里所说的行为。",
+      "pattern": "decide + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w06",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "lemonade",
+          "zh": "柠檬水"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "dirt",
+          "zh": "泥土"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "performance",
+          "zh": "演出"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "grow up",
+          "zh": "长大"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "凯罗琳问 Why did you change your mind? 她在问什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "为什么换衣服"
+        },
+        {
+          "id": "B",
+          "text": "为什么改了想法"
+        },
+        {
+          "id": "C",
+          "text": "为什么搬了家"
+        },
+        {
+          "id": "D",
+          "text": "为什么拿走照片"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "change your mind 表示改变原来的想法或决定。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "罗浮特夫人说 I grew up here。她的意思是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她昨天才到这里"
+        },
+        {
+          "id": "B",
+          "text": "她以前在这里教书"
+        },
+        {
+          "id": "C",
+          "text": "她从小在这里长大"
+        },
+        {
+          "id": "D",
+          "text": "她下周要搬回来"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "grow up 表示长大。I grew up here 是说自己是在这里长大的。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "安静的"
+        },
+        {
+          "id": "B",
+          "text": "便宜的"
+        },
+        {
+          "id": "C",
+          "text": "凉的"
+        },
+        {
+          "id": "D",
+          "text": "美味的"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "查理在说披萨很好吃。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "delicious",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "just lemonade"
+        },
+        {
+          "id": "B",
+          "text": "just water"
+        },
+        {
+          "id": "C",
+          "text": "fresh orange juice"
+        },
+        {
+          "id": "D",
+          "text": "cold tea"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "凯罗琳解释杯子里只是柠檬水。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- Actually,\nit's just lemonade.",
+        "answer": "just lemonade",
+        "start_char": 17,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 5590976,
+        "end_ms": 5593109
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "performance"
+        },
+        {
+          "id": "B",
+          "text": "invitation"
+        },
+        {
+          "id": "C",
+          "text": "celebration"
+        },
+        {
+          "id": "D",
+          "text": "conversation"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "波波先生说跳鼠们想准备特别演出。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "they wish to give special\n\"thanks you\" performance.",
+        "answer": "performance",
+        "start_char": 39,
+        "end_char": 50
+      },
+      "clip": {
+        "start_ms": 5635455,
+        "end_ms": 5638937
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I ___ near the sea, where I lived until I was eighteen.",
+      "options": [
+        {
+          "id": "A",
+          "text": "looked up"
+        },
+        {
+          "id": "B",
+          "text": "grew up"
+        },
+        {
+          "id": "C",
+          "text": "showed up"
+        },
+        {
+          "id": "D",
+          "text": "stood up"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "直到十八岁都住在那里，就是在那里长大。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "They took the photo ___ she disappeared. 选表示「在……之前」的连词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "before"
+        },
+        {
+          "id": "B",
+          "text": "so"
+        },
+        {
+          "id": "C",
+          "text": "although"
+        },
+        {
+          "id": "D",
+          "text": "unless"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "照片是在她失踪之前拍的，选 before。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "We decided ___ our neighbours to the garden party.",
+      "options": [
+        {
+          "id": "A",
+          "text": "invite"
+        },
+        {
+          "id": "B",
+          "text": "inviting"
+        },
+        {
+          "id": "C",
+          "text": "to invite"
+        },
+        {
+          "id": "D",
+          "text": "invited"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "decide to do 是决定做某事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "lemonade：柠檬水。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "lemonade",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "lemonade",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 lemonade 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "柠檬水"
+        },
+        {
+          "id": "B",
+          "text": "改变主意"
+        },
+        {
+          "id": "C",
+          "text": "失踪；消失"
+        },
+        {
+          "id": "D",
+          "text": "决定"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "lemonade：柠檬水。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00006": [
+      {
+        "word_id": "w02",
+        "surface": "disappeared",
+        "start_char": 35,
+        "end_char": 46
+      }
+    ],
+    "cue_00014": [
+      {
+        "word_id": "w03",
+        "surface": "decided",
+        "start_char": 25,
+        "end_char": 32
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w04",
+        "surface": "lemonade",
+        "start_char": 22,
+        "end_char": 30
+      }
+    ],
+    "cue_00026": [
+      {
+        "word_id": "w05",
+        "surface": "delicious",
+        "start_char": 37,
+        "end_char": 46
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w06",
+        "surface": "dirt",
+        "start_char": 42,
+        "end_char": 46
+      }
+    ],
+    "cue_00037": [
+      {
+        "word_id": "w07",
+        "surface": "performance",
+        "start_char": 39,
+        "end_char": 50
+      }
+    ]
+  }
+}
