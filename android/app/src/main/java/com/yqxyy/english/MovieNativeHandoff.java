@@ -23,7 +23,7 @@ import java.util.*;
  * around rejected access. All candidate URLs are ephemeral and unlogged.
  */
 @androidx.media3.common.util.UnstableApi
-final class MovieNativeHandoff {
+public final class MovieNativeHandoff {
     private final Activity activity;
     private final WebView web;
     private final Handler ui=new Handler(Looper.getMainLooper());
@@ -35,7 +35,8 @@ final class MovieNativeHandoff {
     private boolean destroyed, attached, dub, tv, committed, suppressed, offered;
     private long openedAt, offerSerial, activeOffer, expectedDuration, expectedPosition;
     private int probes;
-    private ExoPlayer player;
+    private ExoPlayer player, preparedPlayer;
+    private String preparedUrl, lastFailure="NO_MEDIA";
     private final Runnable scan=this::scan;
 
     MovieNativeHandoff(Activity a,WebView w){
@@ -56,6 +57,7 @@ final class MovieNativeHandoff {
                         reset();session=next;dub=d.optBoolean("englishDub");tv=d.optBoolean("tv");
                         accepting=true;openedAt=android.os.SystemClock.elapsedRealtime();ui.postDelayed(scan,1000);
                     }else if("result".equals(action)&&next.equals(session)&&offered&&d.optLong("offer",-1)==activeOffer){
+                        if(!d.optBoolean("ok"))lastFailure="STUDY_ATTACH_FAILED";
                         finishOffer(activeOffer,d.optBoolean("ok"));
                     }else if("progress".equals(action)&&next.equals(session)){
                         double duration=d.optDouble("duration",0),position=d.optDouble("position",0);
@@ -76,6 +78,23 @@ final class MovieNativeHandoff {
         if(!host.equals("embedbandit.com")&&!host.equals("vidrock.net")&&!(d.optBoolean("englishDub")&&host.equals("flixcloud.cc")))return "";
         return route+"|"+revision+"|"+host;
     }
+    private boolean reusePrepared(){return session.endsWith("|vidrock.net");}
+    private void diagnostic(String state,String detail){
+        if(!reusePrepared()||!trusted())return;
+        // Only fixed status codes; never log or display stream URLs, headers or tokens.
+        android.util.Log.d("YQXMovieHandoff","VidRock "+state+" "+detail);
+        web.evaluateJavascript("(function(){var m=window.MovieClassroom;if(m&&typeof m.onNativeHandoffStatus==='function')m.onNativeHandoffStatus("
+            +JSONObject.quote(session)+","+JSONObject.quote(state)+","+JSONObject.quote(detail)+");})()",null);
+    }
+    private void releasePrepared(){ExoPlayer p=preparedPlayer;preparedPlayer=null;preparedUrl=null;if(p!=null)p.release();}
+    ExoPlayer takePreparedPlayer(long offer,String url,String route){
+        if(!offered||!trusted()||!MovieLabPolicy.canClaimPrepared(session,route,activeOffer,offer,preparedUrl,url))return null;
+        ExoPlayer p=preparedPlayer;
+        if(p==null||p.getPlayerError()!=null||p.getPlaybackState()!=Player.STATE_READY){releasePrepared();lastFailure="PREPARED_NOT_READY";return null;}
+        preparedPlayer=null;preparedUrl=null;
+        diagnostic("attached","REUSED_PLAYER");
+        return p;
+    }
     void observe(WebResourceRequest request){
         String current=session;
         if(!accepting||current.isEmpty()||!"GET".equalsIgnoreCase(request.getMethod()))return;
@@ -87,7 +106,7 @@ final class MovieNativeHandoff {
     }
     private void scan(){
         if(destroyed||suppressed||committed||session.isEmpty()||!trusted())return;
-        if(!accepting||probes>=6||android.os.SystemClock.elapsedRealtime()-openedAt>45000){accepting=false;return;}
+        if(!accepting||probes>=6||android.os.SystemClock.elapsedRealtime()-openedAt>45000){if(accepting)diagnostic("failed",lastFailure);accepting=false;return;}
         if(player!=null||offered||web.getVisibility()!=View.VISIBLE){ui.postDelayed(scan,1000);return;}
         // Give the iframe time to start its legitimate playback before probing.
         if(android.os.SystemClock.elapsedRealtime()-openedAt<2500){ui.postDelayed(scan,700);return;}
@@ -98,7 +117,7 @@ final class MovieNativeHandoff {
             if(!remaining.isEmpty()){raw=remaining.get(0);attempted.add(raw);}
         }
         if(raw==null){ui.postDelayed(scan,800);return;}
-        probes++;prepare(raw,session);
+        probes++;diagnostic("preflight","CHECKING_MEDIA");prepare(raw,session);
     }
     private static int rank(String raw){
         try{String p=new java.net.URI(raw).getPath().toLowerCase(Locale.ROOT);
@@ -134,39 +153,44 @@ final class MovieNativeHandoff {
             @Override public void onPlaybackStateChanged(int state){
                 if(player!=p||!expected.equals(session)||suppressed)return;
                 if(state==Player.STATE_READY&&!committed){
-                    if(!eligible(p)){next(p);return;}
+                    if(!eligible(p)){lastFailure="MEDIA_VALIDATION_REJECTED";next(p);return;}
                     long duration=p.getDuration();
-                    player=null;p.release();
+                    player=null;
+                    p.removeListener(this);
+                    // 09 used to keep the verified ExoPlayer. Transfer ownership
+                    // to NativeStudyPlayer instead of opening the same media twice.
+                    if(reusePrepared()){preparedPlayer=p;preparedUrl=raw;}else p.release();
                     offered=true;final long offer=++offerSerial;activeOffer=offer;
+                    diagnostic("ready","PREFLIGHT_OK");
                     String js="(function(){var m=window.MovieClassroom;if(!m||typeof m.acceptWebHandoff!=='function')return false;return m.acceptWebHandoff("
                         +JSONObject.quote(expected)+","+JSONObject.quote(raw)+","+offer+","+(duration/1000.0)+","+(expectedPosition/1000.0)+");})()";
-                    web.evaluateJavascript(js,value->{if(offered&&activeOffer==offer&&!"true".equals(value))finishOffer(offer,false);});
-                    ui.postDelayed(()->{if(offered&&activeOffer==offer)finishOffer(offer,false);},19000);
+                    web.evaluateJavascript(js,value->{if(offered&&activeOffer==offer&&!"true".equals(value)){lastFailure="STUDY_OFFER_REJECTED";finishOffer(offer,false);}});
+                    ui.postDelayed(()->{if(offered&&activeOffer==offer){lastFailure="STUDY_ATTACH_TIMEOUT";finishOffer(offer,false);}},19000);
                 }
             }
             @Override public void onPlayerError(PlaybackException error){
                 if(player!=p)return;
                 // Never modify the rejected request or retry it with credentials.
-                next(p);
+                lastFailure="PREFLIGHT_ERROR";diagnostic("preflight",lastFailure);next(p);
             }
         });
         p.setMediaItem(new MediaItem.Builder().setUri(raw).setMimeType(MimeTypes.APPLICATION_M3U8).build());
         p.setPlayWhenReady(false);p.prepare();
-        ui.postDelayed(()->{if(player==p&&!committed)next(p);},10000);
+        ui.postDelayed(()->{if(player==p&&!committed){lastFailure="PREFLIGHT_TIMEOUT";next(p);}},10000);
     }
     private void next(ExoPlayer p){
         if(player!=p)return;player=null;p.release();ui.removeCallbacks(scan);ui.postDelayed(scan,250);
     }
     private void finishOffer(long offer,boolean ok){
         if(!offered||activeOffer!=offer)return;
-        offered=false;activeOffer=0;
+        offered=false;activeOffer=0;releasePrepared();
         if(ok){committed=true;accepting=false;ui.removeCallbacks(scan);synchronized(candidates){candidates.clear();attempted.clear();}}
         else{ui.removeCallbacks(scan);ui.postDelayed(scan,250);}
     }
     private void release(){ExoPlayer p=player;player=null;if(p!=null)p.release();}
     void reset(){
         accepting=false;session="";ui.removeCallbacks(scan);suppressed=true;
-        offered=false;activeOffer=0;release();synchronized(candidates){candidates.clear();attempted.clear();}
+        offered=false;activeOffer=0;release();releasePrepared();lastFailure="NO_MEDIA";synchronized(candidates){candidates.clear();attempted.clear();}
         committed=false;suppressed=false;expectedDuration=0;expectedPosition=0;probes=0;
     }
     void pause(){if(player!=null)player.pause();}

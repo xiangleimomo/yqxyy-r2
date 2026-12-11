@@ -38,6 +38,7 @@ import kotlin.math.roundToInt
 
 @UnstableApi
 class NativeStudyPlayer(private val activity: Activity, private val browser: WebView, private val root: FrameLayout) {
+    var movieHandoff: MovieNativeHandoff? = null
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private val handler = Handler(Looper.getMainLooper())
     private var player: ExoPlayer? = null
@@ -121,7 +122,10 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     val movie=movieRoute()
                     if(movie&&kind!="HLS")return@addWebMessageListener
                     close();reply=proxy;lastLayout=android.os.SystemClock.elapsedRealtime()
-                    loadDirect(url,kind,d.optBoolean("englishDub"),d.optBoolean("autoplay",true))
+                    val offer=d.optLong("preparedOffer",0)
+                    val prepared=if(movie&&offer>0)movieHandoff?.takePreparedPlayer(offer,url,"#"+browser.url.orEmpty().substringAfter('#'))else null
+                    if(offer>0&&prepared==null){error("09 原生播放器交接失败：已验证会话不可用");return@addWebMessageListener}
+                    loadDirect(url,kind,d.optBoolean("englishDub"),d.optBoolean("autoplay",true),prepared)
                 }
                 "layout" -> if(reply===proxy || (!directMode&&player!=null)){layout(d)}
                 "login" -> if(reply!=null&&!loginOpen){player?.pause();loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
@@ -141,10 +145,10 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
     // Do not share the Bilibili OkHttp client, credentials or request headers.
-    private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean){
+    private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean,prepared:ExoPlayer?=null){
         directMode=true;directRouteKey=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'));directUrl=url;directHls=kind=="HLS";mediaAllowed=true
         val token=++generation
-        val p=ExoPlayer.Builder(activity).build();player=p
+        val p=prepared?:ExoPlayer.Builder(activity).build();player=p
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
         v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
         v.setFullscreenButtonClickListener{emit(JSONObject().put("event","fullscreen"))}
@@ -152,7 +156,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             if(token==generation&&landscapeControlsMode)emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
         })
         p.setTrackSelectionParameters(p.trackSelectionParameters.buildUpon().setPreferredAudioLanguage("en").setTrackTypeDisabled(C.TRACK_TYPE_TEXT,true).build())
-        p.addListener(object:Player.Listener{
+        val directListener=object:Player.Listener{
             override fun onTracksChanged(tracks:androidx.media3.common.Tracks){
                 if(token!=generation)return
                 val rows=JSONArray();for(group in tracks.groups)if(group.type==C.TRACK_TYPE_TEXT)for(i in 0 until group.length){val f=group.getTrackFormat(i);rows.put(JSONObject().put("language",f.language.orEmpty()).put("name",f.label.orEmpty()).put("mime",f.sampleMimeType.orEmpty()))}
@@ -179,10 +183,19 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             override fun onPlayerError(e:PlaybackException){
                 if(token==generation)error("直链播放失败："+e.errorCodeName)
             }
-        })
-        val mime=if(kind=="HLS")MimeTypes.APPLICATION_M3U8 else MimeTypes.VIDEO_MP4
-        p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
-        p.playWhenReady=autoplay;p.prepare()
+        }
+        p.addListener(directListener)
+        p.playWhenReady=autoplay
+        if(prepared!=null){
+            // The validated 09 player already owns its media source; no second setMediaItem/prepare.
+            directListener.onTracksChanged(p.currentTracks)
+            directListener.onVideoSizeChanged(p.videoSize)
+            directListener.onPlaybackStateChanged(p.playbackState)
+        }else{
+            val mime=if(kind=="HLS")MimeTypes.APPLICATION_M3U8 else MimeTypes.VIDEO_MP4
+            p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
+            p.prepare()
+        }
     }
     private fun readDirectSubtitles(en:Boolean,zh:Boolean){
         if(ccTask?.isActive==true||(!en&&!zh))return

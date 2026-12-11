@@ -14,6 +14,12 @@ public final class MovieLabPolicy {
   if(route.matches("/movie/[A-Za-z0-9_.%-]{1,160}/vs-[a-z0-9_-]{1,97}"))return route.substring(0,route.lastIndexOf('/')+1);
   return route;
  }
+ // A prepared player belongs only to the exact VidRock route, offer and media URL.
+ public static boolean canClaimPrepared(String session,String route,long activeOffer,long requestedOffer,String preparedUrl,String requestedUrl){
+  return session!=null&&route!=null&&route.matches("#/movie/[A-Za-z0-9_.%-]{1,160}(?:/vs-[a-z0-9_-]{1,97})?")
+   &&session.startsWith(route+"|")&&session.endsWith("|vidrock.net")
+   &&activeOffer>0&&activeOffer==requestedOffer&&preparedUrl!=null&&preparedUrl.equals(requestedUrl)&&"HLS".equals(kind(preparedUrl));
+ }
  public static String kind(String raw){
   URI u=uri(raw);if(u==null||u.getPath()==null)return null;
   String p=u.getPath().toLowerCase(Locale.ROOT);return p.endsWith(".m3u8")?"HLS":p.endsWith(".mpd")?"DASH":p.endsWith(".mp4")&&!isFragment(p)?"MP4":null;

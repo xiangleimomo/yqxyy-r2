@@ -187,6 +187,7 @@ public class MainActivity extends Activity {
         nativeStudy = new NativeStudyPlayer(this, browser, root);
         nativeStudy.attach();
         movieHandoff=new MovieNativeHandoff(this,browser);
+        nativeStudy.setMovieHandoff(movieHandoff);
 
         WebSettings settings = browser.getSettings();
         settings.setJavaScriptEnabled(true);

@@ -21,8 +21,8 @@ android {
     minSdk 24
     targetSdk 34
     // v1.8.21 maintenance build: R2 catalogue authority.
-    versionCode 71
-    versionName '1.8.24'
+    versionCode 72
+    versionName '1.8.25'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'

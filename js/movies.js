@@ -634,6 +634,15 @@ window.MovieClassroom = {
       // Use the real video-study screen with its existing native player slot,
       // subtitle clock and learning controls. Keep the embed until native ready.
       if(handoffSource?.autoHandoff){
+        const reuse09=handoffSource.number===9;
+        const diagnostic=document.createElement('p');
+        diagnostic.hidden=true;diagnostic.style.cssText='font-size:12px;line-height:1.5;color:var(--muted);margin:8px 12px';
+        if(reuse09)stage.after(diagnostic);
+        const details={NO_MEDIA:'未检测到符合条件的媒体',MEDIA_VALIDATION_REJECTED:'媒体时长、画面或音轨校验未通过',PREFLIGHT_ERROR:'原生预检播放失败',PREFLIGHT_TIMEOUT:'原生预检超时',STUDY_OFFER_REJECTED:'精学页面未接受交接',STUDY_ATTACH_TIMEOUT:'精学播放器交接超时',STUDY_ATTACH_FAILED:'精学播放器交接失败',PREPARED_NOT_READY:'已验证播放器不再就绪'};
+        this.onNativeHandoffStatus=(key,state,detail)=>{
+          if(!reuse09||generation!==this.generation||key!==location.hash+'|'+generation+'|'+new URL(sourceUrl).hostname||state!=='failed')return;
+          diagnostic.hidden=false;diagnostic.textContent='09 · 原生切换未完成：'+(details[detail]||'媒体暂不可用')+'。保留第三方播放器。';
+        };
         let attempt=null,studyFrame=null,switched=false,deadline=null;
         const disposeAttempt=()=>{
           clearTimeout(deadline);deadline=null;
@@ -641,7 +650,7 @@ window.MovieClassroom = {
           const old=studyFrame;studyFrame=null;attempt=null;
           old?.remove();
         };
-        this.disposeHandoff=()=>{disposeAttempt();this.acceptWebHandoff=null;app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
+        this.disposeHandoff=()=>{disposeAttempt();this.acceptWebHandoff=null;this.onNativeHandoffStatus=null;diagnostic.remove();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
         this.acceptWebHandoff=(key,url,offer,duration,position)=>{
           if(generation!==this.generation||!frame.isConnected||switched||attempt!==null||
             key!==location.hash+'|'+generation+'|'+new URL(sourceUrl).hostname)return false;
@@ -676,7 +685,7 @@ window.MovieClassroom = {
             handoff('result',{offer,ok:true});
             return true;
           };
-          this.movieStudyContext={frame:child,url,duration,position,movieResourceId:resourceId,offsetSource,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,
+          this.movieStudyContext={frame:child,url,duration,position,movieResourceId:resourceId,offsetSource,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,preparedOffer:reuse09?offer:null,
             subtitleLookup:{query:movie.mediaType==="tv"?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||""):(movie.title||movie.titleZh||""),year:movie.year||"",mediaType:movie.mediaType==="tv"?"tv":"movie",season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
             meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:handoffSource.label,english_dub:!!handoffSource.englishDub},
             ready,failed,back:sharedLesson?()=>{location.hash=sharedLesson.back;}:fallback};

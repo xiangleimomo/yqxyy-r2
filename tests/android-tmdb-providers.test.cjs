@@ -97,3 +97,22 @@ test('Movie handoff opens the real study UI with ephemeral session and retains i
  assert.match(study,/sourceTracks:course\.sourceTracks/);
  assert.match(study,/media:movieContext\?\{\}/);
 });
+
+test('09 transfers verified player once, while 26 retains the existing handoff path',()=>{
+ const native=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/MovieNativeHandoff.java'),'utf8');
+ const study=fs.readFileSync(path.join(__dirname,'../assets/video-study/v1-app.js'),'utf8');
+ const player=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),'utf8');
+ const policy=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/MovieLabPolicy.java'),'utf8');
+ assert.match(native,/session\.endsWith\("\|vidrock\.net"\)/);
+ assert.match(native,/if\(reusePrepared\(\)\)\{preparedPlayer=p;preparedUrl=raw;\}else p\.release\(\)/);
+ assert.match(native,/preparedPlayer=null;preparedUrl=null;\s*diagnostic\("attached","REUSED_PLAYER"\)/);
+ assert.match(native,/offered=false;activeOffer=0;releasePrepared\(\)/);
+ assert.match(policy,/activeOffer>0&&activeOffer==requestedOffer/);
+ assert.match(policy,/preparedUrl\.equals\(requestedUrl\)/);
+ assert.match(js,/preparedOffer:reuse09\?offer:null/);
+ assert.match(study,/if\(movieContext\)movieContext\.preparedOffer=null/);
+ assert.match(player,/val p=prepared\?:ExoPlayer\.Builder/);
+ assert.match(player,/if\(prepared!=null\)\{[\s\S]*?directListener\.onPlaybackStateChanged\(p\.playbackState\)\s*\}else\{/);
+ assert.match(native,/if\(!eligible\(p\)\)/);
+ assert.match(native,/diagnostic\("failed",lastFailure\)/);
+});
