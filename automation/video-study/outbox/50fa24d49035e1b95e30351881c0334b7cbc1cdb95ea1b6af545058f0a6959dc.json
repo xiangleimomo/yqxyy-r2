@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "50fa24d49035e1b95e30351881c0334b7cbc1cdb95ea1b6af545058f0a6959dc",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep06",
+      "title_zh": "餐厅里的意外",
+      "title_en": "Trouble at the Restaurant",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "50fa24d49035e1b95e30351881c0334b7cbc1cdb95ea1b6af545058f0a6959dc",
+  "course_id": "vs-film-tmdb585-ep06",
+  "source_sha256": "d583713a5f6d3b29da4e799a7e4dce2a6c13296b52c9e6dde13eb69e4163ca16",
+  "cefr": "A2",
+  "title_zh": "餐厅里的意外",
+  "title_en": "Trouble at the Restaurant",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 6,
+  "segment_start_ms": 1545760,
+  "segment_end_ms": 1706540,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00006": "我刚在想第一次见到你的时候。",
+    "cue_00011": "前几天有人问，谁是最漂亮的怪兽。",
+    "cue_00017": "——他很帅，也很壮。——真巧，在这里碰到你们。",
+    "cue_00018": "——我就点点吃的。——西莉亚：麦克。",
+    "cue_00024": "兰道？这个作弊的家伙。他想把自己的成绩抬高。",
+    "cue_00046": "队员：7835号警报正在处理中，请指示。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "birthday",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "生日",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "birthday",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "birthday",
+        "frq_rank": 2433,
+        "bnc_rank": 2488
+      },
+      "phonetic": "'bә:θdei",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2433,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "look at",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "看着",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "looking at",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look at"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "first time",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "第一次",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "first time",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "first time"
+      },
+      "phonetic": "fə:st taim",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "beautiful",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "美丽的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "beautiful",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "beautiful",
+        "frq_rank": 992,
+        "bnc_rank": 1161
+      },
+      "phonetic": "'bju:tiful",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 992,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "coincidence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "巧合",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "coincidence",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coincidence",
+        "frq_rank": 5812,
+        "bnc_rank": 5527
+      },
+      "phonetic": "kәu'insidәns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5812,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "order",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "点餐",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "order",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "order",
+        "frq_rank": 684,
+        "bnc_rank": 368
+      },
+      "phonetic": "'ɒ:dә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 684,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "boost",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "提高",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "boost",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "boost",
+        "frq_rank": 3691,
+        "bnc_rank": 4022
+      },
+      "phonetic": "bu:st",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3691,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "in progress",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "正在发生或进行",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "in progress",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "in progress"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "are you looking at 是现在进行时的问句，用来问对方眼下在看什么。",
+      "pattern": "疑问词 + be + 主语 + 动词-ing …?"
+    },
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "I was thinking about 用过去进行时，指刚才那个时候正在想什么。",
+      "pattern": "主语 + was/were + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "birthday",
+          "zh": "生日"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "beautiful",
+          "zh": "美丽的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "coincidence",
+          "zh": "巧合"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "order",
+          "zh": "点餐"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "毛怪碰巧在餐厅遇到麦克，说 What a coincidence。表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们专门约好带孩子来"
+        },
+        {
+          "id": "B",
+          "text": "两件事巧合地凑到一起"
+        },
+        {
+          "id": "C",
+          "text": "麦克刚刚说错了名字"
+        },
+        {
+          "id": "D",
+          "text": "毛怪想预订下次生日"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "coincidence 指没有特意安排却刚好相遇或发生。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克说兰道想 boost his numbers。他认为兰道要做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "提高自己的成绩"
+        },
+        {
+          "id": "B",
+          "text": "少做一些工作"
+        },
+        {
+          "id": "C",
+          "text": "去帮同事拿菜单"
+        },
+        {
+          "id": "D",
+          "text": "让分数清零"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "boost 表示提高；numbers 在这里指业绩。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "美丽的"
+        },
+        {
+          "id": "B",
+          "text": "匆忙的"
+        },
+        {
+          "id": "C",
+          "text": "聪明的"
+        },
+        {
+          "id": "D",
+          "text": "害怕的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "聊天时提到谁是最美丽的怪兽。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "beautiful",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "birthday"
+        },
+        {
+          "id": "B",
+          "text": "holiday"
+        },
+        {
+          "id": "C",
+          "text": "weekday"
+        },
+        {
+          "id": "D",
+          "text": "party"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "西莉亚开心地说这是她过得最棒的一次生日。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But this is the best birthday ever.",
+        "answer": "birthday",
+        "start_char": 21,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 1571640,
+        "end_ms": 1573960
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "confidence"
+        },
+        {
+          "id": "B",
+          "text": "coincidence"
+        },
+        {
+          "id": "C",
+          "text": "confusion"
+        },
+        {
+          "id": "D",
+          "text": "conversation"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "毛怪把这次见面说成一次巧遇。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-He's handsome. He's rugged.\n-What a coincidence, running into you.",
+        "answer": "coincidence",
+        "start_char": 37,
+        "end_char": 48
+      },
+      "clip": {
+        "start_ms": 1604880,
+        "end_ms": 1608760
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "进餐厅后，想点些东西可以说：I’d like to ___ something.",
+      "options": [
+        {
+          "id": "A",
+          "text": "offer"
+        },
+        {
+          "id": "B",
+          "text": "order"
+        },
+        {
+          "id": "C",
+          "text": "open"
+        },
+        {
+          "id": "D",
+          "text": "own"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "order 在餐厅里表示点餐。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你现在正在读什么？”What are you ___ now?",
+      "options": [
+        {
+          "id": "A",
+          "text": "read"
+        },
+        {
+          "id": "B",
+          "text": "reads"
+        },
+        {
+          "id": "C",
+          "text": "reading"
+        },
+        {
+          "id": "D",
+          "text": "read yesterday"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "are you reading 询问眼下正在进行的动作。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我来的时候，她正在看照片。”She ___ at a photo when I arrived.",
+      "options": [
+        {
+          "id": "A",
+          "text": "looked every day"
+        },
+        {
+          "id": "B",
+          "text": "will look"
+        },
+        {
+          "id": "C",
+          "text": "is looking now"
+        },
+        {
+          "id": "D",
+          "text": "was looking"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "was looking 表示在 arrived 的时点正在做。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "coincidence：巧合。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "coincidence",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "coincidence",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 coincidence 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "巧合"
+        },
+        {
+          "id": "B",
+          "text": "生日"
+        },
+        {
+          "id": "C",
+          "text": "看着"
+        },
+        {
+          "id": "D",
+          "text": "第一次"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "coincidence：巧合。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00004": [
+      {
+        "word_id": "w01",
+        "surface": "birthday",
+        "start_char": 21,
+        "end_char": 29
+      }
+    ],
+    "cue_00011": [
+      {
+        "word_id": "w04",
+        "surface": "beautiful",
+        "start_char": 50,
+        "end_char": 59
+      }
+    ],
+    "cue_00017": [
+      {
+        "word_id": "w05",
+        "surface": "coincidence",
+        "start_char": 37,
+        "end_char": 48
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w06",
+        "surface": "order",
+        "start_char": 16,
+        "end_char": 21
+      }
+    ],
+    "cue_00024": [
+      {
+        "word_id": "w07",
+        "surface": "boost",
+        "start_char": 38,
+        "end_char": 43
+      }
+    ]
+  }
+}

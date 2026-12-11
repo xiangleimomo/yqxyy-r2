@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "89ce3ab60f1546c2762f0c784fc1879e42a6419239817eaee9e83df93478fc49",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep07",
+      "title_zh": "小女孩并不可怕",
+      "title_en": "Boo Is Not Dangerous",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "89ce3ab60f1546c2762f0c784fc1879e42a6419239817eaee9e83df93478fc49",
+  "course_id": "vs-film-tmdb585-ep07",
+  "source_sha256": "4b576ebadcd604fa5f1e759708ccfdaf9f90e1df7ed587fb43130b116f9e9a07",
+  "cefr": "A2",
+  "title_zh": "小女孩并不可怕",
+  "title_en": "Boo Is Not Dangerous",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 7,
+  "segment_start_ms": 1706540,
+  "segment_end_ms": 2089200,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "如果目击者可信，安保已经被一个人类小孩突破了。",
+    "cue_00009": "以我的专业判断，现在该慌了。",
+    "cue_00016": "别碰那些东西，你这个小……",
+    "cue_00027": "来，看到了吗？这是只乖乖熊。",
+    "cue_00032": "对，好极了。毛怪，继续！你做得很好。",
+    "cue_00062": "你困吗？想睡觉吗？",
+    "cue_00069": "那只是个衣柜。你愿意睡了吗？",
+    "cue_00081": "要不我坐这儿，等你睡着？",
+    "cue_00087": "麦克，听起来可能很离谱，可我不觉得这孩子有危险。",
+    "cue_00092": "把她送回去，一切就都恢复正常了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "witness",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "目击者",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "witnesses",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "witness",
+        "frq_rank": 1970,
+        "bnc_rank": 2473
+      },
+      "phonetic": "'witnis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1970,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "the whole thing",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "整件事",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "the whole thing",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "panic",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "惊慌",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "panic",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "panic",
+        "frq_rank": 4310,
+        "bnc_rank": 3777
+      },
+      "phonetic": "'pænik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4310,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "bear",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "熊；这里指玩具熊",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "bear",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "bear",
+        "frq_rank": 1619,
+        "bnc_rank": 1065
+      },
+      "phonetic": "bєә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1619,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "keep it up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "继续这样做",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "Keep it up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "keep it up"
+      },
+      "phonetic": "ki:p it ʌp",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "sleepy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "困的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "sleepy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sleepy",
+        "frq_rank": 7429,
+        "bnc_rank": 9704
+      },
+      "phonetic": "'sli:pi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7429,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "closet",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "衣柜",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00069",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "surface": "closet",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "closet",
+        "frq_rank": 3473,
+        "bnc_rank": 11999
+      },
+      "phonetic": "'klɒzit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3473,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "fall asleep",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "睡着",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00081",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "surface": "fall asleep",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fall asleep"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "back to normal",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "恢复正常",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00092",
+      "cue_ids": [
+        "cue_00092"
+      ],
+      "surface": "back to normal",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "Don’t 用于直接劝阻，后面用动词原形 touch。",
+      "pattern": "Don’t + 动词原形"
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "explanation_zh": "until 表示等待持续到某个时间点。until you fall asleep 里用一般现在时。",
+      "pattern": "主句 + until + 一般现在时"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "witness",
+          "zh": "目击者"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "bear",
+          "zh": "熊；这里指玩具熊"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "sleepy",
+          "zh": "困的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "closet",
+          "zh": "衣柜"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "毛怪正在安抚孩子，麦克说 Keep it up。他是想让毛怪做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续保持这样"
+        },
+        {
+          "id": "B",
+          "text": "停止照看孩子"
+        },
+        {
+          "id": "C",
+          "text": "把玩具举高"
+        },
+        {
+          "id": "D",
+          "text": "赶紧回工厂"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "keep it up 是鼓励别人继续做得一样好，不要求把物品举起来。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "毛怪说送孩子回家后 everything goes back to normal。这表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "事情回到正常状态"
+        },
+        {
+          "id": "B",
+          "text": "所有怪兽一起出发"
+        },
+        {
+          "id": "C",
+          "text": "公司必须换地方"
+        },
+        {
+          "id": "D",
+          "text": "孩子要把衣柜带走"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "back to normal 表示从异常恢复到原来的状态。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00092"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "想睡觉的"
+        },
+        {
+          "id": "B",
+          "text": "慌张的"
+        },
+        {
+          "id": "C",
+          "text": "饿的"
+        },
+        {
+          "id": "D",
+          "text": "生气的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "毛怪猜阿布困了，所以试着让她睡觉。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sleepy",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "panic"
+        },
+        {
+          "id": "B",
+          "text": "picnic"
+        },
+        {
+          "id": "C",
+          "text": "planet"
+        },
+        {
+          "id": "D",
+          "text": "plan it"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "电视上的人夸张地说现在该恐慌了。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It is my professional opinion\nthat now is the time to panic.",
+        "answer": "panic",
+        "start_char": 54,
+        "end_char": 59
+      },
+      "clip": {
+        "start_ms": 1737240,
+        "end_ms": 1742400
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "classic"
+        },
+        {
+          "id": "B",
+          "text": "closest"
+        },
+        {
+          "id": "C",
+          "text": "closet"
+        },
+        {
+          "id": "D",
+          "text": "close it"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "毛怪告诉她那只是一只衣柜。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It's just a closet.\nWill you go to sleep?",
+        "answer": "closet",
+        "start_char": 12,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 1970480,
+        "end_ms": 1972560
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "毛怪问要不要陪着她，直到她睡着：I’ll sit here until you ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "get up"
+        },
+        {
+          "id": "B",
+          "text": "fall asleep"
+        },
+        {
+          "id": "C",
+          "text": "go outside"
+        },
+        {
+          "id": "D",
+          "text": "wake up"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "fall asleep 强调由醒着变成睡着。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“不要碰杯子。”Don’t ___ the cup.",
+      "options": [
+        {
+          "id": "A",
+          "text": "touch"
+        },
+        {
+          "id": "B",
+          "text": "touched"
+        },
+        {
+          "id": "C",
+          "text": "touches"
+        },
+        {
+          "id": "D",
+          "text": "touching"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Don’t 后用动词原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“等到太阳升起再走。”Wait until the sun ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "rises"
+        },
+        {
+          "id": "B",
+          "text": "will rise"
+        },
+        {
+          "id": "C",
+          "text": "rising"
+        },
+        {
+          "id": "D",
+          "text": "rose yesterday"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "until 时间从句说以后发生的事时，通常用一般现在时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "closet：衣柜。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "closet",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "closet",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 closet 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "衣柜"
+        },
+        {
+          "id": "B",
+          "text": "目击者"
+        },
+        {
+          "id": "C",
+          "text": "整件事"
+        },
+        {
+          "id": "D",
+          "text": "惊慌"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "closet：衣柜。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00002": [
+      {
+        "word_id": "w01",
+        "surface": "witnesses",
+        "start_char": 3,
+        "end_char": 12
+      }
+    ],
+    "cue_00009": [
+      {
+        "word_id": "w03",
+        "surface": "panic",
+        "start_char": 54,
+        "end_char": 59
+      }
+    ],
+    "cue_00027": [
+      {
+        "word_id": "w04",
+        "surface": "bear",
+        "start_char": 16,
+        "end_char": 20
+      }
+    ],
+    "cue_00062": [
+      {
+        "word_id": "w06",
+        "surface": "sleepy",
+        "start_char": 8,
+        "end_char": 14
+      }
+    ],
+    "cue_00069": [
+      {
+        "word_id": "w07",
+        "surface": "closet",
+        "start_char": 12,
+        "end_char": 18
+      }
+    ]
+  }
+}
