@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "256cb4f578ab323ad79cb0374fed0abd2dc6e6f2a1fc776b47282608692016b9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb527774-ep02",
+      "title_zh": "来自五大部族的客人",
+      "title_en": "Guests from Five Lands",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
+      "duration_seconds": 5908,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-527774"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ngwaxklm.json",
+        "sha256": "e6198bafdccc8a9663dab354a303313a485daa8e61ec2593f5ed2e52a49a6638",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/qfsqxojh.json",
+        "sha256": "244c7ce04523f041ae57fd576d3efbb4cf44a76ae68ba126b2ba2e4f9014dc0f",
+        "count": 1268
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "256cb4f578ab323ad79cb0374fed0abd2dc6e6f2a1fc776b47282608692016b9",
+  "course_id": "vs-film-tmdb527774-ep02",
+  "source_sha256": "76427d6fb833ef22ef37cc2b0bd06f29036ae89315935fffd61f5b3fa5a87524",
+  "cefr": "A2",
+  "title_zh": "来自五大部族的客人",
+  "title_en": "Guests from Five Lands",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-527774",
+  "series_id": "film-tmdb527774",
+  "series_title_zh": "寻龙传说",
+  "series_title_en": "Raya and the Last Dragon",
+  "episode_number": 2,
+  "segment_start_ms": 480418,
+  "segment_end_ms": 909889,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00011": "孩子，你有准备，我很高兴。",
+    "cue_00043": "我们要和他们一起吃顿饭。",
+    "cue_00044": "——等等，什么？——是我邀请他们来的。",
+    "cue_00048": "会用法力给我们带来繁荣。",
+    "cue_00050": "他们想当然地认为它会，",
+    "cue_00064": "但总得有人迈出第一步。",
+    "cue_00087": "班加：龙珠不是武器，而是神圣的遗物。",
+    "cue_00115": "只有怪物才会选择",
+    "cue_00116": "经常穿这套衣服。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "prepared",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "做好准备的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "prepared",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "prepared",
+        "frq_rank": 5986,
+        "bnc_rank": 1750
+      },
+      "phonetic": "pri'pєәd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5986,
+      "frequency_source": "ECDICT:frq",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech",
+      "lexical_match_status": {
+        "exam_tags": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "share a meal",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "一起吃顿饭",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "share a meal",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "invite",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "邀请",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "invited",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "invite",
+        "frq_rank": 1601,
+        "bnc_rank": 1502
+      },
+      "phonetic": "in'vait",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1601,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "prosperity",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "繁荣",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00048",
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "surface": "prosperity",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "prosperity",
+        "frq_rank": 5082,
+        "bnc_rank": 5349
+      },
+      "phonetic": "prɒs'periti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5082,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "assume",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "想当然地认为",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "assume",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "assume",
+        "frq_rank": 1091,
+        "bnc_rank": 886
+      },
+      "phonetic": "ә'sju:m",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1091,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "ancient",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "古老的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00056",
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "surface": "ancient",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "ancient",
+        "frq_rank": 1817,
+        "bnc_rank": 1841
+      },
+      "phonetic": "'einʃәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1817,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "take the first step",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "迈出第一步",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "take the first step",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "enemy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "敌人",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00075",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "surface": "enemies",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "enemy",
+        "frq_rank": 1596,
+        "bnc_rank": 1860
+      },
+      "phonetic": "'enimi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1596,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "sacred",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "神圣的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00087",
+      "cue_ids": [
+        "cue_00087"
+      ],
+      "surface": "sacred",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sacred",
+        "frq_rank": 3338,
+        "bnc_rank": 4692
+      },
+      "phonetic": "'seikrid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3338,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "outfit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一套衣服",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00116",
+      "cue_ids": [
+        "cue_00116"
+      ],
+      "surface": "outfit",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "outfit",
+        "frq_rank": 4400,
+        "bnc_rank": 5379
+      },
+      "phonetic": "'autfit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4400,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "explanation_zh": "are going to share 表示已经打算和来访者一起吃饭，to 后接动词原形。",
+      "pattern": "主语 + be going to + 动词原形"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "explanation_zh": "invited 是过去式，班加已经先发出了邀请。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "prepared",
+          "zh": "做好准备的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "prosperity",
+          "zh": "繁荣"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "ancient",
+          "zh": "古老的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "outfit",
+          "zh": "一套衣服"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "班加说别的部族 assume 龙珠带来繁荣。assume 这里表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "已经有证据证明"
+        },
+        {
+          "id": "B",
+          "text": "没有求证就认为"
+        },
+        {
+          "id": "C",
+          "text": "曾经把东西弄丢"
+        },
+        {
+          "id": "D",
+          "text": "请对方作出保证"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "assume 表示把没有充分证实的事当成真的。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "班加说需要 someone to take the first step。他希望有人做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "率先作出改变"
+        },
+        {
+          "id": "B",
+          "text": "先跑到终点"
+        },
+        {
+          "id": "C",
+          "text": "退回第一道门"
+        },
+        {
+          "id": "D",
+          "text": "重新摆好桌子"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "take the first step 指主动开始落实一个计划。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "平常的"
+        },
+        {
+          "id": "B",
+          "text": "神圣的"
+        },
+        {
+          "id": "C",
+          "text": "吵闹的"
+        },
+        {
+          "id": "D",
+          "text": "柔软的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "班加认为龙珠是神圣的遗物，不是武器。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00087"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sacred",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "share a meal"
+        },
+        {
+          "id": "B",
+          "text": "start a fight"
+        },
+        {
+          "id": "C",
+          "text": "take a seat"
+        },
+        {
+          "id": "D",
+          "text": "show a map"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "班加准备和来客一起吃顿饭。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We're going to share a meal with them.",
+        "answer": "share a meal",
+        "start_char": 15,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 597556,
+        "end_ms": 599183
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "visited"
+        },
+        {
+          "id": "B",
+          "text": "invited"
+        },
+        {
+          "id": "C",
+          "text": "invented"
+        },
+        {
+          "id": "D",
+          "text": "included"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原来客人是班加邀请来做客的。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-Wait, what? -I invited them.",
+        "answer": "invited",
+        "start_char": 16,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 599349,
+        "end_ms": 601643
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "她换了一套舒适的衣服：She wore a comfortable ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "history"
+        },
+        {
+          "id": "B",
+          "text": "meal"
+        },
+        {
+          "id": "C",
+          "text": "outfit"
+        },
+        {
+          "id": "D",
+          "text": "speech"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "outfit 是搭在一起的一套衣服。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00116"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我们今晚打算一起吃饭。”We are going to ___ a meal tonight.",
+      "options": [
+        {
+          "id": "A",
+          "text": "shared"
+        },
+        {
+          "id": "B",
+          "text": "sharing"
+        },
+        {
+          "id": "C",
+          "text": "share"
+        },
+        {
+          "id": "D",
+          "text": "shares"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "be going to 后面要用 share 的原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我昨天邀请了他们。”I ___ them yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "inviting"
+        },
+        {
+          "id": "B",
+          "text": "invited"
+        },
+        {
+          "id": "C",
+          "text": "invite"
+        },
+        {
+          "id": "D",
+          "text": "invites"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "yesterday 指过去，用 invited。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "ancient：古老的。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "ancient",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ancient",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 ancient 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "古老的"
+        },
+        {
+          "id": "B",
+          "text": "做好准备的"
+        },
+        {
+          "id": "C",
+          "text": "一起吃顿饭"
+        },
+        {
+          "id": "D",
+          "text": "邀请"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "ancient：古老的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00011": [
+      {
+        "word_id": "w01",
+        "surface": "prepared",
+        "start_char": 29,
+        "end_char": 37
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w03",
+        "surface": "invited",
+        "start_char": 16,
+        "end_char": 23
+      }
+    ],
+    "cue_00048": [
+      {
+        "word_id": "w04",
+        "surface": "prosperity",
+        "start_char": 20,
+        "end_char": 30
+      }
+    ],
+    "cue_00050": [
+      {
+        "word_id": "w05",
+        "surface": "assume",
+        "start_char": 5,
+        "end_char": 11
+      }
+    ],
+    "cue_00056": [
+      {
+        "word_id": "w06",
+        "surface": "ancient",
+        "start_char": 7,
+        "end_char": 14
+      }
+    ],
+    "cue_00075": [
+      {
+        "word_id": "w08",
+        "surface": "enemies",
+        "start_char": 31,
+        "end_char": 38
+      }
+    ],
+    "cue_00087": [
+      {
+        "word_id": "w09",
+        "surface": "sacred",
+        "start_char": 38,
+        "end_char": 44
+      }
+    ],
+    "cue_00116": [
+      {
+        "word_id": "w10",
+        "surface": "outfit",
+        "start_char": 13,
+        "end_char": 19
+      }
+    ]
+  }
+}
