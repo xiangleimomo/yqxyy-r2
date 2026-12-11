@@ -303,3 +303,11 @@
 /* Highlight the active English sentence as a whole, not simulated word timing. */
 .movie-study-lesson .sub.active .en,.movie-watch-mode .sub.active .en{color:var(--purple)}
 .movie-study-lesson .sub.active .en .tok,.movie-watch-mode .sub.active .en .tok,.movie-study-lesson .sub.active .en .caption-word-mask.revealed .caption-mask-ink,.movie-watch-mode .sub.active .en .caption-word-mask.revealed .caption-mask-ink{color:inherit}
+
+/* Compact movie-only episode selector: keep the video surface and study tabs intact. */
+#movieEpisodeBar[hidden]{display:none}
+#movieEpisodeBar:not([hidden]){display:flex;align-items:center;gap:10px;flex:0 0 auto;min-width:0;padding:6px 12px;background:#fff;border-bottom:1px solid var(--line)}
+#movieEpisodePicker{flex:0 0 auto;padding:5px 12px;font-size:13px;color:var(--purple);border-color:#e5d7ed;border-radius:8px}
+#movieEpisodeCurrent{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;color:#555}
+#studySheet .study-sheet-row[aria-current="true"]{color:var(--purple);background:#f3edf8;opacity:1}
+#studySheet .study-sheet-row[aria-current="true"] .study-sheet-value{color:var(--purple)}

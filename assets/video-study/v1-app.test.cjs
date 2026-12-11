@@ -91,3 +91,21 @@ test("same movie next uses the same native player and falls back only if needed"
  assert.match(policy,/route\.substring\(0,route\.lastIndexOf\('\/'\)\+1\)/);
  assert.match(movies,/retryNative\?'embed':'embed-only'/);
 });
+
+test("arbitrary film episode list excludes offline, other films and legacy rows; supports backward and forward jumps",async()=>{
+ const vm=require("node:vm"),C=require("./v1-core.js"),film="tmdb-movie-269149",series="film-series";
+ const mk=n=>({id:"vs-film-"+n,status:"published",registry:"r2",movie_resource_id:film,series_id:series,episode_number:n,segment_start_ms:n*1000,segment_end_ms:n*1000+900,course_path:"/data/video-study/published/vs-film-"+n+"/rev/course.json"});
+ const one=mk(1),four=mk(4),nine=mk(9);
+ const pack=r=>({status:"published",course:{id:r.id,series_id:series,episode_number:r.episode_number},media:{movie_resource_id:film,segment_start_ms:r.segment_start_ms,segment_end_ms:r.segment_end_ms},subtitles:[{id:"cue",en:"Hello",start_ms:r.segment_start_ms+100,end_ms:r.segment_end_ms-100}],words:[],grammar:[],quiz:[]});
+ const items=[nine,{...mk(5),status:"offline"},one,{...mk(2),movie_resource_id:"other"},four,{...mk(3),registry:"legacy"},{...mk(6),series_id:"other"}];
+ const loc={hash:"#/movie/"+film+"/"+four.id},ctx={frame:{isConnected:true},lessonPack:pack(four)},old={route:loc.hash,id:film,pack:ctx.lessonPack,back:"#/video-study/series/s-"+series};
+ const win={MovieClassroom:{movieLesson:old,movieStudyContext:ctx},VSCore:C,VSStorage:{readCatalog:async()=>items,readPack:async path=>pack(items.find(r=>r.course_path===path))}};
+ vm.runInNewContext(read("js/video-study-catalog.js"),{window:win,location:loc,history:{state:null,replaceState(_s,_t,target){loc.hash=target}},sessionStorage:{setItem(){}},localStorage:{setItem(){},getItem(){return null}},console});
+ const api=win.VideoStudyCatalog;
+ assert.equal((await api.movieEpisodes(ctx)).map(x=>x.episode_number).join(","),"1,4,9");
+ assert.equal(api.sameMovieEpisode(ctx.lessonPack,four),false);
+ const forward=await api.prepareMovieEpisode(ctx,nine.id);assert.equal(forward.commit(),true);assert.equal(ctx.lessonPack.course.id,nine.id);
+ const backward=await api.prepareMovieEpisode(ctx,one.id);assert.equal(backward.commit(),true);assert.equal(ctx.lessonPack.course.id,one.id);
+ assert.equal(win.MovieClassroom.movieStudyContext,ctx);assert.equal(await api.prepareMovieEpisode(ctx,"vs-film-5"),null);
+ assert.match(app,/goStudyEpisode\(item,e\.currentTarget\)/);assert.match(app,/mobileSheet\("全部分集"/);assert.match(html,/id="movieEpisodePicker"/);
+});

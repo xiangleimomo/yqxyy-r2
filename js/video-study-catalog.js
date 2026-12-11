@@ -48,7 +48,16 @@ window.VideoStudyCatalog=(()=>{
  const groupHref=g=>"#/video-study/series/"+encodeURIComponent(g.id);
  const movieId=x=>typeof x?.movie_resource_id==="string"&&/^[A-Za-z0-9_.-]{1,160}$/.test(x.movie_resource_id)&&![".",".."].includes(x.movie_resource_id)?x.movie_resource_id:null;
   const lessonHref=x=>movieId(x)&&/^vs-[a-z0-9_-]{1,97}$/.test(x.id)?"#/movie/"+encodeURIComponent(movieId(x))+"/"+encodeURIComponent(x.id):"#/video-study/lesson/"+encodeURIComponent(x.id);
-  function sameMovieEpisode(current,row){const id=movieId(row);return !!id&&row.status==="published"&&row.registry==="r2"&&/^vs-[a-z0-9_-]{1,97}$/.test(row.id)&&row.id!==current?.course?.id&&id===current?.media?.movie_resource_id&&!!row.series_id&&row.series_id===current?.course?.series_id}
+  function belongsToMovie(current,row){const id=movieId(row);return !!id&&row.status==="published"&&row.registry==="r2"&&/^vs-[a-z0-9_-]{1,97}$/.test(row.id)&&id===current?.media?.movie_resource_id&&!!row.series_id&&row.series_id===current?.course?.series_id}
+  function sameMovieEpisode(current,row){return belongsToMovie(current,row)&&row.id!==current?.course?.id}
+  function movieEpisodeRows(current,items){return items.filter(row=>belongsToMovie(current,row)).sort((a,b)=>(Number(a.episode_number)||1)-(Number(b.episode_number)||1)||(Number(a.segment_start_ms)||0)-(Number(b.segment_start_ms)||0)||a.id.localeCompare(b.id))}
+  async function movieEpisodes(context){
+   const classroom=window.MovieClassroom,old=classroom?.movieLesson,route=location.hash;
+   if(!old||old.route!==route||classroom.movieStudyContext!==context||!context?.frame?.isConnected||context.lessonPack?.course?.id!==old.pack.course.id)return [];
+   const items=await rows();
+   if(location.hash!==route||classroom.movieLesson!==old||classroom.movieStudyContext!==context||!context.frame.isConnected)return [];
+   return movieEpisodeRows(old.pack,items).map(row=>({...row,completed:completion(row)}));
+  }
   // Fetch and validate the new published pack before touching the active session.
   async function prepareMovieEpisode(context,nextId){
    const classroom=window.MovieClassroom,route=location.hash,old=classroom?.movieLesson;
@@ -203,5 +212,5 @@ window.VideoStudyCatalog=(()=>{
  $("vsPreview").onclick=()=>{const old=items.find(x=>x.id===field("existing").value);if(old)location.hash="#/video-study/preview/"+old.id;else say("仅可预览已由 GitHub Actions 发布的课程。")};
  try{await reload();await change();await refreshTasks()}catch(e){say(e.message||"目录读取失败")}
  }
- return {render,groups,nextEpisode,lessonHref,openMovieLesson,sameMovieEpisode,prepareMovieEpisode};
+ return {render,groups,nextEpisode,lessonHref,openMovieLesson,sameMovieEpisode,prepareMovieEpisode,movieEpisodeRows,movieEpisodes};
 })();
