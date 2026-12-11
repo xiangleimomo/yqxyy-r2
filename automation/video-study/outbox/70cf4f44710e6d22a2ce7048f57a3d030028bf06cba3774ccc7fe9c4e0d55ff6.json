@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "70cf4f44710e6d22a2ce7048f57a3d030028bf06cba3774ccc7fe9c4e0d55ff6",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep12",
+      "title_zh": "小熊带来的变化",
+      "title_en": "How One Bear Changes Things",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "70cf4f44710e6d22a2ce7048f57a3d030028bf06cba3774ccc7fe9c4e0d55ff6",
+  "course_id": "vs-film-tmdb346648-ep12",
+  "source_sha256": "7b18f2d4d657213ac632e8ea72dde64cb21ca55b39a6814917ffe348b395cc50",
+  "cefr": "A2",
+  "title_zh": "小熊带来的变化",
+  "title_en": "How One Bear Changes Things",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 12,
+  "segment_start_ms": 3061959,
+  "segment_end_ms": 3536605,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00003": "我想那叫自豪感，纳克尔斯。",
+    "cue_00008": "恐怕我们只会做柑橘果酱。",
+    "cue_00009": "嗯。——不过要是你们有食谱……",
+    "cue_00016": "我能做草莓奶冻……",
+    "cue_00034": "露西婶婶会怎么说？——“吃蛋糕要用叉子。”",
+    "cue_00051": "明天是探视日。",
+    "cue_00074": "认识你们真高兴。",
+    "cue_00075": "我得说，我真松了口气，",
+    "cue_00076": "知道帕丁顿已经交到了这么可爱的朋友。",
+    "cue_00088": "能得到一点帮助，我们就很感激了。",
+    "cue_00134": "也许只是巧合。",
+    "cue_00162": "嗯？——那只是一张铅笔素描。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "pride",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "自豪感",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "pride",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pride",
+        "frq_rank": 2801,
+        "bnc_rank": 2878
+      },
+      "phonetic": "praid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2801,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "marmalade",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "柑橘果酱",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "marmalade",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "marmalade",
+        "frq_rank": 23028,
+        "bnc_rank": 16288
+      },
+      "phonetic": "'mɑ:mleid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 23028,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "recipe",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "食谱",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "recipes",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "recipe",
+        "frq_rank": 2509,
+        "bnc_rank": 3661
+      },
+      "phonetic": "'resipi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2509,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "fork",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "叉子",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00034",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "surface": "fork",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fork",
+        "frq_rank": 3758,
+        "bnc_rank": 5592
+      },
+      "phonetic": "fɒ:k",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3758,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "visiting day",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "探视日",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "visiting day",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "wonderful",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "很棒的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00074",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "surface": "wonderful",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "wonderful",
+        "frq_rank": 1405,
+        "bnc_rank": 1864
+      },
+      "phonetic": "'wʌndәful",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1405,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "relief",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "宽慰",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00075",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "surface": "relief",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "relief",
+        "frq_rank": 1812,
+        "bnc_rank": 1391
+      },
+      "phonetic": "ri'li:f",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1812,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "grateful",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "感激的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00088",
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "surface": "grateful",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "grateful",
+        "frq_rank": 3672,
+        "bnc_rank": 2887
+      },
+      "phonetic": "'greitful",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3672,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "coincidence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "巧合",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00134",
+      "cue_ids": [
+        "cue_00134"
+      ],
+      "surface": "coincidence",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coincidence",
+        "frq_rank": 5812,
+        "bnc_rank": 5527
+      },
+      "phonetic": "kәu'insidәns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5812,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "pencil sketch",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "铅笔素描",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00162",
+      "cue_ids": [
+        "cue_00162"
+      ],
+      "surface": "pencil sketch",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pencil sketch"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "can 加动词原形，表示会做某件事。",
+      "pattern": "主语 + can + 动词原形"
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "explanation_zh": "Paddington’s 在这里是 Paddington has 的缩写；has made 表示已经交到朋友。",
+      "pattern": "主语 + has + 过去分词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "pride",
+          "zh": "自豪感"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "recipe",
+          "zh": "食谱"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "fork",
+          "zh": "叉子"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "relief",
+          "zh": "宽慰"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿问大家有没有 recipes，希望他们分享什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "家庭照片"
+        },
+        {
+          "id": "B",
+          "text": "入场券"
+        },
+        {
+          "id": "C",
+          "text": "做菜的食谱"
+        },
+        {
+          "id": "D",
+          "text": "新闻报道"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "recipe 是介绍一道食物如何制作的食谱。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "如果这只是 coincidence，几件事的关系是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只是碰巧同时出现"
+        },
+        {
+          "id": "B",
+          "text": "肯定是有人约好了"
+        },
+        {
+          "id": "C",
+          "text": "完全一样，没有区别"
+        },
+        {
+          "id": "D",
+          "text": "早就知道会发生"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "coincidence 指偶然碰在一起的事。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00134"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "困倦的"
+        },
+        {
+          "id": "B",
+          "text": "害怕的"
+        },
+        {
+          "id": "C",
+          "text": "宽大的"
+        },
+        {
+          "id": "D",
+          "text": "感激的"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "布朗一家对别人愿意帮忙心存感激。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grateful",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "pride"
+        },
+        {
+          "id": "B",
+          "text": "bride"
+        },
+        {
+          "id": "C",
+          "text": "price"
+        },
+        {
+          "id": "D",
+          "text": "private"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "帕丁顿把厨师的新感受叫作自豪。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I think that's called pride, Knuckles.",
+        "answer": "pride",
+        "start_char": 22,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 3075793,
+        "end_ms": 3078085
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "pencil case"
+        },
+        {
+          "id": "B",
+          "text": "pencil sketch"
+        },
+        {
+          "id": "C",
+          "text": "pen sketch"
+        },
+        {
+          "id": "D",
+          "text": "picture sketch"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "玛丽提醒布坎南海报上只是铅笔素描。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00162"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- Hm?\n- It's just a pencil sketch.",
+        "answer": "pencil sketch",
+        "start_char": 20,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 3531376,
+        "end_ms": 3534210
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“认识你们真好。”It’s ___ to meet you all.",
+      "options": [
+        {
+          "id": "A",
+          "text": "over"
+        },
+        {
+          "id": "B",
+          "text": "narrow"
+        },
+        {
+          "id": "C",
+          "text": "wonderful"
+        },
+        {
+          "id": "D",
+          "text": "late"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "wonderful 表示很棒、让人开心。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我会做草莓甜点。”I can ___ a strawberry dessert.",
+      "options": [
+        {
+          "id": "A",
+          "text": "made"
+        },
+        {
+          "id": "B",
+          "text": "making"
+        },
+        {
+          "id": "C",
+          "text": "make"
+        },
+        {
+          "id": "D",
+          "text": "makes"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "can 后要用动词原形 make。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他已经交到了新朋友。”He has already ___ new friends.",
+      "options": [
+        {
+          "id": "A",
+          "text": "make"
+        },
+        {
+          "id": "B",
+          "text": "made"
+        },
+        {
+          "id": "C",
+          "text": "making"
+        },
+        {
+          "id": "D",
+          "text": "makes"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "has 后用 make 的过去分词 made。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "grateful：感激的。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "grateful",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grateful",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 grateful 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "感激的"
+        },
+        {
+          "id": "B",
+          "text": "自豪感"
+        },
+        {
+          "id": "C",
+          "text": "柑橘果酱"
+        },
+        {
+          "id": "D",
+          "text": "食谱"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "grateful：感激的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00003": [
+      {
+        "word_id": "w01",
+        "surface": "pride",
+        "start_char": 22,
+        "end_char": 27
+      }
+    ],
+    "cue_00008": [
+      {
+        "word_id": "w02",
+        "surface": "marmalade",
+        "start_char": 36,
+        "end_char": 45
+      }
+    ],
+    "cue_00009": [
+      {
+        "word_id": "w03",
+        "surface": "recipes",
+        "start_char": 29,
+        "end_char": 36
+      }
+    ],
+    "cue_00034": [
+      {
+        "word_id": "w04",
+        "surface": "fork",
+        "start_char": 49,
+        "end_char": 53
+      }
+    ],
+    "cue_00074": [
+      {
+        "word_id": "w06",
+        "surface": "wonderful",
+        "start_char": 12,
+        "end_char": 21
+      }
+    ],
+    "cue_00075": [
+      {
+        "word_id": "w07",
+        "surface": "relief",
+        "start_char": 25,
+        "end_char": 31
+      }
+    ],
+    "cue_00088": [
+      {
+        "word_id": "w08",
+        "surface": "grateful",
+        "start_char": 8,
+        "end_char": 16
+      }
+    ],
+    "cue_00134": [
+      {
+        "word_id": "w09",
+        "surface": "coincidence",
+        "start_char": 20,
+        "end_char": 31
+      }
+    ]
+  }
+}

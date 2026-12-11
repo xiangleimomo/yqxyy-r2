@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d1ab95cae5e2f64703c960212c94e3bac13dd5d9f12e9b34e3bc69161c9e98cf",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep11",
+      "title_zh": "大家一起做果酱",
+      "title_en": "Making Marmalade Together",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d1ab95cae5e2f64703c960212c94e3bac13dd5d9f12e9b34e3bc69161c9e98cf",
+  "course_id": "vs-film-tmdb346648-ep11",
+  "source_sha256": "68a6959eedd620a4d6c54749d9b0183856e535c8840cb4fd3856cda5645f7f7c",
+  "cefr": "A2",
+  "title_zh": "大家一起做果酱",
+  "title_en": "Making Marmalade Together",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 11,
+  "segment_start_ms": 2589793,
+  "segment_end_ms": 3061959,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00007": "现在我们算朋友了，你能给我点洗清冤屈的建议吗？",
+    "cue_00012": "露西婶婶说，只要待人友善、有礼貌，世界就会好起来。",
+    "cue_00015": "食材在那边。",
+    "cue_00018": "可有五百个饿着肚子的囚犯要来吃早餐。",
+    "cue_00019": "所以得有一千个多汁的橙子。",
+    "cue_00031": "那就一次搬一袋。——好吧。",
+    "cue_00040": "对不起，这样的工作环境让我很紧张。",
+    "cue_00052": "这叫严厉的瞪视。",
+    "cue_00053": "露西婶婶教我在别人忘了礼貌时这么看他们。",
+    "cue_00086": "现在还不好说，等它凝固了才知道。",
+    "cue_00124": "温热的去边面包上，"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "clear my name",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "洗清自己的冤屈",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "clear my name",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "ingredient",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "食材",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "Ingredients",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "ingredient",
+        "frq_rank": 2590,
+        "bnc_rank": 3844
+      },
+      "phonetic": "in'gri:diәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2590,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "prisoner",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "囚犯",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "prisoners",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "prisoner",
+        "frq_rank": 2419,
+        "bnc_rank": 1932
+      },
+      "phonetic": "'priznә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2419,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "juicy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "多汁的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "juicy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "juicy",
+        "frq_rank": 8742,
+        "bnc_rank": 14477
+      },
+      "phonetic": "'dʒusi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8742,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "one at a time",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "每次一个",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "one at a time",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "one at a time"
+      },
+      "phonetic": "wʌn æt ə taim",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "stressful",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "令人紧张的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "stressful",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "stressful",
+        "frq_rank": 7158,
+        "bnc_rank": 11188
+      },
+      "frequency_rank": 7158,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "hard stare",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "严厉的瞪视",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "hard stare",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "manners",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "礼貌；礼仪",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00053",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "surface": "manners",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "manners",
+        "bnc_rank": 27358
+      },
+      "phonetic": "'mænәs",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "too soon",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "太早；为时过早",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00086",
+      "cue_ids": [
+        "cue_00086"
+      ],
+      "surface": "too soon",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "too soon"
+      },
+      "phonetic": "tu: su:n",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "crustless",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "去掉面包皮的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00124",
+      "cue_ids": [
+        "cue_00124"
+      ],
+      "surface": "crustless",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "crustless",
+        "frq_rank": 40037
+      },
+      "phonetic": "k'rʌstles",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 40037,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "explanation_zh": "If 引出条件：如果待人友善有礼，将来就会收获好的结果。",
+      "pattern": "If + 一般现在时从句，主句"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "explanation_zh": "we’ll 是 we will 的缩写。帕丁顿根据用餐人数估计接下来需要多少橙子。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "ingredient",
+          "zh": "食材"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "juicy",
+          "zh": "多汁的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "stressful",
+          "zh": "令人紧张的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "manners",
+          "zh": "礼貌；礼仪"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "纳克尔斯叫帕丁顿 take them one at a time，意思是怎么拿？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一次只拿一个"
+        },
+        {
+          "id": "B",
+          "text": "把所有东西一起拿走"
+        },
+        {
+          "id": "C",
+          "text": "先点名再去拿"
+        },
+        {
+          "id": "D",
+          "text": "让两个人拿同一个"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "one at a time 表示每次一个。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿想 clear my name，想证明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他需要改名"
+        },
+        {
+          "id": "B",
+          "text": "他不是小偷"
+        },
+        {
+          "id": "C",
+          "text": "他忘了厨师的名字"
+        },
+        {
+          "id": "D",
+          "text": "他会做更多果酱"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "clear one’s name 指让别人知道自己没有做过被指责的事。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "礼貌"
+        },
+        {
+          "id": "B",
+          "text": "食谱"
+        },
+        {
+          "id": "C",
+          "text": "靴子"
+        },
+        {
+          "id": "D",
+          "text": "帮手"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "婶婶会让不讲礼貌的人注意自己的举止。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "manners",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interests"
+        },
+        {
+          "id": "B",
+          "text": "Instruments"
+        },
+        {
+          "id": "C",
+          "text": "Ingredients"
+        },
+        {
+          "id": "D",
+          "text": "Incidents"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "厨师告诉帕丁顿食材放在哪里。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Ingredients are over there.",
+        "answer": "Ingredients",
+        "start_char": 0,
+        "end_char": 11
+      },
+      "clip": {
+        "start_ms": 2634251,
+        "end_ms": 2636793
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "dusty"
+        },
+        {
+          "id": "B",
+          "text": "juicy"
+        },
+        {
+          "id": "C",
+          "text": "jolly"
+        },
+        {
+          "id": "D",
+          "text": "cheesy"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "帕丁顿说他们需要多汁的橙子。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "So we'll need a thousand juicy oranges.",
+        "answer": "juicy",
+        "start_char": 25,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 2644376,
+        "end_ms": 2646335
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“现在就下结论还太早。”It’s ___ to say for sure.",
+      "options": [
+        {
+          "id": "A",
+          "text": "too soon"
+        },
+        {
+          "id": "B",
+          "text": "just enough"
+        },
+        {
+          "id": "C",
+          "text": "quite late"
+        },
+        {
+          "id": "D",
+          "text": "at last"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "too soon 表示还没到适合的时间。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00086"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“如果我们友善待人，事情会好起来。”If we ___ kind, things will be all right.",
+      "options": [
+        {
+          "id": "A",
+          "text": "will be"
+        },
+        {
+          "id": "B",
+          "text": "being"
+        },
+        {
+          "id": "C",
+          "text": "are"
+        },
+        {
+          "id": "D",
+          "text": "were"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这类 if 从句用一般现在时，we 配 are。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“明天我们会需要更多水果。”We will ___ more fruit tomorrow.",
+      "options": [
+        {
+          "id": "A",
+          "text": "needs"
+        },
+        {
+          "id": "B",
+          "text": "needed"
+        },
+        {
+          "id": "C",
+          "text": "needing"
+        },
+        {
+          "id": "D",
+          "text": "need"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "will 后接动词原形 need。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "ingredient：食材。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "ingredient",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ingredient",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 ingredient 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "食材"
+        },
+        {
+          "id": "B",
+          "text": "洗清自己的冤屈"
+        },
+        {
+          "id": "C",
+          "text": "囚犯"
+        },
+        {
+          "id": "D",
+          "text": "多汁的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "ingredient：食材。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00015": [
+      {
+        "word_id": "w02",
+        "surface": "Ingredients",
+        "start_char": 0,
+        "end_char": 11
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w03",
+        "surface": "prisoners",
+        "start_char": 23,
+        "end_char": 32
+      }
+    ],
+    "cue_00019": [
+      {
+        "word_id": "w04",
+        "surface": "juicy",
+        "start_char": 25,
+        "end_char": 30
+      }
+    ],
+    "cue_00040": [
+      {
+        "word_id": "w06",
+        "surface": "stressful",
+        "start_char": 35,
+        "end_char": 44
+      }
+    ],
+    "cue_00124": [
+      {
+        "word_id": "w10",
+        "surface": "crustless",
+        "start_char": 8,
+        "end_char": 17
+      }
+    ]
+  }
+}
