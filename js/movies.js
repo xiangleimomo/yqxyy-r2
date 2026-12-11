@@ -555,11 +555,13 @@ window.MovieClassroom = {
     const usingBackup = index >= 0 && index < backups.length;
     const selectedChoice = direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
     const {url: sourceUrl, embedded} = this.playbackSource(movie, usingBackup ? backups[index] : false);
+    // Logical provider/line identity, not short-lived resolved HLS tokens.
+    const offsetSource=[sourceChoice,transportChoice,movie.sourceLabel||"",movie.playerMode||""].join("|");
     const sharedLesson=this.movieLesson?.route===location.hash&&[id,resourceId].includes(this.movieLesson.id)?this.movieLesson:null;
     if(sharedLesson&&!embedded&&sourceUrl){
       const child=document.createElement('iframe');child.className='video-study-frame';child.title='电影分集精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
       const back=()=>{location.hash=sharedLesson.back;};
-      this.movieStudyContext={frame:child,url:new URL(sourceUrl,location.href).href,duration:null,position:sharedLesson.pack.media.segment_start_ms/1000,movieResourceId:resourceId,lessonPack:sharedLesson.pack,ready:()=>generation===this.generation,failed:()=>{if(generation===this.generation){this.cleanup();app.el().textContent='影片线路加载失败，请返回选集重试。';const a=document.createElement('a');a.href=sharedLesson.back;a.textContent='返回选集';app.el().append(a)}},back};
+      this.movieStudyContext={frame:child,url:new URL(sourceUrl,location.href).href,duration:null,position:sharedLesson.pack.media.segment_start_ms/1000,movieResourceId:resourceId,offsetSource,lessonPack:sharedLesson.pack,ready:()=>generation===this.generation,failed:()=>{if(generation===this.generation){this.cleanup();app.el().textContent='影片线路加载失败，请返回选集重试。';const a=document.createElement('a');a.href=sharedLesson.back;a.textContent='返回选集';app.el().append(a)}},back};
       this.disposeHandoff=()=>{if(this.movieStudyContext?.frame===child)this.movieStudyContext=null;child.remove();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
       child.src='/assets/video-study/?embed=1&movie=1';app.el().classList.add('video-study-shell');app.el().replaceChildren(child);return;
     }
@@ -674,7 +676,7 @@ window.MovieClassroom = {
             handoff('result',{offer,ok:true});
             return true;
           };
-          this.movieStudyContext={frame:child,url,duration,position,movieResourceId:resourceId,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,
+          this.movieStudyContext={frame:child,url,duration,position,movieResourceId:resourceId,offsetSource,englishDub:!!handoffSource.englishDub,lessonPack:sharedLesson?.pack||null,
             subtitleLookup:{query:movie.mediaType==="tv"?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||""):(movie.title||movie.titleZh||""),year:movie.year||"",mediaType:movie.mediaType==="tv"?"tv":"movie",season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
             meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,season_number:movie.directRuleMetadata?.season_number,episode_number:movie.directRuleMetadata?.episode_number,source_label:handoffSource.label,english_dub:!!handoffSource.englishDub},
             ready,failed,back:sharedLesson?()=>{location.hash=sharedLesson.back;}:fallback};
