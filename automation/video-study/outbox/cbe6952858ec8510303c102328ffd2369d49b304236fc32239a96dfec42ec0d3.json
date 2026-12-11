@@ -1,0 +1,1517 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cbe6952858ec8510303c102328ffd2369d49b304236fc32239a96dfec42ec0d3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p75",
+      "title_zh": "消失的分形：三道几何谜题",
+      "title_en": "The Case of the Missing Fractals",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 293,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=75",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 75
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/rwgcmffd.json",
+        "sha256": "7dc7cd9e61ae8b611d658f7f48c7278137cc3f5611d53de8f7de294df31e8053",
+        "count": 109
+      },
+      "zh": {
+        "url": "https://u.pone.rs/fbzagddz.json",
+        "sha256": "2f46a16105ce295a76a2bf2c1d7763eebd28cacf44925b79ef7220756ad5a25b",
+        "count": 110
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cbe6952858ec8510303c102328ffd2369d49b304236fc32239a96dfec42ec0d3",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p75",
+  "source_sha256": "e07178d885eff5a71beed3c0a9c2a075cf8775343a14be1d8d6b0062bb0e4fd3",
+  "title_zh": "消失的分形：三道几何谜题",
+  "title_en": "The Case of the Missing Fractals",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "riddle",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "需要想办法解答的谜语",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "riddles"
+    },
+    {
+      "id": "w02",
+      "lemma": "area",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "面积，表示平面图形所占大小",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "area"
+    },
+    {
+      "id": "w03",
+      "lemma": "triangle",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "三角形",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "triangle"
+    },
+    {
+      "id": "w04",
+      "lemma": "quarter",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "四分之一",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "quarter"
+    },
+    {
+      "id": "w05",
+      "lemma": "finite",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有限的，有某个有限大小",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "finite"
+    },
+    {
+      "id": "w06",
+      "lemma": "perimeter",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "平面图形沿边界的一周长度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "perimeter"
+    },
+    {
+      "id": "w07",
+      "lemma": "converge",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "收敛，按步骤变化的值趋向某个有限值",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00073",
+      "cue_ids": [
+        "cue_00073"
+      ],
+      "surface": "converging"
+    },
+    {
+      "id": "w08",
+      "lemma": "magnify",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "在视觉上把物体或图案放大",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00081",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "surface": "magnify"
+    },
+    {
+      "id": "w09",
+      "lemma": "microscope",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "显微镜，不是观察远处的望远镜",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00081",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "surface": "microscope"
+    },
+    {
+      "id": "w10",
+      "lemma": "repetition",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "不断重做同一步或重复出现同一种结构",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00106",
+      "cue_ids": [
+        "cue_00106"
+      ],
+      "surface": "repetition"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "that went on forever 修饰 curves，说明这些曲线的特点。",
+      "pattern": "名词 + that + 谓语"
+    },
+    {
+      "point_id": "L3-09",
+      "point_name": "比较结构",
+      "curriculum_point_id": "L3-09",
+      "curriculum_point_name": "比较结构",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "explanation_zh": "smaller and smaller 重复比较级，表示越来越小。",
+      "pattern": "比较级 + and + 比较级"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "area",
+          "zh": "面积，表示平面图形所占大小"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "triangle",
+          "zh": "三角形"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "perimeter",
+          "zh": "平面图形沿边界的一周长度"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "microscope",
+          "zh": "显微镜，不是观察远处的望远镜"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "讲者说面积 was converging，又说 approaching a fixed number。这是在说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "面积逐步趋向某个固定值"
+        },
+        {
+          "id": "B",
+          "text": "每一步面积都等于周长"
+        },
+        {
+          "id": "C",
+          "text": "周长突然变成零"
+        },
+        {
+          "id": "D",
+          "text": "每次做都没有规律"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "converge 在这里是收敛，按步骤变化的量趋近一个值。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00073"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "要判断 perimeter 有多长，应该看图形的哪一项？",
+      "options": [
+        {
+          "id": "A",
+          "text": "覆盖的平面面积"
+        },
+        {
+          "id": "B",
+          "text": "颜色深浅"
+        },
+        {
+          "id": "C",
+          "text": "沿外边界走一周的长度"
+        },
+        {
+          "id": "D",
+          "text": "图形内角的总和"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "perimeter 是周长；area 是图形覆盖的面积，二者不同。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "谜语"
+        },
+        {
+          "id": "B",
+          "text": "台阶"
+        },
+        {
+          "id": "C",
+          "text": "箱子"
+        },
+        {
+          "id": "D",
+          "text": "石头"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "riddle 指谜语，守洞者让角色答三个谜语。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "riddle",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "final"
+        },
+        {
+          "id": "B",
+          "text": "finite"
+        },
+        {
+          "id": "C",
+          "text": "fine"
+        },
+        {
+          "id": "D",
+          "text": "find it"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "听到 finite，指面积有限。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Now, show me a shape with finite area,",
+        "answer": "finite",
+        "start_char": 26,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 115770,
+        "end_ms": 118600
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "modify"
+        },
+        {
+          "id": "B",
+          "text": "multiply"
+        },
+        {
+          "id": "C",
+          "text": "magnify"
+        },
+        {
+          "id": "D",
+          "text": "notify"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "听到 magnify，表示在视觉上放大图案。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Show me a picture that if I magnify it under my microscope,",
+        "answer": "magnify",
+        "start_char": 28,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 204770,
+        "end_ms": 207580
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "We cut a square into four equal pieces. Each piece is a ___ of the whole.",
+      "options": [
+        {
+          "id": "A",
+          "text": "perimeter"
+        },
+        {
+          "id": "B",
+          "text": "triangle"
+        },
+        {
+          "id": "C",
+          "text": "quarter"
+        },
+        {
+          "id": "D",
+          "text": "microscope"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "四等份中的一份是四分之一，即 a quarter。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Which word completes “a line ___ goes on forever”?",
+      "options": [
+        {
+          "id": "A",
+          "text": "that"
+        },
+        {
+          "id": "B",
+          "text": "where"
+        },
+        {
+          "id": "C",
+          "text": "whose"
+        },
+        {
+          "id": "D",
+          "text": "when"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "关系词作 goes 的主语，修饰 line，可以用 that。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Each time we repeat the rule, the triangles get ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "small and smallest"
+        },
+        {
+          "id": "B",
+          "text": "smaller and smaller"
+        },
+        {
+          "id": "C",
+          "text": "more smaller"
+        },
+        {
+          "id": "D",
+          "text": "smaller as smallest"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "重复同一个比较级表示越来越小。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": [
+        "L3-09"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "perimeter：平面图形沿边界的一周长度。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "perimeter",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "perimeter",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 perimeter 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "平面图形沿边界的一周长度"
+        },
+        {
+          "id": "B",
+          "text": "需要想办法解答的谜语"
+        },
+        {
+          "id": "C",
+          "text": "面积，表示平面图形所占大小"
+        },
+        {
+          "id": "D",
+          "text": "三角形"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "perimeter：平面图形沿边界的一周长度。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "这是一个再寻常不过的夜晚，",
+    "cue_00002": "只不过我正在攀登“柏拉图群峰”，",
+    "cue_00003": "像去第二次约会的罗密欧。",
+    "cue_00004": "（啊）",
+    "cue_00005": "我来这里，是为了那位委托人。",
+    "cue_00006": "她的眼睛像虚数一样神秘，",
+    "cue_00007": "曲线仿佛无穷无尽。",
+    "cue_00008": "她说她要回家，",
+    "cue_00009": "说我能帮上忙。",
+    "cue_00010": "还说报酬不错。",
+    "cue_00011": "并没有提到爬上……",
+    "cue_00012": "声音：“谁？”",
+    "cue_00013": "侦探：“曼尼·勃罗特，私家侦探。”",
+    "cue_00014": "声音：“你来干什么？”",
+    "cue_00015": "“一个漂亮的数字派我来找件失窃的小玩意儿。”",
+    "cue_00016": "声音：“想要进入这个洞穴，",
+    "cue_00017": "你必须解出我的三则谜语。”",
+    "cue_00018": "谜语怎么老来这一套，",
+    "cue_00019": "干吗总是三个一组？",
+    "cue_00020": "“是一只蛋吗？”",
+    "cue_00021": "“不！怎么会是蛋？”",
+    "cue_00022": "“答案通常是蛋。”",
+    "cue_00023": "“什么东西我能拿在手里，它的面积却是零？”",
+    "cue_00024": "“是渡渡鸟蛋吗？”（渡渡鸟：一种已灭绝不会飞的鸟）",
+    "cue_00025": "“不是蛋！”",
+    "cue_00026": "我拿出先前那块差点砸到我脑袋的石头，",
+    "cue_00027": "细细想了想。",
+    "cue_00028": "光看头上肿起来的那个包，",
+    "cue_00029": "我就知道这东西确实有面积，",
+    "cue_00030": "还不小。",
+    "cue_00031": "不过，如果从这边裁掉一个三角形呢？",
+    "cue_00032": "谁都能看出，",
+    "cue_00033": "这个小三角形的面积是大三角形的四分之一。",
+    "cue_00034": "我再对每个小三角形做同样的操作。",
+    "cue_00035": "又少了当时剩余面积的四分之一。",
+    "cue_00036": "我就这样一直重复下去。",
+    "cue_00037": "把这种裁剪不断做下去，在无限次的极限中，",
+    "cue_00038": "剩下的三角形图案总面积变成零。",
+    "cue_00039": "它仍然圈在有限范围内，面积却为零。",
+    "cue_00040": "我平时可没那么容易被自己惊到，",
+    "cue_00041": "但我亲手做出了一个古怪的、",
+    "cue_00042": "前所未见的图案。",
+    "cue_00043": "“很好。（咳）",
+    "cue_00044": "现在，给我一个面积有限的图形，",
+    "cue_00045": "但是周长是无限的。”",
+    "cue_00046": "“我先确认一下我有没有理解对。",
+    "cue_00047": "假如我在图案的边界上剪开一个口子，",
+    "cue_00048": "再把整条边界拉直，沿地面铺开……”",
+    "cue_00049": "“它会长得……”",
+    "cue_00050": "“等我说完，你再开口。",
+    "cue_00051": "它会无限地延伸下去。”",
+    "cue_00052": "“你说完了？”",
+    "cue_00053": "“说完了。”",
+    "cue_00054": "“那就给我看看这个图形。”",
+    "cue_00055": "“嗯……上次这么卡壳，",
+    "cue_00056": "还是故事里那场‘1958年的魔方大失败’。”",
+    "cue_00057": "我知道的所有图形都有周长。",
+    "cue_00058": "圆的周长是2πr，三角形的周长就是三条边的长度之和。",
+    "cue_00059": "这是什么？",
+    "cue_00060": "一个角。",
+    "cue_00061": "一个天赐的角。",
+    "cue_00062": "要是把每条边的一段向外拱成尖角，像这样呢？",
+    "cue_00063": "正好用中间三分之一做出这个尖角。",
+    "cue_00064": "再做一次，",
+    "cue_00065": "再做一次，",
+    "cue_00066": "再做一次。",
+    "cue_00067": "每变换一次，周长就增加三分之一，",
+    "cue_00068": "因为原先的三小段线段，",
+    "cue_00069": "现在变成了四段。",
+    "cue_00070": "至于面积，",
+    "cue_00071": "每做一次，确实会多出些三角形。",
+    "cue_00072": "可是这些三角形却越来越小。",
+    "cue_00073": "可以说，面积在收敛，",
+    "cue_00074": "也就是越来越接近一个固定值。",
+    "cue_00075": "可是周长的确在变得越来越大，",
+    "cue_00076": "没完没了地膨胀，像给气球吹过了头的派对小丑。",
+    "cue_00077": "在无限次变换的极限中，瞧，它就是这样：",
+    "cue_00078": "面积有限，周长却无限。",
+    "cue_00079": "这可真是个了不起的东西。",
+    "cue_00080": "“你很厉害。（清嗓子）第三个谜题：",
+    "cue_00081": "给我一种图案，放在显微镜下放大，",
+    "cue_00082": "我仍能看见和原图一样的图案，",
+    "cue_00083": "无论放大到什么程度。”",
+    "cue_00084": "“你真是个怪人。”",
+    "cue_00085": "“谢谢。”",
+    "cue_00086": "我没主意了，",
+    "cue_00087": "于是看向给我灵感的朵拉——这位“复数”小姐。",
+    "cue_00088": "声音：“这位女士是谁？”",
+    "cue_00089": "我忽然明白了。",
+    "cue_00090": "“她让人心碎，是我的分形谜女。",
+    "cue_00091": "她合适吗？”",
+    "cue_00092": "“当然，她正合适。”",
+    "cue_00093": "（闪电）",
+    "cue_00094": "洞里很暗，起初我以为里面空空的，",
+    "cue_00095": "但接着我注意到一个箱子。",
+    "cue_00096": "那位委托人却把我耍得团团转，像摆弄三角铁一样。",
+    "cue_00097": "她告诉过我她想回家。",
+    "cue_00098": "（闪电）",
+    "cue_00099": "她真正想要的是把自己的家带到这里。",
+    "cue_00100": "分形图案扩散到各处。",
+    "cue_00101": "片中的很多图案会重复同一种形状，",
+    "cue_00102": "无论把它们放大到什么程度，",
+    "cue_00103": "就像朵拉那张照片里的图案。",
+    "cue_00104": "有些分形的周长无限长，",
+    "cue_00105": "有些则在相应的平面或空间中没有面积或体积。",
+    "cue_00106": "这些例图都由无限重复的规则构成。",
+    "cue_00107": "那么，你想知道什么是分形吗？",
+    "cue_00108": "孩子，故事到这里，分形就像构成梦境的材料。",
+    "cue_00109": "（音乐）"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 75,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "except",
+        "cefr": "A2",
+        "ipa": "/ɪkˈsept/",
+        "pos": "conj.",
+        "meaning_zh": "只是、除了后面这个例外",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "except"
+      },
+      {
+        "lemma": "imaginary",
+        "cefr": "B1",
+        "ipa": "/ɪˈmædʒəneri/",
+        "pos": "adj.",
+        "meaning_zh": "在 imaginary number 中指虚数，不等于数学里虚构不存在",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "imaginary"
+      },
+      {
+        "lemma": "curve",
+        "cefr": "B1",
+        "ipa": "/kɝːv/",
+        "pos": "n.",
+        "meaning_zh": "曲线或弯曲的形状，与后面的几何主题呼应",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "curves"
+      },
+      {
+        "lemma": "pay",
+        "cefr": "A2",
+        "ipa": "/peɪ/",
+        "pos": "n.",
+        "meaning_zh": "劳动或差事的报酬",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "pay"
+      },
+      {
+        "lemma": "dingus",
+        "cefr": "C2",
+        "ipa": "/ˈdɪŋəs/",
+        "pos": "n.",
+        "meaning_zh": "很随意地称呼不知道或懒得说名称的小物件",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "dingus"
+      },
+      {
+        "lemma": "cave",
+        "cefr": "A2",
+        "ipa": "/keɪv/",
+        "pos": "n.",
+        "meaning_zh": "岩石中形成的洞穴，也是侦探故事地点",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "cave"
+      },
+      {
+        "lemma": "riddle",
+        "cefr": "B2",
+        "ipa": "/ˈrɪdəl/",
+        "pos": "n.",
+        "meaning_zh": "需要想办法解答的谜语",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "riddles"
+      },
+      {
+        "lemma": "area",
+        "cefr": "A2",
+        "ipa": "/ˈeriə/",
+        "pos": "n.",
+        "meaning_zh": "面积，表示平面图形所占大小",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "area"
+      },
+      {
+        "lemma": "ponder",
+        "cefr": "C1",
+        "ipa": "/ˈpɑːndər/",
+        "pos": "n.",
+        "meaning_zh": "沉思；a ponder 是不太常见的口语用法",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "ponder"
+      },
+      {
+        "lemma": "triangle",
+        "cefr": "A2",
+        "ipa": "/ˈtraɪæŋɡəl/",
+        "pos": "n.",
+        "meaning_zh": "三角形",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "triangle"
+      },
+      {
+        "lemma": "quarter",
+        "cefr": "A2",
+        "ipa": "/ˈkwɔːrtər/",
+        "pos": "n.",
+        "meaning_zh": "四分之一",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "quarter"
+      },
+      {
+        "lemma": "remaining",
+        "cefr": "B1",
+        "ipa": "/rɪˈmeɪnɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "仍然剩下的，指前面拿走一部分以后",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "remaining"
+      },
+      {
+        "lemma": "infinite",
+        "cefr": "B2",
+        "ipa": "/ˈɪnfənət/",
+        "pos": "adj.",
+        "meaning_zh": "无穷的，不是非常大但有限",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "infinite"
+      },
+      {
+        "lemma": "satisfied",
+        "cefr": "B1",
+        "ipa": "/ˈsætɪsfaɪd/",
+        "pos": "adj.",
+        "meaning_zh": "在这里是确信某事符合条件，不仅指感到开心",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "satisfied"
+      },
+      {
+        "lemma": "bounded",
+        "cefr": "C2",
+        "ipa": "/ˈbaʊndɪd/",
+        "pos": "adj.",
+        "meaning_zh": "有界的，能被限制在有限范围内",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "bounded"
+      },
+      {
+        "lemma": "finite",
+        "cefr": "C1",
+        "ipa": "/ˈfaɪnaɪt/",
+        "pos": "adj.",
+        "meaning_zh": "有限的，有某个有限大小",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "finite"
+      },
+      {
+        "lemma": "perimeter",
+        "cefr": "C1",
+        "ipa": "/pəˈrɪmətər/",
+        "pos": "n.",
+        "meaning_zh": "平面图形沿边界的一周长度",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "perimeter"
+      },
+      {
+        "lemma": "border",
+        "cefr": "B1",
+        "ipa": "/ˈbɔːrdər/",
+        "pos": "n.",
+        "meaning_zh": "这里指图形的边缘、轮廓",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "border"
+      },
+      {
+        "lemma": "fiasco",
+        "cefr": "C2",
+        "ipa": "/fiˈæskoʊ/",
+        "pos": "n.",
+        "meaning_zh": "很失败、很尴尬的一件事",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "fiasco"
+      },
+      {
+        "lemma": "sum",
+        "cefr": "B1",
+        "ipa": "/sʌm/",
+        "pos": "n.",
+        "meaning_zh": "加起来得到的总和",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "sum"
+      },
+      {
+        "lemma": "angle",
+        "cefr": "B1",
+        "ipa": "/ˈæŋɡəl/",
+        "pos": "n.",
+        "meaning_zh": "角，两条线段在同一点相交的张开程度",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "angle"
+      },
+      {
+        "lemma": "segment",
+        "cefr": "B2",
+        "ipa": "/ˈseɡmənt/",
+        "pos": "n.",
+        "meaning_zh": "一段，在 line segment 中指两个端点之间的直线段",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "segments"
+      },
+      {
+        "lemma": "converge",
+        "cefr": "C2",
+        "ipa": "/kənˈvɝːdʒ/",
+        "pos": "v.",
+        "meaning_zh": "收敛，按步骤变化的值趋向某个有限值",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "converging"
+      },
+      {
+        "lemma": "approach",
+        "cefr": "B1",
+        "ipa": "/əˈproʊtʃ/",
+        "pos": "v.",
+        "meaning_zh": "越来越靠近某个值",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "approaching"
+      },
+      {
+        "lemma": "fixed",
+        "cefr": "B1",
+        "ipa": "/fɪkst/",
+        "pos": "adj.",
+        "meaning_zh": "固定不变的",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "fixed"
+      },
+      {
+        "lemma": "balloon",
+        "cefr": "C1",
+        "ipa": "/bəˈluːn/",
+        "pos": "v.",
+        "meaning_zh": "像气球一样变大；这里是周长越来越大",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "ballooning"
+      },
+      {
+        "lemma": "magnify",
+        "cefr": "C1",
+        "ipa": "/ˈmæɡnɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "在视觉上把物体或图案放大",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "magnify"
+      },
+      {
+        "lemma": "microscope",
+        "cefr": "B2",
+        "ipa": "/ˈmaɪkrəskoʊp/",
+        "pos": "n.",
+        "meaning_zh": "显微镜，不是观察远处的望远镜",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "microscope"
+      },
+      {
+        "lemma": "original",
+        "cefr": "B1",
+        "ipa": "/əˈrɪdʒənəl/",
+        "pos": "adj.",
+        "meaning_zh": "最初的、原来的",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "original"
+      },
+      {
+        "lemma": "fractal",
+        "cefr": "C2",
+        "ipa": "/ˈfræktəl/",
+        "pos": "n.",
+        "meaning_zh": "不同尺度下可显示细节和规律的一类图形；故事例图用自相似突出特点",
+        "cue_ids": [
+          "cue_00090"
+        ],
+        "surface": "fractal"
+      },
+      {
+        "lemma": "volume",
+        "cefr": "B2",
+        "ipa": "/ˈvɑːljuːm/",
+        "pos": "n.",
+        "meaning_zh": "物体占据的空间大小，体积",
+        "cue_ids": [
+          "cue_00105"
+        ],
+        "surface": "volume"
+      },
+      {
+        "lemma": "repetition",
+        "cefr": "B2",
+        "ipa": "/ˌrepəˈtɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "不断重做同一步或重复出现同一种结构",
+        "cue_ids": [
+          "cue_00106"
+        ],
+        "surface": "repetition"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "like any other",
+        "school_level": "初中",
+        "explanation_zh": "像其他普通夜晚一样，后面用 except 突出例外。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "like any other night"
+      },
+      {
+        "expression": "imaginary number",
+        "school_level": "高中",
+        "explanation_zh": "虚数；角色眼睛的描写是把几何题包装成侦探故事的双关。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "imaginary numbers"
+      },
+      {
+        "expression": "curves that go on forever",
+        "school_level": "初中",
+        "explanation_zh": "一直延续、没有尽头；这里形容曲线很长的比喻。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "went on forever"
+      },
+      {
+        "expression": "private eye",
+        "school_level": "拓展",
+        "explanation_zh": "私家侦探，英语口语，典型侦探故事称呼。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "private eye"
+      },
+      {
+        "expression": "come in threes",
+        "school_level": "高中",
+        "explanation_zh": "一组三个地出现，替换数字还能说 come in pairs。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "come in threes"
+      },
+      {
+        "expression": "give it a ponder",
+        "school_level": "拓展",
+        "explanation_zh": "认真想很久；更普通的说法是 think carefully about it。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "gave it a hard ponder"
+      },
+      {
+        "expression": "carve out",
+        "school_level": "高中",
+        "explanation_zh": "从图形中取掉指定的一块；本段是几何动画。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "carved out a triangle"
+      },
+      {
+        "expression": "a quarter of the area",
+        "school_level": "初中",
+        "explanation_zh": "面积的四分之一；of 后给参照的整体。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "a quarter of the area"
+      },
+      {
+        "expression": "keep going",
+        "school_level": "小学",
+        "explanation_zh": "不停止，继续重复原来的事。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "kept going"
+      },
+      {
+        "expression": "an infinite number of",
+        "school_level": "高中",
+        "explanation_zh": "步骤永远做下去；零面积描述极限，不表示某一次就剪完。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "an infinite number of cuts"
+      },
+      {
+        "expression": "infinitely long perimeter",
+        "school_level": "拓展",
+        "explanation_zh": "周长无限；每一步周长有限，整个序列没有有限上界。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "infinitely long perimeter"
+      },
+      {
+        "expression": "let me get this straight",
+        "school_level": "高中",
+        "explanation_zh": "先确认我没弄错你的意思。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "Let me get this straight"
+      },
+      {
+        "expression": "smooth it out",
+        "school_level": "初中",
+        "explanation_zh": "让东西没有皱褶或转折；这里想象把边界铺直。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "smooth it out"
+      },
+      {
+        "expression": "go on forever",
+        "school_level": "初中",
+        "explanation_zh": "一直继续下去；此处说铺直后没有终点。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "go on forever"
+      },
+      {
+        "expression": "sum of their sides",
+        "school_level": "初中",
+        "explanation_zh": "把三边的长度加起来。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "sum of their sides"
+      },
+      {
+        "expression": "line segments",
+        "school_level": "高中",
+        "explanation_zh": "线段，不是无限延伸的直线。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "line segments"
+      },
+      {
+        "expression": "as for",
+        "school_level": "高中",
+        "explanation_zh": "换到另一个话题，意思是“至于……”。",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "As for the area"
+      },
+      {
+        "expression": "approach a fixed number",
+        "school_level": "高中",
+        "explanation_zh": "越来越靠近一个固定数值。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "approaching a fixed number"
+      },
+      {
+        "expression": "under my microscope",
+        "school_level": "高中",
+        "explanation_zh": "在显微镜下观察；不是望远镜。",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "under my microscope"
+      },
+      {
+        "expression": "zoom in",
+        "school_level": "初中",
+        "explanation_zh": "放大画面去看局部。",
+        "cue_ids": [
+          "cue_00083"
+        ],
+        "surface": "zoom in"
+      },
+      {
+        "expression": "out of ideas",
+        "school_level": "初中",
+        "explanation_zh": "一时想不到新的办法或答案。",
+        "cue_ids": [
+          "cue_00086"
+        ],
+        "surface": "out of ideas"
+      },
+      {
+        "expression": "then it hit me",
+        "school_level": "高中",
+        "explanation_zh": "突然想到一个答案，不是被物体碰到。",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "then it hit me"
+      },
+      {
+        "expression": "at first",
+        "school_level": "初中",
+        "explanation_zh": "最初开始时，常和后来变化作对照。",
+        "cue_ids": [
+          "cue_00094"
+        ],
+        "surface": "at first"
+      },
+      {
+        "expression": "infinite repetition",
+        "school_level": "高中",
+        "explanation_zh": "把同一规则永远重复下去，所得到的是一个数学极限。",
+        "cue_ids": [
+          "cue_00106"
+        ],
+        "surface": "infinite repetition"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "like 作介词引出相似对象",
+        "school_level": "小学",
+        "explanation_zh": "like 后面的 night 说明第一个夜晚像普通的夜晚。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "a night like any other night"
+      },
+      {
+        "point_name": "that 从句修饰名词",
+        "school_level": "初中",
+        "explanation_zh": "that went on forever 修饰 curves，说明一直延伸。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "curves that went on forever"
+      },
+      {
+        "point_name": "叙事省略主语",
+        "school_level": "高中",
+        "explanation_zh": "Said 省略主语 She，是侦探式旁白的口语文体用法。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Said she wanted to go home"
+      },
+      {
+        "point_name": "didn't 后接原形",
+        "school_level": "小学",
+        "explanation_zh": "didn't 表过去的否定，say 保持原形。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "Didn't say anything"
+      },
+      {
+        "point_name": "目的不定式在句首",
+        "school_level": "初中",
+        "explanation_zh": "to enter 交代为什么要完成后面说的任务。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "to enter the cave"
+      },
+      {
+        "point_name": "must 后接动词原形",
+        "school_level": "小学",
+        "explanation_zh": "must 后用 answer，不随主语变化。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "you must answer"
+      },
+      {
+        "point_name": "Can 开头的特殊疑问句",
+        "school_level": "初中",
+        "explanation_zh": "can 放在 I 前，组成 What can I hold ...?。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "What can I hold in my hand"
+      },
+      {
+        "point_name": "what if 引出设想",
+        "school_level": "初中",
+        "explanation_zh": "问假如按这个规则处理，结果会怎样。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "what if I carved out a triangle"
+      },
+      {
+        "point_name": "each of 后跟复数名词",
+        "school_level": "初中",
+        "explanation_zh": "each 从多个三角形中逐个说，of 后用复数 triangles。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "each of the smaller triangles"
+      },
+      {
+        "point_name": "keep 加动名词",
+        "school_level": "初中",
+        "explanation_zh": "kept going 表继续，going 不用换成 to go。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "I just kept going"
+      },
+      {
+        "point_name": "and 并列形容词",
+        "school_level": "初中",
+        "explanation_zh": "crazy 和 new 都描述 something，插入逗号保留戏剧性停顿。",
+        "cue_ids": [
+          "cue_00041",
+          "cue_00042"
+        ],
+        "surface": "something crazy, and new"
+      },
+      {
+        "point_name": "with 和 but 并置两个特点",
+        "school_level": "初中",
+        "explanation_zh": "图形有有限面积，却有无限长周长，两项性质不冲突。",
+        "cue_ids": [
+          "cue_00044",
+          "cue_00045"
+        ],
+        "surface": "a shape with finite area, but an infinitely long perimeter"
+      },
+      {
+        "point_name": "let 加宾格加动词原形",
+        "school_level": "初中",
+        "explanation_zh": "me 后跟 get，不加 to。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "Let me get this straight"
+      },
+      {
+        "point_name": "were to 描写假想做法",
+        "school_level": "高中",
+        "explanation_zh": "What if I were to ... 是比较正式的假设问句。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "What if I were to pinch each side"
+      },
+      {
+        "point_name": "过去完成时陈述先前状态",
+        "school_level": "高中",
+        "explanation_zh": "there had been 说明在改变之前有三个线段。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "there had been three line segments"
+      },
+      {
+        "point_name": "比较级 and 比较级表示越来越",
+        "school_level": "初中",
+        "explanation_zh": "smaller and smaller 说明每次重复比上一回更小。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "smaller and smaller"
+      },
+      {
+        "point_name": "现在分词补充过程细节",
+        "school_level": "高中",
+        "explanation_zh": "approaching 解释 converging 的具体表现。",
+        "cue_ids": [
+          "cue_00073",
+          "cue_00074"
+        ],
+        "surface": "the area was converging, approaching a fixed number"
+      },
+      {
+        "point_name": "while 表两种性质的对照",
+        "school_level": "高中",
+        "explanation_zh": "面积收敛，while 转到周长还在增长的情况。",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "while the perimeter was just getting bigger and bigger"
+      },
+      {
+        "point_name": "no matter how much 表让步",
+        "school_level": "高中",
+        "explanation_zh": "怎么放大都不改变前面说的结果。",
+        "cue_ids": [
+          "cue_00083"
+        ],
+        "surface": "no matter how much I zoom in"
+      },
+      {
+        "point_name": "thought 后省略 that",
+        "school_level": "初中",
+        "explanation_zh": "the cave was empty 是起初以为的内容。",
+        "cue_ids": [
+          "cue_00094"
+        ],
+        "surface": "I thought the cave was empty"
+      },
+      {
+        "point_name": "过去完成时交代更早的说法",
+        "school_level": "高中",
+        "explanation_zh": "had told me 指在发现箱子之前就告诉过他。",
+        "cue_ids": [
+          "cue_00097"
+        ],
+        "surface": "She had told me"
+      },
+      {
+        "point_name": "what 从句作主语",
+        "school_level": "高中",
+        "explanation_zh": "What she really wanted 是整个句子主语，was 后说明所要的东西。",
+        "cue_ids": [
+          "cue_00099"
+        ],
+        "surface": "What she really wanted was"
+      },
+      {
+        "point_name": "some 与 others 分类",
+        "school_level": "初中",
+        "explanation_zh": "把例图分成一些具有无限周长的，和另外一些类别。",
+        "cue_ids": [
+          "cue_00104",
+          "cue_00105"
+        ],
+        "surface": "Some had infinitely long perimeters, others were objects"
+      },
+      {
+        "point_name": "be made of 的比喻用法",
+        "school_level": "初中",
+        "explanation_zh": "说分形像组成梦境的材料，不是说梦本身必定是数学对象。",
+        "cue_ids": [
+          "cue_00108"
+        ],
+        "surface": "the stuff that dreams are made of"
+      }
+    ]
+  }
+}
