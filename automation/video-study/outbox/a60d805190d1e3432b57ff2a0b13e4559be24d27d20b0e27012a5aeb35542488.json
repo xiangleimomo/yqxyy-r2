@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a60d805190d1e3432b57ff2a0b13e4559be24d27d20b0e27012a5aeb35542488",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb527774-ep05",
+      "title_zh": "和希苏相遇",
+      "title_en": "Meeting Sisu",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
+      "duration_seconds": 5908,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-527774"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ngwaxklm.json",
+        "sha256": "e6198bafdccc8a9663dab354a303313a485daa8e61ec2593f5ed2e52a49a6638",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/qfsqxojh.json",
+        "sha256": "244c7ce04523f041ae57fd576d3efbb4cf44a76ae68ba126b2ba2e4f9014dc0f",
+        "count": 1268
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a60d805190d1e3432b57ff2a0b13e4559be24d27d20b0e27012a5aeb35542488",
+  "course_id": "vs-film-tmdb527774-ep05",
+  "source_sha256": "670ae287fcc327e3ce75f22509d894437b976c8a15d1ca4ff089fafc9d44876e",
+  "cefr": "A2",
+  "title_zh": "和希苏相遇",
+  "title_en": "Meeting Sisu",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-527774",
+  "series_id": "film-tmdb527774",
+  "series_title_zh": "寻龙传说",
+  "series_title_en": "Raya and the Last Dragon",
+  "episode_number": 5,
+  "segment_start_ms": 1531615,
+  "segment_end_ms": 1771292,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00010": "还好，就是有一点灰。",
+    "cue_00021": "我没把事情搞砸！",
+    "cue_00023": "我一直忙着拯救世界，",
+    "cue_00024": "今天都忘了吃早餐。",
+    "cue_00031": "是菠萝蜜果干，我自己晒的。",
+    "cue_00036": "希苏，有几件事得让你知道。",
+    "cue_00047": "不过我手里还有一大块。",
+    "cue_00061": "没怎么出力，",
+    "cue_00074": "对，每条龙都有独特的魔法。",
+    "cue_00085": "——我就能把它拼回去……——你就能把它拼回去……"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "dusty",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "布满灰尘的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "dusty",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dusty",
+        "frq_rank": 5298,
+        "bnc_rank": 6602
+      },
+      "phonetic": "'dʌsti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5298,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "mess up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "把事情搞砸",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "mess it up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mess up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "focus on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "专注于",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "focused on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "focus on"
+      },
+      "phonetic": "ˈfəukəs ɔn",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "jackfruit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "菠萝蜜",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "jackfruit",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "jackfruit",
+        "frq_rank": 43184
+      },
+      "phonetic": "'dʒækfru:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 43184,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "catch someone up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "补充说明没赶上的情况",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "catch you up on",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "chunk",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一大块",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "chunk",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "chunk",
+        "frq_rank": 4502,
+        "bnc_rank": 6981
+      },
+      "phonetic": "tʃʌŋk",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4502,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "group project",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "小组作业",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "group project",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "pitch in",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "出力帮忙",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "pitch in",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pitch in"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "unique",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "独一无二的",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00074",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "surface": "unique",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "unique",
+        "frq_rank": 1726,
+        "bnc_rank": 2090
+      },
+      "phonetic": "ju:'ni:k",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1726,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "reassemble",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "重新组装",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00085",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "surface": "reassemble",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "reassemble",
+        "frq_rank": 15828,
+        "bnc_rank": 18742
+      },
+      "phonetic": ".ri:ә'sembl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 15828,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "explanation_zh": "dried 是 dry 的过去式，拉雅说明果干是她以前做出来的。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "explanation_zh": "forget to do 表示忘记做一件本来该做的事情。希苏忘记吃早餐。",
+      "pattern": "forget + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "dusty",
+          "zh": "布满灰尘的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "jackfruit",
+          "zh": "菠萝蜜"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "chunk",
+          "zh": "一大块"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "group project",
+          "zh": "小组作业"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "希苏说小组作业里有个同学没怎么 pitch in，是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没怎么出力帮忙"
+        },
+        {
+          "id": "B",
+          "text": "没找到上课地点"
+        },
+        {
+          "id": "C",
+          "text": "只收到了一封信"
+        },
+        {
+          "id": "D",
+          "text": "故意忘带一支铅笔"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "pitch in 指加入大家一起做，帮忙出力。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "拉雅想把碎片 reassemble，具体是做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在石头上刻字"
+        },
+        {
+          "id": "B",
+          "text": "重新把碎片拼起来"
+        },
+        {
+          "id": "C",
+          "text": "把碎片送去河底"
+        },
+        {
+          "id": "D",
+          "text": "抛掉破碎的部分"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "reassemble 表示把分开的部件重新组装。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "十分昂贵的"
+        },
+        {
+          "id": "B",
+          "text": "非常明亮的"
+        },
+        {
+          "id": "C",
+          "text": "独一无二的"
+        },
+        {
+          "id": "D",
+          "text": "不容易懂的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "希苏说每条龙都有独特的魔法。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "unique",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "focused on"
+        },
+        {
+          "id": "B",
+          "text": "finished off"
+        },
+        {
+          "id": "C",
+          "text": "found out"
+        },
+        {
+          "id": "D",
+          "text": "followed up"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "希苏说自己专注于拯救世界。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I was so focused on saving the world,",
+        "answer": "focused on",
+        "start_char": 9,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 1576285,
+        "end_ms": 1577744
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "check"
+        },
+        {
+          "id": "B",
+          "text": "chop"
+        },
+        {
+          "id": "C",
+          "text": "chunk"
+        },
+        {
+          "id": "D",
+          "text": "chain"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "拉雅还有一大块龙珠。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But I still have a big chunk of it, though.",
+        "answer": "chunk",
+        "start_char": 23,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 1622456,
+        "end_ms": 1624249
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "希苏说身上落了些灰：It’s a little ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "dusty"
+        },
+        {
+          "id": "B",
+          "text": "funny"
+        },
+        {
+          "id": "C",
+          "text": "lucky"
+        },
+        {
+          "id": "D",
+          "text": "salty"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "dusty 指布满灰尘。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我昨天把水果晒干了。”I ___ the fruit yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "dry"
+        },
+        {
+          "id": "B",
+          "text": "dries"
+        },
+        {
+          "id": "C",
+          "text": "dried"
+        },
+        {
+          "id": "D",
+          "text": "drying"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "yesterday 表示过去，dry 的过去式是 dried。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我忘了吃早餐。”I forgot ___ breakfast.",
+      "options": [
+        {
+          "id": "A",
+          "text": "have"
+        },
+        {
+          "id": "B",
+          "text": "to have"
+        },
+        {
+          "id": "C",
+          "text": "had"
+        },
+        {
+          "id": "D",
+          "text": "having to"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "忘了做某事用 forget to do，这里是 to have。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "unique：独一无二的。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "unique",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "unique",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 unique 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "独一无二的"
+        },
+        {
+          "id": "B",
+          "text": "布满灰尘的"
+        },
+        {
+          "id": "C",
+          "text": "把事情搞砸"
+        },
+        {
+          "id": "D",
+          "text": "专注于"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "unique：独一无二的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00010": [
+      {
+        "word_id": "w01",
+        "surface": "dusty",
+        "start_char": 27,
+        "end_char": 32
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w04",
+        "surface": "jackfruit",
+        "start_char": 5,
+        "end_char": 14
+      }
+    ],
+    "cue_00047": [
+      {
+        "word_id": "w06",
+        "surface": "chunk",
+        "start_char": 23,
+        "end_char": 28
+      }
+    ],
+    "cue_00074": [
+      {
+        "word_id": "w09",
+        "surface": "unique",
+        "start_char": 25,
+        "end_char": 31
+      }
+    ],
+    "cue_00085": [
+      {
+        "word_id": "w10",
+        "surface": "reassemble",
+        "start_char": 7,
+        "end_char": 17
+      }
+    ]
+  }
+}
