@@ -652,8 +652,9 @@ window.MovieClassroom = {
           studyFrame=child;
           const fallback=()=>{
             if(generation!==this.generation)return;
+            const retryNative=!!this.movieStudyContext?.reusedEpisode;
             this.cleanup();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');
-            this.renderWatch(app,id,'provider-'+providerIndex,'embed-only').catch(()=>{});
+            this.renderWatch(app,id,'provider-'+providerIndex,retryNative?'embed':'embed-only').catch(()=>{});
           };
           const failed=()=>{
             if(generation!==this.generation||studyFrame!==child)return;
@@ -898,7 +899,7 @@ window.MovieClassroom = {
   },
   exitWatch(){
     if(!location.hash.startsWith('#/movie/'))return false;
-    const target=this.watchOrigin||this.watchReturn||'#/movies';
+    const target=(this.movieLesson?.route===location.hash&&this.movieLesson.back)||this.watchOrigin||this.watchReturn||'#/movies';
     this.pendingEpisode=null;location.replace(target);return true;
   },
   goEpisode(id,player,panel){

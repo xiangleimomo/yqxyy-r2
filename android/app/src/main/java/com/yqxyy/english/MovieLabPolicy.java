@@ -8,6 +8,12 @@ public final class MovieLabPolicy {
   if(raw==null||raw.length()>8192)return null;
   try{URI u=new URI(raw);return "https".equalsIgnoreCase(u.getScheme())&&u.getHost()!=null&&u.getRawUserInfo()==null&&(u.getPort()==-1||u.getPort()==443)?u:null;}catch(Exception e){return null;}
  }
+ // Only valid lessons of the same movie can share a live direct-player session.
+ public static String directSessionKey(String route){
+  if(route==null)return "";
+  if(route.matches("/movie/[A-Za-z0-9_.%-]{1,160}/vs-[a-z0-9_-]{1,97}"))return route.substring(0,route.lastIndexOf('/')+1);
+  return route;
+ }
  public static String kind(String raw){
   URI u=uri(raw);if(u==null||u.getPath()==null)return null;
   String p=u.getPath().toLowerCase(Locale.ROOT);return p.endsWith(".m3u8")?"HLS":p.endsWith(".mpd")?"DASH":p.endsWith(".mp4")&&!isFragment(p)?"MP4":null;

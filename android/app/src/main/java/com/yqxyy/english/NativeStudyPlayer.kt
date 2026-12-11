@@ -78,7 +78,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private val tick = object: Runnable {
         override fun run() {
             if(adminTask?.isActive==true&&!adminRoute())adminTask?.cancel()
-            if (player != null && (!trusted() || (directMode && directRouteKey!=browser.url.orEmpty().substringAfter('#')) || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
+            if (player != null && (!trusted() || (directMode && directRouteKey!=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'))) || (!loginOpen && visibleAllowed && android.os.SystemClock.elapsedRealtime()-lastLayout>3000))) close()
             player?.let { p -> emit(JSONObject().put("event","time").put("position",p.currentPosition).put("playing",p.isPlaying)) }
             if(attached) handler.postDelayed(this,150)
         }
@@ -142,7 +142,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
     // Do not share the Bilibili OkHttp client, credentials or request headers.
     private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean){
-        directMode=true;directRouteKey=browser.url.orEmpty().substringAfter('#');directUrl=url;directHls=kind=="HLS";mediaAllowed=true
+        directMode=true;directRouteKey=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'));directUrl=url;directHls=kind=="HLS";mediaAllowed=true
         val token=++generation
         val p=ExoPlayer.Builder(activity).build();player=p
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView

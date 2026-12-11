@@ -48,6 +48,29 @@ window.VideoStudyCatalog=(()=>{
  const groupHref=g=>"#/video-study/series/"+encodeURIComponent(g.id);
  const movieId=x=>typeof x?.movie_resource_id==="string"&&/^[A-Za-z0-9_.-]{1,160}$/.test(x.movie_resource_id)&&![".",".."].includes(x.movie_resource_id)?x.movie_resource_id:null;
   const lessonHref=x=>movieId(x)&&/^vs-[a-z0-9_-]{1,97}$/.test(x.id)?"#/movie/"+encodeURIComponent(movieId(x))+"/"+encodeURIComponent(x.id):"#/video-study/lesson/"+encodeURIComponent(x.id);
+  function sameMovieEpisode(current,row){const id=movieId(row);return !!id&&row.status==="published"&&row.registry==="r2"&&/^vs-[a-z0-9_-]{1,97}$/.test(row.id)&&row.id!==current?.course?.id&&id===current?.media?.movie_resource_id&&!!row.series_id&&row.series_id===current?.course?.series_id}
+  // Fetch and validate the new published pack before touching the active session.
+  async function prepareMovieEpisode(context,nextId){
+   const classroom=window.MovieClassroom,route=location.hash,old=classroom?.movieLesson;
+   if(!old||old.route!==route||classroom.movieStudyContext!==context||!context?.frame?.isConnected||context.lessonPack?.course?.id!==old.pack.course.id)return null;
+   const current=old.pack,items=await rows(),row=items.find(x=>x.id===nextId);
+   const stillCurrent=()=>location.hash===route&&classroom.movieLesson===old&&classroom.movieStudyContext===context&&context.frame.isConnected;
+   if(!stillCurrent()||!sameMovieEpisode(current,row))return null;
+   const pack=window.VSCore.validateMovieLesson(await window.VSStorage.readPack(row.course_path),row);
+   if(!stillCurrent())return null;
+   if(pack.sourceTracks?.error)throw Error(pack.sourceTracks.error);
+   const target=lessonHref(row);
+   return {pack,commit(){
+    if(!stillCurrent())return false;
+    // replaceState changes the address without firing the app's destructive hashchange renderer.
+    history.replaceState(history.state,"",target);
+    classroom.movieLesson={...old,route:target,pack};
+    classroom.lastRoute=target;
+    context.lessonPack=pack;context.reusedEpisode=true;
+    remember(row,items);
+    return true;
+   }};
+  }
   async function openMovieLesson(app,id,lessonId){
    const route=location.hash;app.el().textContent="正在读取电影分集课件…";
    try{const items=await rows();if(route!==location.hash)return;const row=items.find(x=>x.id===lessonId&&x.status==="published"&&movieId(x)===id&&x.registry==="r2");if(!row||catalogSnapshot?.registryOK===false)throw Error("课程未发布或影片资源不匹配");
@@ -180,5 +203,5 @@ window.VideoStudyCatalog=(()=>{
  $("vsPreview").onclick=()=>{const old=items.find(x=>x.id===field("existing").value);if(old)location.hash="#/video-study/preview/"+old.id;else say("仅可预览已由 GitHub Actions 发布的课程。")};
  try{await reload();await change();await refreshTasks()}catch(e){say(e.message||"目录读取失败")}
  }
- return {render,groups,nextEpisode,lessonHref,openMovieLesson};
+ return {render,groups,nextEpisode,lessonHref,openMovieLesson,sameMovieEpisode,prepareMovieEpisode};
 })();
