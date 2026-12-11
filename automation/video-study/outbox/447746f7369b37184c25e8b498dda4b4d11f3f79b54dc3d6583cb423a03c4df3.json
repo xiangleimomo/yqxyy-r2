@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "447746f7369b37184c25e8b498dda4b4d11f3f79b54dc3d6583cb423a03c4df3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep01",
+      "title_zh": "雨季里捡到的小熊",
+      "title_en": "A Cub in the Rain",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "447746f7369b37184c25e8b498dda4b4d11f3f79b54dc3d6583cb423a03c4df3",
+  "course_id": "vs-film-tmdb346648-ep01",
+  "source_sha256": "dd603604685a275b1c06370d6eb4d86abaeb229c27aa8c68b7d0bff8b0b007e4",
+  "cefr": "A2",
+  "title_zh": "雨季里捡到的小熊",
+  "title_en": "A Cub in the Rain",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 1,
+  "segment_start_ms": 47710,
+  "segment_end_ms": 161605,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "我们在这儿过的最后一个雨季。",
+    "cue_00003": "下个月这个时候，我们就在伦敦了。",
+    "cue_00004": "那儿河里流的是橘子果酱，街上铺的是面包。",
+    "cue_00006": "我大致翻了一遍。——哦，帕斯图佐！",
+    "cue_00007": "读书让我犯困。",
+    "cue_00011": "那是……一只小熊！",
+    "cue_00014": "小心。",
+    "cue_00018": "看来我们还是去不成伦敦了。",
+    "cue_00020": "我们得养一只小熊。",
+    "cue_00027": "只要照顾好这只小熊，我觉得它将来会很有出息。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "rainy season",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "雨季",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "rainy season",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "rainy season"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "river",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "河流",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "rivers",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "river",
+        "frq_rank": 1327,
+        "bnc_rank": 876
+      },
+      "phonetic": "'rivә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1327,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "marmalade",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "柑橘果酱",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "marmalade",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "marmalade",
+        "frq_rank": 23028,
+        "bnc_rank": 16288
+      },
+      "phonetic": "'mɑ:mleid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 23028,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "skim",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "快速浏览",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "skimmed",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "skim",
+        "frq_rank": 8515,
+        "bnc_rank": 9925
+      },
+      "phonetic": "skim",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8515,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "sleepy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "困倦的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "sleepy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sleepy",
+        "frq_rank": 7429,
+        "bnc_rank": 9704
+      },
+      "phonetic": "'sli:pi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7429,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "cub",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "幼崽；小熊",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "cub",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cub",
+        "frq_rank": 10403,
+        "bnc_rank": 10029
+      },
+      "phonetic": "kʌb",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10403,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "be careful",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "小心",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "Be careful",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "after all",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "结果还是；终究",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "after all",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "after all"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "raise",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "养育",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "raise",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "raise",
+        "frq_rank": 433,
+        "bnc_rank": 510
+      },
+      "phonetic": "reiz",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 433,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "look after",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "照顾",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "look after",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look after"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "we’ll 是 we will 的缩写，表示下个月的将来情况。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "explanation_zh": "if 提出一个条件。这里表示，如果他们好好照顾小熊，它将来会有出息。",
+      "pattern": "If + 一般现在时从句，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "rainy season",
+          "zh": "雨季"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "marmalade",
+          "zh": "柑橘果酱"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "sleepy",
+          "zh": "困倦的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "cub",
+          "zh": "幼崽；小熊"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕斯图佐说自己 skimmed the book，意思是怎样读的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "仔细逐字朗读"
+        },
+        {
+          "id": "B",
+          "text": "大致快速看了一遍"
+        },
+        {
+          "id": "C",
+          "text": "根本没翻开书"
+        },
+        {
+          "id": "D",
+          "text": "把书倒过来看"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "skim a book 表示粗略、快速地浏览。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "露西说 they have a cub to raise，她接下来准备做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把小熊画在地图上"
+        },
+        {
+          "id": "B",
+          "text": "教小熊爬一棵树"
+        },
+        {
+          "id": "C",
+          "text": "把小熊养大"
+        },
+        {
+          "id": "D",
+          "text": "到市场买一小罐果酱"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "raise a cub 指养育幼崽。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "幼崽"
+        },
+        {
+          "id": "B",
+          "text": "杯子"
+        },
+        {
+          "id": "C",
+          "text": "树根"
+        },
+        {
+          "id": "D",
+          "text": "树叶"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "露西发现了一只小熊。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "cub",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "lemonade"
+        },
+        {
+          "id": "B",
+          "text": "marmalade"
+        },
+        {
+          "id": "C",
+          "text": "margarine"
+        },
+        {
+          "id": "D",
+          "text": "marshmallow"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "露西想象伦敦的河里流着柑橘果酱。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Where the rivers run with marmalade\nand the streets are paved with bread.",
+        "answer": "marmalade",
+        "start_char": 26,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 55918,
+        "end_ms": 61793
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "slippery"
+        },
+        {
+          "id": "B",
+          "text": "speedy"
+        },
+        {
+          "id": "C",
+          "text": "sleepy"
+        },
+        {
+          "id": "D",
+          "text": "sleeping"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "帕斯图佐说读书让自己发困。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Well, reading makes me sleepy.",
+        "answer": "sleepy",
+        "start_char": 23,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 67001,
+        "end_ms": 69918
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“能帮我照顾这只小猫吗？”Could you ___ this kitten for me?",
+      "options": [
+        {
+          "id": "A",
+          "text": "look after"
+        },
+        {
+          "id": "B",
+          "text": "look over"
+        },
+        {
+          "id": "C",
+          "text": "look back"
+        },
+        {
+          "id": "D",
+          "text": "look out"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "look after somebody 表示照顾某人或某个动物。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“下个月我们会在伦敦。”We’ll ___ in London next month.",
+      "options": [
+        {
+          "id": "A",
+          "text": "was"
+        },
+        {
+          "id": "B",
+          "text": "been"
+        },
+        {
+          "id": "C",
+          "text": "are"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "will 后用动词原形 be。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你要是照顾好它，它就会慢慢长大。”If you ___ after it, it will grow.",
+      "options": [
+        {
+          "id": "A",
+          "text": "look"
+        },
+        {
+          "id": "B",
+          "text": "looked"
+        },
+        {
+          "id": "C",
+          "text": "will look"
+        },
+        {
+          "id": "D",
+          "text": "looks"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这个 if 条件从句用一般现在时，主语 you 后接 look。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "marmalade：柑橘果酱。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "marmalade",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "marmalade",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 marmalade 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "柑橘果酱"
+        },
+        {
+          "id": "B",
+          "text": "雨季"
+        },
+        {
+          "id": "C",
+          "text": "河流"
+        },
+        {
+          "id": "D",
+          "text": "快速浏览"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "marmalade：柑橘果酱。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00004": [
+      {
+        "word_id": "w02",
+        "surface": "rivers",
+        "start_char": 10,
+        "end_char": 16
+      }
+    ],
+    "cue_00006": [
+      {
+        "word_id": "w04",
+        "surface": "skimmed",
+        "start_char": 4,
+        "end_char": 11
+      }
+    ],
+    "cue_00007": [
+      {
+        "word_id": "w05",
+        "surface": "sleepy",
+        "start_char": 23,
+        "end_char": 29
+      }
+    ],
+    "cue_00011": [
+      {
+        "word_id": "w06",
+        "surface": "cub",
+        "start_char": 15,
+        "end_char": 18
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w09",
+        "surface": "raise",
+        "start_char": 19,
+        "end_char": 24
+      }
+    ]
+  }
+}
