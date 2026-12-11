@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "fc55c20fad7f6e56dfe0d416fb37981b6fba11074ad3d15dc9318fedc06a74db",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb862-ep19",
+      "title_zh": "汉娜的玩具茶会",
+      "title_en": "Hannah’s Toy Tea Party",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "duration_seconds": 3003,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-862"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mfjruasg.json",
+        "sha256": "d771b5976689bf45724b178c706bc099bf82cd1d78d9db7b2f0fcc1149e5abb3",
+        "count": 11
+      },
+      "zh": {
+        "url": "https://u.pone.rs/janenydz.json",
+        "sha256": "ae530995407715078f082a2394ee14ecda2e0e3c52f5418ae10d3c33ff42e7de",
+        "count": 11
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "fc55c20fad7f6e56dfe0d416fb37981b6fba11074ad3d15dc9318fedc06a74db",
+  "course_id": "vs-film-tmdb862-ep19",
+  "source_sha256": "63ab1116ce9b04b507f504ad03a90cccb37ff737aaafe844eea8ec62d2ecb615",
+  "title_zh": "汉娜的玩具茶会",
+  "title_en": "Hannah’s Toy Tea Party",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "interesting",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有意思的，引人注意的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "interesting"
+    },
+    {
+      "id": "w02",
+      "lemma": "tea",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "茶；在招待客人时指饮品",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "tea"
+    },
+    {
+      "id": "w03",
+      "lemma": "join",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "加入；在这里指来参加茶会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "join"
+    },
+    {
+      "id": "w04",
+      "lemma": "notice",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "事先的通知，这里不是动词“注意到”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "notice"
+    },
+    {
+      "id": "w05",
+      "lemma": "lovely",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "好看的、令人喜欢的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "lovely"
+    },
+    {
+      "id": "w06",
+      "lemma": "hat",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "帽子",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "hat"
+    },
+    {
+      "id": "w07",
+      "lemma": "excuse",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "请原谅或请允许暂时离开",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "excuse"
+    },
+    {
+      "id": "w08",
+      "lemma": "back",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "回来、回到刚才所在的地方",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "back"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-15",
+      "point_name": "感叹句",
+      "curriculum_point_id": "L2-15",
+      "curriculum_point_name": "感叹句",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "What a 后接形容词和单数可数名词，用于感叹或称赞。",
+      "pattern": "What a + 形容词 + 单数可数名词！"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "I’ll 是 I will 的缩写，will 后用 be，表示说话人马上会做的事。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在本集对白里的意思。",
+      "word_ids": [
+        "w02",
+        "w06",
+        "w03",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "tea",
+          "zh": "茶；在招待客人时指饮品"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "hat",
+          "zh": "帽子"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "join",
+          "zh": "加入；在这里指来参加茶会"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "lovely",
+          "zh": "好看的、令人喜欢的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "on such late notice 里的 notice 在这句是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家的关注"
+        },
+        {
+          "id": "B",
+          "text": "事先的通知"
+        },
+        {
+          "id": "C",
+          "text": "一顶帽子"
+        },
+        {
+          "id": "D",
+          "text": "聚会的茶点"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "notice 在这里是提前告知；late notice 指临近聚会才通知。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "汉娜说 Please excuse me，为什么这样说？",
+      "options": [
+        {
+          "id": "A",
+          "text": "想再添一杯茶"
+        },
+        {
+          "id": "B",
+          "text": "请别人替她拿帽子"
+        },
+        {
+          "id": "C",
+          "text": "称赞大家"
+        },
+        {
+          "id": "D",
+          "text": "礼貌地表示要暂时离开"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她听到有人叫她，先向客人说“请失陪一下”，接着说马上回来。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "好看的"
+        },
+        {
+          "id": "B",
+          "text": "无聊的"
+        },
+        {
+          "id": "C",
+          "text": "晚到的"
+        },
+        {
+          "id": "D",
+          "text": "很重的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "lovely 是好看的、讨人喜欢的；汉娜这样称赞帽子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "lovely",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "milk"
+        },
+        {
+          "id": "B",
+          "text": "juice"
+        },
+        {
+          "id": "C",
+          "text": "tea"
+        },
+        {
+          "id": "D",
+          "text": "water"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "听到 some tea，问客人要不要喝点茶。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Would you like some tea,\nMrs. Nesbitt?",
+        "answer": "tea",
+        "start_char": 20,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 2974720,
+        "end_ms": 2977040
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "dress"
+        },
+        {
+          "id": "B",
+          "text": "bag"
+        },
+        {
+          "id": "C",
+          "text": "coat"
+        },
+        {
+          "id": "D",
+          "text": "hat"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "听到 hat，指汉娜称赞的帽子。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-Oh, no!\n-What a lovely hat, Mrs. Nesbitt.",
+        "answer": "hat",
+        "start_char": 11,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 2981840,
+        "end_ms": 2985440
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "My friends will ___ us for lunch at noon.",
+      "options": [
+        {
+          "id": "A",
+          "text": "find"
+        },
+        {
+          "id": "B",
+          "text": "wait"
+        },
+        {
+          "id": "C",
+          "text": "join"
+        },
+        {
+          "id": "D",
+          "text": "turn"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "join us 是加入我们；整句说明朋友会来一起吃午饭。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "What a lovely ___!",
+      "options": [
+        {
+          "id": "A",
+          "text": "flowers"
+        },
+        {
+          "id": "B",
+          "text": "flower"
+        },
+        {
+          "id": "C",
+          "text": "beautiful"
+        },
+        {
+          "id": "D",
+          "text": "very"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "What a 后面要有单数可数名词。flower 符合，flowers 是复数。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L2-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I’ll ___ right back after this call.",
+      "options": [
+        {
+          "id": "A",
+          "text": "be"
+        },
+        {
+          "id": "B",
+          "text": "am"
+        },
+        {
+          "id": "C",
+          "text": "been"
+        },
+        {
+          "id": "D",
+          "text": "being"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "I’ll 后面用动词原形 be，表示马上回来。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "interesting：有意思的，引人注意的。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "interesting",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "interesting",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 interesting 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有意思的，引人注意的"
+        },
+        {
+          "id": "B",
+          "text": "茶；在招待客人时指饮品"
+        },
+        {
+          "id": "C",
+          "text": "加入；在这里指来参加茶会"
+        },
+        {
+          "id": "D",
+          "text": "事先的通知，这里不是动词“注意到”"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "interesting：有意思的，引人注意的。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-862",
+  "series_id": "film-tmdb862",
+  "series_title_zh": "玩具总动员",
+  "series_title_en": "Toy Story",
+  "episode_number": 19,
+  "segment_start_ms": 2970080,
+  "segment_end_ms": 3002600,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "really",
+        "cefr": "A1",
+        "ipa": "/ˈriːəli/",
+        "pos": "adv.",
+        "meaning_zh": "真的吗；单独说时表达惊讶或好奇",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Really"
+      },
+      {
+        "lemma": "interesting",
+        "cefr": "A1",
+        "ipa": "/ˈɪntrəstɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "有意思的，引人注意的",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "interesting"
+      },
+      {
+        "lemma": "tea",
+        "cefr": "A1",
+        "ipa": "/tiː/",
+        "pos": "n.",
+        "meaning_zh": "茶；在招待客人时指饮品",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "tea"
+      },
+      {
+        "lemma": "nice",
+        "cefr": "A1",
+        "ipa": "/naɪs/",
+        "pos": "adj.",
+        "meaning_zh": "令人高兴的、友善的",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "nice"
+      },
+      {
+        "lemma": "join",
+        "cefr": "A1",
+        "ipa": "/dʒɔɪn/",
+        "pos": "v.",
+        "meaning_zh": "加入；在这里指来参加茶会",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "join"
+      },
+      {
+        "lemma": "notice",
+        "cefr": "B2",
+        "ipa": "/ˈnoʊtɪs/",
+        "pos": "n.",
+        "meaning_zh": "事先的通知，这里不是动词“注意到”",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "notice"
+      },
+      {
+        "lemma": "lovely",
+        "cefr": "A2",
+        "ipa": "/ˈlʌvli/",
+        "pos": "adj.",
+        "meaning_zh": "好看的、令人喜欢的",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "lovely"
+      },
+      {
+        "lemma": "hat",
+        "cefr": "A1",
+        "ipa": "/hæt/",
+        "pos": "n.",
+        "meaning_zh": "帽子",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "hat"
+      },
+      {
+        "lemma": "quite",
+        "cefr": "A2",
+        "ipa": "/kwaɪt/",
+        "pos": "adv.",
+        "meaning_zh": "颇、相当；此处加强 well 但比绝对评价温和",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "quite"
+      },
+      {
+        "lemma": "head",
+        "cefr": "A1",
+        "ipa": "/hed/",
+        "pos": "n.",
+        "meaning_zh": "头；这里是说帽子戴在头上的效果",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "head"
+      },
+      {
+        "lemma": "excuse",
+        "cefr": "A2",
+        "ipa": "/ɪkˈskjuːz/",
+        "pos": "v.",
+        "meaning_zh": "请原谅或请允许暂时离开",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "excuse"
+      },
+      {
+        "lemma": "lady",
+        "cefr": "A2",
+        "ipa": "/ˈleɪdi/",
+        "pos": "n.",
+        "meaning_zh": "女士；在招呼听者时使用复数 ladies",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "ladies"
+      },
+      {
+        "lemma": "back",
+        "cefr": "A1",
+        "ipa": "/bæk/",
+        "pos": "adv.",
+        "meaning_zh": "回来、回到刚才所在的地方",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "back"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "Really?",
+        "school_level": "小学",
+        "explanation_zh": "真的吗？可用来表示惊讶，也可鼓励对方继续说。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Really"
+      },
+      {
+        "expression": "so interesting",
+        "school_level": "小学",
+        "explanation_zh": "这么有意思；so 强调有趣的程度。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "so interesting"
+      },
+      {
+        "expression": "Would you like some ...?",
+        "school_level": "小学",
+        "explanation_zh": "您想喝点或吃点……吗？用来礼貌招待。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Would you like some tea"
+      },
+      {
+        "expression": "It's so nice you could join us",
+        "school_level": "初中",
+        "explanation_zh": "你能来真好；对客人的到来表示欢迎。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "It's so nice you could join us"
+      },
+      {
+        "expression": "on short or late notice",
+        "school_level": "高中",
+        "explanation_zh": "提前通知的时间很短；视频说 on such late notice，日常也常说 at such short notice 或 on short notice。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "on such late notice"
+      },
+      {
+        "expression": "what a lovely hat",
+        "school_level": "初中",
+        "explanation_zh": "多好看的帽子啊；口语称赞可直接用 what a 加名词。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "What a lovely hat"
+      },
+      {
+        "expression": "go well with",
+        "school_level": "初中",
+        "explanation_zh": "和……很相配；这里是玩具茶会里对帽子的礼貌评价。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "goes quite well with"
+      },
+      {
+        "expression": "please excuse me",
+        "school_level": "初中",
+        "explanation_zh": "请失陪一下；短时间离席时礼貌说明。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Please excuse me"
+      },
+      {
+        "expression": "I'll be right back",
+        "school_level": "小学",
+        "explanation_zh": "我马上回来；这里的 right 强调很快。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "I'll be right back"
+      },
+      {
+        "expression": "What is it?",
+        "school_level": "小学",
+        "explanation_zh": "什么事？听到别人叫自己，可这样询问。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "What is it"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "so 加形容词加强程度",
+        "school_level": "小学",
+        "explanation_zh": "so 放在 interesting 前面，表达说话人觉得特别有趣。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "so interesting"
+      },
+      {
+        "point_name": "would you like 加名词提出招待",
+        "school_level": "小学",
+        "explanation_zh": "would 位于句首，主语 you 后用 like；some tea 是提供的饮品。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Would you like some tea"
+      },
+      {
+        "point_name": "邀约式问句可用 some",
+        "school_level": "初中",
+        "explanation_zh": "给客人提供饮品时，问句常用 some 表示较友好的提议。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Would you like some tea"
+      },
+      {
+        "point_name": "it is 加形容词评论后置情况",
+        "school_level": "初中",
+        "explanation_zh": "it 先占主语位置，后面 you could join us 说明好在哪里。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "It's so nice you could join us"
+      },
+      {
+        "point_name": "could 后接动作原形",
+        "school_level": "小学",
+        "explanation_zh": "could 后接 join 原形；在此说明对方有机会来参加。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "could join us"
+      },
+      {
+        "point_name": "such 加形容词和不可数名词",
+        "school_level": "初中",
+        "explanation_zh": "notice 在此不可数，用 such late notice，不需要 a。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "such late notice"
+      },
+      {
+        "point_name": "what a 名词短语感叹",
+        "school_level": "初中",
+        "explanation_zh": "帽子是可数单数，顺序是 what a + lovely + hat。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "What a lovely hat"
+      },
+      {
+        "point_name": "第三人称单数 goes",
+        "school_level": "小学",
+        "explanation_zh": "指帽子的 it 为第三人称单数，go 变 goes。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "It goes"
+      },
+      {
+        "point_name": "quite 修饰副词 well",
+        "school_level": "初中",
+        "explanation_zh": "quite 表颇为，well 表搭配效果，两者顺序不能颠倒。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "quite well"
+      },
+      {
+        "point_name": "please 放句首软化请求",
+        "school_level": "小学",
+        "explanation_zh": "Please 让原形开头的 excuse me 更礼貌；ladies 是对听者的称呼。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Please excuse me, ladies"
+      },
+      {
+        "point_name": "will 缩写表示紧接着的行动",
+        "school_level": "小学",
+        "explanation_zh": "I'll 是 I will；后面接 be 原形，说话人表示稍后回来。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "I'll be right back"
+      },
+      {
+        "point_name": "where 加 be 构成地点疑问",
+        "school_level": "小学",
+        "explanation_zh": "where 提前，are 放在 you 前，询问对方所在位置。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "where are you"
+      }
+    ]
+  }
+}
