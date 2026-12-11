@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "667bcf8cb781700622a797eaf583f167dabbe2e478fb28a5023283288e57e45f",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep13",
+      "title_zh": "一场舞蹈较量",
+      "title_en": "A Dance Challenge",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "667bcf8cb781700622a797eaf583f167dabbe2e478fb28a5023283288e57e45f",
+  "course_id": "vs-film-tmdb364689-ep13",
+  "source_sha256": "d61651cd5fb69f8aa647cbdb91f75dc46fee02532b82a487b8cd8c9f0c41e834",
+  "cefr": "A2",
+  "title_zh": "一场舞蹈较量",
+  "title_en": "A Dance Challenge",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 13,
+  "segment_start_ms": 3326364,
+  "segment_end_ms": 3592901,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "打扰一下，真抱歉打断这气氛。",
+    "cue_00003": "说真的，我都感动得要哭了。",
+    "cue_00016": "它讲究节奏、步法和优雅。",
+    "cue_00022": "这是专门逗我笑的笑话吗？",
+    "cue_00031": "我是说，这么大又笨拙的一头牛，",
+    "cue_00044": "别高兴太早，你这块肥牛肉！",
+    "cue_00069": "喂，看着点脚下，笨蛋。",
+    "cue_00076": "伙计们，我们成功了！",
+    "cue_00085": "马基纳，你在笑吗？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "excuse me",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "打扰一下",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "Excuse me",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "excuse me"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "tear",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "眼泪",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "tears",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "tear",
+        "frq_rank": 1905,
+        "bnc_rank": 1861
+      },
+      "phonetic": "tiә. tєә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1905,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "rhythm",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "节奏",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "rhythm",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "rhythm",
+        "frq_rank": 3280,
+        "bnc_rank": 3420
+      },
+      "phonetic": "'riðәm",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3280,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "footwork",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "步法；脚法",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "footwork",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "footwork",
+        "frq_rank": 21687,
+        "bnc_rank": 21097
+      },
+      "phonetic": "'futwә:k",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 21687,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "hilarious",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "非常好笑的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "hilarious",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hilarious",
+        "frq_rank": 10641,
+        "bnc_rank": 11853
+      },
+      "phonetic": "hi'lєәriәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10641,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "clumsy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "笨拙的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "clumsy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "clumsy",
+        "frq_rank": 9209,
+        "bnc_rank": 8653
+      },
+      "phonetic": "'klʌmzi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 9209,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "celebrate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "庆祝",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "celebrate",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "celebrate",
+        "frq_rank": 2019,
+        "bnc_rank": 2443
+      },
+      "phonetic": "'selibreit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2019,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "step",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "迈步；踩",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00069",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "surface": "stepping",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "step",
+        "frq_rank": 587,
+        "bnc_rank": 720
+      },
+      "phonetic": "step",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 587,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "we did it",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "我们成功了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00076",
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "surface": "We did it",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "smile",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "微笑",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00085",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "surface": "smiling",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "smile",
+        "frq_rank": 1068,
+        "bnc_rank": 892
+      },
+      "phonetic": "smail",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1068,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "explanation_zh": "Don’t 加动词原形，表示别做某件事；yet 在这里表示还不是时候。",
+      "pattern": "Don’t + 动词原形 + yet"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "explanation_zh": "are smiling 是现在进行时，问的是对方此刻是否在微笑。",
+      "pattern": "Are + 主语 + 动词-ing？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w06",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "rhythm",
+          "zh": "节奏"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "footwork",
+          "zh": "步法；脚法"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "clumsy",
+          "zh": "笨拙的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "smile",
+          "zh": "微笑"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "有人说 a big, clumsy bull，clumsy 描述的是怎样的动物？",
+      "options": [
+        {
+          "id": "A",
+          "text": "动作不太灵活"
+        },
+        {
+          "id": "B",
+          "text": "总是很小声"
+        },
+        {
+          "id": "C",
+          "text": "身体特别轻"
+        },
+        {
+          "id": "D",
+          "text": "非常讲究礼貌"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "clumsy 指动作笨拙、不灵活。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "跳舞较量结束后，他们说 We did it!，想表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们还没准备好"
+        },
+        {
+          "id": "B",
+          "text": "他们成功了"
+        },
+        {
+          "id": "C",
+          "text": "这不是他们做的"
+        },
+        {
+          "id": "D",
+          "text": "他们忘了动作"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "We did it! 常用于和同伴庆祝做成了某件事。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "照明"
+        },
+        {
+          "id": "B",
+          "text": "节奏"
+        },
+        {
+          "id": "C",
+          "text": "舞鞋"
+        },
+        {
+          "id": "D",
+          "text": "动作"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "露佩强调步法、节奏和优雅举止。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "rhythm",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "homework"
+        },
+        {
+          "id": "B",
+          "text": "footwork"
+        },
+        {
+          "id": "C",
+          "text": "network"
+        },
+        {
+          "id": "D",
+          "text": "framework"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "露佩提到舞蹈一样的步法。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It's about rhythm and footwork and grace.",
+        "answer": "footwork",
+        "start_char": 22,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 3370116,
+        "end_ms": 3373870
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "separate"
+        },
+        {
+          "id": "B",
+          "text": "decorate"
+        },
+        {
+          "id": "C",
+          "text": "celebrate"
+        },
+        {
+          "id": "D",
+          "text": "concentrate"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "对方提醒公牛们别太早庆祝。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Don't celebrate yet, you rump roast!",
+        "answer": "celebrate",
+        "start_char": 6,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 3446484,
+        "end_ms": 3448611
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“打扰一下，能问您个问题吗？”___, could I ask a question?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excuse me"
+        },
+        {
+          "id": "B",
+          "text": "Thank you"
+        },
+        {
+          "id": "C",
+          "text": "Good for you"
+        },
+        {
+          "id": "D",
+          "text": "See you later"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Excuse me 是礼貌开启提问的说法。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“先别庆祝。”Don’t ___ yet.",
+      "options": [
+        {
+          "id": "A",
+          "text": "celebrate"
+        },
+        {
+          "id": "B",
+          "text": "celebrates"
+        },
+        {
+          "id": "C",
+          "text": "celebrated"
+        },
+        {
+          "id": "D",
+          "text": "celebrating"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "don’t 后用动词原形 celebrate。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你现在在笑吗？”___ you smiling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Are"
+        },
+        {
+          "id": "C",
+          "text": "Be"
+        },
+        {
+          "id": "D",
+          "text": "Can"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "问正在发生的动作，用 are you smiling。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "rhythm：节奏。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "rhythm",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "rhythm",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 rhythm 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "节奏"
+        },
+        {
+          "id": "B",
+          "text": "打扰一下"
+        },
+        {
+          "id": "C",
+          "text": "眼泪"
+        },
+        {
+          "id": "D",
+          "text": "步法；脚法"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "rhythm：节奏。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00003": [
+      {
+        "word_id": "w02",
+        "surface": "tears",
+        "start_char": 6,
+        "end_char": 11
+      }
+    ],
+    "cue_00016": [
+      {
+        "word_id": "w03",
+        "surface": "rhythm",
+        "start_char": 11,
+        "end_char": 17
+      }
+    ],
+    "cue_00022": [
+      {
+        "word_id": "w05",
+        "surface": "hilarious",
+        "start_char": 21,
+        "end_char": 30
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w06",
+        "surface": "clumsy",
+        "start_char": 25,
+        "end_char": 31
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w07",
+        "surface": "celebrate",
+        "start_char": 6,
+        "end_char": 15
+      }
+    ],
+    "cue_00069": [
+      {
+        "word_id": "w08",
+        "surface": "stepping",
+        "start_char": 24,
+        "end_char": 32
+      }
+    ],
+    "cue_00085": [
+      {
+        "word_id": "w10",
+        "surface": "smiling",
+        "start_char": 17,
+        "end_char": 24
+      }
+    ]
+  }
+}
