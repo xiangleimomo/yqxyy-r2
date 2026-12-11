@@ -1,0 +1,861 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "98ef20c4bd613c653b2ee16840fce7a0a3e75ee303af5a312f2d3b5a1fe91c2d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep15",
+      "title_zh": "看清真相",
+      "title_en": "Seeing the Truth",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "98ef20c4bd613c653b2ee16840fce7a0a3e75ee303af5a312f2d3b5a1fe91c2d",
+  "course_id": "vs-film-tmdb364689-ep15",
+  "source_sha256": "534763ca8926fa1d6f503ddf90163d4e596f104eeb4d7b32bd6658b1f25b2f23",
+  "cefr": "A2",
+  "title_zh": "看清真相",
+  "title_en": "Seeing the Truth",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 15,
+  "segment_start_ms": 3908112,
+  "segment_end_ms": 4264614,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00004": "他是我认识的最勇敢的公牛。",
+    "cue_00009": "通往自由的门。",
+    "cue_00013": "什么？费迪南，这可是你唯一的机会！",
+    "cue_00016": "我不能让它们最后也挂到那面墙上。",
+    "cue_00034": "你会在一个华丽的大竞技场里比试……",
+    "cue_00038": "我为什么要相信一个胆小鬼……",
+    "cue_00044": "你到底在怕什么？",
+    "cue_00072": "除非大家都跟我一起走。",
+    "cue_00074": "算我一个！——我也加入！",
+    "cue_00081": "我才是那匹感到羞愧又后悔的马。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "brave",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "勇敢的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "bravest",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "brave",
+        "frq_rank": 4854,
+        "bnc_rank": 3800
+      },
+      "phonetic": "breiv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4854,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "freedom",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "自由",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "freedom",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "freedom",
+        "frq_rank": 1148,
+        "bnc_rank": 1480
+      },
+      "phonetic": "'fri:dәm",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1148,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "chance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "机会",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "chance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "chance",
+        "frq_rank": 613,
+        "bnc_rank": 617
+      },
+      "phonetic": "tʃæns. tʃɑ:ns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 613,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "end up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "最终落得；最后到了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "end up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "end up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "arena",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "竞技场",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00034",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "surface": "arena",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "arena",
+        "frq_rank": 3590,
+        "bnc_rank": 5616
+      },
+      "phonetic": "ә'ri:nә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3590,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "coward",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "胆小鬼",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "coward",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coward",
+        "frq_rank": 11476,
+        "bnc_rank": 14789
+      },
+      "phonetic": "'kauәd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 11476,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "afraid",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "害怕的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "afraid",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "afraid",
+        "frq_rank": 1400,
+        "bnc_rank": 1562
+      },
+      "phonetic": "ә'freid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1400,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "unless",
+      "type": "word",
+      "pos": "conj.",
+      "meaning_zh": "除非",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00072",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "surface": "unless",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "unless",
+        "frq_rank": 1332,
+        "bnc_rank": 901
+      },
+      "phonetic": ".ʌn'les",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1332,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "sign up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "报名；算我一个",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00074",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "surface": "Sign me up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sign up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "regret",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "懊悔",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00081",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "surface": "regret",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "regret",
+        "frq_rank": 4595,
+        "bnc_rank": 3773
+      },
+      "phonetic": "ri'gret",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4595,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "bravest 是 brave 的最高级，表示他认识的公牛中最勇敢的。",
+      "pattern": "the + 形容词最高级"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "explanation_zh": "unless 表示“除非”，在这里提出费迪南愿意离开的唯一条件。",
+      "pattern": "主句 + unless + 条件从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "freedom",
+          "zh": "自由"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "chance",
+          "zh": "机会"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "arena",
+          "zh": "竞技场"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "regret",
+          "zh": "懊悔"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "费迪南说不能让伙伴们 end up on that wall，他关心的是哪件事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家最后会遇到什么结果"
+        },
+        {
+          "id": "B",
+          "text": "伙伴现在站成几排"
+        },
+        {
+          "id": "C",
+          "text": "墙应该漆什么颜色"
+        },
+        {
+          "id": "D",
+          "text": "谁先看见门口"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "end up 指最后处于某种境地。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "朋友说 Sign me up!，意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他要在账单上签字"
+        },
+        {
+          "id": "B",
+          "text": "他愿意加入"
+        },
+        {
+          "id": "C",
+          "text": "他要把路牌换掉"
+        },
+        {
+          "id": "D",
+          "text": "他不想听下去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "sign somebody up 表示让某人报名或加入。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "自由"
+        },
+        {
+          "id": "B",
+          "text": "地图"
+        },
+        {
+          "id": "C",
+          "text": "牧场"
+        },
+        {
+          "id": "D",
+          "text": "门票"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "刺猬们把这扇门叫作通往自由的门。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "freedom",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "bravest"
+        },
+        {
+          "id": "B",
+          "text": "greatest"
+        },
+        {
+          "id": "C",
+          "text": "brightest"
+        },
+        {
+          "id": "D",
+          "text": "broadest"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "费迪南说爸爸是他认识的最勇敢的公牛。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "He was the bravest bull I knew.",
+        "answer": "bravest",
+        "start_char": 11,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 3927840,
+        "end_ms": 3929508
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "change"
+        },
+        {
+          "id": "B",
+          "text": "charge"
+        },
+        {
+          "id": "C",
+          "text": "chain"
+        },
+        {
+          "id": "D",
+          "text": "chance"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "朋友说这是费迪南唯一的机会。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "What? Ferd, this is your only chance!",
+        "answer": "chance",
+        "start_char": 30,
+        "end_char": 36
+      },
+      "clip": {
+        "start_ms": 3969966,
+        "end_ms": 3973135
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“我对昨天说的话感到后悔。”I feel ___ about what I said yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "joy"
+        },
+        {
+          "id": "B",
+          "text": "regret"
+        },
+        {
+          "id": "C",
+          "text": "relief"
+        },
+        {
+          "id": "D",
+          "text": "peace"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "regret 作名词表示悔意。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“她是我认识的最勇敢的人。”She’s the ___ person I know.",
+      "options": [
+        {
+          "id": "A",
+          "text": "brave"
+        },
+        {
+          "id": "B",
+          "text": "braver"
+        },
+        {
+          "id": "C",
+          "text": "bravest"
+        },
+        {
+          "id": "D",
+          "text": "bravely"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "the 和比较范围提示最高级 bravest。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“除非你和我一起走，否则我不走。”I won’t go ___ you come with me.",
+      "options": [
+        {
+          "id": "A",
+          "text": "because"
+        },
+        {
+          "id": "B",
+          "text": "unless"
+        },
+        {
+          "id": "C",
+          "text": "while"
+        },
+        {
+          "id": "D",
+          "text": "though"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "unless 表示除非。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "freedom：自由。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "freedom",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "freedom",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 freedom 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "自由"
+        },
+        {
+          "id": "B",
+          "text": "勇敢的"
+        },
+        {
+          "id": "C",
+          "text": "机会"
+        },
+        {
+          "id": "D",
+          "text": "最终落得；最后到了"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "freedom：自由。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00004": [
+      {
+        "word_id": "w01",
+        "surface": "bravest",
+        "start_char": 11,
+        "end_char": 18
+      }
+    ],
+    "cue_00009": [
+      {
+        "word_id": "w02",
+        "surface": "freedom",
+        "start_char": 12,
+        "end_char": 19
+      }
+    ],
+    "cue_00013": [
+      {
+        "word_id": "w03",
+        "surface": "chance",
+        "start_char": 30,
+        "end_char": 36
+      }
+    ],
+    "cue_00034": [
+      {
+        "word_id": "w05",
+        "surface": "arena",
+        "start_char": 32,
+        "end_char": 37
+      }
+    ],
+    "cue_00038": [
+      {
+        "word_id": "w06",
+        "surface": "coward",
+        "start_char": 22,
+        "end_char": 28
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w07",
+        "surface": "afraid",
+        "start_char": 16,
+        "end_char": 22
+      }
+    ],
+    "cue_00072": [
+      {
+        "word_id": "w08",
+        "surface": "unless",
+        "start_char": 4,
+        "end_char": 10
+      }
+    ],
+    "cue_00081": [
+      {
+        "word_id": "w10",
+        "surface": "regret",
+        "start_char": 49,
+        "end_char": 55
+      }
+    ]
+  }
+}
