@@ -1,0 +1,825 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "5a5411b2238b27fde74d8d19726ab8fce88ed9e03f28f4dfd98f395a72f9d82a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep11",
+      "title_zh": "尖叫提取机",
+      "title_en": "The Scream Extractor",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "5a5411b2238b27fde74d8d19726ab8fce88ed9e03f28f4dfd98f395a72f9d82a",
+  "course_id": "vs-film-tmdb585-ep11",
+  "source_sha256": "5f34a3a7439b4c910cc7393643cdbc20f0c199144309d8122a8c740dce615b48",
+  "cefr": "A2",
+  "title_zh": "尖叫提取机",
+  "title_en": "The Scream Extractor",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 11,
+  "segment_start_ms": 3003540,
+  "segment_end_ms": 3275780,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00019": "第二，你要是真觉得绑架我",
+    "cue_00020": "就能帮你作弊，那是疯了！",
+    "cue_00024": "直到你那样冷笑。现在我觉得自己该离开这里了。",
+    "cue_00025": "我要彻底改变整个惊吓行业。",
+    "cue_00035": "嘿，这东西在动。",
+    "cue_00038": "——兰道！——打个招呼吧，这就是尖叫提取机。",
+    "cue_00049": "——我不知道，我已经校准了……——去检查机器。",
+    "cue_00061": "队员：那个可能被污染了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "kidnap",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "绑架",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "kidnapping",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "kidnap",
+        "frq_rank": 6993,
+        "bnc_rank": 8885
+      },
+      "phonetic": "'kidnæp",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6993,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "cheat",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "作弊",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "cheat",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cheat",
+        "frq_rank": 4369,
+        "bnc_rank": 5936
+      },
+      "phonetic": "tʃi:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4369,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "chuckle",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "轻声笑",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "chuckled",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "chuckle",
+        "frq_rank": 6334,
+        "bnc_rank": 8251
+      },
+      "phonetic": "'tʃʌkl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6334,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "industry",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "行业",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "industry",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "industry",
+        "frq_rank": 551,
+        "bnc_rank": 383
+      },
+      "phonetic": "'indәstri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 551,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "move",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "移动",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "moving",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "move",
+        "frq_rank": 207,
+        "bnc_rank": 220
+      },
+      "phonetic": "mu:v",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 207,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "extractor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "提取装置",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "extractor",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "extractor",
+        "frq_rank": 30091,
+        "bnc_rank": 22226
+      },
+      "phonetic": "ik'stræktә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 30091,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "talk about",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "谈谈",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "talk about",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "talk about"
+      },
+      "phonetic": "tɔ:k əˈbaut",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "check",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "检查",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00049",
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "surface": "check",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "check",
+        "frq_rank": 854,
+        "bnc_rank": 997
+      },
+      "phonetic": "tʃek",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 854,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "contaminated",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "受污染的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "contaminated",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "contaminated",
+        "frq_rank": 10093,
+        "bnc_rank": 12621
+      },
+      "phonetic": "kәn'tæmineitid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10093,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "explanation_zh": "is moving 表示麦克发现机器当下正在移动。",
+      "pattern": "主语 + be + 动词-ing"
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "explanation_zh": "can 表示“可以”；后跟动词原形 talk。",
+      "pattern": "主语 + can + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "cheat",
+          "zh": "作弊"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "industry",
+          "zh": "行业"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "check",
+          "zh": "检查"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "contaminated",
+          "zh": "受污染的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "兰道把那台设备叫 scream extractor。他打算用设备收集什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "尖叫声"
+        },
+        {
+          "id": "B",
+          "text": "工作报告"
+        },
+        {
+          "id": "C",
+          "text": "门牌号码"
+        },
+        {
+          "id": "D",
+          "text": "早晨的新闻"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "extractor 指提取某物的装置，scream 指尖叫。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克说直到听到兰道 chuckle 才觉得不对。兰道发出了什么声音？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一声轻笑"
+        },
+        {
+          "id": "B",
+          "text": "一声哨响"
+        },
+        {
+          "id": "C",
+          "text": "大声打喷嚏"
+        },
+        {
+          "id": "D",
+          "text": "用力敲了门"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "chuckle 是轻声笑，不是放声大笑。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "行业"
+        },
+        {
+          "id": "B",
+          "text": "安全帽"
+        },
+        {
+          "id": "C",
+          "text": "工位"
+        },
+        {
+          "id": "D",
+          "text": "难题"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "兰道宣称要改变这个行业。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "industry",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "moving"
+        },
+        {
+          "id": "B",
+          "text": "mowing"
+        },
+        {
+          "id": "C",
+          "text": "mending"
+        },
+        {
+          "id": "D",
+          "text": "making"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克发现这东西开始移动。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Hey, hey. This thing is moving.",
+        "answer": "moving",
+        "start_char": 24,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 3146160,
+        "end_ms": 3148160
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "chew"
+        },
+        {
+          "id": "B",
+          "text": "check"
+        },
+        {
+          "id": "C",
+          "text": "shake"
+        },
+        {
+          "id": "D",
+          "text": "chase"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "有人让同伴检查机器。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-I don't know. I calibrated the...\n-Go check the machine.",
+        "answer": "check",
+        "start_char": 39,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 3192160,
+        "end_ms": 3195440
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "麦克希望他们坐下来谈一谈：We can ___ this.",
+      "options": [
+        {
+          "id": "A",
+          "text": "walk past"
+        },
+        {
+          "id": "B",
+          "text": "talk about"
+        },
+        {
+          "id": "C",
+          "text": "jump on"
+        },
+        {
+          "id": "D",
+          "text": "look behind"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "talk about this 指一起谈论这件事。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“那台机器正在移动。”The machine is ___ now.",
+      "options": [
+        {
+          "id": "A",
+          "text": "move"
+        },
+        {
+          "id": "B",
+          "text": "moving"
+        },
+        {
+          "id": "C",
+          "text": "moved yesterday"
+        },
+        {
+          "id": "D",
+          "text": "moves"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "is moving 描述目前正在动。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你可以坐在这里。”You can ___ here.",
+      "options": [
+        {
+          "id": "A",
+          "text": "sitting"
+        },
+        {
+          "id": "B",
+          "text": "sat"
+        },
+        {
+          "id": "C",
+          "text": "sits"
+        },
+        {
+          "id": "D",
+          "text": "sit"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "can 后用原形 sit。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "industry：行业。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "industry",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "industry",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 industry 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "行业"
+        },
+        {
+          "id": "B",
+          "text": "绑架"
+        },
+        {
+          "id": "C",
+          "text": "作弊"
+        },
+        {
+          "id": "D",
+          "text": "轻声笑"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "industry：行业。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00019": [
+      {
+        "word_id": "w01",
+        "surface": "kidnapping",
+        "start_char": 33,
+        "end_char": 43
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w02",
+        "surface": "cheat",
+        "start_char": 18,
+        "end_char": 23
+      }
+    ],
+    "cue_00024": [
+      {
+        "word_id": "w03",
+        "surface": "chuckled",
+        "start_char": 19,
+        "end_char": 27
+      }
+    ],
+    "cue_00025": [
+      {
+        "word_id": "w04",
+        "surface": "industry",
+        "start_char": 39,
+        "end_char": 47
+      }
+    ],
+    "cue_00035": [
+      {
+        "word_id": "w05",
+        "surface": "moving",
+        "start_char": 24,
+        "end_char": 30
+      }
+    ],
+    "cue_00038": [
+      {
+        "word_id": "w06",
+        "surface": "extractor",
+        "start_char": 35,
+        "end_char": 44
+      }
+    ],
+    "cue_00049": [
+      {
+        "word_id": "w08",
+        "surface": "check",
+        "start_char": 39,
+        "end_char": 44
+      }
+    ],
+    "cue_00061": [
+      {
+        "word_id": "w09",
+        "surface": "contaminated",
+        "start_char": 25,
+        "end_char": 37
+      }
+    ]
+  }
+}
