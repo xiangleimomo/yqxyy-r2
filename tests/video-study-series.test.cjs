@@ -24,3 +24,14 @@ test("film lesson header is hidden while playback range and theme active cue rem
  assert.match(css,/\.movie-watch-mode \.sub\.active \.en\{color:var\(--purple\)\}/);
  assert.match(movies,/movieResourceId:resourceId/);assert.match(app,/VSStorage\.readMovieTracks\(movieContext\.movieResourceId\)/);
 });
+test("video study series covers maintain a uniform 4:3 box independently of intrinsic image dimensions",()=>{
+ const css=fs.readFileSync(require("node:path").join(__dirname,"../css/video-study-integration.css"),"utf8");
+ const cover=css.match(/\.vs-catalog \.vs-series-card \.vs-cover\{([^}]+)\}/)?.[1]||"";
+ const image=css.match(/\.vs-catalog \.vs-series-card \.vs-cover img\{([^}]+)\}/)?.[1]||"";
+ assert.match(cover,/aspect-ratio:4\/3/);
+ assert.match(cover,/flex:none/);
+ assert.match(cover,/min-height:0/);
+ assert.match(image,/position:absolute;inset:0/);
+ assert.match(image,/object-fit:cover;object-position:center top/);
+ assert.match(css,/\.vs-catalog \.vs-list\.vs-series-grid\{display:grid;grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
+});
