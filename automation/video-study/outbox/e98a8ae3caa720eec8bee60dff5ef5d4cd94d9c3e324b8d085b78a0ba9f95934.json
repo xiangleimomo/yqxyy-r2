@@ -1,0 +1,831 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e98a8ae3caa720eec8bee60dff5ef5d4cd94d9c3e324b8d085b78a0ba9f95934",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep02",
+      "title_zh": "故事里的彼得",
+      "title_en": "Peter in the Storybook",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e98a8ae3caa720eec8bee60dff5ef5d4cd94d9c3e324b8d085b78a0ba9f95934",
+  "course_id": "vs-film-tmdb522478-ep02",
+  "source_sha256": "91238de620a87a8084d0b358d9441d4d88b86250483c13419dbb02c78cd2efaf",
+  "cefr": "A2",
+  "title_zh": "故事里的彼得",
+  "title_en": "Peter in the Storybook",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 2,
+  "segment_start_ms": 238964,
+  "segment_end_ms": 421853,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00008": "他的爸爸被做成了馅饼。所以他才这么淘气。",
+    "cue_00012": "而我是主角。我才不淘气。",
+    "cue_00016": "您就是作者吗？",
+    "cue_00018": "这是兔子们的故事，我只是把它写下来了。",
+    "cue_00019": "这是我丈夫。他是我们的出版商。——哦！",
+    "cue_00027": "真好。你画这些兔子时很有爱。",
+    "cue_00038": "哎呀。——他怎么总是赢？",
+    "cue_00047": "我们聊天总离不开他们。",
+    "cue_00054": "我只是很高兴孩子们能读到像我这样的好榜样。",
+    "cue_00058": "我相信那只是个意外。",
+    "cue_00069": "说句好听的。道个歉，现在就说。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "naughty",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "淘气的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "naughty",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "naughty",
+        "frq_rank": 12639,
+        "bnc_rank": 7181
+      },
+      "phonetic": "'nɒ:ti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 12639,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "hero",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "英雄；主角",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "hero",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hero",
+        "frq_rank": 1912,
+        "bnc_rank": 2477
+      },
+      "phonetic": "'hiәrәu",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1912,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "author",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "作者",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "author",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "author",
+        "frq_rank": 685,
+        "bnc_rank": 1382
+      },
+      "phonetic": "'ɒ:θә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 685,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "write down",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "写下来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "wrote it down",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "write down"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "publisher",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "出版商",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "publisher",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "publisher",
+        "frq_rank": 3072,
+        "bnc_rank": 2711
+      },
+      "phonetic": "'pʌbliʃә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3072,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "paint",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "画",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "paint",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "paint",
+        "frq_rank": 1555,
+        "bnc_rank": 2040
+      },
+      "phonetic": "peint",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1555,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "talk about",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "谈论",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "talk about",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "talk about"
+      },
+      "phonetic": "tɔ:k əˈbaut",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "role model",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "榜样",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "role models",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "role model"
+      },
+      "phonetic": "rəul ˈmɔdəl",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "accident",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "意外",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "accident",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "accident",
+        "frq_rank": 1707,
+        "bnc_rank": 1187
+      },
+      "phonetic": "'æksidәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1707,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "apologise",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "道歉",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00069",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "surface": "Apologise",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "apologise",
+        "bnc_rank": 5315
+      },
+      "phonetic": "ә'pɔlәdʒaiz",
+      "phonetic_source": "ECDICT",
+      "exam_tags": [
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "explanation_zh": "wrote 是 write 的过去式；这里说比娅已经把故事写了下来。",
+      "pattern": "主语 + wrote + 宾语"
+    },
+    {
+      "point_id": "L2-05",
+      "point_name": "频度副词",
+      "curriculum_point_id": "L2-05",
+      "curriculum_point_name": "频度副词",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "explanation_zh": "always 表示“总是”，用在实义动词 win 前。",
+      "pattern": "主语 + always + 实义动词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "hero",
+          "zh": "英雄；主角"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "author",
+          "zh": "作者"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "publisher",
+          "zh": "出版商"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "accident",
+          "zh": "意外"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "彼得说孩子可以在书中读到 role models，他指什么样的人物？",
+      "options": [
+        {
+          "id": "A",
+          "text": "可以学习的榜样"
+        },
+        {
+          "id": "B",
+          "text": "负责卖书的人"
+        },
+        {
+          "id": "C",
+          "text": "做模型的工匠"
+        },
+        {
+          "id": "D",
+          "text": "负责写作业的老师"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "role model 指值得效仿的榜样。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "小读者说彼得很 naughty，是说他怎么样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "很饿"
+        },
+        {
+          "id": "B",
+          "text": "很困"
+        },
+        {
+          "id": "C",
+          "text": "很淘气"
+        },
+        {
+          "id": "D",
+          "text": "很害羞"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "naughty 常用来形容顽皮、不太听话的孩子或动物。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "作者"
+        },
+        {
+          "id": "B",
+          "text": "读者"
+        },
+        {
+          "id": "C",
+          "text": "画笔"
+        },
+        {
+          "id": "D",
+          "text": "店员"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "来访的人在问比娅是不是这本书的作者。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "author",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "hello"
+        },
+        {
+          "id": "B",
+          "text": "hill"
+        },
+        {
+          "id": "C",
+          "text": "hero"
+        },
+        {
+          "id": "D",
+          "text": "hear"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "小兔子自称是主角。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And I'm the hero.\nBut I'm not naughty.",
+        "answer": "hero",
+        "start_char": 12,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 266558,
+        "end_ms": 268799
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "action"
+        },
+        {
+          "id": "B",
+          "text": "accident"
+        },
+        {
+          "id": "C",
+          "text": "assistant"
+        },
+        {
+          "id": "D",
+          "text": "answer"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "比娅认为刚才的事只是意外。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm sure it was just an accident.",
+        "answer": "accident",
+        "start_char": 24,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 383258,
+        "end_ms": 385966
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“我们经常谈论这本书。”We often ___ this book.",
+      "options": [
+        {
+          "id": "A",
+          "text": "put away"
+        },
+        {
+          "id": "B",
+          "text": "shout at"
+        },
+        {
+          "id": "C",
+          "text": "run into"
+        },
+        {
+          "id": "D",
+          "text": "talk about"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "talk about 后面接讨论的主题。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“她昨天写下了这个故事。”She ___ the story down yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "writes"
+        },
+        {
+          "id": "B",
+          "text": "wrote"
+        },
+        {
+          "id": "C",
+          "text": "write"
+        },
+        {
+          "id": "D",
+          "text": "writing"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "yesterday 提示用过去式 wrote。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他怎么总是赢？”How does he ___ win?",
+      "options": [
+        {
+          "id": "A",
+          "text": "quite"
+        },
+        {
+          "id": "B",
+          "text": "very"
+        },
+        {
+          "id": "C",
+          "text": "always"
+        },
+        {
+          "id": "D",
+          "text": "much"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "always 表示“总是”，放在 win 前。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "grammar_point_ids": [
+        "L2-05"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "author：作者。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "author",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "author",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 author 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "作者"
+        },
+        {
+          "id": "B",
+          "text": "淘气的"
+        },
+        {
+          "id": "C",
+          "text": "英雄；主角"
+        },
+        {
+          "id": "D",
+          "text": "写下来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "author：作者。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00008": [
+      {
+        "word_id": "w01",
+        "surface": "naughty",
+        "start_char": 40,
+        "end_char": 47
+      }
+    ],
+    "cue_00012": [
+      {
+        "word_id": "w02",
+        "surface": "hero",
+        "start_char": 12,
+        "end_char": 16
+      }
+    ],
+    "cue_00016": [
+      {
+        "word_id": "w03",
+        "surface": "author",
+        "start_char": 12,
+        "end_char": 18
+      }
+    ],
+    "cue_00019": [
+      {
+        "word_id": "w05",
+        "surface": "publisher",
+        "start_char": 31,
+        "end_char": 40
+      }
+    ],
+    "cue_00027": [
+      {
+        "word_id": "w06",
+        "surface": "paint",
+        "start_char": 20,
+        "end_char": 25
+      }
+    ],
+    "cue_00058": [
+      {
+        "word_id": "w09",
+        "surface": "accident",
+        "start_char": 24,
+        "end_char": 32
+      }
+    ]
+  }
+}

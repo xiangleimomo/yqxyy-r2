@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "05b5d8d6038142e46246a940113711404fc2f563e20f416a755224fe862ac760",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep04",
+      "title_zh": "一家人去城里",
+      "title_en": "The Family Takes a Trip",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "05b5d8d6038142e46246a940113711404fc2f563e20f416a755224fe862ac760",
+  "course_id": "vs-film-tmdb522478-ep04",
+  "source_sha256": "8a176801d9303cfdfc18158af2a386e7f65980551a0c7d2a59e5203b14500d78",
+  "cefr": "A2",
+  "title_zh": "一家人去城里",
+  "title_en": "The Family Takes a Trip",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 4,
+  "segment_start_ms": 702618,
+  "segment_end_ms": 875162,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00004": "十一点十五分去格洛斯特的火车？",
+    "cue_00008": "兔子们也会想去的。一定是趟好玩的冒险。",
+    "cue_00012": "别碰我的番茄！其他的你们已经都有了！",
+    "cue_00014": "他不听我的。——对他宽容一点。",
+    "cue_00020": "哇，这些都是给我们的吗？——车票上是这么写的。",
+    "cue_00026": "祝旅途愉快。这才刚刚开始。",
+    "cue_00030": "我坐过火车，给你们几个小建议。",
+    "cue_00031": "别盯着飞快掠过的风景。",
+    "cue_00032": "看看地平线上一个不动的点，目光就盯在那里。",
+    "cue_00035": "坐火车时，最好看着",
+    "cue_00040": "糟了，棉球发现糖了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "train",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "火车",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "train",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "train",
+        "frq_rank": 1516,
+        "bnc_rank": 1186
+      },
+      "phonetic": "trein",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1516,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "adventure",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "冒险；有趣的经历",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "adventure",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "adventure",
+        "frq_rank": 2862,
+        "bnc_rank": 3561
+      },
+      "phonetic": "әd'ventʃә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2862,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "leave alone",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "别碰；别打扰",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "leave my tomatoes alone",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "leave alone"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "go easy on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "别对……太严厉",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "Go easy on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "go easy on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "ticket",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "车票",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "ticket",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "ticket",
+        "frq_rank": 1576,
+        "bnc_rank": 1884
+      },
+      "phonetic": "'tikit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1576,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "journey",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "旅程",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "journey",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "journey",
+        "frq_rank": 2409,
+        "bnc_rank": 1662
+      },
+      "phonetic": "'dʒә:ni",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2409,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "pointer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小建议；指点",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "pointers",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pointer",
+        "frq_rank": 10648,
+        "bnc_rank": 7872
+      },
+      "phonetic": "'pɒintә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10648,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "scenery",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "风景",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "scenery",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "scenery",
+        "frq_rank": 8152,
+        "bnc_rank": 6478
+      },
+      "phonetic": "'si:nәri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8152,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "horizon",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "地平线",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "horizon",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "horizon",
+        "frq_rank": 3113,
+        "bnc_rank": 3831
+      },
+      "phonetic": "hә'raizәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3113,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "sugar",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "糖",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "sugar",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sugar",
+        "frq_rank": 1591,
+        "bnc_rank": 2294
+      },
+      "phonetic": "'ʃugә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1591,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "explanation_zh": "Don’t 加动词原形，用来提醒对方不要做某事。",
+      "pattern": "Don’t + 动词原形"
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "explanation_zh": "When 引出时间从句，说明后面的建议适用于什么时候。",
+      "pattern": "When + 主语 + 谓语，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "train",
+          "zh": "火车"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "ticket",
+          "zh": "车票"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "journey",
+          "zh": "旅程"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "scenery",
+          "zh": "风景"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "比娅说 Go easy on him，是劝托马斯怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "说话更大声"
+        },
+        {
+          "id": "B",
+          "text": "别对彼得太严厉"
+        },
+        {
+          "id": "C",
+          "text": "走路慢一点"
+        },
+        {
+          "id": "D",
+          "text": "把番茄全送出去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "go easy on somebody 表示对某人宽容些。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "说话人打算给大家 a few pointers，是要给什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "几个旅行建议"
+        },
+        {
+          "id": "B",
+          "text": "几张车票"
+        },
+        {
+          "id": "C",
+          "text": "几个糖果"
+        },
+        {
+          "id": "D",
+          "text": "几个座位"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "a few pointers 指几点提醒或建议。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "车站"
+        },
+        {
+          "id": "B",
+          "text": "比赛"
+        },
+        {
+          "id": "C",
+          "text": "旅程"
+        },
+        {
+          "id": "D",
+          "text": "厨房"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "卡片上祝他们旅途愉快。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "journey",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "ticket"
+        },
+        {
+          "id": "B",
+          "text": "tick"
+        },
+        {
+          "id": "C",
+          "text": "take it"
+        },
+        {
+          "id": "D",
+          "text": "kitchen"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "托马斯说车票上就是这样写的。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- Wow. Is this all for us?\n- That's what the ticket said.",
+        "answer": "ticket",
+        "start_char": 45,
+        "end_char": 51
+      },
+      "clip": {
+        "start_ms": 775441,
+        "end_ms": 778900
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sure"
+        },
+        {
+          "id": "B",
+          "text": "singer"
+        },
+        {
+          "id": "C",
+          "text": "sugar"
+        },
+        {
+          "id": "D",
+          "text": "shower"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "棉球刚发现了糖。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh, no.\nCotton-Tail just discovered sugar.",
+        "answer": "sugar",
+        "start_char": 36,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 840631,
+        "end_ms": 843965
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“请别碰我的书包。”Please ___ my schoolbag ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "look / up"
+        },
+        {
+          "id": "B",
+          "text": "leave / alone"
+        },
+        {
+          "id": "C",
+          "text": "pick / out"
+        },
+        {
+          "id": "D",
+          "text": "take / off"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "leave something alone 表示不要去碰它。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“不要盯着阳光看。”Don’t ___ at the sun.",
+      "options": [
+        {
+          "id": "A",
+          "text": "staring"
+        },
+        {
+          "id": "B",
+          "text": "stares"
+        },
+        {
+          "id": "C",
+          "text": "stared"
+        },
+        {
+          "id": "D",
+          "text": "stare"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "don’t 后接动词原形 stare。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你坐火车时可以看看窗外。”___ you are on a train, you can look out the window.",
+      "options": [
+        {
+          "id": "A",
+          "text": "When"
+        },
+        {
+          "id": "B",
+          "text": "What"
+        },
+        {
+          "id": "C",
+          "text": "Who"
+        },
+        {
+          "id": "D",
+          "text": "Which"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "when 引出时间，表示“当……时”。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "journey：旅程。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "journey",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "journey",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 journey 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "旅程"
+        },
+        {
+          "id": "B",
+          "text": "火车"
+        },
+        {
+          "id": "C",
+          "text": "冒险；有趣的经历"
+        },
+        {
+          "id": "D",
+          "text": "别碰；别打扰"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "journey：旅程。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00004": [
+      {
+        "word_id": "w01",
+        "surface": "train",
+        "start_char": 10,
+        "end_char": 15
+      }
+    ],
+    "cue_00008": [
+      {
+        "word_id": "w02",
+        "surface": "adventure",
+        "start_char": 55,
+        "end_char": 64
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w05",
+        "surface": "ticket",
+        "start_char": 45,
+        "end_char": 51
+      }
+    ],
+    "cue_00026": [
+      {
+        "word_id": "w06",
+        "surface": "journey",
+        "start_char": 11,
+        "end_char": 18
+      }
+    ],
+    "cue_00030": [
+      {
+        "word_id": "w07",
+        "surface": "pointers",
+        "start_char": 47,
+        "end_char": 55
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w08",
+        "surface": "scenery",
+        "start_char": 19,
+        "end_char": 26
+      }
+    ],
+    "cue_00032": [
+      {
+        "word_id": "w09",
+        "surface": "horizon",
+        "start_char": 29,
+        "end_char": 36
+      }
+    ],
+    "cue_00040": [
+      {
+        "word_id": "w10",
+        "surface": "sugar",
+        "start_char": 36,
+        "end_char": 41
+      }
+    ]
+  }
+}

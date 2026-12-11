@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f622a4be2a5a2098c4f1ffb63fd68abc5cb484e14faa8d2ded4c36b0ad0785c5",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep03",
+      "title_zh": "出版商的来信",
+      "title_en": "A Letter from a Publisher",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f622a4be2a5a2098c4f1ffb63fd68abc5cb484e14faa8d2ded4c36b0ad0785c5",
+  "course_id": "vs-film-tmdb522478-ep03",
+  "source_sha256": "6aab808bba3beaf5fc6fb08ecff232fa23de924679c7d4480d97b27876958d10",
+  "cefr": "A2",
+  "title_zh": "出版商的来信",
+  "title_en": "A Letter from a Publisher",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 3,
+  "segment_start_ms": 421853,
+  "segment_end_ms": 702618,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00007": "你做事总是做过头。",
+    "cue_00012": "这是我辞职前安排的最后一处陈列。",
+    "cue_00016": "他想出版我的书。",
+    "cue_00018": "让每家书店都有卖，再做推广，翻译成不同语言。",
+    "cue_00019": "太不可思议了。",
+    "cue_00021": "答应我，等书大获成功，你要提醒我保持谦虚。",
+    "cue_00025": "你怎么老是照着我做？",
+    "cue_00028": "有人饿了吗？——嗯，饿坏了。",
+    "cue_00046": "他也该有个爱好了。",
+    "cue_00057": "嗯，你试过慢跑吗？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "go too far",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "做过头",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "take things one step too far",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "go too far"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "display",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "陈列",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "display",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "display",
+        "frq_rank": 2092,
+        "bnc_rank": 1683
+      },
+      "phonetic": "dis'plei",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2092,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "publish",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "出版",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "publish",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "publish",
+        "frq_rank": 1116,
+        "bnc_rank": 828
+      },
+      "phonetic": "'pʌbliʃ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1116,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "bookstore",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "书店",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "bookstore",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "bookstore",
+        "frq_rank": 6186,
+        "bnc_rank": 33117
+      },
+      "phonetic": "'bukstɒ:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6186,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "incredible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "令人难以置信的",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "incredible",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "incredible",
+        "frq_rank": 3026,
+        "bnc_rank": 4939
+      },
+      "phonetic": "in'kredәbl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3026,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "success",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "成功",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "success",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "success",
+        "frq_rank": 777,
+        "bnc_rank": 705
+      },
+      "phonetic": "sәk'ses",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 777,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "copy",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "模仿；照着做",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "copy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "copy",
+        "frq_rank": 1927,
+        "bnc_rank": 1175
+      },
+      "phonetic": "'kɒpi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1927,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "hungry",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "饿的",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "hungry",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hungry",
+        "frq_rank": 3181,
+        "bnc_rank": 3683
+      },
+      "phonetic": "'hʌŋgi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3181,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "hobby",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "爱好",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "hobby",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hobby",
+        "frq_rank": 6554,
+        "bnc_rank": 6000
+      },
+      "phonetic": "'hɒbi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6554,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "jogging",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "慢跑",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "jogging",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "jogging",
+        "frq_rank": 14933,
+        "bnc_rank": 19735
+      },
+      "phonetic": "'dʒɒgiŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 14933,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "want to 加动词原形，说明某人想做什么。wants 与 he 搭配。",
+      "pattern": "He/She + wants to + 动词原形"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "explanation_zh": "you’ll 是 you will 的缩写，will 后接动词原形 keep。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w06",
+        "w09",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "bookstore",
+          "zh": "书店"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "success",
+          "zh": "成功"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "hobby",
+          "zh": "爱好"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "jogging",
+          "zh": "慢跑"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "奈杰尔 wants to publish 比娅的书，他打算做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把书还给比娅"
+        },
+        {
+          "id": "B",
+          "text": "把书正式出版"
+        },
+        {
+          "id": "C",
+          "text": "在书上写名字"
+        },
+        {
+          "id": "D",
+          "text": "把书放进抽屉"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "publish 表示将作品正式出版。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "兔子说对方老是 copy 自己，是指怎样做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "照着自己模仿"
+        },
+        {
+          "id": "B",
+          "text": "对自己说谢谢"
+        },
+        {
+          "id": "C",
+          "text": "给自己做饭"
+        },
+        {
+          "id": "D",
+          "text": "把自己带回家"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "copy 在这里不是复印，而是模仿动作。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "爱好"
+        },
+        {
+          "id": "B",
+          "text": "作业"
+        },
+        {
+          "id": "C",
+          "text": "地址"
+        },
+        {
+          "id": "D",
+          "text": "消息"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "邻居谈起托马斯种番茄的爱好。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hobby",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "invisible"
+        },
+        {
+          "id": "B",
+          "text": "incredible"
+        },
+        {
+          "id": "C",
+          "text": "important"
+        },
+        {
+          "id": "D",
+          "text": "interesting"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "收到出版邀约后，他们觉得这个消息难以置信。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That's incredible.",
+        "answer": "incredible",
+        "start_char": 7,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 469177,
+        "end_ms": 470217
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "jogging"
+        },
+        {
+          "id": "B",
+          "text": "jumping"
+        },
+        {
+          "id": "C",
+          "text": "juggling"
+        },
+        {
+          "id": "D",
+          "text": "joining"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "对话提到了一种慢跑锻炼。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Hm. Have you tried jogging?",
+        "answer": "jogging",
+        "start_char": 19,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 603728,
+        "end_ms": 605810
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“那场校园音乐会办得很成功。”The school concert was a great ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "mistake"
+        },
+        {
+          "id": "B",
+          "text": "meal"
+        },
+        {
+          "id": "C",
+          "text": "visit"
+        },
+        {
+          "id": "D",
+          "text": "success"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "a great success 表示非常成功的事情。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“他想出版自己的书。”He wants to ___ his book.",
+      "options": [
+        {
+          "id": "A",
+          "text": "publishing"
+        },
+        {
+          "id": "B",
+          "text": "publishes"
+        },
+        {
+          "id": "C",
+          "text": "published"
+        },
+        {
+          "id": "D",
+          "text": "publish"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "wants to 后接动词原形 publish。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我会把这个消息保密。”I’ll ___ the news secret.",
+      "options": [
+        {
+          "id": "A",
+          "text": "kept"
+        },
+        {
+          "id": "B",
+          "text": "keeps"
+        },
+        {
+          "id": "C",
+          "text": "keep"
+        },
+        {
+          "id": "D",
+          "text": "keeping"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "I’ll 是 I will 的缩写，will 后接动词原形 keep。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "bookstore：书店。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "bookstore",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bookstore",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 bookstore 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "书店"
+        },
+        {
+          "id": "B",
+          "text": "做过头"
+        },
+        {
+          "id": "C",
+          "text": "陈列"
+        },
+        {
+          "id": "D",
+          "text": "出版"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "bookstore：书店。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00012": [
+      {
+        "word_id": "w02",
+        "surface": "display",
+        "start_char": 16,
+        "end_char": 23
+      }
+    ],
+    "cue_00016": [
+      {
+        "word_id": "w03",
+        "surface": "publish",
+        "start_char": 20,
+        "end_char": 27
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w04",
+        "surface": "bookstore",
+        "start_char": 16,
+        "end_char": 25
+      }
+    ],
+    "cue_00019": [
+      {
+        "word_id": "w05",
+        "surface": "incredible",
+        "start_char": 7,
+        "end_char": 17
+      }
+    ],
+    "cue_00021": [
+      {
+        "word_id": "w06",
+        "surface": "success",
+        "start_char": 47,
+        "end_char": 54
+      }
+    ],
+    "cue_00025": [
+      {
+        "word_id": "w07",
+        "surface": "copy",
+        "start_char": 18,
+        "end_char": 22
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w08",
+        "surface": "hungry",
+        "start_char": 9,
+        "end_char": 15
+      }
+    ],
+    "cue_00046": [
+      {
+        "word_id": "w09",
+        "surface": "hobby",
+        "start_char": 25,
+        "end_char": 30
+      }
+    ],
+    "cue_00057": [
+      {
+        "word_id": "w10",
+        "surface": "jogging",
+        "start_char": 19,
+        "end_char": 26
+      }
+    ]
+  }
+}
