@@ -19,6 +19,8 @@ export function inventory(items,catalog,movies){
   else if(counts.get(out.course_id)!==1)status='duplicate_outbox_identity';
   else {const current=byId.get(out.course_id);
    if(current?.status==='offline')status='offline_preserved';
+   else if(out.enrichment_only===true&&!current)status='enrichment_missing_existing_course';
+   else if(out.enrichment_only===true&&current.task_id===out.task_id&&current.course_path===out.expected_previous_path&&(current.movie_resource_id||null)===base.movie_resource_id)status='pending_publication';
    else if(current)status=current.task_id!==out.task_id||((current.movie_resource_id||null)!==base.movie_resource_id)?'published_identity_conflict':'published_indexed';
    else if(base.movie_resource_id&&!filmIds.has(base.movie_resource_id))status='blocked_movie_not_in_r2';
    else if(catalog.courses.some(c=>c.id!==out.course_id&&((out.series_id&&c.series_id===out.series_id&&c.episode_number===out.episode_number)||(base.movie_resource_id&&c.movie_resource_id===base.movie_resource_id&&c.series_id!==out.series_id))))status='published_identity_conflict';

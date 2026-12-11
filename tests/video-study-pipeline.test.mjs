@@ -157,3 +157,77 @@ test('direct V2 film uses existing animated movie ID, never a playback URL or du
  const wrong={...embedded,meta:{...embedded.meta,video:{...embedded.meta.video,url:'https://example.test/movie.m3u8'}}};
  await assert.rejects(publish({...item,source_manifest:wrong,source_sha256:sha(JSON.stringify(wrong))},deps));
 });
+
+const learningV3={
+ words:[{lemma:'hello',cefr:'A1',ipa:'/həˈləʊ/',pos:'int.',meaning_zh:'你好',cue_ids:['cue_00001'],surface:'Hello'}],
+ phrases_usage:[{expression:'hello as a greeting',school_level:'小学',explanation_zh:'见面时用来打招呼。',cue_ids:['cue_00001'],surface:'Hello'}],
+ grammar:[{point_name:'独立感叹语',school_level:'拓展',explanation_zh:'这句话不需要补出主语和谓语也能独立使用。',cue_ids:['cue_00001'],surface:'Hello'}]
+};
+const sourceV3={manifest,en:task.tracks.en.cues,zh:[]};
+test('V3 keeps V1 teaching unchanged and copies literal examples from original cue',()=>{
+ const v1=buildCourse(out,sourceV3),v3=buildCourse({...out,learning_v3:learningV3},sourceV3);
+ assert.notEqual(v1.path,v3.path);
+ assert.equal(v3.pack.learning_v3.version,3);
+ assert.deepEqual(v3.pack.learning_v3.words[0],{...learningV3.words[0],example_en:'Hello',example_zh:'你好'});
+ for(const key of ['source','course','subtitles','words','grammar','quiz','quiz_fallbacks','review'])assert.deepEqual(v1.pack[key],v3.pack[key]);
+ for(let i=0;i<2;i++)assert.equal(v1.objects[i].body,v3.objects[i].body);
+ assert.equal(v1.pack.learning_v3,undefined);
+});
+test('uncapped V3 catalogue can have more than ten vocabulary points while legacy pane stays unchanged',()=>{
+ const vocabulary=['one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+ const source={...sourceV3,en:[{start_ms:0,end_ms:1000,text:vocabulary.join(' ')}]};
+ const words=vocabulary.map((lemma,i)=>({lemma,cefr:i<6?'A1':'A2',ipa:'/'+lemma+'/',pos:'numeral',meaning_zh:'数词 '+(i+1),cue_ids:['cue_00001'],surface:lemma}));
+ const v3=buildCourse({...out,learning_v3:{words,phrases_usage:[],grammar:[]}},source);
+ assert.equal(v3.pack.learning_v3.words.length,12);
+ assert.equal(v3.pack.words.length,1);
+});
+test('V3 rejects missing IPA, invalid tier, ungrounded text, duplicated item and forged example',()=>{
+ const modify=(k,i,v)=>({...learningV3,[k]:learningV3[k].map((x,j)=>j===i?{...x,...v}:x)});
+ for(const [data,pattern] of [
+  [modify('words',0,{ipa:''}),/IPA/],
+  [modify('words',0,{cefr:'D1'}),/CEFR/],
+  [modify('words',0,{cue_ids:['cue_99999']}),/anchors/],
+  [modify('words',0,{surface:'ell'}),/bilingual source text/],
+  [modify('words',0,{example_en:'Somewhere else'}),/differs/],
+  [modify('words',0,{example_zh:'伪造'}),/differs/],
+  [modify('grammar',0,{school_level:'大学'}),/school level/],
+  [{...learningV3,words:[...learningV3.words,{...learningV3.words[0],lemma:'HELLO'}]},/Duplicate/]
+ ])assert.throws(()=>buildCourse({...out,learning_v3:data},sourceV3),pattern);
+});
+function memoryStore(){
+ const values=new Map(),writes=[];
+ return {values,writes,store:{get:async k=>values.get(k)??null,put:async(k,v)=>{writes.push(k);values.set(k,v)}}};
+}
+test('additive V3 enrichment compares baseline, preserves catalog fields and is idempotent',async()=>{
+ const {values,writes,store}=memoryStore();
+ const first=await publish(out,{http,store,now:new Date('2025-01-01T00:00:00Z')});
+ const catalogBefore=JSON.parse(values.get(INDEX));
+ catalogBefore.courses[0].extra_catalog_property='retained';
+ values.set(INDEX,JSON.stringify(catalogBefore));
+ const upgrade={...out,learning_v3:learningV3,enrichment_only:true,expected_previous_path:first.path};
+ const result=await publish(upgrade,{http,store,now:new Date('2025-01-02T00:00:00Z'),publicRead:async(k,v)=>assert.equal(values.get(k),v)});
+ assert.equal(result.status,'published_verified');
+ assert.equal(writes.at(-1),INDEX);
+ const catalogAfter=JSON.parse(values.get(INDEX));
+ assert.deepEqual(catalogAfter.courses[0],{...catalogBefore.courses[0],course_path:result.path,updated_at:'2025-01-02T00:00:00.000Z'});
+ for(const track of ['en','zh'])assert.equal(values.get(first.path.slice(1).replace('course.json',track+'.json')),values.get(result.path.slice(1).replace('course.json',track+'.json')));
+ const writesCount=writes.length;
+ assert.equal((await publish(upgrade,{http,store})).status,'already_published_verified');
+ assert.equal(writes.length,writesCount);
+ const shrink={...upgrade,expected_previous_path:result.path,learning_v3:{...learningV3,phrases_usage:[]}};
+ await assert.rejects(publish(shrink,{http,store}),/drops an existing V3/);
+ assert.equal(writes.length,writesCount);
+});
+test('enrichment cannot change older questions, translations, media, or track bytes, and refuses stale expected path',async()=>{
+ const {values,writes,store}=memoryStore();
+ const first=await publish(out,{http,store}),before=writes.length;
+ const upgrade={...out,learning_v3:learningV3,enrichment_only:true,expected_previous_path:first.path};
+ await assert.rejects(publish({...upgrade,quiz:out.quiz.map((q,i)=>i===0?{...q,prompt:'Changed original question'}:q)},{http,store}),/immutable/);
+ await assert.rejects(publish({...upgrade,zh_by_cue:{cue_00001:'嗨'}},{http,store}),/immutable/);
+ await assert.rejects(publish({...upgrade,series_id:'other-title',series_title_zh:'新系列',episode_number:1},{http,store}),/immutable/);
+ await assert.rejects(publish({...upgrade,expected_previous_path:first.path.replace(/\/[a-f0-9]{20}\//,'/'+ 'f'.repeat(20)+'/')},{http,store}),/expected_previous_path/);
+ const en=first.path.slice(1).replace('course.json','en.json');
+ values.set(en,values.get(en)+'\n');
+ await assert.rejects(publish(upgrade,{http,store}),/immutable/);
+ assert.equal(writes.length,before);
+});

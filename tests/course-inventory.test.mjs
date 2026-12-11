@@ -43,3 +43,15 @@ test('direct V2 movie without playback URL or duplicate top-level movie ID is re
  const rows=inventory(items,catalog,movies);assert.equal(rows[0].status,'pending_publication');assert.equal(rows[0].movie_resource_id,id);
  assert.equal(inventory(items,{schemaVersion:1,courses:[{id:course,task_id:task.task_id,status:'published',movie_resource_id:id}]},movies)[0].status,'published_indexed');
 });
+
+test('recovery retries enrichment only against its pinned existing catalog revision',()=>{
+ const courseId='vs-v3-test',task='f'.repeat(64),previous='/data/video-study/published/'+courseId+'/'+ 'a'.repeat(20)+'/course.json';
+ const row={id:courseId,task_id:task,status:'published',course_path:previous};
+ const out={schemaVersion:1,authorized:true,reviewStatus:'approved',task_id:task,source_sha256:'d'.repeat(64),source_url:'https://u.pone.rs/manifest.json',course_id:courseId,enrichment_only:true,expected_previous_path:previous};
+ const [{status}]=inventory([{path:'automation/video-study/outbox/'+task+'.json',out}],{schemaVersion:1,courses:[row]},{schemaVersion:2,rows:[]});
+ assert.equal(status,'pending_publication');
+ const [{status:stale}]=inventory([{path:'automation/video-study/outbox/'+task+'.json',out}],{schemaVersion:1,courses:[{...row,course_path:previous.replace('a'.repeat(20),'b'.repeat(20))}]},{schemaVersion:2,rows:[]});
+ assert.equal(stale,'published_indexed');
+ const [{status:missing}]=inventory([{path:'automation/video-study/outbox/'+task+'.json',out}],{schemaVersion:1,courses:[]},{schemaVersion:2,rows:[]});
+ assert.equal(missing,'enrichment_missing_existing_course');
+});

@@ -133,3 +133,36 @@
 
 ## 动画大电影：共享原片 ID（无视频直链）
 新 V2 包 `source_manifest.meta.video` 为 `{type:'movie',movie_resource_id:'tmdb-movie-<id>'}`，不含 url；顶层 movie_resource_id 可省略，发布器自动继承并写正式目录和 media。APP 复用原电影当前播放线路，课件只记录系列、集数和绝对时间。详见统一规范第11节。Pone 原始字幕轨道仍需有效 URL/哈希，不能与视频 URL 混淆。
+
+### V3 teaching annotations (additive)
+
+V3 refers to the teaching content, not a breaking source protocol or a new
+storage/publishing route. Keep the existing V1/V2 `schemaVersion`, the original
+legacy teaching/quiz sections, and all subtitle IDs and absolute times. Add the
+optional `learning_v3` object containing these arrays:
+
+| Array | Fields in addition to source anchor |
+| --- | --- |
+| `words` | `lemma`, `cefr` (A1–C2), `ipa`, `pos`, `meaning_zh` |
+| `phrases_usage` | `expression`, `school_level` (小学、初中、高中、拓展), `explanation_zh` |
+| `grammar` | `point_name`, `school_level` (小学、初中、高中、拓展), `explanation_zh` |
+
+For every item provide the exact `surface` found in the original English
+subtitle and `cue_ids`, listed in order. Multi-cue references must be contiguous;
+the publisher derives `example_en` and `example_zh` from those exact cues.
+If examples are supplied in the outbox, they must be identical to the generated
+examples. Review the context, labels, IPA and explanations before submitting;
+automatic validation confirms anchors and labels, not the linguistic judgment.
+An explicit `version: 3` is accepted and always emitted. Arrays may be empty
+when inapplicable, but the block may not be entirely empty. Do not pad for quotas.
+The existing app keeps reading its original sections; showing the additional
+arrays and filters in its interface requires separate client support.
+
+For incremental upgrades of a published course, reuse its original task/outbox
+identity and add `enrichment_only: true` plus its exact current
+`expected_previous_path`. The publisher compares the complete previous course
+object except the additive block and the two revision-specific subtitle paths;
+the old English and Chinese object bytes must remain identical. The original
+catalog row's metadata is preserved. Review and resolve a failed comparison
+without overwriting the course or relaxing the immutable-field check. Successful
+publication uses the existing Actions and R2 paths and verifies all objects and the index.

@@ -1,6 +1,8 @@
 import {readFile,writeFile,readdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
+import {isDeepStrictEqual} from 'node:util';
+import {buildLearningV3} from './learning-v3.mjs';
 import {makeR2} from '../littlefox-daily/core.mjs';
 import {sha,isPone,isTask,isCourse,levels,validateManifest,validateTrack,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
 import C from '../../assets/video-study/v1-core.js';
@@ -66,6 +68,7 @@ export function buildCourse(out,source){
  const finalZh=zh.length?zh:subtitles.map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c.zh}));
  const tracks={en:{language:'en',cues:en},zh:{language:'zh',cues:finalZh,origin:zh.length?'source':'gpt_translation'}};
  if(out.schemaVersion===2){pack.course.cover_url=m.meta.cover_url;pack.course.duration_seconds=series.segment_start_ms!==undefined?Math.ceil((series.segment_end_ms-series.segment_start_ms)/1000):m.meta.duration_seconds;delete pack.source.manifest_url;pack.source.source_manifest=m;}
+ if(out.learning_v3!==undefined)pack.learning_v3=buildLearningV3(out.learning_v3,subtitles);
  const revision=sha(JSON.stringify({pack,tracks})).slice(0,20),base='data/video-study/published/'+pack.course.id+'/'+revision+'/';
  pack.media.subtitle_tracks={en:'/'+base+'en.json',zh:'/'+base+'zh.json'};
  return {pack,base,objects:[{key:base+'en.json',body:JSON.stringify(tracks.en)},{key:base+'zh.json',body:JSON.stringify(tracks.zh)},{key:base+'course.json',body:JSON.stringify(pack)}],path:'/'+base+'course.json'};
@@ -86,6 +89,29 @@ export async function checkPublicMovie(id,{fetcher=fetch}={}){
   return {ready:true};
  }catch{return {ready:false,reason:'movie_lookup_unavailable'}}
 }
+// Existing courses are only revised if the candidate reconstructs exactly
+// the same teaching, source, timing and quiz data. The revision changes its
+// media track paths, not their content; paths are checked before comparison.
+function preservedCourseSnapshot(pack,coursePath){
+ const stem=coursePath.slice(0,-'course.json'.length);
+ if(!isDeepStrictEqual(pack?.media?.subtitle_tracks,{en:stem+'en.json',zh:stem+'zh.json'}))throw Error('Enrichment subtitle paths must match their revision');
+ const {learning_v3,...rest}=pack;
+ const {subtitle_tracks,...media}=rest.media;
+ return {...rest,media};
+}
+async function checkEnrichment(store,old,built){
+ const oldPath=old.course_path,stem=oldPath.slice(1,-'course.json'.length);
+ const [prior,en,zh]=await Promise.all([store.get(oldPath.slice(1)),store.get(stem+'en.json'),store.get(stem+'zh.json')]);
+ if(prior===null||en===null||zh===null)throw Error('Enrichment requires existing R2 course and both subtitle objects');
+ const snap=JSON.parse(prior);
+ if(!isDeepStrictEqual(preservedCourseSnapshot(snap,oldPath),preservedCourseSnapshot(built.pack,built.path))||en!==built.objects[0].body||zh!==built.objects[1].body)throw Error('Enrichment differs from existing immutable course data');
+ // Prior additions may be improved, but cannot silently disappear.
+ const keys={words:x=>JSON.stringify([x.lemma,x.pos]),phrases_usage:x=>x.expression,grammar:x=>x.point_name};
+ for(const [kind,key] of Object.entries(keys)){
+  const next=new Set(built.pack.learning_v3[kind].map(key));
+  if(snap.learning_v3?.[kind]?.some(x=>!next.has(key(x))))throw Error('Enrichment drops an existing V3 teaching item');
+ }
+}
 export async function publish(out,{store,http=fetch,publicRead,now=new Date(),movieAvailability=checkPublicMovie}){
  if(!isCourse(out.course_id)||!isTask(out.task_id))throw Error('Invalid outbox identity');
  const source=await fetchPackageSource(out,http),built=buildCourse(out,source);
@@ -93,6 +119,11 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date(),mo
  if(old?.status==='offline')return {status:'offline_preserved',task_id:out.task_id,course_id:out.course_id,path:old.course_path,catalog_updated:false};
  const grouping=seriesMetadata(out,source.manifest.meta);if(grouping.movie_resource_id&&index.courses.some(c=>c.id!==out.course_id&&((c.series_id===grouping.series_id&&c.movie_resource_id&&c.movie_resource_id!==grouping.movie_resource_id)||(c.movie_resource_id===grouping.movie_resource_id&&c.series_id!==grouping.series_id))))throw Error("Shared movie resource must use one series");if(grouping.series_id&&index.courses.some(c=>c.id!==out.course_id&&c.series_id===grouping.series_id&&c.episode_number===grouping.episode_number))throw Error("Series episode number already exists");
  if(old&&old.course_path!==built.path&&out.expected_previous_path!==old.course_path)throw Error('Existing course revision differs; explicit expected_previous_path required');
+ const enrichment=out.enrichment_only===true;
+ if(out.enrichment_only!==undefined&&!enrichment)throw Error('Invalid enrichment_only marker');
+ if(enrichment&&(!old||!built.pack.learning_v3||old.task_id!==out.task_id||typeof out.expected_previous_path!=='string'||!new RegExp('^/data/video-study/published/'+out.course_id+'/[a-f0-9]{20}/course\\.json$').test(out.expected_previous_path)))throw Error('Enrichment requires an existing course with same task identity and exact previous path');
+ if(old&&old.course_path!==built.path&&built.pack.learning_v3&&!enrichment)throw Error('V3 revisions of existing courses require enrichment_only');
+ if(enrichment&&old.course_path!==built.path)await checkEnrichment(store,old,built);
  const availability=grouping.movie_resource_id?await movieAvailability(grouping.movie_resource_id):{ready:true};
  // Keep any existing public revision untouched when the movie is not ready.
  // Reviewed and explicitly authorized course objects can still be stored and verified.
@@ -103,7 +134,7 @@ export async function publish(out,{store,http=fetch,publicRead,now=new Date(),mo
  }
  for(const o of built.objects){const prior=await store.get(o.key);if(prior!==null&&prior!==o.body)throw Error('Immutable revision conflict');if(prior===null)await store.put(o.key,o.body);if(await store.get(o.key)!==o.body)throw Error('R2 readback mismatch');if(publicRead)await publicRead(o.key,o.body)}
  if(availability.ready!==true)return {status:'staged_verified',reason:availability.reason||'movie_not_ready',task_id:out.task_id,course_id:out.course_id,movie_resource_id:grouping.movie_resource_id,path:built.path,objects:built.objects.length,catalog_updated:false};
- const meta=source.manifest.meta,row={id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:out.segment_start_ms!==undefined?Math.ceil((out.segment_end_ms-out.segment_start_ms)/1000):meta.duration_seconds,...seriesMetadata(out,meta),course_path:built.path,featured:old?.featured??(out.schemaVersion===2?out.catalog_metadata.featured:false),sort_order:old?.sort_order??(out.schemaVersion===2?out.catalog_metadata.sort_order:0),status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
+ const meta=source.manifest.meta,row=enrichment?{...old,course_path:built.path,updated_at:now.toISOString()}:{id:built.pack.course.id,task_id:out.task_id,title_zh:built.pack.course.title_zh,title_en:built.pack.course.title_en,category:meta.category,cefr:out.cefr,cover_url:meta.cover_url,duration_seconds:out.segment_start_ms!==undefined?Math.ceil((out.segment_end_ms-out.segment_start_ms)/1000):meta.duration_seconds,...seriesMetadata(out,meta),course_path:built.path,featured:old?.featured??(out.schemaVersion===2?out.catalog_metadata.featured:false),sort_order:old?.sort_order??(out.schemaVersion===2?out.catalog_metadata.sort_order:0),status:old?.status||'published',published_at:old?.published_at||now.toISOString(),updated_at:now.toISOString()};
  if(oldRaw!==null){const backup='data/video-study/backups/catalog-'+sha(oldRaw).slice(0,20)+'.json';if(await store.get(backup)===null)await store.put(backup,oldRaw);if(await store.get(backup)!==oldRaw)throw Error('Catalog backup verification failed')}
  if(await store.get(INDEX)!==oldRaw)throw Error('Catalog changed during publication; retry');
  const next=JSON.stringify({schemaVersion:1,courses:[...index.courses.filter(c=>c.id!==row.id),row]});
