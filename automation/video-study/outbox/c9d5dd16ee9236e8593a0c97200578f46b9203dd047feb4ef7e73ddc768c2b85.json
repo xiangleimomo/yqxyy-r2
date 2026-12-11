@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c9d5dd16ee9236e8593a0c97200578f46b9203dd047feb4ef7e73ddc768c2b85",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb324852-ep01",
+      "title_zh": "昔日童星的新麻烦",
+      "title_en": "The Former Child Star",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "duration_seconds": 5378,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-324852"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vyrfhwst.json",
+        "sha256": "6dd2316f47dba1c9d9375ec7eb7e9fff4dcec59a31adcde53bcfc4ad9f141c95",
+        "count": 2090
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zxtfueor.json",
+        "sha256": "58380751e7fd94ea98000f387b8d569a4f203d7787012dd73a8b10439ff3af71",
+        "count": 1023
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "c9d5dd16ee9236e8593a0c97200578f46b9203dd047feb4ef7e73ddc768c2b85",
+  "course_id": "vs-film-tmdb324852-ep01",
+  "source_sha256": "338e1ab463bbf85a0dd0294f39a1eb2b80b9ffda29292a49421c8393a2617670",
+  "cefr": "A2",
+  "title_zh": "昔日童星的新麻烦",
+  "title_en": "The Former Child Star",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-324852",
+  "series_id": "film-tmdb324852",
+  "series_title_zh": "神偷奶爸3",
+  "series_title_en": "Despicable Me 3",
+  "episode_number": 1,
+  "segment_start_ms": 55923,
+  "segment_end_ms": 500917,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "那一年是1985年，",
+    "cue_00005": "饰演一个神童，",
+    "cue_00011": "布莱特是八十年代最当红的童星，",
+    "cue_00012": "打动了全世界的观众。",
+    "cue_00025": "旁白：这让我们都想知道，",
+    "cue_00030": "在电视里演反派是挺好玩，",
+    "cue_00031": "可在现实中当上反派更有意思。",
+    "cue_00057": "那是个戴着垫肩的人。",
+    "cue_00061": "糟了！杜蒙钻石就在那条船上。",
+    "cue_00069": "就是把格鲁和露西这两个名字拼起来。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "prodigy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "神童；才能出众的孩子",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "prodigy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "prodigy",
+        "frq_rank": 14246,
+        "bnc_rank": 20395
+      },
+      "phonetic": "'prɒdidʒi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 14246,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "child actor",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "童星",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "child actor",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "strike a chord with",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "引起……的共鸣",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "striking a chord with",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "wonder",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "想知道",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "wonder",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "wonder",
+        "frq_rank": 790,
+        "bnc_rank": 815
+      },
+      "phonetic": "'wʌndә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 790,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "villain",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "反派",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "villain",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "villain",
+        "frq_rank": 7948,
+        "bnc_rank": 8549
+      },
+      "phonetic": "'vilәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7948,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "in real life",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "在现实生活中",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "in real life",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "alarm",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "警报",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00053",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "surface": "alarm",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "alarm",
+        "frq_rank": 3693,
+        "bnc_rank": 3004
+      },
+      "phonetic": "ә'lɑ:m",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3693,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "shoulder pad",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "垫肩",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "shoulder pads",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "shoulder pad"
+      },
+      "phonetic": "ˈʃəuldə pæd",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "diamond",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "钻石",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "diamond",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "diamond",
+        "frq_rank": 4044,
+        "bnc_rank": 3941
+      },
+      "phonetic": "'daiәmәnd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4044,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "mush together",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "揉在一起；拼到一起",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00069",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "surface": "mushed together",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "was 是 is 的过去式，配合单数 the year，说明过去的年份。",
+      "pattern": "单数主语 + was + 其他成分"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "explanation_zh": "better 是 good 的比较级。布莱特把现实中当反派与电视里演反派作比较。",
+      "pattern": "good → better"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "prodigy",
+          "zh": "神童；才能出众的孩子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "child actor",
+          "zh": "童星"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "alarm",
+          "zh": "警报"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "diamond",
+          "zh": "钻石"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "节目 striking a chord with audiences，说的是观众有什么反应？",
+      "options": [
+        {
+          "id": "A",
+          "text": "对节目产生共鸣"
+        },
+        {
+          "id": "B",
+          "text": "把座位让出来"
+        },
+        {
+          "id": "C",
+          "text": "约好一起弹琴"
+        },
+        {
+          "id": "D",
+          "text": "没有关注节目"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "strike a chord with 形容内容打动人或引起共鸣。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "把 Gru 和 Lucy mush together 是怎么得到新称呼的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把两个字分开读"
+        },
+        {
+          "id": "B",
+          "text": "换成完全无关的词"
+        },
+        {
+          "id": "C",
+          "text": "把两个名字的部分拼在一起"
+        },
+        {
+          "id": "D",
+          "text": "把名字写在两个不同地方"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "mush together 在这个玩笑中指把两个名字揉成一个。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "反派"
+        },
+        {
+          "id": "B",
+          "text": "观众"
+        },
+        {
+          "id": "C",
+          "text": "助手"
+        },
+        {
+          "id": "D",
+          "text": "主持人"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "布莱特曾在电视里扮演反派。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "villain",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "villain"
+        },
+        {
+          "id": "B",
+          "text": "village"
+        },
+        {
+          "id": "C",
+          "text": "visitor"
+        },
+        {
+          "id": "D",
+          "text": "winner"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "布莱特说在电视上演反派很有趣。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Playing a villain on TV\nwas fun,",
+        "answer": "villain",
+        "start_char": 10,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 125993,
+        "end_ms": 128196
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "diamond"
+        },
+        {
+          "id": "B",
+          "text": "demand"
+        },
+        {
+          "id": "C",
+          "text": "document"
+        },
+        {
+          "id": "D",
+          "text": "drawing"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "行动中提到了船上的钻石。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Blast it! The Dumont diamond\nis on that ship.",
+        "answer": "diamond",
+        "start_char": 21,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 203604,
+        "end_ms": 206407
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“那发生在电影里，不是在现实中。”It happens in the movie, but not ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "on the radio"
+        },
+        {
+          "id": "B",
+          "text": "for a minute"
+        },
+        {
+          "id": "C",
+          "text": "in real life"
+        },
+        {
+          "id": "D",
+          "text": "at a time"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "in real life 指在现实生活中，和影视中的虚构相对。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“那是在 1985 年。”The year ___ 1985.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "were"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "the year 是单数，过去用 was。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“这部电影比上一部更好。”This movie is ___ than the last one.",
+      "options": [
+        {
+          "id": "A",
+          "text": "good"
+        },
+        {
+          "id": "B",
+          "text": "best"
+        },
+        {
+          "id": "C",
+          "text": "well"
+        },
+        {
+          "id": "D",
+          "text": "better"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "在比较两部电影时，good 的比较级是 better。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "diamond：钻石。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "diamond",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "diamond",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 diamond 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "钻石"
+        },
+        {
+          "id": "B",
+          "text": "神童；才能出众的孩子"
+        },
+        {
+          "id": "C",
+          "text": "童星"
+        },
+        {
+          "id": "D",
+          "text": "引起……的共鸣"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "diamond：钻石。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00005": [
+      {
+        "word_id": "w01",
+        "surface": "prodigy",
+        "start_char": 11,
+        "end_char": 18
+      }
+    ],
+    "cue_00025": [
+      {
+        "word_id": "w04",
+        "surface": "wonder",
+        "start_char": 29,
+        "end_char": 35
+      }
+    ],
+    "cue_00030": [
+      {
+        "word_id": "w05",
+        "surface": "villain",
+        "start_char": 10,
+        "end_char": 17
+      }
+    ],
+    "cue_00053": [
+      {
+        "word_id": "w07",
+        "surface": "alarm",
+        "start_char": 2,
+        "end_char": 7
+      }
+    ],
+    "cue_00061": [
+      {
+        "word_id": "w09",
+        "surface": "diamond",
+        "start_char": 21,
+        "end_char": 28
+      }
+    ]
+  }
+}
