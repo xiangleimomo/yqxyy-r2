@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1c16fa41c7559c26c4826c9fc838ce60544d7769e0db76a4ab87cc04ed08f32c",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep10",
+      "title_zh": "各自的选择",
+      "title_en": "Different Choices",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1c16fa41c7559c26c4826c9fc838ce60544d7769e0db76a4ab87cc04ed08f32c",
+  "course_id": "vs-film-tmdb522478-ep10",
+  "source_sha256": "ef83039be6523215d8c47d4b2aaea9c299b0c2feeb89416440682a1f6ddcfe40",
+  "cefr": "A2",
+  "title_zh": "各自的选择",
+  "title_en": "Different Choices",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 10,
+  "segment_start_ms": 2504517,
+  "segment_end_ms": 2848511,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00003": "别人觉得我就该当个坏孩子。",
+    "cue_00006": "不像他。——别惹麻烦。",
+    "cue_00012": "他们一有孩子，我们就完了。",
+    "cue_00017": "以后就不用依靠他们过日子。",
+    "cue_00036": "不全像他。我有点保留意见。",
+    "cue_00044": "不不不，太危险了。",
+    "cue_00045": "好，那谢谢。附近有出租车候车点吗？",
+    "cue_00066": "巴兹尔·琼斯先生，真是个惊喜。——我的明星来了。",
+    "cue_00078": "你做到了。——太出色了。",
+    "cue_00082": "我的意思是，既然你已经做了改动，",
+    "cue_00083": "不妨再把内容拓宽一点，让它更有趣、更特别。",
+    "cue_00085": "还有那种小吉他。——尤克里里？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "supposed to",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "按理应当；被认为应该",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "supposed to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "supposed to"
+      },
+      "phonetic": "səˈpəʊzd tu:",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "stay out of trouble",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "别惹麻烦",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "Stay out of trouble",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "rely on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "依靠",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "rely on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "rely on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "reservation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "保留意见",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "reservations",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "reservation",
+        "frq_rank": 3046,
+        "bnc_rank": 4139
+      },
+      "phonetic": ".rezә'veiʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3046,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "dangerous",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "危险的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "dangerous",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dangerous",
+        "frq_rank": 1457,
+        "bnc_rank": 1609
+      },
+      "phonetic": "'deindʒәrәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1457,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "taxi stand",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "出租车候车点",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "taxi stand",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "taxi stand"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "surprise",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "惊喜",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00066",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "surface": "surprise",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "surprise",
+        "frq_rank": 1624,
+        "bnc_rank": 1807
+      },
+      "phonetic": "sә'praiz",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1624,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "brilliant",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "出色的",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00078",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "surface": "brilliant",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "brilliant",
+        "frq_rank": 3159,
+        "bnc_rank": 2429
+      },
+      "phonetic": "'briljәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3159,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "change",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "变化；改动",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00082",
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "surface": "changes",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "change",
+        "frq_rank": 306,
+        "bnc_rank": 226
+      },
+      "phonetic": "tʃeindʒ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 306,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "ukulele",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "尤克里里",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00085",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "surface": "Ukuleles",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "ukulele",
+        "frq_rank": 27343
+      },
+      "phonetic": ".ju:kә'leili",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 27343,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "explanation_zh": "As soon as 引出时间从句，强调“刚发生一件事，另一件事就会发生”。",
+      "pattern": "As soon as + 一般现在时从句，主句"
+    },
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00083"
+      ],
+      "explanation_zh": "may want to 用来委婉提出建议，后面的 expand 用原形。",
+      "pattern": "主语 + may want to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w05",
+        "w06",
+        "w07",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w05",
+          "en": "dangerous",
+          "zh": "危险的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "taxi stand",
+          "zh": "出租车候车点"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "surprise",
+          "zh": "惊喜"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "ukulele",
+          "zh": "尤克里里"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "彼得说不想再 rely on 他们，他希望以后怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不再依靠他们"
+        },
+        {
+          "id": "B",
+          "text": "不再给他们写书"
+        },
+        {
+          "id": "C",
+          "text": "和他们换名字"
+        },
+        {
+          "id": "D",
+          "text": "每天都去看他们"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "rely on someone 指依靠或依赖某人。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "本杰明说 I have some reservations，说的是要订餐厅吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，要订午餐"
+        },
+        {
+          "id": "B",
+          "text": "不是，他对这事有顾虑"
+        },
+        {
+          "id": "C",
+          "text": "是，要订出租车"
+        },
+        {
+          "id": "D",
+          "text": "不是，他想知道天气"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "reservation 在这里是保留意见或顾虑。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "规则"
+        },
+        {
+          "id": "B",
+          "text": "承诺"
+        },
+        {
+          "id": "C",
+          "text": "惊喜"
+        },
+        {
+          "id": "D",
+          "text": "风险"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "比娅没想到奈杰尔会来，她说真是个惊喜。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "surprise",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "delicious"
+        },
+        {
+          "id": "B",
+          "text": "dangerous"
+        },
+        {
+          "id": "C",
+          "text": "different"
+        },
+        {
+          "id": "D",
+          "text": "curious"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "巴纳巴斯说这件事风险太高。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh, no, no.\nIt's much too dangerous.",
+        "answer": "dangerous",
+        "start_char": 26,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 2644350,
+        "end_ms": 2646512
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "beautiful"
+        },
+        {
+          "id": "B",
+          "text": "brave"
+        },
+        {
+          "id": "C",
+          "text": "brief"
+        },
+        {
+          "id": "D",
+          "text": "brilliant"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "奈杰尔称赞比娅的新作出色。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- You did it.\n- It's brilliant.",
+        "answer": "brilliant",
+        "start_char": 21,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 2748621,
+        "end_ms": 2750237
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“出去玩时别惹麻烦。”Please ___ when you go out.",
+      "options": [
+        {
+          "id": "A",
+          "text": "go to bed"
+        },
+        {
+          "id": "B",
+          "text": "wake us up"
+        },
+        {
+          "id": "C",
+          "text": "stay out of trouble"
+        },
+        {
+          "id": "D",
+          "text": "read out loud"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "stay out of trouble 表示避免惹麻烦。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“她一到家我就给你打电话。”I’ll call you ___ she gets home.",
+      "options": [
+        {
+          "id": "A",
+          "text": "although"
+        },
+        {
+          "id": "B",
+          "text": "because"
+        },
+        {
+          "id": "C",
+          "text": "as soon as"
+        },
+        {
+          "id": "D",
+          "text": "unless"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "as soon as 表示一……就……。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你或许可以再看看那份计划。”You may want to ___ at the plan again.",
+      "options": [
+        {
+          "id": "A",
+          "text": "looking"
+        },
+        {
+          "id": "B",
+          "text": "looks"
+        },
+        {
+          "id": "C",
+          "text": "looked"
+        },
+        {
+          "id": "D",
+          "text": "look"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "want to 后接动词原形 look。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00083"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "brilliant：出色的。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "brilliant",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "brilliant",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 brilliant 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "出色的"
+        },
+        {
+          "id": "B",
+          "text": "按理应当；被认为应该"
+        },
+        {
+          "id": "C",
+          "text": "别惹麻烦"
+        },
+        {
+          "id": "D",
+          "text": "依靠"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "brilliant：出色的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00036": [
+      {
+        "word_id": "w04",
+        "surface": "reservations",
+        "start_char": 35,
+        "end_char": 47
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w05",
+        "surface": "dangerous",
+        "start_char": 26,
+        "end_char": 35
+      }
+    ],
+    "cue_00066": [
+      {
+        "word_id": "w07",
+        "surface": "surprise",
+        "start_char": 31,
+        "end_char": 39
+      }
+    ],
+    "cue_00078": [
+      {
+        "word_id": "w08",
+        "surface": "brilliant",
+        "start_char": 21,
+        "end_char": 30
+      }
+    ],
+    "cue_00082": [
+      {
+        "word_id": "w09",
+        "surface": "changes",
+        "start_char": 40,
+        "end_char": 47
+      }
+    ],
+    "cue_00085": [
+      {
+        "word_id": "w10",
+        "surface": "Ukuleles",
+        "start_char": 27,
+        "end_char": 35
+      }
+    ]
+  }
+}
