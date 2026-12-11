@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "3c7c52f689020ef08615d2cf38e7ef3d1c6baa32cd570e0cea6e1778614a52bd",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep14",
+      "title_zh": "朋友们不见了",
+      "title_en": "Missing Friends",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "3c7c52f689020ef08615d2cf38e7ef3d1c6baa32cd570e0cea6e1778614a52bd",
+  "course_id": "vs-film-tmdb522478-ep14",
+  "source_sha256": "91d16b6e7f798af0c4c58c29bde675529e87a3c866822ad6eac6d791a50a1cb7",
+  "cefr": "A2",
+  "title_zh": "朋友们不见了",
+  "title_en": "Missing Friends",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 14,
+  "segment_start_ms": 3799669,
+  "segment_end_ms": 4146389,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00004": "去能摸动物的动物园。",
+    "cue_00005": "我们可以混进那群不会说话的怪动物里。",
+    "cue_00009": "好了，打烊时间到了。——好。",
+    "cue_00010": "喂，这是怎么回事？——大家都去哪儿了？",
+    "cue_00040": "已经没人想领养我了，我太老了。",
+    "cue_00047": "你对我撒谎了。",
+    "cue_00052": "这里才是你的归属，彼得。",
+    "cue_00055": "我的家人遇到麻烦了，都是我的错。",
+    "cue_00058": "其他人在哪里？",
+    "cue_00075": "也许是你想象的，也许是收音机。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "petting zoo",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "可触摸动物的动物园",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "petting zoo",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "petting zoo"
+      },
+      "phonetic": "ˈpetiŋ zu:",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "blend in",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "融入；不露出不同",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "blend in",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "blend in"
+      },
+      "phonetic": "blend in",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "closing time",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "打烊时间",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "closing time",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "closing time"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "everyone",
+      "type": "word",
+      "pos": "pron.",
+      "meaning_zh": "每个人；大家",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "everyone",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "everyone",
+        "frq_rank": 529,
+        "bnc_rank": 753
+      },
+      "phonetic": "'evriwʌn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 529,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "adopt",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "领养",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "adopt",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "adopt",
+        "frq_rank": 1632,
+        "bnc_rank": 1157
+      },
+      "phonetic": "ә'dɒpt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1632,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "lie",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "撒谎",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "lied",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lie",
+        "frq_rank": 751,
+        "bnc_rank": 483
+      },
+      "phonetic": "lai",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 751,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "belong",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "属于；有归属感",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "belong",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "belong",
+        "frq_rank": 1639,
+        "bnc_rank": 1475
+      },
+      "phonetic": "bi'lɒŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1639,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "fault",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "过错",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00055",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "surface": "fault",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fault",
+        "frq_rank": 2849,
+        "bnc_rank": 2076
+      },
+      "phonetic": "fɒ:lt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2849,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "the others",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "其他人",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "the others",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "imagination",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "想象",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00075",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "surface": "imagination",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "imagination",
+        "frq_rank": 2892,
+        "bnc_rank": 2828
+      },
+      "phonetic": "i.mædʒi'neiʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2892,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "explanation_zh": "lied 是 lie（说谎）的过去式。注意不要和 lie（躺下）的过去式 lay 混淆。",
+      "pattern": "主语 + lied to + 某人"
+    },
+    {
+      "point_id": "L2-13",
+      "point_name": "特殊疑问句",
+      "curriculum_point_id": "L2-13",
+      "curriculum_point_name": "特殊疑问句",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "explanation_zh": "Where are…? 用来向对方询问几个对象在哪里。",
+      "pattern": "Where + are + 复数主语？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w08",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "closing time",
+          "zh": "打烊时间"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "everyone",
+          "zh": "每个人；大家"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "fault",
+          "zh": "过错"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "imagination",
+          "zh": "想象"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "巴纳巴斯说 Peter belongs here，想让彼得相信什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "这里是领养学校"
+        },
+        {
+          "id": "B",
+          "text": "他应该和这群伙伴待在一起"
+        },
+        {
+          "id": "C",
+          "text": "他必须乘下一班车回家"
+        },
+        {
+          "id": "D",
+          "text": "这里只有一只兔子"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "belong 在这里指觉得自己是一个群体的成员。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "彼得说 it’s all my fault，表达了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他认为自己有责任"
+        },
+        {
+          "id": "B",
+          "text": "他不认识其他人"
+        },
+        {
+          "id": "C",
+          "text": "他觉得快下雨了"
+        },
+        {
+          "id": "D",
+          "text": "他找到了食物"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "It’s my fault 表示“是我的错”。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "想象"
+        },
+        {
+          "id": "B",
+          "text": "车站"
+        },
+        {
+          "id": "C",
+          "text": "错误"
+        },
+        {
+          "id": "D",
+          "text": "真相"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "彼得开玩笑说听到兔子讲话也许只是想象。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "imagination",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "blind"
+        },
+        {
+          "id": "B",
+          "text": "bring in"
+        },
+        {
+          "id": "C",
+          "text": "bend in"
+        },
+        {
+          "id": "D",
+          "text": "blend in"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "兔子想融入其他动物，不那么显眼。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We can blend in\nwith those weird animals that don't talk.",
+        "answer": "blend in",
+        "start_char": 7,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 3833038,
+        "end_ms": 3836326
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "before"
+        },
+        {
+          "id": "B",
+          "text": "below"
+        },
+        {
+          "id": "C",
+          "text": "belong"
+        },
+        {
+          "id": "D",
+          "text": "beyond"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "巴纳巴斯试图说服彼得待在他们中间。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "This is where you belong, Peter.",
+        "answer": "belong",
+        "start_char": 18,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 4001539,
+        "end_ms": 4003655
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“这家人打算领养一只猫。”The family plans to ___ a cat.",
+      "options": [
+        {
+          "id": "A",
+          "text": "repair"
+        },
+        {
+          "id": "B",
+          "text": "adopt"
+        },
+        {
+          "id": "C",
+          "text": "return"
+        },
+        {
+          "id": "D",
+          "text": "follow"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "adopt a cat 指领养一只猫。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你昨天对我撒谎了。”You ___ to me yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lied"
+        },
+        {
+          "id": "B",
+          "text": "lies"
+        },
+        {
+          "id": "C",
+          "text": "lying"
+        },
+        {
+          "id": "D",
+          "text": "lie"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "说谎的过去式是 lied。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“其他人在哪里？”Where ___ the others?",
+      "options": [
+        {
+          "id": "A",
+          "text": "is"
+        },
+        {
+          "id": "B",
+          "text": "am"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "are"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "the others 是复数，现在用 are。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [
+        "L2-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "imagination：想象。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "imagination",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "imagination",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 imagination 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "想象"
+        },
+        {
+          "id": "B",
+          "text": "可触摸动物的动物园"
+        },
+        {
+          "id": "C",
+          "text": "融入；不露出不同"
+        },
+        {
+          "id": "D",
+          "text": "打烊时间"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "imagination：想象。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00010": [
+      {
+        "word_id": "w04",
+        "surface": "everyone",
+        "start_char": 40,
+        "end_char": 48
+      }
+    ],
+    "cue_00040": [
+      {
+        "word_id": "w05",
+        "surface": "adopt",
+        "start_char": 17,
+        "end_char": 22
+      }
+    ],
+    "cue_00047": [
+      {
+        "word_id": "w06",
+        "surface": "lied",
+        "start_char": 4,
+        "end_char": 8
+      }
+    ],
+    "cue_00052": [
+      {
+        "word_id": "w07",
+        "surface": "belong",
+        "start_char": 18,
+        "end_char": 24
+      }
+    ],
+    "cue_00055": [
+      {
+        "word_id": "w08",
+        "surface": "fault",
+        "start_char": 39,
+        "end_char": 44
+      }
+    ],
+    "cue_00075": [
+      {
+        "word_id": "w10",
+        "surface": "imagination",
+        "start_char": 14,
+        "end_char": 25
+      }
+    ]
+  }
+}
