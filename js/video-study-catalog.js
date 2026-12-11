@@ -42,7 +42,7 @@ window.VideoStudyCatalog=(()=>{
   return [...map.values()].map(g=>{
    g.episodes.sort((a,b)=>(Number(a.episode_number)||Number(a.bili_page)||1)-(Number(b.episode_number)||Number(b.bili_page)||1)||(Number(a.segment_start_ms)||0)-(Number(b.segment_start_ms)||0)||(Number(a.sort_order)||0)-(Number(b.sort_order)||0)||a.id.localeCompare(b.id));
    const x=g.episodes[0];
-   return {...g,title_zh:x.series_title_zh||x.title_zh||x.title_en,title_en:x.series_title_en||x.title_en||"",cover_url:x.series_cover_url||x.cover_url,category:x.category,featured:g.episodes.some(e=>e.featured)};
+   return {...g,title_zh:x.series_title_zh||x.title_zh||x.title_en,title_en:x.series_title_en||x.title_en||"",cover_url:x.series_cover_url||x.cover_url,movie_resource_id:movieId(x),category:x.category,featured:g.episodes.some(e=>e.featured)};
   });
  }
  const groupHref=g=>"#/video-study/series/"+encodeURIComponent(g.id);
@@ -92,7 +92,52 @@ window.VideoStudyCatalog=(()=>{
  function visited(g){try{return localStorage.getItem("vs-series-last:"+catalogueScope()+":"+g.id)}catch{return null}}
  function remember(row,items){const g=groups(items).find(g=>g.episodes.some(e=>e.id===row.id));if(g)try{localStorage.setItem("vs-series-last:"+catalogueScope()+":"+g.id,row.id)}catch{}}
  function nextEpisode(id){const g=groups(cachedRows()).find(g=>g.episodes.some(e=>e.id===id));if(!g)return null;return g.episodes[g.episodes.findIndex(e=>e.id===id)+1]||null}
- function cardCover(x){const cover=document.createElement("div");cover.className="vs-cover";const src=safeCover(x.cover_url);if(src){const im=new Image();im.loading="lazy";im.alt="";im.src=src;im.onerror=()=>{im.remove();cover.prepend(document.createTextNode("视频精学"))};cover.append(im)}else cover.textContent="视频精学";return cover}
+ // Use the same TMDB backdrop endpoint and cache keys as the original movie player.
+ const landscapeCdn=url=>/^https:\/\/image\.tmdb\.org\/t\/p\/w1280\/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp)$/.test(url||"");
+ const landscapeRequests=new Map(),landscapeMemory=new Map();
+ async function landscapeCover(x){
+  const resource=movieId(x);if(!resource)return null;
+  const match=/^tmdb-movie-(\d+)$/.exec(resource);
+  let id=Number(match?.[1]),title=String(x.title_en||x.title_zh||"").trim().slice(0,160);
+  if(!Number.isSafeInteger(id)||id<1){
+   const movie=await window.MovieLibrary?.episode?.(resource).catch(()=>null);
+   if(!movie||(movie.media_type||movie.mediaType)!=="movie")return null;
+   id=Number(movie.tmdb_id??movie.tmdbId);title=String(movie.title||title).trim().slice(0,160);
+  }
+  if(!Number.isSafeInteger(id)||id<1)return null;
+  const mc=window.MovieClassroom,key="movie:"+id,cacheKey="sf-movie-backdrop-v1-"+key;
+  const memory=mc?.backdropMemory||landscapeMemory,requests=mc?.backdropRequests||landscapeRequests;
+  const hit=memory.get(key);if(hit?.expires>Date.now()&&landscapeCdn(hit.url))return hit.url;
+  try{const saved=JSON.parse(localStorage.getItem(cacheKey)||"null");if(saved?.expires>Date.now()&&landscapeCdn(saved.url)){memory.set(key,saved);return saved.url}}catch{}
+  const existing=requests.get(key);if(existing)return existing;
+  const promise=fetch("/.netlify/functions/movie-backdrop?"+new URLSearchParams({id:String(id),type:"movie",title}),{cache:"force-cache",signal:AbortSignal.timeout(10000)})
+   .then(r=>r.ok?r.json():null).then(data=>{
+    if(Number(data?.id)!==id||data?.type!=="movie"||!landscapeCdn(data?.url))return null;
+    const entry={url:data.url,expires:Date.now()+14*24*60*60*1000};memory.set(key,entry);
+    try{localStorage.setItem(cacheKey,JSON.stringify(entry))}catch{}return entry.url;
+   }).catch(()=>null).finally(()=>requests.delete(key));
+  requests.set(key,promise);return promise;
+ }
+ let coverObserver=null;
+ function cardCover(x){
+  const cover=document.createElement("div");cover.className="vs-cover";
+  const original=safeCover(x.cover_url);
+  const show=src=>{
+   if(!src){cover.textContent="视频精学";return}
+   const im=new Image();im.loading="lazy";im.alt="";im.src=src;
+   im.onerror=()=>{if(!cover.contains(im))return;if(original&&src!==original)show(original);else cover.textContent="视频精学"};
+   cover.replaceChildren(im);
+  };
+  show(original);
+  if(movieId(x)){
+   const upgrade=()=>landscapeCover(x).then(url=>{if(url&&cover.isConnected&&url!==original)show(url)}).catch(()=>{});
+   if(typeof IntersectionObserver==="function"){
+    if(!coverObserver)coverObserver=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){coverObserver.unobserve(entry.target);entry.target._upgradeBackdrop?.();delete entry.target._upgradeBackdrop}},{rootMargin:"200px"});
+    cover._upgradeBackdrop=upgrade;coverObserver.observe(cover);
+   }else void upgrade();
+  }
+  return cover;
+ }
  async function seriesPage(app,id,route){
   app.el().innerHTML='<section class="vs-catalog"><header><h1>系列选集</h1><a href="#/video-study">返回大厅</a></header><div role="status">正在读取系列…</div></section>';
   let items;try{items=await rows()}catch{if(location.hash===route)app.el().querySelector('[role="status"]').textContent="系列暂不可用，请返回大厅重试";return}
@@ -114,11 +159,11 @@ window.VideoStudyCatalog=(()=>{
   app.el().innerHTML='<section class="vs-catalog"><header><h1>视频精学</h1>'+ (cloud()?.isAdmin?.()?'<a href="#/video-study/admin">课程管理</a>':'')+'</header><div class="vs-admin-actions"><input id="vsSearch" type="search" placeholder="搜索中英文课程"><select id="vsLevel">'+levels.map(l=>'<option>'+l+'</option>').join("")+'</select></div><div class="vs-filter" id="vsFilter"></div><div class="vs-list" id="vsList" aria-busy="true"><div class="vs-skeleton"><i></i><span></span></div><div class="vs-skeleton"><i></i><span></span></div></div><div id="vsCatalogStatus" role="status"></div></section>';
   const root=app.el(),list=root.querySelector("#vsList"),filter=root.querySelector("#vsFilter"),search=root.querySelector("#vsSearch"),level=root.querySelector("#vsLevel");let cat=categories[0],items=cachedRows(),ready=!!freshRows()||items.length>0;const catalogStatus=root.querySelector("#vsCatalogStatus");
   function draw(){if(!ready)return;list.setAttribute("aria-busy","false");const term=search.value.trim().toLowerCase();let matched=items.filter(x=>(cat===categories[0]||cat===categories[1]||x.category===cat)&&(level.value===levels[0]||x.cefr===level.value)&&(!term||[x.title_zh,x.title_en,x.series_title_zh,x.series_title_en,x.bvid].join(" ").toLowerCase().includes(term)));if(cat===categories[1])matched.sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||"")));else if(cat===categories[0])matched.sort((a,b)=>Number(b.featured)-Number(a.featured)||a.sort_order-b.sort_order);
-    list.replaceChildren();if(!matched.length){list.textContent="暂无符合条件的已上架课程";return}
-    list.classList.add("vs-series-grid");
+    if(coverObserver){for(const old of list.querySelectorAll(".vs-cover"))coverObserver.unobserve(old)}list.replaceChildren();if(!matched.length){list.textContent="暂无符合条件的已上架课程";return}
+    list.classList.add("vs-series-list");
     const matchingIds=new Set(matched.map(x=>x.id)),allGroups=groups(items).filter(g=>g.episodes.some(x=>matchingIds.has(x.id)));
     const order=new Map(matched.map((x,i)=>[x.id,i]));allGroups.sort((a,b)=>Math.min(...a.episodes.map(x=>order.get(x.id)??Infinity))-Math.min(...b.episodes.map(x=>order.get(x.id)??Infinity)));
-    for(const g of allGroups){const a=document.createElement("a");a.className="vs-item vs-series-card";a.href=groupHref(g);const detail=document.createElement("div");const done=g.episodes.filter(completion).length;detail.innerHTML='<strong>'+esc(g.title_zh)+'</strong><small>'+esc(g.title_en)+'</small><small>'+g.episodes.length+' 集 · 已完成 '+done+' 集</small>';const progress=document.createElement("progress");progress.max=g.episodes.length;progress.value=done;progress.setAttribute("aria-label","系列学习进度");detail.append(progress);a.append(cardCover(g),detail);list.append(a)}
+    for(const g of allGroups){const a=document.createElement("a");a.className="vs-item vs-series-card";a.href=groupHref(g);const detail=document.createElement("div");const done=g.episodes.filter(completion).length;const levelsUsed=[...new Set(g.episodes.map(x=>x.cefr).filter(x=>levels.includes(x)&&x!==levels[0]))].sort();const difficulty=levelsUsed.length?levelsUsed[0]+(levelsUsed.length>1?"–"+levelsUsed.at(-1):""):"";detail.innerHTML='<strong>'+esc(g.title_zh)+'</strong><small class="vs-series-en">'+esc(g.title_en)+'</small><div class="vs-series-meta">'+(difficulty?'<span class="vs-series-level">'+esc(difficulty)+'</span>':'')+'<span>'+g.episodes.length+' 集 · 已完成 '+done+' 集</span></div>';const progress=document.createElement("progress");progress.max=g.episodes.length;progress.value=done;progress.setAttribute("aria-label","系列学习进度");detail.append(progress);a.append(cardCover(g),detail);list.append(a)}
 
   }
   for(const c of categories){const b=document.createElement("button");b.textContent=c;b.classList.toggle("active",c===cat);b.onclick=()=>{cat=c;for(const n of filter.children)n.classList.toggle("active",n===b);draw()};filter.append(b)}
@@ -212,5 +257,5 @@ window.VideoStudyCatalog=(()=>{
  $("vsPreview").onclick=()=>{const old=items.find(x=>x.id===field("existing").value);if(old)location.hash="#/video-study/preview/"+old.id;else say("仅可预览已由 GitHub Actions 发布的课程。")};
  try{await reload();await change();await refreshTasks()}catch(e){say(e.message||"目录读取失败")}
  }
- return {render,groups,nextEpisode,lessonHref,openMovieLesson,sameMovieEpisode,prepareMovieEpisode,movieEpisodeRows,movieEpisodes};
+ return {render,groups,nextEpisode,lessonHref,openMovieLesson,sameMovieEpisode,prepareMovieEpisode,movieEpisodeRows,movieEpisodes,landscapeCover};
 })();

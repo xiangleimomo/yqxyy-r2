@@ -24,14 +24,26 @@ test("film lesson header is hidden while playback range and theme active cue rem
  assert.match(css,/\.movie-watch-mode \.sub\.active \.en\{color:var\(--purple\)\}/);
  assert.match(movies,/movieResourceId:resourceId/);assert.match(app,/VSStorage\.readMovieTracks\(movieContext\.movieResourceId\)/);
 });
-test("video study series covers maintain a uniform 4:3 box independently of intrinsic image dimensions",()=>{
+test("video study series uses a horizontal list with a stable 16:9 cover",()=>{
  const css=fs.readFileSync(require("node:path").join(__dirname,"../css/video-study-integration.css"),"utf8");
  const cover=css.match(/\.vs-catalog \.vs-series-card \.vs-cover\{([^}]+)\}/)?.[1]||"";
- const image=css.match(/\.vs-catalog \.vs-series-card \.vs-cover img\{([^}]+)\}/)?.[1]||"";
- assert.match(cover,/aspect-ratio:4\/3/);
+ assert.match(cover,/aspect-ratio:16\/9/);
  assert.match(cover,/flex:none/);
- assert.match(cover,/min-height:0/);
- assert.match(image,/position:absolute;inset:0/);
- assert.match(image,/object-fit:cover;object-position:center top/);
- assert.match(css,/\.vs-catalog \.vs-list\.vs-series-grid\{display:grid;grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
+ assert.match(css,/position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center/);
+ assert.match(css,/\.vs-catalog \.vs-list\.vs-series-list\{display:flex;flex-direction:column/);
+ assert.match(css,/\.vs-catalog \.vs-series-card\{display:flex;flex-direction:row/);
+});
+test("movie study covers resolve a verified TMDB backdrop by shared movie ID, reuse cache, and leave Bilibili covers unchanged",async()=>{
+ const file=fs.readFileSync(require("node:path").join(__dirname,"../js/video-study-catalog.js"),"utf8");
+ const calls=[],saved=new Map(),url="https://image.tmdb.org/t/p/w1280/example.jpg";
+ const context={window:{},sessionStorage:{},console,URLSearchParams,AbortSignal,localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)},fetch:async path=>{calls.push(path);return{ok:true,json:async()=>({id:269149,type:"movie",url})}}};
+ vm.runInNewContext(file,context);
+ const api=context.window.VideoStudyCatalog;
+ const group=api.groups([{id:"vs-a",status:"published",series_id:"film",movie_resource_id:"tmdb-movie-269149",series_title_en:"Zootopia"},{id:"vs-b",status:"published",series_id:"film",movie_resource_id:"tmdb-movie-269149"}])[0];
+ assert.equal(group.movie_resource_id,"tmdb-movie-269149");
+ assert.equal((await Promise.all([api.landscapeCover(group),api.landscapeCover(group)])).join(","),url+","+url);
+ assert.equal(calls.length,1);assert.match(calls[0],/movie-backdrop\?id=269149&type=movie/);
+ assert.equal(await api.landscapeCover(group),url);assert.equal(calls.length,1);
+ assert.equal(await api.landscapeCover({bvid:"BV1234567890",cover_url:"https://example.com/cover.jpg"}),null);
+ assert.equal(calls.length,1);
 });
