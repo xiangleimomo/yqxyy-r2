@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b0dc8de854d3745bccff01c0c8dab6ed1553edc552d38845c3538efb87534c21",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep03",
+      "title_zh": "特别的生日礼物",
+      "title_en": "A Special Birthday Gift",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b0dc8de854d3745bccff01c0c8dab6ed1553edc552d38845c3538efb87534c21",
+  "course_id": "vs-film-tmdb346648-ep03",
+  "source_sha256": "585a0c8106872cb68b12836af558a20b8422aec29b7e89e43c9ddc72db1a6cd7",
+  "cefr": "A2",
+  "title_zh": "特别的生日礼物",
+  "title_en": "A Special Birthday Gift",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 3,
+  "segment_start_ms": 401147,
+  "segment_end_ms": 616043,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00010": "可以给你婶婶当生日礼物。",
+    "cue_00013": "是很好，不过……——我知道，礼物得选得刚刚好。",
+    "cue_00014": "帕斯图佐叔叔过世后，我是她唯一的亲人了。",
+    "cue_00015": "一只熊满一百岁，可不是天天都能见到的事。",
+    "cue_00025": "她创办了这个游乐会，也是一位出色的艺术家。",
+    "cue_00030": "露西婶婶一直梦想来伦敦，可是……",
+    "cue_00031": "一直没有机会。如果她能看到这本书……",
+    "cue_00043": "请大家上车！",
+    "cue_00045": "小心脚下，女士。——哦，多有礼貌的小伙子。",
+    "cue_00052": "有个小麻烦。——什么麻烦？",
+    "cue_00055": "伯德太太在吃早饭时从我耳朵里找到这枚硬币。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "birthday",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "生日",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "birthday",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "birthday",
+        "frq_rank": 2433,
+        "bnc_rank": 2488
+      },
+      "phonetic": "'bә:θdei",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2433,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "perfect",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "完美的；正合适的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "perfect",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "perfect",
+        "frq_rank": 1160,
+        "bnc_rank": 1685
+      },
+      "phonetic": "'pә:fikt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1160,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "relative",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "亲戚",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "relative",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "relative",
+        "frq_rank": 2428,
+        "bnc_rank": 2255
+      },
+      "phonetic": "'relәtiv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2428,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "turn",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "达到某个年龄",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "turns",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "turn",
+        "frq_rank": 170,
+        "bnc_rank": 183
+      },
+      "phonetic": "tә:n",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 170,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "artist",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "艺术家",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "artist",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "artist",
+        "frq_rank": 736,
+        "bnc_rank": 1218
+      },
+      "phonetic": "'ɑ:tist",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 736,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "chance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "机会",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "chance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "chance",
+        "frq_rank": 613,
+        "bnc_rank": 617
+      },
+      "phonetic": "tʃæns. tʃɑ:ns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 613,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "all aboard",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "请大家上车",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "All aboard",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "All aboard"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "polite",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有礼貌的",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "polite",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "polite",
+        "frq_rank": 5492,
+        "bnc_rank": 4976
+      },
+      "phonetic": "pә'lait",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5492,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "snag",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小麻烦；障碍",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "snag",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "snag",
+        "frq_rank": 9696,
+        "bnc_rank": 11441
+      },
+      "phonetic": "snæg",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 9696,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "coin",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "硬币",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00055",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "surface": "coin",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coin",
+        "frq_rank": 4376,
+        "bnc_rank": 2964
+      },
+      "phonetic": "kɒin",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4376,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-05",
+      "point_name": "频度副词",
+      "curriculum_point_id": "L2-05",
+      "curriculum_point_name": "频度副词",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "explanation_zh": "always 放在实义动词 dreamed 前，在这里回顾露西婶婶长久以来的愿望。",
+      "pattern": "主语 + always + 动词"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "explanation_zh": "Mind your step 是以动词原形开头的提醒，表示“小心脚下”。",
+      "pattern": "动词原形 + 宾语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w05",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "birthday",
+          "zh": "生日"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "relative",
+          "zh": "亲戚"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "artist",
+          "zh": "艺术家"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "coin",
+          "zh": "硬币"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁伯先生说 We have a snag，接着提到价格。这句话什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们遇到了一个小麻烦"
+        },
+        {
+          "id": "B",
+          "text": "他们已经付过钱了"
+        },
+        {
+          "id": "C",
+          "text": "他们找到了另一家店"
+        },
+        {
+          "id": "D",
+          "text": "他们要一起坐火车"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "snag 指意外的小麻烦，接下来才解释问题是什么。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿说自己是婶婶唯一剩下的 relative，他指什么身份？",
+      "options": [
+        {
+          "id": "A",
+          "text": "商店顾客"
+        },
+        {
+          "id": "B",
+          "text": "邻居"
+        },
+        {
+          "id": "C",
+          "text": "亲戚"
+        },
+        {
+          "id": "D",
+          "text": "读者"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "relative 在这里是亲属，不是形容词“相对的”。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "地图"
+        },
+        {
+          "id": "B",
+          "text": "硬币"
+        },
+        {
+          "id": "C",
+          "text": "电话"
+        },
+        {
+          "id": "D",
+          "text": "图画书"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "帕丁顿说伯德太太早饭时找到一枚硬币。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "coin",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "artist"
+        },
+        {
+          "id": "B",
+          "text": "actor"
+        },
+        {
+          "id": "C",
+          "text": "author"
+        },
+        {
+          "id": "D",
+          "text": "assistant"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁伯先生说做这本书的人也是个出色的艺术家。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "who started the fair,\nwas also a brilliant artist.",
+        "answer": "artist",
+        "start_char": 43,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 472835,
+        "end_ms": 476418
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "pilot"
+        },
+        {
+          "id": "B",
+          "text": "politics"
+        },
+        {
+          "id": "C",
+          "text": "polite"
+        },
+        {
+          "id": "D",
+          "text": "quiet"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "露西婶婶夸帕丁顿有礼貌。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- Mind your step, madam.\n- Oh. What a polite young man.",
+        "answer": "polite",
+        "start_char": 38,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 546501,
+        "end_ms": 550626
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“她终于有机会参观博物馆。”She finally had a ___ to visit the museum.",
+      "options": [
+        {
+          "id": "A",
+          "text": "point"
+        },
+        {
+          "id": "B",
+          "text": "chance"
+        },
+        {
+          "id": "C",
+          "text": "coin"
+        },
+        {
+          "id": "D",
+          "text": "train"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "have a chance to do something 表示有机会做某事。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“每个周五她总去图书馆。”She ___ goes to the library on Fridays.",
+      "options": [
+        {
+          "id": "A",
+          "text": "much"
+        },
+        {
+          "id": "B",
+          "text": "very"
+        },
+        {
+          "id": "C",
+          "text": "too"
+        },
+        {
+          "id": "D",
+          "text": "always"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "always 放在实义动词 goes 前。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": [
+        "L2-05"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“小心脚下！”___ your step!",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minding"
+        },
+        {
+          "id": "B",
+          "text": "Minded"
+        },
+        {
+          "id": "C",
+          "text": "Mind"
+        },
+        {
+          "id": "D",
+          "text": "Minds"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "祈使句以动词原形 Mind 开头。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "polite：有礼貌的。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "polite",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "polite",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 polite 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有礼貌的"
+        },
+        {
+          "id": "B",
+          "text": "生日"
+        },
+        {
+          "id": "C",
+          "text": "完美的；正合适的"
+        },
+        {
+          "id": "D",
+          "text": "亲戚"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "polite：有礼貌的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00010": [
+      {
+        "word_id": "w01",
+        "surface": "birthday",
+        "start_char": 18,
+        "end_char": 26
+      }
+    ],
+    "cue_00013": [
+      {
+        "word_id": "w02",
+        "surface": "perfect",
+        "start_char": 67,
+        "end_char": 74
+      }
+    ],
+    "cue_00014": [
+      {
+        "word_id": "w03",
+        "surface": "relative",
+        "start_char": 45,
+        "end_char": 53
+      }
+    ],
+    "cue_00015": [
+      {
+        "word_id": "w04",
+        "surface": "turns",
+        "start_char": 30,
+        "end_char": 35
+      }
+    ],
+    "cue_00025": [
+      {
+        "word_id": "w05",
+        "surface": "artist",
+        "start_char": 43,
+        "end_char": 49
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w06",
+        "surface": "chance",
+        "start_char": 14,
+        "end_char": 20
+      }
+    ],
+    "cue_00045": [
+      {
+        "word_id": "w08",
+        "surface": "polite",
+        "start_char": 38,
+        "end_char": 44
+      }
+    ],
+    "cue_00052": [
+      {
+        "word_id": "w09",
+        "surface": "snag",
+        "start_char": 12,
+        "end_char": 16
+      }
+    ],
+    "cue_00055": [
+      {
+        "word_id": "w10",
+        "surface": "coin",
+        "start_char": 30,
+        "end_char": 34
+      }
+    ]
+  }
+}

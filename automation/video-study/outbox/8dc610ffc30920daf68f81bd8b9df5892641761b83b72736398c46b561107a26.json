@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "8dc610ffc30920daf68f81bd8b9df5892641761b83b72736398c46b561107a26",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep02",
+      "title_zh": "写给露西婶婶的信",
+      "title_en": "A Letter to Aunt Lucy",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "8dc610ffc30920daf68f81bd8b9df5892641761b83b72736398c46b561107a26",
+  "course_id": "vs-film-tmdb346648-ep02",
+  "source_sha256": "a03e02d5acff2927f0cce8464e13c1cbcb9a20d9d747eb667b39ce5d55d8b281",
+  "cefr": "A2",
+  "title_zh": "写给露西婶婶的信",
+  "title_en": "A Letter to Aunt Lucy",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 2,
+  "segment_start_ms": 161605,
+  "segment_end_ms": 401147,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "希望退休熊之家的一切都好。",
+    "cue_00008": "猜猜怎么了，帕丁顿。蒸汽游乐会要来镇上了。",
+    "cue_00011": "大家都会想看呀。他们乘一辆老式蒸汽火车周游世界。",
+    "cue_00018": "布朗先生，您这个年纪身体状态已经很好了。",
+    "cue_00026": "在温莎花园，我真有家的感觉。",
+    "cue_00029": "你的三明治总能让我心情很好。",
+    "cue_00042": "从贝克街到大本钟，走哪条路最快？",
+    "cue_00045": "大家待我都很友善、很热情。",
+    "cue_00057": "但她很快走了出来，又全心投入新的爱好。",
+    "cue_00058": "她在学校找到一台旧印刷机，正准备办报纸。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "retired",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "退休的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Retired",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "retired",
+        "frq_rank": 3670,
+        "bnc_rank": 5236
+      },
+      "phonetic": "ri'taiәd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3670,
+      "frequency_source": "ECDICT:frq",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech",
+      "lexical_match_status": {
+        "exam_tags": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "steam fair",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "蒸汽游乐会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "steam fair",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "travel the world",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "周游世界",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "travel the world",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "in great shape",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "身体状态很好",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "in great shape",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "in great shape"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "feel at home",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "感到自在；像在家一样",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "feel at home",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "feel at home"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "good mood",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "好心情",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "good mood",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "quick",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "快的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "quickest",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "quick",
+        "frq_rank": 1303,
+        "bnc_rank": 1431
+      },
+      "phonetic": "kwik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1303,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "welcoming",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "热情好客的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "welcoming",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "welcoming",
+        "frq_rank": 10745,
+        "bnc_rank": 8569
+      },
+      "phonetic": "ˈwelkəmɪŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10745,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "hobby",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "爱好",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "hobby",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hobby",
+        "frq_rank": 6554,
+        "bnc_rank": 6000
+      },
+      "phonetic": "'hɒbi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6554,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "newspaper",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "报纸",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "newspaper",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "newspaper",
+        "frq_rank": 1064,
+        "bnc_rank": 1164
+      },
+      "phonetic": "'nju:z.peipә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1064,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-05",
+      "point_name": "频度副词",
+      "curriculum_point_id": "L2-05",
+      "curriculum_point_name": "频度副词",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "explanation_zh": "always 常放在实义动词 put 的前面，表示“总是”。",
+      "pattern": "主语 + always + 实义动词"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "explanation_zh": "quick 的最高级是 quickest。带 the 的形容词最高级用来在同类中选出“最……的”。",
+      "pattern": "the + 形容词最高级 + 名词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w09",
+        "w10",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "retired",
+          "zh": "退休的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w09",
+          "en": "hobby",
+          "zh": "爱好"
+        },
+        {
+          "id": "p3",
+          "word_id": "w10",
+          "en": "newspaper",
+          "zh": "报纸"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "good mood",
+          "zh": "好心情"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿说在温莎花园 feel at home，是说他的感觉如何？",
+      "options": [
+        {
+          "id": "A",
+          "text": "很陌生"
+        },
+        {
+          "id": "B",
+          "text": "和在家一样自在"
+        },
+        {
+          "id": "C",
+          "text": "不愿意与邻居说话"
+        },
+        {
+          "id": "D",
+          "text": "准备马上搬走"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这里的 feel at home 是感到自在、安心，不一定指正在家中。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿说布朗先生 in great shape，夸的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "手工做得漂亮"
+        },
+        {
+          "id": "B",
+          "text": "穿着很讲究"
+        },
+        {
+          "id": "C",
+          "text": "身体状态好"
+        },
+        {
+          "id": "D",
+          "text": "房子形状规整"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "in great shape 可以用来形容身体状况很好。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "日历"
+        },
+        {
+          "id": "B",
+          "text": "报纸"
+        },
+        {
+          "id": "C",
+          "text": "明信片"
+        },
+        {
+          "id": "D",
+          "text": "书包"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "朱迪准备办一份报纸。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "newspaper",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "walking"
+        },
+        {
+          "id": "B",
+          "text": "working"
+        },
+        {
+          "id": "C",
+          "text": "welcoming"
+        },
+        {
+          "id": "D",
+          "text": "waking"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "帕丁顿说邻居们待人热情。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Everyone has been so kind\nand welcoming,",
+        "answer": "welcoming",
+        "start_char": 30,
+        "end_char": 39
+      },
+      "clip": {
+        "start_ms": 284210,
+        "end_ms": 286335
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "good mood"
+        },
+        {
+          "id": "B",
+          "text": "good move"
+        },
+        {
+          "id": "C",
+          "text": "good food"
+        },
+        {
+          "id": "D",
+          "text": "good news"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "邻居说三明治总能让自己心情好。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Your sandwiches\nalways put me in a good mood.",
+        "answer": "good mood",
+        "start_char": 35,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 243335,
+        "end_ms": 245501
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“我希望有一天能周游世界。”I hope to ___ someday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "take a seat"
+        },
+        {
+          "id": "B",
+          "text": "read the story"
+        },
+        {
+          "id": "C",
+          "text": "travel the world"
+        },
+        {
+          "id": "D",
+          "text": "come back home"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "travel the world 表示去世界各地旅行。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“她总是把钥匙放在桌上。”She ___ puts her keys on the table.",
+      "options": [
+        {
+          "id": "A",
+          "text": "very"
+        },
+        {
+          "id": "B",
+          "text": "always"
+        },
+        {
+          "id": "C",
+          "text": "much"
+        },
+        {
+          "id": "D",
+          "text": "too"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "always 表示总是，放在 puts 前。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "grammar_point_ids": [
+        "L2-05"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“哪条是最快的路？”Which is the ___ way?",
+      "options": [
+        {
+          "id": "A",
+          "text": "quickest"
+        },
+        {
+          "id": "B",
+          "text": "quickly"
+        },
+        {
+          "id": "C",
+          "text": "quicker"
+        },
+        {
+          "id": "D",
+          "text": "quick"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "the 后用最高级 quickest 表示最快。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "welcoming：热情好客的。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "welcoming",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "welcoming",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 welcoming 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热情好客的"
+        },
+        {
+          "id": "B",
+          "text": "退休的"
+        },
+        {
+          "id": "C",
+          "text": "蒸汽游乐会"
+        },
+        {
+          "id": "D",
+          "text": "周游世界"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "welcoming：热情好客的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00002": [
+      {
+        "word_id": "w01",
+        "surface": "Retired",
+        "start_char": 35,
+        "end_char": 42
+      }
+    ],
+    "cue_00042": [
+      {
+        "word_id": "w07",
+        "surface": "quickest",
+        "start_char": 11,
+        "end_char": 19
+      }
+    ],
+    "cue_00045": [
+      {
+        "word_id": "w08",
+        "surface": "welcoming",
+        "start_char": 30,
+        "end_char": 39
+      }
+    ],
+    "cue_00057": [
+      {
+        "word_id": "w09",
+        "surface": "hobby",
+        "start_char": 61,
+        "end_char": 66
+      }
+    ],
+    "cue_00058": [
+      {
+        "word_id": "w10",
+        "surface": "newspaper",
+        "start_char": 60,
+        "end_char": 69
+      }
+    ]
+  }
+}
