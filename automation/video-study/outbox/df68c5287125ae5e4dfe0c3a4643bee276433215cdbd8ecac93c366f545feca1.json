@@ -778,5 +778,258 @@
         "end_char": 36
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb950-ep12/6a8b5321bed363baafd8/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "respect",
+        "cefr": "B1",
+        "ipa": "/rɪˈspekt/",
+        "pos": "n.",
+        "meaning_zh": "尊重，被认可和认真对待",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "respect"
+      },
+      {
+        "lemma": "nice",
+        "cefr": "A1",
+        "ipa": "/naɪs/",
+        "pos": "adj.",
+        "meaning_zh": "不错的，让人高兴的",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "nice"
+      },
+      {
+        "lemma": "somebody",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmbədi/",
+        "pos": "pron.",
+        "meaning_zh": "某个人，并未说明究竟是谁",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "Somebody"
+      },
+      {
+        "lemma": "decorator",
+        "cefr": "B2",
+        "ipa": "/ˈdekəreɪtər/",
+        "pos": "n.",
+        "meaning_zh": "做布置、装饰的人",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "decorator"
+      },
+      {
+        "lemma": "fabulous",
+        "cefr": "B2",
+        "ipa": "/ˈfæbjələs/",
+        "pos": "adj.",
+        "meaning_zh": "极好的，口语夸奖布置很棒",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "fabulous"
+      },
+      {
+        "lemma": "recognize",
+        "cefr": "B1",
+        "ipa": "/ˈrekəɡnaɪz/",
+        "pos": "v.",
+        "meaning_zh": "看见并认可他人的能力",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "recognized"
+      },
+      {
+        "lemma": "potential",
+        "cefr": "B2",
+        "ipa": "/pəˈtenʃəl/",
+        "pos": "n.",
+        "meaning_zh": "未来可能表现出来的能力，潜力",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "potential"
+      },
+      {
+        "lemma": "solution",
+        "cefr": "B1",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "解决一个问题的办法",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "solution"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "wait a minute",
+        "school_level": "小学",
+        "explanation_zh": "请大家稍等一会儿，或表示自己突然想到事情。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Wait a minute"
+      },
+      {
+        "expression": "that's what I call",
+        "school_level": "高中",
+        "explanation_zh": "用来强调眼前的事才符合自己所说的真正尊重。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "that's what I call respect"
+      },
+      {
+        "expression": "I mean",
+        "school_level": "初中",
+        "explanation_zh": "口语引出对刚才话语的解释或强调。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "I mean"
+      },
+      {
+        "expression": "it's about time",
+        "school_level": "高中",
+        "explanation_zh": "意思是早该发生了，带有等了很久的语气。",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ],
+        "surface": "it's about time someone recognized my true potential"
+      },
+      {
+        "expression": "true potential",
+        "school_level": "高中",
+        "explanation_zh": "一个人尚未完全施展的真实能力。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "my true potential"
+      },
+      {
+        "expression": "if only",
+        "school_level": "高中",
+        "explanation_zh": "表达真希望某种目前并未实现的事情发生。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "If only the guys could see me now"
+      },
+      {
+        "expression": "either good or bad",
+        "school_level": "初中",
+        "explanation_zh": "列举两种对立的可能，意思是可能非常好、也可能非常糟。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "either really good or really bad"
+      },
+      {
+        "expression": "look for a solution",
+        "school_level": "初中",
+        "explanation_zh": "一起寻找能处理问题的办法；只教通用表达。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "look for a solution"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "原形动词构成祈使句",
+        "school_level": "小学",
+        "explanation_zh": "用 Wait 开头，主语 you 通常省略。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Wait a minute"
+      },
+      {
+        "point_name": "what 从句作表语",
+        "school_level": "高中",
+        "explanation_zh": "what I call respect 整体说明这就是他所说的尊重。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "that's what I call respect"
+      },
+      {
+        "point_name": "不定代词作单数主语",
+        "school_level": "小学",
+        "explanation_zh": "Somebody 后用 likes，不用 like。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "Somebody here likes Sid"
+      },
+      {
+        "point_name": "who 加 be 询问人的身份",
+        "school_level": "小学",
+        "explanation_zh": "Who is ... 问负责布置的人是谁。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "Who is the decorator"
+      },
+      {
+        "point_name": "this is 加形容词表评价",
+        "school_level": "小学",
+        "explanation_zh": "this is 后加 fabulous，直接评价眼前事物很棒。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "this is fabulous"
+      },
+      {
+        "point_name": "it's about time 后用过去式",
+        "school_level": "高中",
+        "explanation_zh": "recognized 虽是过去式，整句表示这件事到今天早就该发生，不是报告过去的事。",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ],
+        "surface": "it's about time someone recognized my true potential"
+      },
+      {
+        "point_name": "if only 配 could 表愿望",
+        "school_level": "高中",
+        "explanation_zh": "could see 描写一个他真希望实现但眼下没有实现的场景。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "If only the guys could see me now"
+      },
+      {
+        "point_name": "either 与 or 并列对立形容词",
+        "school_level": "初中",
+        "explanation_zh": "good 和 bad 并列为两种可能。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "either really good or really bad"
+      },
+      {
+        "point_name": "can 后跟动词原形",
+        "school_level": "小学",
+        "explanation_zh": "can 后用 look，表示大家可以一起寻找办法。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "we can look for a solution"
+      }
+    ]
   }
 }
