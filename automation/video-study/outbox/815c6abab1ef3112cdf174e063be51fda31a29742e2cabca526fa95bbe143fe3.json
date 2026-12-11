@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "815c6abab1ef3112cdf174e063be51fda31a29742e2cabca526fa95bbe143fe3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb62211-ep02",
+      "title_zh": "初到怪兽大学",
+      "title_en": "Arriving at Monsters University",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+      "duration_seconds": 6224,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-62211"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/banvlynn.json",
+        "sha256": "3386deafbd2d410d1b72c80014a5f4eae0abb7326cba5f6fa2245d3e2b0dea48",
+        "count": 1849
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yuohteer.json",
+        "sha256": "4ef4f68a847e1743ece79336be228db72441a5e4c4449589358c4257ea0e15f5",
+        "count": 1340
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "815c6abab1ef3112cdf174e063be51fda31a29742e2cabca526fa95bbe143fe3",
+  "course_id": "vs-film-tmdb62211-ep02",
+  "source_sha256": "e860b2c909fbab458af5d159b8402b3877b57dea060cb96d52bd6a03e0b947af",
+  "cefr": "A2",
+  "title_zh": "初到怪兽大学",
+  "title_en": "Arriving at Monsters University",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-62211",
+  "series_id": "film-tmdb62211",
+  "series_title_zh": "怪兽大学",
+  "series_title_en": "Monsters University",
+  "episode_number": 2,
+  "segment_start_ms": 408580,
+  "segment_end_ms": 736540,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00033": "我正式成为大学生啦！",
+    "cue_00040": "教授好像马上就要测试一扇门。",
+    "cue_00056": "这里是大学社团理事会。我们赞助每年一届的惊吓比赛。",
+    "cue_00059": "一场特别激烈的惊吓比赛！",
+    "cue_00066": "你的室友也主修惊吓学。",
+    "cue_00070": "你一辈子最好的朋友就在这扇门后面。",
+    "cue_00080": "你刚才消失了！",
+    "cue_00095": "我已经迫不及待地想开始了！"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "college student",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "大学生",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "college student",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "college student"
+      },
+      "phonetic": "ˈkɔlidʒ ˈstju:dənt",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "lab",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "实验室",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "labs",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lab",
+        "frq_rank": 2089,
+        "bnc_rank": 4848
+      },
+      "phonetic": "læb",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2089,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "be about to",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "马上就要",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "is\nabout to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "be about to"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "cafeteria",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "学校食堂",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "cafeteria",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cafeteria",
+        "frq_rank": 7076,
+        "bnc_rank": 19059
+      },
+      "phonetic": ".kæfi'tiәriә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7076,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "campus",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "校园",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "campus",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "campus",
+        "frq_rank": 2059,
+        "bnc_rank": 8068
+      },
+      "phonetic": "'kæmpәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2059,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "annual",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "每年一次的",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00056",
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "surface": "annual",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "annual",
+        "frq_rank": 1361,
+        "bnc_rank": 1215
+      },
+      "phonetic": "'ænjuәl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1361,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "competition",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "比赛",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "competition",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "competition",
+        "frq_rank": 1345,
+        "bnc_rank": 992
+      },
+      "phonetic": ".kɒmpi'tiʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1345,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "roommate",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "室友",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00066",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "surface": "roommate",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "roommate",
+        "frq_rank": 6877
+      },
+      "frequency_rank": 6877,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "disappear",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "消失",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00080",
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "surface": "disappeared",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "disappear",
+        "frq_rank": 1578,
+        "bnc_rank": 1663
+      },
+      "phonetic": ".disә'piә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1578,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "get started",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "开始",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00095",
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "surface": "get started",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "get started"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-10",
+      "point_name": "地点介词",
+      "curriculum_point_id": "L1-10",
+      "curriculum_point_name": "地点介词",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "explanation_zh": "behind this door 说明位置在这扇门的后面。behind 和门一起组成地点短语。",
+      "pattern": "behind + 地点或事物"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "explanation_zh": "the best 是 good 的最高级，表示“最好的”。",
+      "pattern": "the + 最高级"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "college student",
+          "zh": "大学生"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "cafeteria",
+          "zh": "学校食堂"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "campus",
+          "zh": "校园"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "roommate",
+          "zh": "室友"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "学校每年举办惊吓比赛。annual 表示比赛多久举办一次？",
+      "options": [
+        {
+          "id": "A",
+          "text": "每周一次"
+        },
+        {
+          "id": "B",
+          "text": "每月一次"
+        },
+        {
+          "id": "C",
+          "text": "每年一次"
+        },
+        {
+          "id": "D",
+          "text": "每两年一次"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "annual 指一年一次发生或举行的。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克说 You just disappeared，兰道刚才怎么了？",
+      "options": [
+        {
+          "id": "A",
+          "text": "看起来长高了"
+        },
+        {
+          "id": "B",
+          "text": "一时看不见了"
+        },
+        {
+          "id": "C",
+          "text": "重新进门了"
+        },
+        {
+          "id": "D",
+          "text": "把眼镜弄丢了"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "disappear 表示原来能看见，现在不见了。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "比赛"
+        },
+        {
+          "id": "B",
+          "text": "招待"
+        },
+        {
+          "id": "C",
+          "text": "宿舍"
+        },
+        {
+          "id": "D",
+          "text": "报告"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "学生们讨论的是一场惊吓比赛。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "competition",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "cafeteria"
+        },
+        {
+          "id": "B",
+          "text": "classroom"
+        },
+        {
+          "id": "C",
+          "text": "gymnasium"
+        },
+        {
+          "id": "D",
+          "text": "auditorium"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "导游在介绍学校食堂提供的一日三餐。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The MU cafeteria serves a full buffet,\nthree meals a day.",
+        "answer": "cafeteria",
+        "start_char": 7,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 575560,
+        "end_ms": 579200
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "classmate"
+        },
+        {
+          "id": "B",
+          "text": "teammate"
+        },
+        {
+          "id": "C",
+          "text": "roommate"
+        },
+        {
+          "id": "D",
+          "text": "bandmate"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "宿舍管理人员说麦克的室友也主修惊吓学。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You know, your roommate\nis a Scaring major, too.",
+        "answer": "roommate",
+        "start_char": 15,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 656680,
+        "end_ms": 658560
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "麦克迫不及待想开始：I can’t wait to ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "get lost"
+        },
+        {
+          "id": "B",
+          "text": "get started"
+        },
+        {
+          "id": "C",
+          "text": "get back"
+        },
+        {
+          "id": "D",
+          "text": "get hurt"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "get started 表示开始做某件事。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“朋友就在这扇门后面。”My friend is right ___ this door.",
+      "options": [
+        {
+          "id": "A",
+          "text": "between"
+        },
+        {
+          "id": "B",
+          "text": "around"
+        },
+        {
+          "id": "C",
+          "text": "behind"
+        },
+        {
+          "id": "D",
+          "text": "along"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "behind 表示在某物的背后。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "grammar_point_ids": [
+        "L1-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“证明你是最棒的！”Prove that you are ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "the good"
+        },
+        {
+          "id": "B",
+          "text": "the best"
+        },
+        {
+          "id": "C",
+          "text": "best than"
+        },
+        {
+          "id": "D",
+          "text": "the better than"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "good 的最高级是 best，用 the best 表示“最棒的”。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "roommate：室友。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "roommate",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "roommate",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 roommate 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "室友"
+        },
+        {
+          "id": "B",
+          "text": "大学生"
+        },
+        {
+          "id": "C",
+          "text": "实验室"
+        },
+        {
+          "id": "D",
+          "text": "马上就要"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "roommate：室友。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00037": [
+      {
+        "word_id": "w02",
+        "surface": "labs",
+        "start_char": 18,
+        "end_char": 22
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w04",
+        "surface": "cafeteria",
+        "start_char": 7,
+        "end_char": 16
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w05",
+        "surface": "campus",
+        "start_char": 4,
+        "end_char": 10
+      }
+    ],
+    "cue_00056": [
+      {
+        "word_id": "w06",
+        "surface": "annual",
+        "start_char": 35,
+        "end_char": 41
+      }
+    ],
+    "cue_00059": [
+      {
+        "word_id": "w07",
+        "surface": "competition",
+        "start_char": 24,
+        "end_char": 35
+      }
+    ],
+    "cue_00066": [
+      {
+        "word_id": "w08",
+        "surface": "roommate",
+        "start_char": 15,
+        "end_char": 23
+      }
+    ],
+    "cue_00080": [
+      {
+        "word_id": "w09",
+        "surface": "disappeared",
+        "start_char": 17,
+        "end_char": 28
+      }
+    ]
+  }
+}
