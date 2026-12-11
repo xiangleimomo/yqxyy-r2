@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "412c2a6246625f0f5d91558b8bb67590024b8115bfa5b1511d89187faa73077d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep04",
+      "title_zh": "一个新的家",
+      "title_en": "Finding a New Home",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "412c2a6246625f0f5d91558b8bb67590024b8115bfa5b1511d89187faa73077d",
+  "course_id": "vs-film-tmdb364689-ep04",
+  "source_sha256": "8fbccf0cfdd4ac2217ba75bf857e236bc910c6cd1bea5cbf445fec4e8b7db687",
+  "cefr": "A2",
+  "title_zh": "一个新的家",
+  "title_en": "Finding a New Home",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 4,
+  "segment_start_ms": 691461,
+  "segment_end_ms": 979207,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00004": "别害怕，小家伙。",
+    "cue_00008": "你喜欢花吗？",
+    "cue_00010": "我会好好照顾你的。",
+    "cue_00014": "这里现在就是你的家。",
+    "cue_00025": "好，轮到你了。",
+    "cue_00026": "想找一个安全地方，就像……",
+    "cue_00027": "想抓住飞着的鸟。",
+    "cue_00031": "晚安，费迪南。",
+    "cue_00035": "知道这里有我的位置。",
+    "cue_00052": "现在我不想放手。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "be afraid",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "害怕",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "be afraid",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "flower",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "花",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "flowers",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "flower",
+        "frq_rank": 1489,
+        "bnc_rank": 1270
+      },
+      "phonetic": "'flauә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1489,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "take care of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "好好照顾",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "take good care of",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "take care of"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "home",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "家",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "home",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "home",
+        "frq_rank": 224,
+        "bnc_rank": 222
+      },
+      "phonetic": "hәum",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 224,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "your turn",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "轮到你",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "your turn",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "safe",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "safe",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "safe",
+        "frq_rank": 1058,
+        "bnc_rank": 1244
+      },
+      "phonetic": "seif",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1058,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "flight",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "飞行",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "flight",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "flight",
+        "frq_rank": 1295,
+        "bnc_rank": 1487
+      },
+      "phonetic": "flait",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1295,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "good night",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "晚安",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "Good night",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "good night"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "belong",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "有归属感；属于",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "belong",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "belong",
+        "frq_rank": 1639,
+        "bnc_rank": 1475
+      },
+      "phonetic": "bi'lɒŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1639,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "let go",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "放手",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "let go",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "let go"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "用 Don’t 加动词原形构成否定祈使句，妮娜在安慰小牛。",
+      "pattern": "Don’t + 动词原形"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "I’ll 是 I will 的缩写，妮娜在承诺将来会照顾它。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "flower",
+          "zh": "花"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "home",
+          "zh": "家"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "safe",
+          "zh": "安全的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "good night",
+          "zh": "晚安"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "妮娜说 Okay, your turn，是告诉费迪南什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "该换它来做了"
+        },
+        {
+          "id": "B",
+          "text": "它该离开"
+        },
+        {
+          "id": "C",
+          "text": "它想吃花"
+        },
+        {
+          "id": "D",
+          "text": "他们要去睡觉"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "your turn 表示轮到你。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "歌里说 That I belong，和新家的情节联系起来，表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "觉得自己在这里有归属感"
+        },
+        {
+          "id": "B",
+          "text": "觉得自己不该在这儿"
+        },
+        {
+          "id": "C",
+          "text": "想赶紧回旧牧场"
+        },
+        {
+          "id": "D",
+          "text": "想把别人赶走"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "belong 在这里表示感到自己是这个家的一员。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "学校"
+        },
+        {
+          "id": "B",
+          "text": "家"
+        },
+        {
+          "id": "C",
+          "text": "桥"
+        },
+        {
+          "id": "D",
+          "text": "车站"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "妮娜告诉费迪南，这里现在就是它的家。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "home",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "flours"
+        },
+        {
+          "id": "B",
+          "text": "floors"
+        },
+        {
+          "id": "C",
+          "text": "flower"
+        },
+        {
+          "id": "D",
+          "text": "flowers"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "妮娜看到它对花感兴趣，问它是不是喜欢花。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You like flowers?",
+        "answer": "flowers",
+        "start_char": 9,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 723180,
+        "end_ms": 724682
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Good news"
+        },
+        {
+          "id": "B",
+          "text": "Good luck"
+        },
+        {
+          "id": "C",
+          "text": "Good night"
+        },
+        {
+          "id": "D",
+          "text": "Good morning"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "妮娜睡前和费迪南道晚安。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Good night, Ferdinand.",
+        "answer": "Good night",
+        "start_char": 0,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 849890,
+        "end_ms": 851350
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“我会照顾好你的狗。”I’ll ___ your dog.",
+      "options": [
+        {
+          "id": "A",
+          "text": "run away from"
+        },
+        {
+          "id": "B",
+          "text": "take care of"
+        },
+        {
+          "id": "C",
+          "text": "write about"
+        },
+        {
+          "id": "D",
+          "text": "ask for"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "take care of 指照顾。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“别害怕。”Don’t ___ afraid.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "be"
+        },
+        {
+          "id": "D",
+          "text": "been"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "否定祈使句 don’t 后用动词原形 be。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我会照顾好你。”I will ___ good care of you.",
+      "options": [
+        {
+          "id": "A",
+          "text": "takes"
+        },
+        {
+          "id": "B",
+          "text": "took"
+        },
+        {
+          "id": "C",
+          "text": "taking"
+        },
+        {
+          "id": "D",
+          "text": "take"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "will 后用动词原形 take。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "belong：有归属感；属于。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "belong",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "belong",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 belong 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有归属感；属于"
+        },
+        {
+          "id": "B",
+          "text": "害怕"
+        },
+        {
+          "id": "C",
+          "text": "花"
+        },
+        {
+          "id": "D",
+          "text": "好好照顾"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "belong：有归属感；属于。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00008": [
+      {
+        "word_id": "w02",
+        "surface": "flowers",
+        "start_char": 9,
+        "end_char": 16
+      }
+    ],
+    "cue_00014": [
+      {
+        "word_id": "w04",
+        "surface": "home",
+        "start_char": 13,
+        "end_char": 17
+      }
+    ],
+    "cue_00026": [
+      {
+        "word_id": "w06",
+        "surface": "safe",
+        "start_char": 20,
+        "end_char": 24
+      }
+    ],
+    "cue_00027": [
+      {
+        "word_id": "w07",
+        "surface": "flight",
+        "start_char": 28,
+        "end_char": 34
+      }
+    ],
+    "cue_00035": [
+      {
+        "word_id": "w09",
+        "surface": "belong",
+        "start_char": 10,
+        "end_char": 16
+      }
+    ]
+  }
+}

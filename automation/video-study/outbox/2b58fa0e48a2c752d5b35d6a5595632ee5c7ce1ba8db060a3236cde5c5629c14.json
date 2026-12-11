@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "2b58fa0e48a2c752d5b35d6a5595632ee5c7ce1ba8db060a3236cde5c5629c14",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep02",
+      "title_zh": "爸爸要出远门",
+      "title_en": "Dad Is Chosen",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "2b58fa0e48a2c752d5b35d6a5595632ee5c7ce1ba8db060a3236cde5c5629c14",
+  "course_id": "vs-film-tmdb364689-ep02",
+  "source_sha256": "5522e926883ebd3bc42d02fa9f8d5ccf45ece9d3e7c87dd890c0ef4453a23c6e",
+  "cefr": "A2",
+  "title_zh": "爸爸要出远门",
+  "title_en": "Dad Is Chosen",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 2,
+  "segment_start_ms": 281489,
+  "segment_end_ms": 509154,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "祝我好运，费迪南。",
+    "cue_00015": "爸爸，下次一定行。",
+    "cue_00020": "他选中了我。信不信？",
+    "cue_00021": "你爸爸要去场上争取荣耀了。",
+    "cue_00022": "你非去不可吗？",
+    "cue_00024": "这是每头公牛的梦想，不是吗？",
+    "cue_00029": "你长大以后，梦想会变的。",
+    "cue_00036": "你会走进赛场，成为冠军。",
+    "cue_00046": "那个斗牛士哪有胜算，对不对？",
+    "cue_00050": "连保密的那几招也教你。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "wish me luck",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "祝我好运",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Wish me luck",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "next time",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "下一次",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "next time",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "next time"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "pick",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "选中",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "picked",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pick",
+        "frq_rank": 517,
+        "bnc_rank": 664
+      },
+      "phonetic": "pik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 517,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "glory",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "荣耀",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "glory",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "glory",
+        "frq_rank": 4113,
+        "bnc_rank": 3797
+      },
+      "phonetic": "'glɒ:ri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4113,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "have to",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "不得不；必须",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "have to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "have to"
+      },
+      "phonetic": "ˈhæv tə",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "dream of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "梦想",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "dreams of",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dream of"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "grow up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "长大",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "grow up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "grow up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "champ",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "冠军",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "champ",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "champ",
+        "frq_rank": 7815,
+        "bnc_rank": 16979
+      },
+      "phonetic": "tʃæmp",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7815,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "stand a chance",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "有机会获胜",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "stand a chance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "stand a chance"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "secret",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "秘密的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "secret",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "secret",
+        "frq_rank": 1868,
+        "bnc_rank": 2375
+      },
+      "phonetic": "'si:krit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1868,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "explanation_zh": "picked 是 pick 的过去式。爸爸说自己刚刚已经被选中。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "explanation_zh": "When 引出时间从句，说明爸爸认为“长大时”梦想会变化。",
+      "pattern": "When + 主语 + 谓语，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w08",
+        "w10",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "glory",
+          "zh": "荣耀"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "champ",
+          "zh": "冠军"
+        },
+        {
+          "id": "p3",
+          "word_id": "w10",
+          "en": "secret",
+          "zh": "秘密的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "grow up",
+          "zh": "长大"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "爸爸说 Wish me luck，想请孩子说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "祝他好运"
+        },
+        {
+          "id": "B",
+          "text": "告诉他时间"
+        },
+        {
+          "id": "C",
+          "text": "介绍自己"
+        },
+        {
+          "id": "D",
+          "text": "把大门关上"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Wish me luck! 意思是“祝我好运！”",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "爸爸说对方 doesn’t stand a chance，他觉得对方有机会赢吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有，这次肯定赢"
+        },
+        {
+          "id": "B",
+          "text": "没有，他认为对方没胜算"
+        },
+        {
+          "id": "C",
+          "text": "有，要看天气"
+        },
+        {
+          "id": "D",
+          "text": "他根本没谈输赢"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "stand a chance 指有可能成功；否定后表示没有什么机会。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "观众"
+        },
+        {
+          "id": "B",
+          "text": "裁判"
+        },
+        {
+          "id": "C",
+          "text": "冠军"
+        },
+        {
+          "id": "D",
+          "text": "司机"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "爸爸相信费迪南将来会是冠军。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "champ",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "packed"
+        },
+        {
+          "id": "B",
+          "text": "picked"
+        },
+        {
+          "id": "C",
+          "text": "peeked"
+        },
+        {
+          "id": "D",
+          "text": "pushed"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "爸爸高兴地说自己被选中了。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-He picked me. Can you believe it?\n-[chuckles softly]",
+        "answer": "picked",
+        "start_char": 4,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 356147,
+        "end_ms": 358441
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "silent"
+        },
+        {
+          "id": "B",
+          "text": "second"
+        },
+        {
+          "id": "C",
+          "text": "secret"
+        },
+        {
+          "id": "D",
+          "text": "simple"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "爸爸说回来会连自己的秘密招数都教给费迪南。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Even my secret ones.",
+        "answer": "secret",
+        "start_char": 8,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 431514,
+        "end_ms": 433724
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“你长大想做什么？”What do you want to do when you ___?",
+      "options": [
+        {
+          "id": "A",
+          "text": "grow up"
+        },
+        {
+          "id": "B",
+          "text": "go away"
+        },
+        {
+          "id": "C",
+          "text": "stand up"
+        },
+        {
+          "id": "D",
+          "text": "sit down"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "grow up 指长大。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“老师昨天选中了我。”The teacher ___ me yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "picks"
+        },
+        {
+          "id": "B",
+          "text": "picked"
+        },
+        {
+          "id": "C",
+          "text": "picking"
+        },
+        {
+          "id": "D",
+          "text": "will pick"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "yesterday 表示过去，pick 要用过去式 picked。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“当我长大时，我想当厨师。”___ I grow up, I want to be a cook.",
+      "options": [
+        {
+          "id": "A",
+          "text": "When"
+        },
+        {
+          "id": "B",
+          "text": "Why"
+        },
+        {
+          "id": "C",
+          "text": "Who"
+        },
+        {
+          "id": "D",
+          "text": "What"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "when 引出时间“当……时”。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "glory：荣耀。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "glory",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "glory",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 glory 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "荣耀"
+        },
+        {
+          "id": "B",
+          "text": "祝我好运"
+        },
+        {
+          "id": "C",
+          "text": "下一次"
+        },
+        {
+          "id": "D",
+          "text": "选中"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "glory：荣耀。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00020": [
+      {
+        "word_id": "w03",
+        "surface": "picked",
+        "start_char": 4,
+        "end_char": 10
+      }
+    ],
+    "cue_00021": [
+      {
+        "word_id": "w04",
+        "surface": "glory",
+        "start_char": 28,
+        "end_char": 33
+      }
+    ],
+    "cue_00036": [
+      {
+        "word_id": "w08",
+        "surface": "champ",
+        "start_char": 55,
+        "end_char": 60
+      }
+    ],
+    "cue_00050": [
+      {
+        "word_id": "w10",
+        "surface": "secret",
+        "start_char": 8,
+        "end_char": 14
+      }
+    ]
+  }
+}
