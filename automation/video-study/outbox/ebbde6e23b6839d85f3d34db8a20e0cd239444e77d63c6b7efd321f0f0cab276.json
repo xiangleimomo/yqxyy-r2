@@ -1,0 +1,774 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "ebbde6e23b6839d85f3d34db8a20e0cd239444e77d63c6b7efd321f0f0cab276",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb324852-ep18",
+      "title_zh": "一家人重新出发",
+      "title_en": "A New Start for the Family",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "duration_seconds": 5378,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-324852"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vyrfhwst.json",
+        "sha256": "6dd2316f47dba1c9d9375ec7eb7e9fff4dcec59a31adcde53bcfc4ad9f141c95",
+        "count": 2090
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zxtfueor.json",
+        "sha256": "58380751e7fd94ea98000f387b8d569a4f203d7787012dd73a8b10439ff3af71",
+        "count": 1023
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "ebbde6e23b6839d85f3d34db8a20e0cd239444e77d63c6b7efd321f0f0cab276",
+  "course_id": "vs-film-tmdb324852-ep18",
+  "source_sha256": "f007f0f9e57e0dcc891610469b22d31c818875ad8ebd44a9b493c65b67249f5e",
+  "cefr": "A2",
+  "title_zh": "一家人重新出发",
+  "title_en": "A New Start for the Family",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-324852",
+  "series_id": "film-tmdb324852",
+  "series_title_zh": "神偷奶爸3",
+  "series_title_en": "Despicable Me 3",
+  "episode_number": 18,
+  "segment_start_ms": 4766145,
+  "segment_end_ms": 4911074,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "嘿，梅尔，欢迎回来。",
+    "cue_00028": "孩子们，该睡觉了。",
+    "cue_00029": "我们明早要重新上班了。",
+    "cue_00030": "就来了，亲爱的！",
+    "cue_00032": "兄弟，明天见。",
+    "cue_00033": "喂，我重回岗位了。",
+    "cue_00035": "我可不保证。",
+    "cue_00041": "走吧，走吧，该睡觉了。",
+    "cue_00047": "露西：声音是从外面传来的！",
+    "cue_00051": "总得有人把家族传统传下去。",
+    "cue_00057": "让他先走五分钟吧。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "welcome back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "欢迎回来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "welcome back",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "time for bed",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "该上床睡觉了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "time for bed",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "at work",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "在工作；上班",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "at work",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "at work"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "sweetie",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "亲爱的；宝贝",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "sweetie",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sweetie",
+        "frq_rank": 11067,
+        "bnc_rank": 24705
+      },
+      "phonetic": "'swi:ti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 11067,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "tomorrow",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "明天",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "tomorrow",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "tomorrow",
+        "frq_rank": 1334,
+        "bnc_rank": 1075
+      },
+      "phonetic": "tә'mɒ:rәu",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1334,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "on the job",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "在岗；开始执行工作",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "on the job",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "on the job"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "make no promises",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "不作保证",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "make no promises",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "outside",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "在外面；从外面",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "outside",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "outside",
+        "frq_rank": 809,
+        "bnc_rank": 857
+      },
+      "phonetic": "'aut'said",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 809,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "tradition",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "传统",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "tradition",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "tradition",
+        "frq_rank": 1243,
+        "bnc_rank": 1417
+      },
+      "phonetic": "trә'diʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1243,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "head start",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "提前出发的优势",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "head start",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "head start"
+      },
+      "phonetic": "hed stɑ:t",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "explanation_zh": "Go 用原形开头，是催大家去睡觉的祈使句。",
+      "pattern": "动词原形 + 其他成分"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "explanation_zh": "We’ll 是 we will 的缩写，will 后接动词原形 give。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w05",
+        "w08",
+        "w09",
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w05",
+          "en": "tomorrow",
+          "zh": "明天"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "outside",
+          "zh": "在外面；从外面"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "tradition",
+          "zh": "传统"
+        },
+        {
+          "id": "p4",
+          "word_id": "w01",
+          "en": "welcome back",
+          "zh": "欢迎回来"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁说给弟弟 a five-minute head start，接下来会怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让弟弟提前五分钟出发"
+        },
+        {
+          "id": "B",
+          "text": "让弟弟五分钟后回来"
+        },
+        {
+          "id": "C",
+          "text": "让弟弟在原地等五分钟"
+        },
+        {
+          "id": "D",
+          "text": "给弟弟一块计时表"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "head start 指提前出发而得到的优势。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "当格鲁提醒德鲁不要再捣乱时，德鲁说 I make no promises。他是在保证会听话吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是的，他已经做到了"
+        },
+        {
+          "id": "B",
+          "text": "不是，他并没有作保证"
+        },
+        {
+          "id": "C",
+          "text": "是的，他让格鲁先走"
+        },
+        {
+          "id": "D",
+          "text": "不是，他没听见"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "make no promises 表示不保证一定会怎样。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传统"
+        },
+        {
+          "id": "B",
+          "text": "纪念品"
+        },
+        {
+          "id": "C",
+          "text": "被子"
+        },
+        {
+          "id": "D",
+          "text": "警报"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "德鲁说要把家族传统延续下去。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "tradition",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "tomorrow"
+        },
+        {
+          "id": "B",
+          "text": "together"
+        },
+        {
+          "id": "C",
+          "text": "tonight"
+        },
+        {
+          "id": "D",
+          "text": "today"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁说兄弟俩明天见。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "See you tomorrow, brother.",
+        "answer": "tomorrow",
+        "start_char": 8,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 4836866,
+        "end_ms": 4838834
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "upstairs"
+        },
+        {
+          "id": "B",
+          "text": "inside"
+        },
+        {
+          "id": "C",
+          "text": "outside"
+        },
+        {
+          "id": "D",
+          "text": "onsite"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "露西发现动静来自外面。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "LUCY:\nIt's coming from outside!",
+        "answer": "outside",
+        "start_char": 23,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 4881810,
+        "end_ms": 4883479
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“欢迎回来，梅尔。”___, Mel!",
+      "options": [
+        {
+          "id": "A",
+          "text": "Well done"
+        },
+        {
+          "id": "B",
+          "text": "Welcome back"
+        },
+        {
+          "id": "C",
+          "text": "Take care"
+        },
+        {
+          "id": "D",
+          "text": "Good night"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Welcome back 用来欢迎别人回来。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“去睡觉吧。”___ to bed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Went"
+        },
+        {
+          "id": "B",
+          "text": "Going"
+        },
+        {
+          "id": "C",
+          "text": "Goes"
+        },
+        {
+          "id": "D",
+          "text": "Go"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "祈使句用 go 的原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我们会再给他几分钟。”We’ll ___ him a few more minutes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "gave"
+        },
+        {
+          "id": "B",
+          "text": "given"
+        },
+        {
+          "id": "C",
+          "text": "give"
+        },
+        {
+          "id": "D",
+          "text": "gives"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "We’ll 中的 will 后用动词原形 give。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "tradition：传统。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "tradition",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "tradition",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 tradition 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传统"
+        },
+        {
+          "id": "B",
+          "text": "欢迎回来"
+        },
+        {
+          "id": "C",
+          "text": "该上床睡觉了"
+        },
+        {
+          "id": "D",
+          "text": "在工作；上班"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "tradition：传统。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00030": [
+      {
+        "word_id": "w04",
+        "surface": "sweetie",
+        "start_char": 12,
+        "end_char": 19
+      }
+    ],
+    "cue_00032": [
+      {
+        "word_id": "w05",
+        "surface": "tomorrow",
+        "start_char": 8,
+        "end_char": 16
+      }
+    ],
+    "cue_00047": [
+      {
+        "word_id": "w08",
+        "surface": "outside",
+        "start_char": 23,
+        "end_char": 30
+      }
+    ],
+    "cue_00051": [
+      {
+        "word_id": "w09",
+        "surface": "tradition",
+        "start_char": 34,
+        "end_char": 43
+      }
+    ]
+  }
+}
