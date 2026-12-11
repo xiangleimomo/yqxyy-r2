@@ -749,5 +749,314 @@
         "end_char": 8
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb950-ep16/02eeb8d71592a3cf6d1e/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "grandpa",
+        "cefr": "A1",
+        "ipa": "/ˈɡrænpɑː/",
+        "pos": "n.",
+        "meaning_zh": "爷爷或外公，对祖父辈亲人的称呼",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Grandpa"
+      },
+      {
+        "lemma": "boat",
+        "cefr": "A1",
+        "ipa": "/boʊt/",
+        "pos": "n.",
+        "meaning_zh": "船，在水面上运载人或物的交通工具",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "boat"
+      },
+      {
+        "lemma": "anyway",
+        "cefr": "A2",
+        "ipa": "/ˈeniweɪ/",
+        "pos": "adv.",
+        "meaning_zh": "不管怎样；这里限定自己至少没事",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "anyway"
+      },
+      {
+        "lemma": "noble",
+        "cefr": "B2",
+        "ipa": "/ˈnoʊbəl/",
+        "pos": "adj.",
+        "meaning_zh": "高贵的；角色用隆重的语气表示邀请",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "noble"
+      },
+      {
+        "lemma": "offer",
+        "cefr": "A2",
+        "ipa": "/ˈɔːfər/",
+        "pos": "n.",
+        "meaning_zh": "提出的邀请或条件",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "offer"
+      },
+      {
+        "lemma": "prior",
+        "cefr": "B2",
+        "ipa": "/ˈpraɪər/",
+        "pos": "adj.",
+        "meaning_zh": "之前已有的、先约定的",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "prior"
+      },
+      {
+        "lemma": "commitment",
+        "cefr": "B2",
+        "ipa": "/kəˈmɪtmənt/",
+        "pos": "n.",
+        "meaning_zh": "已经答应要做的事、要承担的承诺",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "commitment"
+      },
+      {
+        "lemma": "herd",
+        "cefr": "C1",
+        "ipa": "/hɝːd/",
+        "pos": "n.",
+        "meaning_zh": "一群动物，角色把自己的伙伴也叫作一个群体",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "herd"
+      },
+      {
+        "lemma": "sticky",
+        "cefr": "A2",
+        "ipa": "/ˈstɪki/",
+        "pos": "adj.",
+        "meaning_zh": "黏的；此处比喻能把一群伙伴联系起来",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "sticky"
+      },
+      {
+        "lemma": "mean",
+        "cefr": "A1",
+        "ipa": "/miːn/",
+        "pos": "v.",
+        "meaning_zh": "在 mean it 中表示说的是真心话",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "mean"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "let go of",
+        "school_level": "初中",
+        "explanation_zh": "放开手抓住的东西；这里只讲一般词义，不作水上动作示范。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "let go of the boat"
+      },
+      {
+        "expression": "we made it",
+        "school_level": "小学",
+        "explanation_zh": "表示我们成功到达、做成了或者熬过来了。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "We made it"
+      },
+      {
+        "expression": "I am anyway",
+        "school_level": "初中",
+        "explanation_zh": "至少我自己是这样；anyway 让语气像随口补充。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "I am, anyway"
+      },
+      {
+        "expression": "join us",
+        "school_level": "小学",
+        "explanation_zh": "邀请对方加入大家。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "Join us"
+      },
+      {
+        "expression": "not so fast",
+        "school_level": "初中",
+        "explanation_zh": "请对方先别急着继续说或做决定，并非一定要他们真的慢走。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "not so fast there"
+      },
+      {
+        "expression": "make an offer",
+        "school_level": "初中",
+        "explanation_zh": "提出一个邀请或条件，quality 说明条件不错。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "make a quality offer"
+      },
+      {
+        "expression": "a prior commitment",
+        "school_level": "高中",
+        "explanation_zh": "已经有了更早答应的承诺，常用于礼貌说明不能再答应别的事。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "a prior commitment"
+      },
+      {
+        "expression": "hold us together",
+        "school_level": "高中",
+        "explanation_zh": "这里不是用手把大家抓住，而是让一群伙伴关系紧密。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "holds us together"
+      },
+      {
+        "expression": "be nothing without",
+        "school_level": "高中",
+        "explanation_zh": "夸张表示离开某个重要的人就无法维系原来的状态。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "we'd be nothing without him"
+      },
+      {
+        "expression": "you mean it",
+        "school_level": "初中",
+        "explanation_zh": "追问对方刚说的是不是真心话。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "You mean it"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "this is 加所有格短语",
+        "school_level": "小学",
+        "explanation_zh": "this 指眼前的船，my boat 表谁的船。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "This is my boat now"
+      },
+      {
+        "point_name": "一般过去时向同伴庆祝结果",
+        "school_level": "小学",
+        "explanation_zh": "made 是 make 的过去式，make it 表顺利做成。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "We made it"
+      },
+      {
+        "point_name": "am 代替上文状态",
+        "school_level": "初中",
+        "explanation_zh": "I am 省略了后面的语义内容，听话人懂得说的是至少自己没事。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "I am, anyway"
+      },
+      {
+        "point_name": "祈使句用原形邀请",
+        "school_level": "小学",
+        "explanation_zh": "Join 后的 us 表邀请加入的人群。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "Join us"
+      },
+      {
+        "point_name": "not so 加形容词或副词",
+        "school_level": "初中",
+        "explanation_zh": "not so fast 劝别人先慢一点，省掉了主语与动词。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "not so fast there"
+      },
+      {
+        "point_name": "has 与单数主语连用",
+        "school_level": "小学",
+        "explanation_zh": "主语 Fire King 是一位角色，要用 has。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "Fire King has a prior commitment"
+      },
+      {
+        "point_name": "need 后接宾格代词",
+        "school_level": "小学",
+        "explanation_zh": "him 是 need 的宾语，表示伙伴需要他。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "His herd needs him"
+      },
+      {
+        "point_name": "that 修饰前面的物质名词",
+        "school_level": "初中",
+        "explanation_zh": "that holds us together 说明这东西能把大家维系在一起。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "stuff that holds us together"
+      },
+      {
+        "point_name": "would 配 without 描绘假想",
+        "school_level": "高中",
+        "explanation_zh": "we'd 是 we would；without him 是假设在没有他时会如何。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "we'd be nothing without him"
+      },
+      {
+        "point_name": "陈述词序用语调提问",
+        "school_level": "初中",
+        "explanation_zh": "You mean it? 不倒装，用语调表示问“你说真的？”。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "You mean it"
+      },
+      {
+        "point_name": "don't 后用原形",
+        "school_level": "小学",
+        "explanation_zh": "Don't 后跟 ask，表达请别人不要问。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "Don't ask"
+      }
+    ]
   }
 }
