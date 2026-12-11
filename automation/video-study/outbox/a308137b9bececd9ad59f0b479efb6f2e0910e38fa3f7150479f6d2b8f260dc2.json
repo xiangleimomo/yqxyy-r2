@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a308137b9bececd9ad59f0b479efb6f2e0910e38fa3f7150479f6d2b8f260dc2",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep09",
+      "title_zh": "新伙伴和老朋友",
+      "title_en": "New Friends at the Ranch",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a308137b9bececd9ad59f0b479efb6f2e0910e38fa3f7150479f6d2b8f260dc2",
+  "course_id": "vs-film-tmdb364689-ep09",
+  "source_sha256": "27a674d4bd5c441fc6b2579e9785e816772371e0349b8383e119bc69751378d7",
+  "cefr": "A2",
+  "title_zh": "新伙伴和老朋友",
+  "title_en": "New Friends at the Ranch",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 9,
+  "segment_start_ms": 2058035,
+  "segment_end_ms": 2302695,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00006": "比我记得的小。",
+    "cue_00008": "你知道我住哪儿吗？一个桶。",
+    "cue_00020": "晚安，好朋友。小心别被床虱咬。",
+    "cue_00035": "没有，我们绝不会做那种事。",
+    "cue_00036": "才没有。——先生，你冒犯了我们！",
+    "cue_00041": "我们是脏兮兮的刺猬。",
+    "cue_00044": "我们不是贼，我们是求生的人。",
+    "cue_00050": "我最怕被咬死。",
+    "cue_00064": "咱们重新认识一下。我叫乌娜。",
+    "cue_00079": "让我托你们一把。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "remember",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "记得",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "remember",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "remember",
+        "frq_rank": 379,
+        "bnc_rank": 346
+      },
+      "phonetic": "ri'membә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 379,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "bucket",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "桶",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "bucket",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "bucket",
+        "frq_rank": 4812,
+        "bnc_rank": 4494
+      },
+      "phonetic": "'bʌkit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4812,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "bed bug",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "床虱",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "bed bugs",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "bed bug"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "never",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "从不；绝不会",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "never",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "never",
+        "frq_rank": 138,
+        "bnc_rank": 157
+      },
+      "phonetic": "'nevә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 138,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "offend",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "冒犯",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "offended",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "offend",
+        "frq_rank": 5207,
+        "bnc_rank": 5542
+      },
+      "phonetic": "ә'fend",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5207,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "hedgehog",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "刺猬",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "hedgehogs",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hedgehog",
+        "frq_rank": 22598,
+        "bnc_rank": 10435
+      },
+      "phonetic": "'hedʒhɒg",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 22598,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "survivor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "幸存者",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "survivors",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "survivor",
+        "frq_rank": 3011,
+        "bnc_rank": 5258
+      },
+      "phonetic": "sә'vaivә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3011,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "fear",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "害怕；恐惧",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "fear",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fear",
+        "frq_rank": 985,
+        "bnc_rank": 1066
+      },
+      "phonetic": "fiә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 985,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "start over",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "重新开始",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "start over",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "start over"
+      },
+      "phonetic": "stɑ:t ˈəuvə",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "give a boost",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "托一把；帮一把",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00079",
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "surface": "give you a boost",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "smaller 是 small 的比较级。than I remember 说明与记忆中的大小进行比较。",
+      "pattern": "形容词比较级 + than + 比较对象"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "explanation_zh": "Let’s 后接动词原形，表示建议大家一起做某事。",
+      "pattern": "Let’s + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "bucket",
+          "zh": "桶"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "bed bug",
+          "zh": "床虱"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "hedgehog",
+          "zh": "刺猬"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "fear",
+          "zh": "害怕；恐惧"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "乌娜说 Let’s start over，是想怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "换一个地方出去"
+        },
+        {
+          "id": "B",
+          "text": "和费迪南重新认识一下"
+        },
+        {
+          "id": "C",
+          "text": "继续刚才的冲突"
+        },
+        {
+          "id": "D",
+          "text": "把灯关掉"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "start over 指不计较之前的事，重新开始。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "费迪南打算给刺猬 a boost，当时想帮它们做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一起喊口号"
+        },
+        {
+          "id": "B",
+          "text": "帮它们写作业"
+        },
+        {
+          "id": "C",
+          "text": "托它们一把，让它们上去"
+        },
+        {
+          "id": "D",
+          "text": "让它们自己去搬桶"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "give somebody a boost 可表示托对方一把。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "野兔"
+        },
+        {
+          "id": "B",
+          "text": "松鼠"
+        },
+        {
+          "id": "C",
+          "text": "小狗"
+        },
+        {
+          "id": "D",
+          "text": "刺猬"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "小家伙们纠正对方，自己是刺猬。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hedgehog",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "jacket"
+        },
+        {
+          "id": "B",
+          "text": "basket"
+        },
+        {
+          "id": "C",
+          "text": "bucket"
+        },
+        {
+          "id": "D",
+          "text": "biscuit"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "露佩说自己原本住在桶里。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You know where I live? A bucket.",
+        "answer": "bucket",
+        "start_char": 25,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 2075156,
+        "end_ms": 2077408
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fair"
+        },
+        {
+          "id": "B",
+          "text": "fear"
+        },
+        {
+          "id": "C",
+          "text": "far"
+        },
+        {
+          "id": "D",
+          "text": "fur"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "小刺猬说自己最害怕什么。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "My greatest fear is death by chew.",
+        "answer": "fear",
+        "start_char": 12,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 2196068,
+        "end_ms": 2198779
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“我没想冒犯任何人。”I didn’t mean to ___ anyone.",
+      "options": [
+        {
+          "id": "A",
+          "text": "help"
+        },
+        {
+          "id": "B",
+          "text": "offend"
+        },
+        {
+          "id": "C",
+          "text": "follow"
+        },
+        {
+          "id": "D",
+          "text": "thank"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "offend 表示让别人感到被冒犯。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“这个房间比我记得的更小。”This room is ___ than I remember.",
+      "options": [
+        {
+          "id": "A",
+          "text": "small"
+        },
+        {
+          "id": "B",
+          "text": "smallest"
+        },
+        {
+          "id": "C",
+          "text": "smaller"
+        },
+        {
+          "id": "D",
+          "text": "smallish"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "than 提示比较级 smaller。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我们重新开始吧。”Let’s ___ over.",
+      "options": [
+        {
+          "id": "A",
+          "text": "start"
+        },
+        {
+          "id": "B",
+          "text": "starts"
+        },
+        {
+          "id": "C",
+          "text": "started"
+        },
+        {
+          "id": "D",
+          "text": "starting"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Let’s 后用动词原形 start。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "hedgehog：刺猬。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "hedgehog",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hedgehog",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 hedgehog 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "刺猬"
+        },
+        {
+          "id": "B",
+          "text": "记得"
+        },
+        {
+          "id": "C",
+          "text": "桶"
+        },
+        {
+          "id": "D",
+          "text": "床虱"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "hedgehog：刺猬。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00006": [
+      {
+        "word_id": "w01",
+        "surface": "remember",
+        "start_char": 20,
+        "end_char": 28
+      }
+    ],
+    "cue_00008": [
+      {
+        "word_id": "w02",
+        "surface": "bucket",
+        "start_char": 25,
+        "end_char": 31
+      }
+    ],
+    "cue_00035": [
+      {
+        "word_id": "w04",
+        "surface": "never",
+        "start_char": 13,
+        "end_char": 18
+      }
+    ],
+    "cue_00036": [
+      {
+        "word_id": "w05",
+        "surface": "offended",
+        "start_char": 25,
+        "end_char": 33
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w06",
+        "surface": "hedgehogs",
+        "start_char": 13,
+        "end_char": 22
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w07",
+        "surface": "survivors",
+        "start_char": 25,
+        "end_char": 34
+      }
+    ],
+    "cue_00050": [
+      {
+        "word_id": "w08",
+        "surface": "fear",
+        "start_char": 12,
+        "end_char": 16
+      }
+    ]
+  }
+}

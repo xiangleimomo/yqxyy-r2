@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cb07c2c630d4da88b4c352adda7e6a1fd3ff130b64bfcbccadb82387332fdbe4",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep10",
+      "title_zh": "惦记着回家",
+      "title_en": "Missing Home",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cb07c2c630d4da88b4c352adda7e6a1fd3ff130b64bfcbccadb82387332fdbe4",
+  "course_id": "vs-film-tmdb364689-ep10",
+  "source_sha256": "f3ad5af19672d1a70f170e2a97e52d1d41dd4ed9f239efb56a214eb5cbd82dc3",
+  "cefr": "A2",
+  "title_zh": "惦记着回家",
+  "title_en": "Missing Home",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 10,
+  "segment_start_ms": 2302695,
+  "segment_end_ms": 2592443,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00009": "想来围栏的我们这一边。",
+    "cue_00011": "喂，你们能帮我个忙吗？",
+    "cue_00012": "我怎么才能到另一边？",
+    "cue_00014": "嗯，让我好好想一想这个问题。",
+    "cue_00026": "不然我们就通知人类。",
+    "cue_00029": "你逃不掉的。——没什么能躲过我们。",
+    "cue_00070": "你行的，瓜波。你一定行。",
+    "cue_00084": "您能来是我的荣幸。",
+    "cue_00092": "我是来挑选一头公牛的。",
+    "cue_00105": "抱歉，我没有不尊重您的意思。",
+    "cue_00107": "现在，这房子里最好的卧室是哪一间？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "fence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "围栏",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "fence",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fence",
+        "frq_rank": 2653,
+        "bnc_rank": 3306
+      },
+      "phonetic": "fens",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2653,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "help out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "帮个忙",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "help me out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "help out"
+      },
+      "phonetic": "help aut",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "the other side",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "另一边",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "the other side",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "ponder",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "仔细考虑",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "ponder",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "ponder",
+        "frq_rank": 5982,
+        "bnc_rank": 6954
+      },
+      "phonetic": "'pɒndә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5982,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "alert",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "提醒；通知",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "alert",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "alert",
+        "frq_rank": 5318,
+        "bnc_rank": 4966
+      },
+      "phonetic": "ә'lә:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5318,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "escape",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "逃脱的机会",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "escape",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "escape",
+        "frq_rank": 2034,
+        "bnc_rank": 1697
+      },
+      "phonetic": "i'skeip",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2034,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "you got this",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "你能行",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00070",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "surface": "You got this",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "honor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "荣幸",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00084",
+      "cue_ids": [
+        "cue_00084"
+      ],
+      "surface": "honor",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "honor",
+        "frq_rank": 2057,
+        "bnc_rank": 27977
+      },
+      "phonetic": "'ɒnә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2057,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "select",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "挑选",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00092",
+      "cue_ids": [
+        "cue_00092"
+      ],
+      "surface": "select",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "select",
+        "frq_rank": 1733,
+        "bnc_rank": 1614
+      },
+      "phonetic": "si'lekt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1733,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "disrespect",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "不尊重；失礼",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00105",
+      "cue_ids": [
+        "cue_00105"
+      ],
+      "surface": "disrespect",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "disrespect",
+        "frq_rank": 14671,
+        "bnc_rank": 18752
+      },
+      "phonetic": ".disri'spekt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 14671,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "用 Can you…? 请求帮助，can 后用动词原形 help。",
+      "pattern": "Can + 主语 + 动词原形？"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "explanation_zh": "the best 是 good 的最高级，表示所有房间中最好的。",
+      "pattern": "the + best + 名词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w06",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "fence",
+          "zh": "围栏"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "escape",
+          "zh": "逃脱的机会"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "honor",
+          "zh": "荣幸"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "select",
+          "zh": "挑选"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "费迪南问 Can you guys help me out?，他想做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "请别人帮忙"
+        },
+        {
+          "id": "B",
+          "text": "通知别人离开"
+        },
+        {
+          "id": "C",
+          "text": "介绍三个朋友"
+        },
+        {
+          "id": "D",
+          "text": "告诉大家时间"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "help somebody out 表示帮某人解决一个眼前的困难。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "同伴对瓜波说 You got this，想表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "你把它弄坏了"
+        },
+        {
+          "id": "B",
+          "text": "别试了"
+        },
+        {
+          "id": "C",
+          "text": "相信你能做到"
+        },
+        {
+          "id": "D",
+          "text": "我想抢走它"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "You got this 是口语里的鼓励：“你能行。”",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选择"
+        },
+        {
+          "id": "B",
+          "text": "争吵"
+        },
+        {
+          "id": "C",
+          "text": "等待"
+        },
+        {
+          "id": "D",
+          "text": "写作"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "访客说自己是来挑选一头公牛的。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00092"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "select",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fans"
+        },
+        {
+          "id": "B",
+          "text": "fence"
+        },
+        {
+          "id": "C",
+          "text": "face"
+        },
+        {
+          "id": "D",
+          "text": "friends"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "马儿隔着围栏跟费迪南说话。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "wants to come to our side of the fence.",
+        "answer": "fence",
+        "start_char": 33,
+        "end_char": 38
+      },
+      "clip": {
+        "start_ms": 2322320,
+        "end_ms": 2324739
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "honor"
+        },
+        {
+          "id": "B",
+          "text": "owner"
+        },
+        {
+          "id": "C",
+          "text": "order"
+        },
+        {
+          "id": "D",
+          "text": "offer"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "牧场主人说来客到访是他的荣幸。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00084"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "What an honor to have you here",
+        "answer": "honor",
+        "start_char": 8,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 2505711,
+        "end_ms": 2507379
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“你怎么走到桥的另一边？”How do you get to ___ of the bridge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "the next door"
+        },
+        {
+          "id": "B",
+          "text": "the first time"
+        },
+        {
+          "id": "C",
+          "text": "the other side"
+        },
+        {
+          "id": "D",
+          "text": "the front seat"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "the other side 指两边之中的另一边。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你们能帮我个忙吗？”Can you ___ me out?",
+      "options": [
+        {
+          "id": "A",
+          "text": "helps"
+        },
+        {
+          "id": "B",
+          "text": "helping"
+        },
+        {
+          "id": "C",
+          "text": "helped"
+        },
+        {
+          "id": "D",
+          "text": "help"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "can 后接动词原形 help。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“这栋房子里哪间卧室最好？”What is the ___ bedroom in the house?",
+      "options": [
+        {
+          "id": "A",
+          "text": "better"
+        },
+        {
+          "id": "B",
+          "text": "best"
+        },
+        {
+          "id": "C",
+          "text": "good"
+        },
+        {
+          "id": "D",
+          "text": "well"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "选择所有卧室中最好的一间，用最高级 best。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "select：挑选。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "select",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "select",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 select 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "挑选"
+        },
+        {
+          "id": "B",
+          "text": "围栏"
+        },
+        {
+          "id": "C",
+          "text": "帮个忙"
+        },
+        {
+          "id": "D",
+          "text": "另一边"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "select：挑选。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00009": [
+      {
+        "word_id": "w01",
+        "surface": "fence",
+        "start_char": 33,
+        "end_char": 38
+      }
+    ],
+    "cue_00014": [
+      {
+        "word_id": "w04",
+        "surface": "ponder",
+        "start_char": 11,
+        "end_char": 17
+      }
+    ],
+    "cue_00026": [
+      {
+        "word_id": "w05",
+        "surface": "alert",
+        "start_char": 9,
+        "end_char": 14
+      }
+    ],
+    "cue_00029": [
+      {
+        "word_id": "w06",
+        "surface": "escape",
+        "start_char": 13,
+        "end_char": 19
+      }
+    ],
+    "cue_00084": [
+      {
+        "word_id": "w08",
+        "surface": "honor",
+        "start_char": 8,
+        "end_char": 13
+      }
+    ],
+    "cue_00092": [
+      {
+        "word_id": "w09",
+        "surface": "select",
+        "start_char": 13,
+        "end_char": 19
+      }
+    ],
+    "cue_00105": [
+      {
+        "word_id": "w10",
+        "surface": "disrespect",
+        "start_char": 18,
+        "end_char": 28
+      }
+    ]
+  }
+}

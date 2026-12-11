@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b69b28c3220a1fb3913d44388433bc349010b8fffc504722beb9b263c02f59f8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb364689-ep08",
+      "title_zh": "回到旧地方",
+      "title_en": "Back at the Old Ranch",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+      "duration_seconds": 6231,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-364689"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/eenhaalm.json",
+        "sha256": "23e0cc5253f92b98c794865b9d536b773ae133a6ab6753215f1727a5cfb23e22",
+        "count": 1828
+      },
+      "zh": {
+        "url": "https://u.pone.rs/psnjrbkr.json",
+        "sha256": "2c197c242c623cbf3bd647970d53d016fd982131d66bfb8836422b148773f210",
+        "count": 1462
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b69b28c3220a1fb3913d44388433bc349010b8fffc504722beb9b263c02f59f8",
+  "course_id": "vs-film-tmdb364689-ep08",
+  "source_sha256": "6479b238f416859a9d64c59d8e176967d93e61806161ba445d5779bd073a4fc6",
+  "cefr": "A2",
+  "title_zh": "回到旧地方",
+  "title_en": "Back at the Old Ranch",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-364689",
+  "series_id": "film-tmdb364689",
+  "series_title_zh": "公牛历险记",
+  "series_title_en": "Ferdinand",
+  "episode_number": 8,
+  "segment_start_ms": 1640763,
+  "segment_end_ms": 2058035,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00011": "把安抚山羊叫来。",
+    "cue_00019": "我来当你的安抚山羊。",
+    "cue_00021": "我现在是来安抚你的。",
+    "cue_00023": "咱们试试深呼吸，放松一点。",
+    "cue_00031": "我自己也得先冷静一下。",
+    "cue_00047": "这中间有个大误会。",
+    "cue_00060": "我真正想当的是教练。",
+    "cue_00074": "有你的天赋，再加上我训练的经验……",
+    "cue_00095": "让我给你们介绍这位新朋友。",
+    "cue_00107": "你这段时间长得真快！",
+    "cue_00108": "我突然有点后悔，以前老叫你怪胎。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "goat",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "山羊",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "goat",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "goat",
+        "frq_rank": 4674,
+        "bnc_rank": 5117
+      },
+      "phonetic": "gәut",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4674,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "soothe",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "安抚",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "soothe",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "soothe",
+        "frq_rank": 8996,
+        "bnc_rank": 10177
+      },
+      "phonetic": "su:ð",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8996,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "breath",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一次呼吸",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "breaths",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "breath",
+        "frq_rank": 1628,
+        "bnc_rank": 1768
+      },
+      "phonetic": "breθ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1628,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "calm down",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "让自己平静下来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "calm myself down",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "calm down"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "misunderstanding",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "误会",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "misunderstanding",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "misunderstanding",
+        "frq_rank": 8104,
+        "bnc_rank": 6869
+      },
+      "phonetic": ".misʌndә'stændiŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8104,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "coach",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "教练",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00060",
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "surface": "coach",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coach",
+        "frq_rank": 1033,
+        "bnc_rank": 2347
+      },
+      "phonetic": "kәutʃ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1033,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "talent",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "天赋",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00074",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "surface": "talent",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "talent",
+        "frq_rank": 2030,
+        "bnc_rank": 2694
+      },
+      "phonetic": "'tælәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2030,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "introduce",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "介绍",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00095",
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "surface": "introduce",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "introduce",
+        "frq_rank": 1225,
+        "bnc_rank": 698
+      },
+      "phonetic": ".intrә'dju:s",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1225,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "growth spurt",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "快速长高或长大的阶段",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00107",
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "surface": "growth spurt",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "regret",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "后悔",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00108",
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "surface": "regret",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "regret",
+        "frq_rank": 4595,
+        "bnc_rank": 3773
+      },
+      "phonetic": "ri'gret",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4595,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "explanation_zh": "I’m going to 后接动词原形，露佩在说明自己接下来要当什么。",
+      "pattern": "主语 + be going to + 动词原形"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "explanation_zh": "Let me 用来提出由自己做某事，后面接动词原形。",
+      "pattern": "Let + me + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w06",
+        "w07",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "goat",
+          "zh": "山羊"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "coach",
+          "zh": "教练"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "talent",
+          "zh": "天赋"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "misunderstanding",
+          "zh": "误会"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "露佩说要 calm herself down，她想怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让自己先平静下来"
+        },
+        {
+          "id": "B",
+          "text": "让朋友出去买东西"
+        },
+        {
+          "id": "C",
+          "text": "开始跑步比赛"
+        },
+        {
+          "id": "D",
+          "text": "把果酱收起来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "calm down 表示变得平静，calm yourself down 指让自己平静下来。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "博恩斯说费迪南 had a growth spurt，发现了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他换了新名字"
+        },
+        {
+          "id": "B",
+          "text": "他在一段时间里长得很快"
+        },
+        {
+          "id": "C",
+          "text": "他特别爱讲话"
+        },
+        {
+          "id": "D",
+          "text": "他做了一个新玩具"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "growth spurt 指在短时间内快速生长。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "教练"
+        },
+        {
+          "id": "B",
+          "text": "司机"
+        },
+        {
+          "id": "C",
+          "text": "牧场"
+        },
+        {
+          "id": "D",
+          "text": "实习生"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "露佩说自己真正想当教练。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "coach",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "smooth"
+        },
+        {
+          "id": "B",
+          "text": "soothe"
+        },
+        {
+          "id": "C",
+          "text": "soon"
+        },
+        {
+          "id": "D",
+          "text": "suit"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "露佩一见面就说自己是来安抚费迪南的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm here to soothe you now.",
+        "answer": "soothe",
+        "start_char": 12,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 1722470,
+        "end_ms": 1723888
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "report"
+        },
+        {
+          "id": "B",
+          "text": "repeat"
+        },
+        {
+          "id": "C",
+          "text": "regret"
+        },
+        {
+          "id": "D",
+          "text": "reject"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "老朋友看到费迪南长大了，后悔曾经取笑他。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Suddenly I regret every time\nI called you weirdo.",
+        "answer": "regret",
+        "start_char": 11,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 1914746,
+        "end_ms": 1916956
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“慢慢来，先深吸一口气。”Take a deep ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "break"
+        },
+        {
+          "id": "B",
+          "text": "breath"
+        },
+        {
+          "id": "C",
+          "text": "bowl"
+        },
+        {
+          "id": "D",
+          "text": "branch"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "take a deep breath 指深吸一口气。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我要当你的教练。”I’m going to ___ your coach.",
+      "options": [
+        {
+          "id": "A",
+          "text": "was"
+        },
+        {
+          "id": "B",
+          "text": "am"
+        },
+        {
+          "id": "C",
+          "text": "being"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "going to 后接动词原形 be。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“让我给你介绍一位新朋友。”Let me ___ you to a new friend.",
+      "options": [
+        {
+          "id": "A",
+          "text": "introduce"
+        },
+        {
+          "id": "B",
+          "text": "introduces"
+        },
+        {
+          "id": "C",
+          "text": "introduced"
+        },
+        {
+          "id": "D",
+          "text": "introducing"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "let me 后用原形 introduce。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "soothe：安抚。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "soothe",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "soothe",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 soothe 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "安抚"
+        },
+        {
+          "id": "B",
+          "text": "山羊"
+        },
+        {
+          "id": "C",
+          "text": "一次呼吸"
+        },
+        {
+          "id": "D",
+          "text": "让自己平静下来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "soothe：安抚。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00011": [
+      {
+        "word_id": "w01",
+        "surface": "goat",
+        "start_char": 16,
+        "end_char": 20
+      }
+    ],
+    "cue_00021": [
+      {
+        "word_id": "w02",
+        "surface": "soothe",
+        "start_char": 12,
+        "end_char": 18
+      }
+    ],
+    "cue_00023": [
+      {
+        "word_id": "w03",
+        "surface": "breaths",
+        "start_char": 29,
+        "end_char": 36
+      }
+    ],
+    "cue_00047": [
+      {
+        "word_id": "w05",
+        "surface": "misunderstanding",
+        "start_char": 20,
+        "end_char": 36
+      }
+    ],
+    "cue_00060": [
+      {
+        "word_id": "w06",
+        "surface": "coach",
+        "start_char": 27,
+        "end_char": 32
+      }
+    ],
+    "cue_00074": [
+      {
+        "word_id": "w07",
+        "surface": "talent",
+        "start_char": 14,
+        "end_char": 20
+      }
+    ],
+    "cue_00095": [
+      {
+        "word_id": "w08",
+        "surface": "introduce",
+        "start_char": 7,
+        "end_char": 16
+      }
+    ],
+    "cue_00108": [
+      {
+        "word_id": "w10",
+        "surface": "regret",
+        "start_char": 11,
+        "end_char": 17
+      }
+    ]
+  }
+}
