@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a3b61ce782a5640d800b20268894a02232830c7e432e8194a4abd048283bb24a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb62211-ep18",
+      "title_zh": "一条新的道路",
+      "title_en": "A New Path",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+      "duration_seconds": 6224,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-62211"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/banvlynn.json",
+        "sha256": "3386deafbd2d410d1b72c80014a5f4eae0abb7326cba5f6fa2245d3e2b0dea48",
+        "count": 1849
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yuohteer.json",
+        "sha256": "4ef4f68a847e1743ece79336be228db72441a5e4c4449589358c4257ea0e15f5",
+        "count": 1340
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a3b61ce782a5640d800b20268894a02232830c7e432e8194a4abd048283bb24a",
+  "course_id": "vs-film-tmdb62211-ep18",
+  "source_sha256": "9256495968d61ca4c8661bb4efd39bea0b7fa09d4ef01930abf89b706423f344",
+  "cefr": "A2",
+  "title_zh": "一条新的道路",
+  "title_en": "A New Path",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-62211",
+  "series_id": "film-tmdb62211",
+  "series_title_zh": "怪兽大学",
+  "series_title_en": "Monsters University",
+  "episode_number": 18,
+  "segment_start_ms": 5256880,
+  "segment_end_ms": 5661520,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00038": "答应我，以后一直保持联系。",
+    "cue_00044": "你是了不起的麦克·瓦佐斯基，总会想出办法的。",
+    "cue_00058": "是你和院长谈成了约定。",
+    "cue_00059": "你把一支看似毫无希望的队伍带成了冠军。",
+    "cue_00063": "你完成了学校有史以来最大的一次惊吓！",
+    "cue_00068": "但你无所畏惧。",
+    "cue_00074": "看来你俩又上头版了。",
+    "cue_00085": "他们的收发室一直在招人。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "keep in touch",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "保持联系",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "keep in touch",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "keep in touch"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "come up with",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "想出",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "come up with",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come up with"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "make a deal",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "达成约定",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "made the deal",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "hopeless",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "看似毫无希望的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "hopeless",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hopeless",
+        "frq_rank": 7926,
+        "bnc_rank": 6390
+      },
+      "phonetic": "'hәuplis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7926,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "champion",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "冠军",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "champions",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "champion",
+        "frq_rank": 2758,
+        "bnc_rank": 1938
+      },
+      "phonetic": "'tʃæmpiәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2758,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "pull off",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "成功完成一件难事",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00063",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "surface": "pulled off",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pull off"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "fearless",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "无畏的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00068",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "surface": "fearless",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fearless",
+        "frq_rank": 11481,
+        "bnc_rank": 14216
+      },
+      "phonetic": "'fiәlis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 11481,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "front page",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "头版",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00074",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "surface": "front page",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "front page"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "hire",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "招人；雇用",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00085",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "surface": "hiring",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hire",
+        "frq_rank": 1491,
+        "bnc_rank": 3488
+      },
+      "phonetic": "haiә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1491,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "mailroom",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "收发室",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00085",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "surface": "mailroom",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mailroom",
+        "frq_rank": 27387
+      },
+      "phonetic": "'meɪlru:m",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 27387,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "explanation_zh": "made 是 make 的过去式，毛怪回顾麦克此前和院长达成的约定。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "explanation_zh": "You’ll 是 You will 的缩写，毛怪预期麦克将来会想出办法。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w05",
+        "w08",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "hopeless",
+          "zh": "看似毫无希望的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "champion",
+          "zh": "冠军"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "front page",
+          "zh": "头版"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "mailroom",
+          "zh": "收发室"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "分别前，麦克希望朋友们 keep in touch。他希望什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家以后继续联系"
+        },
+        {
+          "id": "B",
+          "text": "大家今天换个寝室"
+        },
+        {
+          "id": "C",
+          "text": "大家回去再打一场比赛"
+        },
+        {
+          "id": "D",
+          "text": "大家把旧课本寄回来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "keep in touch 可以指分别后还常交流。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "毛怪说麦克 pulled off 了连学校都从没见过的一场惊吓。他在肯定什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "麦克把事情推给别人"
+        },
+        {
+          "id": "B",
+          "text": "麦克差点把事忘了"
+        },
+        {
+          "id": "C",
+          "text": "麦克成功做成了困难的事"
+        },
+        {
+          "id": "D",
+          "text": "麦克很快从公交车上下来了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "pull off 表示本来不容易，却成功完成。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "疲劳的"
+        },
+        {
+          "id": "B",
+          "text": "没耐心的"
+        },
+        {
+          "id": "C",
+          "text": "无所畏惧的"
+        },
+        {
+          "id": "D",
+          "text": "不诚实的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "毛怪说麦克也许不吓人，但他敢面对困难。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fearless",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "champions"
+        },
+        {
+          "id": "B",
+          "text": "challenges"
+        },
+        {
+          "id": "C",
+          "text": "changes"
+        },
+        {
+          "id": "D",
+          "text": "chances"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "毛怪说麦克把原来不被看好的队伍带成了冠军。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You took a hopeless team\nand made them champions.",
+        "answer": "champions",
+        "start_char": 39,
+        "end_char": 48
+      },
+      "clip": {
+        "start_ms": 5470120,
+        "end_ms": 5472600
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "mailroom"
+        },
+        {
+          "id": "B",
+          "text": "classroom"
+        },
+        {
+          "id": "C",
+          "text": "newsroom"
+        },
+        {
+          "id": "D",
+          "text": "workroom"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "毛怪说公司收发室经常招人。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "They're always hiring in the mailroom.",
+        "answer": "mailroom",
+        "start_char": 29,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 5566440,
+        "end_ms": 5568440
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“他最后想出了一个好办法。”He finally ___ a good idea.",
+      "options": [
+        {
+          "id": "A",
+          "text": "ran out of"
+        },
+        {
+          "id": "B",
+          "text": "came up with"
+        },
+        {
+          "id": "C",
+          "text": "went back to"
+        },
+        {
+          "id": "D",
+          "text": "looked away from"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "come up with an idea 表示想出办法，过去式使用 came。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“他们昨天达成了约定。”They ___ a deal yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "makes"
+        },
+        {
+          "id": "B",
+          "text": "make"
+        },
+        {
+          "id": "C",
+          "text": "making"
+        },
+        {
+          "id": "D",
+          "text": "made"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "yesterday 指过去，make 的过去式是 made。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你会想出办法的。”You’ll ___ up with something.",
+      "options": [
+        {
+          "id": "A",
+          "text": "come"
+        },
+        {
+          "id": "B",
+          "text": "comes"
+        },
+        {
+          "id": "C",
+          "text": "came"
+        },
+        {
+          "id": "D",
+          "text": "coming"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "will 后使用动词原形 come。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "fearless：无畏的。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "fearless",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fearless",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 fearless 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "无畏的"
+        },
+        {
+          "id": "B",
+          "text": "保持联系"
+        },
+        {
+          "id": "C",
+          "text": "想出"
+        },
+        {
+          "id": "D",
+          "text": "达成约定"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "fearless：无畏的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00059": [
+      {
+        "word_id": "w04",
+        "surface": "hopeless",
+        "start_char": 11,
+        "end_char": 19
+      }
+    ],
+    "cue_00068": [
+      {
+        "word_id": "w07",
+        "surface": "fearless",
+        "start_char": 12,
+        "end_char": 20
+      }
+    ],
+    "cue_00085": [
+      {
+        "word_id": "w09",
+        "surface": "hiring",
+        "start_char": 15,
+        "end_char": 21
+      }
+    ]
+  }
+}

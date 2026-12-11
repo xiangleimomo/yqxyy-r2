@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "7cbb7d34ec0d17d862a39a3b2e4aaac2c085a59190d2784cefd254018ff4216f",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb62211-ep16",
+      "title_zh": "湖边的真心话",
+      "title_en": "An Honest Talk by the Lake",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+      "duration_seconds": 6224,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-62211"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/banvlynn.json",
+        "sha256": "3386deafbd2d410d1b72c80014a5f4eae0abb7326cba5f6fa2245d3e2b0dea48",
+        "count": 1849
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yuohteer.json",
+        "sha256": "4ef4f68a847e1743ece79336be228db72441a5e4c4449589358c4257ea0e15f5",
+        "count": 1340
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "7cbb7d34ec0d17d862a39a3b2e4aaac2c085a59190d2784cefd254018ff4216f",
+  "course_id": "vs-film-tmdb62211-ep16",
+  "source_sha256": "1bdc6f90398c3c773851fe36c7a283a9243d3a20e61ab0373bccf0a52c9d8eac",
+  "cefr": "A2",
+  "title_zh": "湖边的真心话",
+  "title_en": "An Honest Talk by the Lake",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-62211",
+  "series_id": "film-tmdb62211",
+  "series_title_zh": "怪兽大学",
+  "series_title_en": "Monsters University",
+  "episode_number": 16,
+  "segment_start_ms": 4702100,
+  "segment_end_ms": 4981160,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00036": "女人：孩子们说在小木屋里看见了什么东西。",
+    "cue_00037": "——她们叫它外星人。——它就是！",
+    "cue_00053": "来吧，伙计，我们先带你离开这儿。",
+    "cue_00054": "全是我的错。对不起。",
+    "cue_00067": "你可以一再把事情搞砸，",
+    "cue_00073": "就是那个被赶出专业的萨利文，",
+    "cue_00074": "那个怕让大家失望，",
+    "cue_00076": "还说了谎。",
+    "cue_00081": "我其实非常害怕。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "cabin",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小木屋",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "cabin",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cabin",
+        "frq_rank": 3152,
+        "bnc_rank": 4831
+      },
+      "phonetic": "'kæbin",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3152,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "alien",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "外星人",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "alien",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "alien",
+        "frq_rank": 3977,
+        "bnc_rank": 5998
+      },
+      "phonetic": "'eiljәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3977,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "get out of here",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "离开这里",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00053",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "surface": "get you out of here",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "fault",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "过错",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "fault",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fault",
+        "frq_rank": 2849,
+        "bnc_rank": 2076
+      },
+      "phonetic": "fɒ:lt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2849,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "be scared of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "害怕",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00055",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "surface": "weren't scared of",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "be scared of"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "calm down",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "冷静下来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "calm down",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "calm down"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "mess up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "搞砸；出错",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00067",
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "surface": "mess up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mess up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "get kicked out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "被逐出",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00073",
+      "cue_ids": [
+        "cue_00073"
+      ],
+      "surface": "got kicked out",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "let someone down",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "让别人失望",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00074",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "surface": "let everyone down",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "terrified",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "非常害怕的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00081",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "surface": "terrified",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "terrified",
+        "frq_rank": 9546,
+        "bnc_rank": 6069
+      },
+      "phonetic": "'terifaid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 9546,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "explanation_zh": "麦克用 Don’t 加原形 do，直接请对方不要继续这样做。",
+      "pattern": "Don’t + 动词原形"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "explanation_zh": "lied 是 lie 表示“说谎”时的过去式；毛怪承认比赛时说了谎。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "cabin",
+          "zh": "小木屋"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "alien",
+          "zh": "外星人"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "fault",
+          "zh": "过错"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "terrified",
+          "zh": "非常害怕的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克说毛怪可以 mess up over and over again。这里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一直保持好成绩"
+        },
+        {
+          "id": "B",
+          "text": "一再搞砸事情"
+        },
+        {
+          "id": "C",
+          "text": "一再帮同学忙"
+        },
+        {
+          "id": "D",
+          "text": "不停地离开课堂"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "mess up 指出差错、把事情弄糟。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "毛怪担心会 let everyone down。他具体担心什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让大家失去平衡"
+        },
+        {
+          "id": "B",
+          "text": "把大家留在房间里"
+        },
+        {
+          "id": "C",
+          "text": "让大家失望"
+        },
+        {
+          "id": "D",
+          "text": "让大家等一个晚上"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "let someone down 是让某人失望，不是字面上的“往下放”。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "非常疲惫的"
+        },
+        {
+          "id": "B",
+          "text": "十分害怕的"
+        },
+        {
+          "id": "C",
+          "text": "特别自豪的"
+        },
+        {
+          "id": "D",
+          "text": "感到惊喜的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "毛怪承认自己表面很勇敢，实际上常常非常害怕。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "terrified",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fall"
+        },
+        {
+          "id": "B",
+          "text": "fault"
+        },
+        {
+          "id": "C",
+          "text": "force"
+        },
+        {
+          "id": "D",
+          "text": "form"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "毛怪说这全是他的错。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "This is all my fault. I'm sorry.",
+        "answer": "fault",
+        "start_char": 15,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 4871400,
+        "end_ms": 4874280
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "got locked out"
+        },
+        {
+          "id": "B",
+          "text": "got left out"
+        },
+        {
+          "id": "C",
+          "text": "got kicked out"
+        },
+        {
+          "id": "D",
+          "text": "got called out"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "毛怪承认他也曾被逐出惊吓学专业。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00073"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The one who got kicked out\nof the program,",
+        "answer": "got kicked out",
+        "start_char": 12,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 4930120,
+        "end_ms": 4931440
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "朋友情绪很激动，你请他冷静：Please ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "calm down"
+        },
+        {
+          "id": "B",
+          "text": "move on"
+        },
+        {
+          "id": "C",
+          "text": "cheer up"
+        },
+        {
+          "id": "D",
+          "text": "talk back"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "calm down 指使情绪平静下来。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“别这样做。”Don’t ___ that.",
+      "options": [
+        {
+          "id": "A",
+          "text": "done"
+        },
+        {
+          "id": "B",
+          "text": "doing"
+        },
+        {
+          "id": "C",
+          "text": "does"
+        },
+        {
+          "id": "D",
+          "text": "do"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "Don’t 和原形 do 构成否定祈使句。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我昨天说谎了。”I ___ yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lying"
+        },
+        {
+          "id": "B",
+          "text": "lied"
+        },
+        {
+          "id": "C",
+          "text": "lies"
+        },
+        {
+          "id": "D",
+          "text": "lie"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "yesterday 表示过去，lie 表示说谎时的过去式是 lied。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "terrified：非常害怕的。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "terrified",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "terrified",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 terrified 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "非常害怕的"
+        },
+        {
+          "id": "B",
+          "text": "小木屋"
+        },
+        {
+          "id": "C",
+          "text": "外星人"
+        },
+        {
+          "id": "D",
+          "text": "离开这里"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "terrified：非常害怕的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00036": [
+      {
+        "word_id": "w01",
+        "surface": "cabin",
+        "start_char": 47,
+        "end_char": 52
+      }
+    ],
+    "cue_00037": [
+      {
+        "word_id": "w02",
+        "surface": "alien",
+        "start_char": 23,
+        "end_char": 28
+      }
+    ],
+    "cue_00054": [
+      {
+        "word_id": "w04",
+        "surface": "fault",
+        "start_char": 15,
+        "end_char": 20
+      }
+    ],
+    "cue_00081": [
+      {
+        "word_id": "w10",
+        "surface": "terrified",
+        "start_char": 4,
+        "end_char": 13
+      }
+    ]
+  }
+}

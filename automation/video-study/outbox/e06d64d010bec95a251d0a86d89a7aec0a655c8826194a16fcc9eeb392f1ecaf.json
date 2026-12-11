@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e06d64d010bec95a251d0a86d89a7aec0a655c8826194a16fcc9eeb392f1ecaf",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb62211-ep17",
+      "title_zh": "合作回到怪兽世界",
+      "title_en": "Working Together to Get Home",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+      "duration_seconds": 6224,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-62211"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/banvlynn.json",
+        "sha256": "3386deafbd2d410d1b72c80014a5f4eae0abb7326cba5f6fa2245d3e2b0dea48",
+        "count": 1849
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yuohteer.json",
+        "sha256": "4ef4f68a847e1743ece79336be228db72441a5e4c4449589358c4257ea0e15f5",
+        "count": 1340
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e06d64d010bec95a251d0a86d89a7aec0a655c8826194a16fcc9eeb392f1ecaf",
+  "course_id": "vs-film-tmdb62211-ep17",
+  "source_sha256": "d23880a240b9493ed63e10579a6847ef9b51ecbb77719b548750e81aeae69733",
+  "cefr": "A2",
+  "title_zh": "合作回到怪兽世界",
+  "title_en": "Working Together to Get Home",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-62211",
+  "series_id": "film-tmdb62211",
+  "series_title_zh": "怪兽大学",
+  "series_title_en": "Monsters University",
+  "episode_number": 17,
+  "segment_start_ms": 4981160,
+  "segment_end_ms": 5256880,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00015": "护林员：他被堵住了！",
+    "cue_00019": "在有关部门来之前，这扇门不能通电！",
+    "cue_00026": "如果能吓到他们，我是说真把他们吓到，",
+    "cue_00027": "就能从这边产生足够的尖叫能源，给门供电！",
+    "cue_00031": "他们是大人，我做不到。",
+    "cue_00032": "你做得到。照我说的做就行。",
+    "cue_00051": "——接下来呢？——第二阶段。",
+    "cue_00059": "男护林员：呼叫增援。",
+    "cue_00060": "护林员：北边需要支援。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "corner",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "逼得无处可逃",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "cornered",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "corner",
+        "frq_rank": 1127,
+        "bnc_rank": 1104
+      },
+      "phonetic": "'kɒ:nә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1127,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "authorities",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "当局；有关部门",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "authorities",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "authorities"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "get out of here",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "离开这里",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "get out of here",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "generate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "产生",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "generate",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "generate",
+        "frq_rank": 1692,
+        "bnc_rank": 1716
+      },
+      "phonetic": "'dʒenәreit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1692,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "power",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "给……供电",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "power",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "power",
+        "frq_rank": 271,
+        "bnc_rank": 225
+      },
+      "phonetic": "'pauә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 271,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "adult",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "成年人",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "adults",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "adult",
+        "frq_rank": 969,
+        "bnc_rank": 1236
+      },
+      "phonetic": "'ædʌlt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 969,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "follow my lead",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "照我说的做",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "follow my lead",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "phase",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "阶段",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "Phase",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "phase",
+        "frq_rank": 2244,
+        "bnc_rank": 1682
+      },
+      "phonetic": "feiz",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2244,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "backup",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "增援；支援",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "backup",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "backup",
+        "frq_rank": 5476,
+        "bnc_rank": 15901
+      },
+      "phonetic": "'bækʌp",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5476,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "assistance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "协助",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00060",
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "surface": "Assistance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "assistance",
+        "frq_rank": 2081,
+        "bnc_rank": 2096
+      },
+      "phonetic": "ә'sistәns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2081,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "explanation_zh": "If we scare them 是条件；下一句 we could... 说满足条件后可能实现的结果。",
+      "pattern": "If + 条件，主语 + could + 动词原形"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "explanation_zh": "Just follow... 从原形 follow 开始，是麦克给队友的直接指示。",
+      "pattern": "动词原形 + 其他成分"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w06",
+        "w08",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "authorities",
+          "zh": "当局；有关部门"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "adult",
+          "zh": "成年人"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "phase",
+          "zh": "阶段"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "assistance",
+          "zh": "协助"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克让毛怪 follow my lead，毛怪该怎么办？",
+      "options": [
+        {
+          "id": "A",
+          "text": "马上把书还给麦克"
+        },
+        {
+          "id": "B",
+          "text": "按麦克的指挥或示范做"
+        },
+        {
+          "id": "C",
+          "text": "叫麦克自己离开"
+        },
+        {
+          "id": "D",
+          "text": "另找一位领路人"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "follow someone’s lead 表示听从对方的带领或照对方的做法。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "人们喊 He’s cornered，意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他躲在一条宽阔的大路上"
+        },
+        {
+          "id": "B",
+          "text": "他正在找树林"
+        },
+        {
+          "id": "C",
+          "text": "他被逼得没有退路"
+        },
+        {
+          "id": "D",
+          "text": "他跑到大家前面了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "corner 作动词时，指把人或动物逼进无法逃走的地方。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "增援"
+        },
+        {
+          "id": "B",
+          "text": "钥匙"
+        },
+        {
+          "id": "C",
+          "text": "地图"
+        },
+        {
+          "id": "D",
+          "text": "路灯"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "搜寻者请求对讲机另一端派人来支援。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "backup",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "generally"
+        },
+        {
+          "id": "B",
+          "text": "generate"
+        },
+        {
+          "id": "C",
+          "text": "graduate"
+        },
+        {
+          "id": "D",
+          "text": "operate"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "麦克推测大人的尖叫声能产生力量。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "we could generate enough scream\nto power the door from this side!",
+        "answer": "generate",
+        "start_char": 9,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 5065120,
+        "end_ms": 5067920
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Face"
+        },
+        {
+          "id": "B",
+          "text": "Place"
+        },
+        {
+          "id": "C",
+          "text": "Phase"
+        },
+        {
+          "id": "D",
+          "text": "Space"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "麦克说该进行计划的第二阶段了。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-Now what?\n-Phase two.",
+        "answer": "Phase",
+        "start_char": 12,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 5131680,
+        "end_ms": 5133280
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“用尖叫能源给门供电。”Use scream energy to ___ the door.",
+      "options": [
+        {
+          "id": "A",
+          "text": "form"
+        },
+        {
+          "id": "B",
+          "text": "close"
+        },
+        {
+          "id": "C",
+          "text": "power"
+        },
+        {
+          "id": "D",
+          "text": "carry"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "power 作动词表示供能或供电。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“如果我们合作，也许就能完成任务。”___ we work together, we could finish the job.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Although"
+        },
+        {
+          "id": "B",
+          "text": "Because of"
+        },
+        {
+          "id": "C",
+          "text": "If"
+        },
+        {
+          "id": "D",
+          "text": "Before to"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "If 引出可能实现的条件。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "哪一句直接请求别人跟随你的指示？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I follow your lead."
+        },
+        {
+          "id": "B",
+          "text": "Follow my lead, please."
+        },
+        {
+          "id": "C",
+          "text": "You followed my lead."
+        },
+        {
+          "id": "D",
+          "text": "We often follow him."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "祈使句可直接以原形 Follow 开头。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "generate：产生。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "generate",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "generate",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 generate 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "产生"
+        },
+        {
+          "id": "B",
+          "text": "逼得无处可逃"
+        },
+        {
+          "id": "C",
+          "text": "当局；有关部门"
+        },
+        {
+          "id": "D",
+          "text": "离开这里"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "generate：产生。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00015": [
+      {
+        "word_id": "w01",
+        "surface": "cornered",
+        "start_char": 15,
+        "end_char": 23
+      }
+    ],
+    "cue_00027": [
+      {
+        "word_id": "w04",
+        "surface": "generate",
+        "start_char": 9,
+        "end_char": 17
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w06",
+        "surface": "adults",
+        "start_char": 8,
+        "end_char": 14
+      }
+    ],
+    "cue_00051": [
+      {
+        "word_id": "w08",
+        "surface": "Phase",
+        "start_char": 12,
+        "end_char": 17
+      }
+    ],
+    "cue_00059": [
+      {
+        "word_id": "w09",
+        "surface": "backup",
+        "start_char": 22,
+        "end_char": 28
+      }
+    ],
+    "cue_00060": [
+      {
+        "word_id": "w10",
+        "surface": "Assistance",
+        "start_char": 15,
+        "end_char": 25
+      }
+    ]
+  }
+}
