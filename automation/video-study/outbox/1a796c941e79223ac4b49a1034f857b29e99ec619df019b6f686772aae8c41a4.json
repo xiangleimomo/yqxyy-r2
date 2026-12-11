@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1a796c941e79223ac4b49a1034f857b29e99ec619df019b6f686772aae8c41a4",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb9806-ep01",
+      "title_zh": "超人也有另一重身份",
+      "title_en": "A Secret Identity",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+      "duration_seconds": 6451,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-9806"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ncwshuos.json",
+        "sha256": "a5ddcec65c086adddbb19c49a1b117008ce78a6b2f115e09577da957e63d0428",
+        "count": 1600
+      },
+      "zh": {
+        "url": "https://u.pone.rs/etiiqvli.json",
+        "sha256": "dc0441e1be0db4d585cde090ece457596a60435ee825423672e0fe6bcf9ffdda",
+        "count": 1235
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1a796c941e79223ac4b49a1034f857b29e99ec619df019b6f686772aae8c41a4",
+  "course_id": "vs-film-tmdb9806-ep01",
+  "source_sha256": "654fce1fcaca5f9de69e6ec7bd65628bfd29ed30cb7e5755e51b22458ff3cfac",
+  "cefr": "B1",
+  "title_zh": "超人也有另一重身份",
+  "title_en": "A Secret Identity",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-9806",
+  "series_id": "film-tmdb9806",
+  "series_title_zh": "超人总动员",
+  "series_title_en": "The Incredibles",
+  "episode_number": 1,
+  "segment_start_ms": 25640,
+  "segment_end_ms": 357140,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00008": "每个超级英雄都有不公开的身份。",
+    "cue_00009": "我还没见过哪一位超人没有。",
+    "cue_00016": "她们觉得那样会增进关系什么的。",
+    "cue_00023": "就那么一小会儿。我觉得自己像个打扫卫生的人。",
+    "cue_00024": "「我才收拾完这一团乱。」",
+    "cue_00030": "安定下来？开玩笑吧？",
+    "cue_00031": "我现在可是状态最好的时候！",
+    "cue_00033": "把拯救世界的事留给男人来做？",
+    "cue_00034": "我可不这么想。",
+    "cue_00041": "神奇超人！",
+    "cue_00042": "怎么了，太太？",
+    "cue_00043": "我的猫小喳喳不肯下来。",
+    "cue_00059": "酷！准备出动！",
+    "cue_00060": "什么……",
+    "cue_00061": "你是哪位？",
+    "cue_00062": "我是神奇小子。",
+    "cue_00081": "没事，我逮住他了。",
+    "cue_00082": "当然啦，你已经逮住他了。",
+    "cue_00084": "他的注意力都在我身上。",
+    "cue_00085": "我就借这个机会做好我的工作。",
+    "cue_00086": "是我的工作吧。",
+    "cue_00087": "你说声谢谢就行了。",
+    "cue_00092": "嗯，我们可以把功劳算在两人头上。",
+    "cue_00093": "我总是单独行动。",
+    "cue_00101": "嘿，神奇超人！",
+    "cue_00102": "嘿，寒冰侠！",
+    "cue_00103": "你不是该准备一下了吗？",
+    "cue_00104": "我还有时间。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "secret identity",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "不公开的身份",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "secret identity",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "压力",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "pressure",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pressure",
+        "frq_rank": 765,
+        "bnc_rank": 687
+      },
+      "phonetic": "'preʃә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 765,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "supermarket",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "超市",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "supermarket",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "supermarket",
+        "frq_rank": 4682,
+        "bnc_rank": 4087
+      },
+      "phonetic": "'sju:pәmɑ:kit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4682,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "strengthen",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "加强；增进",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "strengthen",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "strengthen",
+        "frq_rank": 3074,
+        "bnc_rank": 2706
+      },
+      "phonetic": "'streŋθәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3074,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "jeopardy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "危险",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "jeopardy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "jeopardy",
+        "frq_rank": 8398,
+        "bnc_rank": 11530
+      },
+      "phonetic": "'dʒepәdi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8398,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "raise a family",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "养育家人",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "raise a family",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "raise a family"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "settle down",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "安定下来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "Settle down",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "settle down"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "fan club",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "粉丝俱乐部",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "fan club",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fan club"
+      },
+      "phonetic": "fæn klʌb",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "flexible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "灵活的",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00095",
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "surface": "flexible",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "flexible",
+        "frq_rank": 4227,
+        "bnc_rank": 3127
+      },
+      "phonetic": "'fleksәbl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4227,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "who doesn’t 修饰前面的 one，指「没有秘密身份的那样一位超人」。who 在从句中作主语。",
+      "pattern": "指人的名词或代词 + who + 谓语"
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "explanation_zh": "you’ve done = you have done，表示又成功帮上忙了，结果就在眼前。",
+      "pattern": "主语 + have/has + 过去分词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "pressure",
+          "zh": "压力"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "supermarket",
+          "zh": "超市"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "fan club",
+          "zh": "粉丝俱乐部"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "flexible",
+          "zh": "灵活的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "采访中问 Do you have a secret identity? 他想知道什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "超人有没有不公开的身份"
+        },
+        {
+          "id": "B",
+          "text": "超人会不会签名"
+        },
+        {
+          "id": "C",
+          "text": "超人去哪买东西"
+        },
+        {
+          "id": "D",
+          "text": "超人希望有多少粉丝"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "secret identity 指不让别人知道的另一重身份。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "采访的人提到 settle down。这里的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "临时坐下休息"
+        },
+        {
+          "id": "B",
+          "text": "过安定下来的生活"
+        },
+        {
+          "id": "C",
+          "text": "把房间整理干净"
+        },
+        {
+          "id": "D",
+          "text": "在婚礼上请大家安静"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "采访在谈日常生活和家庭，settle down 在这里是安定下来。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "忘记"
+        },
+        {
+          "id": "B",
+          "text": "削弱"
+        },
+        {
+          "id": "C",
+          "text": "加强"
+        },
+        {
+          "id": "D",
+          "text": "隔开"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "寒冰侠说有人会借分享秘密身份来促进彼此的关系。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "strengthen",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "raise a family"
+        },
+        {
+          "id": "B",
+          "text": "make a plan"
+        },
+        {
+          "id": "C",
+          "text": "join a team"
+        },
+        {
+          "id": "D",
+          "text": "visit a friend"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "神奇超人谈到过简单生活、养育家人的想法。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Relax a little\nand raise a family.",
+        "answer": "raise a family",
+        "start_char": 19,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 107080,
+        "end_ms": 109480
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fan club"
+        },
+        {
+          "id": "B",
+          "text": "school team"
+        },
+        {
+          "id": "C",
+          "text": "sports club"
+        },
+        {
+          "id": "D",
+          "text": "police station"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "神奇超人认出这是粉丝俱乐部里的小孩。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You're that kid\nfrom the fan club.",
+        "answer": "fan club",
+        "start_char": 25,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 247360,
+        "end_ms": 249640
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "If our first plan doesn’t work, we can try another. We need to be ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "quiet"
+        },
+        {
+          "id": "B",
+          "text": "famous"
+        },
+        {
+          "id": "C",
+          "text": "flexible"
+        },
+        {
+          "id": "D",
+          "text": "late"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "愿意随情况改变计划，就是灵活。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00095"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I don’t know anyone ___ has a second identity.",
+      "options": [
+        {
+          "id": "A",
+          "text": "when"
+        },
+        {
+          "id": "B",
+          "text": "who"
+        },
+        {
+          "id": "C",
+          "text": "where"
+        },
+        {
+          "id": "D",
+          "text": "what"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "先行词 anyone 指人，从句缺主语，用 who。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "You’ve ___ it again!",
+      "options": [
+        {
+          "id": "A",
+          "text": "did"
+        },
+        {
+          "id": "B",
+          "text": "does"
+        },
+        {
+          "id": "C",
+          "text": "doing"
+        },
+        {
+          "id": "D",
+          "text": "done"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "You’ve 是 You have，后接过去分词 done。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "flexible：灵活的。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "flexible",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "flexible",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 flexible 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "灵活的"
+        },
+        {
+          "id": "B",
+          "text": "不公开的身份"
+        },
+        {
+          "id": "C",
+          "text": "压力"
+        },
+        {
+          "id": "D",
+          "text": "超市"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "flexible：灵活的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00010": [
+      {
+        "word_id": "w02",
+        "surface": "pressure",
+        "start_char": 14,
+        "end_char": 22
+      }
+    ],
+    "cue_00012": [
+      {
+        "word_id": "w03",
+        "surface": "supermarket",
+        "start_char": 30,
+        "end_char": 41
+      }
+    ],
+    "cue_00016": [
+      {
+        "word_id": "w04",
+        "surface": "strengthen",
+        "start_char": 12,
+        "end_char": 22
+      }
+    ],
+    "cue_00021": [
+      {
+        "word_id": "w05",
+        "surface": "jeopardy",
+        "start_char": 33,
+        "end_char": 41
+      }
+    ],
+    "cue_00095": [
+      {
+        "word_id": "w09",
+        "surface": "flexible",
+        "start_char": 0,
+        "end_char": 8
+      }
+    ]
+  }
+}
