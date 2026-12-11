@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "979f864003c67f19503364462ed953bb34a4bed62d30adc0711d9c9f82a0d69e",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep12",
+      "title_zh": "果酱和新点子",
+      "title_en": "Jam and New Ideas",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "979f864003c67f19503364462ed953bb34a4bed62d30adc0711d9c9f82a0d69e",
+  "course_id": "vs-film-tmdb522478-ep12",
+  "source_sha256": "5df1ee85626abec4a72a90d91d34e6bac5c57df6b150e9f56051012c23f2179a",
+  "cefr": "A2",
+  "title_zh": "果酱和新点子",
+  "title_en": "Jam and New Ideas",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 12,
+  "segment_start_ms": 3098905,
+  "segment_end_ms": 3527602,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00003": "我想听听大家的真心话，好吗？",
+    "cue_00004": "有话直说。我得知道实情，不过……",
+    "cue_00010": "你都把他们拓展到外太空去了。",
+    "cue_00015": "果酱罐。",
+    "cue_00032": "手电筒。",
+    "cue_00044": "我嗓子哑了。",
+    "cue_00057": "比娅这边也遇到了新机会。",
+    "cue_00130": "我好不容易才取得点成绩，我决心把它守住。",
+    "cue_00131": "你要是能支持我，别背着我去做决定，好吗？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "honest",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "诚实的；坦率的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "honest",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "honest",
+        "frq_rank": 2530,
+        "bnc_rank": 2681
+      },
+      "phonetic": "'ɒnist",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2530,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "opinion",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "意见",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "opinions",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "opinion",
+        "frq_rank": 1124,
+        "bnc_rank": 1067
+      },
+      "phonetic": "ә'pinjәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1124,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "hold back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "有所保留；不把话说出来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "hold back",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hold back"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "outer space",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "外太空",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "outer space",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "outer space"
+      },
+      "phonetic": "ˈautə speis",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "jam jar",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "果酱罐",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "Jam jars",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "jam jar"
+      },
+      "phonetic": "dʒæm dʒɑ:",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "flashlight",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "手电筒",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "Flashlight",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "flashlight",
+        "frq_rank": 6373,
+        "bnc_rank": 25749
+      },
+      "phonetic": "'flæʃlait",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6373,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "lose your voice",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "嗓子哑了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "lost my voice",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "opportunity",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "机会",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "opportunity",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "opportunity",
+        "frq_rank": 625,
+        "bnc_rank": 618
+      },
+      "phonetic": ".ɒpә'tju:niti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 625,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "determined",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "下定决心的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00130",
+      "cue_ids": [
+        "cue_00130"
+      ],
+      "surface": "determined",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "determined",
+        "frq_rank": 5917,
+        "bnc_rank": 4093
+      },
+      "phonetic": "di'tә:mind",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5917,
+      "frequency_source": "ECDICT:frq",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech",
+      "lexical_match_status": {
+        "exam_tags": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "support",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "支持",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00131",
+      "cue_ids": [
+        "cue_00131"
+      ],
+      "surface": "support",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "support",
+        "frq_rank": 524,
+        "bnc_rank": 481
+      },
+      "phonetic": "sә'pɒ:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 524,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "explanation_zh": "I’ve 是 I have 的缩写，和过去分词 lost 一起表示嗓子已出了问题、现在仍说不出话。",
+      "pattern": "主语 + have/has + 过去分词"
+    },
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00131"
+      ],
+      "explanation_zh": "could please 在这里让请求更委婉，后接动词原形。",
+      "pattern": "Could + 主语 + please + 动词原形？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "opinion",
+          "zh": "意见"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "outer space",
+          "zh": "外太空"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "jam jar",
+          "zh": "果酱罐"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "flashlight",
+          "zh": "手电筒"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "托马斯说 Don’t hold back，是希望大家给意见时怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "别不好意思，尽管说"
+        },
+        {
+          "id": "B",
+          "text": "把果酱先拿走"
+        },
+        {
+          "id": "C",
+          "text": "说得越慢越好"
+        },
+        {
+          "id": "D",
+          "text": "先等半个小时"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "hold back 在这里指克制自己、有话没说。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "比娅说自己 determined to hold on to it，是表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她还没决定"
+        },
+        {
+          "id": "B",
+          "text": "她决心把来之不易的成功守住"
+        },
+        {
+          "id": "C",
+          "text": "她不打算继续工作"
+        },
+        {
+          "id": "D",
+          "text": "她忘了为什么生气"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "be determined to do 表示下定决心做某事。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00130"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "支持"
+        },
+        {
+          "id": "B",
+          "text": "喊叫"
+        },
+        {
+          "id": "C",
+          "text": "出版"
+        },
+        {
+          "id": "D",
+          "text": "想念"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "比娅希望家人支持她，而不是替她作主。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00131"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "support",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jam jars"
+        },
+        {
+          "id": "B",
+          "text": "Jam bars"
+        },
+        {
+          "id": "C",
+          "text": "Jam tarts"
+        },
+        {
+          "id": "D",
+          "text": "Gem jars"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他们提议用果酱罐的样子画太空头盔。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Jam jars.",
+        "answer": "Jam jars",
+        "start_char": 0,
+        "end_char": 8
+      },
+      "clip": {
+        "start_ms": 3138927,
+        "end_ms": 3140258
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flashlight"
+        },
+        {
+          "id": "B",
+          "text": "Floodlight"
+        },
+        {
+          "id": "C",
+          "text": "Flashback"
+        },
+        {
+          "id": "D",
+          "text": "Sky light"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "字幕接下来说明手电筒也可以叫 torch。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Flashlight.",
+        "answer": "Flashlight",
+        "start_char": 0,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 3192231,
+        "end_ms": 3194814
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“说说你的真实看法吧。”Please give me your ___ opinion.",
+      "options": [
+        {
+          "id": "A",
+          "text": "ordinary"
+        },
+        {
+          "id": "B",
+          "text": "empty"
+        },
+        {
+          "id": "C",
+          "text": "honest"
+        },
+        {
+          "id": "D",
+          "text": "awful"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "honest opinion 指真实、坦率的意见。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我的钥匙弄丢了，现在找不到。”I’ve ___ my keys.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lose"
+        },
+        {
+          "id": "B",
+          "text": "loses"
+        },
+        {
+          "id": "C",
+          "text": "losing"
+        },
+        {
+          "id": "D",
+          "text": "lost"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "have 后接过去分词 lost。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“你能支持我吗？”Could you please ___ me?",
+      "options": [
+        {
+          "id": "A",
+          "text": "supports"
+        },
+        {
+          "id": "B",
+          "text": "supported"
+        },
+        {
+          "id": "C",
+          "text": "supporting"
+        },
+        {
+          "id": "D",
+          "text": "support"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "could 后面用动词原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00131"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "support：支持。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "support",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "support",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 support 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "支持"
+        },
+        {
+          "id": "B",
+          "text": "诚实的；坦率的"
+        },
+        {
+          "id": "C",
+          "text": "意见"
+        },
+        {
+          "id": "D",
+          "text": "有所保留；不把话说出来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "support：支持。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00003": [
+      {
+        "word_id": "w01",
+        "surface": "honest",
+        "start_char": 7,
+        "end_char": 13
+      }
+    ],
+    "cue_00032": [
+      {
+        "word_id": "w06",
+        "surface": "Flashlight",
+        "start_char": 0,
+        "end_char": 10
+      }
+    ],
+    "cue_00057": [
+      {
+        "word_id": "w08",
+        "surface": "opportunity",
+        "start_char": 36,
+        "end_char": 47
+      }
+    ],
+    "cue_00130": [
+      {
+        "word_id": "w09",
+        "surface": "determined",
+        "start_char": 42,
+        "end_char": 52
+      }
+    ],
+    "cue_00131": [
+      {
+        "word_id": "w10",
+        "surface": "support",
+        "start_char": 25,
+        "end_char": 32
+      }
+    ]
+  }
+}

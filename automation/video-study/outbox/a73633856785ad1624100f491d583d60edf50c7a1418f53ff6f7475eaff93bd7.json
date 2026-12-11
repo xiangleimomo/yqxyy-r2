@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a73633856785ad1624100f491d583d60edf50c7a1418f53ff6f7475eaff93bd7",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep11",
+      "title_zh": "集市前的争论",
+      "title_en": "Before the Market",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a73633856785ad1624100f491d583d60edf50c7a1418f53ff6f7475eaff93bd7",
+  "course_id": "vs-film-tmdb522478-ep11",
+  "source_sha256": "c934e9bdd8f3399284fd3792470cc760354c70557c91631792bee0c9607d04a0",
+  "cefr": "A2",
+  "title_zh": "集市前的争论",
+  "title_en": "Before the Market",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 11,
+  "segment_start_ms": 2848511,
+  "segment_end_ms": 3098905,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "万一有小孩看到我们呢？他们不会又想领养我们吗？",
+    "cue_00005": "十英镑。——哦。",
+    "cue_00007": "他们把这里叫作农夫集市。",
+    "cue_00009": "看，顶针代表水果，纺锤代表蔬菜。",
+    "cue_00018": "我们想要的东西宝贵得多。",
+    "cue_00022": "我们的目标是果干。",
+    "cue_00034": "而且农夫们总是团结一致，",
+    "cue_00046": "只有他能引起她的注意。",
+    "cue_00052": "他总是买两根香肠，一根给自己，一根给已故的妻子。",
+    "cue_00057": "胡须，别跑题。",
+    "cue_00063": "听起来很复杂。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "adopt",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "领养",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "adopt",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "adopt",
+        "frq_rank": 1632,
+        "bnc_rank": 1157
+      },
+      "phonetic": "ә'dɒpt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1632,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "pound",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "英镑",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "pounds",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pound",
+        "frq_rank": 1306,
+        "bnc_rank": 546
+      },
+      "phonetic": "paund",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1306,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "farmers market",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "农夫集市",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "farmers market",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "fruit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "水果",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "fruits",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fruit",
+        "frq_rank": 1662,
+        "bnc_rank": 1809
+      },
+      "phonetic": "fru:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1662,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "valuable",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "宝贵的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "valuable",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "valuable",
+        "frq_rank": 2605,
+        "bnc_rank": 2236
+      },
+      "phonetic": "'væljuәbl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2605,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "dried fruit",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "果干",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "dried fruit",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dried fruit"
+      },
+      "phonetic": "draid fru:t",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "stick together",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "团结在一起",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00034",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "surface": "stick together",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "stick together"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "attention",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "注意",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "attention",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "attention",
+        "frq_rank": 591,
+        "bnc_rank": 714
+      },
+      "phonetic": "ә'tenʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 591,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "stay focused",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "保持专注",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "stay focused",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "complicated",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "复杂的",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00063",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "surface": "complicated",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "complicated",
+        "frq_rank": 2750,
+        "bnc_rank": 2736
+      },
+      "phonetic": "'kɒmplikeitid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2750,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "explanation_zh": "more valuable 是 valuable 的比较级；far 在前面强调“宝贵得多”。",
+      "pattern": "far + more + 形容词"
+    },
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "explanation_zh": "主语是 he，表示经常做的事，buy 要加 s；always 表示“总是”。",
+      "pattern": "He + always + 动词第三人称单数"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "adopt",
+          "zh": "领养"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "pound",
+          "zh": "英镑"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "valuable",
+          "zh": "宝贵的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "complicated",
+          "zh": "复杂的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "说农夫们 stick together，下一句说他们会互相保护。这说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们都在卖水果"
+        },
+        {
+          "id": "B",
+          "text": "他们会团结互助"
+        },
+        {
+          "id": "C",
+          "text": "他们常常晚到"
+        },
+        {
+          "id": "D",
+          "text": "他们各走各的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "stick together 在这里指团结，不是字面上的粘在一起。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "说某样东西 far more valuable，是说它怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "更常见"
+        },
+        {
+          "id": "B",
+          "text": "不能吃"
+        },
+        {
+          "id": "C",
+          "text": "更有价值"
+        },
+        {
+          "id": "D",
+          "text": "放得更远"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "valuable 指宝贵的；far more 表示“……得多”。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轻松的"
+        },
+        {
+          "id": "B",
+          "text": "凉快的"
+        },
+        {
+          "id": "C",
+          "text": "简短的"
+        },
+        {
+          "id": "D",
+          "text": "复杂的"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "兔子们觉得事情听起来很复杂。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "complicated",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "flower market"
+        },
+        {
+          "id": "B",
+          "text": "farmers market"
+        },
+        {
+          "id": "C",
+          "text": "farm market"
+        },
+        {
+          "id": "D",
+          "text": "famous market"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他们说这个地方叫农夫集市。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "They call it the \"farmers market.\"",
+        "answer": "farmers market",
+        "start_char": 18,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 2864945,
+        "end_ms": 2868438
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "stay focused"
+        },
+        {
+          "id": "B",
+          "text": "stay friends"
+        },
+        {
+          "id": "C",
+          "text": "stand closer"
+        },
+        {
+          "id": "D",
+          "text": "say first"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "巴纳巴斯提醒伙伴别跑题。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Whiskers, stay focused.",
+        "answer": "stay focused",
+        "start_char": 10,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 3014762,
+        "end_ms": 3016469
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“请注意老师接下来说的话。”Please pay ___ to what the teacher says next.",
+      "options": [
+        {
+          "id": "A",
+          "text": "money"
+        },
+        {
+          "id": "B",
+          "text": "attention"
+        },
+        {
+          "id": "C",
+          "text": "a visit"
+        },
+        {
+          "id": "D",
+          "text": "a bill"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "pay attention to 指留意、注意。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“这张老照片宝贵得多。”This old photo is far ___ valuable.",
+      "options": [
+        {
+          "id": "A",
+          "text": "more"
+        },
+        {
+          "id": "B",
+          "text": "most"
+        },
+        {
+          "id": "C",
+          "text": "much"
+        },
+        {
+          "id": "D",
+          "text": "many"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "比较用 more；far 强调比较的程度。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他总是买两根香肠。”He always ___ two sausages.",
+      "options": [
+        {
+          "id": "A",
+          "text": "buy"
+        },
+        {
+          "id": "B",
+          "text": "buying"
+        },
+        {
+          "id": "C",
+          "text": "buys"
+        },
+        {
+          "id": "D",
+          "text": "to buy"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "一般现在时的主语是 he，buy 加 s。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "valuable：宝贵的。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "valuable",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "valuable",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 valuable 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "宝贵的"
+        },
+        {
+          "id": "B",
+          "text": "领养"
+        },
+        {
+          "id": "C",
+          "text": "英镑"
+        },
+        {
+          "id": "D",
+          "text": "农夫集市"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "valuable：宝贵的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00001": [
+      {
+        "word_id": "w01",
+        "surface": "adopt",
+        "start_char": 45,
+        "end_char": 50
+      }
+    ],
+    "cue_00005": [
+      {
+        "word_id": "w02",
+        "surface": "pounds",
+        "start_char": 6,
+        "end_char": 12
+      }
+    ],
+    "cue_00009": [
+      {
+        "word_id": "w04",
+        "surface": "fruits",
+        "start_char": 26,
+        "end_char": 32
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w05",
+        "surface": "valuable",
+        "start_char": 25,
+        "end_char": 33
+      }
+    ],
+    "cue_00046": [
+      {
+        "word_id": "w08",
+        "surface": "attention",
+        "start_char": 34,
+        "end_char": 43
+      }
+    ],
+    "cue_00063": [
+      {
+        "word_id": "w10",
+        "surface": "complicated",
+        "start_char": 18,
+        "end_char": 29
+      }
+    ]
+  }
+}
