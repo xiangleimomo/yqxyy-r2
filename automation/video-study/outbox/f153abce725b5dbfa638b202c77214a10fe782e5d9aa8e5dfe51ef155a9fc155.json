@@ -797,5 +797,381 @@
         "end_char": 19
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb950-ep10/a7df694676f0cd582e09/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "leap",
+        "cefr": "B2",
+        "ipa": "/liːp/",
+        "pos": "n.",
+        "meaning_zh": "跨出的一大步；比喻相处有了明显进展",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "leap"
+      },
+      {
+        "lemma": "brave",
+        "cefr": "A2",
+        "ipa": "/breɪv/",
+        "pos": "adj.",
+        "meaning_zh": "勇敢的；朋友觉得曼尼愿意跨出这一步很难得",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "brave"
+      },
+      {
+        "lemma": "fear",
+        "cefr": "B1",
+        "ipa": "/fɪr/",
+        "pos": "n.",
+        "meaning_zh": "遇到让人不确定或害怕的事时的恐惧感",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "fear"
+      },
+      {
+        "lemma": "separate",
+        "cefr": "B1",
+        "ipa": "/ˈsepəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "区分；让两类东西显得不一样",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "separates"
+      },
+      {
+        "lemma": "surprise",
+        "cefr": "A2",
+        "ipa": "/sərˈpraɪz/",
+        "pos": "v.",
+        "meaning_zh": "使某人感到意外",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "surprise"
+      },
+      {
+        "lemma": "experience",
+        "cefr": "B1",
+        "ipa": "/ɪkˈspɪriəns/",
+        "pos": "v.",
+        "meaning_zh": "亲身体验一种感受",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "experienced"
+      },
+      {
+        "lemma": "impossible",
+        "cefr": "A2",
+        "ipa": "/ɪmˈpɑːsəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "不可能的，也可夸张表示难以相信",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "impossible"
+      },
+      {
+        "lemma": "wonder",
+        "cefr": "A2",
+        "ipa": "/ˈwʌndər/",
+        "pos": "v.",
+        "meaning_zh": "想知道原因",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "wonder"
+      },
+      {
+        "lemma": "natural",
+        "cefr": "A2",
+        "ipa": "/ˈnætʃərəl/",
+        "pos": "adj.",
+        "meaning_zh": "自然出现的；这里强调恐惧不稀奇",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "natural"
+      },
+      {
+        "lemma": "strength",
+        "cefr": "B1",
+        "ipa": "/streŋθ/",
+        "pos": "n.",
+        "meaning_zh": "力气；说话者还不了解自己力量大小",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "strength"
+      },
+      {
+        "lemma": "yet",
+        "cefr": "A2",
+        "ipa": "/jet/",
+        "pos": "adv.",
+        "meaning_zh": "还、尚；常用于否定句和疑问句",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "yet"
+      },
+      {
+        "lemma": "responsibility",
+        "cefr": "B1",
+        "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "责任、要承担的事情",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "responsibility"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "take a big leap",
+        "school_level": "高中",
+        "explanation_zh": "比喻迈出很大一步、取得明显进展；和实际跳跃无关。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "took a big leap"
+      },
+      {
+        "expression": "sure did",
+        "school_level": "初中",
+        "explanation_zh": "强调“确实是”，did 代替前面已经提及的动作。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Sure did"
+      },
+      {
+        "expression": "kind of brave",
+        "school_level": "初中",
+        "explanation_zh": "形容有点或挺勇敢；kind of 让语气没那么绝对。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "Kind of brave"
+      },
+      {
+        "expression": "feel fear",
+        "school_level": "初中",
+        "explanation_zh": "感到害怕或恐惧。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "feel fear"
+      },
+      {
+        "expression": "what are you getting at",
+        "school_level": "高中",
+        "explanation_zh": "问对方究竟想说什么，常在对方拐弯抹角时说。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "What are you getting at"
+      },
+      {
+        "expression": "it may surprise you",
+        "school_level": "初中",
+        "explanation_zh": "预告接下来的信息可能让人想不到。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "It may surprise you"
+      },
+      {
+        "expression": "as impossible as it seems",
+        "school_level": "高中",
+        "explanation_zh": "承认表面看似不可能，让接下来的陈述仍成立。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "As impossible as it seems"
+      },
+      {
+        "expression": "I wonder why",
+        "school_level": "初中",
+        "explanation_zh": "表示想弄清原因，这里有玩笑式的语气。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "I wonder why"
+      },
+      {
+        "expression": "the point is that",
+        "school_level": "高中",
+        "explanation_zh": "提醒别人注意说话者最想表达的观点。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "the point is that"
+      },
+      {
+        "expression": "don't know my own strength",
+        "school_level": "初中",
+        "explanation_zh": "说自己还没弄清自己的力气有多大。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "don't know my own strength yet"
+      },
+      {
+        "expression": "that came out wrong",
+        "school_level": "高中",
+        "explanation_zh": "发现刚才说的话表达错了，用来表示要重新解释。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "that came out wrong"
+      },
+      {
+        "expression": "how did it go",
+        "school_level": "初中",
+        "explanation_zh": "问刚发生的一场谈话、活动或约见结果怎样。",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "how did it go"
+      },
+      {
+        "expression": "not bad",
+        "school_level": "小学",
+        "explanation_zh": "口语说还不错，语气比 excellent 温和。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "not bad"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "sure 加在过去式前强调",
+        "school_level": "初中",
+        "explanation_zh": "sure 在口语里表示确实，took 是已发生动作的过去式。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Manny sure took a big leap"
+      },
+      {
+        "point_name": "did 替代前句谓语",
+        "school_level": "初中",
+        "explanation_zh": "Sure did 省掉重复说的 took a big leap。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Sure did"
+      },
+      {
+        "point_name": "huh 作句尾确认",
+        "school_level": "初中",
+        "explanation_zh": "形容完以后补 huh?，轻松地请对方认同。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "brave, huh"
+      },
+      {
+        "point_name": "一般现在时说通常情形",
+        "school_level": "小学",
+        "explanation_zh": "all animals 是复数主语，feel 不加 s；语境里是角色的概括。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "all animals feel fear"
+      },
+      {
+        "point_name": "what 从句说明用来区分的特性",
+        "school_level": "高中",
+        "explanation_zh": "what 在这里相当于 the thing that，后面的 separates 是它的谓语。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "what separates us"
+      },
+      {
+        "point_name": "may 加动词原形",
+        "school_level": "初中",
+        "explanation_zh": "may 说有这种可能，后面的 surprise 不加 s。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "It may surprise you"
+      },
+      {
+        "point_name": "现在完成时描述个人经历",
+        "school_level": "初中",
+        "explanation_zh": "I have experienced 说以前体会过这种感觉，过去具体时间不重要。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "have experienced... fear"
+      },
+      {
+        "point_name": "wonder why 的省略",
+        "school_level": "初中",
+        "explanation_zh": "why 后省掉双方明白的内容，仍能听懂在好奇原因。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "I wonder why"
+      },
+      {
+        "point_name": "that 引出表语从句",
+        "school_level": "高中",
+        "explanation_zh": "is 后的 that 引出主语 the point 的具体内容。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "the point is that fear is natural"
+      },
+      {
+        "point_name": "否定句尾的 yet",
+        "school_level": "初中",
+        "explanation_zh": "yet 和 don't know 连用，表示到现在还不知道。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "I don't know my own strength yet"
+      },
+      {
+        "point_name": "过去进行时回指刚才的话",
+        "school_level": "初中",
+        "explanation_zh": "was just saying 表讲话者在解释刚才本来想说什么。",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "I was just saying"
+      },
+      {
+        "point_name": "come out 用过去式描述说出口的话",
+        "school_level": "高中",
+        "explanation_zh": "came out wrong 在这里不是某人走出门，是话表达得不符合本意。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "that came out wrong"
+      },
+      {
+        "point_name": "did 加 go 原形",
+        "school_level": "初中",
+        "explanation_zh": "did 已经标出是在问过去，go 仍用原形。",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "how did it go"
+      }
+    ]
   }
 }
