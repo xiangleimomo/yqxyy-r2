@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "ac2dae54b15a7c2df1914983b7b2c07b6aba1ecd71848fde741494190750bcd2",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep15",
+      "title_zh": "他想念家人",
+      "title_en": "Missing His Family",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "ac2dae54b15a7c2df1914983b7b2c07b6aba1ecd71848fde741494190750bcd2",
+  "course_id": "vs-film-tmdb346648-ep15",
+  "source_sha256": "95525ed4f4435e63a35b3d54b803b17e631472810529803ffc4b6c22bc18aa46",
+  "cefr": "A2",
+  "title_zh": "他想念家人",
+  "title_en": "Missing His Family",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 15,
+  "segment_start_ms": 4214522,
+  "segment_end_ms": 4698168,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00006": "恐怕我已经没有家了。",
+    "cue_00011": "就是今晚。我们午夜出发。",
+    "cue_00012": "你要洗清冤屈，就得抓住这次机会。",
+    "cue_00017": "他们最近乖得很。",
+    "cue_00030": "不是要给我洗清冤屈吗？——对不起，孩子，计划变了。",
+    "cue_00033": "可是……你对我撒谎了。",
+    "cue_00034": "嗐，不是那么回事。我们是在帮你。",
+    "cue_00035": "如果告诉你真相，",
+    "cue_00050": "我们现在不在。——请留言。",
+    "cue_00053": "我只是想告诉你，我已经跑出了监狱，而且……",
+    "cue_00054": "我想我是在逃亡。",
+    "cue_00058": "可他现在走了，只剩我一个人。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "any more",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "不再",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "any more",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "any more"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "midnight",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "午夜",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "midnight",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "midnight",
+        "frq_rank": 3461,
+        "bnc_rank": 3635
+      },
+      "phonetic": "'midnait",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3461,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "now or never",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "就现在，否则没机会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "now or never",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "now or never"
+      },
+      "phonetic": "nau ɔ: ˈnevə",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "good as gold",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "非常乖巧",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "good as gold",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "change of plan",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "计划有变",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "Change of plan",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "change of plan"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "do a favour",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "帮忙；帮某人的忙",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00034",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "surface": "doing you a favour",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "do a favour"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "truth",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "真相",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "truth",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "truth",
+        "frq_rank": 850,
+        "bnc_rank": 1152
+      },
+      "phonetic": "tru:θ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 850,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "leave a message",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "留言",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "leave a message",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "leave a message"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "on the run",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "逃亡中",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "on the run",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "on the run"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "on my own",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "独自一人",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "on my own",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "explanation_zh": "lied 是 lie（说谎）的过去式，用来表示已发生的事。",
+      "pattern": "主语 + lied to + 某人"
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "explanation_zh": "I’ve 是 I have 的缩写，和 broken out 一起表示已经离开，而且现在仍受影响。",
+      "pattern": "主语 + have/has + 过去分词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w07",
+        "w10",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "midnight",
+          "zh": "午夜"
+        },
+        {
+          "id": "p2",
+          "word_id": "w07",
+          "en": "truth",
+          "zh": "真相"
+        },
+        {
+          "id": "p3",
+          "word_id": "w10",
+          "en": "on my own",
+          "zh": "独自一人"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "leave a message",
+          "zh": "留言"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "纳克尔斯说 Change of plan，说原来约定的事怎么样了？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们会照原样做"
+        },
+        {
+          "id": "B",
+          "text": "原来的安排已经改了"
+        },
+        {
+          "id": "C",
+          "text": "小熊刚把纸弄丢"
+        },
+        {
+          "id": "D",
+          "text": "原来的安排提前做完了"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "change of plan 说明原本的安排发生变化。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿留言说 I’m on my own，现在是谁和他在一起？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有人，他独自一人"
+        },
+        {
+          "id": "B",
+          "text": "布朗一家"
+        },
+        {
+          "id": "C",
+          "text": "露西婶婶"
+        },
+        {
+          "id": "D",
+          "text": "所有朋友"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "on my own 表示独自，没有别人陪着。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "中午"
+        },
+        {
+          "id": "B",
+          "text": "午夜"
+        },
+        {
+          "id": "C",
+          "text": "早饭时"
+        },
+        {
+          "id": "D",
+          "text": "傍晚"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他们约好午夜离开。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "midnight",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "trust"
+        },
+        {
+          "id": "B",
+          "text": "truth"
+        },
+        {
+          "id": "C",
+          "text": "through"
+        },
+        {
+          "id": "D",
+          "text": "treat"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "纳克尔斯承认没有告诉帕丁顿真相。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "If we told you the truth,",
+        "answer": "truth",
+        "start_char": 19,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 4558210,
+        "end_ms": 4560251
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "leave a message"
+        },
+        {
+          "id": "B",
+          "text": "read a message"
+        },
+        {
+          "id": "C",
+          "text": "leave the mess"
+        },
+        {
+          "id": "D",
+          "text": "need a message"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "布朗家的电话录音请来电者留言。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- We're not here now.\n- But leave a message.",
+        "answer": "leave a message",
+        "start_char": 28,
+        "end_char": 43
+      },
+      "clip": {
+        "start_ms": 4643001,
+        "end_ms": 4645585
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“你能帮我个忙吗？”Could you ___ me a ___?",
+      "options": [
+        {
+          "id": "A",
+          "text": "draw / map"
+        },
+        {
+          "id": "B",
+          "text": "read / book"
+        },
+        {
+          "id": "C",
+          "text": "do / favour"
+        },
+        {
+          "id": "D",
+          "text": "put / chair"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "do somebody a favour 表示帮某人一个忙。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你昨天对我撒谎了。”You ___ to me yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lying"
+        },
+        {
+          "id": "B",
+          "text": "lies"
+        },
+        {
+          "id": "C",
+          "text": "lie"
+        },
+        {
+          "id": "D",
+          "text": "lied"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "yesterday 提示过去，用 lied。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我已经弄坏了窗户。”I’ve ___ the window.",
+      "options": [
+        {
+          "id": "A",
+          "text": "broke"
+        },
+        {
+          "id": "B",
+          "text": "break"
+        },
+        {
+          "id": "C",
+          "text": "broken"
+        },
+        {
+          "id": "D",
+          "text": "breaks"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "have 后用过去分词 broken。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "midnight：午夜。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "midnight",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "midnight",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 midnight 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "午夜"
+        },
+        {
+          "id": "B",
+          "text": "不再"
+        },
+        {
+          "id": "C",
+          "text": "就现在，否则没机会"
+        },
+        {
+          "id": "D",
+          "text": "非常乖巧"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "midnight：午夜。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00011": [
+      {
+        "word_id": "w02",
+        "surface": "midnight",
+        "start_char": 33,
+        "end_char": 41
+      }
+    ],
+    "cue_00035": [
+      {
+        "word_id": "w07",
+        "surface": "truth",
+        "start_char": 19,
+        "end_char": 24
+      }
+    ]
+  }
+}
