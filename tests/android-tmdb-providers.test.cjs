@@ -86,7 +86,9 @@ test('Movie handoff opens the real study UI with ephemeral session and retains i
  assert.match(js,/this\.acceptWebHandoff=\(key,url,offer,duration,position\)/);
  assert.match(js,/\/assets\/video-study\/\?embed=1&movie=1/);
  assert.match(js,/this\.movieStudyContext=/);
- assert.match(js,/this\.renderWatch\(app,id,'provider-'\+providerIndex,'embed-only'\)/);
+ // Initial handoff failure falls back to embed-only; a reused episode may retry native playback.
+ assert.match(js,/const retryNative=!!this\.movieStudyContext\?\.reusedEpisode;/);
+ assert.match(js,/this\.renderWatch\(app,id,'provider-'\+providerIndex,retryNative\?'embed':'embed-only'\)/);
  assert.match(native,/m\.acceptWebHandoff/);assert.doesNotMatch(native,/new Dialog|new PlayerView/);
  assert.match(player,/"load_direct" ->/);assert.match(player,/private fun loadDirect/);
  assert.match(player,/setTrackTypeDisabled\(C\.TRACK_TYPE_TEXT,true\)/);
