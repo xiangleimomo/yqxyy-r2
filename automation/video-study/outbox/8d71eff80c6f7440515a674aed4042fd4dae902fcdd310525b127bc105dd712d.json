@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "8d71eff80c6f7440515a674aed4042fd4dae902fcdd310525b127bc105dd712d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb950-ep01",
+      "title_zh": "冰谷里的夏令营",
+      "title_en": "Summer Camp in the Ice Valley",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "duration_seconds": 5434,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-950"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xeliczow.json",
+        "sha256": "825ea134b10c209741ec509056b8b349fa1f85f67c8e5dd98eaa2e1204a9a11e",
+        "count": 1691
+      },
+      "zh": {
+        "url": "https://u.pone.rs/wixhwotm.json",
+        "sha256": "beebc008e789080ada70a34bd19e9e758a8db9d0e7abed7869e93b02bc018e5e",
+        "count": 698
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "8d71eff80c6f7440515a674aed4042fd4dae902fcdd310525b127bc105dd712d",
+  "course_id": "vs-film-tmdb950-ep01",
+  "source_sha256": "3181ebddd51efcbda6c369beca3c556fd75ecd28db96cd29ebe65c0261ea7146",
+  "cefr": "A2",
+  "title_zh": "冰谷里的夏令营",
+  "title_en": "Summer Camp in the Ice Valley",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-950",
+  "series_id": "film-tmdb950",
+  "series_title_zh": "冰河世纪2：融冰之灾",
+  "series_title_en": "Ice Age: The Meltdown",
+  "episode_number": 1,
+  "segment_start_ms": 189814,
+  "segment_end_ms": 461544,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "哎呀，全球变暖真要命！",
+    "cue_00002": "“现在太热了。”",
+    "cue_00003": "“冰河时代又太冷了。”",
+    "cue_00027": "詹姆斯，不准跑。",
+    "cue_00028": "营地的规定。",
+    "cue_00032": "该说“来抓我呀，先生”！",
+    "cue_00033": "最重要的是尊重别人。",
+    "cue_00036": "贾里德，你才吃过饭。等一小时。",
+    "cue_00044": "嘿，轮到我打树懒了！",
+    "cue_00050": "嘿！你身上根本没有糖。",
+    "cue_00056": "谁说你们可以这么折腾树懒？",
+    "cue_00062": "你看，我开了自己的营地。",
+    "cue_00065": "恭喜。",
+    "cue_00068": "别在孩、子、们面前说。",
+    "cue_00074": "我跟你说过，希德，你不适合管营地。",
+    "cue_00077": "再说，这些孩子都很敬佩我。",
+    "cue_00083": "可我和你们一样，是这群伙伴的一员。",
+    "cue_00104": "小毛驴为什么回家？",
+    "cue_00107": "因为他想跟家人在一起。",
+    "cue_00125": "他们从此幸福地生活在一起！",
+    "cue_00128": "故事就该这样！",
+    "cue_00134": "我只是觉得你……"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "global warming",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "全球变暖",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "global warming",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "global warming"
+      },
+      "phonetic": "ˈɡləubəl ˈwɔ:miŋ",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "rule",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "规则",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "rules",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "rule",
+        "frq_rank": 633,
+        "bnc_rank": 539
+      },
+      "phonetic": "ru:l",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 633,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "respect",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "尊重",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "respect",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "respect",
+        "frq_rank": 1554,
+        "bnc_rank": 1476
+      },
+      "phonetic": "ri'spekt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1554,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "wait",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "等",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "Wait",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "wait",
+        "frq_rank": 400,
+        "bnc_rank": 463
+      },
+      "phonetic": "weit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 400,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "candy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "糖果",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "candy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "candy",
+        "frq_rank": 3446,
+        "bnc_rank": 10657
+      },
+      "phonetic": "'kændi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3446,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "camp",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "营地；夏令营",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "camp",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "camp",
+        "frq_rank": 1188,
+        "bnc_rank": 2079
+      },
+      "phonetic": "kæmp",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1188,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "congratulations",
+      "type": "word",
+      "pos": "interj.",
+      "meaning_zh": "恭喜",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "Congratulations",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "congratulations",
+        "frq_rank": 9990,
+        "bnc_rank": 7729
+      },
+      "frequency_rank": 9990,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "look up to",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "敬佩",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00077",
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "surface": "look up to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look up to"
+      },
+      "phonetic": "luk ʌp tu:",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "member",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "成员",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00083",
+      "cue_ids": [
+        "cue_00083"
+      ],
+      "surface": "member",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "member",
+        "frq_rank": 285,
+        "bnc_rank": 182
+      },
+      "phonetic": "'membә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 285,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "explanation_zh": "希德让刚吃完的孩子等一小时。Wait 用原形开头，省略主语 you。",
+      "pattern": "动词原形 + 其他成分"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "explanation_zh": "孩子发现希德身上没糖，描述刚才的发现；didn’t 表示过去的否定，have 要保持原形。",
+      "pattern": "主语 + didn’t + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "rule",
+          "zh": "规则"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "respect",
+          "zh": "尊重"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "candy",
+          "zh": "糖果"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "member",
+          "zh": "成员"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "冰谷里有人嫌天气太热，提到 global warming，意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "冰面出现裂缝"
+        },
+        {
+          "id": "B",
+          "text": "地球整体变暖"
+        },
+        {
+          "id": "C",
+          "text": "动物们在暖身"
+        },
+        {
+          "id": "D",
+          "text": "夏令营要关门"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "global 表示全球的，warming 表示变暖。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "希德觉得孩子们 look up to him，他以为孩子们怎么看他？",
+      "options": [
+        {
+          "id": "A",
+          "text": "都敬佩他"
+        },
+        {
+          "id": "B",
+          "text": "从树上看他"
+        },
+        {
+          "id": "C",
+          "text": "都想离他远点"
+        },
+        {
+          "id": "D",
+          "text": "想替他买糖果"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "look up to 表示敬佩某人，不只是抬头看。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请等一下"
+        },
+        {
+          "id": "B",
+          "text": "对不起"
+        },
+        {
+          "id": "C",
+          "text": "恭喜"
+        },
+        {
+          "id": "D",
+          "text": "没关系"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "得知希德开了营地，朋友说了句恭喜。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "congratulations",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait"
+        },
+        {
+          "id": "B",
+          "text": "Walk"
+        },
+        {
+          "id": "C",
+          "text": "Wake"
+        },
+        {
+          "id": "D",
+          "text": "Write"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "孩子刚吃完饭，希德让他先等。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Jared, you just ate.\nWait an hour.",
+        "answer": "Wait",
+        "start_char": 21,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 261636,
+        "end_ms": 263513
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "cap"
+        },
+        {
+          "id": "B",
+          "text": "camp"
+        },
+        {
+          "id": "C",
+          "text": "cup"
+        },
+        {
+          "id": "D",
+          "text": "cab"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "希德自豪地说自己开了个夏令营。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Look, I opened my camp.",
+        "answer": "camp",
+        "start_char": 18,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 310143,
+        "end_ms": 311894
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "希德强调在营地不能乱跑，这是营地的 ___。",
+      "options": [
+        {
+          "id": "A",
+          "text": "rules"
+        },
+        {
+          "id": "B",
+          "text": "snacks"
+        },
+        {
+          "id": "C",
+          "text": "trees"
+        },
+        {
+          "id": "D",
+          "text": "games"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "camp rules 就是营地里大家要遵守的规定。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "你想请同伴“稍等片刻”，哪句是直接提出请求？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I waited yesterday."
+        },
+        {
+          "id": "B",
+          "text": "Did you wait?"
+        },
+        {
+          "id": "C",
+          "text": "Wait a moment, please."
+        },
+        {
+          "id": "D",
+          "text": "He waits every day."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Wait 用原形开头，是直接给对方的指示，加 please 更礼貌。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他们昨天没有带糖果。”They didn’t ___ any candy yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "had"
+        },
+        {
+          "id": "B",
+          "text": "has"
+        },
+        {
+          "id": "C",
+          "text": "having"
+        },
+        {
+          "id": "D",
+          "text": "have"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "didn’t 后只用动词原形 have。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "congratulations：恭喜。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "congratulations",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "congratulations",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 congratulations 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "恭喜"
+        },
+        {
+          "id": "B",
+          "text": "全球变暖"
+        },
+        {
+          "id": "C",
+          "text": "规则"
+        },
+        {
+          "id": "D",
+          "text": "尊重"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "congratulations：恭喜。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00028": [
+      {
+        "word_id": "w02",
+        "surface": "rules",
+        "start_char": 5,
+        "end_char": 10
+      }
+    ],
+    "cue_00033": [
+      {
+        "word_id": "w03",
+        "surface": "respect",
+        "start_char": 15,
+        "end_char": 22
+      }
+    ],
+    "cue_00036": [
+      {
+        "word_id": "w04",
+        "surface": "Wait",
+        "start_char": 21,
+        "end_char": 25
+      }
+    ],
+    "cue_00050": [
+      {
+        "word_id": "w05",
+        "surface": "candy",
+        "start_char": 25,
+        "end_char": 30
+      }
+    ],
+    "cue_00062": [
+      {
+        "word_id": "w06",
+        "surface": "camp",
+        "start_char": 18,
+        "end_char": 22
+      }
+    ],
+    "cue_00065": [
+      {
+        "word_id": "w07",
+        "surface": "Congratulations",
+        "start_char": 0,
+        "end_char": 15
+      }
+    ],
+    "cue_00083": [
+      {
+        "word_id": "w09",
+        "surface": "member",
+        "start_char": 17,
+        "end_char": 23
+      }
+    ]
+  }
+}
