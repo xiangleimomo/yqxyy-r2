@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c0359fec5495c3aebf4777b967faf16dccbb6628f59dd5b9996395cf7cc3a60d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep17",
+      "title_zh": "从尖叫到笑声",
+      "title_en": "A New Source of Energy",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "c0359fec5495c3aebf4777b967faf16dccbb6628f59dd5b9996395cf7cc3a60d",
+  "course_id": "vs-film-tmdb585-ep17",
+  "source_sha256": "1d44c3003448557ab15fbf3814a866b11efb29ddeceaf1c4f72300bf9209ba09",
+  "cefr": "A2",
+  "title_zh": "从尖叫到笑声",
+  "title_en": "A New Source of Energy",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 17,
+  "segment_start_ms": 4855580,
+  "segment_end_ms": 5101320,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00004": "来吧，伙计，振作点。我们做到了！",
+    "cue_00009": "不过至少我们笑过几场，对吧？",
+    "cue_00018": "躲避球最好玩。我可是场上最快的。",
+    "cue_00029": "干得好，麦克。你今天面对第一个孩子就达标了。",
+    "cue_00032": "那笑声的能量是尖叫的十倍，",
+    "cue_00033": "也一点关系都没有吗？",
+    "cue_00044": "我上杂志封面啦！",
+    "cue_00050": "闭上眼睛，跟我来。",
+    "cue_00051": "来吧，别偷看。",
+    "cue_00061": "一块都不能少，这扇门才有用。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "copy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "副本",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "copy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "copy",
+        "frq_rank": 1927,
+        "bnc_rank": 1175
+      },
+      "phonetic": "'kɒpi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1927,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "cheer up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "振作起来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "Cheer up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cheer up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "laugh",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "笑声；有趣的时刻",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "laughs",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "laugh",
+        "frq_rank": 861,
+        "bnc_rank": 1021
+      },
+      "phonetic": "lɑ:f",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 861,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "come from",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "来自",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "are you from",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come from"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "dodgeball",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "躲避球",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "Dodgeball",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dodgeball"
+      },
+      "phonetic": "'dɒdʒbɒ:l",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "quota",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "规定工作量",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "quota",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "quota",
+        "frq_rank": 6055,
+        "bnc_rank": 4604
+      },
+      "phonetic": "'kwәutә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6055,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "laughter",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "笑声",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "laughter",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "laughter",
+        "frq_rank": 3397,
+        "bnc_rank": 3321
+      },
+      "phonetic": "'lɑ:ftә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3397,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "cover",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "封面",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "cover",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cover",
+        "frq_rank": 560,
+        "bnc_rank": 525
+      },
+      "phonetic": "'kʌvә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 560,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "peek",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "偷看",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "peeking",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "peek",
+        "frq_rank": 7431,
+        "bnc_rank": 22596
+      },
+      "phonetic": "pi:k",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7431,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "piece",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一块；一片",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "piece",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "piece",
+        "frq_rank": 565,
+        "bnc_rank": 677
+      },
+      "phonetic": "pi:s",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 565,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "explanation_zh": "more powerful 是比较级，than 连接被比较的尖叫声。ten times 表示数量关系。",
+      "pattern": "more + 形容词 + than …"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "explanation_zh": "if 引出门能起作用的条件。前面的 only 强调一块都不能缺。",
+      "pattern": "主句 + only if + 条件"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "copy",
+          "zh": "副本"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "dodgeball",
+          "zh": "躲避球"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "laughter",
+          "zh": "笑声"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "cover",
+          "zh": "封面"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克说 Cheer up，想让毛怪怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "振作起来，别一直难过"
+        },
+        {
+          "id": "B",
+          "text": "往上跑一段"
+        },
+        {
+          "id": "C",
+          "text": "去换一件衣服"
+        },
+        {
+          "id": "D",
+          "text": "在屋里敲三下"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "cheer up 表示心情好起来，也能用来安慰别人。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克说自己上了杂志 cover。他的照片在哪里？",
+      "options": [
+        {
+          "id": "A",
+          "text": "杂志封面上"
+        },
+        {
+          "id": "B",
+          "text": "最后一页里"
+        },
+        {
+          "id": "C",
+          "text": "在车间的门卡上"
+        },
+        {
+          "id": "D",
+          "text": "在天气预报中"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "cover 在这里是书刊外面的封面。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "笑声"
+        },
+        {
+          "id": "B",
+          "text": "尖叫"
+        },
+        {
+          "id": "C",
+          "text": "脚步声"
+        },
+        {
+          "id": "D",
+          "text": "敲门声"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "怪兽城在故事里发现笑声也能产生能源。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "laughter",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cheer up"
+        },
+        {
+          "id": "B",
+          "text": "Clear up"
+        },
+        {
+          "id": "C",
+          "text": "Clean up"
+        },
+        {
+          "id": "D",
+          "text": "Gear up"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克试图让朋友开心一点。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Come on, pal.\nCheer up. We did it!",
+        "answer": "Cheer up",
+        "start_char": 14,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 4863680,
+        "end_ms": 4865520
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "picking"
+        },
+        {
+          "id": "B",
+          "text": "peeking"
+        },
+        {
+          "id": "C",
+          "text": "packing"
+        },
+        {
+          "id": "D",
+          "text": "peeling"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "麦克想保留惊喜，让毛怪别偷看。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Come on. No peeking.",
+        "answer": "peeking",
+        "start_char": 12,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 5043920,
+        "end_ms": 5046400
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "门的碎片一块都不能少：We need every ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "place"
+        },
+        {
+          "id": "B",
+          "text": "peace"
+        },
+        {
+          "id": "C",
+          "text": "piece"
+        },
+        {
+          "id": "D",
+          "text": "price"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "piece 指构成物品的一块。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“这个发动机更有力。”This engine is ___ than the old one.",
+      "options": [
+        {
+          "id": "A",
+          "text": "most powerful"
+        },
+        {
+          "id": "B",
+          "text": "more powerful"
+        },
+        {
+          "id": "C",
+          "text": "powerfulest"
+        },
+        {
+          "id": "D",
+          "text": "the powerful"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "powerful 的比较级用 more powerful。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "哪句说明“只有钥匙齐了，门才开得了”？",
+      "options": [
+        {
+          "id": "A",
+          "text": "The door opens because it is blue."
+        },
+        {
+          "id": "B",
+          "text": "The door opened yesterday."
+        },
+        {
+          "id": "C",
+          "text": "The door only opens if we have all the keys."
+        },
+        {
+          "id": "D",
+          "text": "The door is next to the window."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "only if 后给出必要条件：所有钥匙必须齐。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "laughter：笑声。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "laughter",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "laughter",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 laughter 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "笑声"
+        },
+        {
+          "id": "B",
+          "text": "副本"
+        },
+        {
+          "id": "C",
+          "text": "振作起来"
+        },
+        {
+          "id": "D",
+          "text": "笑声；有趣的时刻"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "laughter：笑声。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00002": [
+      {
+        "word_id": "w01",
+        "surface": "copy",
+        "start_char": 26,
+        "end_char": 30
+      }
+    ],
+    "cue_00009": [
+      {
+        "word_id": "w03",
+        "surface": "laughs",
+        "start_char": 25,
+        "end_char": 31
+      }
+    ],
+    "cue_00029": [
+      {
+        "word_id": "w06",
+        "surface": "quota",
+        "start_char": 34,
+        "end_char": 39
+      }
+    ],
+    "cue_00032": [
+      {
+        "word_id": "w07",
+        "surface": "laughter",
+        "start_char": 18,
+        "end_char": 26
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w08",
+        "surface": "cover",
+        "start_char": 11,
+        "end_char": 16
+      }
+    ],
+    "cue_00051": [
+      {
+        "word_id": "w09",
+        "surface": "peeking",
+        "start_char": 12,
+        "end_char": 19
+      }
+    ],
+    "cue_00061": [
+      {
+        "word_id": "w10",
+        "surface": "piece",
+        "start_char": 32,
+        "end_char": 37
+      }
+    ]
+  }
+}

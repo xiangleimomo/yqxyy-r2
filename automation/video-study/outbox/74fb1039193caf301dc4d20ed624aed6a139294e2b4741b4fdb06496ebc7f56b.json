@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "74fb1039193caf301dc4d20ed624aed6a139294e2b4741b4fdb06496ebc7f56b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep14",
+      "title_zh": "回到公司救阿布",
+      "title_en": "Back to Rescue Boo",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "74fb1039193caf301dc4d20ed624aed6a139294e2b4741b4fdb06496ebc7f56b",
+  "course_id": "vs-film-tmdb585-ep14",
+  "source_sha256": "bfd41746a6d1340cd4aed1ee4fb8006135bddbb2fddc557c0f5ce06bcffd427c",
+  "cefr": "A2",
+  "title_zh": "回到公司救阿布",
+  "title_en": "Back to Rescue Boo",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 14,
+  "segment_start_ms": 3815240,
+  "segment_end_ms": 4016040,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "我给你挑了扇好应付的门。",
+    "cue_00010": "让开！",
+    "cue_00030": "我懂。我只是生气，仅此而已。",
+    "cue_00033": "我想坦诚一点。听我说完。你和我是一队的。",
+    "cue_00034": "没有什么比我们的友谊更重要。",
+    "cue_00040": "毛怪，我在跟你掏心窝呢。你至少也得听我说。",
+    "cue_00046": "麦克，我很高兴你回来了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "pick out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "挑选出来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "picked out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pick out"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "look out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "小心；留神",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "Look out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look out"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "out of the way",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "让开一条路",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "Out of the way",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "out of the way"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "mad",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "生气的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "mad",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mad",
+        "frq_rank": 2572,
+        "bnc_rank": 2592
+      },
+      "phonetic": "mæd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2572,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "honest",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "诚实的；坦诚的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "honest",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "honest",
+        "frq_rank": 2530,
+        "bnc_rank": 2681
+      },
+      "phonetic": "'ɒnist",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2530,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "hear someone out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "听某人把话说完",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "Hear me out",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "friendship",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "友谊",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00034",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "surface": "friendship",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "friendship",
+        "frq_rank": 3036,
+        "bnc_rank": 3092
+      },
+      "phonetic": "'frendʃip",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3036,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "pay attention",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "注意；专心听",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "pay attention",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pay attention"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "come back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "回来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "came back",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come back"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "explanation_zh": "more important 是 important 的比较级，than 引出作比较的友谊。",
+      "pattern": "more + 形容词 + than …"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "explanation_zh": "came 是 come 的不规则过去式。毛怪高兴麦克已经回来了。",
+      "pattern": "come → came"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "pick out",
+          "zh": "挑选出来"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "mad",
+          "zh": "生气的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "honest",
+          "zh": "诚实的；坦诚的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "friendship",
+          "zh": "友谊"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克想和毛怪和好，说 Hear me out。他在请求什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "听他把话说完"
+        },
+        {
+          "id": "B",
+          "text": "先去听广播"
+        },
+        {
+          "id": "C",
+          "text": "立刻帮他找阿布"
+        },
+        {
+          "id": "D",
+          "text": "别再谈这件事"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "hear someone out 是耐心听完整段解释，不是在室外听。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克在认真解释，说毛怪至少该 pay attention。毛怪应该怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "专心听他"
+        },
+        {
+          "id": "B",
+          "text": "给他付钱"
+        },
+        {
+          "id": "C",
+          "text": "离开这间屋"
+        },
+        {
+          "id": "D",
+          "text": "把门关上"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "pay attention 指把注意力放在某人某事上。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "运输"
+        },
+        {
+          "id": "B",
+          "text": "友谊"
+        },
+        {
+          "id": "C",
+          "text": "生意"
+        },
+        {
+          "id": "D",
+          "text": "恐惧"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "麦克说没有什么比他们的友谊重要。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "friendship",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Look out"
+        },
+        {
+          "id": "B",
+          "text": "Look up"
+        },
+        {
+          "id": "C",
+          "text": "Lock up"
+        },
+        {
+          "id": "D",
+          "text": "Log out"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "毛怪急着过去，叫别人注意让行。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Look out. Coming through.",
+        "answer": "Look out",
+        "start_char": 0,
+        "end_char": 8
+      },
+      "clip": {
+        "start_ms": 3834840,
+        "end_ms": 3836320
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "honest"
+        },
+        {
+          "id": "B",
+          "text": "modest"
+        },
+        {
+          "id": "C",
+          "text": "oldest"
+        },
+        {
+          "id": "D",
+          "text": "harvest"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克说自己是在坦诚地解释。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm trying to be honest. Hear me out.\nYou and I are a team.",
+        "answer": "honest",
+        "start_char": 17,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 3946680,
+        "end_ms": 3950200
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "毛怪看见麦克已经回来了：I’m glad you ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "went away"
+        },
+        {
+          "id": "B",
+          "text": "came back"
+        },
+        {
+          "id": "C",
+          "text": "looked down"
+        },
+        {
+          "id": "D",
+          "text": "fell asleep"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "came back 指已经返回。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“友谊比成绩更重要。”Friendship is ___ important than scores.",
+      "options": [
+        {
+          "id": "A",
+          "text": "most"
+        },
+        {
+          "id": "B",
+          "text": "more"
+        },
+        {
+          "id": "C",
+          "text": "muchest"
+        },
+        {
+          "id": "D",
+          "text": "as"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "important 的比较级用 more important。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他昨天回来了。”He ___ back yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "comes"
+        },
+        {
+          "id": "B",
+          "text": "come"
+        },
+        {
+          "id": "C",
+          "text": "came"
+        },
+        {
+          "id": "D",
+          "text": "coming"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "yesterday 指过去，come 的过去式是 came。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "friendship：友谊。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "friendship",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "friendship",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 friendship 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "友谊"
+        },
+        {
+          "id": "B",
+          "text": "挑选出来"
+        },
+        {
+          "id": "C",
+          "text": "小心；留神"
+        },
+        {
+          "id": "D",
+          "text": "让开一条路"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "friendship：友谊。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00030": [
+      {
+        "word_id": "w04",
+        "surface": "mad",
+        "start_char": 22,
+        "end_char": 25
+      }
+    ],
+    "cue_00033": [
+      {
+        "word_id": "w05",
+        "surface": "honest",
+        "start_char": 17,
+        "end_char": 23
+      }
+    ],
+    "cue_00034": [
+      {
+        "word_id": "w07",
+        "surface": "friendship",
+        "start_char": 35,
+        "end_char": 45
+      }
+    ]
+  }
+}
