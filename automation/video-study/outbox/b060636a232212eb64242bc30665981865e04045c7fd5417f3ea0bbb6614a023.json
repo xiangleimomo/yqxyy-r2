@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b060636a232212eb64242bc30665981865e04045c7fd5417f3ea0bbb6614a023",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb9806-ep18",
+      "title_zh": "这一次，不再单独行动",
+      "title_en": "This Time, They Work as a Team",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+      "duration_seconds": 6451,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-9806"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ncwshuos.json",
+        "sha256": "a5ddcec65c086adddbb19c49a1b117008ce78a6b2f115e09577da957e63d0428",
+        "count": 1600
+      },
+      "zh": {
+        "url": "https://u.pone.rs/etiiqvli.json",
+        "sha256": "dc0441e1be0db4d585cde090ece457596a60435ee825423672e0fe6bcf9ffdda",
+        "count": 1235
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b060636a232212eb64242bc30665981865e04045c7fd5417f3ea0bbb6614a023",
+  "course_id": "vs-film-tmdb9806-ep18",
+  "source_sha256": "74c42c79abe4ea03d69527331cf7332db7241d46e2af39942c00d6858a5dc248",
+  "cefr": "B1",
+  "title_zh": "这一次，不再单独行动",
+  "title_en": "This Time, They Work as a Team",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-9806",
+  "series_id": "film-tmdb9806",
+  "series_title_zh": "超人总动员",
+  "series_title_en": "The Incredibles",
+  "episode_number": 18,
+  "segment_start_ms": 5769370,
+  "segment_end_ms": 6117800,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00005": "我也告诉你，没门。你是我丈夫。",
+    "cue_00006": "不管顺境逆境，我都和你在一起。",
+    "cue_00011": "不够什么？／我不够坚强。",
+    "cue_00014": "我不能再失去你！",
+    "cue_00017": "如果我们一起，你就不用一个人撑着。",
+    "cue_00018": "我不知道接下来会发生什么。",
+    "cue_00051": "想办法替我们争取一点时间。",
+    "cue_00071": "就像从前一样。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "sidelines",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "场边；旁观的位置",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "sidelines",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sidelines"
+      },
+      "phonetic": "ˈsaɪdˌlaɪnz",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "not a chance",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "不可能；没门",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "not a chance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "not a chance"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "for better or worse",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "不管顺境逆境",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "for\nbetter or worse",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "for better or worse"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "alone",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "独自",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "alone",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "alone",
+        "frq_rank": 1097,
+        "bnc_rank": 1297
+      },
+      "phonetic": "ә'lәun",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1097,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "strong",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "坚强的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "strong",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "strong",
+        "frq_rank": 458,
+        "bnc_rank": 506
+      },
+      "phonetic": "strɒŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 458,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "work together",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "一起合作",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "work together",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "work together"
+      },
+      "phonetic": "wə:k təˈɡeðə",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "buy some time",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "为我们争取一点时间",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "buy us\nsome time",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "look out",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "小心",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "Look out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look out"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "just like old times",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "就像从前一样",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00071",
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "surface": "Just like old times",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "if 提出合作这一条件。won’t have to be 指条件实现后，鲍勃就不必独自坚强。",
+      "pattern": "If + 一般现在时，主语 + will/won’t + 动词原形"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "asking you to wait 表示现在想请对方等一会儿。",
+      "pattern": "ask + 人 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "sidelines",
+          "zh": "场边；旁观的位置"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "alone",
+          "zh": "独自"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "look out",
+          "zh": "小心"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "just like old times",
+          "zh": "就像从前一样"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "海伦说 Not a chance。她怎样回应鲍勃的请求？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她毫不犹豫地拒绝"
+        },
+        {
+          "id": "B",
+          "text": "她愿意等别人决定"
+        },
+        {
+          "id": "C",
+          "text": "她没听清所以问一遍"
+        },
+        {
+          "id": "D",
+          "text": "她答应在原地等"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "not a chance 是口语中的断然拒绝。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "Try to buy us some time. 这里 buy time 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "花钱买一块表"
+        },
+        {
+          "id": "B",
+          "text": "为大家多争取一点时间"
+        },
+        {
+          "id": "C",
+          "text": "重新订一个早些的票"
+        },
+        {
+          "id": "D",
+          "text": "把工作立刻做完"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "buy time 是争取更多时间，不是真的花钱购买。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "困倦的"
+        },
+        {
+          "id": "B",
+          "text": "健忘的"
+        },
+        {
+          "id": "C",
+          "text": "坚强的"
+        },
+        {
+          "id": "D",
+          "text": "礼貌的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "鲍勃担心自己承受不了再次失去家人。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "strong",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "work together"
+        },
+        {
+          "id": "B",
+          "text": "walk away"
+        },
+        {
+          "id": "C",
+          "text": "keep waiting"
+        },
+        {
+          "id": "D",
+          "text": "start again"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "海伦提出大家一起合作。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "If we work together,\nyou won't have to be.",
+        "answer": "work together",
+        "start_char": 6,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 5814760,
+        "end_ms": 5817600
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Just like old times"
+        },
+        {
+          "id": "B",
+          "text": "Only this time"
+        },
+        {
+          "id": "C",
+          "text": "Just in time"
+        },
+        {
+          "id": "D",
+          "text": "It takes time"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "老朋友感叹这就像从前一样。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Just like old times.",
+        "answer": "Just like old times",
+        "start_char": 0,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 6110880,
+        "end_ms": 6112400
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Don’t carry all the boxes ___; I can help.",
+      "options": [
+        {
+          "id": "A",
+          "text": "later"
+        },
+        {
+          "id": "B",
+          "text": "already"
+        },
+        {
+          "id": "C",
+          "text": "alone"
+        },
+        {
+          "id": "D",
+          "text": "soon"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "说话者愿意帮忙，因此劝对方不要独自搬。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "If we ___ together, we’ll finish sooner.",
+      "options": [
+        {
+          "id": "A",
+          "text": "work"
+        },
+        {
+          "id": "B",
+          "text": "will work"
+        },
+        {
+          "id": "C",
+          "text": "worked"
+        },
+        {
+          "id": "D",
+          "text": "working"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "if 后说真实可能的条件，用一般现在时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "She asked me ___ with the children.",
+      "options": [
+        {
+          "id": "A",
+          "text": "stay"
+        },
+        {
+          "id": "B",
+          "text": "stayed"
+        },
+        {
+          "id": "C",
+          "text": "staying"
+        },
+        {
+          "id": "D",
+          "text": "to stay"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "ask someone to do something，用 to stay。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "work together：一起合作。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "work together",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "work together",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 work together 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一起合作"
+        },
+        {
+          "id": "B",
+          "text": "场边；旁观的位置"
+        },
+        {
+          "id": "C",
+          "text": "不可能；没门"
+        },
+        {
+          "id": "D",
+          "text": "不管顺境逆境"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "work together：一起合作。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00007": [
+      {
+        "word_id": "w04",
+        "surface": "alone",
+        "start_char": 18,
+        "end_char": 23
+      }
+    ],
+    "cue_00011": [
+      {
+        "word_id": "w05",
+        "surface": "strong",
+        "start_char": 18,
+        "end_char": 24
+      }
+    ]
+  }
+}
