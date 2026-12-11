@@ -1,0 +1,796 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "6fd8d387ff341811c8c3752383bdb106beb24d750226c9828f78f9fe402f6ba4",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb9806-ep19",
+      "title_zh": "回家途中又有新麻烦",
+      "title_en": "A New Problem on the Way Home",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+      "duration_seconds": 6451,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-9806"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ncwshuos.json",
+        "sha256": "a5ddcec65c086adddbb19c49a1b117008ce78a6b2f115e09577da957e63d0428",
+        "count": 1600
+      },
+      "zh": {
+        "url": "https://u.pone.rs/etiiqvli.json",
+        "sha256": "dc0441e1be0db4d585cde090ece457596a60435ee825423672e0fe6bcf9ffdda",
+        "count": 1235
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "6fd8d387ff341811c8c3752383bdb106beb24d750226c9828f78f9fe402f6ba4",
+  "course_id": "vs-film-tmdb9806-ep19",
+  "source_sha256": "d0587fe3efd78d4588116eb648d6eafeaefa180beeaa17764830c37e238de51b",
+  "cefr": "B1",
+  "title_zh": "回家途中又有新麻烦",
+  "title_en": "A New Problem on the Way Home",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-9806",
+  "series_id": "film-tmdb9806",
+  "series_title_zh": "超人总动员",
+  "series_title_en": "The Incredibles",
+  "episode_number": 19,
+  "segment_start_ms": 6117800,
+  "segment_end_ms": 6336080,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00012": "嘿，你把头发梳到后面了？",
+    "cue_00014": "挺好看的。",
+    "cue_00020": "我在听留言呢。",
+    "cue_00021": "是我。",
+    "cue_00022": "杰杰没事，可家里有些怪事发生。",
+    "cue_00023": "杰杰还是没事，但我越来越慌了！",
+    "cue_00035": "谢谢你派人来替班。",
+    "cue_00036": "我没叫人来替班。",
+    "cue_00041": "支持他、鼓励他。这些你都没做到。",
+    "cue_00056": "看妈妈，宝贝。别往下看。妈妈接住你了。",
+    "cue_00057": "一切都没事了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "be indebted to",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "感激；欠人情",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "are indebted to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "be indebted to"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "take care of",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "处理；照管",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "take care",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "take care of"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "message",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "留言",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "messages",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "message",
+        "frq_rank": 807,
+        "bnc_rank": 1120
+      },
+      "phonetic": "'mesidʒ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 807,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "weird",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "奇怪的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "weird",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "weird",
+        "frq_rank": 3632,
+        "bnc_rank": 5398
+      },
+      "phonetic": "wiәd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3632,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "replacement",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "代替原来的人",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "replacement",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "replacement",
+        "frq_rank": 3656,
+        "bnc_rank": 2742
+      },
+      "phonetic": "ri'pleismәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3656,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "mentor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "指导者",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "mentor",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mentor",
+        "frq_rank": 4561,
+        "bnc_rank": 11506
+      },
+      "phonetic": "'mentɔ:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4561,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "supportive",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "支持别人的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "Supportive",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "supportive",
+        "frq_rank": 4522,
+        "bnc_rank": 6414
+      },
+      "phonetic": "sә'pɔ:tiv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4522,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "all right",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "没事的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "all right",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "all right"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "move",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "搬家",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "move",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "move",
+        "frq_rank": 207,
+        "bnc_rank": 220
+      },
+      "phonetic": "mu:v",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 207,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-18",
+      "point_name": "并列句",
+      "curriculum_point_id": "L3-18",
+      "curriculum_point_name": "并列句",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "explanation_zh": "but 把「杰杰没事」和「有怪事发生」这两个有反差的完整句连起来。",
+      "pattern": "句子 + but + 句子"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "explanation_zh": "Look at … 和 Don’t look … 都是对别人发出的指令。don’t 后接动词原形。",
+      "pattern": "动词原形；Don’t + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "message",
+          "zh": "留言"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "weird",
+          "zh": "奇怪的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "replacement",
+          "zh": "代替原来的人"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "supportive",
+          "zh": "支持别人的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "瑞克说 The people … are indebted to you。他主要在表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感激他们做的事"
+        },
+        {
+          "id": "B",
+          "text": "打算给他们寄账单"
+        },
+        {
+          "id": "C",
+          "text": "怀疑他们的身份"
+        },
+        {
+          "id": "D",
+          "text": "要求他们立刻搬家"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "be indebted to 在此指欠对方人情、对对方很感激。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "凯莉提到 a replacement。这个人应该来做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "暂时接替凯莉照看孩子"
+        },
+        {
+          "id": "B",
+          "text": "到家里修电话"
+        },
+        {
+          "id": "C",
+          "text": "安排订一辆车"
+        },
+        {
+          "id": "D",
+          "text": "邀请海伦去开会"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "replacement 是接替原来的人或事物。凯莉以为有人来代班照看孩子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "昂贵的"
+        },
+        {
+          "id": "B",
+          "text": "奇怪的"
+        },
+        {
+          "id": "C",
+          "text": "安静的"
+        },
+        {
+          "id": "D",
+          "text": "熟悉的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "凯莉报告宝宝没事，但家里有些奇怪的事。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "weird",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "a good mentor"
+        },
+        {
+          "id": "B",
+          "text": "a good driver"
+        },
+        {
+          "id": "C",
+          "text": "a new friend"
+        },
+        {
+          "id": "D",
+          "text": "a great artist"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "来人自称会成为一个好导师。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Don't worry,\nI'll be a good mentor.",
+        "answer": "a good mentor",
+        "start_char": 21,
+        "end_char": 34
+      },
+      "clip": {
+        "start_ms": 6216920,
+        "end_ms": 6218600
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "all right"
+        },
+        {
+          "id": "B",
+          "text": "still here"
+        },
+        {
+          "id": "C",
+          "text": "over there"
+        },
+        {
+          "id": "D",
+          "text": "on time"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "海伦在安慰孩子一切都没事了。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Everything is all right.",
+        "answer": "all right",
+        "start_char": 14,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 6303840,
+        "end_ms": 6305720
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "When I was nervous, my friends encouraged me. They were ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "quiet"
+        },
+        {
+          "id": "B",
+          "text": "lonely"
+        },
+        {
+          "id": "C",
+          "text": "supportive"
+        },
+        {
+          "id": "D",
+          "text": "careless"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "朋友给了鼓励，supportive 表示愿意支持别人。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Jack-Jack is fine, ___ strange things are happening. 选表示转折的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "so"
+        },
+        {
+          "id": "B",
+          "text": "but"
+        },
+        {
+          "id": "C",
+          "text": "or"
+        },
+        {
+          "id": "D",
+          "text": "because"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "两个想法有反差，用 but。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [
+        "L3-18"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "___ down. Look at me. 选择表示「别向下看」的正确形式。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doesn’t look"
+        },
+        {
+          "id": "B",
+          "text": "Not looked"
+        },
+        {
+          "id": "C",
+          "text": "Don’t look"
+        },
+        {
+          "id": "D",
+          "text": "Wasn’t looking"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Don’t 加原形 look 表示不要看。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "message：留言。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "message",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "message",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 message 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留言"
+        },
+        {
+          "id": "B",
+          "text": "感激；欠人情"
+        },
+        {
+          "id": "C",
+          "text": "处理；照管"
+        },
+        {
+          "id": "D",
+          "text": "奇怪的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "message：留言。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00020": [
+      {
+        "word_id": "w03",
+        "surface": "messages",
+        "start_char": 24,
+        "end_char": 32
+      }
+    ],
+    "cue_00022": [
+      {
+        "word_id": "w04",
+        "surface": "weird",
+        "start_char": 23,
+        "end_char": 28
+      }
+    ],
+    "cue_00035": [
+      {
+        "word_id": "w05",
+        "surface": "replacement",
+        "start_char": 21,
+        "end_char": 32
+      }
+    ],
+    "cue_00040": [
+      {
+        "word_id": "w06",
+        "surface": "mentor",
+        "start_char": 28,
+        "end_char": 34
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w07",
+        "surface": "Supportive",
+        "start_char": 0,
+        "end_char": 10
+      }
+    ],
+    "cue_00059": [
+      {
+        "word_id": "w09",
+        "surface": "move",
+        "start_char": 26,
+        "end_char": 30
+      }
+    ]
+  }
+}
