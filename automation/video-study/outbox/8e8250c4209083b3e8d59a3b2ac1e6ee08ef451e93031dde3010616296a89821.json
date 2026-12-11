@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "8e8250c4209083b3e8d59a3b2ac1e6ee08ef451e93031dde3010616296a89821",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb324852-ep11",
+      "title_zh": "想念伙伴",
+      "title_en": "Missing Their Friends",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "duration_seconds": 5378,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-324852"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vyrfhwst.json",
+        "sha256": "6dd2316f47dba1c9d9375ec7eb7e9fff4dcec59a31adcde53bcfc4ad9f141c95",
+        "count": 2090
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zxtfueor.json",
+        "sha256": "58380751e7fd94ea98000f387b8d569a4f203d7787012dd73a8b10439ff3af71",
+        "count": 1023
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "8e8250c4209083b3e8d59a3b2ac1e6ee08ef451e93031dde3010616296a89821",
+  "course_id": "vs-film-tmdb324852-ep11",
+  "source_sha256": "1a5b16387a3c14c3146c0698fb761090c783b181735e9d63278016f932471513",
+  "cefr": "A2",
+  "title_zh": "想念伙伴",
+  "title_en": "Missing Their Friends",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-324852",
+  "series_id": "film-tmdb324852",
+  "series_title_zh": "神偷奶爸3",
+  "series_title_en": "Despicable Me 3",
+  "episode_number": 11,
+  "segment_start_ms": 2663211,
+  "segment_end_ms": 3014762,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00003": "先停一下。这么急干什么？",
+    "cue_00004": "我要赶紧睡觉，醒了就能去找独角兽！",
+    "cue_00008": "就在明天去树林里找。",
+    "cue_00018": "它还能用魔法帮我做数学题。",
+    "cue_00031": "我得建个大围栏，对不对？",
+    "cue_00033": "你有可能找不到。",
+    "cue_00037": "独角兽不容易找到。",
+    "cue_00114": "来看看《邪恶布莱特》非常特别的一集。",
+    "cue_00139": "来吧！我们让它变成现实。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "rush",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "匆忙；着急",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "rush",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "rush",
+        "frq_rank": 1956,
+        "bnc_rank": 2531
+      },
+      "phonetic": "rʌʃ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1956,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "get to bed",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "上床睡觉",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "get to bed",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "wake up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "醒来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "wake up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "wake up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "woods",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "树林",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "woods",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "woods",
+        "bnc_rank": 7899
+      },
+      "phonetic": "wjdz",
+      "phonetic_source": "ECDICT",
+      "exam_tags": [
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "magical",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有魔力的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "magical",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "magical",
+        "frq_rank": 5584,
+        "bnc_rank": 6055
+      },
+      "phonetic": "'mædʒikәl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5584,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "pen",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "围栏；畜栏",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "pen",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pen",
+        "frq_rank": 3583,
+        "bnc_rank": 3020
+      },
+      "phonetic": "pen",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3583,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "chance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "可能性",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "chance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "chance",
+        "frq_rank": 613,
+        "bnc_rank": 617
+      },
+      "phonetic": "tʃæns. tʃɑ:ns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 613,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "tricky",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "棘手的；不容易的",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "tricky",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "tricky",
+        "frq_rank": 6391,
+        "bnc_rank": 6898
+      },
+      "phonetic": "'triki",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6391,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "episode",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一集",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00114",
+      "cue_ids": [
+        "cue_00114"
+      ],
+      "surface": "episode",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "episode",
+        "frq_rank": 2846,
+        "bnc_rank": 3396
+      },
+      "phonetic": "'episәud",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2846,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "reality",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "现实",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00139",
+      "cue_ids": [
+        "cue_00139"
+      ],
+      "surface": "reality",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "reality",
+        "frq_rank": 1032,
+        "bnc_rank": 1299
+      },
+      "phonetic": "ri'æliti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1032,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "explanation_zh": "might 表示不确定的可能性；might not 是“可能不会”，不是“肯定不会”。",
+      "pattern": "主语 + might (not) + 动词原形"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00139"
+      ],
+      "explanation_zh": "Let’s 加动词原形，用于建议大家一起做某事。",
+      "pattern": "Let’s + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w09",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "rush",
+          "zh": "匆忙；着急"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "woods",
+          "zh": "树林"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "episode",
+          "zh": "一集"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "reality",
+          "zh": "现实"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁说要建一个 pen 给独角兽。他指的是哪种东西？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一支写字的笔"
+        },
+        {
+          "id": "B",
+          "text": "一间书房"
+        },
+        {
+          "id": "C",
+          "text": "圈住动物的围栏"
+        },
+        {
+          "id": "D",
+          "text": "一顶帐篷"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "pen 在这里是畜栏，不是钢笔。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "格鲁说找到独角兽很 tricky，他想表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "很容易做到"
+        },
+        {
+          "id": "B",
+          "text": "不太容易做到"
+        },
+        {
+          "id": "C",
+          "text": "只能在白天做到"
+        },
+        {
+          "id": "D",
+          "text": "必须两个人一起做"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "tricky 可以形容一件事不好办。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有魔力的"
+        },
+        {
+          "id": "B",
+          "text": "危险的"
+        },
+        {
+          "id": "C",
+          "text": "普通的"
+        },
+        {
+          "id": "D",
+          "text": "笨重的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "艾格尼丝希望独角兽用魔法帮她做数学题。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "magical",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "wait up"
+        },
+        {
+          "id": "B",
+          "text": "make up"
+        },
+        {
+          "id": "C",
+          "text": "wake up"
+        },
+        {
+          "id": "D",
+          "text": "walk up"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "艾格尼丝想早点睡觉，醒来去找独角兽。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I need to get to bed so I can\nwake up and find a unicorn!",
+        "answer": "wake up",
+        "start_char": 30,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 2668099,
+        "end_ms": 2670969
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "episode"
+        },
+        {
+          "id": "B",
+          "text": "exercise"
+        },
+        {
+          "id": "C",
+          "text": "example"
+        },
+        {
+          "id": "D",
+          "text": "elephant"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "布莱特要看旧节目中很特别的一集。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00114"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Time to watch a very special\nepisode of Evil Bratt,",
+        "answer": "episode",
+        "start_char": 29,
+        "end_char": 36
+      },
+      "clip": {
+        "start_ms": 2936767,
+        "end_ms": 2939770
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“明天要早起，我今晚得早点睡。”I need to ___ early tonight.",
+      "options": [
+        {
+          "id": "A",
+          "text": "go outside"
+        },
+        {
+          "id": "B",
+          "text": "get to bed"
+        },
+        {
+          "id": "C",
+          "text": "look around"
+        },
+        {
+          "id": "D",
+          "text": "come along"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "get to bed 指上床睡觉。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“它可能不在这儿。”It might ___ here.",
+      "options": [
+        {
+          "id": "A",
+          "text": "is not"
+        },
+        {
+          "id": "B",
+          "text": "not is"
+        },
+        {
+          "id": "C",
+          "text": "not to be"
+        },
+        {
+          "id": "D",
+          "text": "not be"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "might not 后接动词原形 be。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“咱们把梦想变成现实吧！”Let’s ___ the dream a reality.",
+      "options": [
+        {
+          "id": "A",
+          "text": "makes"
+        },
+        {
+          "id": "B",
+          "text": "made"
+        },
+        {
+          "id": "C",
+          "text": "make"
+        },
+        {
+          "id": "D",
+          "text": "making"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Let’s 后接动词原形 make。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00139"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "episode：一集。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "episode",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "episode",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 episode 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一集"
+        },
+        {
+          "id": "B",
+          "text": "匆忙；着急"
+        },
+        {
+          "id": "C",
+          "text": "上床睡觉"
+        },
+        {
+          "id": "D",
+          "text": "醒来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "episode：一集。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00003": [
+      {
+        "word_id": "w01",
+        "surface": "rush",
+        "start_char": 30,
+        "end_char": 34
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w05",
+        "surface": "magical",
+        "start_char": 18,
+        "end_char": 25
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w06",
+        "surface": "pen",
+        "start_char": 23,
+        "end_char": 26
+      }
+    ],
+    "cue_00033": [
+      {
+        "word_id": "w07",
+        "surface": "chance",
+        "start_char": 10,
+        "end_char": 16
+      }
+    ],
+    "cue_00037": [
+      {
+        "word_id": "w08",
+        "surface": "tricky",
+        "start_char": 12,
+        "end_char": 18
+      }
+    ],
+    "cue_00114": [
+      {
+        "word_id": "w09",
+        "surface": "episode",
+        "start_char": 29,
+        "end_char": 36
+      }
+    ],
+    "cue_00139": [
+      {
+        "word_id": "w10",
+        "surface": "reality",
+        "start_char": 25,
+        "end_char": 32
+      }
+    ]
+  }
+}
