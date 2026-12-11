@@ -1,0 +1,1831 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f6b1d77add20d2ba630f52c9a41e22ce4b0202ad3fed33818d1af5551fc6ed86",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p61",
+      "title_zh": "一副牌有多少种排列？",
+      "title_en": "How Many Ways Can You Arrange a Deck of Cards?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 223,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=61",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 61
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/odleskih.json",
+        "sha256": "1b8eaee6312f9011e831c97bdefc9495ec2f359dfb387e8647977c0f74e01e30",
+        "count": 91
+      },
+      "zh": {
+        "url": "https://u.pone.rs/fqxtvcpz.json",
+        "sha256": "1c30a02af8a16d0418d2e7434873dd2ccdd681226bd130ae77167fbdc33349c1",
+        "count": 92
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f6b1d77add20d2ba630f52c9a41e22ce4b0202ad3fed33818d1af5551fc6ed86",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p61",
+  "source_sha256": "20d1ed45023bb6f201864c6f4576069ad712a9345d638c0b0d0fef553796c880",
+  "title_zh": "一副牌有多少种排列？",
+  "title_en": "How Many Ways Can You Arrange a Deck of Cards?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "standard",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "标准的、规格常见的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "standard"
+    },
+    {
+      "id": "w02",
+      "lemma": "deck",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一整副纸牌",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "deck"
+    },
+    {
+      "id": "w03",
+      "lemma": "order",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "物品排列的次序",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "order"
+    },
+    {
+      "id": "w04",
+      "lemma": "arrangement",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "排列形成的顺序或布局",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "arrangement"
+    },
+    {
+      "id": "w05",
+      "lemma": "candidate",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "可被选到某位置的人选",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "candidates"
+    },
+    {
+      "id": "w06",
+      "lemma": "permutation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "不同元素按顺序排成的一种排列",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "permutations"
+    },
+    {
+      "id": "w07",
+      "lemma": "multiply",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "用乘法相乘",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "multiply"
+    },
+    {
+      "id": "w08",
+      "lemma": "integer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "整数",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "integers"
+    },
+    {
+      "id": "w09",
+      "lemma": "product",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "乘积；相乘所得的结果",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "product"
+    },
+    {
+      "id": "w10",
+      "lemma": "factorial",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "阶乘；本片讲从某个正整数依次乘到一",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00055",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "surface": "factorial"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L4-04",
+      "point_name": "现在完成时的被动语态",
+      "curriculum_point_id": "L4-04",
+      "curriculum_point_name": "现在完成时的被动语态",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "has been used 表示很久以来一直有人用，deck 是使用的对象。",
+      "pattern": "has/have + been + 过去分词"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "explanation_zh": "if 引出每秒写出新排列的条件，后面用 would 说明假设结果。",
+      "pattern": "if + 主语 + 过去形式，主语 + would + 原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w05",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "deck",
+          "zh": "一整副纸牌"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "candidate",
+          "zh": "可被选到某位置的人选"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "multiply",
+          "zh": "用乘法相乘"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "product",
+          "zh": "乘积；相乘所得的结果"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "在四把有编号椅子的例子里，permutation 是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一个坐下的人"
+        },
+        {
+          "id": "B",
+          "text": "一种把所有人按一定次序排到椅子上的结果"
+        },
+        {
+          "id": "C",
+          "text": "一种编号规则"
+        },
+        {
+          "id": "D",
+          "text": "所有椅子的总数"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "permutation 强调对象的排列顺序不同，不仅是有几个人。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阶乘定义中的 product 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "商店出售的商品"
+        },
+        {
+          "id": "B",
+          "text": "数的和"
+        },
+        {
+          "id": "C",
+          "text": "相乘得到的数"
+        },
+        {
+          "id": "D",
+          "text": "一次测量"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "数学语境中 product 是乘积，例如 4 × 3 × 2 × 1 的结果是 24。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "整数"
+        },
+        {
+          "id": "B",
+          "text": "一把椅子"
+        },
+        {
+          "id": "C",
+          "text": "一个版本"
+        },
+        {
+          "id": "D",
+          "text": "一堆物品"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "integer 是整数，视频的阶乘计算依次乘到一。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "integer",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "agreement"
+        },
+        {
+          "id": "B",
+          "text": "assignment"
+        },
+        {
+          "id": "C",
+          "text": "announcement"
+        },
+        {
+          "id": "D",
+          "text": "arrangement"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "听到 arrangement，指纸牌摆成的顺序。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "an arrangement of cards",
+        "answer": "arrangement",
+        "start_char": 3,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 29430,
+        "end_ms": 30850
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "multiple"
+        },
+        {
+          "id": "B",
+          "text": "multiply"
+        },
+        {
+          "id": "C",
+          "text": "modify"
+        },
+        {
+          "id": "D",
+          "text": "simplify"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "听到 multiply，指出可以对每个位置可用的选择数相乘。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "we can multiply the number of choices for each chair:",
+        "answer": "multiply",
+        "start_char": 7,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 103180,
+        "end_ms": 106260
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Each chair has a number, so we can record the ___ in which people sit.",
+      "options": [
+        {
+          "id": "A",
+          "text": "product"
+        },
+        {
+          "id": "B",
+          "text": "volume"
+        },
+        {
+          "id": "C",
+          "text": "order"
+        },
+        {
+          "id": "D",
+          "text": "chance"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "order 表先后顺序，椅子编号可以用来记录坐法。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "This method ___ for many years.",
+      "options": [
+        {
+          "id": "A",
+          "text": "have used"
+        },
+        {
+          "id": "B",
+          "text": "has been used"
+        },
+        {
+          "id": "C",
+          "text": "is using it"
+        },
+        {
+          "id": "D",
+          "text": "has using"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "方法是被人使用的，又有持续若干年，用 has been used。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L4-04"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "If there were only three chairs, the list of arrangements ___ shorter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "has been"
+        },
+        {
+          "id": "B",
+          "text": "will be yesterday"
+        },
+        {
+          "id": "C",
+          "text": "would be"
+        },
+        {
+          "id": "D",
+          "text": "is usually have"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "If there were 设置假设条件，主句用 would be 表假设结果。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "integer：整数。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "integer",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "integer",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 integer 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "整数"
+        },
+        {
+          "id": "B",
+          "text": "标准的、规格常见的"
+        },
+        {
+          "id": "C",
+          "text": "一整副纸牌"
+        },
+        {
+          "id": "D",
+          "text": "物品排列的次序"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "integer：整数。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "挑一张牌，哪张都行。",
+    "cue_00002": "其实，把整副牌拿起来看看吧。",
+    "cue_00003": "这种标准的52张牌已经用了几百年。",
+    "cue_00004": "每天，成千上万副这样的牌",
+    "cue_00005": "在世界各地的赌场被洗动，",
+    "cue_00006": "每次都会把顺序重新排过。",
+    "cue_00007": "然而，每当你拿起一副洗匀的牌，",
+    "cue_00008": "比如这一副，",
+    "cue_00009": "你手里拿着的几乎肯定",
+    "cue_00010": "是这样一种牌序：",
+    "cue_00011": "整个人类历史上都没出现过的牌序。",
+    "cue_00012": "这怎么可能呢？",
+    "cue_00013": "答案在于到底有多少种不同的排列，",
+    "cue_00014": "可以用于52张牌，或任意一组不同的物品。",
+    "cue_00015": "52也许看起来并不大，",
+    "cue_00016": "但我们可以从更小的数开始。",
+    "cue_00017": "假设有四个人想坐下，",
+    "cue_00018": "面前有四把编了号的椅子。",
+    "cue_00019": "一共有几种坐法？",
+    "cue_00020": "首先，四个人中随便谁",
+    "cue_00021": "都可以坐第一把椅子。",
+    "cue_00022": "一旦选定第一个人，",
+    "cue_00023": "就只剩三个人还站着。",
+    "cue_00024": "第二个人坐下后，",
+    "cue_00025": "就只剩两个人可供选择，",
+    "cue_00026": "来坐第三把椅子。",
+    "cue_00027": "等第三个人也坐下了，",
+    "cue_00028": "最后一个站着的人别无选择，",
+    "cue_00029": "只能坐第四把椅子。",
+    "cue_00030": "如果手工把所有可能的顺序列出来，",
+    "cue_00031": "也就是列出这些排列，",
+    "cue_00032": "会发现总共有24种办法，",
+    "cue_00033": "能让四个人坐到四把椅子上。",
+    "cue_00034": "不过，要是对象的数量更大，",
+    "cue_00035": "这个办法可能要花不少时间。",
+    "cue_00036": "所以，看看有没有更快的办法。",
+    "cue_00037": "重新从头想一遍，",
+    "cue_00038": "第一个位置的最初四种选择中，",
+    "cue_00039": "每一种",
+    "cue_00040": "都会给第二把椅子留下三种选择。",
+    "cue_00041": "而这三种选择中的任意一种，",
+    "cue_00042": "都会给第三把椅子留下两种选择。",
+    "cue_00043": "所以，不必把最终的每种方案逐一数出来，",
+    "cue_00044": "我们可以把每把椅子的选择数量乘起来：",
+    "cue_00045": "四乘三再乘二再乘一，",
+    "cue_00046": "同样得到24。",
+    "cue_00047": "于是，一个有意思的规律出现了。",
+    "cue_00048": "我们从要排列的对象数量开始，",
+    "cue_00049": "这里是四，",
+    "cue_00050": "乘上依次递减的整数，",
+    "cue_00051": "一直乘到一。",
+    "cue_00052": "这个发现让人很兴奋。",
+    "cue_00053": "数学家甚至觉得有必要",
+    "cue_00054": "为这类计算发明一个符号，",
+    "cue_00055": "把这种计算叫作阶乘，",
+    "cue_00056": "用感叹号表示。",
+    "cue_00057": "一般而言，任何正整数的阶乘，",
+    "cue_00058": "都等于一个乘积，",
+    "cue_00059": "其中包含这个整数本身，",
+    "cue_00060": "以及所有比它小的正整数，一直到一。",
+    "cue_00061": "在我们这个简单的例子里，",
+    "cue_00062": "四个人",
+    "cue_00063": "坐上四把椅子的方案数，",
+    "cue_00064": "写成四的阶乘，",
+    "cue_00065": "也就是24。",
+    "cue_00066": "现在再回到那副牌。",
+    "cue_00067": "就像把四个人排列出来",
+    "cue_00068": "有四的阶乘种方法一样，",
+    "cue_00069": "52的阶乘就是",
+    "cue_00070": "52张牌的排列数目。",
+    "cue_00071": "好在不用手算。",
+    "cue_00072": "把这个运算输入计算器，",
+    "cue_00073": "就会得到",
+    "cue_00074": "所有可能的排列数量：",
+    "cue_00075": "8.07乘以10的67次方，",
+    "cue_00076": "约等于一个8后面跟67个零。",
+    "cue_00077": "这个数究竟有多大呢？",
+    "cue_00078": "假设每秒都能列出",
+    "cue_00079": "52张牌的一种新排列，",
+    "cue_00080": "从138亿年前算起，",
+    "cue_00081": "也就是通常认为宇宙大爆炸发生的时候，",
+    "cue_00082": "直到今天还写不完，",
+    "cue_00083": "未来数百万年里也还会接着写。",
+    "cue_00084": "事实上，这副普通牌",
+    "cue_00085": "可能的排列数量，",
+    "cue_00086": "比地球上的原子数还多。",
+    "cue_00087": "所以下次轮到你洗牌时，",
+    "cue_00088": "花一点时间想一想，",
+    "cue_00089": "你手里的是一种",
+    "cue_00090": "从前或许从未出现过，",
+    "cue_00091": "以后也可能永远不会再出现的顺序。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 61,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "pick",
+        "cefr": "A1",
+        "ipa": "/pɪk/",
+        "pos": "v.",
+        "meaning_zh": "选出、挑选",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Pick"
+      },
+      {
+        "lemma": "actually",
+        "cefr": "A2",
+        "ipa": "/ˈæktʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "其实；可以用于改口说另一种做法",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Actually"
+      },
+      {
+        "lemma": "standard",
+        "cefr": "B1",
+        "ipa": "/ˈstændərd/",
+        "pos": "adj.",
+        "meaning_zh": "标准的、规格常见的",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "standard"
+      },
+      {
+        "lemma": "deck",
+        "cefr": "B1",
+        "ipa": "/dek/",
+        "pos": "n.",
+        "meaning_zh": "一整副纸牌",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "deck"
+      },
+      {
+        "lemma": "century",
+        "cefr": "A2",
+        "ipa": "/ˈsentʃəri/",
+        "pos": "n.",
+        "meaning_zh": "世纪，一百年",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "centuries"
+      },
+      {
+        "lemma": "shuffle",
+        "cefr": "B2",
+        "ipa": "/ˈʃʌfəl/",
+        "pos": "v.",
+        "meaning_zh": "把物品的顺序打乱；这里是洗牌",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "shuffled"
+      },
+      {
+        "lemma": "order",
+        "cefr": "A2",
+        "ipa": "/ˈɔːrdər/",
+        "pos": "n.",
+        "meaning_zh": "物品排列的次序",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "order"
+      },
+      {
+        "lemma": "rearrange",
+        "cefr": "B2",
+        "ipa": "/ˌriːəˈreɪndʒ/",
+        "pos": "v.",
+        "meaning_zh": "把原先排好的东西重新排列",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "rearranged"
+      },
+      {
+        "lemma": "almost",
+        "cefr": "A1",
+        "ipa": "/ˈɔːlmoʊst/",
+        "pos": "adv.",
+        "meaning_zh": "几乎",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "almost"
+      },
+      {
+        "lemma": "certainly",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrtənli/",
+        "pos": "adv.",
+        "meaning_zh": "无疑、很确定地",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "certainly"
+      },
+      {
+        "lemma": "arrangement",
+        "cefr": "B2",
+        "ipa": "/əˈreɪndʒmənt/",
+        "pos": "n.",
+        "meaning_zh": "排列形成的顺序或布局",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "arrangement"
+      },
+      {
+        "lemma": "exist",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈzɪst/",
+        "pos": "v.",
+        "meaning_zh": "存在、出现过",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "existed"
+      },
+      {
+        "lemma": "object",
+        "cefr": "A2",
+        "ipa": "/ˈɑːbdʒekt/",
+        "pos": "n.",
+        "meaning_zh": "物品；这里是可区分的排列对象",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "objects"
+      },
+      {
+        "lemma": "numbered",
+        "cefr": "B1",
+        "ipa": "/ˈnʌmbərd/",
+        "pos": "adj.",
+        "meaning_zh": "编了号的",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "numbered"
+      },
+      {
+        "lemma": "seat",
+        "cefr": "B1",
+        "ipa": "/siːt/",
+        "pos": "v.",
+        "meaning_zh": "安排某人入座；字幕是被动",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "seated"
+      },
+      {
+        "lemma": "choice",
+        "cefr": "A1",
+        "ipa": "/tʃɔɪs/",
+        "pos": "n.",
+        "meaning_zh": "可选的选项或挑选结果",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "choice"
+      },
+      {
+        "lemma": "remain",
+        "cefr": "B1",
+        "ipa": "/rɪˈmeɪn/",
+        "pos": "v.",
+        "meaning_zh": "仍然处于某状态",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "remain"
+      },
+      {
+        "lemma": "candidate",
+        "cefr": "B2",
+        "ipa": "/ˈkændɪdət/",
+        "pos": "n.",
+        "meaning_zh": "可被选到某位置的人选",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "candidates"
+      },
+      {
+        "lemma": "manually",
+        "cefr": "B2",
+        "ipa": "/ˈmænjuəli/",
+        "pos": "adv.",
+        "meaning_zh": "手工完成，而非用机器",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "manually"
+      },
+      {
+        "lemma": "permutation",
+        "cefr": "C1",
+        "ipa": "/ˌpɜːrmjuˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "不同元素按顺序排成的一种排列",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "permutations"
+      },
+      {
+        "lemma": "initial",
+        "cefr": "B2",
+        "ipa": "/ɪˈnɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "最开始的",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "initial"
+      },
+      {
+        "lemma": "scenario",
+        "cefr": "B2",
+        "ipa": "/səˈnerioʊ/",
+        "pos": "n.",
+        "meaning_zh": "一种可能发生的具体情况",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "scenario"
+      },
+      {
+        "lemma": "individually",
+        "cefr": "B2",
+        "ipa": "/ˌɪndəˈvɪdʒuəli/",
+        "pos": "adv.",
+        "meaning_zh": "一个一个分开地",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "individually"
+      },
+      {
+        "lemma": "multiply",
+        "cefr": "B1",
+        "ipa": "/ˈmʌltəplaɪ/",
+        "pos": "v.",
+        "meaning_zh": "用乘法相乘",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "multiply"
+      },
+      {
+        "lemma": "achieve",
+        "cefr": "A2",
+        "ipa": "/əˈtʃiːv/",
+        "pos": "v.",
+        "meaning_zh": "得到预期结果或达到目标",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "achieve"
+      },
+      {
+        "lemma": "pattern",
+        "cefr": "A2",
+        "ipa": "/ˈpætərn/",
+        "pos": "n.",
+        "meaning_zh": "重复出现的规律",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "pattern"
+      },
+      {
+        "lemma": "emerge",
+        "cefr": "B2",
+        "ipa": "/ɪˈmɜːrdʒ/",
+        "pos": "v.",
+        "meaning_zh": "变得清楚、逐渐显现",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "emerges"
+      },
+      {
+        "lemma": "consecutively",
+        "cefr": "C1",
+        "ipa": "/kənˈsekjətɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "一个紧接一个，不跳过中间项",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "consecutively"
+      },
+      {
+        "lemma": "integer",
+        "cefr": "B2",
+        "ipa": "/ˈɪntɪdʒər/",
+        "pos": "n.",
+        "meaning_zh": "整数",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "integers"
+      },
+      {
+        "lemma": "discovery",
+        "cefr": "A2",
+        "ipa": "/dɪˈskʌvəri/",
+        "pos": "n.",
+        "meaning_zh": "发现或找到的新东西",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "discovery"
+      },
+      {
+        "lemma": "mathematician",
+        "cefr": "B2",
+        "ipa": "/ˌmæθəməˈtɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "研究数学的人",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "mathematicians"
+      },
+      {
+        "lemma": "symbolize",
+        "cefr": "B2",
+        "ipa": "/ˈsɪmbəlaɪz/",
+        "pos": "v.",
+        "meaning_zh": "用符号表示",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "symbolize"
+      },
+      {
+        "lemma": "calculation",
+        "cefr": "B1",
+        "ipa": "/ˌkælkjəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "计算过程",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "calculation"
+      },
+      {
+        "lemma": "factorial",
+        "cefr": "C1",
+        "ipa": "/fækˈtɔːriəl/",
+        "pos": "n.",
+        "meaning_zh": "阶乘；本片讲从某个正整数依次乘到一",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "factorial"
+      },
+      {
+        "lemma": "exclamation",
+        "cefr": "B2",
+        "ipa": "/ˌekskləˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "感叹；与 mark 连用指感叹号",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "exclamation"
+      },
+      {
+        "lemma": "positive",
+        "cefr": "B1",
+        "ipa": "/ˈpɑːzətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "数学上大于零的",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "positive"
+      },
+      {
+        "lemma": "product",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːdʌkt/",
+        "pos": "n.",
+        "meaning_zh": "乘积；相乘所得的结果",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "product"
+      },
+      {
+        "lemma": "equal",
+        "cefr": "A2",
+        "ipa": "/ˈiːkwəl/",
+        "pos": "v.",
+        "meaning_zh": "等于",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "equals"
+      },
+      {
+        "lemma": "fortunately",
+        "cefr": "B1",
+        "ipa": "/ˈfɔːrtʃənətli/",
+        "pos": "adv.",
+        "meaning_zh": "幸好、所幸",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "Fortunately"
+      },
+      {
+        "lemma": "calculator",
+        "cefr": "A2",
+        "ipa": "/ˈkælkjəleɪtər/",
+        "pos": "n.",
+        "meaning_zh": "计算器",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "calculator"
+      },
+      {
+        "lemma": "function",
+        "cefr": "B2",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "n.",
+        "meaning_zh": "运算功能；这里指计算器上的阶乘运算",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "function"
+      },
+      {
+        "lemma": "roughly",
+        "cefr": "B1",
+        "ipa": "/ˈrʌfli/",
+        "pos": "adv.",
+        "meaning_zh": "大约，不完全精确",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "roughly"
+      },
+      {
+        "lemma": "occur",
+        "cefr": "B1",
+        "ipa": "/əˈkɜːr/",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "occurred"
+      },
+      {
+        "lemma": "atom",
+        "cefr": "B2",
+        "ipa": "/ˈætəm/",
+        "pos": "n.",
+        "meaning_zh": "原子",
+        "cue_ids": [
+          "cue_00086"
+        ],
+        "surface": "atoms"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "pick a card",
+        "school_level": "小学",
+        "explanation_zh": "从一组物品中选出一张纸牌。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Pick a card"
+      },
+      {
+        "expression": "take a look",
+        "school_level": "小学",
+        "explanation_zh": "看一看；look 这里是名词。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "take a look"
+      },
+      {
+        "expression": "a standard deck",
+        "school_level": "初中",
+        "explanation_zh": "标准规格的一整副牌；此处明确是52张。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "standard 52-card deck"
+      },
+      {
+        "expression": "for centuries",
+        "school_level": "初中",
+        "explanation_zh": "指从早些时候延续了若干世纪。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "for centuries"
+      },
+      {
+        "expression": "all over the world",
+        "school_level": "小学",
+        "explanation_zh": "世界各地。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "all over the world"
+      },
+      {
+        "expression": "and yet",
+        "school_level": "初中",
+        "explanation_zh": "转折，表示接下来的事实不太符合上文给人的预期。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "And yet"
+      },
+      {
+        "expression": "almost certainly",
+        "school_level": "高中",
+        "explanation_zh": "几乎可以肯定，仍留一点不确定。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "almost certainly"
+      },
+      {
+        "expression": "in all of history",
+        "school_level": "初中",
+        "explanation_zh": "在过去整个历史期间。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "in all of history"
+      },
+      {
+        "expression": "the answer lies in",
+        "school_level": "高中",
+        "explanation_zh": "引向可以解释提问的关键因素。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "The answer lies in"
+      },
+      {
+        "expression": "start with",
+        "school_level": "小学",
+        "explanation_zh": "先从更容易的例子开始。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "start with an even smaller one"
+      },
+      {
+        "expression": "to start off",
+        "school_level": "初中",
+        "explanation_zh": "用来引出分析的第一步。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "To start off"
+      },
+      {
+        "expression": "remain standing",
+        "school_level": "初中",
+        "explanation_zh": "还保持站立状态，没有坐下。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "remain standing"
+      },
+      {
+        "expression": "have no choice but to",
+        "school_level": "高中",
+        "explanation_zh": "只剩一种办法，不是完全什么都不能做。",
+        "cue_ids": [
+          "cue_00028",
+          "cue_00029"
+        ],
+        "surface": "has no choice but to sit"
+      },
+      {
+        "expression": "write out",
+        "school_level": "初中",
+        "explanation_zh": "逐个写出完整的排列方案。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "write out all the possible arrangements"
+      },
+      {
+        "expression": "it turns out that",
+        "school_level": "高中",
+        "explanation_zh": "用来介绍经过计算发现的结果。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "it turns out that"
+      },
+      {
+        "expression": "deal with",
+        "school_level": "初中",
+        "explanation_zh": "处理或考虑较大的数。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "dealing with larger numbers"
+      },
+      {
+        "expression": "take quite a while",
+        "school_level": "初中",
+        "explanation_zh": "需要相当长一段时间。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "take quite a while"
+      },
+      {
+        "expression": "from the beginning",
+        "school_level": "小学",
+        "explanation_zh": "从一开始重新考虑。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "from the beginning again"
+      },
+      {
+        "expression": "lead to",
+        "school_level": "初中",
+        "explanation_zh": "某次选择带来后续的多个可选项。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "leads to three more possible choices"
+      },
+      {
+        "expression": "instead of counting",
+        "school_level": "初中",
+        "explanation_zh": "说明不采取原先的数法，而改用乘法。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "instead of counting"
+      },
+      {
+        "expression": "multiply the number of choices",
+        "school_level": "高中",
+        "explanation_zh": "把每个位置可选的人数相乘。",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "multiply the number of choices"
+      },
+      {
+        "expression": "achieve the same result",
+        "school_level": "初中",
+        "explanation_zh": "用不同方法得到同一答案。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "achieve the same result"
+      },
+      {
+        "expression": "until we reach one",
+        "school_level": "初中",
+        "explanation_zh": "说明何时结束一连串乘法。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "until we reach one"
+      },
+      {
+        "expression": "exclamation mark",
+        "school_level": "初中",
+        "explanation_zh": "感叹号；在算式中可用作阶乘符号。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "exclamation mark"
+      },
+      {
+        "expression": "as a general rule",
+        "school_level": "高中",
+        "explanation_zh": "引出通常适用的数学规则。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "As a general rule"
+      },
+      {
+        "expression": "down to one",
+        "school_level": "初中",
+        "explanation_zh": "从大到小一直到一。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "down to one"
+      },
+      {
+        "expression": "go back to",
+        "school_level": "初中",
+        "explanation_zh": "讨论过简单示例后回到最初的问题。",
+        "cue_ids": [
+          "cue_00066"
+        ],
+        "surface": "go back to our deck"
+      },
+      {
+        "expression": "by hand",
+        "school_level": "小学",
+        "explanation_zh": "手工完成，不借助计算器。",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "by hand"
+      },
+      {
+        "expression": "be followed by",
+        "school_level": "高中",
+        "explanation_zh": "描述一个数字后面接什么；这里后置简写。",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "eight followed by 67 zeros"
+      },
+      {
+        "expression": "for years to come",
+        "school_level": "高中",
+        "explanation_zh": "从当前往后延续的一段未来时间。",
+        "cue_ids": [
+          "cue_00083"
+        ],
+        "surface": "for millions of years to come"
+      },
+      {
+        "expression": "in fact",
+        "school_level": "初中",
+        "explanation_zh": "引出能让人更好理解的具体补充。",
+        "cue_ids": [
+          "cue_00084"
+        ],
+        "surface": "In fact"
+      },
+      {
+        "expression": "it's your turn to",
+        "school_level": "初中",
+        "explanation_zh": "表示接下来轮到你执行某个动作。",
+        "cue_ids": [
+          "cue_00087"
+        ],
+        "surface": "it's your turn to shuffle"
+      },
+      {
+        "expression": "take a moment to",
+        "school_level": "初中",
+        "explanation_zh": "花一小会儿做一件事。",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "take a moment to remember"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "祈使句 Pick 加宾语",
+        "school_level": "小学",
+        "explanation_zh": "用动词原形开头请听众挑一张牌。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Pick a card"
+      },
+      {
+        "point_name": "并列祈使句用 and",
+        "school_level": "小学",
+        "explanation_zh": "pick up 和 take 是两个连续动作，and 将两者连接。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "pick up all of them and take a look"
+      },
+      {
+        "point_name": "现在完成时的被动",
+        "school_level": "高中",
+        "explanation_zh": "has been used 表几百年来一直有人用，主语 deck 是被使用的东西。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "deck has been used for centuries"
+      },
+      {
+        "point_name": "数词复合形容词中名词用单数",
+        "school_level": "初中",
+        "explanation_zh": "52-card 整体修饰 deck，内部用 card 而非 cards。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "52-card deck"
+      },
+      {
+        "point_name": "名词与过去分词简短说明伴随情况",
+        "school_level": "高中",
+        "explanation_zh": "the order rearranged each time 补充说明每次顺序被重排，不另外写主句。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "the order rearranged each time"
+      },
+      {
+        "point_name": "every time 引出重复触发时点",
+        "school_level": "初中",
+        "explanation_zh": "每次拿起一副被打乱的牌，这个道理都成立。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "every time you pick up"
+      },
+      {
+        "point_name": "现在进行时描述眼下动作",
+        "school_level": "小学",
+        "explanation_zh": "are holding 指当前手里拿着，不是长期习惯。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "you are almost certainly holding"
+      },
+      {
+        "point_name": "that 从句修饰 arrangement",
+        "school_level": "初中",
+        "explanation_zh": "that 指某种牌序，并且是 has existed 的主语。",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ],
+        "surface": "an arrangement of cards that has never before existed"
+      },
+      {
+        "point_name": "how many 间接问法用陈述语序",
+        "school_level": "高中",
+        "explanation_zh": "how many ... are possible 是 in 的宾语，不另外做疑问倒装。",
+        "cue_ids": [
+          "cue_00013",
+          "cue_00014"
+        ],
+        "surface": "how many different arrangements of 52 cards, or any objects, are possible"
+      },
+      {
+        "point_name": "may not 表不一定",
+        "school_level": "初中",
+        "explanation_zh": "may not seem 表看起来也许不是那样，不是禁止这样看。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "may not seem like such a high number"
+      },
+      {
+        "point_name": "even 修饰比较级",
+        "school_level": "初中",
+        "explanation_zh": "even smaller 比单说 smaller 更强调变得更小。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "an even smaller one"
+      },
+      {
+        "point_name": "现在分词短语修饰 people",
+        "school_level": "初中",
+        "explanation_zh": "trying to sit 描述四个人要做的事。",
+        "cue_ids": [
+          "cue_00017",
+          "cue_00018"
+        ],
+        "surface": "four people trying to sit in four numbered chairs"
+      },
+      {
+        "point_name": "can 加被动语态",
+        "school_level": "高中",
+        "explanation_zh": "can be seated 问人如何被安排坐下。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "How many ways can they be seated"
+      },
+      {
+        "point_name": "remain 接现在分词作表语",
+        "school_level": "高中",
+        "explanation_zh": "remain standing 说还保持站着的状态。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "only three people remain standing"
+      },
+      {
+        "point_name": "after 分句使用陈述语序",
+        "school_level": "初中",
+        "explanation_zh": "第二个人坐下后，主句才说剩余人选。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "After the second person sits down"
+      },
+      {
+        "point_name": "are left 表剩余",
+        "school_level": "初中",
+        "explanation_zh": "当已经有人坐下后，只剩下两个人可选。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "only two people are left"
+      },
+      {
+        "point_name": "no ... but to 后接动作",
+        "school_level": "高中",
+        "explanation_zh": "没有其他选择，所以只能坐到最后那把椅子。",
+        "cue_ids": [
+          "cue_00028",
+          "cue_00029"
+        ],
+        "surface": "has no choice but to sit"
+      },
+      {
+        "point_name": "if 加一般现在时假定做法",
+        "school_level": "初中",
+        "explanation_zh": "先设定把全部排列手写出来，然后下一句给结果。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "If we manually write out all the possible arrangements"
+      },
+      {
+        "point_name": "when 后用分词简化从句",
+        "school_level": "高中",
+        "explanation_zh": "dealing with 相当于 when we deal with。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "when dealing with larger numbers"
+      },
+      {
+        "point_name": "if 引出间接一般疑问",
+        "school_level": "初中",
+        "explanation_zh": "see if there's ... 意为看看有没有，并非引入条件句。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "see if there's a quicker way"
+      },
+      {
+        "point_name": "each of ... 配谓语单数",
+        "school_level": "高中",
+        "explanation_zh": "主语中心是 each，所以用 leads 而非 lead。",
+        "cue_ids": [
+          "cue_00038",
+          "cue_00039",
+          "cue_00040"
+        ],
+        "surface": "each of the four initial choices for the first chair leads"
+      },
+      {
+        "point_name": "instead of 加动名词",
+        "school_level": "初中",
+        "explanation_zh": "of 是介词，后用 counting。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "instead of counting"
+      },
+      {
+        "point_name": "to 加动词原形说明目的",
+        "school_level": "初中",
+        "explanation_zh": "to achieve 说明乘法步骤想达到的结果。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "to achieve the same result of 24"
+      },
+      {
+        "point_name": "multiply X by Y",
+        "school_level": "高中",
+        "explanation_zh": "it 是被乘数，by 后说明用哪些数去乘。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "multiply it by consecutively smaller integers"
+      },
+      {
+        "point_name": "so 加形容词并用 that 说结果",
+        "school_level": "高中",
+        "explanation_zh": "So exciting 开头回指 discovery，that 引出数学家为它定下符号的结果。",
+        "cue_ids": [
+          "cue_00053",
+          "cue_00054"
+        ],
+        "surface": "So exciting that mathematicians have chosen to symbolize"
+      },
+      {
+        "point_name": "过去分词补充说明名称",
+        "school_level": "高中",
+        "explanation_zh": "known as ... 可扩展为 which is known as。",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "known as a factorial"
+      },
+      {
+        "point_name": "数学定义陈述用被动",
+        "school_level": "高中",
+        "explanation_zh": "is calculated 表阶乘按某种方式计算。",
+        "cue_ids": [
+          "cue_00057",
+          "cue_00058"
+        ],
+        "surface": "is calculated as the product"
+      },
+      {
+        "point_name": "which 非限制性补充数值",
+        "school_level": "高中",
+        "explanation_zh": "逗号后的 which 说明前述四的阶乘等于多少。",
+        "cue_ids": [
+          "cue_00064",
+          "cue_00065"
+        ],
+        "surface": "four factorial, which equals 24"
+      },
+      {
+        "point_name": "don't have to 表没必要",
+        "school_level": "初中",
+        "explanation_zh": "不是禁止手算，而是不必手算。",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "we don't have to calculate this by hand"
+      },
+      {
+        "point_name": "过去分词后置说明数字顺序",
+        "school_level": "高中",
+        "explanation_zh": "followed by 说明后面跟着什么。",
+        "cue_ids": [
+          "cue_00075",
+          "cue_00076"
+        ],
+        "surface": "eight followed by 67 zeros"
+      },
+      {
+        "point_name": "if 加 were 的被动设想",
+        "school_level": "拓展",
+        "explanation_zh": "were written 假设每秒写出一个排列；后面用 would 说设想结果。",
+        "cue_ids": [
+          "cue_00078",
+          "cue_00079"
+        ],
+        "surface": "if a new permutation of 52 cards were written out every second"
+      },
+      {
+        "point_name": "被动的报道式加完成不定式",
+        "school_level": "拓展",
+        "explanation_zh": "is thought to have occurred 表人们认为在更早的时间发生过，不是说正在发生。",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "is thought to have occurred"
+      },
+      {
+        "point_name": "would still be 加 -ing 持续结果",
+        "school_level": "高中",
+        "explanation_zh": "设想从很早前开始写，到今天仍然在写。",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "the writing would still be continuing today"
+      },
+      {
+        "point_name": "more ... than 比较两种总数",
+        "school_level": "高中",
+        "explanation_zh": "比较可能的牌序数量与地球上的原子数量。",
+        "cue_ids": [
+          "cue_00084",
+          "cue_00085",
+          "cue_00086"
+        ],
+        "surface": "there are more possible ways to arrange this simple deck of cards than there are atoms on Earth"
+      },
+      {
+        "point_name": "the next time 作时间连接语",
+        "school_level": "初中",
+        "explanation_zh": "不用在前面加 when，就可引出下一次发生的场合。",
+        "cue_ids": [
+          "cue_00087"
+        ],
+        "surface": "the next time it's your turn to shuffle"
+      },
+      {
+        "point_name": "may have 加过去分词推测过去",
+        "school_level": "高中",
+        "explanation_zh": "may have never before existed 表可能以前从未出现过。",
+        "cue_ids": [
+          "cue_00089",
+          "cue_00090"
+        ],
+        "surface": "may have never before existed"
+      }
+    ]
+  }
+}
