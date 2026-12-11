@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1c0bc4486d89c280a4fdc4bf400f3c5d7553b49356c3049cfa19b9f23672885a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep17",
+      "title_zh": "火车上的较量",
+      "title_en": "A Showdown on the Train",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1c0bc4486d89c280a4fdc4bf400f3c5d7553b49356c3049cfa19b9f23672885a",
+  "course_id": "vs-film-tmdb346648-ep17",
+  "source_sha256": "e707b7f96b35e20ea910aabfc30a383ecb9c620f64997053cf58d92f6e2f2e54",
+  "cefr": "A2",
+  "title_zh": "火车上的较量",
+  "title_en": "A Showdown on the Train",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 17,
+  "segment_start_ms": 5059543,
+  "segment_end_ms": 5640501,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "到见分晓的时候了。",
+    "cue_00010": "这车还能开快点吗？——我可以试试，但我需要更多煤。",
+    "cue_00011": "交给我。——开到旁边去，我要过去。",
+    "cue_00015": "准备好了吗？——好了。",
+    "cue_00017": "把心放开，脚就会跟上。",
+    "cue_00061": "很好。太好了。现在轮到你那位毛茸茸的朋友了。",
+    "cue_00062": "慢一点，乔纳森。",
+    "cue_00064": "多聪明的小点子啊。",
+    "cue_00065": "别担心，我知道一个小诀窍。",
+    "cue_00075": "纳克尔斯，你回来了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "moment of truth",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "揭晓结果的关键时刻",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "moment of truth",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "moment of truth"
+      },
+      "phonetic": "ˈməumənt ɔv tru:θ",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "coal",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "煤",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "coal",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coal",
+        "frq_rank": 3336,
+        "bnc_rank": 1761
+      },
+      "phonetic": "kәul",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3336,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "alongside",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "在旁边；并排",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "alongside",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "alongside",
+        "frq_rank": 4203,
+        "bnc_rank": 2737
+      },
+      "phonetic": "ә'lɒŋ'said",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4203,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "ready",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "准备好的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "ready",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "ready",
+        "frq_rank": 758,
+        "bnc_rank": 976
+      },
+      "phonetic": "'redi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 758,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "open your mind",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "以开放的态度想问题",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "Open your mind",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "furry",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "毛茸茸的",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "furry",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "furry",
+        "frq_rank": 13002,
+        "bnc_rank": 14379
+      },
+      "phonetic": "'fә:ri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 13002,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "slow down",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "慢下来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "Slow down",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "slow down"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "clever",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "聪明的；巧妙的",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "clever",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "clever",
+        "frq_rank": 4978,
+        "bnc_rank": 3025
+      },
+      "phonetic": "'klevә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4978,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "trick",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小诀窍；戏法",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "trick",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "trick",
+        "frq_rank": 3068,
+        "bnc_rank": 3180
+      },
+      "phonetic": "trik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3068,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "come back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "回来了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00075",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "surface": "came back",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come back"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "explanation_zh": "Slow down 用动词原形开头，是直接向乔纳森发出的提醒。",
+      "pattern": "动词原形 + 其他成分"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "explanation_zh": "came 是 come 的过去式，说明纳克尔斯已经回来了。",
+      "pattern": "come → came"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "coal",
+          "zh": "煤"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "ready",
+          "zh": "准备好的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "clever",
+          "zh": "聪明的；巧妙的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "trick",
+          "zh": "小诀窍；戏法"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "布坎南说 The moment of truth，是说到了什么时刻？",
+      "options": [
+        {
+          "id": "A",
+          "text": "马上要知道结果的关键时刻"
+        },
+        {
+          "id": "B",
+          "text": "要开始吃饭的时间"
+        },
+        {
+          "id": "C",
+          "text": "大家准备离开的时刻"
+        },
+        {
+          "id": "D",
+          "text": "休息了一整天之后"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "moment of truth 指结果即将揭晓、成败就要见分晓的时候。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "大家叫乔纳森 Slow down，是让他做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把车变重"
+        },
+        {
+          "id": "B",
+          "text": "减慢速度"
+        },
+        {
+          "id": "C",
+          "text": "马上下车"
+        },
+        {
+          "id": "D",
+          "text": "把灯关掉"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "slow down 表示降低速度。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "奇怪的"
+        },
+        {
+          "id": "B",
+          "text": "巧妙的"
+        },
+        {
+          "id": "C",
+          "text": "空荡的"
+        },
+        {
+          "id": "D",
+          "text": "沉闷的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "布坎南用 clever 来形容那个点子。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "clever",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "coal"
+        },
+        {
+          "id": "B",
+          "text": "cold"
+        },
+        {
+          "id": "C",
+          "text": "coat"
+        },
+        {
+          "id": "D",
+          "text": "goal"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "乔纳森要让蒸汽火车再快一点，需要更多煤。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- Can this thing go any faster?\n- I can try but I need more coal.",
+        "answer": "coal",
+        "start_char": 60,
+        "end_char": 64
+      },
+      "clip": {
+        "start_ms": 5104876,
+        "end_ms": 5108168
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "train"
+        },
+        {
+          "id": "B",
+          "text": "track"
+        },
+        {
+          "id": "C",
+          "text": "trick"
+        },
+        {
+          "id": "D",
+          "text": "tree"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "伯德太太想起一个小诀窍。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Don't worry. I know a wee trick",
+        "answer": "trick",
+        "start_char": 26,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 5395501,
+        "end_ms": 5398460
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“大家准备好出发了吗？”Is everyone ___ to go?",
+      "options": [
+        {
+          "id": "A",
+          "text": "wet"
+        },
+        {
+          "id": "B",
+          "text": "quiet"
+        },
+        {
+          "id": "C",
+          "text": "old"
+        },
+        {
+          "id": "D",
+          "text": "ready"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "be ready to go 表示准备好出发。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“开到这里时请减速。”Please ___ down here.",
+      "options": [
+        {
+          "id": "A",
+          "text": "slowed"
+        },
+        {
+          "id": "B",
+          "text": "slowing"
+        },
+        {
+          "id": "C",
+          "text": "slow"
+        },
+        {
+          "id": "D",
+          "text": "slows"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "祈使句用动词原形 slow。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“谢谢你昨晚回来了。”Thank you. You ___ back last night.",
+      "options": [
+        {
+          "id": "A",
+          "text": "come"
+        },
+        {
+          "id": "B",
+          "text": "came"
+        },
+        {
+          "id": "C",
+          "text": "coming"
+        },
+        {
+          "id": "D",
+          "text": "comes"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "last night 指过去，come 的过去式是 came。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "clever：聪明的；巧妙的。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "clever",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "clever",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 clever 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "聪明的；巧妙的"
+        },
+        {
+          "id": "B",
+          "text": "揭晓结果的关键时刻"
+        },
+        {
+          "id": "C",
+          "text": "煤"
+        },
+        {
+          "id": "D",
+          "text": "在旁边；并排"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "clever：聪明的；巧妙的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00010": [
+      {
+        "word_id": "w02",
+        "surface": "coal",
+        "start_char": 60,
+        "end_char": 64
+      }
+    ],
+    "cue_00011": [
+      {
+        "word_id": "w03",
+        "surface": "alongside",
+        "start_char": 20,
+        "end_char": 29
+      }
+    ],
+    "cue_00015": [
+      {
+        "word_id": "w04",
+        "surface": "ready",
+        "start_char": 6,
+        "end_char": 11
+      }
+    ],
+    "cue_00061": [
+      {
+        "word_id": "w06",
+        "surface": "furry",
+        "start_char": 36,
+        "end_char": 41
+      }
+    ],
+    "cue_00064": [
+      {
+        "word_id": "w08",
+        "surface": "clever",
+        "start_char": 7,
+        "end_char": 13
+      }
+    ],
+    "cue_00065": [
+      {
+        "word_id": "w09",
+        "surface": "trick",
+        "start_char": 26,
+        "end_char": 31
+      }
+    ]
+  }
+}
