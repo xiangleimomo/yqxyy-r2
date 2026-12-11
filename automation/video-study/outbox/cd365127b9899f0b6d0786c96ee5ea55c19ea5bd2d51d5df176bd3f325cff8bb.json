@@ -1,0 +1,2672 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cd365127b9899f0b6d0786c96ee5ea55c19ea5bd2d51d5df176bd3f325cff8bb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p43",
+      "title_zh": "皮克斯电影背后的数学",
+      "title_en": "Pixar: The Math Behind the Movies",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 454,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=43",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 43
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/rsjtsewc.json",
+        "sha256": "125f3082cc187851ad49761a5c594aeaf4cdbddd6e8d0a1ae927daab7ccbc182",
+        "count": 200
+      },
+      "zh": {
+        "url": "https://u.pone.rs/tgvwdmkb.json",
+        "sha256": "98ef58839a101a4d00c429e43ce36b6e56cfcbb51bbab4d5334211f995ccb8f0",
+        "count": 201
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cd365127b9899f0b6d0786c96ee5ea55c19ea5bd2d51d5df176bd3f325cff8bb",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p43",
+  "source_sha256": "a2a2413b96c0c8e274f830e7ffd43c291693b39f5b78d03d3e46f0f55f6e3d6a",
+  "title_zh": "皮克斯电影背后的数学",
+  "title_en": "Pixar: The Math Behind the Movies",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "coordinate",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "坐标，用数值描述位置",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "coordinate"
+    },
+    {
+      "id": "w02",
+      "lemma": "translation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "几何中的平移；不是语言翻译",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "translation"
+    },
+    {
+      "id": "w03",
+      "lemma": "rotation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "旋转，围绕一个中心或轴转动",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "rotation"
+    },
+    {
+      "id": "w04",
+      "lemma": "equation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "方程或等式",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "equations"
+    },
+    {
+      "id": "w05",
+      "lemma": "midpoint",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "中点，一条线段正中间的点",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00100",
+      "cue_ids": [
+        "cue_00100"
+      ],
+      "surface": "midpoints"
+    },
+    {
+      "id": "w06",
+      "lemma": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "平滑的，没有突出的折角",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00118",
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "surface": "smooth"
+    },
+    {
+      "id": "w07",
+      "lemma": "curve",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "曲线",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00118",
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "surface": "curve"
+    },
+    {
+      "id": "w08",
+      "lemma": "average",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "求平均值；这里分别对每个坐标分量取平均",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00111",
+      "cue_ids": [
+        "cue_00111"
+      ],
+      "surface": "averaging"
+    },
+    {
+      "id": "w09",
+      "lemma": "original",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "原始的、最初的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00144",
+      "cue_ids": [
+        "cue_00144"
+      ],
+      "surface": "original"
+    },
+    {
+      "id": "w10",
+      "lemma": "animation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "动画，用许多画面表现动作",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "animation"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L4-03",
+      "point_name": "现在进行时的被动语态",
+      "curriculum_point_id": "L4-03",
+      "curriculum_point_name": "现在进行时的被动语态",
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "explanation_zh": "is being created 为现在进行时的被动。主语是被创造的数学，而不是创造者。",
+      "pattern": "am/is/are + being + 过去分词"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "explanation_zh": "where Woody is 作 describe 的内容；嵌入从句用陈述语序。",
+      "pattern": "where + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "coordinate",
+          "zh": "坐标，用数值描述位置"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "rotation",
+          "zh": "旋转，围绕一个中心或轴转动"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "midpoint",
+          "zh": "中点，一条线段正中间的点"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "curve",
+          "zh": "曲线"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "在胡迪水平移过舞台的例子里，translation 是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "翻译成另一种语言"
+        },
+        {
+          "id": "B",
+          "text": "改变角色的大小"
+        },
+        {
+          "id": "C",
+          "text": "平移位置"
+        },
+        {
+          "id": "D",
+          "text": "绕轴旋转"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "在坐标几何的上下文里 translation 意为平移，区别于日常的语言翻译。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "those original points 这里指哪些点？",
+      "options": [
+        {
+          "id": "A",
+          "text": "最初的控制点"
+        },
+        {
+          "id": "B",
+          "text": "最后一轮新出现的点"
+        },
+        {
+          "id": "C",
+          "text": "算不出坐标的点"
+        },
+        {
+          "id": "D",
+          "text": "颜色相同的所有点"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "original 指开始时已经有的点。讲者之后在原来的点之间加新点。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00144"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "距离单位"
+        },
+        {
+          "id": "B",
+          "text": "表演时长"
+        },
+        {
+          "id": "C",
+          "text": "图形边缘"
+        },
+        {
+          "id": "D",
+          "text": "方程或等式"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "equation 指方程或等式，计算机用它来表示图形信息。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "equation",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "relation"
+        },
+        {
+          "id": "B",
+          "text": "rotation"
+        },
+        {
+          "id": "C",
+          "text": "notation"
+        },
+        {
+          "id": "D",
+          "text": "location"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "听到 rotation，就是旋转。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The mathematics of rotation is trigonometry.",
+        "answer": "rotation",
+        "start_char": 19,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 122720,
+        "end_ms": 126070
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "midpoints"
+        },
+        {
+          "id": "B",
+          "text": "middles"
+        },
+        {
+          "id": "C",
+          "text": "midlines"
+        },
+        {
+          "id": "D",
+          "text": "midterms"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "听到 midpoints，讲者用线段的中点来说明一种建模方法。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00100"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and to do that I need to tell you about midpoints.",
+        "answer": "midpoints",
+        "start_char": 40,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 231510,
+        "end_ms": 233770
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The designer removed the sharp corners to make the line look ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "average"
+        },
+        {
+          "id": "B",
+          "text": "shortest"
+        },
+        {
+          "id": "C",
+          "text": "smooth"
+        },
+        {
+          "id": "D",
+          "text": "original"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "移除尖角后线条变平滑，用 smooth 描述线条。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00118"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "A new animation ___ in the studio right now.",
+      "options": [
+        {
+          "id": "A",
+          "text": "created"
+        },
+        {
+          "id": "B",
+          "text": "is being created"
+        },
+        {
+          "id": "C",
+          "text": "has creating"
+        },
+        {
+          "id": "D",
+          "text": "creates"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "right now 说明正在制作，animation 是被制作的主语，用 is being created。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "grammar_point_ids": [
+        "L4-03"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "The diagram shows where ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "is each point"
+        },
+        {
+          "id": "B",
+          "text": "each point"
+        },
+        {
+          "id": "C",
+          "text": "does each point be"
+        },
+        {
+          "id": "D",
+          "text": "each point is"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "where 引导 shows 的宾语，内部用陈述语序 each point is。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "midpoint：中点，一条线段正中间的点。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "midpoint",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "midpoint",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 midpoint 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "中点，一条线段正中间的点"
+        },
+        {
+          "id": "B",
+          "text": "坐标，用数值描述位置"
+        },
+        {
+          "id": "C",
+          "text": "几何中的平移；不是语言翻译"
+        },
+        {
+          "id": "D",
+          "text": "旋转，围绕一个中心或轴转动"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "midpoint：中点，一条线段正中间的点。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "在皮克斯，我们一心想着怎样讲好故事。",
+    "cue_00002": "不过，有一个故事我们一直没怎么讲过：",
+    "cue_00003": "数学究竟在多大程度上",
+    "cue_00004": "参与了我们的电影制作。",
+    "cue_00005": "你们现在学的那些数学，",
+    "cue_00006": "无论初中的还是高中的，",
+    "cue_00007": "我们在皮克斯一直都用得到。",
+    "cue_00008": "先从一个很简单的例子说起。",
+    "cue_00009": "有人认得这家伙吗？（欢呼）",
+    "cue_00010": "对，这是《玩具总动员》里的胡迪。",
+    "cue_00011": "我们让胡迪，比如说，从舞台上走过去，",
+    "cue_00012": "就像这样，从左走到右。",
+    "cue_00013": "信不信由你，你们刚刚已经看到很多数学。",
+    "cue_00014": "它们在哪里？",
+    "cue_00015": "要解释这个，",
+    "cue_00016": "我们得先明白，",
+    "cue_00017": "艺术家和设计师考虑的是",
+    "cue_00018": "形状和图像，",
+    "cue_00019": "但计算机用的是数字和方程。",
+    "cue_00020": "为了把这两个世界连接起来，",
+    "cue_00021": "我们会用到一个数学概念，",
+    "cue_00022": "叫坐标几何，对吧？",
+    "cue_00023": "也就是先建立一个坐标系。",
+    "cue_00024": "用 x 表示某个物体往右多远，",
+    "cue_00025": "用 y 表示它有多高。",
+    "cue_00026": "有了这些坐标，我们就能描述",
+    "cue_00027": "任意时刻胡迪的位置。",
+    "cue_00028": "比如，如果我们知道",
+    "cue_00029": "那幅图像左下角的坐标，",
+    "cue_00030": "就知道图像其余部分放在哪里了。",
+    "cue_00031": "刚才大家看到的那个滑动动画，",
+    "cue_00032": "这一动作，我们称作平移。",
+    "cue_00033": "x 坐标的起始值是1，",
+    "cue_00034": "结束值约为5。",
+    "cue_00035": "如果用数学语言把它写出来，",
+    "cue_00036": "末尾的 x 值",
+    "cue_00037": "比开头的 x 值大4。",
+    "cue_00038": "也就是说，平移背后的数学运算",
+    "cue_00039": "是加法。",
+    "cue_00040": "明白了吗？",
+    "cue_00041": "那缩放呢？",
+    "cue_00042": "也就是把东西放大或缩小。",
+    "cue_00043": "有人能猜到缩放用到什么数学运算吗？",
+    "cue_00044": "放缩、乘法，没错。",
+    "cue_00045": "如果你要把长度放大到原来的两倍，",
+    "cue_00046": "就得把 x 和 y 坐标",
+    "cue_00047": "都乘以2。",
+    "cue_00048": "这就说明缩放用到的运算",
+    "cue_00049": "是乘法。",
+    "cue_00050": "明白了？",
+    "cue_00051": "那这个呢？",
+    "cue_00052": "旋转怎么样？对，就是转过去。",
+    "cue_00053": "描述旋转会用到三角学。",
+    "cue_00054": "这个方程可以表达其中的关系。",
+    "cue_00055": "乍看之下有点吓人。",
+    "cue_00056": "你们大概会在八年级或九年级遇到它。",
+    "cue_00057": "如果你上三角学课时，",
+    "cue_00058": "纳闷以后究竟什么时候能用到这些东西，",
+    "cue_00059": "就记住，每次你看到一个东西在转，",
+    "cue_00060": "只要是在我们某部电影里，",
+    "cue_00061": "背后都少不了三角学。",
+    "cue_00062": "我第一次爱上数学是在七年级。",
+    "cue_00063": "有七年级的同学吗？有几位？好。",
+    "cue_00064": "我七年级的科学老师教我，",
+    "cue_00065": "用三角学计算",
+    "cue_00066": "我做的模型火箭大概飞了多高。",
+    "cue_00067": "我当时觉得这真是太神奇了，",
+    "cue_00068": "从那以后就一直迷着数学。",
+    "cue_00069": "说起来，这是很古老的数学。",
+    "cue_00070": "这些知识早已为人所知，",
+    "cue_00071": "也就是很久以前由古希腊人发展出来的。",
+    "cue_00072": "有个常见误解，说所有有意思的",
+    "cue_00073": "数学问题都已经弄明白了，",
+    "cue_00074": "甚至说所有数学都已经研究完了。",
+    "cue_00075": "但实际情况是，",
+    "cue_00076": "新的数学一直在发展。",
+    "cue_00077": "其中有些就在皮克斯诞生。",
+    "cue_00078": "我想举个例子给大家看。",
+    "cue_00079": "这些角色",
+    "cue_00080": "来自我们的几部早期电影：",
+    "cue_00081": "《海底总动员》《怪兽电力公司》和《玩具总动员2》。",
+    "cue_00082": "有人知道左上角蓝色的角色是谁吗？",
+    "cue_00083": "是多莉。这个简单。",
+    "cue_00084": "来一个难一点的。",
+    "cue_00085": "有人知道右下角的角色是谁吗？",
+    "cue_00086": "没错，是艾尔玩具仓的艾尔·麦克威金。",
+    "cue_00087": "看这些角色时要注意的一点是，",
+    "cue_00088": "他们并不简单。",
+    "cue_00089": "其实这些形状相当复杂。",
+    "cue_00090": "比如那个修复玩具的人，我带了一个样品，",
+    "cue_00091": "对，就是站在中间那位修复师。",
+    "cue_00092": "这是他的手。",
+    "cue_00093": "你可以想象，拿着这样东西",
+    "cue_00094": "过机场安检有多有意思。",
+    "cue_00095": "这只手的形状真的很复杂。",
+    "cue_00096": "它可不是把一堆球体和圆柱体拼起来就完事。",
+    "cue_00097": "而且它不光形状复杂，",
+    "cue_00098": "还要能做复杂的动作。",
+    "cue_00099": "我想讲讲我们是怎么做到的。",
+    "cue_00100": "为了说明这个过程，我得先讲中点。",
+    "cue_00101": "这里有 A、B 两个点，",
+    "cue_00102": "以及连接两点的线段。",
+    "cue_00103": "我们先从二维的情况开始。",
+    "cue_00104": "中点 M 就是那个",
+    "cue_00105": "把这条线段从正中间分开的点，对吗？",
+    "cue_00106": "这是几何的说法。",
+    "cue_00107": "要写成方程、用数字表示，",
+    "cue_00108": "我们同样引入一个坐标系。",
+    "cue_00109": "如果知道 A 和 B 的坐标，",
+    "cue_00110": "就很容易求出 M 的坐标，",
+    "cue_00111": "只要分别求这两个坐标分量的平均值。",
+    "cue_00112": "你们现在学到的东西，都够来皮克斯帮忙了。",
+    "cue_00113": "我给你们看看。",
+    "cue_00114": "接下来我要做一件有点让人紧张的事：",
+    "cue_00115": "现场演示。",
+    "cue_00116": "我这里有一个四个顶点的多边形，",
+    "cue_00117": "我的任务是",
+    "cue_00118": "用它得到一条平滑的曲线。",
+    "cue_00119": "我只用中点这个概念来做。",
+    "cue_00120": "所以，第一步",
+    "cue_00121": "是一个我称作“分割”的操作，",
+    "cue_00122": "把每条边的中点加进去。",
+    "cue_00123": "于是从四个点变成了八个点，",
+    "cue_00124": "不过形状并没有变得更平滑。",
+    "cue_00125": "我要让它再平滑一点。",
+    "cue_00126": "把这些点从现在的位置，",
+    "cue_00127": "移到它们与顺时针方向相邻点之间的中点。",
+    "cue_00128": "我用动画给你们看。",
+    "cue_00129": "我把这一步叫作取平均。",
+    "cue_00130": "现在我有了八个点，",
+    "cue_00131": "连起来平滑了一些。",
+    "cue_00132": "可我的任务是做一条平滑的曲线，",
+    "cue_00133": "接下来要怎么做？",
+    "cue_00134": "再来一次。先分割，再取平均。",
+    "cue_00135": "现在有十六个点了。",
+    "cue_00136": "我把这两个步骤，",
+    "cue_00137": "也就是分割和取平均，合成一项操作，",
+    "cue_00138": "把它叫作“细分”。",
+    "cue_00139": "意思就是先分割，再取平均。",
+    "cue_00140": "现在我有三十二个点。",
+    "cue_00141": "如果还不够平滑，我就再做几次。",
+    "cue_00142": "接下来会有六十四个点。",
+    "cue_00143": "现在看得出，",
+    "cue_00144": "原来那些点渐渐形成了一条平滑的曲线吗？",
+    "cue_00145": "我们就是这样来制作",
+    "cue_00146": "角色的形状。",
+    "cue_00147": "但还记得我刚才说的吗？",
+    "cue_00148": "只有静态的形状还不够，",
+    "cue_00149": "只有不动的形状不行。",
+    "cue_00150": "我们得让它动起来。",
+    "cue_00151": "要让这些曲线动起来时，",
+    "cue_00152": "细分的妙处就在这里。",
+    "cue_00153": "你们见过《玩具总动员》里的外星人吧？",
+    "cue_00154": "知道他们发出的那个声音吗？",
+    "cue_00155": "“噢”？准备好了吗？",
+    "cue_00156": "我们让曲线做出这种动作的方法，",
+    "cue_00157": "就是只让最初的四个控制点动起来。",
+    "cue_00158": "“噢。”",
+    "cue_00159": "好吧，我觉得这挺酷的。",
+    "cue_00160": "如果你不这么想，门在那儿呢。",
+    "cue_00161": "最精彩也就到这儿了。（玩笑）",
+    "cue_00162": "分割再取平均的思路，",
+    "cue_00163": "在曲面上也成立。",
+    "cue_00164": "我先分割，再取平均。",
+    "cue_00165": "再分割一次，再取平均。",
+    "cue_00166": "把两步合起来，就是细分。",
+    "cue_00167": "我们就是这样做出",
+    "cue_00168": "三维角色身上的这些曲面。",
+    "cue_00169": "这种细分的思路，",
+    "cue_00170": "最早是在1997年的一部短片中使用的，",
+    "cue_00171": "片名是《棋逢敌手》（Geri’s Game）。",
+    "cue_00172": "格里后来还客串了",
+    "cue_00173": "《玩具总动员2》里的玩具修复师。",
+    "cue_00174": "他的每只手",
+    "cue_00175": "都用上了我们最早一批细分曲面的尝试。",
+    "cue_00176": "他的每只手都是细分曲面，",
+    "cue_00177": "他的脸也是，",
+    "cue_00178": "外套同样如此。",
+    "cue_00179": "这张是格里的手在细分前的样子，",
+    "cue_00180": "这张是细分后的样子。",
+    "cue_00181": "细分把",
+    "cue_00182": "一个个带棱角的小平面平滑掉，",
+    "cue_00183": "做出漂亮的曲面，",
+    "cue_00184": "也就是大家在荧幕上和电影院里看到的效果。",
+    "cue_00185": "从那以后，在我讲这段话时，我们一直这么制作角色。",
+    "cue_00186": "这位是《勇敢传说》的主角梅莉达。",
+    "cue_00187": "她的裙子用了细分曲面，",
+    "cue_00188": "手和脸也是。",
+    "cue_00189": "片中各氏族成员的脸和手，",
+    "cue_00190": "都用了细分曲面。",
+    "cue_00191": "今天我们看到了加法、乘法、",
+    "cue_00192": "三角学和几何在电影里的作用。",
+    "cue_00193": "如果再多一点时间，",
+    "cue_00194": "我还可以给大家看看线性代数、",
+    "cue_00195": "微分学、积分学",
+    "cue_00196": "也怎样在这些电影中发挥作用。",
+    "cue_00197": "今天最想让你们带走的一条认识，",
+    "cue_00198": "是记住你们学的这些数学，",
+    "cue_00199": "无论是高中里的，还是继续到大学二年级的内容，",
+    "cue_00200": "我们在皮克斯几乎天天都用。谢谢！"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 43,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "story",
+        "cefr": "A1",
+        "ipa": "/ˈstɔːri/",
+        "pos": "n.",
+        "meaning_zh": "故事，组织起来讲给观众听的内容",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "stories"
+      },
+      {
+        "lemma": "degree",
+        "cefr": "B1",
+        "ipa": "/dɪˈɡriː/",
+        "pos": "n.",
+        "meaning_zh": "程度；不是角度或学位",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "degree"
+      },
+      {
+        "lemma": "production",
+        "cefr": "B1",
+        "ipa": "/prəˈdʌkʃən/",
+        "pos": "n.",
+        "meaning_zh": "制作、生产；此处指电影制作过程",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "production"
+      },
+      {
+        "lemma": "example",
+        "cefr": "A1",
+        "ipa": "/ɪɡˈzæmpəl/",
+        "pos": "n.",
+        "meaning_zh": "例子，用具体情况说明概念",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "example"
+      },
+      {
+        "lemma": "recognize",
+        "cefr": "A2",
+        "ipa": "/ˈrekəɡnaɪz/",
+        "pos": "v.",
+        "meaning_zh": "认出曾见过的人物",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "recognize"
+      },
+      {
+        "lemma": "stage",
+        "cefr": "A2",
+        "ipa": "/steɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "舞台",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "stage"
+      },
+      {
+        "lemma": "artist",
+        "cefr": "A1",
+        "ipa": "/ˈɑːrtɪst/",
+        "pos": "n.",
+        "meaning_zh": "艺术家；此处指创作视觉形象的人",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "artists"
+      },
+      {
+        "lemma": "designer",
+        "cefr": "A2",
+        "ipa": "/dɪˈzaɪnər/",
+        "pos": "n.",
+        "meaning_zh": "设计师",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "designers"
+      },
+      {
+        "lemma": "shape",
+        "cefr": "A1",
+        "ipa": "/ʃeɪp/",
+        "pos": "n.",
+        "meaning_zh": "形状、外观轮廓",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "shape"
+      },
+      {
+        "lemma": "image",
+        "cefr": "A2",
+        "ipa": "/ˈɪmɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "图像、画面",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "images"
+      },
+      {
+        "lemma": "equation",
+        "cefr": "B1",
+        "ipa": "/ɪˈkweɪʒən/",
+        "pos": "n.",
+        "meaning_zh": "方程或等式",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "equations"
+      },
+      {
+        "lemma": "bridge",
+        "cefr": "B2",
+        "ipa": "/brɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "连接原本有差异的两个方面",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "bridge"
+      },
+      {
+        "lemma": "mathematical",
+        "cefr": "B2",
+        "ipa": "/ˌmæθəˈmætɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "数学方面的",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "mathematical"
+      },
+      {
+        "lemma": "concept",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːnsept/",
+        "pos": "n.",
+        "meaning_zh": "概念、理解事物的一种想法",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "concept"
+      },
+      {
+        "lemma": "coordinate geometry",
+        "cefr": "C1",
+        "ipa": "/koʊˈɔːrdənət dʒiˈɑːmətri/",
+        "pos": "n.",
+        "meaning_zh": "坐标几何；用坐标表示并研究几何对象",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "coordinate geometry"
+      },
+      {
+        "lemma": "coordinate",
+        "cefr": "B1",
+        "ipa": "/koʊˈɔːrdənət/",
+        "pos": "n.",
+        "meaning_zh": "坐标，用数值描述位置",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "coordinate"
+      },
+      {
+        "lemma": "instant",
+        "cefr": "B1",
+        "ipa": "/ˈɪnstənt/",
+        "pos": "n.",
+        "meaning_zh": "某一个时刻、一瞬",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "instant"
+      },
+      {
+        "lemma": "corner",
+        "cefr": "A1",
+        "ipa": "/ˈkɔːrnər/",
+        "pos": "n.",
+        "meaning_zh": "角；指图像的一角",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "corner"
+      },
+      {
+        "lemma": "slide",
+        "cefr": "A2",
+        "ipa": "/slaɪd/",
+        "pos": "v.",
+        "meaning_zh": "滑动、平滑移动",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "sliding"
+      },
+      {
+        "lemma": "animation",
+        "cefr": "A2",
+        "ipa": "/ˌænəˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "动画，用许多画面表现动作",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "animation"
+      },
+      {
+        "lemma": "translation",
+        "cefr": "C1",
+        "ipa": "/trænzˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "几何中的平移；不是语言翻译",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "translation"
+      },
+      {
+        "lemma": "value",
+        "cefr": "A2",
+        "ipa": "/ˈvæljuː/",
+        "pos": "n.",
+        "meaning_zh": "数值；这里指坐标的数字",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "value"
+      },
+      {
+        "lemma": "addition",
+        "cefr": "A2",
+        "ipa": "/əˈdɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "加法；此处计算坐标增加多少",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "addition"
+      },
+      {
+        "lemma": "scaling",
+        "cefr": "B2",
+        "ipa": "/ˈskeɪlɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "缩放，按比例改变大小",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "scaling"
+      },
+      {
+        "lemma": "guess",
+        "cefr": "A2",
+        "ipa": "/ɡes/",
+        "pos": "n.",
+        "meaning_zh": "猜测、试着说出的答案",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "guesses"
+      },
+      {
+        "lemma": "dilation",
+        "cefr": "C1",
+        "ipa": "/daɪˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "几何放缩，围绕某中心成比例改变大小",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "Dilation"
+      },
+      {
+        "lemma": "multiplication",
+        "cefr": "B1",
+        "ipa": "/ˌmʌltəpləˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "乘法",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "multiplication"
+      },
+      {
+        "lemma": "twice",
+        "cefr": "A2",
+        "ipa": "/twaɪs/",
+        "pos": "adv.",
+        "meaning_zh": "两倍地；这里不是两次",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "twice"
+      },
+      {
+        "lemma": "rotation",
+        "cefr": "B1",
+        "ipa": "/roʊˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "旋转，围绕一个中心或轴转动",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "rotation"
+      },
+      {
+        "lemma": "spin",
+        "cefr": "A2",
+        "ipa": "/spɪn/",
+        "pos": "v.",
+        "meaning_zh": "转动、旋转",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "spinning"
+      },
+      {
+        "lemma": "trigonometry",
+        "cefr": "C1",
+        "ipa": "/ˌtrɪɡəˈnɑːmətri/",
+        "pos": "n.",
+        "meaning_zh": "三角学，研究角与边等关系的数学知识",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "trigonometry"
+      },
+      {
+        "lemma": "express",
+        "cefr": "B1",
+        "ipa": "/ɪkˈspres/",
+        "pos": "v.",
+        "meaning_zh": "表达；这里指用方程表示数学关系",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "expresses"
+      },
+      {
+        "lemma": "scary",
+        "cefr": "A2",
+        "ipa": "/ˈskeri/",
+        "pos": "adj.",
+        "meaning_zh": "让人害怕的；此处是说公式乍看有点难",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "scary"
+      },
+      {
+        "lemma": "grade",
+        "cefr": "A2",
+        "ipa": "/ɡreɪd/",
+        "pos": "n.",
+        "meaning_zh": "年级；这里不是分数",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "grade"
+      },
+      {
+        "lemma": "rotate",
+        "cefr": "B1",
+        "ipa": "/ˈroʊteɪt/",
+        "pos": "v.",
+        "meaning_zh": "旋转",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "rotate"
+      },
+      {
+        "lemma": "enamored",
+        "cefr": "C1",
+        "ipa": "/ɪˈnæmərd/",
+        "pos": "adj.",
+        "meaning_zh": "入迷的、深深着迷的",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "enamored"
+      },
+      {
+        "lemma": "develop",
+        "cefr": "A2",
+        "ipa": "/dɪˈveləp/",
+        "pos": "v.",
+        "meaning_zh": "发展、逐步创立或完善",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "developed"
+      },
+      {
+        "lemma": "myth",
+        "cefr": "B1",
+        "ipa": "/mɪθ/",
+        "pos": "n.",
+        "meaning_zh": "广为流传但并不可靠的认识",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "myth"
+      },
+      {
+        "lemma": "create",
+        "cefr": "A2",
+        "ipa": "/kriˈeɪt/",
+        "pos": "v.",
+        "meaning_zh": "创造，发展出新的东西",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "created"
+      },
+      {
+        "lemma": "character",
+        "cefr": "A2",
+        "ipa": "/ˈkærəktər/",
+        "pos": "n.",
+        "meaning_zh": "故事或电影里的角色",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "characters"
+      },
+      {
+        "lemma": "upper",
+        "cefr": "A2",
+        "ipa": "/ˈʌpər/",
+        "pos": "adj.",
+        "meaning_zh": "在上部的；用来定位图中的区域",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "upper"
+      },
+      {
+        "lemma": "lower",
+        "cefr": "A2",
+        "ipa": "/ˈloʊər/",
+        "pos": "adj.",
+        "meaning_zh": "在下部的",
+        "cue_ids": [
+          "cue_00085"
+        ],
+        "surface": "lower"
+      },
+      {
+        "lemma": "complicated",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːmplɪkeɪtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的，有许多部分并不容易解释",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "complicated"
+      },
+      {
+        "lemma": "sphere",
+        "cefr": "B2",
+        "ipa": "/sfɪr/",
+        "pos": "n.",
+        "meaning_zh": "球体；三维形状",
+        "cue_ids": [
+          "cue_00096"
+        ],
+        "surface": "spheres"
+      },
+      {
+        "lemma": "cylinder",
+        "cefr": "B2",
+        "ipa": "/ˈsɪlɪndər/",
+        "pos": "n.",
+        "meaning_zh": "圆柱体",
+        "cue_ids": [
+          "cue_00096"
+        ],
+        "surface": "cylinders"
+      },
+      {
+        "lemma": "stick",
+        "cefr": "B1",
+        "ipa": "/stɪk/",
+        "pos": "v.",
+        "meaning_zh": "黏在一起；stuck 为过去分词，在此作描述",
+        "cue_ids": [
+          "cue_00096"
+        ],
+        "surface": "stuck"
+      },
+      {
+        "lemma": "midpoint",
+        "cefr": "B1",
+        "ipa": "/ˈmɪdpɔɪnt/",
+        "pos": "n.",
+        "meaning_zh": "中点，一条线段正中间的点",
+        "cue_ids": [
+          "cue_00100"
+        ],
+        "surface": "midpoints"
+      },
+      {
+        "lemma": "line segment",
+        "cefr": "B2",
+        "ipa": "/laɪn ˈseɡmənt/",
+        "pos": "n.",
+        "meaning_zh": "线段，有两个端点的直线部分",
+        "cue_ids": [
+          "cue_00102"
+        ],
+        "surface": "line segment"
+      },
+      {
+        "lemma": "dimension",
+        "cefr": "B1",
+        "ipa": "/dɪˈmenʃən/",
+        "pos": "n.",
+        "meaning_zh": "维度，用于说明二维或三维空间",
+        "cue_ids": [
+          "cue_00103"
+        ],
+        "surface": "dimensions"
+      },
+      {
+        "lemma": "split",
+        "cefr": "A2",
+        "ipa": "/splɪt/",
+        "pos": "v.",
+        "meaning_zh": "分开、分割",
+        "cue_ids": [
+          "cue_00105"
+        ],
+        "surface": "splits"
+      },
+      {
+        "lemma": "compute",
+        "cefr": "B2",
+        "ipa": "/kəmˈpjuːt/",
+        "pos": "v.",
+        "meaning_zh": "计算出结果，比 calculate 更正式",
+        "cue_ids": [
+          "cue_00110"
+        ],
+        "surface": "compute"
+      },
+      {
+        "lemma": "average",
+        "cefr": "B1",
+        "ipa": "/ˈævərɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "求平均值；这里分别对每个坐标分量取平均",
+        "cue_ids": [
+          "cue_00111"
+        ],
+        "surface": "averaging"
+      },
+      {
+        "lemma": "terrifying",
+        "cefr": "B1",
+        "ipa": "/ˈterəfaɪɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "令人紧张害怕的；现场演示前的夸张语气",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "terrifying"
+      },
+      {
+        "lemma": "demo",
+        "cefr": "B1",
+        "ipa": "/ˈdemoʊ/",
+        "pos": "n.",
+        "meaning_zh": "演示，demonstration 的口语缩写",
+        "cue_ids": [
+          "cue_00115"
+        ],
+        "surface": "demo"
+      },
+      {
+        "lemma": "polygon",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːlɪɡɑːn/",
+        "pos": "n.",
+        "meaning_zh": "多边形，由若干直线段围成的平面图形",
+        "cue_ids": [
+          "cue_00116"
+        ],
+        "surface": "polygon"
+      },
+      {
+        "lemma": "smooth",
+        "cefr": "A2",
+        "ipa": "/smuːð/",
+        "pos": "adj.",
+        "meaning_zh": "平滑的，没有突出的折角",
+        "cue_ids": [
+          "cue_00118"
+        ],
+        "surface": "smooth"
+      },
+      {
+        "lemma": "curve",
+        "cefr": "A2",
+        "ipa": "/kɜːrv/",
+        "pos": "n.",
+        "meaning_zh": "曲线",
+        "cue_ids": [
+          "cue_00118"
+        ],
+        "surface": "curve"
+      },
+      {
+        "lemma": "operation",
+        "cefr": "B1",
+        "ipa": "/ˌɑːpəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "操作、数学变换，不是外科手术",
+        "cue_ids": [
+          "cue_00121"
+        ],
+        "surface": "operation"
+      },
+      {
+        "lemma": "edge",
+        "cefr": "A2",
+        "ipa": "/edʒ/",
+        "pos": "n.",
+        "meaning_zh": "边；这里指多边形的一条边",
+        "cue_ids": [
+          "cue_00122"
+        ],
+        "surface": "edges"
+      },
+      {
+        "lemma": "clockwise",
+        "cefr": "B2",
+        "ipa": "/ˈklɑːkwaɪz/",
+        "pos": "adj.",
+        "meaning_zh": "顺时针方向的",
+        "cue_ids": [
+          "cue_00127"
+        ],
+        "surface": "clockwise"
+      },
+      {
+        "lemma": "neighbor",
+        "cefr": "A2",
+        "ipa": "/ˈneɪbər/",
+        "pos": "n.",
+        "meaning_zh": "邻近者；在这里指相邻的点",
+        "cue_ids": [
+          "cue_00127"
+        ],
+        "surface": "neighbor"
+      },
+      {
+        "lemma": "animate",
+        "cefr": "B2",
+        "ipa": "/ˈænəmeɪt/",
+        "pos": "v.",
+        "meaning_zh": "让画面动起来、用动画演示",
+        "cue_ids": [
+          "cue_00128"
+        ],
+        "surface": "animate"
+      },
+      {
+        "lemma": "subdivide",
+        "cefr": "C1",
+        "ipa": "/ˌsʌbdɪˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "把已有的部分再细分；此处是讲者给方法的命名",
+        "cue_ids": [
+          "cue_00138"
+        ],
+        "surface": "subdivide"
+      },
+      {
+        "lemma": "original",
+        "cefr": "A2",
+        "ipa": "/əˈrɪdʒənəl/",
+        "pos": "adj.",
+        "meaning_zh": "原始的、最初的",
+        "cue_ids": [
+          "cue_00144"
+        ],
+        "surface": "original"
+      },
+      {
+        "lemma": "static",
+        "cefr": "B2",
+        "ipa": "/ˈstætɪk/",
+        "pos": "adj.",
+        "meaning_zh": "静态的、不运动的",
+        "cue_ids": [
+          "cue_00148"
+        ],
+        "surface": "static"
+      },
+      {
+        "lemma": "fixed",
+        "cefr": "A2",
+        "ipa": "/fɪkst/",
+        "pos": "adj.",
+        "meaning_zh": "固定的、没有改变的",
+        "cue_ids": [
+          "cue_00149"
+        ],
+        "surface": "fixed"
+      },
+      {
+        "lemma": "subdivision",
+        "cefr": "C1",
+        "ipa": "/ˌsʌbdɪˈvɪʒən/",
+        "pos": "n.",
+        "meaning_zh": "细分，反复把几何对象分得更细的过程",
+        "cue_ids": [
+          "cue_00152"
+        ],
+        "surface": "subdivision"
+      },
+      {
+        "lemma": "surface",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrfəs/",
+        "pos": "n.",
+        "meaning_zh": "表面或曲面；此处从二维曲线扩展到三维表面",
+        "cue_ids": [
+          "cue_00163"
+        ],
+        "surface": "surfaces"
+      },
+      {
+        "lemma": "cameo",
+        "cefr": "C1",
+        "ipa": "/ˈkæmioʊ/",
+        "pos": "n.",
+        "meaning_zh": "客串，短暂登场的小角色",
+        "cue_ids": [
+          "cue_00172"
+        ],
+        "surface": "cameo"
+      },
+      {
+        "lemma": "facet",
+        "cefr": "C1",
+        "ipa": "/ˈfæsɪt/",
+        "pos": "n.",
+        "meaning_zh": "一个局部小平面；此处指打磨平滑前的小平面",
+        "cue_ids": [
+          "cue_00182"
+        ],
+        "surface": "facets"
+      },
+      {
+        "lemma": "theater",
+        "cefr": "A2",
+        "ipa": "/ˈθiːətər/",
+        "pos": "n.",
+        "meaning_zh": "影院；在这里不是专指演话剧的剧场",
+        "cue_ids": [
+          "cue_00184"
+        ],
+        "surface": "theaters"
+      },
+      {
+        "lemma": "lead",
+        "cefr": "B1",
+        "ipa": "/liːd/",
+        "pos": "adj.",
+        "meaning_zh": "主要的，居于主角位置的",
+        "cue_ids": [
+          "cue_00186"
+        ],
+        "surface": "lead"
+      },
+      {
+        "lemma": "linear algebra",
+        "cefr": "C1",
+        "ipa": "/ˌlɪniər ˈældʒəbrə/",
+        "pos": "n.",
+        "meaning_zh": "线性代数",
+        "cue_ids": [
+          "cue_00194"
+        ],
+        "surface": "linear algebra"
+      },
+      {
+        "lemma": "differential calculus",
+        "cefr": "C2",
+        "ipa": "/ˌdɪfəˈrenʃəl ˈkælkjələs/",
+        "pos": "n.",
+        "meaning_zh": "微分学，微积分的一个部分",
+        "cue_ids": [
+          "cue_00195"
+        ],
+        "surface": "differential calculus"
+      },
+      {
+        "lemma": "integral calculus",
+        "cefr": "C2",
+        "ipa": "/ˈɪntəɡrəl ˈkælkjələs/",
+        "pos": "n.",
+        "meaning_zh": "积分学，和累积量相关的微积分内容",
+        "cue_ids": [
+          "cue_00195"
+        ],
+        "surface": "integral calculus"
+      },
+      {
+        "lemma": "sophomore",
+        "cefr": "B2",
+        "ipa": "/ˈsɑːfmɔːr/",
+        "pos": "n.",
+        "meaning_zh": "美国学制中的二年级学生；这里指大学阶段",
+        "cue_ids": [
+          "cue_00199"
+        ],
+        "surface": "sophomore"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be all about",
+        "school_level": "初中",
+        "explanation_zh": "核心就是做某事，非常看重后面所说的活动。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "we're all about telling stories"
+      },
+      {
+        "expression": "the degree to which",
+        "school_level": "拓展",
+        "explanation_zh": "某事发生到什么程度；to which 修饰 degree。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "the huge degree to which"
+      },
+      {
+        "expression": "all the time",
+        "school_level": "小学",
+        "explanation_zh": "经常、一直。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "all the time"
+      },
+      {
+        "expression": "start with",
+        "school_level": "小学",
+        "explanation_zh": "以某件事作为开始。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "start with a very simple example"
+      },
+      {
+        "expression": "walk across",
+        "school_level": "小学",
+        "explanation_zh": "从一边走到另一边。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "walk across the stage"
+      },
+      {
+        "expression": "believe it or not",
+        "school_level": "初中",
+        "explanation_zh": "信不信由你，用来引出出乎意料的内容。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "believe it or not"
+      },
+      {
+        "expression": "a ton of",
+        "school_level": "初中",
+        "explanation_zh": "口语“大量的”，不是实际重量一吨。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "a ton of mathematics"
+      },
+      {
+        "expression": "think in terms of",
+        "school_level": "高中",
+        "explanation_zh": "从某种角度来思考，把某种信息当成思考的基本形式。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "think in terms of"
+      },
+      {
+        "expression": "bridge two worlds",
+        "school_level": "高中",
+        "explanation_zh": "让两种不同的知识或实践能够联系起来。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "bridge those two worlds"
+      },
+      {
+        "expression": "lay down a coordinate system",
+        "school_level": "高中",
+        "explanation_zh": "先建立坐标系、设定表示位置的规则。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "lay down a coordinate system"
+      },
+      {
+        "expression": "at any instant in time",
+        "school_level": "高中",
+        "explanation_zh": "任意一个时刻；时间位置不固定只选一个。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "at any instant in time"
+      },
+      {
+        "expression": "for instance",
+        "school_level": "初中",
+        "explanation_zh": "比如，提示接下来是一个具体例子。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "For instance"
+      },
+      {
+        "expression": "lower left corner",
+        "school_level": "小学",
+        "explanation_zh": "左下角；区别于 upper left。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "lower left corner"
+      },
+      {
+        "expression": "the rest of",
+        "school_level": "初中",
+        "explanation_zh": "剩下的部分，其余位置。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "the rest of the image"
+      },
+      {
+        "expression": "in other words",
+        "school_level": "初中",
+        "explanation_zh": "换句话说，用更直接的方式重述。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "in other words"
+      },
+      {
+        "expression": "how about ...?",
+        "school_level": "小学",
+        "explanation_zh": "问另一种情况怎么样，开启新例子。",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "How about scaling"
+      },
+      {
+        "expression": "as to",
+        "school_level": "高中",
+        "explanation_zh": "关于；后面说想猜测的具体问题。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "as to what"
+      },
+      {
+        "expression": "twice as big",
+        "school_level": "初中",
+        "explanation_zh": "有原来两倍大；在这个例子中用来说明坐标长度的放大。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "twice as big"
+      },
+      {
+        "expression": "spin around",
+        "school_level": "初中",
+        "explanation_zh": "转圈、旋转；是对 rotation 的通俗说明。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "spinning around"
+      },
+      {
+        "expression": "at first",
+        "school_level": "小学",
+        "explanation_zh": "起初、第一眼所见。",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "at first"
+      },
+      {
+        "expression": "at work",
+        "school_level": "高中",
+        "explanation_zh": "在起作用；不是某人在工作岗位上。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "at work underneath"
+      },
+      {
+        "expression": "fall in love with",
+        "school_level": "初中",
+        "explanation_zh": "喜欢上、爱上某事；这里是数学，不一定是爱情。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "fell in love with mathematics"
+      },
+      {
+        "expression": "ever since",
+        "school_level": "初中",
+        "explanation_zh": "从那时起一直如此，把过去某个起点同现在联系起来。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "ever since"
+      },
+      {
+        "expression": "a myth out there",
+        "school_level": "高中",
+        "explanation_zh": "社会上有这样的误解；out there 是在外界流传。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "a myth out there"
+      },
+      {
+        "expression": "figure out",
+        "school_level": "初中",
+        "explanation_zh": "弄明白、找到答案。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "figured out"
+      },
+      {
+        "expression": "in fact",
+        "school_level": "初中",
+        "explanation_zh": "事实上；这里引出原来误解的更强说法，不表示讲者赞同。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "in fact"
+      },
+      {
+        "expression": "the real story",
+        "school_level": "初中",
+        "explanation_zh": "实际情况，用来纠正前面说到的误解。",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "the real story"
+      },
+      {
+        "expression": "characters from",
+        "school_level": "小学",
+        "explanation_zh": "说明角色出自哪些电影。",
+        "cue_ids": [
+          "cue_00079",
+          "cue_00080"
+        ],
+        "surface": "characters from some of our early films"
+      },
+      {
+        "expression": "in the upper left",
+        "school_level": "小学",
+        "explanation_zh": "在左上方，指画面位置。",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "in the upper left"
+      },
+      {
+        "expression": "in the lower right",
+        "school_level": "小学",
+        "explanation_zh": "在右下方，指画面位置。",
+        "cue_ids": [
+          "cue_00085"
+        ],
+        "surface": "in the lower right"
+      },
+      {
+        "expression": "the thing to notice",
+        "school_level": "初中",
+        "explanation_zh": "需要注意的一点，常用来提示观察。",
+        "cue_ids": [
+          "cue_00087"
+        ],
+        "surface": "The thing to notice"
+      },
+      {
+        "expression": "a bunch of",
+        "school_level": "初中",
+        "explanation_zh": "一些、许多个；比较口语。",
+        "cue_ids": [
+          "cue_00096"
+        ],
+        "surface": "a bunch of spheres and cylinders"
+      },
+      {
+        "expression": "stick together",
+        "school_level": "初中",
+        "explanation_zh": "黏在一起、拼在一处；这里指简单形体的拼合。",
+        "cue_ids": [
+          "cue_00096"
+        ],
+        "surface": "stuck together"
+      },
+      {
+        "expression": "not only ... but ...",
+        "school_level": "高中",
+        "explanation_zh": "先说外形复杂，再强调动作也复杂，补充另一项要求。",
+        "cue_ids": [
+          "cue_00097",
+          "cue_00098"
+        ],
+        "surface": "not only is it complicated, but it has to move"
+      },
+      {
+        "expression": "in two dimensions",
+        "school_level": "初中",
+        "explanation_zh": "在二维中；讲者先用平面例子。",
+        "cue_ids": [
+          "cue_00103"
+        ],
+        "surface": "in two dimensions"
+      },
+      {
+        "expression": "in the middle",
+        "school_level": "小学",
+        "explanation_zh": "在中间，在这里是线段正中。",
+        "cue_ids": [
+          "cue_00105"
+        ],
+        "surface": "in the middle"
+      },
+      {
+        "expression": "live demo",
+        "school_level": "初中",
+        "explanation_zh": "现场演示，实时操作给别人看。",
+        "cue_ids": [
+          "cue_00114",
+          "cue_00115"
+        ],
+        "surface": "live demo"
+      },
+      {
+        "expression": "make something out of",
+        "school_level": "初中",
+        "explanation_zh": "用某一材料或对象做出某种结果。",
+        "cue_ids": [
+          "cue_00118"
+        ],
+        "surface": "make a smooth curve out of this thing"
+      },
+      {
+        "expression": "go from A to B",
+        "school_level": "初中",
+        "explanation_zh": "从一个数量或状态变成另一个。",
+        "cue_ids": [
+          "cue_00123"
+        ],
+        "surface": "went from four points to eight points"
+      },
+      {
+        "expression": "the averaging step",
+        "school_level": "高中",
+        "explanation_zh": "取平均这一步，step 说明是整个过程中特定的一个环节。",
+        "cue_ids": [
+          "cue_00129"
+        ],
+        "surface": "the averaging step"
+      },
+      {
+        "expression": "put ... together",
+        "school_level": "初中",
+        "explanation_zh": "把几个部分合成一起。",
+        "cue_ids": [
+          "cue_00136",
+          "cue_00137"
+        ],
+        "surface": "put those two steps, split and average, together"
+      },
+      {
+        "expression": "mean ... and then ...",
+        "school_level": "初中",
+        "explanation_zh": "这里用 mean 定义讲者自己命名的操作；then 强调顺序。",
+        "cue_ids": [
+          "cue_00139"
+        ],
+        "surface": "means split and then average"
+      },
+      {
+        "expression": "a moment ago",
+        "school_level": "小学",
+        "explanation_zh": "就在刚刚、不久之前。",
+        "cue_ids": [
+          "cue_00147"
+        ],
+        "surface": "a moment ago"
+      },
+      {
+        "expression": "it’s not enough",
+        "school_level": "初中",
+        "explanation_zh": "单靠所说一点还不够，需要另外的条件。",
+        "cue_ids": [
+          "cue_00148"
+        ],
+        "surface": "it's not enough"
+      },
+      {
+        "expression": "pretty cool",
+        "school_level": "初中",
+        "explanation_zh": "相当不错、很酷；pretty 在这里相当，不是漂亮。",
+        "cue_ids": [
+          "cue_00159"
+        ],
+        "surface": "pretty cool"
+      },
+      {
+        "expression": "hold for",
+        "school_level": "高中",
+        "explanation_zh": "一个规则也适用于别的情形或对象。",
+        "cue_ids": [
+          "cue_00162",
+          "cue_00163"
+        ],
+        "surface": "also holds for surfaces"
+      },
+      {
+        "expression": "in three dimensions",
+        "school_level": "初中",
+        "explanation_zh": "在三维中，有三个空间方向。",
+        "cue_ids": [
+          "cue_00168"
+        ],
+        "surface": "in three dimensions"
+      },
+      {
+        "expression": "smooth out",
+        "school_level": "初中",
+        "explanation_zh": "把局部变平滑；这里对照细分前后的表面。",
+        "cue_ids": [
+          "cue_00181"
+        ],
+        "surface": "smooths out"
+      },
+      {
+        "expression": "since that time",
+        "school_level": "初中",
+        "explanation_zh": "自从那时以来；通常连接延续到参照时点的变化。",
+        "cue_ids": [
+          "cue_00185"
+        ],
+        "surface": "Since that time"
+      },
+      {
+        "expression": "lead character",
+        "school_level": "初中",
+        "explanation_zh": "主角，故事中地位主要的人物。",
+        "cue_ids": [
+          "cue_00186"
+        ],
+        "surface": "lead character"
+      },
+      {
+        "expression": "go away with",
+        "school_level": "高中",
+        "explanation_zh": "听完之后带走一个认识，而不是把实物带走。",
+        "cue_ids": [
+          "cue_00197"
+        ],
+        "surface": "go away with today"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "about 后的动名词",
+        "school_level": "初中",
+        "explanation_zh": "telling stories 作为活动名词性成分放在 about 后面。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "about telling stories"
+      },
+      {
+        "point_name": "现在完成时的否定被动",
+        "school_level": "高中",
+        "explanation_zh": "hasn't been told 表到讲话时还没怎么被讲过。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "hasn't been told"
+      },
+      {
+        "point_name": "to which 联系 degree",
+        "school_level": "拓展",
+        "explanation_zh": "介词 to 往前提，引导修饰 degree 的关系从句。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "degree to which math is used"
+      },
+      {
+        "point_name": "关系从句插在主语和谓语之间",
+        "school_level": "高中",
+        "explanation_zh": "that you're learning ... 说明是哪部分数学，主句谓语是 is used。",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006",
+          "cue_00007"
+        ],
+        "surface": "The math that you're learning in middle school and high school is used"
+      },
+      {
+        "point_name": "let’s 表共同提议",
+        "school_level": "小学",
+        "explanation_zh": "用 let's 加动词原形 start 提议大家一起从例子开始。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "let's start"
+      },
+      {
+        "point_name": "ask + 人 + to do",
+        "school_level": "初中",
+        "explanation_zh": "ask Woody 后用不定式描述希望角色做的动作。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "ask Woody to"
+      },
+      {
+        "point_name": "from 与 to 表起终点",
+        "school_level": "小学",
+        "explanation_zh": "from left to right 从左到右，对照用来描述方向。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "from, say, left to right"
+      },
+      {
+        "point_name": "一般过去时的不规则动词",
+        "school_level": "小学",
+        "explanation_zh": "saw 是 see 的过去式，just 提示刚刚已经看到。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "you just saw"
+      },
+      {
+        "point_name": "it 作形式主语",
+        "school_level": "高中",
+        "explanation_zh": "to understand 引出真正重要的事，后面是要理解的内容。",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017"
+        ],
+        "surface": "it's important to understand that"
+      },
+      {
+        "point_name": "but 对照两类思考方式",
+        "school_level": "初中",
+        "explanation_zh": "but 把艺术家的图像思考和计算机的方程表示作对比。",
+        "cue_ids": [
+          "cue_00017",
+          "cue_00018",
+          "cue_00019"
+        ],
+        "surface": "but computers think in terms of"
+      },
+      {
+        "point_name": "to 引出目的",
+        "school_level": "初中",
+        "explanation_zh": "to bridge 放句首说明为什么使用坐标几何。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "to bridge those two worlds"
+      },
+      {
+        "point_name": "过去分词 called 作后置修饰",
+        "school_level": "初中",
+        "explanation_zh": "called 后说明前面的概念叫什么。",
+        "cue_ids": [
+          "cue_00021",
+          "cue_00022"
+        ],
+        "surface": "a mathematical concept called coordinate geometry"
+      },
+      {
+        "point_name": "with 后并列两个分词结构",
+        "school_level": "高中",
+        "explanation_zh": "x describing ... 与 y describing ... 并列，解释两个坐标各自含义。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ],
+        "surface": "with x describing how far something is to the right and y describing how high something is"
+      },
+      {
+        "point_name": "where 从句使用陈述语序",
+        "school_level": "初中",
+        "explanation_zh": "where Woody is 是 describe 的内容，不倒装成 where is Woody。",
+        "cue_ids": [
+          "cue_00026",
+          "cue_00027"
+        ],
+        "surface": "describe where Woody is"
+      },
+      {
+        "point_name": "if 从句条件和主句结果",
+        "school_level": "初中",
+        "explanation_zh": "if 部分给出已知坐标，then 后给出便能知晓的结果。",
+        "cue_ids": [
+          "cue_00028",
+          "cue_00029",
+          "cue_00030"
+        ],
+        "surface": "if we know the coordinates of"
+      },
+      {
+        "point_name": "省略关系代词的从句",
+        "school_level": "高中",
+        "explanation_zh": "we saw a second ago 修饰 animation，关系代词在 saw 后作宾语被省略。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "animation we saw a second ago"
+      },
+      {
+        "point_name": "比较级加 than 引出参照",
+        "school_level": "初中",
+        "explanation_zh": "four bigger 表相差四，than 后指与初始 x 比较。",
+        "cue_ids": [
+          "cue_00036",
+          "cue_00037"
+        ],
+        "surface": "four bigger than x at the start"
+      },
+      {
+        "point_name": "what 从句里用 might",
+        "school_level": "高中",
+        "explanation_zh": "what 引出猜测的内容，从句以 might 表不完全确定。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "what the mathematics of scaling might be"
+      },
+      {
+        "point_name": "twice as ... 表倍数",
+        "school_level": "高中",
+        "explanation_zh": "twice 放在 as big 前说明倍数，不是“做两次”。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "twice as big"
+      },
+      {
+        "point_name": "show 加人和 that 从句",
+        "school_level": "初中",
+        "explanation_zh": "us 表给谁展示，that 从句表示所展示的内容。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "shows us that"
+      },
+      {
+        "point_name": "that 从句修饰 equation",
+        "school_level": "初中",
+        "explanation_zh": "that 指 an equation，说明方程的功能。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "an equation that expresses that"
+      },
+      {
+        "point_name": "will 和 probably 的位置",
+        "school_level": "初中",
+        "explanation_zh": "You'll 是 you will，probably 常放在助动词与实义动词之间。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "You'll probably get this"
+      },
+      {
+        "point_name": "find 加反身代词与分词",
+        "school_level": "高中",
+        "explanation_zh": "find yourselves sitting 说发现自己在某种处境；wondering 续写那时的想法。",
+        "cue_ids": [
+          "cue_00057",
+          "cue_00058"
+        ],
+        "surface": "find yourselves sitting in trigonometry class wondering"
+      },
+      {
+        "point_name": "see 加宾语和动词原形",
+        "school_level": "高中",
+        "explanation_zh": "see 后有 anything，再接 rotate 描述看到的完整动作。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "see anything rotate"
+      },
+      {
+        "point_name": "过去式 fell 表开始喜欢",
+        "school_level": "小学",
+        "explanation_zh": "fall 的过去式是 fell，in seventh grade 给出开始喜欢的时间。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "I first fell in love with mathematics"
+      },
+      {
+        "point_name": "现在完成时加 ever since",
+        "school_level": "高中",
+        "explanation_zh": "I've been 表持续的状态，ever since 说从前述经历之后一直如此。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "I've been enamored with math ever since"
+      },
+      {
+        "point_name": "that 从句说明 myth 的内容",
+        "school_level": "高中",
+        "explanation_zh": "从句不是事实陈述，而是给出所说误解的具体观点。",
+        "cue_ids": [
+          "cue_00072",
+          "cue_00073"
+        ],
+        "surface": "a myth out there that all the interesting mathematics"
+      },
+      {
+        "point_name": "already 位于完成时的助动词后",
+        "school_level": "初中",
+        "explanation_zh": "has already been ... 在 has 之后加入 already，强调以为事情早已完成。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "has already been figured out"
+      },
+      {
+        "point_name": "正在进行的被动",
+        "school_level": "高中",
+        "explanation_zh": "is being created 指新数学正在被发展出来，强调这一过程没有结束。",
+        "cue_ids": [
+          "cue_00075",
+          "cue_00076"
+        ],
+        "surface": "new mathematics is being created"
+      },
+      {
+        "point_name": "would like + 不定式",
+        "school_level": "初中",
+        "explanation_zh": "I'd like to 表愿意或礼貌介绍接下来要做的事。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "I'd like to give"
+      },
+      {
+        "point_name": "who 间接疑问句的语序",
+        "school_level": "初中",
+        "explanation_zh": "who 从句是 know 的内容，the blue character 在 is 前。",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "who the blue character in the upper left is"
+      },
+      {
+        "point_name": "形容词搭配程度副词",
+        "school_level": "小学",
+        "explanation_zh": "really 放在 complicated 前面，加强“复杂”的程度。",
+        "cue_ids": [
+          "cue_00095"
+        ],
+        "surface": "a really complicated shape"
+      },
+      {
+        "point_name": "not only 前置引起部分倒装",
+        "school_level": "拓展",
+        "explanation_zh": "not only 放句首后，is 放到主语 it 前，加强两个特征的对照。",
+        "cue_ids": [
+          "cue_00097",
+          "cue_00098"
+        ],
+        "surface": "not only is it complicated, but it has to move"
+      },
+      {
+        "point_name": "how 从句说明方法",
+        "school_level": "初中",
+        "explanation_zh": "how we do that 作 tell 的内容，不倒装成 how do we do that。",
+        "cue_ids": [
+          "cue_00099"
+        ],
+        "surface": "tell you how we do that"
+      },
+      {
+        "point_name": "并列名词成分引出图形元素",
+        "school_level": "初中",
+        "explanation_zh": "and 连接两个点与它们之间的线段，提示示意关系。",
+        "cue_ids": [
+          "cue_00101",
+          "cue_00102"
+        ],
+        "surface": "A and B, and the line segment between them"
+      },
+      {
+        "point_name": "that 从句限定哪个点",
+        "school_level": "初中",
+        "explanation_zh": "说明不是任意一点，而是正中分开线段的那一点。",
+        "cue_ids": [
+          "cue_00104",
+          "cue_00105"
+        ],
+        "surface": "the point that splits that line segment"
+      },
+      {
+        "point_name": "if + 现在时，can 表结果",
+        "school_level": "初中",
+        "explanation_zh": "已知 A、B 坐标是条件；can compute 表可以算出中点。",
+        "cue_ids": [
+          "cue_00109",
+          "cue_00110"
+        ],
+        "surface": "if we know the coordinates of A and B, we can"
+      },
+      {
+        "point_name": "by + 动名词说明手段",
+        "school_level": "初中",
+        "explanation_zh": "by averaging 说明通过求平均取得结果。",
+        "cue_ids": [
+          "cue_00110",
+          "cue_00111"
+        ],
+        "surface": "just by averaging"
+      },
+      {
+        "point_name": "enough + 不定式",
+        "school_level": "初中",
+        "explanation_zh": "enough 后用 to work 说明达到能做某事的程度；讲话略带幽默。",
+        "cue_ids": [
+          "cue_00112"
+        ],
+        "surface": "enough to work"
+      },
+      {
+        "point_name": "something 后放形容词",
+        "school_level": "初中",
+        "explanation_zh": "terrifying 放在 something 后；slightly 表程度不高。",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "something slightly terrifying"
+      },
+      {
+        "point_name": "序数词后修饰语省略 that",
+        "school_level": "高中",
+        "explanation_zh": "I'm going to do 修饰 the first thing，句子主语到这里结束，is 后给出操作名称。",
+        "cue_ids": [
+          "cue_00120",
+          "cue_00121"
+        ],
+        "surface": "the first thing I'm going to do is an operation"
+      },
+      {
+        "point_name": "逗号后用 which 补充说明",
+        "school_level": "高中",
+        "explanation_zh": "which 指操作 split，补充其功能是在边上加中点。",
+        "cue_ids": [
+          "cue_00121",
+          "cue_00122"
+        ],
+        "surface": "an operation I'll call split, which adds midpoints"
+      },
+      {
+        "point_name": "from ... to ... 表数量范围的改变",
+        "school_level": "初中",
+        "explanation_zh": "从四点变为八点，起点和终点在句中并列可辨。",
+        "cue_ids": [
+          "cue_00123"
+        ],
+        "surface": "from four points to eight points"
+      },
+      {
+        "point_name": "no + 比较级",
+        "school_level": "高中",
+        "explanation_zh": "no smoother 表没有更平滑，不是说一点都不平滑。",
+        "cue_ids": [
+          "cue_00124"
+        ],
+        "surface": "it's no smoother"
+      },
+      {
+        "point_name": "a little bit 可修饰比较级",
+        "school_level": "初中",
+        "explanation_zh": "a little bit 放在 smoother 前，表示改变一小点。",
+        "cue_ids": [
+          "cue_00125"
+        ],
+        "surface": "a little bit smoother"
+      },
+      {
+        "point_name": "let 后接宾语和原形",
+        "school_level": "初中",
+        "explanation_zh": "let me 后用 animate 原形，意为让我把它演示出来。",
+        "cue_ids": [
+          "cue_00128"
+        ],
+        "surface": "let me animate"
+      },
+      {
+        "point_name": "call + 宾语 + 名称",
+        "school_level": "初中",
+        "explanation_zh": "call that the averaging step 表给这个操作命名。",
+        "cue_ids": [
+          "cue_00129"
+        ],
+        "surface": "call that the averaging step"
+      },
+      {
+        "point_name": "if not enough 的后续安排",
+        "school_level": "初中",
+        "explanation_zh": "if 从句给出可能不够平滑的情况，I'll do more 表后续打算。",
+        "cue_ids": [
+          "cue_00141"
+        ],
+        "surface": "If that's not smooth enough, I'll do more"
+      },
+      {
+        "point_name": "see 加宾语与现在分词",
+        "school_level": "高中",
+        "explanation_zh": "see a smooth curve appearing 强调看见曲线正在逐渐出现。",
+        "cue_ids": [
+          "cue_00143"
+        ],
+        "surface": "see a smooth curve appearing"
+      },
+      {
+        "point_name": "not enough + to do 描述不足",
+        "school_level": "高中",
+        "explanation_zh": "“只知道静态形状”还不够，not enough 否定的是满足目标的程度。",
+        "cue_ids": [
+          "cue_00148"
+        ],
+        "surface": "it's not enough just to know"
+      },
+      {
+        "point_name": "the way 后省略关系词",
+        "school_level": "高中",
+        "explanation_zh": "we animate these curves 修饰 the way；后面的 is by 说明用什么办法。",
+        "cue_ids": [
+          "cue_00156",
+          "cue_00157"
+        ],
+        "surface": "the way we animate these curves is simply by animating"
+      },
+      {
+        "point_name": "主语中心词是单数 idea",
+        "school_level": "初中",
+        "explanation_zh": "splitting 和 averaging 是 of 后的内容，整个主语中心还是 idea，谓语用 holds。",
+        "cue_ids": [
+          "cue_00162",
+          "cue_00163"
+        ],
+        "surface": "This idea of splitting and averaging also holds"
+      },
+      {
+        "point_name": "过去时被动与 first",
+        "school_level": "初中",
+        "explanation_zh": "was first used 说明在过去第一次被采用，first 放在被动助动词后。",
+        "cue_ids": [
+          "cue_00169",
+          "cue_00170"
+        ],
+        "surface": "idea of subdivision was first used"
+      },
+      {
+        "point_name": "so + be + 主语表达相同情况",
+        "school_level": "初中",
+        "explanation_zh": "前面说脸是细分曲面，so was his jacket 则说外套也是。",
+        "cue_ids": [
+          "cue_00177",
+          "cue_00178"
+        ],
+        "surface": "his face was a subdivision surface, so was his jacket"
+      },
+      {
+        "point_name": "that 从句修饰复数 surfaces",
+        "school_level": "初中",
+        "explanation_zh": "that 指 surfaces；you see 说明观众看见这些曲面。",
+        "cue_ids": [
+          "cue_00183",
+          "cue_00184"
+        ],
+        "surface": "the beautiful surfaces that you see"
+      },
+      {
+        "point_name": "since 搭配现在完成时谈延续",
+        "school_level": "初中",
+        "explanation_zh": "Since that time 给出起点，we've built 说此后一直采用的办法。",
+        "cue_ids": [
+          "cue_00185"
+        ],
+        "surface": "Since that time, we've built"
+      },
+      {
+        "point_name": "given 表假设前提",
+        "school_level": "高中",
+        "explanation_zh": "Given a little more time 相当于“若再给一些时间”，could 引出 想做的事。",
+        "cue_ids": [
+          "cue_00193",
+          "cue_00194"
+        ],
+        "surface": "Given a little more time, I could show"
+      },
+      {
+        "point_name": "that 从句修饰 math",
+        "school_level": "高中",
+        "explanation_zh": "that you're learning 描述数学的范围，而讲者强调这些内容在工作里一直使用。",
+        "cue_ids": [
+          "cue_00197",
+          "cue_00198",
+          "cue_00199",
+          "cue_00200"
+        ],
+        "surface": "all the math that you're learning"
+      }
+    ]
+  }
+}
