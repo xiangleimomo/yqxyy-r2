@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "12932f818e0fe0b37ae8e4cf83c27b08af8d74ae8f98b558c635f30135cbf98a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb324852-ep16",
+      "title_zh": "到好莱坞救人",
+      "title_en": "A Rescue in Hollywood",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "duration_seconds": 5378,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-324852"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vyrfhwst.json",
+        "sha256": "6dd2316f47dba1c9d9375ec7eb7e9fff4dcec59a31adcde53bcfc4ad9f141c95",
+        "count": 2090
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zxtfueor.json",
+        "sha256": "58380751e7fd94ea98000f387b8d569a4f203d7787012dd73a8b10439ff3af71",
+        "count": 1023
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "12932f818e0fe0b37ae8e4cf83c27b08af8d74ae8f98b558c635f30135cbf98a",
+  "course_id": "vs-film-tmdb324852-ep16",
+  "source_sha256": "f747826cfa2477a9f413e1b3cd444b3b3e437f7248193e742dad548b5ef13de2",
+  "cefr": "A2",
+  "title_zh": "到好莱坞救人",
+  "title_en": "A Rescue in Hollywood",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-324852",
+  "series_id": "film-tmdb324852",
+  "series_title_zh": "神偷奶爸3",
+  "series_title_en": "Despicable Me 3",
+  "episode_number": 16,
+  "segment_start_ms": 4221684,
+  "segment_end_ms": 4544356,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00009": "我好害怕！",
+    "cue_00014": "我可是名人！",
+    "cue_00026": "嘿，那个鲻鱼头，放我们出去！",
+    "cue_00028": "我给你们准备了前排座位。",
+    "cue_00040": "希望姑娘们没事。",
+    "cue_00046": "快点！",
+    "cue_00066": "我最喜欢计划顺利实现的时候。",
+    "cue_00103": "救命！——抓紧！",
+    "cue_00108": "不行，我在往下滑！",
+    "cue_00114": "走吧！我们还没安全。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "scared",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "害怕的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "scared",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "scared",
+        "frq_rank": 2965,
+        "bnc_rank": 5083
+      },
+      "phonetic": "skeәd",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2965,
+      "frequency_source": "ECDICT:frq",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech",
+      "lexical_match_status": {
+        "exam_tags": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "famous",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "出名的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "famous",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "famous",
+        "frq_rank": 1486,
+        "bnc_rank": 1461
+      },
+      "phonetic": "'feimәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1486,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "let someone out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "放某人出去",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "let us out",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "front row",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "前排",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "front row",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "hope",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "希望",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "hope",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hope",
+        "frq_rank": 482,
+        "bnc_rank": 444
+      },
+      "phonetic": "hәup",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 482,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "hurry",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "赶快",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "Hurry",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hurry",
+        "frq_rank": 3609,
+        "bnc_rank": 3065
+      },
+      "phonetic": "'hʌri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3609,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "come together",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "顺利凑到一起；有了结果",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00066",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "surface": "comes together",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come together"
+      },
+      "phonetic": "kʌm təˈɡeðə",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "hang on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "坚持住；抓紧",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00103",
+      "cue_ids": [
+        "cue_00103"
+      ],
+      "surface": "Hang on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hang on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "slip",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "滑落",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00108",
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "surface": "slipping",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "slip",
+        "frq_rank": 1786,
+        "bnc_rank": 1814
+      },
+      "phonetic": "slip",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1786,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "safe",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00114",
+      "cue_ids": [
+        "cue_00114"
+      ],
+      "surface": "safe",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "safe",
+        "frq_rank": 1058,
+        "bnc_rank": 1244
+      },
+      "phonetic": "seif",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1058,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-01",
+      "point_name": "人称代词与Be动词",
+      "curriculum_point_id": "L1-01",
+      "curriculum_point_name": "人称代词与Be动词",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "explanation_zh": "表示“我怎么样”时，I 和 am 搭配。I’m 是 I am 的缩写。",
+      "pattern": "I + am + 形容词"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "explanation_zh": "am 加 slipping 表示正在滑落。slip 变成 -ing 形式时，双写 p。",
+      "pattern": "主语 + am/is/are + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "scared",
+          "zh": "害怕的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "famous",
+          "zh": "出名的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "hurry",
+          "zh": "赶快"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "safe",
+          "zh": "安全的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "露西喊 Hang on!，要对方做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "回房间等"
+        },
+        {
+          "id": "B",
+          "text": "保持安静"
+        },
+        {
+          "id": "C",
+          "text": "抓紧，坚持住"
+        },
+        {
+          "id": "D",
+          "text": "把东西丢掉"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这个场景里 Hang on! 是让对方抓紧。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00103"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "布莱特说计划 comes together，觉得计划进展如何？",
+      "options": [
+        {
+          "id": "A",
+          "text": "各部分都顺利接上了"
+        },
+        {
+          "id": "B",
+          "text": "必须全部推倒重来"
+        },
+        {
+          "id": "C",
+          "text": "刚刚想到第一步"
+        },
+        {
+          "id": "D",
+          "text": "准备不再做了"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "come together 在这里形容计划逐渐顺利成形。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "寒冷的"
+        },
+        {
+          "id": "B",
+          "text": "出名的"
+        },
+        {
+          "id": "C",
+          "text": "慢慢的"
+        },
+        {
+          "id": "D",
+          "text": "遥远的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "那个人说自己很出名。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "famous",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "front door"
+        },
+        {
+          "id": "B",
+          "text": "front row"
+        },
+        {
+          "id": "C",
+          "text": "first road"
+        },
+        {
+          "id": "D",
+          "text": "frost row"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "布莱特声称给孩子准备了前排位置。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I've prepared\na front row seat for you.",
+        "answer": "front row",
+        "start_char": 16,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 4290554,
+        "end_ms": 4293823
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "save"
+        },
+        {
+          "id": "B",
+          "text": "same"
+        },
+        {
+          "id": "C",
+          "text": "safe"
+        },
+        {
+          "id": "D",
+          "text": "sale"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "露西说大家还没有脱离危险。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00114"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Let's go!\nWe're not safe yet.",
+        "answer": "safe",
+        "start_char": 20,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 4529192,
+        "end_ms": 4530960
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“门打不开，请放我们出去！”The door won’t open. Please ___!",
+      "options": [
+        {
+          "id": "A",
+          "text": "listen to us"
+        },
+        {
+          "id": "B",
+          "text": "let us out"
+        },
+        {
+          "id": "C",
+          "text": "wait for us"
+        },
+        {
+          "id": "D",
+          "text": "look at us"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "let us out 指让我们出去。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我出名了。”I ___ famous.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "am"
+        },
+        {
+          "id": "C",
+          "text": "is"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "I 后用 am。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [
+        "L1-01"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“看！他在冰上滑倒了。”Look! He is ___ on the ice.",
+      "options": [
+        {
+          "id": "A",
+          "text": "slip"
+        },
+        {
+          "id": "B",
+          "text": "slips"
+        },
+        {
+          "id": "C",
+          "text": "slipped"
+        },
+        {
+          "id": "D",
+          "text": "slipping"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "is 加 slipping 表示正在发生；slip 要双写 p。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "safe：安全的。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "safe",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "safe",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 safe 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "安全的"
+        },
+        {
+          "id": "B",
+          "text": "害怕的"
+        },
+        {
+          "id": "C",
+          "text": "出名的"
+        },
+        {
+          "id": "D",
+          "text": "放某人出去"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "safe：安全的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00009": [
+      {
+        "word_id": "w01",
+        "surface": "scared",
+        "start_char": 4,
+        "end_char": 10
+      }
+    ],
+    "cue_00014": [
+      {
+        "word_id": "w02",
+        "surface": "famous",
+        "start_char": 4,
+        "end_char": 10
+      }
+    ],
+    "cue_00040": [
+      {
+        "word_id": "w05",
+        "surface": "hope",
+        "start_char": 6,
+        "end_char": 10
+      }
+    ],
+    "cue_00046": [
+      {
+        "word_id": "w06",
+        "surface": "Hurry",
+        "start_char": 9,
+        "end_char": 14
+      }
+    ],
+    "cue_00108": [
+      {
+        "word_id": "w09",
+        "surface": "slipping",
+        "start_char": 13,
+        "end_char": 21
+      }
+    ],
+    "cue_00114": [
+      {
+        "word_id": "w10",
+        "surface": "safe",
+        "start_char": 20,
+        "end_char": 24
+      }
+    ]
+  }
+}

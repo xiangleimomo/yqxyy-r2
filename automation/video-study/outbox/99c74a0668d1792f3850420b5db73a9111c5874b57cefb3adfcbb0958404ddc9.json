@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "99c74a0668d1792f3850420b5db73a9111c5874b57cefb3adfcbb0958404ddc9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb324852-ep15",
+      "title_zh": "计划被打乱",
+      "title_en": "Plans Go Wrong",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "duration_seconds": 5378,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-324852"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vyrfhwst.json",
+        "sha256": "6dd2316f47dba1c9d9375ec7eb7e9fff4dcec59a31adcde53bcfc4ad9f141c95",
+        "count": 2090
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zxtfueor.json",
+        "sha256": "58380751e7fd94ea98000f387b8d569a4f203d7787012dd73a8b10439ff3af71",
+        "count": 1023
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "99c74a0668d1792f3850420b5db73a9111c5874b57cefb3adfcbb0958404ddc9",
+  "course_id": "vs-film-tmdb324852-ep15",
+  "source_sha256": "9ef8b53f1619d532f847fa61061dd0dd4db63cd42c9707500ec04ff2a5501823",
+  "cefr": "A2",
+  "title_zh": "计划被打乱",
+  "title_en": "Plans Go Wrong",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-324852",
+  "series_id": "film-tmdb324852",
+  "series_title_zh": "神偷奶爸3",
+  "series_title_en": "Despicable Me 3",
+  "episode_number": 15,
+  "segment_start_ms": 3940287,
+  "segment_end_ms": 4221684,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "我去叫姑娘们，然后收拾行李，",
+    "cue_00003": "再告诉她们这个好消息！",
+    "cue_00008": "我们不能把钻石还回去！",
+    "cue_00017": "你对我撒谎了！",
+    "cue_00018": "我本来会告诉你真相的。",
+    "cue_00026": "我是不顾你添乱才拿到的。",
+    "cue_00045": "我找到独角兽啦！",
+    "cue_00052": "可它只有一只角。",
+    "cue_00054": "它只是一只山羊。",
+    "cue_00058": "幸运是全世界最棒的山羊！",
+    "cue_00065": "能把其余的行李箱拿来吗？",
+    "cue_00070": "姑娘们，计划有变。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "pack",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "收拾行李",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "packing",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pack",
+        "frq_rank": 2273,
+        "bnc_rank": 2523
+      },
+      "phonetic": "pæk",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2273,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "good news",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "好消息",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "good news",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "good news"
+      },
+      "phonetic": "ɡud nju:z",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "give back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "归还",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "give the diamond back",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "give back"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "lie to",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "对……撒谎",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "lied to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lie to"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "truth",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "真相",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "truth",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "truth",
+        "frq_rank": 850,
+        "bnc_rank": 1152
+      },
+      "phonetic": "tru:θ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 850,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "in spite of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "尽管；不顾",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "in spite of",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "in spite of"
+      },
+      "exam_tags": [
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "horn",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "角",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "horn",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "horn",
+        "frq_rank": 3653,
+        "bnc_rank": 4090
+      },
+      "phonetic": "hɒ:n",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3653,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "goat",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "山羊",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "goat",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "goat",
+        "frq_rank": 4674,
+        "bnc_rank": 5117
+      },
+      "phonetic": "gәut",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4674,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "suitcase",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "行李箱",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "suitcases",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "suitcase",
+        "frq_rank": 5600,
+        "bnc_rank": 6625
+      },
+      "phonetic": "'sju:tkeis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5600,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet6",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "change of plans",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "计划有变",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00070",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "surface": "Change of plans",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "explanation_zh": "found 是 find 的过去式，表示已经找到。",
+      "pattern": "find → found"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "explanation_zh": "best 是 good 的最高级，表示在比较范围中最好。",
+      "pattern": "the + best + 名词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w05",
+        "w07",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w05",
+          "en": "truth",
+          "zh": "真相"
+        },
+        {
+          "id": "p2",
+          "word_id": "w07",
+          "en": "horn",
+          "zh": "角"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "goat",
+          "zh": "山羊"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "suitcase",
+          "zh": "行李箱"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "兄弟为 give the diamond back 吵起来，争论的是要不要做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把钻石归还"
+        },
+        {
+          "id": "B",
+          "text": "去找另一颗钻石"
+        },
+        {
+          "id": "C",
+          "text": "把钻石装进相框"
+        },
+        {
+          "id": "D",
+          "text": "给钻石取名"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "give something back 意思是归还某物。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "听到 Change of plans 后，原来的安排怎样了？",
+      "options": [
+        {
+          "id": "A",
+          "text": "提前就做完了"
+        },
+        {
+          "id": "B",
+          "text": "完全照旧"
+        },
+        {
+          "id": "C",
+          "text": "要改了"
+        },
+        {
+          "id": "D",
+          "text": "还没有开始制定"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "change of plans 用来告诉别人原定安排有了变化。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "羊毛"
+        },
+        {
+          "id": "B",
+          "text": "山羊"
+        },
+        {
+          "id": "C",
+          "text": "马驹"
+        },
+        {
+          "id": "D",
+          "text": "绵羊"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "格鲁告诉艾格尼丝，她找到的是一只山羊。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "goat",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "troop"
+        },
+        {
+          "id": "B",
+          "text": "truth"
+        },
+        {
+          "id": "C",
+          "text": "treat"
+        },
+        {
+          "id": "D",
+          "text": "trust"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "格鲁说他本来会告诉弟弟真相。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Hey, I would have told you\nthe truth.",
+        "answer": "truth",
+        "start_char": 31,
+        "end_char": 36
+      },
+      "clip": {
+        "start_ms": 3979343,
+        "end_ms": 3981145
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "suitcase"
+        },
+        {
+          "id": "B",
+          "text": "suitcases"
+        },
+        {
+          "id": "C",
+          "text": "showcases"
+        },
+        {
+          "id": "D",
+          "text": "staircases"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这里指剩下的几个行李箱。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Can you get the rest\nof the suitcases?",
+        "answer": "suitcases",
+        "start_char": 28,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 4115612,
+        "end_ms": 4117581
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“别对朋友撒谎。”Don’t ___ your friend.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lie to"
+        },
+        {
+          "id": "B",
+          "text": "wait for"
+        },
+        {
+          "id": "C",
+          "text": "laugh with"
+        },
+        {
+          "id": "D",
+          "text": "listen to"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "lie to somebody 表示对某人撒谎。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我刚才找到书了。”I ___ my book just now.",
+      "options": [
+        {
+          "id": "A",
+          "text": "find"
+        },
+        {
+          "id": "B",
+          "text": "found"
+        },
+        {
+          "id": "C",
+          "text": "finds"
+        },
+        {
+          "id": "D",
+          "text": "finding"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "just now 指刚才，find 变为 found。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“这是这家店最好的座位。”This is the ___ seat in the shop.",
+      "options": [
+        {
+          "id": "A",
+          "text": "well"
+        },
+        {
+          "id": "B",
+          "text": "better"
+        },
+        {
+          "id": "C",
+          "text": "best"
+        },
+        {
+          "id": "D",
+          "text": "good"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "比较范围是全店，用最高级 best。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "suitcase：行李箱。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "suitcase",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "suitcase",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 suitcase 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "行李箱"
+        },
+        {
+          "id": "B",
+          "text": "收拾行李"
+        },
+        {
+          "id": "C",
+          "text": "好消息"
+        },
+        {
+          "id": "D",
+          "text": "归还"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "suitcase：行李箱。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00002": [
+      {
+        "word_id": "w01",
+        "surface": "packing",
+        "start_char": 29,
+        "end_char": 36
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w05",
+        "surface": "truth",
+        "start_char": 31,
+        "end_char": 36
+      }
+    ],
+    "cue_00052": [
+      {
+        "word_id": "w07",
+        "surface": "horn",
+        "start_char": 19,
+        "end_char": 23
+      }
+    ],
+    "cue_00054": [
+      {
+        "word_id": "w08",
+        "surface": "goat",
+        "start_char": 16,
+        "end_char": 20
+      }
+    ],
+    "cue_00065": [
+      {
+        "word_id": "w09",
+        "surface": "suitcases",
+        "start_char": 28,
+        "end_char": 37
+      }
+    ]
+  }
+}
