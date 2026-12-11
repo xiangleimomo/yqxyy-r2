@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "eea961b9f347cd0d169465f4962f70c71b03280083a658c502430dbe5783485d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb585-ep01",
+      "title_zh": "一次失败的演习",
+      "title_en": "A Training Mistake",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "duration_seconds": 5102,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-585"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hgzyksqb.json",
+        "sha256": "cabf82e2ab5ceb04845ec64e4d16e192a14e3ec8f9a31ea759a7e3737e0f02c0",
+        "count": 1315
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xeexqybc.json",
+        "sha256": "c5304ca03db8bc29483c095bdfe6bd4da9f44940a2e84c62c022a54fb6bccd29",
+        "count": 1181
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "eea961b9f347cd0d169465f4962f70c71b03280083a658c502430dbe5783485d",
+  "course_id": "vs-film-tmdb585-ep01",
+  "source_sha256": "9088b693d555241424aca97db27a7a824bcc25de09ddecb6011912c59580e059",
+  "cefr": "A2",
+  "title_zh": "一次失败的演习",
+  "title_en": "A Training Mistake",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-585",
+  "series_id": "film-tmdb585",
+  "series_title_zh": "怪兽电力公司",
+  "series_title_en": "Monsters, Inc.",
+  "episode_number": 1,
+  "segment_start_ms": 94840,
+  "segment_end_ms": 290100,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "妈妈：晚安，宝贝。——男孩：晚安，妈妈。",
+    "cue_00002": "爸爸：睡个好觉，小家伙。",
+    "cue_00015": "电脑语音：模拟演习结束。",
+    "cue_00017": "比尔先生，你能告诉我你做错了什么吗？",
+    "cue_00023": "我们来看一看录像。开始。",
+    "cue_00025": "看见了吗？那扇门，你让它敞开着。",
+    "cue_00027": "门没关就是最严重的错误，",
+    "cue_00028": "是任何员工都不能犯的，因为……",
+    "cue_00029": "——会有冷风吹进来？——沃特诺斯：会让一个孩子进来。",
+    "cue_00040": "我们这座城市指望你们收集那些孩子的尖叫。",
+    "cue_00041": "没有尖叫声，就没有能源。",
+    "cue_00044": "我需要有自信、有毅力、够坚强的惊吓员。",
+    "cue_00046": "我需要像詹姆斯·P·萨利文那样的惊吓员。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "sleep tight",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "睡个好觉",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Sleep tight",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sleep tight"
+      },
+      "phonetic": "sli:p tait",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "simulation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "模拟演习",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "Simulation",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "simulation",
+        "frq_rank": 5678,
+        "bnc_rank": 7408
+      },
+      "phonetic": ".simju'leiʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5678,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "fall down",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "摔倒",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "fell down",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fall down"
+      },
+      "phonetic": "fɔ:l daun",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "mistake",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "错误",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "mistake",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mistake",
+        "frq_rank": 1430,
+        "bnc_rank": 1751
+      },
+      "phonetic": "mis'teik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1430,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "take a look at",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "看一看",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "take a look at",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "take a look at"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "wide open",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "敞开着",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "wide open",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "wide open"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "employee",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "员工",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "employee",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "employee",
+        "frq_rank": 930,
+        "bnc_rank": 1129
+      },
+      "phonetic": ".emplɒi'i:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 930,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "count on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "指望；依靠",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "counting on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "count on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "power",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "能源；电力",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "power",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "power",
+        "frq_rank": 271,
+        "bnc_rank": 225
+      },
+      "phonetic": "'pauә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 271,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "confident",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有自信的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "confident",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "confident",
+        "frq_rank": 2866,
+        "bnc_rank": 2580
+      },
+      "phonetic": "'kɒnfidәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2866,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "what you did wrong 是 tell me 后面被询问的内容。从句用主语 you 在动词 did 前，不把 did 提到 you 前。",
+      "pattern": "主句 + what + 主语 + 陈述语序"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "explanation_zh": "left 是 leave 的过去式，表示学员在刚才的演习里让门一直敞开着。",
+      "pattern": "主语 + left + 宾语 + 形容词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "simulation",
+          "zh": "模拟演习"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "mistake",
+          "zh": "错误"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "employee",
+          "zh": "员工"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "power",
+          "zh": "能源；电力"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "回看录像时，教练说学员把门留得 wide open。门是什么状态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从里面上锁了"
+        },
+        {
+          "id": "B",
+          "text": "只开了一条缝"
+        },
+        {
+          "id": "C",
+          "text": "完全敞开着"
+        },
+        {
+          "id": "D",
+          "text": "被搬到房外了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "wide open 比 open 更强调开得很大，几乎完全打开。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "老板说怪兽城 counting on the scarers。怪兽城对他们有什么期待？",
+      "options": [
+        {
+          "id": "A",
+          "text": "依靠他们完成工作"
+        },
+        {
+          "id": "B",
+          "text": "请他们来数人数"
+        },
+        {
+          "id": "C",
+          "text": "不再需要他们"
+        },
+        {
+          "id": "D",
+          "text": "要他们离开工厂"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "count on someone 指依靠某人，不是真的数数。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "访客"
+        },
+        {
+          "id": "B",
+          "text": "顾客"
+        },
+        {
+          "id": "C",
+          "text": "员工"
+        },
+        {
+          "id": "D",
+          "text": "教室"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "employee 指受雇于公司或机构的人。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "employee",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fell down"
+        },
+        {
+          "id": "B",
+          "text": "sat down"
+        },
+        {
+          "id": "C",
+          "text": "slowed down"
+        },
+        {
+          "id": "D",
+          "text": "went down"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "学员以为教练指的是他摔倒了。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-I fell down?\n-No, no, before that.",
+        "answer": "fell down",
+        "start_char": 3,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 206240,
+        "end_ms": 209520
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "half open"
+        },
+        {
+          "id": "B",
+          "text": "wide open"
+        },
+        {
+          "id": "C",
+          "text": "quite old"
+        },
+        {
+          "id": "D",
+          "text": "right over"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "教练指出门完全敞开了。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "See? The door.\nYou left it wide open.",
+        "answer": "wide open",
+        "start_char": 27,
+        "end_char": 36
+      },
+      "clip": {
+        "start_ms": 222920,
+        "end_ms": 225040
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "教练问哪里做错了：What was his big ___?",
+      "options": [
+        {
+          "id": "A",
+          "text": "machine"
+        },
+        {
+          "id": "B",
+          "text": "mistake"
+        },
+        {
+          "id": "C",
+          "text": "message"
+        },
+        {
+          "id": "D",
+          "text": "market"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "mistake 指做错的事或错误。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你能告诉我你看到了什么吗？”Can you tell me ___?",
+      "options": [
+        {
+          "id": "A",
+          "text": "what did you see"
+        },
+        {
+          "id": "B",
+          "text": "what you saw"
+        },
+        {
+          "id": "C",
+          "text": "what saw you"
+        },
+        {
+          "id": "D",
+          "text": "what you do saw"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "tell me 后的从句用陈述语序 you saw。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我昨晚没关门。”I ___ the door open last night.",
+      "options": [
+        {
+          "id": "A",
+          "text": "leave"
+        },
+        {
+          "id": "B",
+          "text": "leaves"
+        },
+        {
+          "id": "C",
+          "text": "leaving"
+        },
+        {
+          "id": "D",
+          "text": "left"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "last night 提示过去。leave 的过去式是 left。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "confident：有自信的。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "confident",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "confident",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 confident 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有自信的"
+        },
+        {
+          "id": "B",
+          "text": "睡个好觉"
+        },
+        {
+          "id": "C",
+          "text": "模拟演习"
+        },
+        {
+          "id": "D",
+          "text": "摔倒"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "confident：有自信的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00015": [
+      {
+        "word_id": "w02",
+        "surface": "Simulation",
+        "start_char": 16,
+        "end_char": 26
+      }
+    ],
+    "cue_00019": [
+      {
+        "word_id": "w04",
+        "surface": "mistake",
+        "start_char": 34,
+        "end_char": 41
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w07",
+        "surface": "employee",
+        "start_char": 4,
+        "end_char": 12
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w09",
+        "surface": "power",
+        "start_char": 26,
+        "end_char": 31
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w10",
+        "surface": "confident",
+        "start_char": 23,
+        "end_char": 32
+      }
+    ]
+  }
+}
