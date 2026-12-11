@@ -1,0 +1,831 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "ac20e71fb184a819ab25b0961bfce968a4d90152186ad223bd5b2fcbfb4a5a58",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb335797-ep02",
+      "title_zh": "一场歌唱比赛",
+      "title_en": "A Singing Contest",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+      "duration_seconds": 6020,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-335797"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mhlogjjm.json",
+        "sha256": "07650a6b14c881de1ae2fec12c765845d8567337043411c3a2ae7aa28565782e",
+        "count": 1762
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xbeacyjj.json",
+        "sha256": "8e2d9fad09056af54a3eb113b4cd4aa7e28d7065fbc7aeaca9d11c94e17f675a",
+        "count": 1429
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "ac20e71fb184a819ab25b0961bfce968a4d90152186ad223bd5b2fcbfb4a5a58",
+  "course_id": "vs-film-tmdb335797-ep02",
+  "source_sha256": "8dee0943c1b2860d4ba11dcc37c0a6d7e72b2cd8760d2f9c8e1f8c53d8a02622",
+  "cefr": "A2",
+  "title_zh": "一场歌唱比赛",
+  "title_en": "A Singing Contest",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-335797",
+  "series_id": "film-tmdb335797",
+  "series_title_zh": "欢乐好声音",
+  "series_title_en": "Sing",
+  "episode_number": 2,
+  "segment_start_ms": 536682,
+  "segment_end_ms": 638638,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "rough",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "艰难的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "rough",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "rough",
+        "frq_rank": 2627,
+        "bnc_rank": 2422
+      },
+      "phonetic": "rʌf",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2627,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "hold on",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "等一下",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "Hold on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "hold on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "quit",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "放弃",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "Quit",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "quit",
+        "frq_rank": 2522,
+        "bnc_rank": 5298
+      },
+      "phonetic": "kwit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2522,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "competition",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "比赛",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "competition",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "competition",
+        "frq_rank": 1345,
+        "bnc_rank": 992
+      },
+      "phonetic": ".kɒmpi'tiʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1345,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "neighbor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "邻居",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "neighbor",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "neighbor",
+        "frq_rank": 1424
+      },
+      "phonetic": "'neibә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1424,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "talent",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "才华",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "talent",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "talent",
+        "frq_rank": 2030,
+        "bnc_rank": 2694
+      },
+      "phonetic": "'tælәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2030,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "audience",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "观众",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "audiences",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "audience",
+        "frq_rank": 1074,
+        "bnc_rank": 1463
+      },
+      "phonetic": "'ɒ:diәns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1074,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "afford",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "负担得起",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "afford",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "afford",
+        "frq_rank": 1846,
+        "bnc_rank": 1722
+      },
+      "phonetic": "ә'fɒ:d",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1846,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "sandwich",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "三明治",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "sandwiches",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sandwich",
+        "frq_rank": 3529,
+        "bnc_rank": 3670
+      },
+      "phonetic": "'sændwitʃ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3529,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "explanation_zh": "巴斯特正在介绍下一场演出的计划。口语 gonna 是 going to 的非正式说法；书面语用 be going to。",
+      "pattern": "主语 + be going to + 动词原形"
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "explanation_zh": "埃迪用 can’t 加动词原形 afford，说明他们现在付不起这些食物的钱。",
+      "pattern": "主语 + can’t + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w05",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "competition",
+          "zh": "比赛"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "neighbor",
+          "zh": "邻居"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "audience",
+          "zh": "观众"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "sandwich",
+          "zh": "三明治"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "rough times 指怎样的一段时间？",
+      "options": [
+        {
+          "id": "A",
+          "text": "艰难的"
+        },
+        {
+          "id": "B",
+          "text": "热闹的"
+        },
+        {
+          "id": "C",
+          "text": "短暂的"
+        },
+        {
+          "id": "D",
+          "text": "安静的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "剧院经营不顺，rough 在这里是「艰难的」。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "巴斯特说要发掘普通人的 talent。这里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "座位"
+        },
+        {
+          "id": "B",
+          "text": "才华"
+        },
+        {
+          "id": "C",
+          "text": "衣服"
+        },
+        {
+          "id": "D",
+          "text": "时间"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "巴斯特希望普通人把唱歌等表演才华带到舞台上。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "开始"
+        },
+        {
+          "id": "B",
+          "text": "加入"
+        },
+        {
+          "id": "C",
+          "text": "放弃"
+        },
+        {
+          "id": "D",
+          "text": "等待"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "埃迪问巴斯特是否要放弃，quit 在这里表示「不再做」。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "quit",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hold on"
+        },
+        {
+          "id": "B",
+          "text": "Sit down"
+        },
+        {
+          "id": "C",
+          "text": "Move back"
+        },
+        {
+          "id": "D",
+          "text": "Come in"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "埃迪让巴斯特等一下，原声是 Hold on。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "(TUTTING) Hold on right there, Buster.",
+        "answer": "Hold on",
+        "start_char": 10,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 550300,
+        "end_ms": 551718
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "competition"
+        },
+        {
+          "id": "B",
+          "text": "conversation"
+        },
+        {
+          "id": "C",
+          "text": "celebration"
+        },
+        {
+          "id": "D",
+          "text": "concert"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "巴斯特提议办歌唱比赛，原声用 competition。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "A singing competition!",
+        "answer": "competition",
+        "start_char": 10,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 584459,
+        "end_ms": 586336
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The tickets are too expensive. We can’t ___ them.",
+      "options": [
+        {
+          "id": "A",
+          "text": "borrow"
+        },
+        {
+          "id": "B",
+          "text": "close"
+        },
+        {
+          "id": "C",
+          "text": "afford"
+        },
+        {
+          "id": "D",
+          "text": "send"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "因为票太贵，所以负担不起。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We have a plan. We are going to ___ a singing contest.",
+      "options": [
+        {
+          "id": "A",
+          "text": "hold"
+        },
+        {
+          "id": "B",
+          "text": "holds"
+        },
+        {
+          "id": "C",
+          "text": "held"
+        },
+        {
+          "id": "D",
+          "text": "holding"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "be going to 后用动词原形 hold。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "选出正确句子。",
+      "options": [
+        {
+          "id": "A",
+          "text": "We can’t to afford lunch."
+        },
+        {
+          "id": "B",
+          "text": "We can’t affords lunch."
+        },
+        {
+          "id": "C",
+          "text": "We can’t afforded lunch."
+        },
+        {
+          "id": "D",
+          "text": "We can’t afford lunch."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "can’t 后直接加动词原形 afford。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "neighbor：邻居。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "neighbor",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "neighbor",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 neighbor 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "邻居"
+        },
+        {
+          "id": "B",
+          "text": "艰难的"
+        },
+        {
+          "id": "C",
+          "text": "等一下"
+        },
+        {
+          "id": "D",
+          "text": "放弃"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "neighbor：邻居。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00003": [
+      {
+        "word_id": "w01",
+        "surface": "rough",
+        "start_char": 17,
+        "end_char": 22
+      }
+    ],
+    "cue_00013": [
+      {
+        "word_id": "w03",
+        "surface": "Quit",
+        "start_char": 1,
+        "end_char": 5
+      }
+    ],
+    "cue_00022": [
+      {
+        "word_id": "w04",
+        "surface": "competition",
+        "start_char": 10,
+        "end_char": 21
+      }
+    ],
+    "cue_00026": [
+      {
+        "word_id": "w05",
+        "surface": "neighbor",
+        "start_char": 5,
+        "end_char": 13
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w06",
+        "surface": "talent",
+        "start_char": 5,
+        "end_char": 11
+      }
+    ],
+    "cue_00032": [
+      {
+        "word_id": "w07",
+        "surface": "audiences",
+        "start_char": 12,
+        "end_char": 21
+      }
+    ],
+    "cue_00036": [
+      {
+        "word_id": "w08",
+        "surface": "afford",
+        "start_char": 19,
+        "end_char": 25
+      }
+    ],
+    "cue_00038": [
+      {
+        "word_id": "w09",
+        "surface": "sandwiches",
+        "start_char": 10,
+        "end_char": 20
+      }
+    ]
+  }
+}
