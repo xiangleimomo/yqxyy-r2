@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "46b84ecc4edcad40a2f12006beacba366954ba9e89865d3168b66504c465ff54",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep18",
+      "title_zh": "一家人的新故事",
+      "title_en": "A New Story for the Family",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "46b84ecc4edcad40a2f12006beacba366954ba9e89865d3168b66504c465ff54",
+  "course_id": "vs-film-tmdb522478-ep18",
+  "source_sha256": "019274834b4550a58f47469a6906c0d0aa81427822eebd5cf2c033bf63681ed7",
+  "cefr": "A2",
+  "title_zh": "一家人的新故事",
+  "title_en": "A New Story for the Family",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 18,
+  "segment_start_ms": 4983330,
+  "segment_end_ms": 5057880,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "日落。",
+    "cue_00006": "于是，他们从此幸福地生活在一起。",
+    "cue_00007": "这些故事书里一向这么写。",
+    "cue_00008": "你只要把这个拿出来，然后……",
+    "cue_00010": "比娅和麦格雷戈有了自己的孩子。",
+    "cue_00012": "躲猫猫！",
+    "cue_00015": "尝尝这颗果冻豆糖，会改变你的人生。",
+    "cue_00019": "我终于明白自己哪里不一样。",
+    "cue_00020": "我是这些故事的讲述者。",
+    "cue_00021": "又一个经典故事，芙洛普西。你打算起什么名字？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "sunset",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "日落",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "Sunset",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "sunset",
+        "frq_rank": 5739,
+        "bnc_rank": 7738
+      },
+      "phonetic": "'sʌnset",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5739,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "happily ever after",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "从此幸福地生活",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "happily ever after",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "storybook",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "故事书",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "storybooks",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "storybook",
+        "frq_rank": 16265,
+        "bnc_rank": 39665
+      },
+      "phonetic": "'stɒ:ribuk",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 16265,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "take out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "取出",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "take this out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "take out"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "of one’s own",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "自己拥有的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "of their own",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "of one's own"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "peekaboo",
+      "type": "word",
+      "pos": "interj.",
+      "meaning_zh": "躲猫猫时逗宝宝的声音",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "Peekaboo",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "peekaboo",
+        "frq_rank": 31138
+      },
+      "phonetic": "'pi:kәbu:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 31138,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "jelly bean",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "果冻豆糖",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "jelly bean",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "jelly bean"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "realise",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "意识到",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "realised",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "realise",
+        "bnc_rank": 1018
+      },
+      "phonetic": "'riәlaiz,'ri:-",
+      "phonetic_source": "ECDICT",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "narrator",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "讲故事的人；旁白",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "narrator",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "narrator",
+        "frq_rank": 4907,
+        "bnc_rank": 10638
+      },
+      "frequency_rank": 4907,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "classic",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "经典作品",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "classic",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "classic",
+        "frq_rank": 2616,
+        "bnc_rank": 2967
+      },
+      "phonetic": "'klæsik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2616,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "It’ll 是 It will 的缩写，will 后接动词原形。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "explanation_zh": "realised 是 realise 的过去式，表示之前某个时刻才明白。",
+      "pattern": "主语 + 动词过去式 + 宾语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "sunset",
+          "zh": "日落"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "storybook",
+          "zh": "故事书"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "jelly bean",
+          "zh": "果冻豆糖"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "narrator",
+          "zh": "讲故事的人；旁白"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "童话结尾说 happily ever after，描绘的是怎样的后来？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从此幸福地生活"
+        },
+        {
+          "id": "B",
+          "text": "天天都在赶时间"
+        },
+        {
+          "id": "C",
+          "text": "很快就换了住处"
+        },
+        {
+          "id": "D",
+          "text": "从此没有再相见"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "happily ever after 常用来给童话写一个幸福的结局。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "芙洛普西说自己是 narrator，她在故事里做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "负责搭舞台"
+        },
+        {
+          "id": "B",
+          "text": "负责给演员做饭"
+        },
+        {
+          "id": "C",
+          "text": "把故事讲给大家听"
+        },
+        {
+          "id": "D",
+          "text": "只在最后唱歌"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "narrator 指讲述故事的人。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "经典作品"
+        },
+        {
+          "id": "B",
+          "text": "车站"
+        },
+        {
+          "id": "C",
+          "text": "运动会"
+        },
+        {
+          "id": "D",
+          "text": "实验"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "伙伴夸她又讲了一个经典故事。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "classic",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "storybook"
+        },
+        {
+          "id": "B",
+          "text": "storybooks"
+        },
+        {
+          "id": "C",
+          "text": "story box"
+        },
+        {
+          "id": "D",
+          "text": "storebooks"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这里说的是这些故事书一贯的写法。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "As is the law in these storybooks.",
+        "answer": "storybooks",
+        "start_char": 23,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 5007794,
+        "end_ms": 5009410
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "neighbor"
+        },
+        {
+          "id": "B",
+          "text": "narrative"
+        },
+        {
+          "id": "C",
+          "text": "navigator"
+        },
+        {
+          "id": "D",
+          "text": "narrator"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "芙洛普西发现自己就是这些故事的讲述者。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm the narrator of these stories.",
+        "answer": "narrator",
+        "start_char": 8,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 5043121,
+        "end_ms": 5045112
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“把这本书从箱子里取出来。”___ this book ___ of the box.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turn / off"
+        },
+        {
+          "id": "B",
+          "text": "Take / out"
+        },
+        {
+          "id": "C",
+          "text": "Put / on"
+        },
+        {
+          "id": "D",
+          "text": "Pick / up"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "take something out of somewhere 表示把东西从某个地方取出来。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“这会改变你的生活。”It’ll ___ your life.",
+      "options": [
+        {
+          "id": "A",
+          "text": "changed"
+        },
+        {
+          "id": "B",
+          "text": "changes"
+        },
+        {
+          "id": "C",
+          "text": "change"
+        },
+        {
+          "id": "D",
+          "text": "changing"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "will 后用动词原形 change。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我昨天才意识到这件事。”I only ___ it yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "realise"
+        },
+        {
+          "id": "B",
+          "text": "realising"
+        },
+        {
+          "id": "C",
+          "text": "realised"
+        },
+        {
+          "id": "D",
+          "text": "will realise"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "yesterday 表示过去，用 realised。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "narrator：讲故事的人；旁白。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "narrator",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "narrator",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 narrator 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "讲故事的人；旁白"
+        },
+        {
+          "id": "B",
+          "text": "日落"
+        },
+        {
+          "id": "C",
+          "text": "从此幸福地生活"
+        },
+        {
+          "id": "D",
+          "text": "故事书"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "narrator：讲故事的人；旁白。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00001": [
+      {
+        "word_id": "w01",
+        "surface": "Sunset",
+        "start_char": 0,
+        "end_char": 6
+      }
+    ],
+    "cue_00007": [
+      {
+        "word_id": "w03",
+        "surface": "storybooks",
+        "start_char": 23,
+        "end_char": 33
+      }
+    ],
+    "cue_00012": [
+      {
+        "word_id": "w06",
+        "surface": "Peekaboo",
+        "start_char": 0,
+        "end_char": 8
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w09",
+        "surface": "narrator",
+        "start_char": 8,
+        "end_char": 16
+      }
+    ],
+    "cue_00021": [
+      {
+        "word_id": "w10",
+        "surface": "classic",
+        "start_char": 8,
+        "end_char": 15
+      }
+    ]
+  }
+}

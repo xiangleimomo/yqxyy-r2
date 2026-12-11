@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a9c49e6f9b2d4f047bd0e2d75d346f5d9e9ebb04a8705cba52ad4483291914eb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb522478-ep17",
+      "title_zh": "重新认识自己",
+      "title_en": "Choosing Who to Be",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+      "duration_seconds": 5221,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-522478"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbpolqrq.json",
+        "sha256": "30cd4884a4582375f0cbb444296ec061d9ba6b4887e3efd2e927692fe78f306c",
+        "count": 1523
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ngeeiccu.json",
+        "sha256": "3308289289b308ede0217018ab6058c3abdae35557c41c91a79ea6780c8572cd",
+        "count": 1522
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a9c49e6f9b2d4f047bd0e2d75d346f5d9e9ebb04a8705cba52ad4483291914eb",
+  "course_id": "vs-film-tmdb522478-ep17",
+  "source_sha256": "ce22e9745546b3918f8f214055ca6f2bef2dffe6c2612d805e1f4bcd1a47c002",
+  "cefr": "A2",
+  "title_zh": "重新认识自己",
+  "title_en": "Choosing Who to Be",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-522478",
+  "series_id": "film-tmdb522478",
+  "series_title_zh": "比得兔2：逃跑计划",
+  "series_title_en": "Peter Rabbit 2: The Runaway",
+  "episode_number": 17,
+  "segment_start_ms": 4750869,
+  "segment_end_ms": 4983330,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "我小看你了，孩子。",
+    "cue_00002": "我一直以为是我在耍你。",
+    "cue_00009": "但那不是你的错，是我的错。",
+    "cue_00010": "是我把他们说服的。",
+    "cue_00012": "现在我明白了。",
+    "cue_00033": "反正他们只招蝙蝠，所以我用运动袜做了套衣服。",
+    "cue_00037": "你说得对。我本来就该支持你。",
+    "cue_00042": "我忘了什么才重要。",
+    "cue_00052": "听我把这段老被打断、但真心实意的道歉说完？",
+    "cue_00062": "不过，彼得，从今往后，你做事得先想清楚。",
+    "cue_00063": "也听听那些爱你的人的建议。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "underestimate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "低估",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "underestimated",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "underestimate",
+        "frq_rank": 6410,
+        "bnc_rank": 6426
+      },
+      "phonetic": ".ʌndәr'estimeit",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6410,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "fault",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "过错",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "fault",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fault",
+        "frq_rank": 2849,
+        "bnc_rank": 2076
+      },
+      "phonetic": "fɒ:lt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2849,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "convince",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "说服",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "convinced",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "convince",
+        "frq_rank": 2039,
+        "bnc_rank": 3203
+      },
+      "phonetic": "kәn'vins",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2039,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "know better",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "已经明白，不再犯同样的错",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "know better",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "know better"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "costume",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "戏服；装扮用的服装",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "costume",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "costume",
+        "frq_rank": 4152,
+        "bnc_rank": 5080
+      },
+      "phonetic": "'kɒstju:m",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4152,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "support",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "支持",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "supported",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "support",
+        "frq_rank": 524,
+        "bnc_rank": 481
+      },
+      "phonetic": "sә'pɒ:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 524,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "lose sight of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "忽略；忘了关注",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "lost sight of",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "lose sight of"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "apology",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "道歉",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "apology",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "apology",
+        "frq_rank": 4944,
+        "bnc_rank": 4950
+      },
+      "phonetic": "ә'pɒlәdʒi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4944,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "think through",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "把事情想清楚",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "think things through",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "think through"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "advice",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "建议",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00063",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "surface": "advice",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "advice",
+        "frq_rank": 1641,
+        "bnc_rank": 962
+      },
+      "phonetic": "әd'vais",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1641,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "thought 是 think 的过去式，表示以前持有的看法，不一定和现在相同。",
+      "pattern": "think → thought"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "explanation_zh": "need to 后接动词原形，表示有必要做某事。",
+      "pattern": "主语 + need to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w05",
+        "w08",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "fault",
+          "zh": "过错"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "costume",
+          "zh": "戏服；装扮用的服装"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "apology",
+          "zh": "道歉"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "advice",
+          "zh": "建议"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "比娅说 I lost sight of what was important，反思的是哪一点？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没认出回家的路"
+        },
+        {
+          "id": "B",
+          "text": "只顾着赚钱，忽略了重要的事情"
+        },
+        {
+          "id": "C",
+          "text": "没有戴眼镜"
+        },
+        {
+          "id": "D",
+          "text": "错过了茶会"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "lose sight of something 在这里指忽略某件很重要的事。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "本杰明说彼得以后需要 think things through，是希望他怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "行动前把事情与后果想清楚"
+        },
+        {
+          "id": "B",
+          "text": "做事更鲁莽"
+        },
+        {
+          "id": "C",
+          "text": "不问任何人"
+        },
+        {
+          "id": "D",
+          "text": "不再做任何决定"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "think something through 表示从头到尾想清楚。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "道歉"
+        },
+        {
+          "id": "B",
+          "text": "约定"
+        },
+        {
+          "id": "C",
+          "text": "玩笑"
+        },
+        {
+          "id": "D",
+          "text": "请求"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "彼得准备向本杰明道歉。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "apology",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "contained"
+        },
+        {
+          "id": "B",
+          "text": "continued"
+        },
+        {
+          "id": "C",
+          "text": "convinced"
+        },
+        {
+          "id": "D",
+          "text": "compared"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "彼得承认是自己说服朋友们同行。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I convinced them.",
+        "answer": "convinced",
+        "start_char": 2,
+        "end_char": 11
+      },
+      "clip": {
+        "start_ms": 4785948,
+        "end_ms": 4787780
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "advance"
+        },
+        {
+          "id": "B",
+          "text": "advice"
+        },
+        {
+          "id": "C",
+          "text": "device"
+        },
+        {
+          "id": "D",
+          "text": "advise"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "本杰明建议听取关心他的人的建议。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and take some advice\nfrom those who love you.",
+        "answer": "advice",
+        "start_char": 14,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 4969423,
+        "end_ms": 4973212
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“谢谢你一直支持我。”Thank you for always ___ me.",
+      "options": [
+        {
+          "id": "A",
+          "text": "forgetting"
+        },
+        {
+          "id": "B",
+          "text": "supporting"
+        },
+        {
+          "id": "C",
+          "text": "visiting"
+        },
+        {
+          "id": "D",
+          "text": "counting"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "support someone 意为支持某人；for 后接动词-ing。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“那时我以为你在家。”I ___ you were at home then.",
+      "options": [
+        {
+          "id": "A",
+          "text": "think"
+        },
+        {
+          "id": "B",
+          "text": "thinks"
+        },
+        {
+          "id": "C",
+          "text": "thinking"
+        },
+        {
+          "id": "D",
+          "text": "thought"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这里讲过去的想法，think 变为 thought。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我们需要把计划想清楚。”We need to ___ the plan through.",
+      "options": [
+        {
+          "id": "A",
+          "text": "thinking"
+        },
+        {
+          "id": "B",
+          "text": "thinks"
+        },
+        {
+          "id": "C",
+          "text": "think"
+        },
+        {
+          "id": "D",
+          "text": "thought"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "need to 后用动词原形 think。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "apology：道歉。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "apology",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "apology",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 apology 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "道歉"
+        },
+        {
+          "id": "B",
+          "text": "低估"
+        },
+        {
+          "id": "C",
+          "text": "过错"
+        },
+        {
+          "id": "D",
+          "text": "说服"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "apology：道歉。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00001": [
+      {
+        "word_id": "w01",
+        "surface": "underestimated",
+        "start_char": 2,
+        "end_char": 16
+      }
+    ],
+    "cue_00009": [
+      {
+        "word_id": "w02",
+        "surface": "fault",
+        "start_char": 20,
+        "end_char": 25
+      }
+    ],
+    "cue_00010": [
+      {
+        "word_id": "w03",
+        "surface": "convinced",
+        "start_char": 2,
+        "end_char": 11
+      }
+    ],
+    "cue_00033": [
+      {
+        "word_id": "w05",
+        "surface": "costume",
+        "start_char": 42,
+        "end_char": 49
+      }
+    ],
+    "cue_00037": [
+      {
+        "word_id": "w06",
+        "surface": "supported",
+        "start_char": 35,
+        "end_char": 44
+      }
+    ],
+    "cue_00052": [
+      {
+        "word_id": "w08",
+        "surface": "apology",
+        "start_char": 39,
+        "end_char": 46
+      }
+    ],
+    "cue_00063": [
+      {
+        "word_id": "w10",
+        "surface": "advice",
+        "start_char": 14,
+        "end_char": 20
+      }
+    ]
+  }
+}
