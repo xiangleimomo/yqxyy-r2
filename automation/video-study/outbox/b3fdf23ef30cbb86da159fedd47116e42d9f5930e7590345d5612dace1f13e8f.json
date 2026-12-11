@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b3fdf23ef30cbb86da159fedd47116e42d9f5930e7590345d5612dace1f13e8f",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb527774-ep08",
+      "title_zh": "河上的新伙伴",
+      "title_en": "A New Friend on the River",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
+      "duration_seconds": 5908,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-527774"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ngwaxklm.json",
+        "sha256": "e6198bafdccc8a9663dab354a303313a485daa8e61ec2593f5ed2e52a49a6638",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/qfsqxojh.json",
+        "sha256": "244c7ce04523f041ae57fd576d3efbb4cf44a76ae68ba126b2ba2e4f9014dc0f",
+        "count": 1268
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b3fdf23ef30cbb86da159fedd47116e42d9f5930e7590345d5612dace1f13e8f",
+  "course_id": "vs-film-tmdb527774-ep08",
+  "source_sha256": "7db20a7718f3617109d11e12df95082929b8437432ca8ab04326863e6a4def74",
+  "cefr": "A2",
+  "title_zh": "河上的新伙伴",
+  "title_en": "A New Friend on the River",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-527774",
+  "series_id": "film-tmdb527774",
+  "series_title_zh": "寻龙传说",
+  "series_title_en": "Raya and the Last Dragon",
+  "episode_number": 8,
+  "segment_start_ms": 2160786,
+  "segment_end_ms": 2565002,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00005": "想听听今天的特色菜吗？",
+    "cue_00007": "有虾，有粥。",
+    "cue_00011": "我的新客人们，你们好！",
+    "cue_00015": "有什么我可以帮你们的？",
+    "cue_00018": "抱歉，这家虾馆可不是水上出租船。",
+    "cue_00020": "现在给一半，到爪部族再给一半。成交？",
+    "cue_00028": "这样得加钱！",
+    "cue_00078": "两份本店招牌。想要多辣？",
+    "cue_00083": "我们又不认识他，这可能有毒。",
+    "cue_00097": "太好吃了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "daily special",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "每日特色菜",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "daily specials",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "congee",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "粥",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "congee",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "congee",
+        "frq_rank": 41909
+      },
+      "phonetic": "'kɒndʒi:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 41909,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "customer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "顾客",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "customers",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "customer",
+        "frq_rank": 1098,
+        "bnc_rank": 879
+      },
+      "phonetic": "'kʌstәmә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1098,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "help",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "帮助",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "help",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "help",
+        "frq_rank": 167,
+        "bnc_rank": 204
+      },
+      "phonetic": "help",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 167,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "water taxi",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "水上出租船",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "water taxi",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "water taxi"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "arrive",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "到达",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "arrive",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "arrive",
+        "frq_rank": 810,
+        "bnc_rank": 708
+      },
+      "phonetic": "ә'raiv",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 810,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "extra",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "额外的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "extra",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "extra",
+        "frq_rank": 1543,
+        "bnc_rank": 1080
+      },
+      "phonetic": "'ekstrә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1543,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "spicy",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "辣的",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00078",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "surface": "spicy",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "spicy",
+        "frq_rank": 7735,
+        "bnc_rank": 15166
+      },
+      "phonetic": "'spaisi",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7735,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "poison",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "毒药",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00083",
+      "cue_ids": [
+        "cue_00083"
+      ],
+      "surface": "poison",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "poison",
+        "frq_rank": 5542,
+        "bnc_rank": 5601
+      },
+      "phonetic": "'pɒizn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5542,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "delicious",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "美味的",
+      "frequency": "medium",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00097",
+      "cue_ids": [
+        "cue_00097"
+      ],
+      "surface": "delicious",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "delicious",
+        "frq_rank": 4985,
+        "bnc_rank": 5437
+      },
+      "phonetic": "di'liʃәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4985,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "Can 放在主语 I 前构成疑问；help 用原形。这是向客人提供帮助的说法。",
+      "pattern": "How can I + 动词原形 + 其他成分？"
+    },
+    {
+      "point_id": "L2-13",
+      "point_name": "特殊疑问句",
+      "curriculum_point_id": "L2-13",
+      "curriculum_point_name": "特殊疑问句",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "explanation_zh": "How spicy 放在问句开头，问的是客人想要的辣度。",
+      "pattern": "How + 形容词 + 疑问句其余部分？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "congee",
+          "zh": "粥"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "customer",
+          "zh": "顾客"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "water taxi",
+          "zh": "水上出租船"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "extra",
+          "zh": "额外的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿波问要不要听 daily specials，他打算介绍什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "每日特色菜"
+        },
+        {
+          "id": "B",
+          "text": "停船规则"
+        },
+        {
+          "id": "C",
+          "text": "乘客名单"
+        },
+        {
+          "id": "D",
+          "text": "河水深度"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "餐厅里的 daily special 是当天特供或主推的菜。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阿波问 How spicy would you like it? 他想知道什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "要等多久"
+        },
+        {
+          "id": "B",
+          "text": "想吃几碗"
+        },
+        {
+          "id": "C",
+          "text": "客人希望辣到什么程度"
+        },
+        {
+          "id": "D",
+          "text": "要不要打包"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "spicy 可以说食物有辣味；How spicy 问有多辣。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "美味的"
+        },
+        {
+          "id": "B",
+          "text": "危险的"
+        },
+        {
+          "id": "C",
+          "text": "昂贵的"
+        },
+        {
+          "id": "D",
+          "text": "冰冷的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "希苏尝过这碗食物，觉得很好吃。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00097"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "delicious",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "arise"
+        },
+        {
+          "id": "B",
+          "text": "arrive"
+        },
+        {
+          "id": "C",
+          "text": "alive"
+        },
+        {
+          "id": "D",
+          "text": "avoid"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "拉雅说抵达爪部族时再付另外一半。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Half now, half when we arrive in Talon. Deal?",
+        "answer": "arrive",
+        "start_char": 23,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 2197406,
+        "end_ms": 2200242
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "person"
+        },
+        {
+          "id": "B",
+          "text": "portion"
+        },
+        {
+          "id": "C",
+          "text": "poison"
+        },
+        {
+          "id": "D",
+          "text": "potion"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "拉雅担心不认识做饭的人，不敢直接吃。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00083"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "(WHISPERING) We don't know him. It could be poison.",
+        "answer": "poison",
+        "start_char": 44,
+        "end_char": 50
+      },
+      "clip": {
+        "start_ms": 2359568,
+        "end_ms": 2360944
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "船主跟来吃饭的客人打招呼：Hello, new ___!",
+      "options": [
+        {
+          "id": "A",
+          "text": "customers"
+        },
+        {
+          "id": "B",
+          "text": "captains"
+        },
+        {
+          "id": "C",
+          "text": "drivers"
+        },
+        {
+          "id": "D",
+          "text": "teachers"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "customer 是来消费或购买服务的人。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "你想问客人“有什么我能帮你的吗？”How can I ___ you?",
+      "options": [
+        {
+          "id": "A",
+          "text": "helps"
+        },
+        {
+          "id": "B",
+          "text": "helped"
+        },
+        {
+          "id": "C",
+          "text": "help"
+        },
+        {
+          "id": "D",
+          "text": "helping"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "can 后用原形 help。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "你想问“你想要多辣？”___ spicy would you like it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When"
+        },
+        {
+          "id": "B",
+          "text": "Who"
+        },
+        {
+          "id": "C",
+          "text": "Where"
+        },
+        {
+          "id": "D",
+          "text": "How"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "How 加形容词，询问程度。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": [
+        "L2-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "delicious：美味的。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "delicious",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "delicious",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 delicious 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "美味的"
+        },
+        {
+          "id": "B",
+          "text": "每日特色菜"
+        },
+        {
+          "id": "C",
+          "text": "粥"
+        },
+        {
+          "id": "D",
+          "text": "顾客"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "delicious：美味的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00007": [
+      {
+        "word_id": "w02",
+        "surface": "congee",
+        "start_char": 22,
+        "end_char": 28
+      }
+    ],
+    "cue_00011": [
+      {
+        "word_id": "w03",
+        "surface": "customers",
+        "start_char": 18,
+        "end_char": 27
+      }
+    ],
+    "cue_00015": [
+      {
+        "word_id": "w04",
+        "surface": "help",
+        "start_char": 10,
+        "end_char": 14
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w06",
+        "surface": "arrive",
+        "start_char": 23,
+        "end_char": 29
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w07",
+        "surface": "extra",
+        "start_char": 23,
+        "end_char": 28
+      }
+    ],
+    "cue_00078": [
+      {
+        "word_id": "w08",
+        "surface": "spicy",
+        "start_char": 24,
+        "end_char": 29
+      }
+    ],
+    "cue_00083": [
+      {
+        "word_id": "w09",
+        "surface": "poison",
+        "start_char": 44,
+        "end_char": 50
+      }
+    ],
+    "cue_00097": [
+      {
+        "word_id": "w10",
+        "surface": "delicious",
+        "start_char": 8,
+        "end_char": 17
+      }
+    ]
+  }
+}
