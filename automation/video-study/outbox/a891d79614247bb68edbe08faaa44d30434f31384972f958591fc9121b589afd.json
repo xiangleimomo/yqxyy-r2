@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a891d79614247bb68edbe08faaa44d30434f31384972f958591fc9121b589afd",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep07",
+      "title_zh": "法庭上的误会",
+      "title_en": "A Misunderstanding in Court",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a891d79614247bb68edbe08faaa44d30434f31384972f958591fc9121b589afd",
+  "course_id": "vs-film-tmdb346648-ep07",
+  "source_sha256": "ed60724c18bda57591e829b1b6a1e55daae5c1dcfc37c638ea556c046063faaf",
+  "cefr": "A2",
+  "title_zh": "法庭上的误会",
+  "title_en": "A Misunderstanding in Court",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 7,
+  "segment_start_ms": 1514501,
+  "segment_end_ms": 1832918,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00002": "结果还真是走运，",
+    "cue_00006": "我们俩真是演了好一出戏。",
+    "cue_00020": "我知道你在想什么，斯克鲁奇。那会花一大笔钱。",
+    "cue_00023": "每一页上都藏着一位指向线索的小女士。",
+    "cue_00034": "全体起立。",
+    "cue_00037": "只要遇到一个公正的法官。",
+    "cue_00047": "在这里、这里和这里发现了爪印。",
+    "cue_00052": "菲尼克斯·布坎南，你发誓说真话吗？",
+    "cue_00059": "是的。——您是目击证人。",
+    "cue_00070": "你的回答将决定小熊是否有罪。",
+    "cue_00082": "布朗太太通常睡前会给我读个故事。不知你能不能……"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "stroke of luck",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "一件走运的事",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "stroke of luck",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "performance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "表演",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "performance",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "performance",
+        "frq_rank": 675,
+        "bnc_rank": 688
+      },
+      "phonetic": "pә'fɒ:mәns",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 675,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "fortune",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一大笔钱",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "fortune",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fortune",
+        "frq_rank": 2703,
+        "bnc_rank": 2626
+      },
+      "phonetic": "'fɒ:tʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2703,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "clue",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "线索",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "clue",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "clue",
+        "frq_rank": 3331,
+        "bnc_rank": 3489
+      },
+      "phonetic": "klu:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3331,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "court",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "法庭",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00034",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "surface": "Court",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "court",
+        "frq_rank": 541,
+        "bnc_rank": 254
+      },
+      "phonetic": "kɒ:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 541,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "judge",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "法官",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "judge",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "judge",
+        "frq_rank": 1115,
+        "bnc_rank": 1362
+      },
+      "phonetic": "dʒʌdʒ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1115,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "truth",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "真相",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "truth",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "truth",
+        "frq_rank": 850,
+        "bnc_rank": 1152
+      },
+      "phonetic": "tru:θ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 850,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "eyewitness",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "目击者",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00059",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "surface": "eye witness",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "eyewitness",
+        "frq_rank": 8633,
+        "bnc_rank": 19899
+      },
+      "phonetic": "ai'witnis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8633,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "guilty",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有罪的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00070",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "surface": "guilty",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "guilty",
+        "frq_rank": 2061,
+        "bnc_rank": 2126
+      },
+      "phonetic": "'gilti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2061,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "before bed",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "睡觉前",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00082",
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "surface": "before bed",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "explanation_zh": "were found 是一般过去时的被动语态，重点是留下的印迹被发现。",
+      "pattern": "复数主语 + were + 过去分词"
+    },
+    {
+      "point_id": "L2-05",
+      "point_name": "频度副词",
+      "curriculum_point_id": "L2-05",
+      "curriculum_point_name": "频度副词",
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "explanation_zh": "usually 表示“通常”，用于描述习惯，放在 reads 前面。",
+      "pattern": "主语 + usually + 实义动词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "performance",
+          "zh": "表演"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "clue",
+          "zh": "线索"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "court",
+          "zh": "法庭"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "judge",
+          "zh": "法官"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "布坎南说每页都有 clue，这些东西有什么用？",
+      "options": [
+        {
+          "id": "A",
+          "text": "帮助找到答案"
+        },
+        {
+          "id": "B",
+          "text": "告诉读者书重多少"
+        },
+        {
+          "id": "C",
+          "text": "用来装订书页"
+        },
+        {
+          "id": "D",
+          "text": "提醒大家关灯"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "clue 指帮助找到答案的线索。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "法庭问布坎南是否是 eye witness，在确认什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他是否亲眼看见事件"
+        },
+        {
+          "id": "B",
+          "text": "他是否写了这本书"
+        },
+        {
+          "id": "C",
+          "text": "他是否认识审判长"
+        },
+        {
+          "id": "D",
+          "text": "他是否计过时"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "eyewitness 指在现场亲眼看见事情的人。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传闻"
+        },
+        {
+          "id": "B",
+          "text": "真相"
+        },
+        {
+          "id": "C",
+          "text": "笑话"
+        },
+        {
+          "id": "D",
+          "text": "计划"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "庭上请证人如实说出真相。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "truth",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "function"
+        },
+        {
+          "id": "B",
+          "text": "future"
+        },
+        {
+          "id": "C",
+          "text": "fortune"
+        },
+        {
+          "id": "D",
+          "text": "fountain"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "布坎南说这件事会花一大笔钱。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I know what you're thinking, Scrooge.\nIt'll cost a fortune.",
+        "answer": "fortune",
+        "start_char": 51,
+        "end_char": 58
+      },
+      "clip": {
+        "start_ms": 1577710,
+        "end_ms": 1580376
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "guilty"
+        },
+        {
+          "id": "B",
+          "text": "silly"
+        },
+        {
+          "id": "C",
+          "text": "healthy"
+        },
+        {
+          "id": "D",
+          "text": "gentle"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这个问题关系到法庭会不会判小熊有罪。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Your answer will tell us\nwhether the bear is guilty.",
+        "answer": "guilty",
+        "start_char": 45,
+        "end_char": 51
+      },
+      "clip": {
+        "start_ms": 1754085,
+        "end_ms": 1757918
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“她在学校音乐会上表演得很精彩。”She gave a wonderful ___ at the school concert.",
+      "options": [
+        {
+          "id": "A",
+          "text": "address"
+        },
+        {
+          "id": "B",
+          "text": "performance"
+        },
+        {
+          "id": "C",
+          "text": "opinion"
+        },
+        {
+          "id": "D",
+          "text": "ticket"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "give a performance 意思是表演一场。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“这些爪印昨天被发现了。”These paw prints ___ found yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "were"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "paw prints 是复数，昨天的被动用 were found。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“她通常睡前给我读故事。”She ___ reads me a story before bed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "usually"
+        },
+        {
+          "id": "B",
+          "text": "very"
+        },
+        {
+          "id": "C",
+          "text": "enough"
+        },
+        {
+          "id": "D",
+          "text": "much"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "usually 表示通常，放在 reads 前面。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00082"
+      ],
+      "grammar_point_ids": [
+        "L2-05"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "clue：线索。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "clue",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "clue",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 clue 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "线索"
+        },
+        {
+          "id": "B",
+          "text": "一件走运的事"
+        },
+        {
+          "id": "C",
+          "text": "表演"
+        },
+        {
+          "id": "D",
+          "text": "一大笔钱"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "clue：线索。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00006": [
+      {
+        "word_id": "w02",
+        "surface": "performance",
+        "start_char": 20,
+        "end_char": 31
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w03",
+        "surface": "fortune",
+        "start_char": 51,
+        "end_char": 58
+      }
+    ],
+    "cue_00023": [
+      {
+        "word_id": "w04",
+        "surface": "clue",
+        "start_char": 50,
+        "end_char": 54
+      }
+    ],
+    "cue_00034": [
+      {
+        "word_id": "w05",
+        "surface": "Court",
+        "start_char": 0,
+        "end_char": 5
+      }
+    ],
+    "cue_00037": [
+      {
+        "word_id": "w06",
+        "surface": "judge",
+        "start_char": 34,
+        "end_char": 39
+      }
+    ],
+    "cue_00052": [
+      {
+        "word_id": "w07",
+        "surface": "truth",
+        "start_char": 43,
+        "end_char": 48
+      }
+    ],
+    "cue_00059": [
+      {
+        "word_id": "w08",
+        "surface": "eye witness",
+        "start_char": 26,
+        "end_char": 37
+      }
+    ],
+    "cue_00070": [
+      {
+        "word_id": "w09",
+        "surface": "guilty",
+        "start_char": 45,
+        "end_char": 51
+      }
+    ]
+  }
+}

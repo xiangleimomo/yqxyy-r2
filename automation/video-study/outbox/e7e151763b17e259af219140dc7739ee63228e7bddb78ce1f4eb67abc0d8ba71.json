@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e7e151763b17e259af219140dc7739ee63228e7bddb78ce1f4eb67abc0d8ba71",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep06",
+      "title_zh": "书被偷走了",
+      "title_en": "The Book Goes Missing",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e7e151763b17e259af219140dc7739ee63228e7bddb78ce1f4eb67abc0d8ba71",
+  "course_id": "vs-film-tmdb346648-ep06",
+  "source_sha256": "41d0759ac3baa9a1385a4895498733828f2f9721cd0960bbf429582c4d7934c6",
+  "cefr": "A2",
+  "title_zh": "书被偷走了",
+  "title_en": "The Book Goes Missing",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 6,
+  "segment_start_ms": 1276980,
+  "segment_end_ms": 1514501,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00008": "站住！抓小偷！",
+    "cue_00009": "把书拿回来！",
+    "cue_00010": "格鲁伯古董店正在发生盗窃案。",
+    "cue_00011": "嫌疑人是一只小熊，戴红帽子、穿蓝色粗呢外套。",
+    "cue_00019": "把它还给我！",
+    "cue_00030": "不好意思，借过。",
+    "cue_00035": "那本书是留给露西婶婶的！",
+    "cue_00048": "谢天谢地，警官，您来了。——把你的……爪子举起来。",
+    "cue_00050": "我在追小偷，然后他……他……",
+    "cue_00055": "我们要把他带走。——一定是哪里弄错了。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "thief",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小偷",
+      "frequency": "medium",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "Thief",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "thief",
+        "frq_rank": 5007,
+        "bnc_rank": 3965
+      },
+      "phonetic": "θi:f",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5007,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "come back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "回来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "Come back",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come back"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "robbery",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "抢劫；盗窃案",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "Robbery",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "robbery",
+        "frq_rank": 6012,
+        "bnc_rank": 6078
+      },
+      "phonetic": "'rɒbәri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 6012,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "suspect",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "嫌疑人",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "Suspect",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "suspect",
+        "frq_rank": 2100,
+        "bnc_rank": 2155
+      },
+      "phonetic": "sә'spekt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2100,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "give back",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "归还",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "Give that back",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "give back"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "come through",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "从这里通过；借过",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "Coming through",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "come through"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "reserve",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "预留",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "reserved",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "reserve",
+        "frq_rank": 3740,
+        "bnc_rank": 2475
+      },
+      "phonetic": "ri'zә:v",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3740,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "officer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "警察；警官",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00048",
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "surface": "Officer",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "officer",
+        "frq_rank": 671,
+        "bnc_rank": 556
+      },
+      "phonetic": "'ɒfisә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 671,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "chase",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "追赶",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "chasing",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "chase",
+        "frq_rank": 3312,
+        "bnc_rank": 3378
+      },
+      "phonetic": "tʃeis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3312,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "mistake",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "错误；误会",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00055",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "surface": "mistake",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "mistake",
+        "frq_rank": 1430,
+        "bnc_rank": 1751
+      },
+      "phonetic": "mis'teik",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1430,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "explanation_zh": "was chasing 是过去进行时，表示帕丁顿在过去那个时刻正追小偷。",
+      "pattern": "主语 + was/were + 动词-ing"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "祈使句用动词原形开头，直接要求对方回来。",
+      "pattern": "动词原形 + 其他成分"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w08",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "thief",
+          "zh": "小偷"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "robbery",
+          "zh": "抢劫；盗窃案"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "officer",
+          "zh": "警察；警官"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "mistake",
+          "zh": "错误；误会"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿说书是 reserved for Aunt Lucy，是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "那本书是专门给露西婶婶留的"
+        },
+        {
+          "id": "B",
+          "text": "露西婶婶已经把书写完了"
+        },
+        {
+          "id": "C",
+          "text": "书是露西借给店里的"
+        },
+        {
+          "id": "D",
+          "text": "书已经送到车站"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "reserve something for somebody 表示将某物预留给某人。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "在追赶中说 Excuse me. Coming through. 是在向路人说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "请帮我拿书"
+        },
+        {
+          "id": "B",
+          "text": "不好意思，借过一下"
+        },
+        {
+          "id": "C",
+          "text": "我马上回来"
+        },
+        {
+          "id": "D",
+          "text": "别跟着我走"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Coming through! 提醒别人有人要从这里经过。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小偷"
+        },
+        {
+          "id": "B",
+          "text": "警官"
+        },
+        {
+          "id": "C",
+          "text": "裁判"
+        },
+        {
+          "id": "D",
+          "text": "顾客"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "帕丁顿发现有人把书拿走，大喊抓小偷。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "thief",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Robbery"
+        },
+        {
+          "id": "B",
+          "text": "Library"
+        },
+        {
+          "id": "C",
+          "text": "Delivery"
+        },
+        {
+          "id": "D",
+          "text": "Lottery"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "广播通报了店里发生的案件。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Robbery in progress\nat Gruber's Antiques.",
+        "answer": "Robbery",
+        "start_char": 0,
+        "end_char": 7
+      },
+      "clip": {
+        "start_ms": 1325335,
+        "end_ms": 1327418
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "changing"
+        },
+        {
+          "id": "B",
+          "text": "choosing"
+        },
+        {
+          "id": "C",
+          "text": "chasing"
+        },
+        {
+          "id": "D",
+          "text": "chatting"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "帕丁顿解释自己在追真正的小偷。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I was chasing the thief.\nAnd then he... he...",
+        "answer": "chasing",
+        "start_char": 6,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 1450001,
+        "end_ms": 1453210
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“放学前请把图书还给我。”Please ___ the book ___ to me before school ends.",
+      "options": [
+        {
+          "id": "A",
+          "text": "make / up"
+        },
+        {
+          "id": "B",
+          "text": "give / back"
+        },
+        {
+          "id": "C",
+          "text": "turn / off"
+        },
+        {
+          "id": "D",
+          "text": "hand / in"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "give something back to someone 指把物品还给某人。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“你看到我时，我正在追公交车。”I ___ chasing the bus when you saw me.",
+      "options": [
+        {
+          "id": "A",
+          "text": "am"
+        },
+        {
+          "id": "B",
+          "text": "were"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "I 搭配过去进行时，用 was chasing。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“把书带回来！”___ back with the book!",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comes"
+        },
+        {
+          "id": "B",
+          "text": "Coming"
+        },
+        {
+          "id": "C",
+          "text": "Came"
+        },
+        {
+          "id": "D",
+          "text": "Come"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "祈使句开头用动词原形 Come。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "officer：警察；警官。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "officer",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "officer",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 officer 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "警察；警官"
+        },
+        {
+          "id": "B",
+          "text": "小偷"
+        },
+        {
+          "id": "C",
+          "text": "回来"
+        },
+        {
+          "id": "D",
+          "text": "抢劫；盗窃案"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "officer：警察；警官。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00008": [
+      {
+        "word_id": "w01",
+        "surface": "Thief",
+        "start_char": 6,
+        "end_char": 11
+      }
+    ],
+    "cue_00010": [
+      {
+        "word_id": "w03",
+        "surface": "Robbery",
+        "start_char": 0,
+        "end_char": 7
+      }
+    ],
+    "cue_00011": [
+      {
+        "word_id": "w04",
+        "surface": "Suspect",
+        "start_char": 0,
+        "end_char": 7
+      }
+    ],
+    "cue_00035": [
+      {
+        "word_id": "w07",
+        "surface": "reserved",
+        "start_char": 13,
+        "end_char": 21
+      }
+    ],
+    "cue_00048": [
+      {
+        "word_id": "w08",
+        "surface": "Officer",
+        "start_char": 30,
+        "end_char": 37
+      }
+    ],
+    "cue_00050": [
+      {
+        "word_id": "w09",
+        "surface": "chasing",
+        "start_char": 6,
+        "end_char": 13
+      }
+    ],
+    "cue_00055": [
+      {
+        "word_id": "w10",
+        "surface": "mistake",
+        "start_char": 54,
+        "end_char": 61
+      }
+    ]
+  }
+}

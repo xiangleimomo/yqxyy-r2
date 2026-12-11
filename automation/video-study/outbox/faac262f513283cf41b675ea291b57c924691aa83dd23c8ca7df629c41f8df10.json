@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "faac262f513283cf41b675ea291b57c924691aa83dd23c8ca7df629c41f8df10",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb346648-ep05",
+      "title_zh": "小熊擦窗记",
+      "title_en": "A Bear Washes Windows",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+      "duration_seconds": 6007,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-346648"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kihoipwp.json",
+        "sha256": "db5674b31e59eb0455bd1f14c1b54481aa39e73b44f4f55c8164464071be243c",
+        "count": 1521
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nsxjnwgp.json",
+        "sha256": "64c5601913b16bf913d29cfff9583d1f361606b5bb3d61f4c181b0d762fa4fd9",
+        "count": 1433
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "faac262f513283cf41b675ea291b57c924691aa83dd23c8ca7df629c41f8df10",
+  "course_id": "vs-film-tmdb346648-ep05",
+  "source_sha256": "8791329d4294f71e1f10e277868c858da3ea081e6f29b1c18d6faa588fb95857",
+  "cefr": "A2",
+  "title_zh": "小熊擦窗记",
+  "title_en": "A Bear Washes Windows",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-346648",
+  "series_id": "film-tmdb346648",
+  "series_title_zh": "帕丁顿熊2",
+  "series_title_en": "Paddington 2",
+  "episode_number": 5,
+  "segment_start_ms": 1032522,
+  "segment_end_ms": 1276980,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00015": "您好？擦窗服务。",
+    "cue_00017": "您确定吗，上校？窗户实在太脏了。",
+    "cue_00018": "我不在乎，也不会付钱。",
+    "cue_00019": "也许我还是给您擦一下吧。",
+    "cue_00022": "您屋顶上有只熊？——是啊。",
+    "cue_00023": "他好像在擦我的窗。",
+    "cue_00024": "我人在上面，要顺便清一下排水槽吗？",
+    "cue_00028": "有讨厌的家伙在我房子上到处爬。",
+    "cue_00030": "那是个正式职务吗，卡里先生？",
+    "cue_00031": "还是您只是给自己买了件黄外套？"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "window cleaner",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "擦窗工",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "Window cleaner",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "window cleaner"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "dirty",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "脏的",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "dirty",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "dirty",
+        "frq_rank": 2869,
+        "bnc_rank": 2873
+      },
+      "phonetic": "'dә:ti",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2869,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "pay",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "付款",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "paying",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pay",
+        "frq_rank": 286,
+        "bnc_rank": 227
+      },
+      "phonetic": "pei",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 286,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "perhaps",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "也许",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "Perhaps",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "perhaps",
+        "frq_rank": 435,
+        "bnc_rank": 249
+      },
+      "phonetic": "pә'hæps",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 435,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "roof",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "屋顶",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "roof",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "roof",
+        "frq_rank": 2135,
+        "bnc_rank": 1879
+      },
+      "phonetic": "ru:f",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2135,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "clean",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "清洁",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "cleaning",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "clean",
+        "frq_rank": 1514,
+        "bnc_rank": 1780
+      },
+      "phonetic": "kli:n",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1514,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "gutter",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "屋檐下的排水槽",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "gutters",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "gutter",
+        "frq_rank": 10884,
+        "bnc_rank": 7703
+      },
+      "phonetic": "'gʌtә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 10884,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "crawl",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "爬行",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "crawling",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "crawl",
+        "frq_rank": 3836,
+        "bnc_rank": 5004
+      },
+      "phonetic": "krɒ:l",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3836,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "official",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "正式的",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "official",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "official",
+        "frq_rank": 526,
+        "bnc_rank": 1199
+      },
+      "phonetic": "ә'fiʃәl",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 526,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "coat",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "外套",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "coat",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "coat",
+        "frq_rank": 2247,
+        "bnc_rank": 2138
+      },
+      "phonetic": "kәut",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2247,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "explanation_zh": "Shall I…? 可主动提出帮忙；shall 后用动词原形。",
+      "pattern": "Shall + I + 动词原形？"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "explanation_zh": "be cleaning 表示正在擦洗。seem to be doing 用来描述看到的现象。",
+      "pattern": "主语 + seem(s) to be + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w07",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "window cleaner",
+          "zh": "擦窗工"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "roof",
+          "zh": "屋顶"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "gutter",
+          "zh": "屋檐下的排水槽"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "coat",
+          "zh": "外套"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕丁顿说 Perhaps I’ll do them anyway，他的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他也许还是会把窗户擦了"
+        },
+        {
+          "id": "B",
+          "text": "他已经擦完了"
+        },
+        {
+          "id": "C",
+          "text": "他永远不会回来"
+        },
+        {
+          "id": "D",
+          "text": "他只想坐在屋里"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "perhaps 表示还不完全确定。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "上校问卡里先生的职位是不是 official，他在问什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是不是今天刚买的"
+        },
+        {
+          "id": "B",
+          "text": "是不是正式设立的"
+        },
+        {
+          "id": "C",
+          "text": "是不是不用工作"
+        },
+        {
+          "id": "D",
+          "text": "是不是在楼上办公"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "official position 指正式的职务。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "墙"
+        },
+        {
+          "id": "B",
+          "text": "窗帘"
+        },
+        {
+          "id": "C",
+          "text": "屋顶"
+        },
+        {
+          "id": "D",
+          "text": "花园"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "邻居看到屋顶上有只熊。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "roof",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "thirty"
+        },
+        {
+          "id": "B",
+          "text": "daily"
+        },
+        {
+          "id": "C",
+          "text": "dirty"
+        },
+        {
+          "id": "D",
+          "text": "dusty"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "帕丁顿说窗户实在太脏了。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Are you sure, Colonel?\nThey're awfully dirty.",
+        "answer": "dirty",
+        "start_char": 39,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 1138960,
+        "end_ms": 1141335
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "guitars"
+        },
+        {
+          "id": "B",
+          "text": "gutters"
+        },
+        {
+          "id": "C",
+          "text": "gardens"
+        },
+        {
+          "id": "D",
+          "text": "covers"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "帕丁顿还主动提出清理屋檐排水槽。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Shall I do\nyour gutters while I'm up here?",
+        "answer": "gutters",
+        "start_char": 16,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 1199793,
+        "end_ms": 1202168
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“婴儿还不会走，但已经会爬了。”The baby can’t walk yet, but she can ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "crawl"
+        },
+        {
+          "id": "B",
+          "text": "pay"
+        },
+        {
+          "id": "C",
+          "text": "drive"
+        },
+        {
+          "id": "D",
+          "text": "cook"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "crawl 表示爬行，can 后用动词原形。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我帮你开窗好吗？”___ I open the window for you?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Would"
+        },
+        {
+          "id": "B",
+          "text": "Do"
+        },
+        {
+          "id": "C",
+          "text": "Am"
+        },
+        {
+          "id": "D",
+          "text": "Shall"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "Shall I…? 可以主动提出帮忙。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他们似乎正在擦窗。”They seem to be ___ the windows.",
+      "options": [
+        {
+          "id": "A",
+          "text": "clean"
+        },
+        {
+          "id": "B",
+          "text": "cleaning"
+        },
+        {
+          "id": "C",
+          "text": "cleaned"
+        },
+        {
+          "id": "D",
+          "text": "cleans"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "be 加 cleaning 表示正在进行。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "roof：屋顶。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "roof",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "roof",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 roof 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "屋顶"
+        },
+        {
+          "id": "B",
+          "text": "擦窗工"
+        },
+        {
+          "id": "C",
+          "text": "脏的"
+        },
+        {
+          "id": "D",
+          "text": "付款"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "roof：屋顶。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00017": [
+      {
+        "word_id": "w02",
+        "surface": "dirty",
+        "start_char": 39,
+        "end_char": 44
+      }
+    ],
+    "cue_00018": [
+      {
+        "word_id": "w03",
+        "surface": "paying",
+        "start_char": 25,
+        "end_char": 31
+      }
+    ],
+    "cue_00019": [
+      {
+        "word_id": "w04",
+        "surface": "Perhaps",
+        "start_char": 0,
+        "end_char": 7
+      }
+    ],
+    "cue_00022": [
+      {
+        "word_id": "w05",
+        "surface": "roof",
+        "start_char": 25,
+        "end_char": 29
+      }
+    ],
+    "cue_00023": [
+      {
+        "word_id": "w06",
+        "surface": "cleaning",
+        "start_char": 15,
+        "end_char": 23
+      }
+    ],
+    "cue_00024": [
+      {
+        "word_id": "w07",
+        "surface": "gutters",
+        "start_char": 16,
+        "end_char": 23
+      }
+    ],
+    "cue_00028": [
+      {
+        "word_id": "w08",
+        "surface": "crawling",
+        "start_char": 0,
+        "end_char": 8
+      }
+    ],
+    "cue_00030": [
+      {
+        "word_id": "w09",
+        "surface": "official",
+        "start_char": 11,
+        "end_char": 19
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w10",
+        "surface": "coat",
+        "start_char": 42,
+        "end_char": 46
+      }
+    ]
+  }
+}
