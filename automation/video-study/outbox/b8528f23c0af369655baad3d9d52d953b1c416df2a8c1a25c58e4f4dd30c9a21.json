@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b8528f23c0af369655baad3d9d52d953b1c416df2a8c1a25c58e4f4dd30c9a21",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb425-ep10",
+      "title_zh": "宝宝学会了走路",
+      "title_en": "The Baby’s First Steps",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+      "duration_seconds": 4863,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-425"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/gxydmxsg.json",
+        "sha256": "2225f53468aaad722b96b1ff47398c1ebc06bd7ff394205539e899b3d6168c58",
+        "count": 821
+      },
+      "zh": {
+        "url": "https://u.pone.rs/aytsfknn.json",
+        "sha256": "d62b5d8815a8a9c63b8920b2e073e8f31e63058effa00e2b07b8e6fe62ef5bdf",
+        "count": 567
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b8528f23c0af369655baad3d9d52d953b1c416df2a8c1a25c58e4f4dd30c9a21",
+  "course_id": "vs-film-tmdb425-ep10",
+  "source_sha256": "057335c3dbe568c142f3e6f0e9cbfe11d8db278c1b19be1acfd0ef8185e5f632",
+  "cefr": "A2",
+  "title_zh": "宝宝学会了走路",
+  "title_en": "The Baby’s First Steps",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-425",
+  "series_id": "film-tmdb425",
+  "series_title_zh": "冰河世纪",
+  "series_title_en": "Ice Age",
+  "episode_number": 10,
+  "segment_start_ms": 3380209,
+  "segment_end_ms": 3621263,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00014": "伙计们，得把孩子带到避风处。",
+    "cue_00017": "我们早上能到那里。",
+    "cue_00018": "你在干什么？",
+    "cue_00019": "我要让树懒出名。",
+    "cue_00022": "迭戈：好极了。",
+    "cue_00023": "哈，哈。我忘了怎么笑了。",
+    "cue_00041": "干得好。呃，继续练。",
+    "cue_00042": "看啊，我们的小家伙在长大了。（打喷嚏）"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "out of the wind",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "到避风的地方",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "out of the wind",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "morning",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "早晨",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "morning",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "morning",
+        "frq_rank": 357,
+        "bnc_rank": 445
+      },
+      "phonetic": "'mɒ:niŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 357,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "round",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "圆的；更圆的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "rounder",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "round",
+        "frq_rank": 2372,
+        "bnc_rank": 730
+      },
+      "phonetic": "raund",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2372,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w04",
+      "lemma": "from now on",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "从现在起",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "From now on",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "from now on"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "kid",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "开玩笑",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "kidding",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "kid",
+        "frq_rank": 312,
+        "bnc_rank": 1572
+      },
+      "phonetic": "kid",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 312,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "practice",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "练习",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "practicing",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "practice",
+        "frq_rank": 564,
+        "bnc_rank": 453
+      },
+      "phonetic": "'præktis",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 564,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "grow up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "长大",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "growing up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "grow up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "risk",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "冒……的危险",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "risk",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "risk",
+        "frq_rank": 650,
+        "bnc_rank": 781
+      },
+      "phonetic": "risk",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 650,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "explanation_zh": "keep 后接 -ing，劝还在学走路的宝宝继续练。",
+      "pattern": "keep + 动词-ing"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "We’ll 是 we will。用 will 表达何时会到达，并以原形 get 接在后面。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "morning",
+          "zh": "早晨"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "round",
+          "zh": "圆的；更圆的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "practice",
+          "zh": "练习"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "grow up",
+          "zh": "长大"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "伙伴想把宝宝带到 out of the wind 的地方。为什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让宝宝不再吹冷风"
+        },
+        {
+          "id": "B",
+          "text": "让宝宝看见更远的景色"
+        },
+        {
+          "id": "C",
+          "text": "去找更多动物"
+        },
+        {
+          "id": "D",
+          "text": "赶着宝宝走快点"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这里的 out of the wind 是避开冷风。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "希德说朋友愿意 risk his life for him。他说的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "为朋友冒生命危险"
+        },
+        {
+          "id": "B",
+          "text": "答应明早去找朋友"
+        },
+        {
+          "id": "C",
+          "text": "教朋友下棋"
+        },
+        {
+          "id": "D",
+          "text": "不愿再与朋友同行"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "risk his life 就是冒生命危险。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "照顾"
+        },
+        {
+          "id": "B",
+          "text": "开玩笑"
+        },
+        {
+          "id": "C",
+          "text": "记住"
+        },
+        {
+          "id": "D",
+          "text": "走路"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "I’m kidding 表示“我开玩笑的”。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "kid",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "louder"
+        },
+        {
+          "id": "B",
+          "text": "rounder"
+        },
+        {
+          "id": "C",
+          "text": "redder"
+        },
+        {
+          "id": "D",
+          "text": "rougher"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "伙伴在评论一幅画，要求再画圆一点。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And make him rounder.",
+        "answer": "rounder",
+        "start_char": 13,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 3455618,
+        "end_ms": 3457078
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "going out"
+        },
+        {
+          "id": "B",
+          "text": "growing up"
+        },
+        {
+          "id": "C",
+          "text": "showing up"
+        },
+        {
+          "id": "D",
+          "text": "throwing out"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "宝宝学走路，大家说他正在长大。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Look at that.\nOur little guy's growing up. (sneezes)",
+        "answer": "growing up",
+        "start_char": 31,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 3556970,
+        "end_ms": 3560598
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“从现在起，我会多练。”I’ll practice more ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "every morning last week"
+        },
+        {
+          "id": "B",
+          "text": "from now on"
+        },
+        {
+          "id": "C",
+          "text": "after school yesterday"
+        },
+        {
+          "id": "D",
+          "text": "a long time ago"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "from now on 指从此刻开始延续到以后。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“继续练跑步吧。”Keep ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "run"
+        },
+        {
+          "id": "B",
+          "text": "ran"
+        },
+        {
+          "id": "C",
+          "text": "running"
+        },
+        {
+          "id": "D",
+          "text": "runs"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "keep 后接动词 -ing。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我们下午会到。”We’ll ___ there in the afternoon.",
+      "options": [
+        {
+          "id": "A",
+          "text": "get"
+        },
+        {
+          "id": "B",
+          "text": "getting"
+        },
+        {
+          "id": "C",
+          "text": "got"
+        },
+        {
+          "id": "D",
+          "text": "gets"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "will 后接原形 get。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "practice：练习。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "practice",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "practice",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 practice 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "练习"
+        },
+        {
+          "id": "B",
+          "text": "到避风的地方"
+        },
+        {
+          "id": "C",
+          "text": "早晨"
+        },
+        {
+          "id": "D",
+          "text": "圆的；更圆的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "practice：练习。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00017": [
+      {
+        "word_id": "w02",
+        "surface": "morning",
+        "start_char": 23,
+        "end_char": 30
+      }
+    ],
+    "cue_00021": [
+      {
+        "word_id": "w03",
+        "surface": "rounder",
+        "start_char": 13,
+        "end_char": 20
+      }
+    ],
+    "cue_00031": [
+      {
+        "word_id": "w05",
+        "surface": "kidding",
+        "start_char": 9,
+        "end_char": 16
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w06",
+        "surface": "practicing",
+        "start_char": 19,
+        "end_char": 29
+      }
+    ],
+    "cue_00046": [
+      {
+        "word_id": "w08",
+        "surface": "risk",
+        "start_char": 56,
+        "end_char": 60
+      }
+    ]
+  }
+}
