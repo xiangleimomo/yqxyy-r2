@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1618d6aec80553e1109541ae743bf66a88f11cf7daf58249c657bccb3d596dd2",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb49519-ep10",
+      "title_zh": "小老虎的故事",
+      "title_en": "The Story of the Little Tiger",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/27zvjVOtOi5ped1HSlJKNsKXkFH.jpg",
+      "duration_seconds": 5910,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-49519"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/isbgvsqo.json",
+        "sha256": "9cca176fac1157862b4d787a2ff380249cddcd304e2977af80a60d5b367abe71",
+        "count": 1669
+      },
+      "zh": {
+        "url": "https://u.pone.rs/evcfvfdw.json",
+        "sha256": "65a1b15245826c8833b33934ab69898b6156e18849b783a4c0eab160a82135f6",
+        "count": 1083
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1618d6aec80553e1109541ae743bf66a88f11cf7daf58249c657bccb3d596dd2",
+  "course_id": "vs-film-tmdb49519-ep10",
+  "source_sha256": "3d1bad31eca5e4194a68ff272a25c5984bf87947289211e8cb02f3a56ee3b548",
+  "cefr": "B1",
+  "title_zh": "小老虎的故事",
+  "title_en": "The Story of the Little Tiger",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-49519",
+  "series_id": "film-tmdb49519",
+  "series_title_zh": "疯狂原始人",
+  "series_title_en": "The Croods",
+  "episode_number": 10,
+  "segment_start_ms": 2692580,
+  "segment_end_ms": 2910276,
+  "grammar_reference_version": 1,
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "once upon a time",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "从前",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "Once upon a time",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "once upon a time"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "anyway",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "还是，照样",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "anyway",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "anyway",
+        "frq_rank": 1393,
+        "bnc_rank": 834
+      },
+      "phonetic": "'eniwei",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1393,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "cet4",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "twist ending",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "出人意料的结尾",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "Twist ending",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "cliff",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "悬崖",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "cliff",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cliff",
+        "frq_rank": 4312,
+        "bnc_rank": 3551
+      },
+      "phonetic": "klif",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4312,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "edge",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "边缘",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "edge",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "edge",
+        "frq_rank": 977,
+        "bnc_rank": 1081
+      },
+      "phonetic": "edʒ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 977,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "lean out",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "探身出去",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "leaned out",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "slip",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "滑倒",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "slipped",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "slip",
+        "frq_rank": 1786,
+        "bnc_rank": 1814
+      },
+      "phonetic": "slip",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1786,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "wake up",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "醒来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "wake up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "wake up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "too close",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "太惊险了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00076",
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "surface": "too close",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "who 指前面的小老虎，后面说她和家人住在山洞里。这部分补充说明说的是哪只小老虎。",
+      "pattern": "指人或拟人角色的名词 + who + 谓语"
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "while 引出大家正在睡觉的那段时间。接下来的情节是在这个背景下发生的。",
+      "pattern": "While + 时间从句，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w05",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "cliff",
+          "zh": "悬崖"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "edge",
+          "zh": "边缘"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "slip",
+          "zh": "滑倒"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "wake up",
+          "zh": "醒来"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "大人说夜里不许出去，小老虎却 went out anyway。anyway 在这里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她还是出去了"
+        },
+        {
+          "id": "B",
+          "text": "她随便选了一条路"
+        },
+        {
+          "id": "C",
+          "text": "她出去是为了找路"
+        },
+        {
+          "id": "D",
+          "text": "她没有出去"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "anyway 在这里表示尽管有规矩，她还是出去了。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阿盖说 Twist ending。他怎么看这个故事的结尾？",
+      "options": [
+        {
+          "id": "A",
+          "text": "早就猜到了"
+        },
+        {
+          "id": "B",
+          "text": "出乎意料"
+        },
+        {
+          "id": "C",
+          "text": "没讲完"
+        },
+        {
+          "id": "D",
+          "text": "跟开头一样"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他前一句说自己没想到会这样，所以 twist ending 是出人意料的结尾。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "洞口"
+        },
+        {
+          "id": "B",
+          "text": "山顶"
+        },
+        {
+          "id": "C",
+          "text": "边缘"
+        },
+        {
+          "id": "D",
+          "text": "树下"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "小老虎走到了悬崖最靠边的地方。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "edge",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "leaned out"
+        },
+        {
+          "id": "B",
+          "text": "ran back"
+        },
+        {
+          "id": "C",
+          "text": "sat down"
+        },
+        {
+          "id": "D",
+          "text": "looked away"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "小老虎想碰到那束光，于是探身出去。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "She leaned out\nto touch it...",
+        "answer": "leaned out",
+        "start_char": 4,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 2808806,
+        "end_ms": 2812418
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "too close"
+        },
+        {
+          "id": "B",
+          "text": "too late"
+        },
+        {
+          "id": "C",
+          "text": "too quiet"
+        },
+        {
+          "id": "D",
+          "text": "too cold"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "危险差一点就追上大家，所以他们觉得非常惊险。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00076"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That was too close.\nIt almost caught us.",
+        "answer": "too close",
+        "start_char": 9,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 2908296,
+        "end_ms": 2910255
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The floor was wet, so she ___ and fell.",
+      "options": [
+        {
+          "id": "A",
+          "text": "waited"
+        },
+        {
+          "id": "B",
+          "text": "slipped"
+        },
+        {
+          "id": "C",
+          "text": "pointed"
+        },
+        {
+          "id": "D",
+          "text": "laughed"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "地板很湿，随即摔倒，slipped 表示滑了一下。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "There was a girl ___ lived near the cliff.",
+      "options": [
+        {
+          "id": "A",
+          "text": "when"
+        },
+        {
+          "id": "B",
+          "text": "where"
+        },
+        {
+          "id": "C",
+          "text": "who"
+        },
+        {
+          "id": "D",
+          "text": "what"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "先行词 a girl 指人，从句缺少主语，用 who。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "___ everyone was asleep, the little tiger went out. 选能表示「在……期间」的连词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "While"
+        },
+        {
+          "id": "B",
+          "text": "Unless"
+        },
+        {
+          "id": "C",
+          "text": "Because"
+        },
+        {
+          "id": "D",
+          "text": "Although"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "While 引出大家在睡觉的时段，小老虎在这段时间出去了。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "lean out：探身出去。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "lean out",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "lean out",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 lean out 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "探身出去"
+        },
+        {
+          "id": "B",
+          "text": "从前"
+        },
+        {
+          "id": "C",
+          "text": "还是，照样"
+        },
+        {
+          "id": "D",
+          "text": "出人意料的结尾"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "lean out：探身出去。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00012": [
+      {
+        "word_id": "w02",
+        "surface": "anyway",
+        "start_char": 13,
+        "end_char": 19
+      }
+    ],
+    "cue_00033": [
+      {
+        "word_id": "w04",
+        "surface": "cliff",
+        "start_char": 23,
+        "end_char": 28
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w05",
+        "surface": "edge",
+        "start_char": 22,
+        "end_char": 26
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w07",
+        "surface": "slipped",
+        "start_char": 8,
+        "end_char": 15
+      }
+    ]
+  }
+}
