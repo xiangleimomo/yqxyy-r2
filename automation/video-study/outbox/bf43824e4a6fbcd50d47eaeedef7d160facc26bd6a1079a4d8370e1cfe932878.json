@@ -1,0 +1,830 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "bf43824e4a6fbcd50d47eaeedef7d160facc26bd6a1079a4d8370e1cfe932878",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb324852-ep05",
+      "title_zh": "从未见过的兄弟",
+      "title_en": "A Brother Gru Never Knew",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+      "duration_seconds": 5378,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-324852"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vyrfhwst.json",
+        "sha256": "6dd2316f47dba1c9d9375ec7eb7e9fff4dcec59a31adcde53bcfc4ad9f141c95",
+        "count": 2090
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zxtfueor.json",
+        "sha256": "58380751e7fd94ea98000f387b8d569a4f203d7787012dd73a8b10439ff3af71",
+        "count": 1023
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "bf43824e4a6fbcd50d47eaeedef7d160facc26bd6a1079a4d8370e1cfe932878",
+  "course_id": "vs-film-tmdb324852-ep05",
+  "source_sha256": "2799ecd7a0a18c18a83134839489690552f77c36a57680494a61f6941461980a",
+  "cefr": "A2",
+  "title_zh": "从未见过的兄弟",
+  "title_en": "A Brother Gru Never Knew",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-324852",
+  "series_id": "film-tmdb324852",
+  "series_title_zh": "神偷奶爸3",
+  "series_title_en": "Despicable Me 3",
+  "episode_number": 5,
+  "segment_start_ms": 1104454,
+  "segment_end_ms": 1412795,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00011": "像个失败者。",
+    "cue_00012": "好像我已经没有目标了。",
+    "cue_00019": "该向前看了。",
+    "cue_00020": "事情会好起来的，我保证。",
+    "cue_00026": "能告诉我怎么去这个地址吗？",
+    "cue_00041": "你做噩梦的时候，它会陪你。",
+    "cue_00044": "所以……要好好照顾它。",
+    "cue_00066": "来吧，我们把这些东西收起来。",
+    "cue_00072": "请允许我自我介绍一下。",
+    "cue_00078": "什么？双胞胎兄弟？",
+    "cue_00084": "那时我还是个婴儿。",
+    "cue_00108": "是啊，那是当初说好的。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "failure",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "失败；失败者",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "failure",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "failure",
+        "frq_rank": 1360,
+        "bnc_rank": 1147
+      },
+      "phonetic": "'feiljә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1360,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w02",
+      "lemma": "purpose",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "目标；目的",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "purpose",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "purpose",
+        "frq_rank": 1014,
+        "bnc_rank": 655
+      },
+      "phonetic": "'pә:pәs",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1014,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "look forward",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "向前看",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "look forward",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look forward"
+      },
+      "phonetic": "luk ˈfɔ:wəd",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "address",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "地址",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "address",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "address",
+        "frq_rank": 1028,
+        "bnc_rank": 1522
+      },
+      "phonetic": "ә'dres",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1028,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "nightmare",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "噩梦",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00041",
+      "cue_ids": [
+        "cue_00041"
+      ],
+      "surface": "nightmares",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "nightmare",
+        "frq_rank": 3586,
+        "bnc_rank": 3794
+      },
+      "phonetic": "'naitmєә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3586,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w06",
+      "lemma": "take care of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "照顾好",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "take good care of",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "take care of"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "pack up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "收拾好",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00066",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "surface": "pack this stuff up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "pack up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "introduce",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "介绍",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00072",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "surface": "introduce",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "introduce",
+        "frq_rank": 1225,
+        "bnc_rank": 698
+      },
+      "phonetic": ".intrә'dju:s",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1225,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "twin brother",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "双胞胎兄弟",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00078",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "surface": "Twin brother",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "twin brother"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w10",
+      "lemma": "agreement",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "约定",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00108",
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "surface": "agreement",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "agreement",
+        "frq_rank": 1059,
+        "bnc_rank": 623
+      },
+      "phonetic": "ә'gri:mәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1059,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "explanation_zh": "will 后用动词原形 get。露西在表达对未来的信心。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00084"
+      ],
+      "explanation_zh": "when 在这里不是提问，而是连接时间从句，说明前面的事发生在什么时候。",
+      "pattern": "主句 + when + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "purpose",
+          "zh": "目标；目的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "address",
+          "zh": "地址"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "nightmare",
+          "zh": "噩梦"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "agreement",
+          "zh": "约定"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "露西劝格鲁 look forward，是希望他怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "回去重做昨天的事"
+        },
+        {
+          "id": "B",
+          "text": "把注意力放在以后"
+        },
+        {
+          "id": "C",
+          "text": "盯着门口看"
+        },
+        {
+          "id": "D",
+          "text": "对大家隐瞒消息"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这里的 look forward 是向前看，不要一直纠结过去。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "艾格尼丝说 take good care of him，她希望对方怎样对待玩偶？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把它马上退回来"
+        },
+        {
+          "id": "B",
+          "text": "把它藏起来"
+        },
+        {
+          "id": "C",
+          "text": "好好照顾它"
+        },
+        {
+          "id": "D",
+          "text": "给它换个名字"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "take good care of 指好好照顾、爱护。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "介绍"
+        },
+        {
+          "id": "B",
+          "text": "答应"
+        },
+        {
+          "id": "C",
+          "text": "搬运"
+        },
+        {
+          "id": "D",
+          "text": "拒绝"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "来访的人打算介绍自己。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "introduce",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "advice"
+        },
+        {
+          "id": "B",
+          "text": "address"
+        },
+        {
+          "id": "C",
+          "text": "arrival"
+        },
+        {
+          "id": "D",
+          "text": "access"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "来访者想知道怎么去这个地址。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Would you tell me\nhow to get to this address?",
+        "answer": "address",
+        "start_char": 37,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 1183883,
+        "end_ms": 1186986
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "announcement"
+        },
+        {
+          "id": "B",
+          "text": "argument"
+        },
+        {
+          "id": "C",
+          "text": "assignment"
+        },
+        {
+          "id": "D",
+          "text": "agreement"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "格鲁的妈妈提到了当时的约定。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00108"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Ja, ja. Uh, uh,\nthat was the agreement.",
+        "answer": "agreement",
+        "start_char": 29,
+        "end_char": 38
+      },
+      "clip": {
+        "start_ms": 1379412,
+        "end_ms": 1382882
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“活动结束了，我们把东西收拾起来吧。”The event is over. Let’s ___ our things.",
+      "options": [
+        {
+          "id": "A",
+          "text": "name"
+        },
+        {
+          "id": "B",
+          "text": "leave"
+        },
+        {
+          "id": "C",
+          "text": "pack up"
+        },
+        {
+          "id": "D",
+          "text": "put on"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "pack up things 指整理、收拾物品。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“明天情况会好起来的。”Things will ___ better tomorrow.",
+      "options": [
+        {
+          "id": "A",
+          "text": "getting"
+        },
+        {
+          "id": "B",
+          "text": "get"
+        },
+        {
+          "id": "C",
+          "text": "gets"
+        },
+        {
+          "id": "D",
+          "text": "got"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "will 后接动词原形 get。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我小时候和外婆住在一起。”I lived with my grandma ___ I was little.",
+      "options": [
+        {
+          "id": "A",
+          "text": "where"
+        },
+        {
+          "id": "B",
+          "text": "if"
+        },
+        {
+          "id": "C",
+          "text": "what"
+        },
+        {
+          "id": "D",
+          "text": "when"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "when I was little 说明了主句发生的时间。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00084"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "purpose：目标；目的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "purpose",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "purpose",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 purpose 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "目标；目的"
+        },
+        {
+          "id": "B",
+          "text": "失败；失败者"
+        },
+        {
+          "id": "C",
+          "text": "向前看"
+        },
+        {
+          "id": "D",
+          "text": "地址"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "purpose：目标；目的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00011": [
+      {
+        "word_id": "w01",
+        "surface": "failure",
+        "start_char": 2,
+        "end_char": 9
+      }
+    ],
+    "cue_00012": [
+      {
+        "word_id": "w02",
+        "surface": "purpose",
+        "start_char": 20,
+        "end_char": 27
+      }
+    ],
+    "cue_00026": [
+      {
+        "word_id": "w04",
+        "surface": "address",
+        "start_char": 37,
+        "end_char": 44
+      }
+    ],
+    "cue_00041": [
+      {
+        "word_id": "w05",
+        "surface": "nightmares",
+        "start_char": 32,
+        "end_char": 42
+      }
+    ],
+    "cue_00072": [
+      {
+        "word_id": "w08",
+        "surface": "introduce",
+        "start_char": 12,
+        "end_char": 21
+      }
+    ],
+    "cue_00108": [
+      {
+        "word_id": "w10",
+        "surface": "agreement",
+        "start_char": 29,
+        "end_char": 38
+      }
+    ]
+  }
+}
