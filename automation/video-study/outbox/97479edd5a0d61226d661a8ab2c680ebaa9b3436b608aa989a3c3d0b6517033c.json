@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "97479edd5a0d61226d661a8ab2c680ebaa9b3436b608aa989a3c3d0b6517033c",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb862-ep12",
+      "title_zh": "安迪只能带一个玩具去吃晚饭",
+      "title_en": "Andy Can Bring Only One Toy to Dinner",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "duration_seconds": 1606,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-862"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/adnctrjw.json",
+        "sha256": "bc1f3cfce468f251ff2cd6836c01e3ec8a50a5c3f13cdc18db82960ace75030c",
+        "count": 8
+      },
+      "zh": {
+        "url": "https://u.pone.rs/itkvkgem.json",
+        "sha256": "8900997d26179db054420f5a8fb6652fa9bbd223f62ac8d98ae6be86b499e4cf",
+        "count": 8
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "97479edd5a0d61226d661a8ab2c680ebaa9b3436b608aa989a3c3d0b6517033c",
+  "course_id": "vs-film-tmdb862-ep12",
+  "source_sha256": "1020a536e532e935427be205a6a10c10a794cba7886accdade322227eeec0825",
+  "title_zh": "安迪只能带一个玩具去吃晚饭",
+  "title_en": "Andy Can Bring Only One Toy to Dinner",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "packing",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "打包、收拾要带走的东西；这里是搬家前收拾物品",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "packing"
+    },
+    {
+      "id": "w02",
+      "lemma": "hungry",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "饿的，想吃东西",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "hungry"
+    },
+    {
+      "id": "w03",
+      "lemma": "dinner",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "晚饭",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "dinner"
+    },
+    {
+      "id": "w04",
+      "lemma": "ready",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "准备好的、可以出门的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "ready"
+    },
+    {
+      "id": "w05",
+      "lemma": "bring",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "带着一起去某处；这里指吃晚饭时带玩具",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "bring"
+    },
+    {
+      "id": "w06",
+      "lemma": "just",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "只、仅仅；这里强调数量的限制",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "Just"
+    },
+    {
+      "id": "w07",
+      "lemma": "pick",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "挑选，从几件物品或几个人里选一个",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "pick"
+    },
+    {
+      "id": "w08",
+      "lemma": "wash",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "洗，清洗",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "wash"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "Can I 表征求许可，后面用原形 bring。",
+      "pattern": "Can I + 动词原形 ...?"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "用 Will 开头问将来会不会发生某事，后面的 pick 用原形。",
+      "pattern": "Will + 主语 + 动词原形 ...?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在本集对白里的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "packing",
+          "zh": "打包、收拾要带走的东西；这里是搬家前收拾物品"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "hungry",
+          "zh": "饿的，想吃东西"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "dinner",
+          "zh": "晚饭"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "ready",
+          "zh": "准备好的、可以出门的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "听到 Just one? 时，安迪在确认什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "能不能带刚才那个玩具"
+        },
+        {
+          "id": "B",
+          "text": "是不是只能带一个玩具"
+        },
+        {
+          "id": "C",
+          "text": "是不是玩具已经准备好"
+        },
+        {
+          "id": "D",
+          "text": "能不能晚一点再去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "just 在这里强调“仅仅”。安迪在确认数量限制。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "Will Andy pick me? 里 pick 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "打开"
+        },
+        {
+          "id": "B",
+          "text": "打扫"
+        },
+        {
+          "id": "C",
+          "text": "收拾"
+        },
+        {
+          "id": "D",
+          "text": "挑选"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "pick 是挑选。胡迪想知道自己会不会成为被带走的那个。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "早餐"
+        },
+        {
+          "id": "B",
+          "text": "玩具"
+        },
+        {
+          "id": "C",
+          "text": "晚餐"
+        },
+        {
+          "id": "D",
+          "text": "冷饮"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "dinner 意为晚饭。安迪的妈妈提出去比萨星球吃晚饭。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "dinner",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "hungry"
+        },
+        {
+          "id": "B",
+          "text": "angry"
+        },
+        {
+          "id": "C",
+          "text": "happy"
+        },
+        {
+          "id": "D",
+          "text": "heavier"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "听到 hungry，表示觉得饿了。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "All this packing\nmakes me hungry.",
+        "answer": "hungry",
+        "start_char": 26,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 1575480,
+        "end_ms": 1576960
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "really"
+        },
+        {
+          "id": "B",
+          "text": "ready"
+        },
+        {
+          "id": "C",
+          "text": "already"
+        },
+        {
+          "id": "D",
+          "text": "early"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "听到 ready；get Molly ready 表帮莫莉做好出门准备。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "MOM: (LAUGHS) Go wash your hands,\nand I'll get Molly ready.",
+        "answer": "ready",
+        "start_char": 53,
+        "end_char": 58
+      },
+      "clip": {
+        "start_ms": 1583080,
+        "end_ms": 1585760
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "My hands are dirty. I need to ___ them.",
+      "options": [
+        {
+          "id": "A",
+          "text": "draw"
+        },
+        {
+          "id": "B",
+          "text": "watch"
+        },
+        {
+          "id": "C",
+          "text": "wash"
+        },
+        {
+          "id": "D",
+          "text": "wear"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "手脏了需要洗，用 wash。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Can I ___ a book with me?",
+      "options": [
+        {
+          "id": "A",
+          "text": "taking"
+        },
+        {
+          "id": "B",
+          "text": "takes"
+        },
+        {
+          "id": "C",
+          "text": "took"
+        },
+        {
+          "id": "D",
+          "text": "take"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "Can I 后跟动词原形 take，用来征求许可。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Will he ___ us after school?",
+      "options": [
+        {
+          "id": "A",
+          "text": "join"
+        },
+        {
+          "id": "B",
+          "text": "joins"
+        },
+        {
+          "id": "C",
+          "text": "joined"
+        },
+        {
+          "id": "D",
+          "text": "joining"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Will 已表达将来的意思，后面的实义动词用原形 join。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "dinner：晚饭。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "dinner",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "dinner",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 dinner 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "晚饭"
+        },
+        {
+          "id": "B",
+          "text": "打包、收拾要带走的东西；这里是搬家前收拾物品"
+        },
+        {
+          "id": "C",
+          "text": "饿的，想吃东西"
+        },
+        {
+          "id": "D",
+          "text": "准备好的、可以出门的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "dinner：晚饭。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-862",
+  "series_id": "film-tmdb862",
+  "series_title_zh": "玩具总动员",
+  "series_title_en": "Toy Story",
+  "episode_number": 12,
+  "segment_start_ms": 1575480,
+  "segment_end_ms": 1605240,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "packing",
+        "cefr": "A2",
+        "ipa": "/ˈpækɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "打包、收拾要带走的东西；这里是搬家前收拾物品",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "packing"
+      },
+      {
+        "lemma": "hungry",
+        "cefr": "A1",
+        "ipa": "/ˈhʌŋɡri/",
+        "pos": "adj.",
+        "meaning_zh": "饿的，想吃东西",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "hungry"
+      },
+      {
+        "lemma": "dinner",
+        "cefr": "A1",
+        "ipa": "/ˈdɪnər/",
+        "pos": "n.",
+        "meaning_zh": "晚饭",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "dinner"
+      },
+      {
+        "lemma": "cool",
+        "cefr": "A1",
+        "ipa": "/kuːl/",
+        "pos": "adj.",
+        "meaning_zh": "太棒了；安迪的口语感叹，不表示温度",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "cool"
+      },
+      {
+        "lemma": "wash",
+        "cefr": "A1",
+        "ipa": "/wɑːʃ/",
+        "pos": "v.",
+        "meaning_zh": "洗，清洗",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "wash"
+      },
+      {
+        "lemma": "hand",
+        "cefr": "A1",
+        "ipa": "/hænd/",
+        "pos": "n.",
+        "meaning_zh": "手；双手用复数",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "hands"
+      },
+      {
+        "lemma": "ready",
+        "cefr": "A1",
+        "ipa": "/ˈredi/",
+        "pos": "adj.",
+        "meaning_zh": "准备好的、可以出门的",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "ready"
+      },
+      {
+        "lemma": "bring",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "pos": "v.",
+        "meaning_zh": "带着一起去某处；这里指吃晚饭时带玩具",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "bring"
+      },
+      {
+        "lemma": "just",
+        "cefr": "A1",
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning_zh": "只、仅仅；这里强调数量的限制",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Just"
+      },
+      {
+        "lemma": "pick",
+        "cefr": "A2",
+        "ipa": "/pɪk/",
+        "pos": "v.",
+        "meaning_zh": "挑选，从几件物品或几个人里选一个",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "pick"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "all this packing",
+        "school_level": "初中",
+        "explanation_zh": "这整一番收拾工作；packing 在这里看作一个整体。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "All this packing"
+      },
+      {
+        "expression": "make somebody hungry",
+        "school_level": "小学",
+        "explanation_zh": "使某人觉得饿；hungry 表示 me 后面出现的感觉。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "makes me hungry"
+      },
+      {
+        "expression": "what would you say to ...?",
+        "school_level": "初中",
+        "explanation_zh": "礼貌地提出主意，相当于“你觉得去吃晚餐怎么样？”。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "What would you say to dinner"
+      },
+      {
+        "expression": "get someone ready",
+        "school_level": "初中",
+        "explanation_zh": "帮某人做好准备；ready 说明莫莉将处于的状态。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "get Molly ready"
+      },
+      {
+        "expression": "can I bring ...?",
+        "school_level": "小学",
+        "explanation_zh": "征求对方同意能不能带某样东西。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Can I bring some toys"
+      },
+      {
+        "expression": "just one",
+        "school_level": "小学",
+        "explanation_zh": "只有一个；one 代指前面说过的玩具。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Just one"
+      },
+      {
+        "expression": "don’t count on it",
+        "school_level": "初中",
+        "explanation_zh": "别太指望它会发生；count on 在这里表示期待或依赖，不是数数。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Don't count on it"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "make 后接宾语和形容词",
+        "school_level": "初中",
+        "explanation_zh": "me 是对象；hungry 描述收拾东西造成的感受。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "makes me hungry"
+      },
+      {
+        "point_name": "不可数活动名词用 this",
+        "school_level": "初中",
+        "explanation_zh": "packing 是一整段收拾活动，用 this，不用 these。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "All this packing"
+      },
+      {
+        "point_name": "would 用在礼貌的建议中",
+        "school_level": "初中",
+        "explanation_zh": "What would you say to ...? 用于试探对方意见，并不是询问以前说过的话。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "What would you say to dinner"
+      },
+      {
+        "point_name": "祈使句省略主语",
+        "school_level": "小学",
+        "explanation_zh": "用 Go 和 wash 开头，请听者去做某事。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Go wash your hands"
+      },
+      {
+        "point_name": "will 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "I'll 等于 I will，妈妈用它说明自己接下来会做什么。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "I'll get Molly ready"
+      },
+      {
+        "point_name": "can 表示许可",
+        "school_level": "小学",
+        "explanation_zh": "Can I ...? 征求许可，回应 You can ... 可以给出限制。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Can I bring some toys"
+      },
+      {
+        "point_name": "one 后接可数名词单数",
+        "school_level": "小学",
+        "explanation_zh": "只带一个，所以用 toy；几个时用 toys。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "one toy"
+      },
+      {
+        "point_name": "will 提前构成一般疑问句",
+        "school_level": "小学",
+        "explanation_zh": "Will 置于主语 Andy 前，pick 用原形，询问即将发生的选择。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Will Andy pick me"
+      },
+      {
+        "point_name": "否定祈使句",
+        "school_level": "小学",
+        "explanation_zh": "Don't 后接动词原形 count，表示别指望。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Don't count on it"
+      }
+    ]
+  }
+}
