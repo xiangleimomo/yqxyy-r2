@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "9a8b61a115021d964160fe42d17e12fca56fb8907b03c2cb8a4744483e0b2210",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb62211-ep15",
+      "title_zh": "不公平的胜利",
+      "title_en": "An Unfair Win",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+      "duration_seconds": 6224,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-62211"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/banvlynn.json",
+        "sha256": "3386deafbd2d410d1b72c80014a5f4eae0abb7326cba5f6fa2245d3e2b0dea48",
+        "count": 1849
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yuohteer.json",
+        "sha256": "4ef4f68a847e1743ece79336be228db72441a5e4c4449589358c4257ea0e15f5",
+        "count": 1340
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "9a8b61a115021d964160fe42d17e12fca56fb8907b03c2cb8a4744483e0b2210",
+  "course_id": "vs-film-tmdb62211-ep15",
+  "source_sha256": "91989d48e4a67c79da1a6cbc65d20a1b2bde1259aba2dedcf56595764ed6681d",
+  "cefr": "A2",
+  "title_zh": "不公平的胜利",
+  "title_en": "An Unfair Win",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-62211",
+  "series_id": "film-tmdb62211",
+  "series_title_zh": "怪兽大学",
+  "series_title_en": "Monsters University",
+  "episode_number": 15,
+  "segment_start_ms": 4508200,
+  "segment_end_ms": 4702100,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "麦克：机器被人动过手脚。",
+    "cue_00003": "麦克：为什么我的设置不一样？",
+    "cue_00010": "［叹气］就是……以防万一。",
+    "cue_00013": "——麦克……——你说你相信我。",
+    "cue_00016": "我跟你一样吓人！我不比任何人差！",
+    "cue_00019": "那你说我该怎么办？",
+    "cue_00022": "门实验室技术员：你的计算结果有点偏差。",
+    "cue_00024": "太危险了。教授准备把它粉碎。",
+    "cue_00044": "全是我一个人做的。我作弊了。",
+    "cue_00051": "有人闯进了门实验室！"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "tamper with",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "擅自改动",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "tampered with",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "tamper with"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "setting",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "设置",
+      "frequency": "high",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "settings",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "setting",
+        "frq_rank": 1742,
+        "bnc_rank": 2197
+      },
+      "phonetic": "'setiŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1742,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w03",
+      "lemma": "just in case",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "以防万一",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "just in case",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "just in case"
+      },
+      "phonetic": "dʒʌst in keis",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "believe in",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "相信某人的能力",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "believed in",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "believe in"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w05",
+      "lemma": "be supposed to",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "按理应该",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00019",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "surface": "was I supposed to",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "be supposed to"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "fail",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "失败",
+      "frequency": "high",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "fail",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "fail",
+        "frq_rank": 808,
+        "bnc_rank": 616
+      },
+      "phonetic": "feil",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 808,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w07",
+      "lemma": "calculation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "计算结果",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "calculations",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "calculation",
+        "frq_rank": 4642,
+        "bnc_rank": 3209
+      },
+      "phonetic": ".kælkju'leiʃәn",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4642,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "toefl"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "shred",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "粉碎；销毁",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "shred",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "shred",
+        "frq_rank": 8713,
+        "bnc_rank": 11812
+      },
+      "phonetic": "ʃred",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8713,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w09",
+      "lemma": "cheat",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "作弊",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "cheated",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cheat",
+        "frq_rank": 4369,
+        "bnc_rank": 5936
+      },
+      "phonetic": "tʃi:t",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4369,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "cet4",
+        "cet6",
+        "ky"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w10",
+      "lemma": "break into",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "闯入",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "broke into",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "break into"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "as scary as 把麦克与毛怪比较，麦克在强调两人一样吓人。",
+      "pattern": "as + 形容词原级 + as"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "explanation_zh": "cheated 是 cheat 的过去式，毛怪在讲比赛中已经发生的事。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w07",
+        "w06",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "setting",
+          "zh": "设置"
+        },
+        {
+          "id": "p2",
+          "word_id": "w07",
+          "en": "calculation",
+          "zh": "计算结果"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "fail",
+          "zh": "失败"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "cheat",
+          "zh": "作弊"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "毛怪说刚才那样做是 just in case，他怎样解释自己的动机？",
+      "options": [
+        {
+          "id": "A",
+          "text": "想让大家少等一会儿"
+        },
+        {
+          "id": "B",
+          "text": "为防事情不如预期，先动了手脚"
+        },
+        {
+          "id": "C",
+          "text": "为了找回自己的东西"
+        },
+        {
+          "id": "D",
+          "text": "想试一个新动作"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "just in case 表示为了防备某种可能发生的情况。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "有人 broke into 实验室。这里表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在外面打碎了试管"
+        },
+        {
+          "id": "B",
+          "text": "按时到里面上课"
+        },
+        {
+          "id": "C",
+          "text": "未经允许闯了进去"
+        },
+        {
+          "id": "D",
+          "text": "在门外等候"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "break into 指未经允许强行进入。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "邮箱"
+        },
+        {
+          "id": "B",
+          "text": "比赛顺序"
+        },
+        {
+          "id": "C",
+          "text": "机器设置"
+        },
+        {
+          "id": "D",
+          "text": "学期成绩"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "麦克发现模拟器给自己用的设置不同。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "setting",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "believed in"
+        },
+        {
+          "id": "B",
+          "text": "belonged to"
+        },
+        {
+          "id": "C",
+          "text": "believed it"
+        },
+        {
+          "id": "D",
+          "text": "believed him"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克提醒毛怪，他原来说相信麦克有这个能力。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-Mike...\n-You said you believed in me.",
+        "answer": "believed in",
+        "start_char": 23,
+        "end_char": 34
+      },
+      "clip": {
+        "start_ms": 4541680,
+        "end_ms": 4543840
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "changed"
+        },
+        {
+          "id": "B",
+          "text": "chased"
+        },
+        {
+          "id": "C",
+          "text": "cheered"
+        },
+        {
+          "id": "D",
+          "text": "cheated"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "毛怪承认自己在比赛中作弊。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It was all me. I cheated.",
+        "answer": "cheated",
+        "start_char": 17,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 4658320,
+        "end_ms": 4661080
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "“别擅自改动机器。”Don’t ___ the machine.",
+      "options": [
+        {
+          "id": "A",
+          "text": "wait for"
+        },
+        {
+          "id": "B",
+          "text": "tamper with"
+        },
+        {
+          "id": "C",
+          "text": "think of"
+        },
+        {
+          "id": "D",
+          "text": "listen to"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "tamper with 表示在没有许可时擅自动手或改动。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "“我和你一样勇敢。”I’m ___ you.",
+      "options": [
+        {
+          "id": "A",
+          "text": "as brave as"
+        },
+        {
+          "id": "B",
+          "text": "braver as"
+        },
+        {
+          "id": "C",
+          "text": "as bravest as"
+        },
+        {
+          "id": "D",
+          "text": "brave than"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "as brave as 用原级 brave 说明双方一样勇敢。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“他在昨天的比赛中作弊了。”He ___ in yesterday’s game.",
+      "options": [
+        {
+          "id": "A",
+          "text": "cheats"
+        },
+        {
+          "id": "B",
+          "text": "cheating"
+        },
+        {
+          "id": "C",
+          "text": "cheated"
+        },
+        {
+          "id": "D",
+          "text": "cheat"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "yesterday’s game 表示过去发生的比赛，因此用过去式 cheated。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "calculation：计算结果。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "calculation",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "calculation",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 calculation 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "计算结果"
+        },
+        {
+          "id": "B",
+          "text": "擅自改动"
+        },
+        {
+          "id": "C",
+          "text": "设置"
+        },
+        {
+          "id": "D",
+          "text": "以防万一"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "calculation：计算结果。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00003": [
+      {
+        "word_id": "w02",
+        "surface": "settings",
+        "start_char": 17,
+        "end_char": 25
+      }
+    ],
+    "cue_00020": [
+      {
+        "word_id": "w06",
+        "surface": "fail",
+        "start_char": 19,
+        "end_char": 23
+      }
+    ],
+    "cue_00022": [
+      {
+        "word_id": "w07",
+        "surface": "calculations",
+        "start_char": 30,
+        "end_char": 42
+      }
+    ],
+    "cue_00024": [
+      {
+        "word_id": "w08",
+        "surface": "shred",
+        "start_char": 50,
+        "end_char": 55
+      }
+    ],
+    "cue_00044": [
+      {
+        "word_id": "w09",
+        "surface": "cheated",
+        "start_char": 17,
+        "end_char": 24
+      }
+    ]
+  }
+}
