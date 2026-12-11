@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "955f5f5b896836b6057895537c6a696fc5b73e5553fdfd026f4718f566b2fd78",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb950-ep17",
+      "title_zh": "找到新的家人",
+      "title_en": "Finding a Family",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "duration_seconds": 5434,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-950"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xeliczow.json",
+        "sha256": "825ea134b10c209741ec509056b8b349fa1f85f67c8e5dd98eaa2e1204a9a11e",
+        "count": 1691
+      },
+      "zh": {
+        "url": "https://u.pone.rs/wixhwotm.json",
+        "sha256": "beebc008e789080ada70a34bd19e9e758a8db9d0e7abed7869e93b02bc018e5e",
+        "count": 698
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "955f5f5b896836b6057895537c6a696fc5b73e5553fdfd026f4718f566b2fd78",
+  "course_id": "vs-film-tmdb950-ep17",
+  "source_sha256": "012cd44ea6b75d14e376bd9d3f6e1e21f4b087d7fa51b327b67eefe95e5f373b",
+  "cefr": "A2",
+  "title_zh": "找到新的家人",
+  "title_en": "Finding a Family",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-950",
+  "series_id": "film-tmdb950",
+  "series_title_zh": "冰河世纪2：融冰之灾",
+  "series_title_en": "Ice Age: The Meltdown",
+  "episode_number": 17,
+  "segment_start_ms": 4568396,
+  "segment_end_ms": 5123201,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00016": "希望你找到自己一直在寻找的东西。",
+    "cue_00023": "但你得放下过去，",
+    "cue_00024": "这样才能迎接未来。",
+    "cue_00027": "我们会一直支持你。",
+    "cue_00028": "我会保持联系的。",
+    "cue_00040": "那，你怎么想？",
+    "cue_00048": "好了，现在就剩下你和我了。",
+    "cue_00052": "我也得有点尊严嘛。",
+    "cue_00054": "曼尼：我来背他。",
+    "cue_00062": "曼尼：他不是我孩子。",
+    "cue_00063": "他甚至不是我的狗。",
+    "cue_00068": "希德：艾莉，我可以养条狗吗？",
+    "cue_00070": "曼尼：艾莉，咱对他得统一口径。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "anymore",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "不再",
+      "frequency": "high",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "anymore",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "anymore",
+        "frq_rank": 1693,
+        "bnc_rank": 11630
+      },
+      "phonetic": "'eni'mɔ:",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 1693,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "look for",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "寻找",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "looking for",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "look for"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "let go of",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "放下；不再执着于",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "let go\nof",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "let go of"
+      },
+      "phonetic": "let ɡəu ɔv",
+      "phonetic_source": "ECDICT",
+      "lexical_match_status": {
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "future",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "未来",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "future",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "future",
+        "frq_rank": 654,
+        "bnc_rank": 639
+      },
+      "phonetic": "'fju:tʃә",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 654,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "be here for",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "支持；在某人身边",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "be here for",
+      "lexical_match_status": {
+        "dictionary": "unmatched",
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "keep in touch",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "保持联系",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "keep in touch",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "keep in touch"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "grow up",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "长大",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "growing up",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "grow up"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w08",
+      "lemma": "carry",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "背；抱；携带",
+      "frequency": "high",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "carry",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "carry",
+        "frq_rank": 487,
+        "bnc_rank": 283
+      },
+      "phonetic": "'kæri",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 487,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "zk",
+        "gk",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w09",
+      "lemma": "consistent",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "一致的",
+      "frequency": "high",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00070",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "surface": "consistent",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "consistent",
+        "frq_rank": 2225,
+        "bnc_rank": 2670
+      },
+      "phonetic": "kәn'sistәnt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 2225,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "explanation_zh": "Can I have …? 是向熟人请求许可的说法。Can 放句首，have 不变。",
+      "pattern": "Can I + 动词原形 …?"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "explanation_zh": "we’ll 用来对将来作出承诺，always 在句中表示一直。",
+      "pattern": "主语 + will + always + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w04",
+        "w08",
+        "w09",
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "future",
+          "zh": "未来"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "carry",
+          "zh": "背；抱；携带"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "consistent",
+          "zh": "一致的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w01",
+          "en": "anymore",
+          "zh": "不再"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "伙伴叫艾莉 let go of the past。他什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让她把过去放下，继续往前看"
+        },
+        {
+          "id": "B",
+          "text": "请她去取回一件旧物"
+        },
+        {
+          "id": "C",
+          "text": "想让她讲出全部往事"
+        },
+        {
+          "id": "D",
+          "text": "劝她别离开营地"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "let go of 既能指松手，也能指不再紧抓着过去。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "分别时艾莉说 I’ll keep in touch。这是在承诺什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定原地等"
+        },
+        {
+          "id": "B",
+          "text": "会记得保持联系"
+        },
+        {
+          "id": "C",
+          "text": "想请他们握手"
+        },
+        {
+          "id": "D",
+          "text": "会带个朋友回去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "keep in touch 指分开后仍联系。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "站起来"
+        },
+        {
+          "id": "B",
+          "text": "长大"
+        },
+        {
+          "id": "C",
+          "text": "放慢速度"
+        },
+        {
+          "id": "D",
+          "text": "去看一眼"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "希德借“长大”调侃曼尼更成熟了。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grow up",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "picture"
+        },
+        {
+          "id": "B",
+          "text": "feature"
+        },
+        {
+          "id": "C",
+          "text": "future"
+        },
+        {
+          "id": "D",
+          "text": "furniture"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "伙伴劝艾莉看向未来。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "so you can have a future.",
+        "answer": "future",
+        "start_char": 18,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 4720882,
+        "end_ms": 4723427
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "keep it down"
+        },
+        {
+          "id": "B",
+          "text": "keep in touch"
+        },
+        {
+          "id": "C",
+          "text": "get in touch"
+        },
+        {
+          "id": "D",
+          "text": "keep it up"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "艾莉答应不会失联。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'll keep in touch.",
+        "answer": "keep in touch",
+        "start_char": 5,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 4734312,
+        "end_ms": 4735981
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "曼尼主动说要背希德：I’ll ___ him.",
+      "options": [
+        {
+          "id": "A",
+          "text": "marry"
+        },
+        {
+          "id": "B",
+          "text": "call"
+        },
+        {
+          "id": "C",
+          "text": "care"
+        },
+        {
+          "id": "D",
+          "text": "carry"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "carry him 意思是把他抱着、背着或带着。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "你想问“我可以开窗吗？”哪句是在请求许可？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I opened the window."
+        },
+        {
+          "id": "B",
+          "text": "Can I open the window?"
+        },
+        {
+          "id": "C",
+          "text": "Where is the window?"
+        },
+        {
+          "id": "D",
+          "text": "I can see the window."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Can I open…? 常用来征求许可。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我们会一直支持你。”We’ll always ___ here for you.",
+      "options": [
+        {
+          "id": "A",
+          "text": "was"
+        },
+        {
+          "id": "B",
+          "text": "being"
+        },
+        {
+          "id": "C",
+          "text": "been"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "will 后接动词原形 be，中间可加 always。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "consistent：一致的。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "consistent",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "consistent",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 consistent 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一致的"
+        },
+        {
+          "id": "B",
+          "text": "不再"
+        },
+        {
+          "id": "C",
+          "text": "寻找"
+        },
+        {
+          "id": "D",
+          "text": "放下；不再执着于"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "consistent：一致的。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00005": [
+      {
+        "word_id": "w01",
+        "surface": "anymore",
+        "start_char": 24,
+        "end_char": 31
+      }
+    ],
+    "cue_00024": [
+      {
+        "word_id": "w04",
+        "surface": "future",
+        "start_char": 18,
+        "end_char": 24
+      }
+    ],
+    "cue_00054": [
+      {
+        "word_id": "w08",
+        "surface": "carry",
+        "start_char": 12,
+        "end_char": 17
+      }
+    ],
+    "cue_00070": [
+      {
+        "word_id": "w09",
+        "surface": "consistent",
+        "start_char": 28,
+        "end_char": 38
+      }
+    ]
+  }
+}
