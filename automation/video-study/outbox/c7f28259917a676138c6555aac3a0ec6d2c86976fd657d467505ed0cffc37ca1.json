@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c7f28259917a676138c6555aac3a0ec6d2c86976fd657d467505ed0cffc37ca1",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb950-ep11",
+      "title_zh": "道歉重归于好",
+      "title_en": "Making an Apology",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "duration_seconds": 5434,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-950"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xeliczow.json",
+        "sha256": "825ea134b10c209741ec509056b8b349fa1f85f67c8e5dd98eaa2e1204a9a11e",
+        "count": 1691
+      },
+      "zh": {
+        "url": "https://u.pone.rs/wixhwotm.json",
+        "sha256": "beebc008e789080ada70a34bd19e9e758a8db9d0e7abed7869e93b02bc018e5e",
+        "count": 698
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "c7f28259917a676138c6555aac3a0ec6d2c86976fd657d467505ed0cffc37ca1",
+  "course_id": "vs-film-tmdb950-ep11",
+  "source_sha256": "779ba528f0d8244b4eabf2289ac66f6208eadb74a686963229a86d75e0bb4d9a",
+  "cefr": "A2",
+  "title_zh": "道歉重归于好",
+  "title_en": "Making an Apology",
+  "reviewNotes": "逐集审核课件，唯一原电影资源、绝对毫秒、独立双语原轨、语法关联、10道测验；未在此流程播放影片。",
+  "movie_resource_id": "tmdb-movie-950",
+  "series_id": "film-tmdb950",
+  "series_title_zh": "冰河世纪2：融冰之灾",
+  "series_title_en": "Ice Age: The Meltdown",
+  "episode_number": 11,
+  "segment_start_ms": 2934723,
+  "segment_end_ms": 3200989,
+  "grammar_reference_version": 1,
+  "zh_by_cue": {
+    "cue_00001": "艾莉：好，走吧。",
+    "cue_00002": "白天是我们跟着你们走。",
+    "cue_00003": "晚上轮到你们跟我们了。",
+    "cue_00012": "小心，有个树桩。",
+    "cue_00046": "要是我之前的话冒犯了你，我很抱歉。",
+    "cue_00052": "只是你反应过度了，仅此而已。",
+    "cue_00057": "——他根本没道理！——那是一场误会！",
+    "cue_00058": "是你没顾及我的感受！",
+    "cue_00061": "道歉就对了！",
+    "cue_00077": "迭戈（笑）：嘿，不用管我。",
+    "cue_00078": "我只不过正挂在悬崖边上。哈呼。",
+    "cue_00092": "我们该睡会儿。"
+  },
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "watch out",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "当心",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "Watch out",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "watch out"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w02",
+      "lemma": "stump",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "树桩",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "stump",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "stump",
+        "frq_rank": 7320,
+        "bnc_rank": 8806
+      },
+      "phonetic": "stʌmp",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 7320,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w03",
+      "lemma": "grab onto",
+      "type": "phrase",
+      "pos": "phr.",
+      "meaning_zh": "抓住不放",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "Grab onto",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "grab onto"
+      },
+      "lexical_match_status": {
+        "phonetic": "unmatched",
+        "frequency": "unmatched",
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w04",
+      "lemma": "offend",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "冒犯",
+      "frequency": "medium",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "offended",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "offend",
+        "frq_rank": 5207,
+        "bnc_rank": 5542
+      },
+      "phonetic": "ә'fend",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 5207,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "ielts",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w05",
+      "lemma": "overreact",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "反应过度",
+      "frequency": "low",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "overreacted",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "overreact",
+        "frq_rank": 14284,
+        "bnc_rank": 32719
+      },
+      "phonetic": ",әuvәri'ækt",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 14284,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w06",
+      "lemma": "misunderstanding",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "误会",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "misunderstanding",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "misunderstanding",
+        "frq_rank": 8104,
+        "bnc_rank": 6869
+      },
+      "phonetic": ".misʌndә'stændiŋ",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 8104,
+      "frequency_source": "ECDICT:frq",
+      "lexical_match_status": {
+        "exam_tags": "unmatched",
+        "cefr": "unmatched"
+      }
+    },
+    {
+      "id": "w07",
+      "lemma": "apologize",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "道歉",
+      "frequency": "medium",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "apologize",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "apologize",
+        "frq_rank": 3739,
+        "bnc_rank": 9168
+      },
+      "phonetic": "ә'pɒlәdʒaiz",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 3739,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "gk",
+        "cet4",
+        "toefl",
+        "gre"
+      ],
+      "exam_tags_source": "ECDICT",
+      "cefr_source": "Oxford 3000 by CEFR level: exact spelling and matching part of speech"
+    },
+    {
+      "id": "w08",
+      "lemma": "cliff",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "悬崖",
+      "frequency": "medium",
+      "cefr": null,
+      "primary_cue_id": "cue_00078",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "surface": "cliff",
+      "dictionary_evidence": {
+        "source": "ECDICT",
+        "entry": "cliff",
+        "frq_rank": 4312,
+        "bnc_rank": 3551
+      },
+      "phonetic": "klif",
+      "phonetic_source": "ECDICT",
+      "frequency_rank": 4312,
+      "frequency_source": "ECDICT:frq",
+      "exam_tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ],
+      "exam_tags_source": "ECDICT",
+      "lexical_match_status": {
+        "cefr": "unmatched"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "explanation_zh": "原形 apologize 开头，直接要求对方道歉。just 这里是“就”。",
+      "pattern": "动词原形 + 其他成分"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "explanation_zh": "overreacted 是过去式，指之前已经发生的反应。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集语境，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先想一想这个词在剧情中的用法。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "stump",
+          "zh": "树桩"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "offend",
+          "zh": "冒犯"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "apologize",
+          "zh": "道歉"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "cliff",
+          "zh": "悬崖"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "他们说这是 a misunderstanding。问题出在哪？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有听懂或理解错了对方"
+        },
+        {
+          "id": "B",
+          "text": "找不到出口"
+        },
+        {
+          "id": "C",
+          "text": "没有吃上晚饭"
+        },
+        {
+          "id": "D",
+          "text": "分不出白天和黑夜"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "misunderstanding 指对别人的话或意图理解错了。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "曼尼说艾莉 overreacted。他认为艾莉怎样了？",
+      "options": [
+        {
+          "id": "A",
+          "text": "反应得太强烈"
+        },
+        {
+          "id": "B",
+          "text": "回答得太慢"
+        },
+        {
+          "id": "C",
+          "text": "听不见"
+        },
+        {
+          "id": "D",
+          "text": "变得更有耐心"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "over- 有过度的意思，overreact 是反应过头。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选出这个词在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "池塘"
+        },
+        {
+          "id": "B",
+          "text": "悬崖"
+        },
+        {
+          "id": "C",
+          "text": "草坪"
+        },
+        {
+          "id": "D",
+          "text": "桌角"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "迭戈说自己挂在悬崖边。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "cliff",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Look in"
+        },
+        {
+          "id": "B",
+          "text": "Wait up"
+        },
+        {
+          "id": "C",
+          "text": "Watch out"
+        },
+        {
+          "id": "D",
+          "text": "Walk on"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "有人提醒前面有树桩，当心别绊倒。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Watch out.\nThere's a stump.",
+        "answer": "Watch out",
+        "start_char": 0,
+        "end_char": 9
+      },
+      "clip": {
+        "start_ms": 2984731,
+        "end_ms": 2986191
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出你听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grab onto"
+        },
+        {
+          "id": "B",
+          "text": "Jump over"
+        },
+        {
+          "id": "C",
+          "text": "Come into"
+        },
+        {
+          "id": "D",
+          "text": "Walk onto"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "伙伴急忙提醒负鼠抓住岩台。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Grab onto that ledge!",
+        "answer": "Grab onto",
+        "start_char": 0,
+        "end_char": 9
+      },
+      "clip": {
+        "start_ms": 3056011,
+        "end_ms": 3057220
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "曼尼不想冒犯朋友：I didn’t mean to ___ you.",
+      "options": [
+        {
+          "id": "A",
+          "text": "offer"
+        },
+        {
+          "id": "B",
+          "text": "order"
+        },
+        {
+          "id": "C",
+          "text": "offend"
+        },
+        {
+          "id": "D",
+          "text": "open"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "offend you 指让对方觉得被冒犯。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "哪一句是直接说“别碰那个树桩”？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I didn’t touch it."
+        },
+        {
+          "id": "B",
+          "text": "Don’t touch that stump."
+        },
+        {
+          "id": "C",
+          "text": "You never touch it."
+        },
+        {
+          "id": "D",
+          "text": "Do you touch it?"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Don’t 加动词原形构成否定祈使句。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“我昨天反应过度了。”I ___ yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "overreacted"
+        },
+        {
+          "id": "B",
+          "text": "overreact"
+        },
+        {
+          "id": "C",
+          "text": "overreacting"
+        },
+        {
+          "id": "D",
+          "text": "overreacts"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "yesterday 表示过去，用 overreacted。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范，再跟读这个词。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "apologize：道歉。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "apologize",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "apologize",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 apologize 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "道歉"
+        },
+        {
+          "id": "B",
+          "text": "当心"
+        },
+        {
+          "id": "C",
+          "text": "树桩"
+        },
+        {
+          "id": "D",
+          "text": "抓住不放"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "apologize：道歉。"
+    }
+  ],
+  "highlights_by_cue": {
+    "cue_00012": [
+      {
+        "word_id": "w02",
+        "surface": "stump",
+        "start_char": 21,
+        "end_char": 26
+      }
+    ],
+    "cue_00046": [
+      {
+        "word_id": "w04",
+        "surface": "offended",
+        "start_char": 32,
+        "end_char": 40
+      }
+    ],
+    "cue_00052": [
+      {
+        "word_id": "w05",
+        "surface": "overreacted",
+        "start_char": 9,
+        "end_char": 20
+      }
+    ],
+    "cue_00057": [
+      {
+        "word_id": "w06",
+        "surface": "misunderstanding",
+        "start_char": 29,
+        "end_char": 45
+      }
+    ],
+    "cue_00061": [
+      {
+        "word_id": "w07",
+        "surface": "apologize",
+        "start_char": 5,
+        "end_char": 14
+      }
+    ],
+    "cue_00078": [
+      {
+        "word_id": "w08",
+        "surface": "cliff",
+        "start_char": 31,
+        "end_char": 36
+      }
+    ]
+  }
+}
