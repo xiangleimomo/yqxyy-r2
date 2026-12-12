@@ -1,0 +1,1591 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "39b9227ad76695ae1361e670d91184cf1990d7a79f216f586c72556cebe611df",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p382",
+      "title_zh": "柯尼斯堡七桥问题如何改变数学",
+      "title_en": "How the Königsberg Bridge Problem Changed Mathematics",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 279,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=382",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 382
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ymtryjmz.json",
+        "sha256": "bbc95ee10b71ea843fb1d64f9328afbbb0fcceca4cb1a8ee0d8eac3de6c1e185",
+        "count": 77
+      },
+      "zh": {
+        "url": "https://u.pone.rs/heeaizda.json",
+        "sha256": "c9851155c17a282d2658df9b41169a774af5c0e30325223cdc6026a06664aaee",
+        "count": 77
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "39b9227ad76695ae1361e670d91184cf1990d7a79f216f586c72556cebe611df",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p382",
+  "source_sha256": "0f86648ce3eb798485307ce5647175529b9e9715ab865d2b68b2aa2421203dda",
+  "title_zh": "柯尼斯堡七桥问题如何改变数学",
+  "title_en": "How the Königsberg Bridge Problem Changed Mathematics",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "bank",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "河岸；不是银行",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "banks"
+    },
+    {
+      "id": "w02",
+      "lemma": "route",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "路线；表示从起点经过哪些边",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "route"
+    },
+    {
+      "id": "w03",
+      "lemma": "geometry",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "几何学；此处关注连接关系，不需要几何长度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "geometry"
+    },
+    {
+      "id": "w04",
+      "lemma": "simplify",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "简化；将实际地图化为节点和边",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "simplified"
+    },
+    {
+      "id": "w05",
+      "lemma": "node",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "节点；图论中也称顶点",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "node"
+    },
+    {
+      "id": "w06",
+      "lemma": "edge",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "边；在图论里是连接节点的关系",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00039",
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "surface": "edges"
+    },
+    {
+      "id": "w07",
+      "lemma": "degree",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "度；这里是节点连着多少边，不是温度或学位",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "degrees"
+    },
+    {
+      "id": "w08",
+      "lemma": "odd",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "奇数的；这里不是古怪",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "odd"
+    },
+    {
+      "id": "w09",
+      "lemma": "proof",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "证明；以逻辑说明路线为什么不可能",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00055",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "surface": "proof"
+    },
+    {
+      "id": "w10",
+      "lemma": "circuit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "回路；这里不是电子电路",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "circuit"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "were connected 用过去时被动说明连接关系；连接两座岛和河岸的是桥。",
+      "pattern": "were + 过去分词"
+    },
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "explanation_zh": "that 引出定语从句，说明一条欧拉路径的要求；that 在从句中作主语。",
+      "pattern": "名词 + that + 定语从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w05",
+        "w06",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "route",
+          "zh": "路线；表示从起点经过哪些边"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "node",
+          "zh": "节点；图论中也称顶点"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "edge",
+          "zh": "边；在图论里是连接节点的关系"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "circuit",
+          "zh": "回路；这里不是电子电路"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "这张简图里，一个节点的度数表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "该陆块连接的桥有多少座"
+        },
+        {
+          "id": "B",
+          "text": "走到这块陆地需要几分钟"
+        },
+        {
+          "id": "C",
+          "text": "与陆块相邻的河有多长"
+        },
+        {
+          "id": "D",
+          "text": "桥面与河面之间的夹角"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "degrees 是所连接的边数；这里每条边表示一座桥。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "在原七桥图里，为什么不可能把每座桥恰好走一遍？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有一座桥没有画在原图上"
+        },
+        {
+          "id": "B",
+          "text": "四个节点的度都是奇数，超过起终点允许的两个例外"
+        },
+        {
+          "id": "C",
+          "text": "岛屿面积不一样大"
+        },
+        {
+          "id": "D",
+          "text": "各座桥的长度不相等"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "中间节点的进出边必须配对；最多只有起终两处可为奇度。原图有四个奇度节点，条件不成立。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "铁路线"
+        },
+        {
+          "id": "B",
+          "text": "银行"
+        },
+        {
+          "id": "C",
+          "text": "河岸"
+        },
+        {
+          "id": "D",
+          "text": "票价"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "riverbank 是河岸；这里说城市位于河两岸。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bank",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "edges"
+        },
+        {
+          "id": "B",
+          "text": "ages"
+        },
+        {
+          "id": "C",
+          "text": "eggs"
+        },
+        {
+          "id": "D",
+          "text": "etches"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "edges 是图中的边，这里用线代表桥。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "with lines, or edges, between them\nto represent the bridges.",
+        "answer": "edges",
+        "start_char": 15,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 119300,
+        "end_ms": 124200
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "circle"
+        },
+        {
+          "id": "B",
+          "text": "circuit"
+        },
+        {
+          "id": "C",
+          "text": "circus"
+        },
+        {
+          "id": "D",
+          "text": "service"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "从同一个点出发并回到那个点的这类完整通路是 Eulerian circuit。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "which also makes it something called\na Eulerian circuit.",
+        "answer": "circuit",
+        "start_char": 48,
+        "end_char": 55
+      },
+      "clip": {
+        "start_ms": 211230,
+        "end_ms": 214760
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "A few examples can suggest that a claim is true, but a mathematical ___ shows why it must be true.",
+      "options": [
+        {
+          "id": "A",
+          "text": "guess"
+        },
+        {
+          "id": "B",
+          "text": "degree"
+        },
+        {
+          "id": "C",
+          "text": "bridge"
+        },
+        {
+          "id": "D",
+          "text": "proof"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "不是凭几次观察，而是逻辑上说明成立，应用 proof。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The two rooms were ___ by a corridor.",
+      "options": [
+        {
+          "id": "A",
+          "text": "connecting"
+        },
+        {
+          "id": "B",
+          "text": "connect"
+        },
+        {
+          "id": "C",
+          "text": "connected"
+        },
+        {
+          "id": "D",
+          "text": "connects"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "were 后接过去分词 connected，表示两个房间被走廊连起来。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Choose a route ___ goes through the park.",
+      "options": [
+        {
+          "id": "A",
+          "text": "that"
+        },
+        {
+          "id": "B",
+          "text": "whom"
+        },
+        {
+          "id": "C",
+          "text": "whose"
+        },
+        {
+          "id": "D",
+          "text": "where"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "先行词是 route，关系词在从句中作主语，因此用 that。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "circuit：回路；这里不是电子电路。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "circuit",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "circuit",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 circuit 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "回路；这里不是电子电路"
+        },
+        {
+          "id": "B",
+          "text": "河岸；不是银行"
+        },
+        {
+          "id": "C",
+          "text": "路线；表示从起点经过哪些边"
+        },
+        {
+          "id": "D",
+          "text": "几何学；此处关注连接关系，不需要几何长度"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "circuit：回路；这里不是电子电路。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "在现代地图上，你很难找到“柯尼斯堡”这个地名。",
+    "cue_00002": "但它地形上的一个奇特之处，",
+    "cue_00003": "使它成为数学史上最著名的城市之一。",
+    "cue_00004": "历史上的柯尼斯堡位于普雷格尔河两岸。",
+    "cue_00005": "河中央有两座较大的岛。",
+    "cue_00006": "这两座岛彼此相连，也连通两岸，",
+    "cue_00007": "连接它们的一共有七座桥。",
+    "cue_00008": "数学家卡尔·戈特利布·埃勒后来成了邻近城镇的市长，",
+    "cue_00009": "他一直为这些岛和桥所吸引。",
+    "cue_00010": "他反复想到同一个问题：",
+    "cue_00011": "有没有一条路线，可以走过全部七座桥，",
+    "cue_00012": "又不重复经过任何一座桥？",
+    "cue_00013": "花点时间想想。",
+    "cue_00014": "7",
+    "cue_00015": "6",
+    "cue_00016": "5",
+    "cue_00017": "4",
+    "cue_00018": "3",
+    "cue_00019": "2",
+    "cue_00020": "1",
+    "cue_00021": "想不出来吗？",
+    "cue_00022": "那也不奇怪。",
+    "cue_00023": "因为这条路线不存在。",
+    "cue_00024": "解释为什么不存在，却让数学家莱昂哈德·欧拉，",
+    "cue_00025": "开创了数学的新领域。",
+    "cue_00026": "埃勒写信请欧拉帮忙解这个问题。",
+    "cue_00027": "欧拉起初不以为然，觉得这个问题与数学无关。",
+    "cue_00028": "但他越是反复琢磨，",
+    "cue_00029": "就越觉得这其中也许有值得研究的地方。",
+    "cue_00030": "他的解法涉及一种几何方法，",
+    "cue_00031": "当时还没有完全形成，他称它为“位置几何”。",
+    "cue_00032": "现在我们称这一领域为图论。",
+    "cue_00033": "欧拉的第一个洞见是，",
+    "cue_00034": "从一座桥到另一座桥时，岛上或河岸上的具体走法，",
+    "cue_00035": "其实并不重要。",
+    "cue_00036": "于是可以简化地图，把四块陆地分别，",
+    "cue_00037": "用一个点来表示。",
+    "cue_00038": "这些点如今称为节点。",
+    "cue_00039": "点之间的线叫作边，用来表示桥。",
+    "cue_00040": "借助这张简图，就容易数出每个节点的度。",
+    "cue_00041": "也就是与它对应的那块陆地相连的桥的数量。",
+    "cue_00042": "为什么节点的度很重要？",
+    "cue_00043": "根据这道题的规则，",
+    "cue_00044": "如果从一座桥走到中途的某块陆地，",
+    "cue_00045": "就得从另一座桥离开。",
+    "cue_00046": "换句话说，对于路线中间的每个节点，",
+    "cue_00047": "进和出的边必须两两配对。",
+    "cue_00048": "因此，每个这样的节点所连的桥的数量，",
+    "cue_00049": "必须是偶数。",
+    "cue_00050": "可能的例外只在于，",
+    "cue_00051": "行程的起点和终点。",
+    "cue_00052": "看图可知，四个节点的度却全是奇数。",
+    "cue_00053": "所以无论选哪条路线，",
+    "cue_00054": "如果非要走遍每座桥，就一定会重复经过某座桥。",
+    "cue_00055": "欧拉以这个论证为起点，提出了一般性的理论。",
+    "cue_00056": "以下讨论的是连成一片的图。",
+    "cue_00057": "一条恰好经过每条边一次的欧拉路径，",
+    "cue_00058": "只有两种度数情形可能出现。",
+    "cue_00059": "第一种：恰好两个节点的度是奇数，",
+    "cue_00060": "其余节点的度都是偶数。",
+    "cue_00061": "此时从一个奇度节点出发，",
+    "cue_00062": "在另一个奇度节点结束。",
+    "cue_00063": "第二种：所有节点的度都是偶数。",
+    "cue_00064": "那么这种路线从同一个地点出发并回到那里。",
+    "cue_00065": "这就叫欧拉回路。",
+    "cue_00066": "怎样才能让原来的柯尼斯堡桥图有一条欧拉路径？",
+    "cue_00067": "办法很简单。",
+    "cue_00068": "在这个数学模型里，去掉任意一条表示桥的边即可。",
+    "cue_00069": "后来，实际的桥梁布局也随历史变迁而改变。",
+    "cue_00070": "战争导致这座城的一些桥梁损毁。",
+    "cue_00071": "按视频所示的旧桥图余下部分，已可以找到欧拉路径。",
+    "cue_00072": "当然，这不是桥梁发生这些变化的目的。",
+    "cue_00073": "战争给柯尼斯堡造成了严重破坏。",
+    "cue_00074": "后来，这里发展成现在的俄罗斯加里宁格勒。",
+    "cue_00075": "原来的柯尼斯堡和那七座桥的布局虽已不复存在，",
+    "cue_00076": "人们却会一直记得这道看似简单的谜题，",
+    "cue_00077": "因为它推动了全新数学领域的形成。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 382,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "quirk",
+        "cefr": "C1",
+        "ipa": "/kwɜːrk/",
+        "pos": "n.",
+        "meaning_zh": "奇特之处；这里指河流与桥梁的布局",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "quirk"
+      },
+      {
+        "lemma": "geography",
+        "cefr": "A2",
+        "ipa": "/dʒiˈɑːɡrəfi/",
+        "pos": "n.",
+        "meaning_zh": "地理、地形特征",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "geography"
+      },
+      {
+        "lemma": "medieval",
+        "cefr": "B2",
+        "ipa": "/ˌmediˈiːvəl/",
+        "pos": "adj.",
+        "meaning_zh": "中世纪的",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "medieval"
+      },
+      {
+        "lemma": "lie",
+        "cefr": "B1",
+        "ipa": "/laɪ/",
+        "pos": "v.",
+        "meaning_zh": "位于；lay 是本义 lie 的过去式，不是下蛋",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "lay"
+      },
+      {
+        "lemma": "connect",
+        "cefr": "A2",
+        "ipa": "/kəˈnekt/",
+        "pos": "v.",
+        "meaning_zh": "连接；描述岛和河岸之间的关系",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "connected"
+      },
+      {
+        "lemma": "bank",
+        "cefr": "A2",
+        "ipa": "/bæŋk/",
+        "pos": "n.",
+        "meaning_zh": "河岸；不是银行",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "banks"
+      },
+      {
+        "lemma": "mathematician",
+        "cefr": "B2",
+        "ipa": "/ˌmæθəməˈtɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "数学家",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "mathematician"
+      },
+      {
+        "lemma": "mayor",
+        "cefr": "B1",
+        "ipa": "/ˈmeɪər/",
+        "pos": "n.",
+        "meaning_zh": "市长",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "mayor"
+      },
+      {
+        "lemma": "obsessed",
+        "cefr": "B2",
+        "ipa": "/əbˈsest/",
+        "pos": "adj.",
+        "meaning_zh": "着迷的、反复想的",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "obsessed"
+      },
+      {
+        "lemma": "route",
+        "cefr": "A2",
+        "ipa": "/ruːt/",
+        "pos": "n.",
+        "meaning_zh": "路线；表示从起点经过哪些边",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "route"
+      },
+      {
+        "lemma": "cross",
+        "cefr": "A2",
+        "ipa": "/krɔːs/",
+        "pos": "v.",
+        "meaning_zh": "穿过、经过；这里指过桥",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "cross"
+      },
+      {
+        "lemma": "attempt",
+        "cefr": "B1",
+        "ipa": "/əˈtempt/",
+        "pos": "v.",
+        "meaning_zh": "尝试",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "attempting"
+      },
+      {
+        "lemma": "field",
+        "cefr": "A2",
+        "ipa": "/fiːld/",
+        "pos": "n.",
+        "meaning_zh": "研究领域；此处不是田地",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "field"
+      },
+      {
+        "lemma": "dismiss",
+        "cefr": "B2",
+        "ipa": "/dɪsˈmɪs/",
+        "pos": "v.",
+        "meaning_zh": "不予考虑；不指解雇",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "dismissed"
+      },
+      {
+        "lemma": "geometry",
+        "cefr": "B2",
+        "ipa": "/dʒiˈɑːmətri/",
+        "pos": "n.",
+        "meaning_zh": "几何学；此处关注连接关系，不需要几何长度",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "geometry"
+      },
+      {
+        "lemma": "graph theory",
+        "cefr": "C1",
+        "ipa": "/ɡræf ˈθɪri/",
+        "pos": "n.",
+        "meaning_zh": "图论；研究由节点和边构成的结构",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "Graph Theory"
+      },
+      {
+        "lemma": "insight",
+        "cefr": "B2",
+        "ipa": "/ˈɪnsaɪt/",
+        "pos": "n.",
+        "meaning_zh": "洞见、关键认识",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "insight"
+      },
+      {
+        "lemma": "simplify",
+        "cefr": "B1",
+        "ipa": "/ˈsɪmpləfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "简化；将实际地图化为节点和边",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "simplified"
+      },
+      {
+        "lemma": "landmass",
+        "cefr": "C1",
+        "ipa": "/ˈlændmæs/",
+        "pos": "n.",
+        "meaning_zh": "陆块；在此包括岛和两岸",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "landmasses"
+      },
+      {
+        "lemma": "represent",
+        "cefr": "B1",
+        "ipa": "/ˌreprɪˈzent/",
+        "pos": "v.",
+        "meaning_zh": "代表、表示；图中的点用来表示陆地",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "represented"
+      },
+      {
+        "lemma": "node",
+        "cefr": "C1",
+        "ipa": "/noʊd/",
+        "pos": "n.",
+        "meaning_zh": "节点；图论中也称顶点",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "node"
+      },
+      {
+        "lemma": "edge",
+        "cefr": "B2",
+        "ipa": "/edʒ/",
+        "pos": "n.",
+        "meaning_zh": "边；在图论里是连接节点的关系",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "edges"
+      },
+      {
+        "lemma": "degree",
+        "cefr": "B2",
+        "ipa": "/dɪˈɡriː/",
+        "pos": "n.",
+        "meaning_zh": "度；这里是节点连着多少边，不是温度或学位",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "degrees"
+      },
+      {
+        "lemma": "via",
+        "cefr": "B1",
+        "ipa": "/ˈvaɪə/",
+        "pos": "prep.",
+        "meaning_zh": "经由、通过",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "via"
+      },
+      {
+        "lemma": "distinct",
+        "cefr": "B2",
+        "ipa": "/dɪˈstɪŋkt/",
+        "pos": "adj.",
+        "meaning_zh": "各自不同的；一对进出所走的是不同边",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "distinct"
+      },
+      {
+        "lemma": "even",
+        "cefr": "B1",
+        "ipa": "/ˈiːvən/",
+        "pos": "adj.",
+        "meaning_zh": "偶数的；此处是度数为偶数",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "even"
+      },
+      {
+        "lemma": "exception",
+        "cefr": "B1",
+        "ipa": "/ɪkˈsepʃən/",
+        "pos": "n.",
+        "meaning_zh": "例外；在往返配对规则中可出现在起终点",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "exceptions"
+      },
+      {
+        "lemma": "apparent",
+        "cefr": "B2",
+        "ipa": "/əˈpærənt/",
+        "pos": "adj.",
+        "meaning_zh": "明显的",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "apparent"
+      },
+      {
+        "lemma": "odd",
+        "cefr": "B1",
+        "ipa": "/ɑːd/",
+        "pos": "adj.",
+        "meaning_zh": "奇数的；这里不是古怪",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "odd"
+      },
+      {
+        "lemma": "proof",
+        "cefr": "B2",
+        "ipa": "/pruːf/",
+        "pos": "n.",
+        "meaning_zh": "证明；以逻辑说明路线为什么不可能",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "proof"
+      },
+      {
+        "lemma": "formulate",
+        "cefr": "C1",
+        "ipa": "/ˈfɔːrmjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "系统地提出；形成一般理论",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "formulate"
+      },
+      {
+        "lemma": "Eulerian",
+        "cefr": "C2",
+        "ipa": "/ɔɪˈlɪriən/",
+        "pos": "adj.",
+        "meaning_zh": "欧拉式的；Eulerian path 意为欧拉路径",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "Eulerian"
+      },
+      {
+        "lemma": "scenario",
+        "cefr": "B2",
+        "ipa": "/səˈnerioʊ/",
+        "pos": "n.",
+        "meaning_zh": "情形；指两种可能的度数配置",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "scenarios"
+      },
+      {
+        "lemma": "circuit",
+        "cefr": "B2",
+        "ipa": "/ˈsɜːrkɪt/",
+        "pos": "n.",
+        "meaning_zh": "回路；这里不是电子电路",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "circuit"
+      },
+      {
+        "lemma": "anymore",
+        "cefr": "A2",
+        "ipa": "/ˌeniˈmɔːr/",
+        "pos": "adv.",
+        "meaning_zh": "不再；表示历史布局已经消失",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "anymore"
+      },
+      {
+        "lemma": "seemingly",
+        "cefr": "B2",
+        "ipa": "/ˈsiːmɪŋli/",
+        "pos": "adv.",
+        "meaning_zh": "看似",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "seemingly"
+      },
+      {
+        "lemma": "trivial",
+        "cefr": "C1",
+        "ipa": "/ˈtrɪviəl/",
+        "pos": "adj.",
+        "meaning_zh": "看起来无足轻重、很容易的",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "trivial"
+      },
+      {
+        "lemma": "riddle",
+        "cefr": "B1",
+        "ipa": "/ˈrɪdəl/",
+        "pos": "n.",
+        "meaning_zh": "谜题",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "riddle"
+      },
+      {
+        "lemma": "emergence",
+        "cefr": "C1",
+        "ipa": "/ɪˈmɜːrdʒəns/",
+        "pos": "n.",
+        "meaning_zh": "出现或形成；指一个数学分支的出现",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "emergence"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "have a hard time",
+        "school_level": "初中",
+        "explanation_zh": "很难找到；time 后可接动词 ing。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "have a hard time finding Königsberg"
+      },
+      {
+        "expression": "lie on both sides",
+        "school_level": "初中",
+        "explanation_zh": "坐落于河的两岸；both 强调两岸都包括。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "lay on both sides of the Pregel River"
+      },
+      {
+        "expression": "grow obsessed with",
+        "school_level": "高中",
+        "explanation_zh": "逐渐着迷于某事。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "grew obsessed with these islands and bridges"
+      },
+      {
+        "expression": "keep coming back to",
+        "school_level": "高中",
+        "explanation_zh": "总是重新想到一个问题；并不是真的回去某地点。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "kept coming back to a single question"
+      },
+      {
+        "expression": "allow someone to",
+        "school_level": "初中",
+        "explanation_zh": "使某人能够过完七座桥；allow 后有人再跟不定式。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "allow someone to cross all seven bridges"
+      },
+      {
+        "expression": "more than once",
+        "school_level": "小学",
+        "explanation_zh": "不止一次；without 搭配时表示不能重复。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "more than once"
+      },
+      {
+        "expression": "for a moment",
+        "school_level": "小学",
+        "explanation_zh": "花一小会儿；这里给听者思考时间。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "for a moment."
+      },
+      {
+        "expression": "give up",
+        "school_level": "小学",
+        "explanation_zh": "想放弃了吗？是口语省略问句。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "Give up?"
+      },
+      {
+        "expression": "lead someone to do",
+        "school_level": "高中",
+        "explanation_zh": "促使某人开创新的研究领域。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ],
+        "surface": "led famous mathematician Leonhard Euler to invent"
+      },
+      {
+        "expression": "write to someone for help",
+        "school_level": "初中",
+        "explanation_zh": "写信向欧拉求助；for help 表目的。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "wrote to Euler for help"
+      },
+      {
+        "expression": "have nothing to do with",
+        "school_level": "高中",
+        "explanation_zh": "与数学无关；是欧拉最初的印象。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "having nothing to do with math"
+      },
+      {
+        "expression": "wrestle with",
+        "school_level": "高中",
+        "explanation_zh": "费力思索、反复推敲；这里不是摔跤。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "wrestled with it"
+      },
+      {
+        "expression": "after all",
+        "school_level": "初中",
+        "explanation_zh": "到最后还是……；表示一开始的看法改变。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "after all"
+      },
+      {
+        "expression": "come up with",
+        "school_level": "初中",
+        "explanation_zh": "想出或找到一个新办法。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "came up with"
+      },
+      {
+        "expression": "have to do with",
+        "school_level": "高中",
+        "explanation_zh": "与某种几何方法有关；不是“必须做”。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "had to do with a type of geometry"
+      },
+      {
+        "expression": "simplify a map",
+        "school_level": "初中",
+        "explanation_zh": "将地图简化；舍弃距离、形状等无关信息。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "the map could be simplified"
+      },
+      {
+        "expression": "represent as",
+        "school_level": "高中",
+        "explanation_zh": "用一个点表示；谈模型中一件东西如何对应另一件。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "represented as a single point"
+      },
+      {
+        "expression": "according to the rules",
+        "school_level": "初中",
+        "explanation_zh": "按挑战的规则；according to 说明依据。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "according to the rules of the challenge"
+      },
+      {
+        "expression": "in other words",
+        "school_level": "初中",
+        "explanation_zh": "换句话说；用另一种方式解释想法。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "In other words"
+      },
+      {
+        "expression": "occur in distinct pairs",
+        "school_level": "高中",
+        "explanation_zh": "不同边两两配对；到达与离开各用一条不同边。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "occur in distinct pairs"
+      },
+      {
+        "expression": "have an odd degree",
+        "school_level": "高中",
+        "explanation_zh": "节点的度为奇数；与之相连的边数不是偶数。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "have an odd degree."
+      },
+      {
+        "expression": "no matter which",
+        "school_level": "高中",
+        "explanation_zh": "无论选择哪条路线；无论选哪条都不能改变原题的结论。",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "no matter which path is chosen"
+      },
+      {
+        "expression": "exactly two",
+        "school_level": "初中",
+        "explanation_zh": "恰好两个度为奇数的节点；不是最多两个。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "exactly two nodes of odd degree"
+      },
+      {
+        "expression": "start and stop in the same location",
+        "school_level": "初中",
+        "explanation_zh": "从同一点出发并回到那里；这里说的是欧拉回路。",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "start and stop in the same location"
+      },
+      {
+        "expression": "it turns out",
+        "school_level": "初中",
+        "explanation_zh": "原来、结果发现；引出后续情况。",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "it turns out"
+      },
+      {
+        "expression": "a seemingly trivial riddle",
+        "school_level": "高中",
+        "explanation_zh": "一道看似简单的谜题；看起来简单不意味着结论显然。",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "the seemingly trivial riddle"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "would have a hard time 表预测一件事难做到",
+        "school_level": "高中",
+        "explanation_zh": "You’d 是 You would，预想在今天的地图上不容易找到旧地名。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "You'd have a hard time finding"
+      },
+      {
+        "point_name": "现在完成时表已产生的影响",
+        "school_level": "初中",
+        "explanation_zh": "has made 表地理特征让这座城在数学上变得著名并影响到叙述时。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "has made it one of the most famous cities"
+      },
+      {
+        "point_name": "地点短语位于句首可用倒装",
+        "school_level": "高中",
+        "explanation_zh": "At the center 前置，后面 were 在主语 two large islands 之前。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "At the center were two large islands."
+      },
+      {
+        "point_name": "一般过去时被动语态",
+        "school_level": "初中",
+        "explanation_zh": "were connected 表当时被连在一处；by seven bridges 说明连接方式。",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007"
+        ],
+        "surface": "were connected to each other and to the river banks by seven bridges."
+      },
+      {
+        "point_name": "who 引出补充人物信息的关系从句",
+        "school_level": "高中",
+        "explanation_zh": "who 修饰先前的 mathematician；时间状语 later 说明后来成为市长。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "who later became the mayor of a nearby town"
+      },
+      {
+        "point_name": "grow 作连系动词表示逐渐变化",
+        "school_level": "初中",
+        "explanation_zh": "grew obsessed 表渐渐着迷，而不是身体长大。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "grew obsessed with these islands and bridges."
+      },
+      {
+        "point_name": "which 加名词询问选择",
+        "school_level": "初中",
+        "explanation_zh": "Which route 问多条路线中哪一条合适。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "Which route would allow"
+      },
+      {
+        "point_name": "without 后接动词 ing",
+        "school_level": "初中",
+        "explanation_zh": "without crossing 表“不重复走过”的限制。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "without crossing any of them more than once?"
+      },
+      {
+        "point_name": "动词 ing 短语可作句子主语",
+        "school_level": "初中",
+        "explanation_zh": "attempting to explain why 是主语，也就是尝试解释这件事。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "attempting to explain why led"
+      },
+      {
+        "point_name": "the more... the more 表两个变化相关",
+        "school_level": "高中",
+        "explanation_zh": "越反复思考，就越觉得这里可能有道理。",
+        "cue_ids": [
+          "cue_00028",
+          "cue_00029"
+        ],
+        "surface": "the more he wrestled with it, the more it seemed"
+      },
+      {
+        "point_name": "关系从句 that 作主语",
+        "school_level": "高中",
+        "explanation_zh": "that did not quite exist yet 用来限定当时还未成形的概念。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "that did not quite exist yet"
+      },
+      {
+        "point_name": "过去分词后置修饰路线",
+        "school_level": "高中",
+        "explanation_zh": "taken 修饰 route，这里指进入和离开之间所走的路线。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "the route taken between entering an island"
+      },
+      {
+        "point_name": "with 加名词和过去分词",
+        "school_level": "高中",
+        "explanation_zh": "陆地被表示为点是简化地图的伴随情况；represented 有被动语义。",
+        "cue_ids": [
+          "cue_00036",
+          "cue_00037"
+        ],
+        "surface": "with each of the four landmasses represented as a single point"
+      },
+      {
+        "point_name": "to 不定式表示画边的用途",
+        "school_level": "初中",
+        "explanation_zh": "to represent… 说明画线是为了表示桥，不代表距离。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "to represent the bridges."
+      },
+      {
+        "point_name": "allow 加宾语和 to 不定式",
+        "school_level": "初中",
+        "explanation_zh": "allows us to count 表使我们能够数出某物。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "allows us to easily count the degrees"
+      },
+      {
+        "point_name": "once 作为连词表示在条件满足后",
+        "school_level": "高中",
+        "explanation_zh": "一到中间陆块，就需要走另一条边离开；非“曾经”的副词用法。",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "once travelers arrive onto a landmass"
+      },
+      {
+        "point_name": "to and from 对照两个方向",
+        "school_level": "初中",
+        "explanation_zh": "to 表进入，from 表离开；用在这里有助理解边成对出现。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "leading to and from each node"
+      },
+      {
+        "point_name": "it 充当形式主语的说明句",
+        "school_level": "高中",
+        "explanation_zh": "it becomes apparent 中 it 是形式主语；真正的内容在 that 从句。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "it becomes apparent that all four nodes have an odd degree."
+      },
+      {
+        "point_name": "no matter which 引出让步条件",
+        "school_level": "高中",
+        "explanation_zh": "无论挑哪条路线，走遍全部桥就会有桥重复，原图有四个奇度节点。",
+        "cue_ids": [
+          "cue_00053",
+          "cue_00054"
+        ],
+        "surface": "no matter which path is chosen, at some point, a bridge will have to be crossed twice."
+      },
+      {
+        "point_name": "that 从句说明路径的定义",
+        "school_level": "高中",
+        "explanation_zh": "规定 path 必须恰好经过每条边一次，不能把 edge 换成 node。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "that visits each edge only once"
+      },
+      {
+        "point_name": "only 放在条件之前表示限定",
+        "school_level": "初中",
+        "explanation_zh": "only possible in one of two scenarios 把可能的情况限为两种；完整条件还要求带边的部分连通。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "is only possible in one of two scenarios."
+      },
+      {
+        "point_name": "现在分词作补充说明",
+        "school_level": "高中",
+        "explanation_zh": "meaning 后解释恰好两个奇度节点就意味着其余为偶数度。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "meaning all the rest are even."
+      },
+      {
+        "point_name": "will 后并列两个动词原形",
+        "school_level": "初中",
+        "explanation_zh": "will 同时管 start 和 stop；两个动作发生同一位置。",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "will start and stop in the same location"
+      },
+      {
+        "point_name": "called 过去分词后置说明名称",
+        "school_level": "高中",
+        "explanation_zh": "called… 用来给某个概念命名；图论里如果起终点相同且走遍边，就是欧拉回路。",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "called a Eulerian circuit."
+      },
+      {
+        "point_name": "while 表让步而非同时",
+        "school_level": "高中",
+        "explanation_zh": "承认旧布局已消失，但人们仍记得提出的问题。",
+        "cue_ids": [
+          "cue_00075",
+          "cue_00076"
+        ],
+        "surface": "while Königsberg and her seven bridges may not be around anymore, they will be remembered"
+      }
+    ]
+  }
+}
