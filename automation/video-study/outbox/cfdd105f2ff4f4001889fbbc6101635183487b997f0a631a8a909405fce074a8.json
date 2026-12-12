@@ -1,0 +1,1980 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cfdd105f2ff4f4001889fbbc6101635183487b997f0a631a8a909405fce074a8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p135",
+      "title_zh": "什么是海森堡不确定性原理？",
+      "title_en": "What Is the Heisenberg Uncertainty Principle?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 284,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=135",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 135
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/rtjyjplj.json",
+        "sha256": "af769eca28d6ff24f4208a4ceae378ddc760a0850f685823b2207b3018a1326f",
+        "count": 82
+      },
+      "zh": {
+        "url": "https://u.pone.rs/koabctqk.json",
+        "sha256": "510061956f792f989869c930644b8657c1f8670c248aa6cd7bc2b06f4c59ba67",
+        "count": 83
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cfdd105f2ff4f4001889fbbc6101635183487b997f0a631a8a909405fce074a8",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p135",
+  "source_sha256": "e9cf9be2a0d9d127c3867f17b3919365cd7adb42d8ae8cb2fd3477d98b8d3725",
+  "title_zh": "什么是海森堡不确定性原理？",
+  "title_en": "What Is the Heisenberg Uncertainty Principle?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "principle",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "基本原理；这里不是个人的处世原则",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "Principle"
+    },
+    {
+      "id": "w02",
+      "lemma": "position",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "位置；不是工作岗位",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "position"
+    },
+    {
+      "id": "w03",
+      "lemma": "metaphor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "隐喻；把一个领域里的概念借来说明另一个领域",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "metaphor"
+    },
+    {
+      "id": "w04",
+      "lemma": "measurement",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "测量；学术概念不限于仪器精度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "measurement"
+    },
+    {
+      "id": "w05",
+      "lemma": "particle",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "粒子；本课用粒子图景和波图景比较",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "particle"
+    },
+    {
+      "id": "w06",
+      "lemma": "probability",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "概率、可能程度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "probability"
+    },
+    {
+      "id": "w07",
+      "lemma": "wavelength",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "波长；同类相邻波峰或波谷的距离",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "wavelength"
+    },
+    {
+      "id": "w08",
+      "lemma": "momentum",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "动量；主体内容讨论它与位置之间的关系，不应换成一般的速率；字幕后文 momenta 是其复数",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "momentum"
+    },
+    {
+      "id": "w09",
+      "lemma": "region",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "区域、范围；这里是图中的一部分",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00053",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "surface": "regions"
+    },
+    {
+      "id": "w10",
+      "lemma": "wave packet",
+      "type": "phrase",
+      "pos": "n.",
+      "meaning_zh": "波包；由多个波叠加，在一定区域较集中的波形模型",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "wave packet"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "explanation_zh": "where 引导定语从句，修饰前面的 places，说明这些地方的情形。",
+      "pattern": "地点名词 + where + 主语 + 谓语"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "explanation_zh": "if 先说明在模型中持续加入波的条件，主句说可能形成的结果。",
+      "pattern": "If + 条件从句，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w05",
+        "w06",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w05",
+          "en": "particle",
+          "zh": "粒子；本课用粒子图景和波图景比较"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "probability",
+          "zh": "概率、可能程度"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "wavelength",
+          "zh": "波长；同类相邻波峰或波谷的距离"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "momentum",
+          "zh": "动量；主体内容讨论它与位置之间的关系，不应换成一般的速率；字幕后文 momenta 是其复数"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "用一个比单一平面波更窄的波包定位，会发生什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "位置和动量都变得完全确定"
+        },
+        {
+          "id": "B",
+          "text": "完全不能讨论任何位置范围"
+        },
+        {
+          "id": "C",
+          "text": "位置分布可以更集中，但动量分布会更宽"
+        },
+        {
+          "id": "D",
+          "text": "把一切波长都变成完全相同就能消除所有不确定性"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "演讲在第71至75句比较位置与动量的分布宽度；位置越集中，动量就不能同时任意精确。这里正式讨论的是动量，不只是物体运动快慢。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "为什么不能把不确定性单纯归咎于仪器不够精确？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为演讲只讨论体育评论"
+        },
+        {
+          "id": "B",
+          "text": "因为位置与动量的限制是量子态的内在性质"
+        },
+        {
+          "id": "C",
+          "text": "因为只要测得足够快，两个量就必然都精确"
+        },
+        {
+          "id": "D",
+          "text": "因为标准物理量都可以不用测量"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "讲者对比 measuring well or badly 和 inevitable result。不确定性并非仪器误差；位置与动量的分布由量子态本身决定。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "回声"
+        },
+        {
+          "id": "B",
+          "text": "速度"
+        },
+        {
+          "id": "C",
+          "text": "隐喻"
+        },
+        {
+          "id": "D",
+          "text": "误差"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "metaphor 指用一个概念来形容另一个领域的事物。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "metaphor",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "proximity"
+        },
+        {
+          "id": "B",
+          "text": "probability"
+        },
+        {
+          "id": "C",
+          "text": "possibility"
+        },
+        {
+          "id": "D",
+          "text": "popularity"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "probability 说一件事发生的概率。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We can represent this by a graph\nshowing the probability of finding",
+        "answer": "probability",
+        "start_char": 45,
+        "end_char": 56
+      },
+      "clip": {
+        "start_ms": 61860,
+        "end_ms": 65290
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "reasons"
+        },
+        {
+          "id": "B",
+          "text": "visions"
+        },
+        {
+          "id": "C",
+          "text": "regions"
+        },
+        {
+          "id": "D",
+          "text": "seasons"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "regions 指图里不同的区域。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The result has regions where\nwe see waves",
+        "answer": "regions",
+        "start_char": 15,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 175820,
+        "end_ms": 178280
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The distance from one peak to the next is the ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "position"
+        },
+        {
+          "id": "B",
+          "text": "particle"
+        },
+        {
+          "id": "C",
+          "text": "measurement"
+        },
+        {
+          "id": "D",
+          "text": "wavelength"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "相邻两个波峰的距离叫波长。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We marked the places ___ the peaks line up.",
+      "options": [
+        {
+          "id": "A",
+          "text": "why"
+        },
+        {
+          "id": "B",
+          "text": "whose"
+        },
+        {
+          "id": "C",
+          "text": "where"
+        },
+        {
+          "id": "D",
+          "text": "which"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "从句主语和动词完整，where 说明在这些地方发生什么。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "___ we add more waves, which part of the pattern will change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "If"
+        },
+        {
+          "id": "B",
+          "text": "Where"
+        },
+        {
+          "id": "C",
+          "text": "Which"
+        },
+        {
+          "id": "D",
+          "text": "Whose"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "If 先提出“加入更多波”的条件，然后问结果。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "wavelength：波长；同类相邻波峰或波谷的距离。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "wavelength",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "wavelength",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 wavelength 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "波长；同类相邻波峰或波谷的距离"
+        },
+        {
+          "id": "B",
+          "text": "基本原理；这里不是个人的处世原则"
+        },
+        {
+          "id": "C",
+          "text": "位置；不是工作岗位"
+        },
+        {
+          "id": "D",
+          "text": "隐喻；把一个领域里的概念借来说明另一个领域"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "wavelength：波长；同类相邻波峰或波谷的距离。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "海森堡不确定性原理是少数",
+    "cue_00002": "从量子物理进入大众文化的概念之一。",
+    "cue_00003": "它说，你不能同时知道同一个物体的精确位置",
+    "cue_00004": "和精确速度（本课随后用更准确的术语“动量”）；它也被用作各种隐喻，",
+    "cue_00005": "从文学评论到体育解说都可能听到。",
+    "cue_00006": "人们常把不确定性解释成测量带来的结果：",
+    "cue_00007": "测位置会改变速度，反过来也是如此。",
+    "cue_00008": "但真正的原因要深得多，也更令人惊讶。",
+    "cue_00009": "不确定性原理之所以成立，是因为量子对象",
+    "cue_00010": "既有类似粒子的性质，也有类似波的性质。",
+    "cue_00011": "在量子力学里，讨论同一对象同时具有精确位置和精确动量，",
+    "cue_00012": "不能照搬经典力学的直觉。",
+    "cue_00013": "为了理解这一点，",
+    "cue_00014": "我们得先想想什么叫表现得像粒子，什么叫表现得像波。",
+    "cue_00015": "在讲者的理想示意里，粒子在某一时刻只占一个位置。",
+    "cue_00016": "我们可画一张表示概率的图，",
+    "cue_00017": "图像像尖峰，表示在某处找到该物体的概率；",
+    "cue_00018": "在那个位置是百分之百，其他位置是零。",
+    "cue_00019": "相比之下，波是传播到空间各处的扰动，",
+    "cue_00020": "就像扩散到池塘表面的涟漪。",
+    "cue_00021": "我们可以辨认整体波形的特征，",
+    "cue_00022": "其中很重要的一个是波长，",
+    "cue_00023": "也就是相邻两个波峰之间的距离，",
+    "cue_00024": "或者相邻两个波谷之间的距离。",
+    "cue_00025": "但是，不能把这个波指派到唯一的位置。",
+    "cue_00026": "它可能出现在许多不同的位置。",
+    "cue_00027": "波长在量子物理中很重要，",
+    "cue_00028": "因为物体的波长与它的动量有关，",
+    "cue_00029": "这里的动量可理解为质量乘以速度。",
+    "cue_00030": "运动快的物体有很大的动量，",
+    "cue_00031": "对应的波长很短。",
+    "cue_00032": "即使运动不快，重物也可能有较大的动量，",
+    "cue_00033": "同样对应很短的波长。",
+    "cue_00034": "所以日常物体的波动性不易察觉。",
+    "cue_00035": "比方说，把一颗棒球抛到空中，",
+    "cue_00036": "演讲给出约十亿分之一再除以两个万亿的米数作量级示意，",
+    "cue_00037": "小到无法用来观察棒球的波动性。",
+    "cue_00038": "不过，原子或电子等微小对象，",
+    "cue_00039": "可以有足够长的波长，能够在物理实验中测量。",
+    "cue_00040": "因此，有一个理想的单一波时，可以算出它的波长，",
+    "cue_00041": "也就知道动量，但不能把它定位到某一点。",
+    "cue_00042": "在相反的理想极限里，可以把粒子的位置定得非常准，",
+    "cue_00043": "却没有单一的波长可用来确定动量。",
+    "cue_00044": "要描述兼有一定位置范围和动量范围的粒子，",
+    "cue_00045": "就要把两个示意结合起来，",
+    "cue_00046": "画出有波、却只集中在一个较小区域的图。",
+    "cue_00047": "怎么做到呢？",
+    "cue_00048": "把不同波长的波合在一起，",
+    "cue_00049": "这意味着量子对象可能有不同的动量值。",
+    "cue_00050": "把两列波相加，会看到有些地方",
+    "cue_00051": "波峰对齐，形成更大的波动，",
+    "cue_00052": "另一些地方，一列波的峰与另一列波的谷叠在一起。",
+    "cue_00053": "形成的图里，有些区域看得见波，",
+    "cue_00054": "中间隔着振幅接近零的区域。",
+    "cue_00055": "如果再加上一列波，",
+    "cue_00056": "波相互抵消的区间会变大。",
+    "cue_00057": "加入第四列后，这个区间进一步变大，波动明显的区间变窄。",
+    "cue_00058": "继续叠加，可以形成一个波包，",
+    "cue_00059": "它在较小区域内呈现出明显的波动。",
+    "cue_00060": "这样的模型兼有波和粒子的特征，",
+    "cue_00061": "但要做到这一点，我们牺牲了一些确定性，",
+    "cue_00062": "位置和动量两方面都是如此。",
+    "cue_00063": "可能的位置并不局限在一个点上。",
+    "cue_00064": "在靠近某个范围内找到它的概率较大，",
+    "cue_00065": "该范围围绕着波包的中心。",
+    "cue_00066": "而波包是许多列波相加形成的，",
+    "cue_00067": "所以有一定概率测到的动量",
+    "cue_00068": "对应其中任何一个波的动量。",
+    "cue_00069": "于是，位置和动量都存在不确定性，",
+    "cue_00070": "并且这两种不确定性有关联。",
+    "cue_00071": "若想把位置的不确定范围缩小，",
+    "cue_00072": "也就是让波包更窄，就需要叠加更多不同的波，",
+    "cue_00073": "动量分布范围就会变宽。",
+    "cue_00074": "若要让动量更明确定下来，波包就需要更宽，",
+    "cue_00075": "位置的不确定范围也就变大。",
+    "cue_00076": "这就是海森堡不确定性原理，",
+    "cue_00077": "由德国物理学家维尔纳·海森堡在1927年最先提出。",
+    "cue_00078": "这种不确定性并不是测量水平好坏的问题，",
+    "cue_00079": "而与对象同时呈现的粒子和波的性质有关。",
+    "cue_00080": "不确定性原理并不只是实际测量条件的限制，",
+    "cue_00081": "它限制了同一量子态能同时具备的两种精确性质，",
+    "cue_00082": "这种限制来自量子世界本身的基本结构。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 135,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "uncertainty",
+        "cefr": "B2",
+        "ipa": "/ʌnˈsɜːrtənti/",
+        "pos": "n.",
+        "meaning_zh": "不确定性；此处特指位置和动量各自分布的宽度，不只是心里没把握",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Uncertainty"
+      },
+      {
+        "lemma": "principle",
+        "cefr": "B2",
+        "ipa": "/ˈprɪnsəpəl/",
+        "pos": "n.",
+        "meaning_zh": "基本原理；这里不是个人的处世原则",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Principle"
+      },
+      {
+        "lemma": "handful",
+        "cefr": "B2",
+        "ipa": "/ˈhændfʊl/",
+        "pos": "n.",
+        "meaning_zh": "少数；a handful of 比喻数目不多",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "handful"
+      },
+      {
+        "lemma": "quantum",
+        "cefr": "C1",
+        "ipa": "/ˈkwɑːntəm/",
+        "pos": "adj.",
+        "meaning_zh": "量子的；用于讨论微观对象等的物理理论",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "quantum"
+      },
+      {
+        "lemma": "expand",
+        "cefr": "B1",
+        "ipa": "/ɪkˈspænd/",
+        "pos": "v.",
+        "meaning_zh": "扩展到；这里是一个观点走出专业领域",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "expand"
+      },
+      {
+        "lemma": "simultaneously",
+        "cefr": "C1",
+        "ipa": "/ˌsaɪməlˈteɪniəsli/",
+        "pos": "adv.",
+        "meaning_zh": "同时地；强调同一时间知道两方面",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "simultaneously"
+      },
+      {
+        "lemma": "exact",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈzækt/",
+        "pos": "adj.",
+        "meaning_zh": "精确的；在此不是大概位置",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "exact"
+      },
+      {
+        "lemma": "position",
+        "cefr": "A2",
+        "ipa": "/pəˈzɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "位置；不是工作岗位",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "position"
+      },
+      {
+        "lemma": "metaphor",
+        "cefr": "B2",
+        "ipa": "/ˈmetəfɔːr/",
+        "pos": "n.",
+        "meaning_zh": "隐喻；把一个领域里的概念借来说明另一个领域",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "metaphor"
+      },
+      {
+        "lemma": "literary",
+        "cefr": "C1",
+        "ipa": "/ˈlɪtəreri/",
+        "pos": "adj.",
+        "meaning_zh": "文学的；修饰文学评论",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "literary"
+      },
+      {
+        "lemma": "criticism",
+        "cefr": "B2",
+        "ipa": "/ˈkrɪtɪsɪzəm/",
+        "pos": "n.",
+        "meaning_zh": "评论或批评；文学评论不一定是指责",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "criticism"
+      },
+      {
+        "lemma": "commentary",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmənteri/",
+        "pos": "n.",
+        "meaning_zh": "解说或评论；这里指体育赛事实况解说",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "commentary"
+      },
+      {
+        "lemma": "measurement",
+        "cefr": "B2",
+        "ipa": "/ˈmeʒərmənt/",
+        "pos": "n.",
+        "meaning_zh": "测量；学术概念不限于仪器精度",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "measurement"
+      },
+      {
+        "lemma": "origin",
+        "cefr": "B2",
+        "ipa": "/ˈɔːrɪdʒɪn/",
+        "pos": "n.",
+        "meaning_zh": "来源、起因；指不确定性的根源",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "origin"
+      },
+      {
+        "lemma": "behave",
+        "cefr": "B1",
+        "ipa": "/bɪˈheɪv/",
+        "pos": "v.",
+        "meaning_zh": "表现得如何；不是说物体很听话",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "behaves"
+      },
+      {
+        "lemma": "particle",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːrtɪkəl/",
+        "pos": "n.",
+        "meaning_zh": "粒子；本课用粒子图景和波图景比较",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "particle"
+      },
+      {
+        "lemma": "wave",
+        "cefr": "A2",
+        "ipa": "/weɪv/",
+        "pos": "n.",
+        "meaning_zh": "波；这里不是挥手",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "wave"
+      },
+      {
+        "lemma": "instant",
+        "cefr": "B2",
+        "ipa": "/ˈɪnstənt/",
+        "pos": "n.",
+        "meaning_zh": "瞬间、时刻",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "instant"
+      },
+      {
+        "lemma": "represent",
+        "cefr": "B1",
+        "ipa": "/ˌreprɪˈzent/",
+        "pos": "v.",
+        "meaning_zh": "表示、用某种图示来表现",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "represent"
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑːbəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "概率、可能程度",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "probability"
+      },
+      {
+        "lemma": "particular",
+        "cefr": "B1",
+        "ipa": "/pərˈtɪkjələr/",
+        "pos": "adj.",
+        "meaning_zh": "特定的；强调某一处",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "particular"
+      },
+      {
+        "lemma": "spike",
+        "cefr": "C1",
+        "ipa": "/spaɪk/",
+        "pos": "n.",
+        "meaning_zh": "尖峰；这里指图形陡然升高的位置",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "spike"
+      },
+      {
+        "lemma": "specific",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "pos": "adj.",
+        "meaning_zh": "具体、特定的",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "specific"
+      },
+      {
+        "lemma": "disturbance",
+        "cefr": "C1",
+        "ipa": "/dɪˈstɜːrbəns/",
+        "pos": "n.",
+        "meaning_zh": "扰动；这里指能在空间中传播的波形变化",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "disturbances"
+      },
+      {
+        "lemma": "ripple",
+        "cefr": "B2",
+        "ipa": "/ˈrɪpəl/",
+        "pos": "n.",
+        "meaning_zh": "涟漪、水面上的小波纹",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "ripples"
+      },
+      {
+        "lemma": "surface",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrfɪs/",
+        "pos": "n.",
+        "meaning_zh": "表面；此处是水面",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "surface"
+      },
+      {
+        "lemma": "identify",
+        "cefr": "B1",
+        "ipa": "/aɪˈdentɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "辨认，确定有什么特征",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "identify"
+      },
+      {
+        "lemma": "feature",
+        "cefr": "B1",
+        "ipa": "/ˈfiːtʃər/",
+        "pos": "n.",
+        "meaning_zh": "特征，易辨认的特点",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "features"
+      },
+      {
+        "lemma": "pattern",
+        "cefr": "B1",
+        "ipa": "/ˈpætərn/",
+        "pos": "n.",
+        "meaning_zh": "重复或组织起来的形状；指整体波形",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "pattern"
+      },
+      {
+        "lemma": "wavelength",
+        "cefr": "C1",
+        "ipa": "/ˈweɪvleŋθ/",
+        "pos": "n.",
+        "meaning_zh": "波长；同类相邻波峰或波谷的距离",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "wavelength"
+      },
+      {
+        "lemma": "neighboring",
+        "cefr": "B2",
+        "ipa": "/ˈneɪbərɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "紧挨着的、相邻的",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "neighboring"
+      },
+      {
+        "lemma": "peak",
+        "cefr": "B2",
+        "ipa": "/piːk/",
+        "pos": "n.",
+        "meaning_zh": "波峰、波形的高点",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "peaks"
+      },
+      {
+        "lemma": "valley",
+        "cefr": "A2",
+        "ipa": "/ˈvæli/",
+        "pos": "n.",
+        "meaning_zh": "谷；此处比喻波形的低点",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "valleys"
+      },
+      {
+        "lemma": "assign",
+        "cefr": "B2",
+        "ipa": "/əˈsaɪn/",
+        "pos": "v.",
+        "meaning_zh": "给某物指定；在这里是指定唯一位置",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "assign"
+      },
+      {
+        "lemma": "essential",
+        "cefr": "B1",
+        "ipa": "/ɪˈsenʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "重要且不可缺的",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "essential"
+      },
+      {
+        "lemma": "momentum",
+        "cefr": "C1",
+        "ipa": "/moʊˈmentəm/",
+        "pos": "n.",
+        "meaning_zh": "动量；主体内容讨论它与位置之间的关系，不应换成一般的速率；字幕后文 momenta 是其复数",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "momentum"
+      },
+      {
+        "lemma": "mass",
+        "cefr": "B2",
+        "ipa": "/mæs/",
+        "pos": "n.",
+        "meaning_zh": "质量；在本课的物理语境里不是重量或一群人",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "mass"
+      },
+      {
+        "lemma": "velocity",
+        "cefr": "C1",
+        "ipa": "/vəˈlɑːsəti/",
+        "pos": "n.",
+        "meaning_zh": "速度，物理上带方向；区别于只说快慢的 speed",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "velocity"
+      },
+      {
+        "lemma": "correspond",
+        "cefr": "B2",
+        "ipa": "/ˌkɔːrəˈspɑːnd/",
+        "pos": "v.",
+        "meaning_zh": "对应；说明一个量与另一个量的关系",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "corresponds"
+      },
+      {
+        "lemma": "toss",
+        "cefr": "B1",
+        "ipa": "/tɔːs/",
+        "pos": "v.",
+        "meaning_zh": "轻抛；棒球是说明量级的例子",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "toss"
+      },
+      {
+        "lemma": "tiny",
+        "cefr": "A2",
+        "ipa": "/ˈtaɪni/",
+        "pos": "adj.",
+        "meaning_zh": "极小的",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "tiny"
+      },
+      {
+        "lemma": "detect",
+        "cefr": "B2",
+        "ipa": "/dɪˈtekt/",
+        "pos": "v.",
+        "meaning_zh": "探测或检出，确认有某现象",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "detect"
+      },
+      {
+        "lemma": "atom",
+        "cefr": "B2",
+        "ipa": "/ˈætəm/",
+        "pos": "n.",
+        "meaning_zh": "原子；演讲用来和日常物体比较",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "atoms"
+      },
+      {
+        "lemma": "electron",
+        "cefr": "B2",
+        "ipa": "/ɪˈlektrɑːn/",
+        "pos": "n.",
+        "meaning_zh": "电子",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "electrons"
+      },
+      {
+        "lemma": "pure",
+        "cefr": "B1",
+        "ipa": "/pjʊr/",
+        "pos": "adj.",
+        "meaning_zh": "单一的；pure wave 说理想的单一波形",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "pure"
+      },
+      {
+        "lemma": "thus",
+        "cefr": "B2",
+        "ipa": "/ðʌs/",
+        "pos": "adv.",
+        "meaning_zh": "因此、从而；引出前项信息带来的结果",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "thus"
+      },
+      {
+        "lemma": "graph",
+        "cefr": "A2",
+        "ipa": "/ɡræf/",
+        "pos": "n.",
+        "meaning_zh": "用线条或坐标表示数据和关系的图",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "graph"
+      },
+      {
+        "lemma": "combine",
+        "cefr": "B1",
+        "ipa": "/kəmˈbaɪn/",
+        "pos": "v.",
+        "meaning_zh": "把几个部分合在一起",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "combining"
+      },
+      {
+        "lemma": "possibility",
+        "cefr": "B1",
+        "ipa": "/ˌpɑːsəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "可能发生或取到的情况",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "possibility"
+      },
+      {
+        "lemma": "region",
+        "cefr": "B1",
+        "ipa": "/ˈriːdʒən/",
+        "pos": "n.",
+        "meaning_zh": "区域、范围；这里是图中的一部分",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "regions"
+      },
+      {
+        "lemma": "narrow",
+        "cefr": "A2",
+        "ipa": "/ˈnæroʊ/",
+        "pos": "adj.",
+        "meaning_zh": "窄的；narrower 是比较级",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "narrower"
+      },
+      {
+        "lemma": "wave packet",
+        "cefr": "C2",
+        "ipa": "/ˈweɪv ˌpækɪt/",
+        "pos": "n.",
+        "meaning_zh": "波包；由多个波叠加，在一定区域较集中的波形模型",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "wave packet"
+      },
+      {
+        "lemma": "accomplish",
+        "cefr": "B2",
+        "ipa": "/əˈkɑːmplɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "做到、实现；此处指做到波形既有限定范围又起伏",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "accomplish"
+      },
+      {
+        "lemma": "range",
+        "cefr": "B1",
+        "ipa": "/reɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "范围；指可能找到对象的一段区间",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "range"
+      },
+      {
+        "lemma": "reduce",
+        "cefr": "B1",
+        "ipa": "/rɪˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "减少；这里说令位置分布的范围更小",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "reduce"
+      },
+      {
+        "lemma": "physicist",
+        "cefr": "B2",
+        "ipa": "/ˈfɪzɪsɪst/",
+        "pos": "n.",
+        "meaning_zh": "物理学家",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "physicist"
+      },
+      {
+        "lemma": "inevitable",
+        "cefr": "B2",
+        "ipa": "/ɪˈnevɪtəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "不可避免的；不是工具更好就能消除",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "inevitable"
+      },
+      {
+        "lemma": "practical",
+        "cefr": "B1",
+        "ipa": "/ˈpræktɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "实际操作层面的；这里与理论内在限制作对比",
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "surface": "practical"
+      },
+      {
+        "lemma": "property",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːpərti/",
+        "pos": "n.",
+        "meaning_zh": "性质；不是财产",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "properties"
+      },
+      {
+        "lemma": "fundamental",
+        "cefr": "B2",
+        "ipa": "/ˌfʌndəˈmentəl/",
+        "pos": "adj.",
+        "meaning_zh": "基本且根本的",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "fundamental"
+      },
+      {
+        "lemma": "structure",
+        "cefr": "B1",
+        "ipa": "/ˈstrʌktʃər/",
+        "pos": "n.",
+        "meaning_zh": "结构，即各组成部分组织起来的方式",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "structure"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "a handful of",
+        "school_level": "初中",
+        "explanation_zh": "寥寥几个概念；handful 本义是一把，这里比喻数量少。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "a handful of ideas"
+      },
+      {
+        "expression": "pop culture",
+        "school_level": "高中",
+        "explanation_zh": "大众文化；pop 是 popular 的缩短形式。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "pop culture"
+      },
+      {
+        "expression": "show up as",
+        "school_level": "高中",
+        "explanation_zh": "以隐喻的形式出现；show up 也可用于人露面。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "shows up as a metaphor"
+      },
+      {
+        "expression": "literary criticism",
+        "school_level": "高中",
+        "explanation_zh": "文学评论和分析，不一定是否定或责备。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "literary criticism"
+      },
+      {
+        "expression": "sports commentary",
+        "school_level": "初中",
+        "explanation_zh": "体育比赛解说或评论。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "sports commentary"
+      },
+      {
+        "expression": "as a result of",
+        "school_level": "初中",
+        "explanation_zh": "由于测量而产生；在讲者这里先引述一种常见但不充分的解释。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "as a result of measurement"
+      },
+      {
+        "expression": "vice versa",
+        "school_level": "拓展",
+        "explanation_zh": "反过来也一样；此处把前述量的作用方向反转。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "vice versa"
+      },
+      {
+        "expression": "at the same time",
+        "school_level": "小学",
+        "explanation_zh": "在同一时间；这里可以理解为同一个对象具备两类性质。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "at the same time"
+      },
+      {
+        "expression": "by definition",
+        "school_level": "高中",
+        "explanation_zh": "按照所用定义；这一幅理想图仅用于解释概念。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "by definition"
+      },
+      {
+        "expression": "at any instant in time",
+        "school_level": "高中",
+        "explanation_zh": "在任意一个时刻；强调一时刻而非一段时间。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "at any instant in time"
+      },
+      {
+        "expression": "the probability of finding",
+        "school_level": "高中",
+        "explanation_zh": "找到某对象的概率；of 后接 finding。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "the probability of finding"
+      },
+      {
+        "expression": "everywhere else",
+        "school_level": "初中",
+        "explanation_zh": "其余所有地方；else 表其他。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "everywhere else"
+      },
+      {
+        "expression": "on the other hand",
+        "school_level": "初中",
+        "explanation_zh": "另一方面；用于从粒子图景转到另一种图景。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "on the other hand"
+      },
+      {
+        "expression": "spread out in space",
+        "school_level": "高中",
+        "explanation_zh": "在空间中铺开或延伸。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "spread out in space"
+      },
+      {
+        "expression": "the surface of a pond",
+        "school_level": "小学",
+        "explanation_zh": "池塘的水面；句中是对波如何展开的类比。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "the surface of a pond"
+      },
+      {
+        "expression": "as a whole",
+        "school_level": "高中",
+        "explanation_zh": "作为整体、总体而言；强调看整个波形。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "as a whole"
+      },
+      {
+        "expression": "the distance between",
+        "school_level": "初中",
+        "explanation_zh": "相邻两个波峰之间的距离；也能从同类相邻波谷来量。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "the distance between two neighboring peaks"
+      },
+      {
+        "expression": "assign something a position",
+        "school_level": "高中",
+        "explanation_zh": "给它指定一个位置；这里说不能指定唯一位置。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "assign it a single position"
+      },
+      {
+        "expression": "be related to",
+        "school_level": "高中",
+        "explanation_zh": "与其动量有关；不表示二者相等。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "is related to its momentum"
+      },
+      {
+        "expression": "correspond to",
+        "school_level": "高中",
+        "explanation_zh": "与很短的一段波长相对应。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "corresponds to a very short wavelength"
+      },
+      {
+        "expression": "even if",
+        "school_level": "初中",
+        "explanation_zh": "即使它移动不很快；让步不改变前面的主要说法。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "even if it's not moving very fast"
+      },
+      {
+        "expression": "wave nature",
+        "school_level": "高中",
+        "explanation_zh": "日常物体的波动性质；只是这一性质通常不易观察。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "wave nature of everyday objects"
+      },
+      {
+        "expression": "big enough to measure",
+        "school_level": "初中",
+        "explanation_zh": "足够大，可以测量；enough 放在形容词后。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "big enough to measure"
+      },
+      {
+        "expression": "pure wave",
+        "school_level": "拓展",
+        "explanation_zh": "理想的单一波；有确定波长，但不集中在一点。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "a pure wave"
+      },
+      {
+        "expression": "line up",
+        "school_level": "初中",
+        "explanation_zh": "波峰排齐；此处指高点出现在同处。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "the peaks line up"
+      },
+      {
+        "expression": "fill in",
+        "school_level": "高中",
+        "explanation_zh": "填进或补到波谷所在处；是影片对相消过程的形象说法。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "fill in the valleys"
+      },
+      {
+        "expression": "nothing at all",
+        "school_level": "初中",
+        "explanation_zh": "完全没有；在图中指抵消后看不到明显振动。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "nothing at all"
+      },
+      {
+        "expression": "cancel out",
+        "school_level": "高中",
+        "explanation_zh": "波的效果彼此抵消。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "the waves cancel out"
+      },
+      {
+        "expression": "in one small region",
+        "school_level": "小学",
+        "explanation_zh": "在一个较小范围；不等于只在数学上的一点发生。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "in one small region"
+      },
+      {
+        "expression": "be connected",
+        "school_level": "初中",
+        "explanation_zh": "两类不确定性有关联；并非两个完全独立的问题。",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "the uncertainties are connected"
+      },
+      {
+        "expression": "the Heisenberg Uncertainty Principle",
+        "school_level": "拓展",
+        "explanation_zh": "海森堡不确定性原理；本课以位置和动量这对量为例。",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "the Heisenberg Uncertainty Principle"
+      },
+      {
+        "expression": "a matter of",
+        "school_level": "高中",
+        "explanation_zh": "取决于……的问题；否定说明这不是只靠仪器或操作就能解决的事。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "a matter of measuring well or badly"
+      },
+      {
+        "expression": "be built into",
+        "school_level": "拓展",
+        "explanation_zh": "本身就包含在基本结构中；这里不是人为造进去。",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "built into the fundamental structure"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "one of 加名词复数范围",
+        "school_level": "初中",
+        "explanation_zh": "one 从多个 ideas 中取一个；限定词组 a handful of 说明概念不多。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "one of a handful of ideas"
+      },
+      {
+        "point_name": "频率与方式副词放情态动词之后",
+        "school_level": "高中",
+        "explanation_zh": "never 和 simultaneously 都在 can 与 know 之间，分别限制是否能做到与是否能同时知道。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "you can never simultaneously know"
+      },
+      {
+        "point_name": "from A to B 表涵盖范围",
+        "school_level": "初中",
+        "explanation_zh": "两个领域形成范围对比，表示借用这一隐喻的领域很广。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "from literary criticism to sports commentary"
+      },
+      {
+        "point_name": "be 加过去分词构成被动",
+        "school_level": "初中",
+        "explanation_zh": "is explained 的主语是不确定性，它是被解释的对象。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Uncertainty is often explained"
+      },
+      {
+        "point_name": "动名词短语嵌在名词后",
+        "school_level": "高中",
+        "explanation_zh": "measuring 表测量这一行为；它放在 of 后修饰 act。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "the act of measuring an object's position"
+      },
+      {
+        "point_name": "because 说明成立原因",
+        "school_level": "初中",
+        "explanation_zh": "because 后接完整陈述，介绍为什么有不确定性。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "The Uncertainty Principle exists because"
+      },
+      {
+        "point_name": "both A and B 并列",
+        "school_level": "初中",
+        "explanation_zh": "both 指两项都成立；两个名词同受 like 支配。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "both a particle and a wave"
+      },
+      {
+        "point_name": "what 引导宾语从句",
+        "school_level": "高中",
+        "explanation_zh": "what it means 按陈述语序，在介词 about 后说明思考内容。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "think about what it means"
+      },
+      {
+        "point_name": "现在分词修饰 graph",
+        "school_level": "高中",
+        "explanation_zh": "showing 描述图展现什么，可理解为 that shows。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "a graph showing the probability"
+      },
+      {
+        "point_name": "which 非限制性定语从句",
+        "school_level": "高中",
+        "explanation_zh": "which 补充图形像尖峰这一点，不是在限制某一个地点。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "which looks like a spike"
+      },
+      {
+        "point_name": "过去分词作后置修饰",
+        "school_level": "高中",
+        "explanation_zh": "spread out 描写扰动的分布状态。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "disturbances spread out in space"
+      },
+      {
+        "point_name": "方式副词 clearly 修饰动词",
+        "school_level": "初中",
+        "explanation_zh": "clearly 位于情态动词 can 后，说明怎样辨认。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "can clearly identify"
+      },
+      {
+        "point_name": "which 补充解释波长",
+        "school_level": "高中",
+        "explanation_zh": "which 回指 wavelength，后面用定义补充说明。",
+        "cue_ids": [
+          "cue_00022",
+          "cue_00023"
+        ],
+        "surface": "its wavelength, which is the distance"
+      },
+      {
+        "point_name": "介词 of 后使用 -ing",
+        "school_level": "初中",
+        "explanation_zh": "of 后是 being，不放动词原形；说明概率所对应的情况。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "probability of being"
+      },
+      {
+        "point_name": "一般现在时中 is related",
+        "school_level": "初中",
+        "explanation_zh": "is related to 是说明一般关系的表达。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "wavelength is related to its momentum"
+      },
+      {
+        "point_name": "even if 让步与进行时",
+        "school_level": "高中",
+        "explanation_zh": "even if 设想移动不那么快的情况；is not moving 描写当下的速度状态。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "even if it's not moving very fast"
+      },
+      {
+        "point_name": "why 引出原因后的结论",
+        "school_level": "高中",
+        "explanation_zh": "This 指前面关于波长的解释，why 后说明由此前提可以理解的现象。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "This is why we don't notice"
+      },
+      {
+        "point_name": "too 加形容词加 to 表结果",
+        "school_level": "初中",
+        "explanation_zh": "程度太高而不能做后面的事情；这里是太小而无法检出。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "too tiny to ever detect"
+      },
+      {
+        "point_name": "形容词加 enough 再接不定式",
+        "school_level": "初中",
+        "explanation_zh": "big enough 后的 to measure 表大小达到可测的程度。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "big enough to measure"
+      },
+      {
+        "point_name": "if 设定模型条件",
+        "school_level": "初中",
+        "explanation_zh": "if we have a pure wave 给出理想情况，不是说任何波包都是单一波。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "if we have a pure wave"
+      },
+      {
+        "point_name": "句首不定式表示目的",
+        "school_level": "初中",
+        "explanation_zh": "To get 引出要达到的目标，后面说明采取什么思路。",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "To get a particle with both position and momentum"
+      },
+      {
+        "point_name": "that 在限制性定语从句作主语",
+        "school_level": "初中",
+        "explanation_zh": "that 回指 graph，也是 has 的主语。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "a graph that has waves"
+      },
+      {
+        "point_name": "by 加 -ing 表方式",
+        "school_level": "初中",
+        "explanation_zh": "By combining 回答前面的 how，指出用什么方法。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "By combining waves with different wavelengths"
+      },
+      {
+        "point_name": "where 修饰 places",
+        "school_level": "初中",
+        "explanation_zh": "where 引导定语从句，说明这些位置的特征是波峰对齐。",
+        "cue_ids": [
+          "cue_00050",
+          "cue_00051"
+        ],
+        "surface": "places where the peaks line up"
+      },
+      {
+        "point_name": "分词短语衔接结果",
+        "school_level": "高中",
+        "explanation_zh": "making 承接波峰对齐，说明振幅变大。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "the peaks line up, making a bigger wave"
+      },
+      {
+        "point_name": "过去分词短语修饰区域",
+        "school_level": "高中",
+        "explanation_zh": "separated 描写看得见波的区域被什么隔开。",
+        "cue_ids": [
+          "cue_00053",
+          "cue_00054"
+        ],
+        "surface": "regions where we see waves separated"
+      },
+      {
+        "point_name": "keep 加动词-ing",
+        "school_level": "初中",
+        "explanation_zh": "keep adding 表持续做，不是只添加一次。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "keep adding waves"
+      },
+      {
+        "point_name": "had to 表模型带来的限制",
+        "school_level": "初中",
+        "explanation_zh": "had to lose 描写为了达到这个表示效果不得不付出的代价。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "we had to lose certainty"
+      },
+      {
+        "point_name": "there is 引出概率",
+        "school_level": "初中",
+        "explanation_zh": "There's 是 There is；主语为单数概率名词组。",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "There's a good probability"
+      },
+      {
+        "point_name": "which 引出前句所意味着什么",
+        "school_level": "高中",
+        "explanation_zh": "which 回指用许多波叠加的整件事，而不只一个单词。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "which means there's some probability"
+      },
+      {
+        "point_name": "现在分词后置修饰 momentum",
+        "school_level": "高中",
+        "explanation_zh": "corresponding to ... 说明哪个动量，作用类似 that corresponds to。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "the momentum corresponding to any one of those"
+      },
+      {
+        "point_name": "if you want to 提出目标",
+        "school_level": "初中",
+        "explanation_zh": "if 从句说想达到的条件，主句说明模型中需要的另一项变化。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "If you want to know the momentum better"
+      },
+      {
+        "point_name": "not A but B 转折更正",
+        "school_level": "高中",
+        "explanation_zh": "先否定测量好坏是根源，再给出量子性质的内在解释。",
+        "cue_ids": [
+          "cue_00078",
+          "cue_00079"
+        ],
+        "surface": "isn't a matter of measuring well or badly, but an inevitable result"
+      },
+      {
+        "point_name": "过去分词短语补充前句所说限制",
+        "school_level": "高中",
+        "explanation_zh": "built into 在此补充限制的来源，意思不是人为把限制造进去。",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "built into the fundamental structure"
+      }
+    ]
+  }
+}
