@@ -744,5 +744,171 @@
         "end_char": 36
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb12242-ep11/032471db4e97123e0c83/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "sorry",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的；在这句简短对白里是表达歉意。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "sorry"
+      },
+      {
+        "lemma": "ready",
+        "cefr": "A1",
+        "ipa": "/ˈredi/",
+        "pos": "adj.",
+        "meaning_zh": "准备好的；公主说明已经准备好继续原先的安排。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "ready"
+      },
+      {
+        "lemma": "wedding",
+        "cefr": "A2",
+        "ipa": "/ˈwedɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "婚礼；在这里是故事中原先安排的仪式。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "wedding"
+      },
+      {
+        "lemma": "order",
+        "cefr": "B1",
+        "ipa": "/ˈɔːrdər/",
+        "pos": "n.",
+        "meaning_zh": "命令、交代；在这句中指让公主互相照顾的交代。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "orders"
+      },
+      {
+        "lemma": "meaningless",
+        "cefr": "B2",
+        "ipa": "/ˈmiːnɪŋləs/",
+        "pos": "adj.",
+        "meaning_zh": "没有意义的；加后缀 -less，意为缺少。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "meaningless"
+      },
+      {
+        "lemma": "finish",
+        "cefr": "A1",
+        "ipa": "/ˈfɪnɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "完成；这里是说话者表明她要完成自己的任务。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "finishing"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "I'm sorry",
+        "school_level": "小学",
+        "explanation_zh": "我很抱歉、对不起；适合在日常生活中表达歉意。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "I'm sorry"
+      },
+      {
+        "expression": "be ready to",
+        "school_level": "小学",
+        "explanation_zh": "准备好去……；ready 表已经准备妥当。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "we're ready to go"
+      },
+      {
+        "expression": "go through with",
+        "school_level": "高中",
+        "explanation_zh": "把已经商定的事做下去；不意味着每项决定都不能改变。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "go through with the wedding"
+      },
+      {
+        "expression": "take care of each other",
+        "school_level": "初中",
+        "explanation_zh": "彼此照顾；each other 表示互相做这件事。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "take care of each other"
+      },
+      {
+        "expression": "no matter what it takes",
+        "school_level": "高中",
+        "explanation_zh": "不论需要付出什么；此处是表现人物决心，不用于现实中的冒险建议。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "No matter what it takes"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be 加形容词作表语",
+        "school_level": "小学",
+        "explanation_zh": "sorry 是形容词，I'm 等于 I am，说明说话者的感受。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "I'm sorry"
+      },
+      {
+        "point_name": "ready 加 to do",
+        "school_level": "初中",
+        "explanation_zh": "ready to go through with… 表示准备好继续做这件事；to 后是原形 go。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "ready to go through with the wedding"
+      },
+      {
+        "point_name": "be 加不定式说明内容",
+        "school_level": "初中",
+        "explanation_zh": "to take care of…用来说明交代的具体内容。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "Your orders are to take care of each other"
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "初中",
+        "explanation_zh": "Losing Shang 整体是主语，跟在后面的谓语表明说话者对失去同伴的看法。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "Losing Shang will not be meaningless"
+      },
+      {
+        "point_name": "现在进行时表已经下定的决心",
+        "school_level": "初中",
+        "explanation_zh": "I'm finishing this mission 语气坚决；不是在描述此刻任务已经完成。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "I'm finishing this mission"
+      }
+    ]
   }
 }
