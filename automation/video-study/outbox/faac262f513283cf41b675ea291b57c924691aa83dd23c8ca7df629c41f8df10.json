@@ -869,5 +869,354 @@
         "end_char": 46
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb346648-ep05/012e8cad344379ddfa06/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "window",
+        "cefr": "A1",
+        "ipa": "/ˈwɪndoʊ/",
+        "pos": "n.",
+        "meaning_zh": "窗户；本句用来组成职业称呼 window cleaner",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Window"
+      },
+      {
+        "lemma": "cleaner",
+        "cefr": "A2",
+        "ipa": "/ˈkliːnər/",
+        "pos": "n.",
+        "meaning_zh": "清洁工；此处是提供擦窗服务的人，不是清洁剂",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "cleaner"
+      },
+      {
+        "lemma": "awfully",
+        "cefr": "B2",
+        "ipa": "/ˈɔːfəli/",
+        "pos": "adv.",
+        "meaning_zh": "非常、实在；此处加强 dirty",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "awfully"
+      },
+      {
+        "lemma": "dirty",
+        "cefr": "A1",
+        "ipa": "/ˈdɜːrti/",
+        "pos": "adj.",
+        "meaning_zh": "脏的、不干净的",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "dirty"
+      },
+      {
+        "lemma": "perhaps",
+        "cefr": "A2",
+        "ipa": "/pərˈhæps/",
+        "pos": "adv.",
+        "meaning_zh": "也许；表示还没完全决定",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "Perhaps"
+      },
+      {
+        "lemma": "anyway",
+        "cefr": "A2",
+        "ipa": "/ˈeniweɪ/",
+        "pos": "adv.",
+        "meaning_zh": "即便如此仍然；对方已拒绝，角色却仍想做这是剧情冲突",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "anyway"
+      },
+      {
+        "lemma": "aware",
+        "cefr": "B1",
+        "ipa": "/əˈwer/",
+        "pos": "adj.",
+        "meaning_zh": "知道的、意识到的",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "aware"
+      },
+      {
+        "lemma": "roof",
+        "cefr": "A2",
+        "ipa": "/ruːf/",
+        "pos": "n.",
+        "meaning_zh": "屋顶；本句指人物所在的位置",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "roof"
+      },
+      {
+        "lemma": "premises",
+        "cefr": "C1",
+        "ipa": "/ˈpremɪsɪz/",
+        "pos": "n.",
+        "meaning_zh": "房屋及其附属场地；不是推理里的 premise",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "premises"
+      },
+      {
+        "lemma": "official",
+        "cefr": "B1",
+        "ipa": "/əˈfɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "正式的、得到认可的",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "official"
+      },
+      {
+        "lemma": "position",
+        "cefr": "B1",
+        "ipa": "/pəˈzɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "职务；这里并非物理位置",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "position"
+      },
+      {
+        "lemma": "coat",
+        "cefr": "A1",
+        "ipa": "/koʊt/",
+        "pos": "n.",
+        "meaning_zh": "外套；用颜色区分",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "coat"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "hello, anyone?",
+        "school_level": "小学",
+        "explanation_zh": "你好，有人在吗？Anyone? 是 Is anyone there? 的简短口语说法。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "Hello? Anyone?"
+      },
+      {
+        "expression": "window cleaner",
+        "school_level": "初中",
+        "explanation_zh": "擦窗工；角色是用身份简短说明来意。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Window cleaner."
+      },
+      {
+        "expression": "no, thank you",
+        "school_level": "小学",
+        "explanation_zh": "不用了，谢谢；是礼貌拒绝，应该被尊重。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "No, thank you."
+      },
+      {
+        "expression": "are you sure?",
+        "school_level": "小学",
+        "explanation_zh": "您确定吗？用于确认刚才听到的意思，称呼可省略。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "Are you sure, Colonel?"
+      },
+      {
+        "expression": "I don't care",
+        "school_level": "初中",
+        "explanation_zh": "我不在意、我不管；语气直接，不如 No, thank you 委婉。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "I don't care"
+      },
+      {
+        "expression": "do something anyway",
+        "school_level": "初中",
+        "explanation_zh": "即便如此还是做；them 指窗户，do 依语境表示清理。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "do them anyway"
+      },
+      {
+        "expression": "are you aware?",
+        "school_level": "高中",
+        "explanation_zh": "您是否知道……？用于问对方是否注意到某件事。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "Are you aware"
+      },
+      {
+        "expression": "seem to be doing",
+        "school_level": "初中",
+        "explanation_zh": "看上去正在做某事；说话人根据看到的情形推测。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "seems to be cleaning my windows"
+      },
+      {
+        "expression": "it’s not for me to say",
+        "school_level": "拓展",
+        "explanation_zh": "可能不该由我来评论；说话人先表现出客气，再表达意见。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "it's not for me to say, Colonel"
+      },
+      {
+        "expression": "an official position",
+        "school_level": "高中",
+        "explanation_zh": "正式职务；上校是在质疑该头衔是不是真的。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "an official position"
+      },
+      {
+        "expression": "buy yourself something",
+        "school_level": "初中",
+        "explanation_zh": "给自己买一件东西；yourself 强调买给自己的。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "bought yourself a yellow coat"
+      },
+      {
+        "expression": "sorry",
+        "school_level": "小学",
+        "explanation_zh": "抱歉；是当场道歉的简短说法。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "Sorry."
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "简短疑问句可省略已知内容",
+        "school_level": "初中",
+        "explanation_zh": "Anyone? 是 Is anyone there? 的口语简式，不是对某个人发号施令。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "Hello? Anyone?"
+      },
+      {
+        "point_name": "用 No 和 thank you 构成礼貌拒绝",
+        "school_level": "小学",
+        "explanation_zh": "No 已给出拒绝；thank you 表感谢对方主动提出。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "No, thank you."
+      },
+      {
+        "point_name": "副词放在所修饰的形容词前",
+        "school_level": "初中",
+        "explanation_zh": "awfully 修饰 dirty；they 指上文的窗户。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "They're awfully dirty."
+      },
+      {
+        "point_name": "and 连接两个完整陈述",
+        "school_level": "初中",
+        "explanation_zh": "先说自己不在意，再说明不会付费；第二句仍然有自己的主语和谓语。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "I don't care and I'm not paying."
+      },
+      {
+        "point_name": "进行时否定句表示说话人的当前决定",
+        "school_level": "初中",
+        "explanation_zh": "I'm not paying 在这个对话里传递“这次我不会付钱”的态度。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "I'm not paying."
+      },
+      {
+        "point_name": "will 缩写用于刚想到的打算",
+        "school_level": "初中",
+        "explanation_zh": "I'll 是 I will；perhaps 表还没完全确定。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "Perhaps I'll do them anyway."
+      },
+      {
+        "point_name": "there is 加单数名词表示某处有某物",
+        "school_level": "初中",
+        "explanation_zh": "there’s 是 there is；be 动词跟后面的单数 a bear 对应。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "there's a bear on your roof?"
+      },
+      {
+        "point_name": "seem 后用进行式不定式",
+        "school_level": "高中",
+        "explanation_zh": "to be cleaning 描述说话人推测正在发生的事；用一般式会更偏向习惯。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "He seems to be cleaning my windows."
+      },
+      {
+        "point_name": "for 加人说明谁适合做这件事",
+        "school_level": "高中",
+        "explanation_zh": "for me 给出 to say 的逻辑主语；not 表说话人认为自己不宜评论。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "it's not for me to say"
+      },
+      {
+        "point_name": "is 提到前面构成一般疑问句",
+        "school_level": "小学",
+        "explanation_zh": "陈述句 That is... 改成 Is that... ? 即可询问真伪。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "Is that an official position"
+      },
+      {
+        "point_name": "现在完成时加 just 表刚发生的事",
+        "school_level": "初中",
+        "explanation_zh": "have bought 询问是否刚买了外套，而不要求具体的过去时间。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "have you just bought yourself a yellow coat?"
+      }
+    ]
   }
 }
