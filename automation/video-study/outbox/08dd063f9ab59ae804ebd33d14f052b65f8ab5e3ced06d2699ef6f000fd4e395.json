@@ -1,0 +1,1266 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "08dd063f9ab59ae804ebd33d14f052b65f8ab5e3ced06d2699ef6f000fd4e395",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p273",
+      "title_zh": "杨辉三角里的数学奥秘",
+      "title_en": "The Mathematical Secrets of Pascal’s Triangle",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 290,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=273",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 273
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/wcszvjkz.json",
+        "sha256": "b55ccc8084742725d26b550f311a6a25997c20ea9a980857f275a27ec307925f",
+        "count": 77
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ppgqfhlf.json",
+        "sha256": "59908176b2ed1e1d018b60de6b4d6beb0e5a4096c5d451c78a05ae52b2aae3b7",
+        "count": 77
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "08dd063f9ab59ae804ebd33d14f052b65f8ab5e3ced06d2699ef6f000fd4e395",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p273",
+  "source_sha256": "44967a2547b71d3e621ca429b68ec0903db7e5cbf1ab7c16b775365bb1c53b27",
+  "title_zh": "杨辉三角里的数学奥秘",
+  "title_en": "The Mathematical Secrets of Pascal’s Triangle",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "stack",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一叠；这里把一层层排布的数字比作堆叠。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "stack"
+    },
+    {
+      "id": "w02",
+      "lemma": "generate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "生成；指用一条规则产生后续数字。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "generates"
+    },
+    {
+      "id": "w03",
+      "lemma": "coefficient",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "系数；在多项式里指乘在变量项前的数。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "coefficients"
+    },
+    {
+      "id": "w04",
+      "lemma": "variable",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "变量；例如式子里的 x 或 y。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "variables"
+    },
+    {
+      "id": "w05",
+      "lemma": "power",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "幂；powers of two 是 2 的各次幂。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "powers"
+    },
+    {
+      "id": "w06",
+      "lemma": "diagonal",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "斜列、对角线；在这里指三角形里沿斜向排列的数。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "diagonals"
+    },
+    {
+      "id": "w07",
+      "lemma": "integer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "整数；positive integers 指正整数。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00038",
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "surface": "integers"
+    },
+    {
+      "id": "w08",
+      "lemma": "odd",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "奇数的；这里不是“奇怪的”。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "odd"
+    },
+    {
+      "id": "w09",
+      "lemma": "probability",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "概率；表示某种结果出现的可能性。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00051",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "surface": "probability"
+    },
+    {
+      "id": "w10",
+      "lemma": "randomly",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "随机地；这里指从一组人里随机挑出一支队伍。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "randomly"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "explanation_zh": "that generates it 修饰 pattern，说明这条规律能生成三角形。",
+      "pattern": "名词 + that + 谓语"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "explanation_zh": "if 提出条件，下一句给出展开结果。",
+      "pattern": "If + 条件，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "coefficient",
+          "zh": "系数；在多项式里指乘在变量项前的数。"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "variable",
+          "zh": "变量；例如式子里的 x 或 y。"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "integer",
+          "zh": "整数；positive integers 指正整数。"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "probability",
+          "zh": "概率；表示某种结果出现的可能性。"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "在 x² + 2xy + y² 中，2 修饰的是 xy 这一项。片中怎样称呼这样的数？",
+      "options": [
+        {
+          "id": "A",
+          "text": "系数"
+        },
+        {
+          "id": "B",
+          "text": "行号"
+        },
+        {
+          "id": "C",
+          "text": "对角线"
+        },
+        {
+          "id": "D",
+          "text": "变量"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "coefficient 是系数，即乘在这一项前面的数。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "讲者要给 odd numbers 涂色。如果斜列中有 2、3、4，应该涂哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "三个都涂"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "odd numbers 是奇数；3 是奇数，2 和 4 是偶数。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等式"
+        },
+        {
+          "id": "B",
+          "text": "分数"
+        },
+        {
+          "id": "C",
+          "text": "变量"
+        },
+        {
+          "id": "D",
+          "text": "角度"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "variable 表示变量，在本例中是 x 或 y。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "variable",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "generates"
+        },
+        {
+          "id": "B",
+          "text": "decorates"
+        },
+        {
+          "id": "C",
+          "text": "separates"
+        },
+        {
+          "id": "D",
+          "text": "celebrates"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "generate 指按照规则生成数字。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "First and foremost, there's the pattern\nthat generates it.",
+        "answer": "generates",
+        "start_char": 45,
+        "end_char": 54
+      },
+      "clip": {
+        "start_ms": 46120,
+        "end_ms": 49430
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "regularly"
+        },
+        {
+          "id": "B",
+          "text": "randomly"
+        },
+        {
+          "id": "C",
+          "text": "certainly"
+        },
+        {
+          "id": "D",
+          "text": "rapidly"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "randomly 表示随机地。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Or, if you're randomly\npicking a five-player basketball team",
+        "answer": "randomly",
+        "start_char": 14,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 231490,
+        "end_ms": 235320
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "A fair coin has two equally likely outcomes. The ___ of heads is one half.",
+      "options": [
+        {
+          "id": "A",
+          "text": "variable"
+        },
+        {
+          "id": "B",
+          "text": "integer"
+        },
+        {
+          "id": "C",
+          "text": "probability"
+        },
+        {
+          "id": "D",
+          "text": "coefficient"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "probability 指正面出现的概率。这里已说明硬币是公平的。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "This is the rule ___ gives us the next row.",
+      "options": [
+        {
+          "id": "A",
+          "text": "when"
+        },
+        {
+          "id": "B",
+          "text": "where"
+        },
+        {
+          "id": "C",
+          "text": "why"
+        },
+        {
+          "id": "D",
+          "text": "that"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "that 指 rule，在从句中作 gives 的主语。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "___ you add the numbers in each row, you get a power of two.",
+      "options": [
+        {
+          "id": "A",
+          "text": "If"
+        },
+        {
+          "id": "B",
+          "text": "Until"
+        },
+        {
+          "id": "C",
+          "text": "Although"
+        },
+        {
+          "id": "D",
+          "text": "Unless"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "If 引出运算条件，主句给出对应结果。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "probability：概率；表示某种结果出现的可能性。。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "probability",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "probability",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 probability 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "概率；表示某种结果出现的可能性。"
+        },
+        {
+          "id": "B",
+          "text": "一叠；这里把一层层排布的数字比作堆叠。"
+        },
+        {
+          "id": "C",
+          "text": "生成；指用一条规则产生后续数字。"
+        },
+        {
+          "id": "D",
+          "text": "系数；在多项式里指乘在变量项前的数。"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "probability：概率；表示某种结果出现的可能性。。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "看起来这只是一叠排列整齐的数字，",
+    "cue_00002": "但它其实是一个数学宝库。",
+    "cue_00003": "印度数学家称它为“须弥山之梯”。",
+    "cue_00004": "在伊朗，人们称它为“海亚姆三角”。",
+    "cue_00005": "在中国，人们称它为“杨辉三角”。",
+    "cue_00006": "在许多西方国家，人们称它为“帕斯卡三角”，",
+    "cue_00007": "得名于法国数学家布莱兹·帕斯卡。",
+    "cue_00008": "这个名字似乎有点不公平，因为帕斯卡显然不是最早研究它的人，",
+    "cue_00009": "但他仍作出了许多贡献。",
+    "cue_00010": "它有什么特点，能吸引世界各地的数学家呢？",
+    "cue_00011": "简单地说，里面满是规律和奥秘。",
+    "cue_00012": "首先来看生成这个三角形的规律。",
+    "cue_00013": "从 1 开始，想象它左右各有一个看不见的 0。",
+    "cue_00014": "把相邻的数两两相加，就得到下一行。",
+    "cue_00015": "接着反复这样做。",
+    "cue_00016": "一直算下去，就会得到类似这样的图形。",
+    "cue_00017": "不过，帕斯卡三角可以无限延伸下去。",
+    "cue_00018": "每一行的数，对应于二项式展开的各个系数，",
+    "cue_00019": "二项式写成 (x+y)ⁿ，",
+    "cue_00020": "其中 n 是行号，",
+    "cue_00021": "行号从 0 开始数。",
+    "cue_00022": "把 n 取为 2，再展开，",
+    "cue_00023": "就得到 x² + 2xy + y²。",
+    "cue_00024": "展开之后，各变量项前面的数就是系数，",
+    "cue_00025": "与三角形相应一行的数字相同。",
+    "cue_00026": "n 取 3 时规律也一样，展开是画面上的式子。",
+    "cue_00027": "所以用这个三角形可以又快又方便地查出各项的系数。",
+    "cue_00028": "它的妙处远不止这些。",
+    "cue_00029": "譬如，把每行的数字加起来，",
+    "cue_00030": "就会依次得到 2 的各次幂。",
+    "cue_00031": "也可以把一行里的数字分别乘以十进制位权。",
+    "cue_00032": "比如行号 2 对应 1×1 + 2×10 + 1×100，",
+    "cue_00033": "结果是 121，也就是 11²。",
+    "cue_00034": "按同样规则计算行号 6，看看会得到什么。",
+    "cue_00035": "相加得 1,771,561，也就是 11⁶；其他行同理，有些位要进位。",
+    "cue_00036": "它也有几何应用。",
+    "cue_00037": "观察各条斜列。",
+    "cue_00038": "头两列比较简单：第一列全是 1，第二列从 1 开始列出正整数，",
+    "cue_00039": "这些正整数也常称作自然数；有的约定也把 0 算作自然数。",
+    "cue_00040": "再下一列叫三角形数，",
+    "cue_00041": "因为用相应个数的点，",
+    "cue_00042": "就能排出等边三角形。",
+    "cue_00043": "接下来一列是四面体数。",
+    "cue_00044": "同理，相应个数的小球能堆成四面体。",
+    "cue_00045": "还可以把所有奇数所在的位置涂上颜色。",
+    "cue_00046": "三角形很小时，看不出太明显的规律。",
+    "cue_00047": "但如果加上几千行，",
+    "cue_00048": "着色图案就会显出谢尔宾斯基三角形的分形结构。",
+    "cue_00049": "这个三角形不只是数学艺术品，",
+    "cue_00050": "也相当实用，",
+    "cue_00051": "尤其涉及概率计算，",
+    "cue_00052": "以及组合数学时。",
+    "cue_00053": "假设想计算五个孩子的性别组合，",
+    "cue_00054": "并想知道出现某个组合的概率，",
+    "cue_00055": "例如恰好三个女孩、两个男孩。",
+    "cue_00056": "在这个简化的二项式模型中，假设每次结果独立且两种结果等概率，",
+    "cue_00057": "就对应于“女孩加男孩”的五次幂。",
+    "cue_00058": "于是看行号 5：",
+    "cue_00059": "第一个数对应五个孩子都是女孩，",
+    "cue_00060": "最后一个数对应五个孩子都是男孩。",
+    "cue_00061": "我们要找的是第三个数。",
+    "cue_00062": "把它的值 10 除以这一行所有数的和，",
+    "cue_00063": "得到 10/32，也就是 31.25%。",
+    "cue_00064": "再比如，随机选出五个人组成一支篮球队，",
+    "cue_00065": "候选人共有十二位朋友，",
+    "cue_00066": "能组成多少种不同的五人队伍？",
+    "cue_00067": "按组合数学的说法，就是“十二选五”。",
+    "cue_00068": "可以用画面上的公式来算，",
+    "cue_00069": "也可以直接查行号 12 的第六项，",
+    "cue_00070": "得到答案。",
+    "cue_00071": "帕斯卡三角里的诸多规律，",
+    "cue_00072": "体现了数学里不同结构如何巧妙地交织在一起。",
+    "cue_00073": "时至今日，人们仍从中发现新的规律。",
+    "cue_00074": "影片举了一个例子：数学家找到一种推广方法，",
+    "cue_00075": "可用来处理画面上这样的多项式展开。",
+    "cue_00076": "接下来还能发现什么？",
+    "cue_00077": "那就由你来探索了。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 273,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "neatly",
+        "cefr": "B1",
+        "ipa": "/ˈniːtli/",
+        "pos": "adv.",
+        "meaning_zh": "整整齐齐地；形容数字排列的样子。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "neatly"
+      },
+      {
+        "lemma": "stack",
+        "cefr": "B1",
+        "ipa": "/stæk/",
+        "pos": "n.",
+        "meaning_zh": "一叠；这里把一层层排布的数字比作堆叠。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "stack"
+      },
+      {
+        "lemma": "treasure trove",
+        "cefr": "C1",
+        "ipa": "/ˈtreʒər troʊv/",
+        "pos": "n.",
+        "meaning_zh": "丰富的宝库；比喻这个数字三角形里规律很多。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "treasure trove"
+      },
+      {
+        "lemma": "mathematician",
+        "cefr": "B2",
+        "ipa": "/ˌmæθəməˈtɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "数学家。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "mathematicians"
+      },
+      {
+        "lemma": "staircase",
+        "cefr": "B1",
+        "ipa": "/ˈsterkeɪs/",
+        "pos": "n.",
+        "meaning_zh": "楼梯；这里是名称印度数学传统中的一种比喻。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Staircase"
+      },
+      {
+        "lemma": "contribute",
+        "cefr": "B2",
+        "ipa": "/kənˈtrɪbjuːt/",
+        "pos": "v.",
+        "meaning_zh": "作出贡献；指帕斯卡仍为相关研究做了贡献。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "contribute"
+      },
+      {
+        "lemma": "intrigue",
+        "cefr": "C1",
+        "ipa": "/ɪnˈtriːɡ/",
+        "pos": "v.",
+        "meaning_zh": "引起好奇、吸引注意。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "intrigued"
+      },
+      {
+        "lemma": "generate",
+        "cefr": "B2",
+        "ipa": "/ˈdʒenəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "生成；指用一条规则产生后续数字。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "generates"
+      },
+      {
+        "lemma": "invisible",
+        "cefr": "B1",
+        "ipa": "/ɪnˈvɪzəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "看不见的；这里说把边界外侧想象成零。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "invisible"
+      },
+      {
+        "lemma": "infinitely",
+        "cefr": "C1",
+        "ipa": "/ˈɪnfɪnətli/",
+        "pos": "adv.",
+        "meaning_zh": "无限地；可以继续写，不存在最后一行。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "infinitely"
+      },
+      {
+        "lemma": "coefficient",
+        "cefr": "C1",
+        "ipa": "/ˌkoʊəˈfɪʃənt/",
+        "pos": "n.",
+        "meaning_zh": "系数；在多项式里指乘在变量项前的数。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "coefficients"
+      },
+      {
+        "lemma": "binomial expansion",
+        "cefr": "C1",
+        "ipa": "/baɪˈnoʊmiəl ɪkˈspænʃən/",
+        "pos": "n.",
+        "meaning_zh": "二项式展开；把两项之和的某个整数次幂写成多项式。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "binomial expansion"
+      },
+      {
+        "lemma": "variable",
+        "cefr": "B2",
+        "ipa": "/ˈveriəbəl/",
+        "pos": "n.",
+        "meaning_zh": "变量；例如式子里的 x 或 y。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "variables"
+      },
+      {
+        "lemma": "successive",
+        "cefr": "C1",
+        "ipa": "/səkˈsesɪv/",
+        "pos": "adj.",
+        "meaning_zh": "依次出现的、接续的。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "successive"
+      },
+      {
+        "lemma": "power",
+        "cefr": "B2",
+        "ipa": "/ˈpaʊər/",
+        "pos": "n.",
+        "meaning_zh": "幂；powers of two 是 2 的各次幂。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "powers"
+      },
+      {
+        "lemma": "decimal",
+        "cefr": "B2",
+        "ipa": "/ˈdesəməl/",
+        "pos": "adj.",
+        "meaning_zh": "十进制的；这里按 1、10、100 等位权求和。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "decimal"
+      },
+      {
+        "lemma": "diagonal",
+        "cefr": "B2",
+        "ipa": "/daɪˈæɡənəl/",
+        "pos": "n.",
+        "meaning_zh": "斜列、对角线；在这里指三角形里沿斜向排列的数。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "diagonals"
+      },
+      {
+        "lemma": "integer",
+        "cefr": "B2",
+        "ipa": "/ˈɪntɪdʒər/",
+        "pos": "n.",
+        "meaning_zh": "整数；positive integers 指正整数。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "integers"
+      },
+      {
+        "lemma": "equilateral",
+        "cefr": "C1",
+        "ipa": "/ˌiːkwɪˈlætərəl/",
+        "pos": "adj.",
+        "meaning_zh": "等边的；三边等长。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "equilateral"
+      },
+      {
+        "lemma": "tetrahedron",
+        "cefr": "C2",
+        "ipa": "/ˌtetrəˈhiːdrən/",
+        "pos": "n.",
+        "meaning_zh": "四面体；tetrahedra 是复数形式之一。",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "tetrahedra"
+      },
+      {
+        "lemma": "odd",
+        "cefr": "A2",
+        "ipa": "/ɑːd/",
+        "pos": "adj.",
+        "meaning_zh": "奇数的；这里不是“奇怪的”。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "odd"
+      },
+      {
+        "lemma": "fractal",
+        "cefr": "C1",
+        "ipa": "/ˈfræktəl/",
+        "pos": "n.",
+        "meaning_zh": "分形；这里指有按不同尺度重复呈现的图形结构。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "fractal"
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑːbəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "概率；表示某种结果出现的可能性。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "probability"
+      },
+      {
+        "lemma": "combinatorics",
+        "cefr": "C2",
+        "ipa": "/ˌkɑːmbənəˈtɔːrɪks/",
+        "pos": "n.",
+        "meaning_zh": "组合数学；这里用来计算选择的种数。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "combinatorics"
+      },
+      {
+        "lemma": "randomly",
+        "cefr": "B2",
+        "ipa": "/ˈrændəmli/",
+        "pos": "adv.",
+        "meaning_zh": "随机地；这里指从一组人里随机挑出一支队伍。",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "randomly"
+      },
+      {
+        "lemma": "interwoven",
+        "cefr": "C2",
+        "ipa": "/ˌɪntərˈwoʊvən/",
+        "pos": "adj.",
+        "meaning_zh": "交织的；比喻不同的数学规律彼此关联。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "interwoven"
+      },
+      {
+        "lemma": "polynomial",
+        "cefr": "C1",
+        "ipa": "/ˌpɑːliˈnoʊmiəl/",
+        "pos": "n.",
+        "meaning_zh": "多项式；由多个项相加组成的代数式。",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "polynomials"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be known as",
+        "school_level": "初中",
+        "explanation_zh": "被称为……；这里介绍在西方常见的名称。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "known as Pascal's Triangle"
+      },
+      {
+        "expression": "late to the party",
+        "school_level": "拓展",
+        "explanation_zh": "比别人晚才加入；这里并不是真的说帕斯卡去参加宴会。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "late to the party"
+      },
+      {
+        "expression": "in short",
+        "school_level": "初中",
+        "explanation_zh": "简而言之；用来概括前面的提问。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "In short"
+      },
+      {
+        "expression": "first and foremost",
+        "school_level": "高中",
+        "explanation_zh": "首先而且最重要的是；引出最基本的规则。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "First and foremost"
+      },
+      {
+        "expression": "on either side",
+        "school_level": "初中",
+        "explanation_zh": "在它的两侧各有；此处是边界外侧的两个零。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "on either side of it"
+      },
+      {
+        "expression": "in pairs",
+        "school_level": "小学",
+        "explanation_zh": "两个一组；这里把相邻的数配对相加。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "in pairs"
+      },
+      {
+        "expression": "wind up with",
+        "school_level": "高中",
+        "explanation_zh": "最终会得到；强调重复操作后的结果。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "wind up with something like this"
+      },
+      {
+        "expression": "correspond to",
+        "school_level": "高中",
+        "explanation_zh": "对应于；将某行和相应展开式的系数联系起来。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "corresponds to"
+      },
+      {
+        "expression": "look up",
+        "school_level": "初中",
+        "explanation_zh": "查找；这里指从三角形里直接查出系数。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "look up all of these coefficients"
+      },
+      {
+        "expression": "add up",
+        "school_level": "初中",
+        "explanation_zh": "把数加起来求和。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "add up the numbers"
+      },
+      {
+        "expression": "and so on",
+        "school_level": "小学",
+        "explanation_zh": "等等、依此类推。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "and so on"
+      },
+      {
+        "expression": "shade in",
+        "school_level": "初中",
+        "explanation_zh": "给指定区域涂色；这里给奇数所在的位置着色。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "shade in all of the odd numbers"
+      },
+      {
+        "expression": "when it comes to",
+        "school_level": "高中",
+        "explanation_zh": "说到、涉及……时。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "when it comes to probability"
+      },
+      {
+        "expression": "pick out of",
+        "school_level": "初中",
+        "explanation_zh": "从一组里选出；后面给出候选总人数。",
+        "cue_ids": [
+          "cue_00064",
+          "cue_00065"
+        ],
+        "surface": "picking a five-player basketball team out of a group of twelve friends"
+      },
+      {
+        "expression": "be up to you",
+        "school_level": "初中",
+        "explanation_zh": "由你决定；片末用来鼓励观众继续探索。",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "that's up to you"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "may 加动词原形表示可能",
+        "school_level": "初中",
+        "explanation_zh": "may look like 是看起来可能像；实际情况由下一句转折说明。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "may look like"
+      },
+      {
+        "point_name": "过去分词作前置定语",
+        "school_level": "高中",
+        "explanation_zh": "arranged 表示已经排好，neatly 修饰排列方式。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "a neatly arranged stack of numbers"
+      },
+      {
+        "point_name": "call 加宾语和名称",
+        "school_level": "初中",
+        "explanation_zh": "it 指这个数字三角形，the Staircase… 是称呼。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "called it the Staircase of Mount Meru"
+      },
+      {
+        "point_name": "which 指代前面整件事",
+        "school_level": "高中",
+        "explanation_zh": "which 回指按帕斯卡命名这件事，并补充讲者的评价。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "which seems a bit unfair"
+      },
+      {
+        "point_name": "that 从句说明规律的作用",
+        "school_level": "初中",
+        "explanation_zh": "that generates it 修饰 pattern，说明生成三角形的是哪种规律。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "the pattern that generates it"
+      },
+      {
+        "point_name": "祈使句加 and 表结果",
+        "school_level": "初中",
+        "explanation_zh": "先要求把数字相加，再用 and 连接这样做会得到的结果。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "Add them together in pairs, and you'll generate"
+      },
+      {
+        "point_name": "what 引导名词性从句",
+        "school_level": "高中",
+        "explanation_zh": "what's called… 在 to 后充当介词宾语，指所对应的数学对象。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "corresponds to what's called"
+      },
+      {
+        "point_name": "where 补充数学式中符号含义",
+        "school_level": "高中",
+        "explanation_zh": "where n is… 不是在问地点，而是交代公式里的 n 表示什么。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "where n is the number of the row"
+      },
+      {
+        "point_name": "if 从句与结果",
+        "school_level": "初中",
+        "explanation_zh": "if 提出 n 取 2 的条件；下一行 you get…给出结果。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "if you make n=2 and expand it"
+      },
+      {
+        "point_name": "the same as 表一样",
+        "school_level": "小学",
+        "explanation_zh": "比较展开式里的系数与三角形该行的数字。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "the same as the numbers"
+      },
+      {
+        "point_name": "there are 加复数名词",
+        "school_level": "小学",
+        "explanation_zh": "There are 引出另一些应用，applications 是复数。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "There are also geometric applications"
+      },
+      {
+        "point_name": "how about 引出另一个例子",
+        "school_level": "初中",
+        "explanation_zh": "How about this? 用来转入下一种观察方法。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "how about this"
+      },
+      {
+        "point_name": "of 加动名词说明何事的概率",
+        "school_level": "初中",
+        "explanation_zh": "of having…说明想求的是什么结果的概率。",
+        "cue_ids": [
+          "cue_00054",
+          "cue_00055"
+        ],
+        "surface": "the probability of having"
+      },
+      {
+        "point_name": "would be 加过去分词",
+        "school_level": "高中",
+        "explanation_zh": "would be phrased 是被动，用来说明在组合数学里通常会怎样措辞。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "would be phrased as"
+      },
+      {
+        "point_name": "might 表对未知的猜测",
+        "school_level": "初中",
+        "explanation_zh": "might find next 表示以后也许会发现什么，并非确定预测。",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "What might we find next"
+      }
+    ]
+  }
+}
