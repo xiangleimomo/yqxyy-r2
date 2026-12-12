@@ -814,5 +814,219 @@
         "end_char": 12
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb12242-ep07/97ab8ba66f0d0415df85/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "complete",
+        "cefr": "A2",
+        "ipa": "/kəmˈpliːt/",
+        "pos": "v.",
+        "meaning_zh": "完成；梅在信中说她无法完成这次任务。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "complete"
+      },
+      {
+        "lemma": "mission",
+        "cefr": "B1",
+        "ipa": "/ˈmɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "任务；片中指给公主安排的使命。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "mission"
+      },
+      {
+        "lemma": "realize",
+        "cefr": "B1",
+        "ipa": "/ˈriːəlaɪz/",
+        "pos": "v.",
+        "meaning_zh": "意识到；这里说经过思考才明白。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "realize"
+      },
+      {
+        "lemma": "duty",
+        "cefr": "B1",
+        "ipa": "/ˈduːti/",
+        "pos": "n.",
+        "meaning_zh": "责任；片中角色对自己的责任有不同理解。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "duty"
+      },
+      {
+        "lemma": "discuss",
+        "cefr": "A2",
+        "ipa": "/dɪˈskʌs/",
+        "pos": "v.",
+        "meaning_zh": "讨论；直接接讨论对象 this。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "discussed"
+      },
+      {
+        "lemma": "sacrifice",
+        "cefr": "B2",
+        "ipa": "/ˈsækrəfaɪs/",
+        "pos": "n.",
+        "meaning_zh": "牺牲、舍弃；说话者表达自己对公主责任的看法。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "sacrifice"
+      },
+      {
+        "lemma": "map",
+        "cefr": "A1",
+        "ipa": "/mæp/",
+        "pos": "n.",
+        "meaning_zh": "地图；这里指人物之前用过的那幅地图。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "map"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "come to realize",
+        "school_level": "高中",
+        "explanation_zh": "渐渐意识到；比 realize 更突出思考、发现的过程。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "come to realize"
+      },
+      {
+        "expression": "run away",
+        "school_level": "初中",
+        "explanation_zh": "逃走、离开原处；这里是姐妹看到梅在走开时的反应。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "running away"
+      },
+      {
+        "expression": "what are you thinking",
+        "school_level": "初中",
+        "explanation_zh": "你在想什么；这里是在请对方解释眼前的决定。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "what are you thinking"
+      },
+      {
+        "expression": "be about",
+        "school_level": "小学",
+        "explanation_zh": "关于、关键在于；梅用它纠正姐姐的理解。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "it's not about his heart"
+      },
+      {
+        "expression": "make a sacrifice",
+        "school_level": "高中",
+        "explanation_zh": "作出牺牲；every 把语气加强，是片中姐姐的观点。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "make every sacrifice"
+      },
+      {
+        "expression": "be in charge",
+        "school_level": "初中",
+        "explanation_zh": "负责、主管；问句中是在质问由谁做决定。",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "in charge here"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "cannot 加动词原形",
+        "school_level": "小学",
+        "explanation_zh": "cannot 已表达不能够，complete 不变形。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "I cannot complete this mission"
+      },
+      {
+        "point_name": "现在完成时说明新认识",
+        "school_level": "初中",
+        "explanation_zh": "have come to realize 把此前逐渐形成的认识和现在的决定相连。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "I have come to realize"
+      },
+      {
+        "point_name": "that 引导宾语从句",
+        "school_level": "初中",
+        "explanation_zh": "that 后的内容，说明说话人意识到了什么。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "realize that my duty is to my heart"
+      },
+      {
+        "point_name": "正在发生的动作问句",
+        "school_level": "小学",
+        "explanation_zh": "把 be 动词 are 放在 you 前，再接 doing，询问对方正在做什么。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "What are you doing"
+      },
+      {
+        "point_name": "mine 作名词性物主代词",
+        "school_level": "初中",
+        "explanation_zh": "mine 在这几句中等于 my heart。不用再重复 heart。",
+        "cue_ids": [
+          "cue_00009",
+          "cue_00010"
+        ],
+        "surface": "It's about mine"
+      },
+      {
+        "point_name": "现在完成时回顾已经讨论的事",
+        "school_level": "初中",
+        "explanation_zh": "we've discussed 提醒对方以前谈过此事，说话者认为这与现在有关。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "we've discussed this"
+      },
+      {
+        "point_name": "must 加动词原形",
+        "school_level": "小学",
+        "explanation_zh": "must 后用 make 原形；表示说话者认为义务强，没有在为学生规定现实责任。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "must make every sacrifice"
+      },
+      {
+        "point_name": "who 作主语直接提问",
+        "school_level": "初中",
+        "explanation_zh": "who's 是 who is 的缩写，提问是谁负责，不加 do。",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "who's in charge here"
+      }
+    ]
   }
 }
