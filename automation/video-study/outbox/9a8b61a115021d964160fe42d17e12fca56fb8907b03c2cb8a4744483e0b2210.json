@@ -803,5 +803,372 @@
         "end_char": 24
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb62211-ep15/35e128aa0f97fd7f0cbc/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "leave",
+        "cefr": "A1",
+        "ipa": "/liːv/",
+        "pos": "v.",
+        "meaning_zh": "离开；这里是建议先走",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "leave"
+      },
+      {
+        "lemma": "understand",
+        "cefr": "A1",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "理解、明白；说话人在解释意图",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "understand"
+      },
+      {
+        "lemma": "believe",
+        "cefr": "A1",
+        "ipa": "/bɪˈliːv/",
+        "pos": "v.",
+        "meaning_zh": "相信；believe in 指相信人的能力或品格",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "believed"
+      },
+      {
+        "lemma": "better",
+        "cefr": "A1",
+        "ipa": "/ˈbetər/",
+        "pos": "adj.",
+        "meaning_zh": "更好的；get better 表有进步",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "better"
+      },
+      {
+        "lemma": "help",
+        "cefr": "A1",
+        "ipa": "/help/",
+        "pos": "v.",
+        "meaning_zh": "帮忙；这里说话人解释自己当时的意图",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "help"
+      },
+      {
+        "lemma": "trophy",
+        "cefr": "B1",
+        "ipa": "/ˈtroʊfi/",
+        "pos": "n.",
+        "meaning_zh": "奖杯；trophy 的复数要把 y 改成 ies",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "trophies"
+      },
+      {
+        "lemma": "class",
+        "cefr": "A1",
+        "ipa": "/klæs/",
+        "pos": "n.",
+        "meaning_zh": "课堂；back in class 表回到课堂",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "class"
+      },
+      {
+        "lemma": "after all",
+        "cefr": "B1",
+        "ipa": "/ˌæftər ˈɔːl/",
+        "pos": "adv.",
+        "meaning_zh": "结果还是；让人知道实际情况与原先的想法不同",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "after all"
+      },
+      {
+        "lemma": "crew",
+        "cefr": "B2",
+        "ipa": "/kruː/",
+        "pos": "n.",
+        "meaning_zh": "一伙朋友、同伴；这里不是飞行或船上的工作人员",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "crew"
+      },
+      {
+        "lemma": "team",
+        "cefr": "A1",
+        "ipa": "/tiːm/",
+        "pos": "n.",
+        "meaning_zh": "团队；说话人指与自己一起参赛的人",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "team"
+      },
+      {
+        "lemma": "campus",
+        "cefr": "A2",
+        "ipa": "/ˈkæmpəs/",
+        "pos": "n.",
+        "meaning_zh": "校园；off campus 表校园以外",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "campus"
+      },
+      {
+        "lemma": "ma'am",
+        "cefr": "A2",
+        "ipa": "/mæm/",
+        "pos": "n.",
+        "meaning_zh": "女士；在这里是比较正式的礼貌称呼",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "ma'am"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "we should leave",
+        "school_level": "小学",
+        "explanation_zh": "我们该走了；should 让句子成为建议。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "we should leave"
+      },
+      {
+        "expression": "you don't understand",
+        "school_level": "小学",
+        "explanation_zh": "你还没明白；不一定是在指责对方，语境中提示还要再解释。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "you don't understand"
+      },
+      {
+        "expression": "believe in me",
+        "school_level": "初中",
+        "explanation_zh": "信任我、相信我能做到；区别于只相信一句话的 believe me。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "believed in me"
+      },
+      {
+        "expression": "get better and better",
+        "school_level": "初中",
+        "explanation_zh": "不断进步；重复比较级表示变化继续。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "get better and better"
+      },
+      {
+        "expression": "I just wanted to help",
+        "school_level": "小学",
+        "explanation_zh": "我只是想帮忙；wanted 表以前的意图。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "I just wanted to help."
+      },
+      {
+        "expression": "what was I supposed to do?",
+        "school_level": "初中",
+        "explanation_zh": "那我原本该怎么做？此处是反问。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "what was I supposed to do?"
+      },
+      {
+        "expression": "nice work",
+        "school_level": "小学",
+        "explanation_zh": "干得漂亮；常用来称赞别人刚完成的任务。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "Nice work out there."
+      },
+      {
+        "expression": "look forward to",
+        "school_level": "初中",
+        "explanation_zh": "期待你回课堂；to 在这里是介词，后接 -ing。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "look forward to having you back in class"
+      },
+      {
+        "expression": "be wrong about someone",
+        "school_level": "初中",
+        "explanation_zh": "我以前对你的看法不对；about 引出自己误解的人。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "I was wrong about you"
+      },
+      {
+        "expression": "you're one of us",
+        "school_level": "小学",
+        "explanation_zh": "你现在是我们的一员；us 放在介词 of 后。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "You are one of us now"
+      },
+      {
+        "expression": "hang out",
+        "school_level": "初中",
+        "explanation_zh": "一起玩、一起放松；非正式表达。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "come hang out"
+      },
+      {
+        "expression": "have nothing to do with",
+        "school_level": "高中",
+        "explanation_zh": "与此事无关；表示事情没有涉及某人。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "had nothing to do with it"
+      },
+      {
+        "expression": "what's going on?",
+        "school_level": "小学",
+        "explanation_zh": "出什么事了？可用来询问眼前情况。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "What's going on?"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "should 后接动词原形",
+        "school_level": "小学",
+        "explanation_zh": "should 后用 leave 原形，提出建议。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "we should leave."
+      },
+      {
+        "point_name": "don't 加动词原形表否定",
+        "school_level": "小学",
+        "explanation_zh": "don't 已表示否定，后面用 understand 原形。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "you don't understand."
+      },
+      {
+        "point_name": "转述过去的话常用过去时",
+        "school_level": "高中",
+        "explanation_zh": "said 表过去说过，believed 表当时说的信任；that 在随意说话中可省去。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "You said you believed in me."
+      },
+      {
+        "point_name": "重复比较级表示不断变化",
+        "school_level": "初中",
+        "explanation_zh": "better and better 表越来越好，常接在 get 之后。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "get better and better"
+      },
+      {
+        "point_name": "want 加不定式说明意图",
+        "school_level": "小学",
+        "explanation_zh": "wanted 后用 to help，说明想做什么。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "wanted to help"
+      },
+      {
+        "point_name": "反身代词作动词宾语",
+        "school_level": "初中",
+        "explanation_zh": "yourself 指主语 you 自己；这里强调受到帮助的人就是本人。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "help yourself."
+      },
+      {
+        "point_name": "be supposed to 用于询问原本应做的事",
+        "school_level": "初中",
+        "explanation_zh": "was 表回顾当时情况，to 后接 do 原形。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "what was I supposed to do?"
+      },
+      {
+        "point_name": "look forward to 后接动名词",
+        "school_level": "初中",
+        "explanation_zh": "having 是介词 to 的宾语，不应改作原形 have。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "look forward to having you back in class."
+      },
+      {
+        "point_name": "one of 后接宾格代词",
+        "school_level": "小学",
+        "explanation_zh": "of 后用 us，不用 we；句中 one 指其中一个成员。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "one of us now"
+      },
+      {
+        "point_name": "anytime 引出不限定时间的条件",
+        "school_level": "高中",
+        "explanation_zh": "anytime 等于 whenever，说明想来时随时欢迎。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "Anytime you want to come hang out"
+      },
+      {
+        "point_name": "与某事无关的过去时表达",
+        "school_level": "初中",
+        "explanation_zh": "had 是 have 的过去式；nothing to do with it 是固定结构。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "My team had nothing to do with it."
+      },
+      {
+        "point_name": "what 作进行时里的主语",
+        "school_level": "初中",
+        "explanation_zh": "What's 是 What is，what 在问发生的事，本身作主语。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "What's going on?"
+      }
+    ]
   }
 }
