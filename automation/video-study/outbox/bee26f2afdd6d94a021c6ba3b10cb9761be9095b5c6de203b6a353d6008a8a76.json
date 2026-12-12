@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "bee26f2afdd6d94a021c6ba3b10cb9761be9095b5c6de203b6a353d6008a8a76",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb431580-ep16",
+      "title_zh": "大毛到家了",
+      "title_en": "Everest Is Home",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/20djTLqppfBx5WYA67Y300S6aPD.jpg",
+      "duration_seconds": 5037,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-431580"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/wreoitss.json",
+        "sha256": "d9a6ca776626c7fbca66d1963652b2d2d56fa39a52c6fc5c8b59b74fcf8e3d05",
+        "count": 8
+      },
+      "zh": {
+        "url": "https://u.pone.rs/sbeyodge.json",
+        "sha256": "414b0940a1431cd9f37d8f55fcff39e6c49ac77eae1e76985dab7d2858bcb985",
+        "count": 8
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "bee26f2afdd6d94a021c6ba3b10cb9761be9095b5c6de203b6a353d6008a8a76",
+  "course_id": "vs-film-tmdb431580-ep16",
+  "source_sha256": "402cba9fee122cfca932c41886fdcc1b7d81112e2bf495a77a26978c170ba6e4",
+  "title_zh": "大毛到家了",
+  "title_en": "Everest Is Home",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "finally",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "终于；经过一段时间才达到目标",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "finally"
+    },
+    {
+      "id": "w02",
+      "lemma": "home",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "在家、到家",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "home"
+    },
+    {
+      "id": "w03",
+      "lemma": "believe",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "相信，认为是真的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "believe"
+    },
+    {
+      "id": "w04",
+      "lemma": "journey",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "从一地到另一地的旅程",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "journey's"
+    },
+    {
+      "id": "w05",
+      "lemma": "over",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "结束的；这里不是位置“在……上方”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "over"
+    },
+    {
+      "id": "w06",
+      "lemma": "right",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "正确的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "right"
+    },
+    {
+      "id": "w07",
+      "lemma": "never",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "从不、永不",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "never"
+    },
+    {
+      "id": "w08",
+      "lemma": "forget",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "忘记",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "forget"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "is 后加 not 表示旅程还没有结束。",
+      "pattern": "主语 + be + not"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "I’ll 是 I will，never 放在 will 和动词原形之间。",
+      "pattern": "will + never + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在本集对白里的意思。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w08",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "finally",
+          "zh": "终于；经过一段时间才达到目标"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "journey",
+          "zh": "从一地到另一地的旅程"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "forget",
+          "zh": "忘记"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "right",
+          "zh": "正确的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "大毛听到 We’re finally home。大家这时已经怎样了？",
+      "options": [
+        {
+          "id": "A",
+          "text": "刚决定什么时候出发"
+        },
+        {
+          "id": "B",
+          "text": "总算到家了"
+        },
+        {
+          "id": "C",
+          "text": "正在找地图"
+        },
+        {
+          "id": "D",
+          "text": "才刚认识大毛"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "finally 表示终于，home 指到家。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "角色说 the journey’s over。over 在这儿是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "往上方走"
+        },
+        {
+          "id": "B",
+          "text": "把东西交过来"
+        },
+        {
+          "id": "C",
+          "text": "翻过一座山"
+        },
+        {
+          "id": "D",
+          "text": "结束了"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "journey’s 是 journey is，is over 表示结束。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "忘记"
+        },
+        {
+          "id": "B",
+          "text": "想念"
+        },
+        {
+          "id": "C",
+          "text": "等待"
+        },
+        {
+          "id": "D",
+          "text": "回来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "forget 表示忘记；never forget 就是永远不会忘记。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "forget",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fully"
+        },
+        {
+          "id": "B",
+          "text": "finally"
+        },
+        {
+          "id": "C",
+          "text": "finely"
+        },
+        {
+          "id": "D",
+          "text": "friendly"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "finally 表示经过一段时间后终于到了。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We're finally home, Everest.",
+        "answer": "finally",
+        "start_char": 6,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 4987024,
+        "end_ms": 4988734
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "journal's"
+        },
+        {
+          "id": "B",
+          "text": "joy's"
+        },
+        {
+          "id": "C",
+          "text": "jury's"
+        },
+        {
+          "id": "D",
+          "text": "journey's"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "journey 是一路走来的旅程。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I can't believe the journey's over.",
+        "answer": "journey's",
+        "start_char": 20,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 4997827,
+        "end_ms": 4999453
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I can’t ___ the show is already over. It felt so short!",
+      "options": [
+        {
+          "id": "A",
+          "text": "cover"
+        },
+        {
+          "id": "B",
+          "text": "believe"
+        },
+        {
+          "id": "C",
+          "text": "drive"
+        },
+        {
+          "id": "D",
+          "text": "arrive"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "说话者没想到节目这么快就结束，用 I can’t believe。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The game ___ over yet. Let’s keep watching.",
+      "options": [
+        {
+          "id": "A",
+          "text": "don’t"
+        },
+        {
+          "id": "B",
+          "text": "aren’t"
+        },
+        {
+          "id": "C",
+          "text": "isn’t"
+        },
+        {
+          "id": "D",
+          "text": "doesn’t"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "The game 是单数，用 is，否定缩写是 isn’t。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I’ll never ___ your help.",
+      "options": [
+        {
+          "id": "A",
+          "text": "forget"
+        },
+        {
+          "id": "B",
+          "text": "forgot"
+        },
+        {
+          "id": "C",
+          "text": "forgets"
+        },
+        {
+          "id": "D",
+          "text": "forgetting"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "I’ll 已表示将来，never 之后的 forget 用动词原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "journey：从一地到另一地的旅程。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "journey",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "journey",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 journey 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从一地到另一地的旅程"
+        },
+        {
+          "id": "B",
+          "text": "终于；经过一段时间才达到目标"
+        },
+        {
+          "id": "C",
+          "text": "在家、到家"
+        },
+        {
+          "id": "D",
+          "text": "相信，认为是真的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "journey：从一地到另一地的旅程。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-431580",
+  "series_id": "film-tmdb431580",
+  "series_title_zh": "雪人奇缘",
+  "series_title_en": "Abominable",
+  "episode_number": 16,
+  "segment_start_ms": 4987024,
+  "segment_end_ms": 5036198,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "finally",
+        "cefr": "A2",
+        "ipa": "/ˈfaɪnəli/",
+        "pos": "adv.",
+        "meaning_zh": "终于；经过一段时间才达到目标",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "finally"
+      },
+      {
+        "lemma": "home",
+        "cefr": "A1",
+        "ipa": "/hoʊm/",
+        "pos": "adv.",
+        "meaning_zh": "在家、到家",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "home"
+      },
+      {
+        "lemma": "believe",
+        "cefr": "A1",
+        "ipa": "/bɪˈliːv/",
+        "pos": "v.",
+        "meaning_zh": "相信，认为是真的",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "believe"
+      },
+      {
+        "lemma": "journey",
+        "cefr": "A2",
+        "ipa": "/ˈdʒɜːrni/",
+        "pos": "n.",
+        "meaning_zh": "从一地到另一地的旅程",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "journey's"
+      },
+      {
+        "lemma": "over",
+        "cefr": "A2",
+        "ipa": "/ˈoʊvər/",
+        "pos": "adj.",
+        "meaning_zh": "结束的；这里不是位置“在……上方”",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "over"
+      },
+      {
+        "lemma": "right",
+        "cefr": "A1",
+        "ipa": "/raɪt/",
+        "pos": "adj.",
+        "meaning_zh": "正确的",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "right"
+      },
+      {
+        "lemma": "never",
+        "cefr": "A1",
+        "ipa": "/ˈnevər/",
+        "pos": "adv.",
+        "meaning_zh": "从不、永不",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "never"
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "forget"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be finally home",
+        "school_level": "小学",
+        "explanation_zh": "表示经历一段路程后终于到家了。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "finally home"
+      },
+      {
+        "expression": "I can't believe",
+        "school_level": "初中",
+        "explanation_zh": "这里说没想到旅程结束，表现惊讶或不舍。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "I can't believe"
+      },
+      {
+        "expression": "you’re right",
+        "school_level": "小学",
+        "explanation_zh": "表示同意对方或承认对方说得对。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "You're right"
+      },
+      {
+        "expression": "be not over",
+        "school_level": "小学",
+        "explanation_zh": "表示还没有结束。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "not over"
+      },
+      {
+        "expression": "thank you",
+        "school_level": "小学",
+        "explanation_zh": "用来表达感谢；后面接名字称呼对方。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Thank you"
+      },
+      {
+        "expression": "never forget you",
+        "school_level": "初中",
+        "explanation_zh": "表达会一直记得对方。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "never forget you"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "缩写 we’re 表 we are",
+        "school_level": "小学",
+        "explanation_zh": "主语 we 与 are 合在一起，叙述已经到家的状态。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "We're finally home"
+      },
+      {
+        "point_name": "believe 后接完整分句",
+        "school_level": "初中",
+        "explanation_zh": "the journey’s over 是所相信的内容；中间可省略 that。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "believe the journey's over"
+      },
+      {
+        "point_name": "名词后的 's 是 is 的缩写",
+        "school_level": "初中",
+        "explanation_zh": "over 表结束；journey’s 这里等于 journey is，不是所有格。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "the journey's over"
+      },
+      {
+        "point_name": "be 动词后的否定",
+        "school_level": "小学",
+        "explanation_zh": "在 is 后加 not 表示没有结束。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "It's not over"
+      },
+      {
+        "point_name": "will 配 never 表将来不发生",
+        "school_level": "初中",
+        "explanation_zh": "I’ll 是 I will，never 放在 will 和 forget 之间。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "I'll never forget you"
+      }
+    ]
+  }
+}
