@@ -819,5 +819,278 @@
         "end_char": 25
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb62211-ep17/88d31c6da35485c874cc/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "still",
+        "cefr": "A2",
+        "ipa": "/stɪl/",
+        "pos": "adv.",
+        "meaning_zh": "还，仍然；说人物还留在里面",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "still"
+      },
+      {
+        "lemma": "read",
+        "cefr": "A1",
+        "ipa": "/red/",
+        "pos": "v.",
+        "meaning_zh": "阅读；这里是过去分词，读 /red/，不是原形的 /riːd/",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "read"
+      },
+      {
+        "lemma": "every",
+        "cefr": "A1",
+        "ipa": "/ˈevri/",
+        "pos": "det.",
+        "meaning_zh": "每一本；后面用单数 book",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "every"
+      },
+      {
+        "lemma": "ready",
+        "cefr": "A1",
+        "ipa": "/ˈredi/",
+        "pos": "adj.",
+        "meaning_zh": "准备好的；用于询问是否可以开始",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "ready"
+      },
+      {
+        "lemma": "do",
+        "cefr": "A1",
+        "ipa": "/duː/",
+        "pos": "v.",
+        "meaning_zh": "做；do this 在这里指做到眼前这件事",
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "surface": "do"
+      },
+      {
+        "lemma": "ask",
+        "cefr": "A1",
+        "ipa": "/æsk/",
+        "pos": "v.",
+        "meaning_zh": "问；这里指询问事情的经过",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "ask"
+      },
+      {
+        "lemma": "ruin",
+        "cefr": "B2",
+        "ipa": "/ˈruːɪn/",
+        "pos": "v.",
+        "meaning_zh": "毁坏；角色抱怨自己的门被弄坏",
+        "cue_ids": [
+          "cue_00087"
+        ],
+        "surface": "ruined"
+      },
+      {
+        "lemma": "work",
+        "cefr": "A1",
+        "ipa": "/wɜːrk/",
+        "pos": "v.",
+        "meaning_zh": "做；这里指一直在做自己的项目",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "working"
+      },
+      {
+        "lemma": "semester",
+        "cefr": "B2",
+        "ipa": "/səˈmestər/",
+        "pos": "n.",
+        "meaning_zh": "一学期；用于说明付出了多久",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "semester"
+      },
+      {
+        "lemma": "go",
+        "cefr": "A1",
+        "ipa": "/ɡoʊ/",
+        "pos": "v.",
+        "meaning_zh": "走；搭配 let's 对两人发话",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "go"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "still in there",
+        "school_level": "小学",
+        "explanation_zh": "还在里面；still 强调情况没有改变。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "still in there"
+      },
+      {
+        "expression": "are you ready?",
+        "school_level": "小学",
+        "explanation_zh": "准备好了吗？用来确认对方是否做好准备。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "Are you ready?"
+      },
+      {
+        "expression": "yes, you can",
+        "school_level": "小学",
+        "explanation_zh": "你可以的；用来回应对方说自己做不到。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "Yes, you can."
+      },
+      {
+        "expression": "how did you do this?",
+        "school_level": "初中",
+        "explanation_zh": "你们是怎么做到的？how 问方式，而不是问原因。",
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "surface": "How did you do this?"
+      },
+      {
+        "expression": "don't ask me",
+        "school_level": "小学",
+        "explanation_zh": "别问我；此处角色没有回答对方的问题。",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "Don't ask me."
+      },
+      {
+        "expression": "work on something",
+        "school_level": "初中",
+        "explanation_zh": "花时间做某事；宾语也可以是作业、项目等。",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "working on my door"
+      },
+      {
+        "expression": "all semester",
+        "school_level": "初中",
+        "explanation_zh": "整个学期；all 加时间单位，强调持续了整个时段。",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "all semester"
+      },
+      {
+        "expression": "you two",
+        "school_level": "小学",
+        "explanation_zh": "你们俩；说话人直接称呼两个人。",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "you two"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "still 放在 be 动词后表延续",
+        "school_level": "小学",
+        "explanation_zh": "They're 等于 They are；still 放在 are 后，强调人还在里面。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "They're still in there!"
+      },
+      {
+        "point_name": "现在完成时说明已有经验",
+        "school_level": "初中",
+        "explanation_zh": "have read 强调到说话时已经读过；read 在此为过去分词。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "I have read every book"
+      },
+      {
+        "point_name": "be 动词移到主语前提问",
+        "school_level": "小学",
+        "explanation_zh": "You are ready 变成 Are you ready?，把 are 提到主语前。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "Are you ready?"
+      },
+      {
+        "point_name": "情态动词短答省略重复动作",
+        "school_level": "初中",
+        "explanation_zh": "I can't 和 you can 都省去了上下文已经谈到的动作。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "I can't. -Yes, you can."
+      },
+      {
+        "point_name": "did 提问后接动词原形",
+        "school_level": "初中",
+        "explanation_zh": "did 已标出过去，实义动词用 do，不用 did 或 done。",
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "surface": "How did you do this?"
+      },
+      {
+        "point_name": "don't 构成否定祈使句",
+        "school_level": "小学",
+        "explanation_zh": "Don't 后跟 ask 原形，告诉对方不要问。",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "Don't ask me."
+      },
+      {
+        "point_name": "一般过去时说明已经发生的事",
+        "school_level": "小学",
+        "explanation_zh": "ruined 是过去式，角色在描述已经发生的损坏。",
+        "cue_ids": [
+          "cue_00087"
+        ],
+        "surface": "You ruined our doors!"
+      },
+      {
+        "point_name": "现在完成进行时强调活动持续",
+        "school_level": "高中",
+        "explanation_zh": "I've been working 把整个学期投入的劳动连到眼前这件事，强调过程和持续时间。",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "I've been working on my door all semester!"
+      },
+      {
+        "point_name": "let's 后跟动词原形",
+        "school_level": "小学",
+        "explanation_zh": "Let's 加原形 go；这里对两个人说“跟我走吧”。",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "Let's go, you two."
+      }
+    ]
   }
 }
