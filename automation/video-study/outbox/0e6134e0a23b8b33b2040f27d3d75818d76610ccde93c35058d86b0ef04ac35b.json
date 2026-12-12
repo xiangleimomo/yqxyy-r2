@@ -1,0 +1,1538 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "0e6134e0a23b8b33b2040f27d3d75818d76610ccde93c35058d86b0ef04ac35b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p352",
+      "title_zh": "电脑如何记住信息？",
+      "title_en": "How Computer Memory Works",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 305,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=352",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 352
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lbdrshub.json",
+        "sha256": "c49b589aefd1a96472b96ceccef236027e0cd41e86658c59a595c5562c6298eb",
+        "count": 89
+      },
+      "zh": {
+        "url": "https://u.pone.rs/jqyieegn.json",
+        "sha256": "bfdb19f71f99229b31821a934902771c29f677871f8cbd24b662663e07c64a53",
+        "count": 90
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "0e6134e0a23b8b33b2040f27d3d75818d76610ccde93c35058d86b0ef04ac35b",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p352",
+  "source_sha256": "8bee0e846e5b3108f9d229f09aae621dd4ce6c4cbf6a62791fcdced3b7e43f95",
+  "title_zh": "电脑如何记住信息？",
+  "title_en": "How Computer Memory Works",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "bit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "比特，二进制信息量单位",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "bits"
+    },
+    {
+      "id": "w02",
+      "lemma": "binary",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "二进制的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "binary"
+    },
+    {
+      "id": "w03",
+      "lemma": "storage",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "存储",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "storage"
+    },
+    {
+      "id": "w04",
+      "lemma": "allocate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "分配",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "allocates"
+    },
+    {
+      "id": "w05",
+      "lemma": "retrieve",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "取回、检索",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "retrieve"
+    },
+    {
+      "id": "w06",
+      "lemma": "latency",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "延迟时间",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "latency"
+    },
+    {
+      "id": "w07",
+      "lemma": "capacitor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "电容器",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "capacitor"
+    },
+    {
+      "id": "w08",
+      "lemma": "cache",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "高速缓存",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "cache"
+    },
+    {
+      "id": "w09",
+      "lemma": "capacity",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "容量",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "capacity"
+    },
+    {
+      "id": "w10",
+      "lemma": "durable",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "耐用的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00088",
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "surface": "durable"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "explanation_zh": "can be accessed 是情态动词加被动形式，意思是“可以访问”。",
+      "pattern": "can + be + 过去分词"
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "explanation_zh": "once 表示“一旦”，引出关机后的情形。",
+      "pattern": "once + 从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w06",
+        "w08",
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "bit",
+          "zh": "比特，二进制信息量单位"
+        },
+        {
+          "id": "p2",
+          "word_id": "w06",
+          "en": "latency",
+          "zh": "延迟时间"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "cache",
+          "zh": "高速缓存"
+        },
+        {
+          "id": "p4",
+          "word_id": "w03",
+          "en": "storage",
+          "zh": "存储"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "点击打开文件之后，系统要等一小会才能取到数据。latency 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "屏幕大小"
+        },
+        {
+          "id": "B",
+          "text": "要等的时间"
+        },
+        {
+          "id": "C",
+          "text": "文件数量"
+        },
+        {
+          "id": "D",
+          "text": "电池容量"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "latency 指从请求到相应动作发生所需要的等待时间。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "课文为什么说处理器还需要 cache？",
+      "options": [
+        {
+          "id": "A",
+          "text": "想把资料永久存档"
+        },
+        {
+          "id": "B",
+          "text": "要让电脑能读取蓝光电影"
+        },
+        {
+          "id": "C",
+          "text": "把近期需要的数据放在更便于快速访问的地方"
+        },
+        {
+          "id": "D",
+          "text": "要让每种存储器容量相同"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "cache 是高速缓存，可以让处理器更快访问可能很快会用到的数据。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "擦掉"
+        },
+        {
+          "id": "B",
+          "text": "压缩"
+        },
+        {
+          "id": "C",
+          "text": "上传"
+        },
+        {
+          "id": "D",
+          "text": "取回"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "retrieve bits of data 指从内存取出数据。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "retrieve",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "bits"
+        },
+        {
+          "id": "B",
+          "text": "bytes"
+        },
+        {
+          "id": "C",
+          "text": "bins"
+        },
+        {
+          "id": "D",
+          "text": "bets"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "bits 是比特，在这里不是 bytes 字节。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "everything in a computer's memory\ntakes the form of basic units called bits,",
+        "answer": "bits",
+        "start_char": 71,
+        "end_char": 75
+      },
+      "clip": {
+        "start_ms": 27830,
+        "end_ms": 33370
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "quality"
+        },
+        {
+          "id": "B",
+          "text": "capacity"
+        },
+        {
+          "id": "C",
+          "text": "velocity"
+        },
+        {
+          "id": "D",
+          "text": "facility"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "capacity 在这里指可以存多少数据。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and lower capacity as well.",
+        "answer": "capacity",
+        "start_char": 10,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 214880,
+        "end_ms": 217240
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The teacher will ___ five minutes for questions at the end of the lesson.",
+      "options": [
+        {
+          "id": "A",
+          "text": "delete"
+        },
+        {
+          "id": "B",
+          "text": "encode"
+        },
+        {
+          "id": "C",
+          "text": "allocate"
+        },
+        {
+          "id": "D",
+          "text": "follow"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "allocate 表分配；本句是分配五分钟给问答。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The file can be ___ from any classroom computer.",
+      "options": [
+        {
+          "id": "A",
+          "text": "open"
+        },
+        {
+          "id": "B",
+          "text": "opens"
+        },
+        {
+          "id": "C",
+          "text": "opening"
+        },
+        {
+          "id": "D",
+          "text": "opened"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "can be 后用过去分词 opened，表示文件可以被打开。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Please close the window ___ the lesson ends.",
+      "options": [
+        {
+          "id": "A",
+          "text": "once"
+        },
+        {
+          "id": "B",
+          "text": "during"
+        },
+        {
+          "id": "C",
+          "text": "despite"
+        },
+        {
+          "id": "D",
+          "text": "until now"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "once 后接完整从句，表示课一结束便开始做所请求的事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "cache：高速缓存。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "cache",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "cache",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 cache 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高速缓存"
+        },
+        {
+          "id": "B",
+          "text": "比特，二进制信息量单位"
+        },
+        {
+          "id": "C",
+          "text": "二进制的"
+        },
+        {
+          "id": "D",
+          "text": "存储"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "cache：高速缓存。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "在很多方面，人的记忆塑造了我们是谁，",
+    "cue_00002": "帮助我们记住过去，",
+    "cue_00003": "学习并保留技能，",
+    "cue_00004": "也帮助我们规划未来。",
+    "cue_00005": "计算机经常成为人能力的延伸；",
+    "cue_00006": "存储功能对它也起着相似的作用。",
+    "cue_00007": "不管是两小时的电影、",
+    "cue_00008": "只有两个词的文本文件，",
+    "cue_00009": "还是打开它们的指令，",
+    "cue_00010": "信息都可表示为基本单位：比特，",
+    "cue_00011": "也就是二进制数字。",
+    "cue_00012": "一个比特可以保存在存储单元中，",
+    "cue_00013": "单元的两种可区分状态对应两个值：",
+    "cue_00014": "0 和 1。",
+    "cue_00015": "文件和程序常由大量比特构成。",
+    "cue_00016": "其中需要执行的指令和数据可由中央处理器处理，",
+    "cue_00017": "简称 CPU。",
+    "cue_00018": "它常被比作计算机的大脑。",
+    "cue_00019": "需要处理的数据越来越多，",
+    "cue_00020": "设计者必须不断权衡",
+    "cue_00021": "存储规模、成本和速度。",
+    "cue_00022": "就像人一样，电脑也有供当前任务用的短期存储，",
+    "cue_00023": "也有保存较久的数据存储设备。",
+    "cue_00024": "运行程序时，",
+    "cue_00025": "操作系统会给程序分配一部分内存，",
+    "cue_00026": "供执行指令时使用。",
+    "cue_00027": "例如，你在文字处理软件里敲下一个键，",
+    "cue_00028": "处理器可以访问相关内存位置并取出数据，",
+    "cue_00029": "也可以修改数据或生成新的数据。",
+    "cue_00030": "完成访问所要等待的时间称为延迟。",
+    "cue_00031": "程序指令需要快速、持续地处理，",
+    "cue_00032": "而随机访问存储器可在不顺序扫过所有位置的情况下访问选定地址，",
+    "cue_00033": "因此称为随机访问存储器，也就是 RAM。",
+    "cue_00034": "常见的主内存用动态随机访问存储器，简称 DRAM。",
+    "cue_00035": "典型 DRAM 单元由一个晶体管和一个电容器组成。",
+    "cue_00036": "电容器用不同电荷状态表示信息，",
+    "cue_00037": "可对应二进制值 0 或 1。",
+    "cue_00038": "这类存储器被称为“动态”，",
+    "cue_00039": "是因为电荷会随时间逐渐流失，",
+    "cue_00040": "所以通电时仍需要定期刷新来保留数据。",
+    "cue_00041": "即使主内存的访问延迟很短，",
+    "cue_00042": "相对于处理器的工作速度，也可能不够快。",
+    "cue_00043": "因此处理器还利用容量较小、速度更快的缓存，",
+    "cue_00044": "通常用静态随机访问存储器，也就是 SRAM。",
+    "cue_00045": "典型 SRAM 单元由相互连接的晶体管组成，",
+    "cue_00046": "通电保持状态时不必像 DRAM 那样定期刷新。",
+    "cue_00047": "SRAM 通常访问更快，",
+    "cue_00048": "但单位容量成本较高，",
+    "cue_00049": "同样的容量往往占用更多芯片面积。",
+    "cue_00050": "常见的 DRAM 主内存和 SRAM 缓存都要持续供电才能保持数据。",
+    "cue_00051": "要让数据在设备关机后仍能留下，",
+    "cue_00052": "就需要保存到断电后也能存储数据的设备，",
+    "cue_00053": "下面是三类常见例子。",
+    "cue_00054": "先看磁存储。",
+    "cue_00055": "机械硬盘把信息表示为旋转盘片上的磁化状态。",
+    "cue_00056": "读写数据时，盘片和读写机构需要到适当的位置，",
+    "cue_00057": "因此有机械等待时间。",
+    "cue_00058": "通常它的访问延迟比 DRAM 大，具体差距取决于设备和任务。",
+    "cue_00059": "另一类是 DVD、蓝光光盘等光存储。",
+    "cue_00060": "它们也使用旋转的盘片，",
+    "cue_00061": "并有用于光学读取的结构和反射层。",
+    "cue_00062": "激光检测盘片反射信号的变化来读取信息；具体记录方式随光盘种类而异。",
+    "cue_00063": "光盘可从驱动器取出，",
+    "cue_00064": "和常见硬盘相比，很多光盘的存取更慢，",
+    "cue_00065": "容量也较小。",
+    "cue_00066": "还有固态存储，比如固态硬盘，",
+    "cue_00067": "以及采用闪存的 U 盘。",
+    "cue_00068": "它们没有机械活动部件，",
+    "cue_00069": "常见闪存的一些单元使用浮栅晶体管，",
+    "cue_00070": "通过储存或释放电荷来表示信息。",
+    "cue_00071": "其他闪存也可能使用不同结构来保存电荷。",
+    "cue_00072": "那么，这些数据能保存多久？",
+    "cue_00073": "我们常把存储想成稳定和永久的，",
+    "cue_00074": "但存储设备也会老化。",
+    "cue_00075": "设备发热、外部温度和存放条件等",
+    "cue_00076": "会影响磁盘及其数据的长期可靠性，",
+    "cue_00077": "也会影响光盘材料的稳定性，",
+    "cue_00078": "或影响闪存单元保持电荷的能力。",
+    "cue_00079": "闪存还有写入耐久度的限制。",
+    "cue_00080": "反复写入和擦除会使存储单元逐渐磨损，",
+    "cue_00081": "达到一定程度后，单元可能无法可靠存储。",
+    "cue_00082": "不同介质保存数据的时间差别很大，",
+    "cue_00083": "不能把某个年限套用于所有设备。",
+    "cue_00084": "研究人员还在探索材料的物理性质，",
+    "cue_00085": "包括微观尺度下的性质，",
+    "cue_00086": "希望今后的存储设备能更快、",
+    "cue_00087": "更小，",
+    "cue_00088": "也更耐用。",
+    "cue_00089": "至少就现在而言，无论是人还是电脑，都做不到永不遗忘。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 352,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "retain",
+        "cefr": "B2",
+        "ipa": "/rɪˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "保留，保持",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "retain"
+      },
+      {
+        "lemma": "extension",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstenʃən/",
+        "pos": "n.",
+        "meaning_zh": "延伸，扩展",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "extensions"
+      },
+      {
+        "lemma": "memory",
+        "cefr": "A2",
+        "ipa": "/ˈmeməri/",
+        "pos": "n.",
+        "meaning_zh": "记忆；计算机中为存储信息的部件或能力",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "memory"
+      },
+      {
+        "lemma": "instruction",
+        "cefr": "A2",
+        "ipa": "/ɪnˈstrʌkʃən/",
+        "pos": "n.",
+        "meaning_zh": "指令",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "instructions"
+      },
+      {
+        "lemma": "bit",
+        "cefr": "B1",
+        "ipa": "/bɪt/",
+        "pos": "n.",
+        "meaning_zh": "比特，二进制信息量单位",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "bits"
+      },
+      {
+        "lemma": "binary",
+        "cefr": "C1",
+        "ipa": "/ˈbaɪnəri/",
+        "pos": "adj.",
+        "meaning_zh": "二进制的",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "binary"
+      },
+      {
+        "lemma": "cell",
+        "cefr": "B1",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "存储单元",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "cell"
+      },
+      {
+        "lemma": "state",
+        "cefr": "B1",
+        "ipa": "/steɪt/",
+        "pos": "n.",
+        "meaning_zh": "状态",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "states"
+      },
+      {
+        "lemma": "central processing unit",
+        "cefr": "B2",
+        "ipa": "/ˌsentrəl ˈprɑːsesɪŋ ˈjuːnɪt/",
+        "pos": "n.",
+        "meaning_zh": "中央处理器",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "central processing unit"
+      },
+      {
+        "lemma": "struggle",
+        "cefr": "B2",
+        "ipa": "/ˈstrʌɡəl/",
+        "pos": "n.",
+        "meaning_zh": "难以兼顾之处",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "struggle"
+      },
+      {
+        "lemma": "short-term",
+        "cefr": "B1",
+        "ipa": "/ˌʃɔːrt ˈtɜːrm/",
+        "pos": "adj.",
+        "meaning_zh": "短期的",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "short-term"
+      },
+      {
+        "lemma": "immediate",
+        "cefr": "B1",
+        "ipa": "/ɪˈmiːdiət/",
+        "pos": "adj.",
+        "meaning_zh": "当前需要的",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "immediate"
+      },
+      {
+        "lemma": "storage",
+        "cefr": "B1",
+        "ipa": "/ˈstɔːrɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "存储",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "storage"
+      },
+      {
+        "lemma": "allocate",
+        "cefr": "B2",
+        "ipa": "/ˈæləkeɪt/",
+        "pos": "v.",
+        "meaning_zh": "分配",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "allocates"
+      },
+      {
+        "lemma": "retrieve",
+        "cefr": "B2",
+        "ipa": "/rɪˈtriːv/",
+        "pos": "v.",
+        "meaning_zh": "取回、检索",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "retrieve"
+      },
+      {
+        "lemma": "modify",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːdɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "修改",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "modify"
+      },
+      {
+        "lemma": "latency",
+        "cefr": "C2",
+        "ipa": "/ˈleɪtənsi/",
+        "pos": "n.",
+        "meaning_zh": "延迟时间",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "latency"
+      },
+      {
+        "lemma": "continuously",
+        "cefr": "B2",
+        "ipa": "/kənˈtɪnjuəsli/",
+        "pos": "adv.",
+        "meaning_zh": "持续地",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "continuously"
+      },
+      {
+        "lemma": "hence",
+        "cefr": "C1",
+        "ipa": "/hens/",
+        "pos": "adv.",
+        "meaning_zh": "因此",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "hence"
+      },
+      {
+        "lemma": "dynamic",
+        "cefr": "B2",
+        "ipa": "/daɪˈnæmɪk/",
+        "pos": "adj.",
+        "meaning_zh": "动态的，DRAM 在供电时仍需定期刷新",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "dynamic"
+      },
+      {
+        "lemma": "transistor",
+        "cefr": "C1",
+        "ipa": "/trænˈzɪstər/",
+        "pos": "n.",
+        "meaning_zh": "晶体管",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "transistor"
+      },
+      {
+        "lemma": "capacitor",
+        "cefr": "C2",
+        "ipa": "/kəˈpæsɪtər/",
+        "pos": "n.",
+        "meaning_zh": "电容器",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "capacitor"
+      },
+      {
+        "lemma": "charge",
+        "cefr": "B2",
+        "ipa": "/tʃɑːrdʒ/",
+        "pos": "n.",
+        "meaning_zh": "电荷",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "charges"
+      },
+      {
+        "lemma": "periodic",
+        "cefr": "C1",
+        "ipa": "/ˌpɪriˈɑːdɪk/",
+        "pos": "adj.",
+        "meaning_zh": "定期重复的",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "periodic"
+      },
+      {
+        "lemma": "cache",
+        "cefr": "C1",
+        "ipa": "/kæʃ/",
+        "pos": "n.",
+        "meaning_zh": "高速缓存",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "cache"
+      },
+      {
+        "lemma": "static",
+        "cefr": "B2",
+        "ipa": "/ˈstætɪk/",
+        "pos": "adj.",
+        "meaning_zh": "静态的，SRAM 通电保持时不需定期刷新",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "static"
+      },
+      {
+        "lemma": "interlocked",
+        "cefr": "C1",
+        "ipa": "/ˌɪntərˈlɑːkt/",
+        "pos": "adj.",
+        "meaning_zh": "彼此连接并作用的",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "interlocked"
+      },
+      {
+        "lemma": "refresh",
+        "cefr": "B2",
+        "ipa": "/rɪˈfreʃ/",
+        "pos": "v.",
+        "meaning_zh": "刷新，恢复存储单元的信号状态",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "refreshing"
+      },
+      {
+        "lemma": "magnetic",
+        "cefr": "B2",
+        "ipa": "/mæɡˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "磁性的",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "magnetic"
+      },
+      {
+        "lemma": "reflective",
+        "cefr": "C1",
+        "ipa": "/rɪˈflektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "具有反射特性的",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "reflective"
+      },
+      {
+        "lemma": "encode",
+        "cefr": "C1",
+        "ipa": "/ɪnˈkoʊd/",
+        "pos": "v.",
+        "meaning_zh": "编码",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "encoded"
+      },
+      {
+        "lemma": "removable",
+        "cefr": "B2",
+        "ipa": "/rɪˈmuːvəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可取走的",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "removable"
+      },
+      {
+        "lemma": "capacity",
+        "cefr": "B2",
+        "ipa": "/kəˈpæsəti/",
+        "pos": "n.",
+        "meaning_zh": "容量",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "capacity"
+      },
+      {
+        "lemma": "solid-state",
+        "cefr": "C2",
+        "ipa": "/ˈsɑːlɪd steɪt/",
+        "pos": "adj.",
+        "meaning_zh": "固态的，不靠机械活动部件读写",
+        "cue_ids": [
+          "cue_00066"
+        ],
+        "surface": "solid-state"
+      },
+      {
+        "lemma": "part",
+        "cefr": "A1",
+        "ipa": "/pɑːrt/",
+        "pos": "n.",
+        "meaning_zh": "零部件",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "parts"
+      },
+      {
+        "lemma": "reliable",
+        "cefr": "B1",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可靠的",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "reliable"
+      },
+      {
+        "lemma": "degrade",
+        "cefr": "C1",
+        "ipa": "/dɪˈɡreɪd/",
+        "pos": "v.",
+        "meaning_zh": "随时间退化",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "degrades"
+      },
+      {
+        "lemma": "leakage",
+        "cefr": "C1",
+        "ipa": "/ˈliːkɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "泄漏；此处指电荷缓慢流失",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "leakage"
+      },
+      {
+        "lemma": "life expectancy",
+        "cefr": "C1",
+        "ipa": "/ˈlaɪf ɪkˌspektənsi/",
+        "pos": "n.",
+        "meaning_zh": "预期寿命或保存期限，视具体条件",
+        "cue_ids": [
+          "cue_00083"
+        ],
+        "surface": "life expectancy"
+      },
+      {
+        "lemma": "durable",
+        "cefr": "B2",
+        "ipa": "/ˈdʊrəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "耐用的",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "durable"
+      },
+      {
+        "lemma": "immortality",
+        "cefr": "C2",
+        "ipa": "/ˌɪmɔːrˈtæləti/",
+        "pos": "n.",
+        "meaning_zh": "长存，不朽",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "immortality"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "in many ways",
+        "school_level": "初中",
+        "explanation_zh": "从许多角度说，不是每个方面都如此。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "In many ways"
+      },
+      {
+        "expression": "plan for",
+        "school_level": "小学",
+        "explanation_zh": "为后面提到的事情作计划。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "plan for the future"
+      },
+      {
+        "expression": "act as",
+        "school_level": "初中",
+        "explanation_zh": "起到某种作用，充当某个角色。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "act as"
+      },
+      {
+        "expression": "play a role",
+        "school_level": "初中",
+        "explanation_zh": "起一定作用；much the same 表差不多相同。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "plays much the same role"
+      },
+      {
+        "expression": "take the form of",
+        "school_level": "高中",
+        "explanation_zh": "以某种形式出现或表示。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "takes the form of"
+      },
+      {
+        "expression": "switch between",
+        "school_level": "初中",
+        "explanation_zh": "在两种状态之间切换。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "switch between two states"
+      },
+      {
+        "expression": "consist of",
+        "school_level": "高中",
+        "explanation_zh": "由若干部件组成；通常用主动形式。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "consist of"
+      },
+      {
+        "expression": "size, cost, and speed",
+        "school_level": "初中",
+        "explanation_zh": "并列三项通常需要权衡的因素。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "size, cost, and speed"
+      },
+      {
+        "expression": "retrieve bits of data",
+        "school_level": "高中",
+        "explanation_zh": "把存储的信息取来用于处理。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "retrieve bits of data"
+      },
+      {
+        "expression": "in any order",
+        "school_level": "初中",
+        "explanation_zh": "顺序不受限制，不表示必须按随机顺序。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "in any order"
+      },
+      {
+        "expression": "consist of a transistor and a capacitor",
+        "school_level": "高中",
+        "explanation_zh": "用于说明某个常见 DRAM 单元的组成，不适用于所有存储器。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "consists of a tiny transistor and a capacitor"
+      },
+      {
+        "expression": "leak away",
+        "school_level": "高中",
+        "explanation_zh": "在该语境指电荷逐渐流失。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "leak away"
+      },
+      {
+        "expression": "be made up of",
+        "school_level": "初中",
+        "explanation_zh": "表示由某些部分组成。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "made up of"
+      },
+      {
+        "expression": "as long as",
+        "school_level": "高中",
+        "explanation_zh": "条件是电力一直供应；不表示只充一次电即可保留数据。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "as long as they're powered"
+      },
+      {
+        "expression": "once the device is turned off",
+        "school_level": "高中",
+        "explanation_zh": "once 在这里表示一旦进入某个状态。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "once the device is turned off"
+      },
+      {
+        "expression": "on the other hand",
+        "school_level": "初中",
+        "explanation_zh": "引出第二种技术作比较。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "On the other hand"
+      },
+      {
+        "expression": "as well",
+        "school_level": "初中",
+        "explanation_zh": "另外也存在同一方向的差别。",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "as well"
+      },
+      {
+        "expression": "no moving parts",
+        "school_level": "初中",
+        "explanation_zh": "没有需要机械运动的部件。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "no moving parts"
+      },
+      {
+        "expression": "think of … as",
+        "school_level": "高中",
+        "explanation_zh": "把某对象看成某类型事物。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "think of computer memory as"
+      },
+      {
+        "expression": "in the hopes of",
+        "school_level": "高中",
+        "explanation_zh": "表示希望达成后面的目标，of 后接动名词。",
+        "cue_ids": [
+          "cue_00086"
+        ],
+        "surface": "in the hopes of making"
+      },
+      {
+        "expression": "out of reach",
+        "school_level": "初中",
+        "explanation_zh": "这里比喻暂时还无法实现，不是字面够不到。",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "out of reach"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "分词结构补充作用",
+        "school_level": "高中",
+        "explanation_zh": "helping 引出记忆如何影响人类，语法上承接前一句的 memories。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ],
+        "surface": "helping us remember our past"
+      },
+      {
+        "point_name": "that 引出定语从句",
+        "school_level": "高中",
+        "explanation_zh": "that 修饰 computers，并在从句中作 act 的主语。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "computers that often act"
+      },
+      {
+        "point_name": "whether…or 并列选择",
+        "school_level": "高中",
+        "explanation_zh": "whether 引出不同文件或指令，不论哪种都接回后面的总体结论。",
+        "cue_ids": [
+          "cue_00007",
+          "cue_00008",
+          "cue_00009"
+        ],
+        "surface": "whether it's a two-hour movie"
+      },
+      {
+        "point_name": "不定代词 everything 作单数",
+        "school_level": "初中",
+        "explanation_zh": "everything 作为一个整体，谓语用 takes。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "everything in a computer's memory takes"
+      },
+      {
+        "point_name": "each of 作单数主语",
+        "school_level": "初中",
+        "explanation_zh": "Each of these 逐个分配，后用 is 而非 are。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "Each of these is stored"
+      },
+      {
+        "point_name": "关系从句说明能力",
+        "school_level": "高中",
+        "explanation_zh": "that 指 storage cell，can switch 说它能在两个状态之间切换。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "that can switch between two states"
+      },
+      {
+        "point_name": "when 引出通常发生的情况",
+        "school_level": "初中",
+        "explanation_zh": "先说运行程序时，后面用 allocates 描述系统通常发生的事。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ],
+        "surface": "When you run a program"
+      },
+      {
+        "point_name": "不定式表访问的目的",
+        "school_level": "初中",
+        "explanation_zh": "to retrieve 说明处理器访问地址是为了取到数据。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "to retrieve bits of data"
+      },
+      {
+        "point_name": "被动表达术语命名",
+        "school_level": "高中",
+        "explanation_zh": "is known as 表示被称作，as 后给出名称。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "is known as the memory's latency"
+      },
+      {
+        "point_name": "must 加被动",
+        "school_level": "高中",
+        "explanation_zh": "must be processed 表必须被处理，没有指定具体部件。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "must be processed"
+      },
+      {
+        "point_name": "can 加被动",
+        "school_level": "高中",
+        "explanation_zh": "can be accessed 表可以被访问，不同于单元自己去访问。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "can be accessed in any order"
+      },
+      {
+        "point_name": "现在分词表因果结果",
+        "school_level": "高中",
+        "explanation_zh": "电荷流失后需要刷新；requiring 引出这种后果。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "requiring periodic recharging"
+      },
+      {
+        "point_name": "too…for 表程度",
+        "school_level": "初中",
+        "explanation_zh": "too long for 表相对于处理器的需要，这段等待过长。",
+        "cue_ids": [
+          "cue_00041",
+          "cue_00042"
+        ],
+        "surface": "too long for modern CPUs"
+      },
+      {
+        "point_name": "which 补充说明",
+        "school_level": "高中",
+        "explanation_zh": "which 指前面 SRAM 的晶体管组合，后面说明它不需像 DRAM 那样刷新。",
+        "cue_ids": [
+          "cue_00045",
+          "cue_00046"
+        ],
+        "surface": "which don't need refreshing"
+      },
+      {
+        "point_name": "条件从句用一般现在时",
+        "school_level": "初中",
+        "explanation_zh": "供电状态是条件，they're powered 为一般现在时的被动。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "as long as they're powered"
+      },
+      {
+        "point_name": "for 加逻辑主语和不定式",
+        "school_level": "高中",
+        "explanation_zh": "For data to remain 表为了让数据保留下来，data 是 remain 的逻辑主语。",
+        "cue_ids": [
+          "cue_00051",
+          "cue_00052"
+        ],
+        "surface": "For data to remain"
+      },
+      {
+        "point_name": "which 说明存储设备类别",
+        "school_level": "高中",
+        "explanation_zh": "which 指前面的 storage device，补充它分为哪几类。",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "which comes in three major types"
+      },
+      {
+        "point_name": "while 表让步",
+        "school_level": "高中",
+        "explanation_zh": "while 在此译作“尽管”，引出光盘的优势，后面与速度容量对比。",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "While optical storage media are cheap and removable"
+      },
+      {
+        "point_name": "of 后用名词短语",
+        "school_level": "初中",
+        "explanation_zh": "think of 后面接 computer memory，再用 as 补充看法。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "think of computer memory as stable and permanent"
+      },
+      {
+        "point_name": "三个形容词比较级并列",
+        "school_level": "初中",
+        "explanation_zh": "faster、smaller、more durable 一起作 making 的宾语补足语。",
+        "cue_ids": [
+          "cue_00086",
+          "cue_00087",
+          "cue_00088"
+        ],
+        "surface": "making memory devices faster"
+      }
+    ]
+  }
+}
