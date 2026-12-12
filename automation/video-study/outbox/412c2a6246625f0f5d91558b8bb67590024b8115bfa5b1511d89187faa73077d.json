@@ -794,5 +794,316 @@
         "end_char": 16
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb364689-ep04/731f7a934789137e6501/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "adj.",
+        "meaning_zh": "没事的；这里是安慰",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "okay"
+      },
+      {
+        "lemma": "afraid",
+        "cefr": "A1",
+        "ipa": "/əˈfreɪd/",
+        "pos": "adj.",
+        "meaning_zh": "害怕的；常放在 be 后",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "afraid"
+      },
+      {
+        "lemma": "little",
+        "cefr": "A1",
+        "ipa": "/ˈlɪtəl/",
+        "pos": "adj.",
+        "meaning_zh": "小小的；也能表达亲昵",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "little"
+      },
+      {
+        "lemma": "guy",
+        "cefr": "A1",
+        "ipa": "/ɡaɪ/",
+        "pos": "n.",
+        "meaning_zh": "家伙、伙伴；这里是亲切的称呼",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "guy"
+      },
+      {
+        "lemma": "flower",
+        "cefr": "A1",
+        "ipa": "/ˈflaʊər/",
+        "pos": "n.",
+        "meaning_zh": "花朵",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "flowers"
+      },
+      {
+        "lemma": "care",
+        "cefr": "A2",
+        "ipa": "/ker/",
+        "pos": "n.",
+        "meaning_zh": "照料；出现在 take good care of",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "care"
+      },
+      {
+        "lemma": "home",
+        "cefr": "A1",
+        "ipa": "/hoʊm/",
+        "pos": "n.",
+        "meaning_zh": "家；此处表示新的归属",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "home"
+      },
+      {
+        "lemma": "turn",
+        "cefr": "A2",
+        "ipa": "/tɜːrn/",
+        "pos": "n.",
+        "meaning_zh": "轮到某人的机会",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "turn"
+      },
+      {
+        "lemma": "boy",
+        "cefr": "A1",
+        "ipa": "/bɔɪ/",
+        "pos": "n.",
+        "meaning_zh": "男孩；这里也可亲昵地称呼动物",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "boy"
+      },
+      {
+        "lemma": "think",
+        "cefr": "A1",
+        "ipa": "/θɪŋk/",
+        "pos": "v.",
+        "meaning_zh": "以为；thought 是过去式",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "thought"
+      },
+      {
+        "lemma": "night",
+        "cefr": "A1",
+        "ipa": "/naɪt/",
+        "pos": "n.",
+        "meaning_zh": "夜晚；在 good night 中是晚安",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "night"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "it's okay",
+        "school_level": "小学",
+        "explanation_zh": "用于安慰对方，表示“没事、别紧张”。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "It's okay."
+      },
+      {
+        "expression": "hi there",
+        "school_level": "小学",
+        "explanation_zh": "轻松、友好地打招呼。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Hi, there."
+      },
+      {
+        "expression": "don't be afraid",
+        "school_level": "小学",
+        "explanation_zh": "用来安抚害怕的人；be 后接 afraid。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Don't be afraid"
+      },
+      {
+        "expression": "you like flowers",
+        "school_level": "小学",
+        "explanation_zh": "用问句语调确认对方是否喜欢花。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "You like flowers?"
+      },
+      {
+        "expression": "take good care of",
+        "school_level": "小学",
+        "explanation_zh": "好好照顾某人；good 加强照顾周到的意思。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "take good care of you"
+      },
+      {
+        "expression": "come on",
+        "school_level": "小学",
+        "explanation_zh": "这里是温柔地招呼一起走或靠近。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "Come on."
+      },
+      {
+        "expression": "your home now",
+        "school_level": "小学",
+        "explanation_zh": "说明从现在起这里就是家，传达接纳与安全感。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "your home now"
+      },
+      {
+        "expression": "go on",
+        "school_level": "小学",
+        "explanation_zh": "鼓励对方继续或试着向前；此处不是表示讲话拖得太长。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Go on."
+      },
+      {
+        "expression": "your turn",
+        "school_level": "小学",
+        "explanation_zh": "轮到你了；可用于轮流做某件事。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "your turn"
+      },
+      {
+        "expression": "my good boy",
+        "school_level": "小学",
+        "explanation_zh": "亲昵、肯定的称呼；在这场景也对动物说。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "my good boy"
+      },
+      {
+        "expression": "good night",
+        "school_level": "小学",
+        "explanation_zh": "晚上分别或睡前说晚安，与见面问好不同。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "Good night"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "it is 加常用形容词",
+        "school_level": "小学",
+        "explanation_zh": "It's 是 it is，okay 表“现在没有问题”。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "It's okay."
+      },
+      {
+        "point_name": "don't 加原形 be 构成否定祈使",
+        "school_level": "小学",
+        "explanation_zh": "用来劝人不要害怕；don't 后必须接 be，不用 are。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Don't be afraid"
+      },
+      {
+        "point_name": "口语疑问省略 do",
+        "school_level": "小学",
+        "explanation_zh": "完整可说 Do you like flowers? 对话里也能只靠上扬的语调。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "You like flowers?"
+      },
+      {
+        "point_name": "will 表承诺",
+        "school_level": "初中",
+        "explanation_zh": "I'll 等于 I will；take 不变形，表示愿意照顾对方。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "I'll take good care of you."
+      },
+      {
+        "point_name": "this is 指并介绍眼前事物",
+        "school_level": "小学",
+        "explanation_zh": "用 This is 直接向对方说明眼前的地方是什么。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "This is your home now."
+      },
+      {
+        "point_name": "名词短语省略 It is",
+        "school_level": "初中",
+        "explanation_zh": "your turn 在对话中省去 It's，完整意思为 It's your turn。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "your turn."
+      },
+      {
+        "point_name": "who is 开头询问身份",
+        "school_level": "小学",
+        "explanation_zh": "Who's 是 who is；在这里带亲切、俏皮的语气。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "Who's my good boy?"
+      },
+      {
+        "point_name": "thought 后的宾语从句",
+        "school_level": "初中",
+        "explanation_zh": "I was the good boy 是角色之前以为的情况，that 在口语中可以省略。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "I thought I was the good boy."
+      },
+      {
+        "point_name": "称呼前用逗号",
+        "school_level": "小学",
+        "explanation_zh": "Ferdinand 是被说晚安的对象，而不是 night 的修饰语。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "Good night, Ferdinand."
+      }
+    ]
   }
 }
