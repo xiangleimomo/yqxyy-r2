@@ -803,5 +803,200 @@
         "end_char": 20
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb324852-ep14/805ecbd5836c3f0bd32f/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "whoops",
+        "cefr": "B1",
+        "ipa": "/wʊps/",
+        "pos": "interj.",
+        "meaning_zh": "哎呀；轻微失误时说的话",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Whoops"
+      },
+      {
+        "lemma": "almost",
+        "cefr": "A2",
+        "ipa": "/ˈɔːlmoʊst/",
+        "pos": "adv.",
+        "meaning_zh": "差点；几乎",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Almost"
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "forgot"
+      },
+      {
+        "lemma": "doll",
+        "cefr": "A2",
+        "ipa": "/dɑːl/",
+        "pos": "n.",
+        "meaning_zh": "玩偶",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Dolls"
+      },
+      {
+        "lemma": "beautiful",
+        "cefr": "A1",
+        "ipa": "/ˈbjuːtəfəl/",
+        "pos": "adj.",
+        "meaning_zh": "漂亮的",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "beautiful"
+      },
+      {
+        "lemma": "job",
+        "cefr": "A1",
+        "ipa": "/dʒɑːb/",
+        "pos": "n.",
+        "meaning_zh": "工作；职位",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "jobs"
+      },
+      {
+        "lemma": "amazing",
+        "cefr": "A2",
+        "ipa": "/əˈmeɪzɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "太棒的；令人惊喜的",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "amazing"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "almost forgot",
+        "school_level": "小学",
+        "explanation_zh": "口语里省略 I，表示自己差点忘了。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Almost forgot"
+      },
+      {
+        "expression": "one of these",
+        "school_level": "初中",
+        "explanation_zh": "表示这类东西中的一个。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "one of these"
+      },
+      {
+        "expression": "got it",
+        "school_level": "小学",
+        "explanation_zh": "表示听懂了；不是字面上的拿到了。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "Got it"
+      },
+      {
+        "expression": "thank you for",
+        "school_level": "初中",
+        "explanation_zh": "感谢对方做过某事。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "Thank you for saving us"
+      },
+      {
+        "expression": "get your jobs back",
+        "school_level": "初中",
+        "explanation_zh": "重新得到原有的工作。",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "get our jobs back"
+      },
+      {
+        "expression": "that's amazing",
+        "school_level": "小学",
+        "explanation_zh": "表达惊喜或赞叹。",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "that's amazing"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "forget 的不规则过去式",
+        "school_level": "小学",
+        "explanation_zh": "forgot 是 forget 的过去式；这里说刚才差点忘记。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Almost forgot"
+      },
+      {
+        "point_name": "used to 加原形",
+        "school_level": "初中",
+        "explanation_zh": "表示以前有过某物，现在未必有。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "I used to have one"
+      },
+      {
+        "point_name": "one 作替代词",
+        "school_level": "初中",
+        "explanation_zh": "用 one 代替前面说的一类玩偶。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "one of these"
+      },
+      {
+        "point_name": "it is 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "It's 描述单一事物的样子。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "It's beautiful"
+      },
+      {
+        "point_name": "介词 for 后接动名词",
+        "school_level": "初中",
+        "explanation_zh": "for saving 交代感谢的原因。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "for saving us"
+      },
+      {
+        "point_name": "名词宾语夹在 get 与 back 中间",
+        "school_level": "初中",
+        "explanation_zh": "our jobs 放在 get 与 back 之间；整体意为恢复原职位。",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "get our jobs back"
+      }
+    ]
   }
 }
