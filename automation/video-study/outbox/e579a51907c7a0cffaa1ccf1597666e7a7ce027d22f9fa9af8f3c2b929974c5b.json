@@ -1,0 +1,1816 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e579a51907c7a0cffaa1ccf1597666e7a7ce027d22f9fa9af8f3c2b929974c5b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p109",
+      "title_zh": "汽车引擎盖下的化学",
+      "title_en": "Under the Hood: The Chemistry of Cars",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 275,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=109",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 109
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/dczcxutr.json",
+        "sha256": "20bfd0c7a5f366722b16ce0e5a0ce5f0e112ec0e54f03e2d00d3a3d454b65d39",
+        "count": 83
+      },
+      "zh": {
+        "url": "https://u.pone.rs/flmvorld.json",
+        "sha256": "64ebec927b928775e226e466f2e7f0abe27961d0a898f0251183c3c4e60dd681",
+        "count": 83
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e579a51907c7a0cffaa1ccf1597666e7a7ce027d22f9fa9af8f3c2b929974c5b",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p109",
+  "source_sha256": "565c62f20fbfc13707e659510d3081e6d1ad405ee88df459ebc5b63e70a141a6",
+  "title_zh": "汽车引擎盖下的化学",
+  "title_en": "Under the Hood: The Chemistry of Cars",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "expand",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "膨胀，体积变大",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "expand"
+    },
+    {
+      "id": "w02",
+      "lemma": "exothermic",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "放热的；反应向周围释放热量",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "exothermic"
+    },
+    {
+      "id": "w03",
+      "lemma": "absorb",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "吸收；此处是吸收热量",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "absorbed"
+    },
+    {
+      "id": "w04",
+      "lemma": "melt",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "熔化，由固态变成液态",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "melting"
+    },
+    {
+      "id": "w05",
+      "lemma": "radiator",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "散热器；不是家中暖气片的语境",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "radiator"
+    },
+    {
+      "id": "w06",
+      "lemma": "solution",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "溶液；演讲最后也用它表示解决办法",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "solution"
+    },
+    {
+      "id": "w07",
+      "lemma": "solute",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "溶质，在溶液里被溶解的成分",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "solute"
+    },
+    {
+      "id": "w08",
+      "lemma": "solvent",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "溶剂，用来溶解其他物质的成分",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "solvent"
+    },
+    {
+      "id": "w09",
+      "lemma": "vapor",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "蒸气；这里来自液体的气相",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "vapor"
+    },
+    {
+      "id": "w10",
+      "lemma": "coolant",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "冷却液或冷却剂；不是液体选择建议",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00080",
+      "cue_ids": [
+        "cue_00080"
+      ],
+      "surface": "coolant"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "explanation_zh": "to be 和 absorbed、transported、dissipated 构成并列被动。主语是被吸收、输送和散发的热量。",
+      "pattern": "主语 + need(s) + to be + 过去分词"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "explanation_zh": "higher than that of 用 higher 作比较级，that 指前文所说的比热容。",
+      "pattern": "比较级 + than + 对照对象"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "expand",
+          "zh": "膨胀，体积变大"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "radiator",
+          "zh": "散热器；不是家中暖气片的语境"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "solute",
+          "zh": "溶质，在溶液里被溶解的成分"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "solvent",
+          "zh": "溶剂，用来溶解其他物质的成分"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "an exothermic reaction 的特点是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只能在发动机里发生"
+        },
+        {
+          "id": "B",
+          "text": "向周围释放热量"
+        },
+        {
+          "id": "C",
+          "text": "一定让所有物质沸腾"
+        },
+        {
+          "id": "D",
+          "text": "需要持续吸收热量才表示放热"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "下一句解释为 it releases heat，即向周围释放热量。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "filled with its vapor 说气泡里有什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "液体自身的蒸气"
+        },
+        {
+          "id": "B",
+          "text": "尚未溶解的固体颗粒"
+        },
+        {
+          "id": "C",
+          "text": "发动机零件"
+        },
+        {
+          "id": "D",
+          "text": "晶体的规则结构"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "its 指液体；vapor 是来自该液体的蒸气。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "压强"
+        },
+        {
+          "id": "B",
+          "text": "混合后均匀的溶液"
+        },
+        {
+          "id": "C",
+          "text": "气缸"
+        },
+        {
+          "id": "D",
+          "text": "温度变化"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "下一行用均匀混合物解释 solution；结尾又利用它可指解决方案的双关。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "solution",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "melting"
+        },
+        {
+          "id": "B",
+          "text": "meeting"
+        },
+        {
+          "id": "C",
+          "text": "mixing"
+        },
+        {
+          "id": "D",
+          "text": "moving"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "听到 melting，讲的是金属部件可能熔化。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "to protect the metal components\nfrom deforming or even melting.",
+        "answer": "melting",
+        "start_char": 55,
+        "end_char": 62
+      },
+      "clip": {
+        "start_ms": 46320,
+        "end_ms": 49740
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "refrigerator"
+        },
+        {
+          "id": "B",
+          "text": "generator"
+        },
+        {
+          "id": "C",
+          "text": "reactor"
+        },
+        {
+          "id": "D",
+          "text": "radiator"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "听到 radiator，指为流体散热的部件。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00077"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "When it reaches the radiator,\nit's cooled by a fan,",
+        "answer": "radiator",
+        "start_char": 20,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 234980,
+        "end_ms": 237730
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "A dark surface can ___ some of the light that falls on it.",
+      "options": [
+        {
+          "id": "A",
+          "text": "expand"
+        },
+        {
+          "id": "B",
+          "text": "melt"
+        },
+        {
+          "id": "C",
+          "text": "absorb"
+        },
+        {
+          "id": "D",
+          "text": "solvent"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "can 后接动词原形；absorb 指吸收，本题把字幕中的吸热类比到吸光。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The heat needs to ___ removed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "been"
+        },
+        {
+          "id": "B",
+          "text": "be"
+        },
+        {
+          "id": "C",
+          "text": "being"
+        },
+        {
+          "id": "D",
+          "text": "is"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "needs to be removed 是需要被移走，to 后用 be，再接过去分词。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "The second reading is ___ than the first.",
+      "options": [
+        {
+          "id": "A",
+          "text": "the highest"
+        },
+        {
+          "id": "B",
+          "text": "high"
+        },
+        {
+          "id": "C",
+          "text": "highly"
+        },
+        {
+          "id": "D",
+          "text": "higher"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "than 引出对照，high 改为比较级 higher。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "solution：溶液；演讲最后也用它表示解决办法。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "solution",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "solution",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 solution 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "溶液；演讲最后也用它表示解决办法"
+        },
+        {
+          "id": "B",
+          "text": "膨胀，体积变大"
+        },
+        {
+          "id": "C",
+          "text": "放热的；反应向周围释放热量"
+        },
+        {
+          "id": "D",
+          "text": "吸收；此处是吸收热量"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "solution：溶液；演讲最后也用它表示解决办法。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "据演讲所述，当时全球已有十亿多辆汽车，",
+    "cue_00002": "把人们送到他们需要去的地方。",
+    "cue_00003": "但汽车不只是一种交通工具，",
+    "cue_00004": "还藏着一堂值得学习的化学课。",
+    "cue_00005": "汽车的启动过程从发动机气缸开始，",
+    "cue_00006": "一小股汽油从喷油器喷出，",
+    "cue_00007": "一股空气从进气阀进入，",
+    "cue_00008": "两者混合后被火花点燃，",
+    "cue_00009": "形成膨胀的气体，推动活塞。",
+    "cue_00010": "但燃烧是放热反应，也就是说会释放热量。",
+    "cue_00011": "而且热量很多。",
+    "cue_00012": "虽然大量热量经排气管散出，",
+    "cue_00013": "留在发动机缸体的热仍需被吸收、带走并散发，",
+    "cue_00014": "以免金属部件变形甚至熔化。",
+    "cue_00015": "这就轮到冷却系统发挥作用了。",
+    "cue_00016": "一种液体在发动机内部循环流动，",
+    "cue_00017": "可什么样的液体能吸收这么多热量呢？",
+    "cue_00018": "水似乎是显而易见的首选。",
+    "cue_00019": "毕竟，水的比热容，",
+    "cue_00020": "也就是使单位质量的水",
+    "cue_00021": "升高一摄氏度所需的能量，",
+    "cue_00022": "比许多常见物质的都高。",
+    "cue_00023": "而且，此处有大量热量需要吸收。",
+    "cue_00024": "不过，用纯水可能给我们带来大麻烦。",
+    "cue_00025": "首先，纯水在常压下的冰点约为零摄氏度。",
+    "cue_00026": "由于水结冰时体积会膨胀，",
+    "cue_00027": "一个寒冷的冬夜就可能造成散热器开裂、发动机缸体受损。",
+    "cue_00028": "想想就让人心里发凉。",
+    "cue_00029": "再考虑到汽车发动机能变得多热，",
+    "cue_00030": "水在常压下约一百摄氏度就会沸腾，",
+    "cue_00031": "这就可能惹出让人火冒三丈的麻烦。",
+    "cue_00032": "因此，这里用的是溶液而不是纯水，",
+    "cue_00033": "也就是溶质和溶剂形成的均匀混合物。",
+    "cue_00034": "溶液某些性质会随其中溶质所占的比例改变。",
+    "cue_00035": "这些叫作依数性质，碰巧",
+    "cue_00036": "包括凝固点降低和沸点升高。",
+    "cue_00037": "对于含不挥发溶质的典型稀溶液，相较纯溶剂，凝固点较低，沸点较高。",
+    "cue_00038": "在稀溶液近似下，溶质粒子浓度越高，偏差通常越大。",
+    "cue_00039": "那么，这些性质为什么会改变呢？",
+    "cue_00040": "首先要了解，温度与粒子的",
+    "cue_00041": "平均动能有关。",
+    "cue_00042": "液体越冷，这部分平均动能越低，",
+    "cue_00043": "分子通常运动得越慢。",
+    "cue_00044": "降温有助于液体凝固成固体，",
+    "cue_00045": "分子之间的相互作用",
+    "cue_00046": "可使它们形成有序的晶体结构。",
+    "cue_00047": "而溶质粒子会影响液相与固相的平衡，",
+    "cue_00048": "典型稀溶液需冷到更低的温度才开始析出溶剂晶体。",
+    "cue_00049": "至于沸点，当液体沸腾时，",
+    "cue_00050": "会形成充满其蒸气的气泡。",
+    "cue_00051": "要使气泡形成，蒸气压得达到",
+    "cue_00052": "液体所受外界压强的水平。",
+    "cue_00053": "液体受热时，蒸气压会增加，",
+    "cue_00054": "当它达到外界压强时，",
+    "cue_00055": "便会形成气泡并发生沸腾。",
+    "cue_00056": "同温下，这类溶液的蒸气压比纯溶剂低，",
+    "cue_00057": "因此需要加热到更高温度，",
+    "cue_00058": "蒸气压才能达到外界压强。",
+    "cue_00059": "此外，作为额外好处，散热器内的压强",
+    "cue_00060": "被保持在高于大气压的水平，",
+    "cue_00061": "使沸点进一步升高；片中说的数值不是通用值。",
+    "cue_00062": "演讲介绍的一类汽车冷却液",
+    "cue_00063": "是50/50的乙二醇与水的混合液，",
+    "cue_00064": "片中举的凝固点为零下37摄氏度，沸点为106摄氏度。",
+    "cue_00065": "演讲还对比了70比30的情况，",
+    "cue_00066": "所举的凝固点更低，为零下55摄氏度，",
+    "cue_00067": "所举的沸点升至113摄氏度。",
+    "cue_00068": "这似乎意味着乙二醇越多，",
+    "cue_00069": "保护效果越好，那为什么不再提高比例呢？",
+    "cue_00070": "原来，好东西也可能过量，",
+    "cue_00071": "因为在更高比例下，",
+    "cue_00072": "凝固点反而会重新升高。",
+    "cue_00073": "混合液的性质会趋向纯乙二醇的性质：",
+    "cue_00074": "纯乙二醇约在零下12.9摄氏度凝固，",
+    "cue_00075": "高于刚才所说混合液的凝固点。",
+    "cue_00076": "溶液流过发动机，沿途吸收热量。",
+    "cue_00077": "到达散热器时，它由风扇带动的气流冷却，",
+    "cue_00078": "从车头流过的空气也帮助散热，",
+    "cue_00079": "然后溶液回到热的发动机舱。",
+    "cue_00080": "因此，性能良好的发动机冷却液",
+    "cue_00081": "需要比热容较高、凝固点较低、沸点较高。",
+    "cue_00082": "不必满世界去找一种完美液体来解决问题，",
+    "cue_00083": "配制合适的溶液也是一种解决方式。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 109,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "transportation",
+        "cefr": "B1",
+        "ipa": "/ˌtrænspɚˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "运输、交通；此处是从一处到另一处的方式",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "transportation"
+      },
+      {
+        "lemma": "cylinder",
+        "cefr": "C1",
+        "ipa": "/ˈsɪlɪndɚ/",
+        "pos": "n.",
+        "meaning_zh": "气缸；发动机内的部件，普通几何语境也指圆柱体",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "cylinders"
+      },
+      {
+        "lemma": "spritz",
+        "cefr": "C2",
+        "ipa": "/sprɪts/",
+        "pos": "n.",
+        "meaning_zh": "一小股喷出来的液体",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "spritz"
+      },
+      {
+        "lemma": "gasoline",
+        "cefr": "B2",
+        "ipa": "/ˈɡæsəliːn/",
+        "pos": "n.",
+        "meaning_zh": "汽油；美式英语中也简称 gas",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "gasoline"
+      },
+      {
+        "lemma": "gulp",
+        "cefr": "C1",
+        "ipa": "/ɡʌlp/",
+        "pos": "n.",
+        "meaning_zh": "一大口；这里形容进气过程中的一股空气",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "gulp"
+      },
+      {
+        "lemma": "ignite",
+        "cefr": "C1",
+        "ipa": "/ɪɡˈnaɪt/",
+        "pos": "v.",
+        "meaning_zh": "点燃，使开始燃烧",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "ignited"
+      },
+      {
+        "lemma": "spark",
+        "cefr": "B2",
+        "ipa": "/spɑːrk/",
+        "pos": "n.",
+        "meaning_zh": "火花",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "spark"
+      },
+      {
+        "lemma": "expand",
+        "cefr": "B1",
+        "ipa": "/ɪkˈspænd/",
+        "pos": "v.",
+        "meaning_zh": "膨胀，体积变大",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "expand"
+      },
+      {
+        "lemma": "piston",
+        "cefr": "C1",
+        "ipa": "/ˈpɪstən/",
+        "pos": "n.",
+        "meaning_zh": "活塞",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "piston"
+      },
+      {
+        "lemma": "combustion",
+        "cefr": "C1",
+        "ipa": "/kəmˈbʌstʃən/",
+        "pos": "n.",
+        "meaning_zh": "燃烧",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "combustion"
+      },
+      {
+        "lemma": "exothermic",
+        "cefr": "C2",
+        "ipa": "/ˌeksoʊˈθɜːrmɪk/",
+        "pos": "adj.",
+        "meaning_zh": "放热的；反应向周围释放热量",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "exothermic"
+      },
+      {
+        "lemma": "release",
+        "cefr": "B1",
+        "ipa": "/rɪˈliːs/",
+        "pos": "v.",
+        "meaning_zh": "释放；此处说热量",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "releases"
+      },
+      {
+        "lemma": "escape",
+        "cefr": "B1",
+        "ipa": "/ɪˈskeɪp/",
+        "pos": "v.",
+        "meaning_zh": "逸出；此处说热量从排气管散出",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "escapes"
+      },
+      {
+        "lemma": "remain",
+        "cefr": "B1",
+        "ipa": "/rɪˈmeɪn/",
+        "pos": "v.",
+        "meaning_zh": "留下、仍在，主语是未散出的热量",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "remains"
+      },
+      {
+        "lemma": "absorb",
+        "cefr": "B2",
+        "ipa": "/əbˈzɔːrb/",
+        "pos": "v.",
+        "meaning_zh": "吸收；此处是吸收热量",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "absorbed"
+      },
+      {
+        "lemma": "transport",
+        "cefr": "B1",
+        "ipa": "/trænˈspɔːrt/",
+        "pos": "v.",
+        "meaning_zh": "输送；此处是流动使热量随液体转移",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "transported"
+      },
+      {
+        "lemma": "dissipate",
+        "cefr": "C1",
+        "ipa": "/ˈdɪsɪpeɪt/",
+        "pos": "v.",
+        "meaning_zh": "使散去；热量传到周围",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "dissipated"
+      },
+      {
+        "lemma": "component",
+        "cefr": "B2",
+        "ipa": "/kəmˈpoʊnənt/",
+        "pos": "n.",
+        "meaning_zh": "组成部分；此处指金属部件",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "components"
+      },
+      {
+        "lemma": "deform",
+        "cefr": "C1",
+        "ipa": "/diːˈfɔːrm/",
+        "pos": "v.",
+        "meaning_zh": "使改变形状或本身变形，本句是不及物用法",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "deforming"
+      },
+      {
+        "lemma": "melt",
+        "cefr": "A2",
+        "ipa": "/melt/",
+        "pos": "v.",
+        "meaning_zh": "熔化，由固态变成液态",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "melting"
+      },
+      {
+        "lemma": "circulate",
+        "cefr": "B2",
+        "ipa": "/ˈsɜːrkjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "循环流动或使某物循环",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "circulated"
+      },
+      {
+        "lemma": "obvious",
+        "cefr": "B1",
+        "ipa": "/ˈɑːbviəs/",
+        "pos": "adj.",
+        "meaning_zh": "显而易见的",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "obvious"
+      },
+      {
+        "lemma": "specific heat",
+        "cefr": "C1",
+        "ipa": "/spəˈsɪfɪk hiːt/",
+        "pos": "n.",
+        "meaning_zh": "比热容，即单位质量升高单位温度所需热量",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "specific heat"
+      },
+      {
+        "lemma": "substance",
+        "cefr": "B2",
+        "ipa": "/ˈsʌbstəns/",
+        "pos": "n.",
+        "meaning_zh": "物质；这里指水以外的常见物质",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "substance"
+      },
+      {
+        "lemma": "freezing point",
+        "cefr": "B2",
+        "ipa": "/ˈfriːzɪŋ pɔɪnt/",
+        "pos": "n.",
+        "meaning_zh": "凝固点；特指水时常称冰点",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "freezing point"
+      },
+      {
+        "lemma": "cracked",
+        "cefr": "B1",
+        "ipa": "/krækt/",
+        "pos": "adj.",
+        "meaning_zh": "有裂纹的、开裂的",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "cracked"
+      },
+      {
+        "lemma": "radiator",
+        "cefr": "B2",
+        "ipa": "/ˈreɪdieɪtɚ/",
+        "pos": "n.",
+        "meaning_zh": "散热器；不是家中暖气片的语境",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "radiator"
+      },
+      {
+        "lemma": "prospect",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːspekt/",
+        "pos": "n.",
+        "meaning_zh": "预期可能发生的事",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "prospect"
+      },
+      {
+        "lemma": "boiling point",
+        "cefr": "B2",
+        "ipa": "/ˈbɔɪlɪŋ pɔɪnt/",
+        "pos": "n.",
+        "meaning_zh": "沸点；随外压变化",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "boiling point"
+      },
+      {
+        "lemma": "solution",
+        "cefr": "B2",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "溶液；演讲最后也用它表示解决办法",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "solution"
+      },
+      {
+        "lemma": "homogeneous",
+        "cefr": "C1",
+        "ipa": "/ˌhoʊməˈdʒiːniəs/",
+        "pos": "adj.",
+        "meaning_zh": "均匀的；不同部位的组成相同",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "homogeneous"
+      },
+      {
+        "lemma": "solute",
+        "cefr": "C1",
+        "ipa": "/ˈsɑːljuːt/",
+        "pos": "n.",
+        "meaning_zh": "溶质，在溶液里被溶解的成分",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "solute"
+      },
+      {
+        "lemma": "solvent",
+        "cefr": "C1",
+        "ipa": "/ˈsɑːlvənt/",
+        "pos": "n.",
+        "meaning_zh": "溶剂，用来溶解其他物质的成分",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "solvent"
+      },
+      {
+        "lemma": "property",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːpɚti/",
+        "pos": "n.",
+        "meaning_zh": "性质、特性，不是财产",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "properties"
+      },
+      {
+        "lemma": "proportion",
+        "cefr": "B2",
+        "ipa": "/prəˈpɔːrʃən/",
+        "pos": "n.",
+        "meaning_zh": "所占比例",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "proportion"
+      },
+      {
+        "lemma": "colligative",
+        "cefr": "C2",
+        "ipa": "/kəˈlɪɡətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "依数的；描述在稀理想溶液中取决于溶质粒子浓度的一类性质",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "colligative"
+      },
+      {
+        "lemma": "depression",
+        "cefr": "C1",
+        "ipa": "/dɪˈpreʃən/",
+        "pos": "n.",
+        "meaning_zh": "降低；这个术语指凝固点下降，与情绪无关",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "depression"
+      },
+      {
+        "lemma": "elevation",
+        "cefr": "C1",
+        "ipa": "/ˌeləˈveɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "升高；这里说沸点升高",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "elevation"
+      },
+      {
+        "lemma": "kinetic",
+        "cefr": "C1",
+        "ipa": "/kɪˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "与运动有关的；kinetic energy 是动能",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "kinetic"
+      },
+      {
+        "lemma": "molecule",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːlɪkjuːl/",
+        "pos": "n.",
+        "meaning_zh": "分子",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "molecules"
+      },
+      {
+        "lemma": "crystal",
+        "cefr": "B2",
+        "ipa": "/ˈkrɪstəl/",
+        "pos": "n.",
+        "meaning_zh": "晶体；组成粒子呈有序排列",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "crystal"
+      },
+      {
+        "lemma": "vapor",
+        "cefr": "B2",
+        "ipa": "/ˈveɪpɚ/",
+        "pos": "n.",
+        "meaning_zh": "蒸气；这里来自液体的气相",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "vapor"
+      },
+      {
+        "lemma": "atmospheric",
+        "cefr": "B2",
+        "ipa": "/ˌætməsˈferɪk/",
+        "pos": "adj.",
+        "meaning_zh": "大气的；atmospheric pressure 指大气压",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "atmospheric"
+      },
+      {
+        "lemma": "freeze",
+        "cefr": "A2",
+        "ipa": "/friːz/",
+        "pos": "v.",
+        "meaning_zh": "凝固、结冰；在此指液态转为固态",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "freezes"
+      },
+      {
+        "lemma": "attain",
+        "cefr": "C1",
+        "ipa": "/əˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "达到；此处指达到某个温度",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "attained"
+      },
+      {
+        "lemma": "rush",
+        "cefr": "B1",
+        "ipa": "/rʌʃ/",
+        "pos": "v.",
+        "meaning_zh": "迅速流过；这里描述车头进来的空气",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "rushing"
+      },
+      {
+        "lemma": "compartment",
+        "cefr": "B2",
+        "ipa": "/kəmˈpɑːrtmənt/",
+        "pos": "n.",
+        "meaning_zh": "隔出的空间、舱；这里是发动机舱",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "compartment"
+      },
+      {
+        "lemma": "coolant",
+        "cefr": "C1",
+        "ipa": "/ˈkuːlənt/",
+        "pos": "n.",
+        "meaning_zh": "冷却液或冷却剂；不是液体选择建议",
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "surface": "coolant"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "a mode of transportation",
+        "school_level": "初中",
+        "explanation_zh": "一种交通或出行方式。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "a mode of transportation"
+      },
+      {
+        "expression": "a lesson waiting to be taught",
+        "school_level": "高中",
+        "explanation_zh": "把实际物件比作一堂可学的课；下一行说明这堂课还等着被讲授。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "a chemistry lesson waiting to be taught"
+      },
+      {
+        "expression": "mix together",
+        "school_level": "初中",
+        "explanation_zh": "混合在一起。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "mix together"
+      },
+      {
+        "expression": "release heat",
+        "school_level": "高中",
+        "explanation_zh": "释放热量；与吸收热量相反。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "releases heat"
+      },
+      {
+        "expression": "protect from",
+        "school_level": "初中",
+        "explanation_zh": "保护某物免受损害；下一句用 from 接动名词说明防止什么。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "to protect the metal components from deforming"
+      },
+      {
+        "expression": "where something comes in",
+        "school_level": "高中",
+        "explanation_zh": "这就是某项措施或设计开始发挥作用的地方，不一定是空间上的进入。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "where the cooling system comes in"
+      },
+      {
+        "expression": "throughout the engine",
+        "school_level": "初中",
+        "explanation_zh": "遍及发动机内部，不只是在某一点。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "throughout the engine"
+      },
+      {
+        "expression": "an obvious first choice",
+        "school_level": "初中",
+        "explanation_zh": "很容易先想到的选择，may seem 提醒它未必最终合适。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "an obvious first choice"
+      },
+      {
+        "expression": "after all",
+        "school_level": "初中",
+        "explanation_zh": "毕竟，给出支持刚才判断的理由。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "After all"
+      },
+      {
+        "expression": "get into deep trouble",
+        "school_level": "高中",
+        "explanation_zh": "陷入大麻烦；这里的 deep 修饰问题严重程度，并非深度。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "get us into deep trouble"
+      },
+      {
+        "expression": "for one thing",
+        "school_level": "初中",
+        "explanation_zh": "首先，说出几点理由中的第一点。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "For one thing"
+      },
+      {
+        "expression": "a cold winter night",
+        "school_level": "小学",
+        "explanation_zh": "一个寒冷的冬夜，对夜晚的具体说明。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "a cold winter night"
+      },
+      {
+        "expression": "a chilling prospect",
+        "school_level": "拓展",
+        "explanation_zh": "想起来让人心里发凉的情况，chilling 同时呼应寒冷。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "a chilling prospect"
+      },
+      {
+        "expression": "lead to a situation",
+        "school_level": "初中",
+        "explanation_zh": "导致某种情况出现。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "lead to a situation"
+      },
+      {
+        "expression": "instead of water",
+        "school_level": "初中",
+        "explanation_zh": "用别的东西取代水；of 后接名词。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "instead of water"
+      },
+      {
+        "expression": "consist of",
+        "school_level": "高中",
+        "explanation_zh": "由……组成；此处说明均匀混合物的两个组成部分。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "consisting of a solute and a solvent"
+      },
+      {
+        "expression": "depending on the proportion",
+        "school_level": "高中",
+        "explanation_zh": "取决于比例，而非所有组成下都固定。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "depending on the proportion"
+      },
+      {
+        "expression": "as luck would have it",
+        "school_level": "拓展",
+        "explanation_zh": "碰巧、幸运的是；根据后文判断巧合是好还是坏。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "as luck would have it"
+      },
+      {
+        "expression": "freezing point depression",
+        "school_level": "拓展",
+        "explanation_zh": "凝固点降低，是化学术语。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "freezing point depression"
+      },
+      {
+        "expression": "boiling point elevation",
+        "school_level": "拓展",
+        "explanation_zh": "沸点升高，是化学术语。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "boiling point elevation"
+      },
+      {
+        "expression": "first of all",
+        "school_level": "初中",
+        "explanation_zh": "首先，引出解释的第一项或基础内容。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "First of all"
+      },
+      {
+        "expression": "average kinetic energy",
+        "school_level": "高中",
+        "explanation_zh": "平均动能，指所讨论粒子运动能量的平均值。",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "average kinetic energy"
+      },
+      {
+        "expression": "get in the way of",
+        "school_level": "高中",
+        "explanation_zh": "妨碍……，阻碍某事发生。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "gets in the way of"
+      },
+      {
+        "expression": "as for the boiling point",
+        "school_level": "高中",
+        "explanation_zh": "至于沸点；用来转换到新话题。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "As for the boiling point"
+      },
+      {
+        "expression": "filled with vapor",
+        "school_level": "初中",
+        "explanation_zh": "里面充满其蒸气。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "filled with its vapor"
+      },
+      {
+        "expression": "equal to atmospheric pressure",
+        "school_level": "高中",
+        "explanation_zh": "equal to 表示数值相等，前后两行谈蒸气压和大气压。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "equal to the atmospheric pressure"
+      },
+      {
+        "expression": "as an added bonus",
+        "school_level": "高中",
+        "explanation_zh": "还有一项额外的好处。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "As an added bonus"
+      },
+      {
+        "expression": "why not go even higher?",
+        "school_level": "初中",
+        "explanation_zh": "为什么不再高些？在这里是提出下一个待解释的问题。",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "why not go even higher?"
+      },
+      {
+        "expression": "it turns out",
+        "school_level": "初中",
+        "explanation_zh": "结果发现、原来如此，常引出与此前预想不同的发现。",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "it turns out"
+      },
+      {
+        "expression": "at higher proportions",
+        "school_level": "高中",
+        "explanation_zh": "在更高的比例下，说明变化成立时的条件。",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "at higher proportions"
+      },
+      {
+        "expression": "head towards",
+        "school_level": "高中",
+        "explanation_zh": "走向、趋向；这里描述性质逐渐接近某种极限。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "head towards"
+      },
+      {
+        "expression": "along the way",
+        "school_level": "初中",
+        "explanation_zh": "一路上、在过程中；这里说流动时吸收热量。",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "along the way"
+      },
+      {
+        "expression": "as well as",
+        "school_level": "初中",
+        "explanation_zh": "还有、不仅如此；为已提到的情况添加另一个因素。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "as well as"
+      },
+      {
+        "expression": "solve our problem",
+        "school_level": "小学",
+        "explanation_zh": "解决我们的问题，与最后的 solution 构成语义呼应。",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "solve our problem"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "there are 表示存在",
+        "school_level": "小学",
+        "explanation_zh": "cars 是复数，因此用 there are。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "There are over one billion cars"
+      },
+      {
+        "point_name": "where 引导地点从句",
+        "school_level": "高中",
+        "explanation_zh": "where they need to go 说明人被送到需要去的地方。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "where they need to go"
+      },
+      {
+        "point_name": "not just 表不止一种作用",
+        "school_level": "初中",
+        "explanation_zh": "not just 否定“仅限于”，与下一行 also 对照。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "cars aren't just a mode of transportation"
+      },
+      {
+        "point_name": "of 后用动名词说过程",
+        "school_level": "初中",
+        "explanation_zh": "of 后接 starting your car，说明是哪一个过程。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "The process of starting your car"
+      },
+      {
+        "point_name": "before 加被动动名词",
+        "school_level": "高中",
+        "explanation_zh": "being ignited 是被动形式，说的是混合物随后被点燃。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "before being ignited by a spark"
+      },
+      {
+        "point_name": "that 引导限定性定语从句",
+        "school_level": "初中",
+        "explanation_zh": "that 指 gases，后面两个并列动词说明气体做什么。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "gases that expand and push the piston"
+      },
+      {
+        "point_name": "meaning 补充说明结果",
+        "school_level": "高中",
+        "explanation_zh": "meaning 引出对前面放热一词的解释，后用陈述句。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "meaning it releases heat"
+      },
+      {
+        "point_name": "三个并列过去分词",
+        "school_level": "高中",
+        "explanation_zh": "to be 由后面三个过去分词共用，均为被动。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "to be absorbed, transported, and dissipated"
+      },
+      {
+        "point_name": "protect 后接 from 和动名词",
+        "school_level": "初中",
+        "explanation_zh": "from 后的 deforming 和 melting 并列，说明要防止的情况。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "from deforming or even melting"
+      },
+      {
+        "point_name": "get 加过去分词的被动",
+        "school_level": "初中",
+        "explanation_zh": "gets circulated 表示液体被带动循环。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "A liquid gets circulated"
+      },
+      {
+        "point_name": "may 表示可能",
+        "school_level": "初中",
+        "explanation_zh": "may 后面用原形 seem，这里表达看来可能而非必然。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "Water may seem like an obvious first choice"
+      },
+      {
+        "point_name": "required 缩略被动定语",
+        "school_level": "高中",
+        "explanation_zh": "required to raise 修饰 energy，可以看作简化的 that is required。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "energy required to raise the temperature"
+      },
+      {
+        "point_name": "that of 指代前面的比热容",
+        "school_level": "高中",
+        "explanation_zh": "that 代替刚提到的 specific heat，避免重复名词。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "higher than that of"
+      },
+      {
+        "point_name": "since 说明原因，as 说明同时",
+        "school_level": "高中",
+        "explanation_zh": "外层 since 引出原因；as it freezes 说膨胀发生在结冰时。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "Since water expands as it freezes"
+      },
+      {
+        "point_name": "could 表示可能结果",
+        "school_level": "初中",
+        "explanation_zh": "could mean 后说可能发生的事，不是必然预测。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "a cold winter night could mean"
+      },
+      {
+        "point_name": "how hot 引导嵌入式从句",
+        "school_level": "高中",
+        "explanation_zh": "里面的 car engines can get 用陈述语序。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "how hot car engines can get"
+      },
+      {
+        "point_name": "will differ 表有条件的变化",
+        "school_level": "初中",
+        "explanation_zh": "will 后用原形 differ，下半句 depending on 说明取决于什么。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "properties will differ"
+      },
+      {
+        "point_name": "一般现在时的被动命名",
+        "school_level": "初中",
+        "explanation_zh": "are called 相当于被称为，介绍术语时可以用。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "These are called colligative properties"
+      },
+      {
+        "point_name": "both and 连接两类性质",
+        "school_level": "初中",
+        "explanation_zh": "both 提示还会列出另一项，由 and 连起来。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "both a lower freezing point and a higher boiling point"
+      },
+      {
+        "point_name": "the more 与 the bigger 配对",
+        "school_level": "高中",
+        "explanation_zh": "两部分都用 the 加比较级，表示一个量增大，另一个变化也变大；此处限稀溶液近似。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "the more solute is present, the bigger the difference"
+      },
+      {
+        "point_name": "that 从句作 understand 的宾语",
+        "school_level": "初中",
+        "explanation_zh": "that 引出所需理解的完整内容。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "we need to understand that temperature is a measure"
+      },
+      {
+        "point_name": "themselves 作反身代词",
+        "school_level": "初中",
+        "explanation_zh": "arranging themselves 的宾语指回分子本身。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "arranging themselves into a crystal structure"
+      },
+      {
+        "point_name": "require 加宾语再接不定式",
+        "school_level": "高中",
+        "explanation_zh": "这里被要求的是 a solution，后接被动不定式 to be cooled。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "requiring a solution to be cooled down further"
+      },
+      {
+        "point_name": "for 加名词和 to 构成不定式结构",
+        "school_level": "高中",
+        "explanation_zh": "for a bubble to form 有自己的逻辑主语 bubble，表达形成气泡的条件。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "for a bubble to form"
+      },
+      {
+        "point_name": "as 引导随时间变化的背景",
+        "school_level": "高中",
+        "explanation_zh": "as the liquid is heated 中 is heated 是被动，表示在液体加热的过程中。",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "As the liquid is heated, the vapor pressure increases"
+      },
+      {
+        "point_name": "must be 加过去分词",
+        "school_level": "初中",
+        "explanation_zh": "must 表在所述模型下需要；be heated 是被动。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "it must be heated"
+      },
+      {
+        "point_name": "过去分词短语修饰名词",
+        "school_level": "高中",
+        "explanation_zh": "commonly used 修饰 solution，表示常会被使用的溶液。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "The solution commonly used"
+      },
+      {
+        "point_name": "turn out 后省略 that",
+        "school_level": "高中",
+        "explanation_zh": "it turns out 后是完整从句 you can have...；口语可省 that。",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "it turns out you can have"
+      },
+      {
+        "point_name": "start 后接 to 加原形",
+        "school_level": "初中",
+        "explanation_zh": "starts to go back up 表示开始再次升高。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "starts to go back up"
+      },
+      {
+        "point_name": "when 从句说明发生的时机",
+        "school_level": "初中",
+        "explanation_zh": "when 交代到达散热器的时刻，主句说明发生冷却。",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "When it reaches the radiator, it's cooled by a fan"
+      },
+      {
+        "point_name": "before 加动名词说明先后",
+        "school_level": "初中",
+        "explanation_zh": "before returning 说明前述冷却发生于液体返回前。",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "before returning"
+      }
+    ]
+  }
+}
