@@ -1,0 +1,1863 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "30889ff28e3c1e79d02f5ac9002b62f639561e6e877602f1cf26247657d643d7",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p103",
+      "title_zh": "蚁群里是怎样分工的？",
+      "title_en": "Inside the Ant Colony",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 287,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=103",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 103
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lvahdonu.json",
+        "sha256": "22b3e7bb9ae544c6212a95cc39fc4d3f6dfbd2f4e7fc4bf610693c68c0ea755b",
+        "count": 92
+      },
+      "zh": {
+        "url": "https://u.pone.rs/hiewvwyi.json",
+        "sha256": "4961cb0a1566eb57138d74c608f91ba7fb74455134a203372df249b345b3ad7e",
+        "count": 94
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "30889ff28e3c1e79d02f5ac9002b62f639561e6e877602f1cf26247657d643d7",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p103",
+  "source_sha256": "0f43ec79428de619f64b49b35e72e95807bd24790ad589c615974d2642640380",
+  "title_zh": "蚁群里是怎样分工的？",
+  "title_en": "Inside the Ant Colony",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "thrive",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "兴旺发展或茁壮成长",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "thrive"
+    },
+    {
+      "id": "w02",
+      "lemma": "resource",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "可使用的东西或条件，如食物",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "resources"
+    },
+    {
+      "id": "w03",
+      "lemma": "role",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "群体成员承担的角色或职责",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "roles"
+    },
+    {
+      "id": "w04",
+      "lemma": "colony",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "动物群落；这里指共同生活的蚁群",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "colony"
+    },
+    {
+      "id": "w05",
+      "lemma": "signal",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "能传递信息的信号",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "signals"
+    },
+    {
+      "id": "w06",
+      "lemma": "collective",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "集体的，由多位成员共同形成的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "collective"
+    },
+    {
+      "id": "w07",
+      "lemma": "random",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "没有预先确定顺序或路线的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "random"
+    },
+    {
+      "id": "w08",
+      "lemma": "trail",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "留下的踪迹或可跟随的路线",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00071",
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "surface": "trail"
+    },
+    {
+      "id": "w09",
+      "lemma": "observe",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "留意并观察事物怎样发生",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00085",
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "surface": "observe"
+    },
+    {
+      "id": "w10",
+      "lemma": "function",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "以某种方式运行或发挥作用",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00092",
+      "cue_ids": [
+        "cue_00092"
+      ],
+      "surface": "function"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "who 指不同的蚁群成员，在从句中作 perform 的主语。",
+      "pattern": "指人的名词 + who + 谓语"
+    },
+    {
+      "point_id": "L3-16",
+      "point_name": "非谓语动词入门",
+      "curriculum_point_id": "L3-16",
+      "curriculum_point_name": "非谓语动词入门",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "explanation_zh": "stop 后接 marking，表示不再继续标记，而非停下来开始标记。",
+      "pattern": "stop + 动词 ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w04",
+        "w02",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "colony",
+          "zh": "动物群落；这里指共同生活的蚁群"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "resource",
+          "zh": "可使用的东西或条件，如食物"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "signal",
+          "zh": "能传递信息的信号"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "trail",
+          "zh": "留下的踪迹或可跟随的路线"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "collective capabilities 中 collective 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "每只蚂蚁独有且互不相关的能力"
+        },
+        {
+          "id": "B",
+          "text": "整个群体共同表现出的能力"
+        },
+        {
+          "id": "C",
+          "text": "蚂蚁听从一个首领命令的能力"
+        },
+        {
+          "id": "D",
+          "text": "碰到陌生动物后停止行动的能力"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "collective 是集体的；文中强调这种能力靠许多个体互动形成。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "random paths 中 random 如何描述路线？",
+      "options": [
+        {
+          "id": "A",
+          "text": "每次都到同一个终点"
+        },
+        {
+          "id": "B",
+          "text": "事先用地图逐段规定"
+        },
+        {
+          "id": "C",
+          "text": "永远只走直线"
+        },
+        {
+          "id": "D",
+          "text": "未事先定好固定走法"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "random 在这里表示没有预先确定固定方向或次序。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "角色或职责"
+        },
+        {
+          "id": "B",
+          "text": "翅膀"
+        },
+        {
+          "id": "C",
+          "text": "距离"
+        },
+        {
+          "id": "D",
+          "text": "食物"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "role 表成员承担的角色或职责。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "role",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "drive"
+        },
+        {
+          "id": "B",
+          "text": "thrive"
+        },
+        {
+          "id": "C",
+          "text": "strive"
+        },
+        {
+          "id": "D",
+          "text": "survive"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "听到 thrive，表示兴旺发展。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "for a human settlement to thrive:",
+        "answer": "thrive",
+        "start_char": 26,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 9350,
+        "end_ms": 11780
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "observe"
+        },
+        {
+          "id": "B",
+          "text": "absorb"
+        },
+        {
+          "id": "C",
+          "text": "serve"
+        },
+        {
+          "id": "D",
+          "text": "deserve"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "听到 observe，意思是观察。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00085"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But you can observe these fascinatingly simple, yet effective, processes directly",
+        "answer": "observe",
+        "start_char": 12,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 244810,
+        "end_ms": 249160
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Clean water is an important ___ for the village.",
+      "options": [
+        {
+          "id": "A",
+          "text": "trail"
+        },
+        {
+          "id": "B",
+          "text": "random"
+        },
+        {
+          "id": "C",
+          "text": "resource"
+        },
+        {
+          "id": "D",
+          "text": "observe"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "resource 是可利用的资源，水是村落的重要资源。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The workers ___ collect the food return together.",
+      "options": [
+        {
+          "id": "A",
+          "text": "who"
+        },
+        {
+          "id": "B",
+          "text": "when"
+        },
+        {
+          "id": "C",
+          "text": "where"
+        },
+        {
+          "id": "D",
+          "text": "whose"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "who 修饰 workers，在从句中作 collect 的主语。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "It is time to stop ___ and hand in your answers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "write"
+        },
+        {
+          "id": "B",
+          "text": "wrote"
+        },
+        {
+          "id": "C",
+          "text": "to write"
+        },
+        {
+          "id": "D",
+          "text": "writing"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "stop writing 表停止正在写的动作。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "grammar_point_ids": [
+        "L3-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "colony：动物群落；这里指共同生活的蚁群。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "colony",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "colony",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 colony 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "动物群落；这里指共同生活的蚁群"
+        },
+        {
+          "id": "B",
+          "text": "兴旺发展或茁壮成长"
+        },
+        {
+          "id": "C",
+          "text": "可使用的东西或条件，如食物"
+        },
+        {
+          "id": "D",
+          "text": "群体成员承担的角色或职责"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "colony：动物群落；这里指共同生活的蚁群。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "想想看，需要发生多少件事情，",
+    "cue_00002": "才能让人类聚居地兴旺发展：",
+    "cue_00003": "获取食物，",
+    "cue_00004": "搭建住所，",
+    "cue_00005": "养育孩子，还有很多别的事。",
+    "cue_00006": "还得有办法分配资源，",
+    "cue_00007": "组织大家完成大任务，",
+    "cue_00008": "并高效安排分工。",
+    "cue_00009": "现在想象一下，如果没有任何事先安排，",
+    "cue_00010": "也没有上级发号施令，怎么做到这些？",
+    "cue_00011": "欢迎来到蚁群。",
+    "cue_00012": "蚂蚁的社会组织结构极为复杂，",
+    "cue_00013": "在动物界尤其突出。",
+    "cue_00014": "它们生活在有一定结构的蚁群里，",
+    "cue_00015": "群体包含不同类型的成员，",
+    "cue_00016": "各自承担特定的角色。",
+    "cue_00017": "这也许听起来像某些人类社会，",
+    "cue_00018": "但这种组织不是来自上级的决定，",
+    "cue_00019": "而是其生物学生活周期的一部分。",
+    "cue_00020": "在许多物种中，",
+    "cue_00021": "有翅的雄蚁和尚未交配的有翅蚁后，",
+    "cue_00022": "来自附近的多个蚁群，",
+    "cue_00023": "分别离开自己的蚁巢，",
+    "cue_00024": "到同一片区域交配，",
+    "cue_00025": "彼此借助信息素找到相遇的地点。",
+    "cue_00026": "交配后，雄蚁陆续死去，",
+    "cue_00027": "而雌蚁尝试建立新群落。",
+    "cue_00028": "少数成功的会找到合适的地方安顿下来，",
+    "cue_00029": "脱去翅膀，",
+    "cue_00030": "开始产卵。",
+    "cue_00031": "它们能利用储存的精子，让部分卵受精。",
+    "cue_00032": "受精卵可发育成雌性工蚁，",
+    "cue_00033": "照料蚁后及其卵。",
+    "cue_00034": "工蚁随后也会守护群体，",
+    "cue_00035": "外出觅食；",
+    "cue_00036": "未受精卵则可发育成雄蚁。",
+    "cue_00037": "雄蚁要等到可以离开巢穴时，",
+    "cue_00038": "离巢繁殖，再开始新的循环。",
+    "cue_00039": "那么，工蚁怎么决定何时做什么呢？",
+    "cue_00040": "其实，并没有谁在发号施令。",
+    "cue_00041": "虽然它们不会像人一样有意识地发布指令，",
+    "cue_00042": "单只蚂蚁彼此之间确实会交流，",
+    "cue_00043": "靠的是触碰、声音和化学信号。",
+    "cue_00044": "这些刺激有多种作用，",
+    "cue_00045": "比如同伴死亡时向其他蚂蚁发出警报，",
+    "cue_00046": "或者传达蚁后的繁殖期即将结束。",
+    "cue_00047": "但蚁群最令人惊叹的集体能力之一，",
+    "cue_00048": "是能够仔细而高效地搜索很大的区域，",
+    "cue_00049": "并不需要预先制订方案。",
+    "cue_00050": "讲者提到，许多蚂蚁视力很弱，甚至几乎看不见，",
+    "cue_00051": "主要依靠感知附近的气味。",
+    "cue_00052": "再加上没有上级统一协调，",
+    "cue_00053": "乍看之下，它们似乎并不擅长搜索。",
+    "cue_00054": "然而有一种特别简单的办法，",
+    "cue_00055": "能让蚂蚁提高搜寻效率：",
+    "cue_00056": "改变各自的移动路线，",
+    "cue_00057": "依据就是它们彼此相遇的情况。",
+    "cue_00058": "两只蚂蚁碰面时，",
+    "cue_00059": "会通过触角接触感知对方。",
+    "cue_00060": "小区域里蚂蚁比较多，这样的碰面就更频繁，",
+    "cue_00061": "它们会相应地改变走法，",
+    "cue_00062": "走得更曲折、更多变，以便仔细搜索附近。",
+    "cue_00063": "在更大的区域里，蚂蚁比较稀疏，碰面没那么频繁，",
+    "cue_00064": "路径便可能更直，从而搜索更多地方。",
+    "cue_00065": "在以这种方式探索周围环境时，",
+    "cue_00066": "一只蚂蚁可能碰到各种各样的事物，",
+    "cue_00067": "比如威胁、天敌，或者新的筑巢地点。",
+    "cue_00068": "某些物种还有一种本领，叫“招募”。",
+    "cue_00069": "当一只蚂蚁碰巧发现食物时，",
+    "cue_00070": "它会带着食物返回，沿途留下气味。",
+    "cue_00071": "其他蚂蚁就会沿这条信息素路线前进，",
+    "cue_00072": "每次找到食物并返回时继续留下气味。",
+    "cue_00073": "一旦那里的食物耗尽，",
+    "cue_00074": "蚂蚁就不再在回程中留下标记。",
+    "cue_00075": "气味渐渐消散，蚂蚁也就不再被那条路线吸引。",
+    "cue_00076": "这些看上去很粗略的搜索及取回办法",
+    "cue_00077": "其实很有用，以至于有人用计算模型研究它们，",
+    "cue_00078": "让没有中央指挥的各个组件合作，寻找最优解。",
+    "cue_00079": "各部分可以随机活动，并交换简单信息。",
+    "cue_00080": "这种思路在理论和实践中都有用，",
+    "cue_00081": "例如求解有名的旅行推销员问题，",
+    "cue_00082": "为计算任务排程，以及改进互联网搜索；",
+    "cue_00083": "还有让多台机器人协作搜索危险区域，",
+    "cue_00084": "例如雷区或着火的建筑，而不需要中央指挥。",
+    "cue_00085": "这些过程简单却有效，观察起来颇有意思，",
+    "cue_00086": "讲者提出可用简单的观察来了解它们，",
+    "cue_00087": "留意蚂蚁进入不同大小的空旷区域后，",
+    "cue_00088": "行为有何变化。",
+    "cue_00089": "蚂蚁也许不投票、不召开会议，甚至不制订任何计划，",
+    "cue_00090": "但人类也许仍能学到一些东西：",
+    "cue_00091": "这样简单的生物，",
+    "cue_00092": "怎么能以如此复杂的方式高效协作？"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 103,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "settlement",
+        "cefr": "B2",
+        "ipa": "/ˈsetəlmənt/",
+        "pos": "n.",
+        "meaning_zh": "人们定居和共同生活的地方",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "settlement"
+      },
+      {
+        "lemma": "thrive",
+        "cefr": "B2",
+        "ipa": "/θraɪv/",
+        "pos": "v.",
+        "meaning_zh": "兴旺发展或茁壮成长",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "thrive"
+      },
+      {
+        "lemma": "obtain",
+        "cefr": "B2",
+        "ipa": "/əbˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "取得、获得",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "obtaining"
+      },
+      {
+        "lemma": "shelter",
+        "cefr": "B1",
+        "ipa": "/ˈʃeltər/",
+        "pos": "n.",
+        "meaning_zh": "提供遮蔽和保护的住所",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "shelter"
+      },
+      {
+        "lemma": "raise",
+        "cefr": "B1",
+        "ipa": "/reɪz/",
+        "pos": "v.",
+        "meaning_zh": "养育，使孩子长大",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "raising"
+      },
+      {
+        "lemma": "divide",
+        "cefr": "A2",
+        "ipa": "/dɪˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "分开并分配",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "divide"
+      },
+      {
+        "lemma": "resource",
+        "cefr": "B1",
+        "ipa": "/ˈriːsɔːrs/",
+        "pos": "n.",
+        "meaning_zh": "可使用的东西或条件，如食物",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "resources"
+      },
+      {
+        "lemma": "organize",
+        "cefr": "A2",
+        "ipa": "/ˈɔːrɡənaɪz/",
+        "pos": "v.",
+        "meaning_zh": "有条理地组织活动",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "organize"
+      },
+      {
+        "lemma": "effort",
+        "cefr": "B1",
+        "ipa": "/ˈefərt/",
+        "pos": "n.",
+        "meaning_zh": "为达到目的而投入的努力",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "efforts"
+      },
+      {
+        "lemma": "distribute",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrɪbjuːt/",
+        "pos": "v.",
+        "meaning_zh": "向多个对象分发或分配",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "distribute"
+      },
+      {
+        "lemma": "labor",
+        "cefr": "B2",
+        "ipa": "/ˈleɪbər/",
+        "pos": "n.",
+        "meaning_zh": "劳动力或劳动任务；此处不是分娩",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "labor"
+      },
+      {
+        "lemma": "efficiently",
+        "cefr": "B2",
+        "ipa": "/ɪˈfɪʃəntli/",
+        "pos": "adv.",
+        "meaning_zh": "高效地，较少浪费时间或力气",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "efficiently"
+      },
+      {
+        "lemma": "colony",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːləni/",
+        "pos": "n.",
+        "meaning_zh": "动物群落；这里指共同生活的蚁群",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "colony"
+      },
+      {
+        "lemma": "complex",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːmpleks/",
+        "pos": "adj.",
+        "meaning_zh": "由许多相关部分组成的、复杂的",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "complex"
+      },
+      {
+        "lemma": "structured",
+        "cefr": "B2",
+        "ipa": "/ˈstrʌktʃərd/",
+        "pos": "adj.",
+        "meaning_zh": "有组织结构的，各部分并非无规律地放在一起",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "structured"
+      },
+      {
+        "lemma": "specific",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "pos": "adj.",
+        "meaning_zh": "特定的、明确的",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "specific"
+      },
+      {
+        "lemma": "role",
+        "cefr": "A2",
+        "ipa": "/roʊl/",
+        "pos": "n.",
+        "meaning_zh": "群体成员承担的角色或职责",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "roles"
+      },
+      {
+        "lemma": "arise",
+        "cefr": "B2",
+        "ipa": "/əˈraɪz/",
+        "pos": "v.",
+        "meaning_zh": "出现、起因于",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "arise"
+      },
+      {
+        "lemma": "cycle",
+        "cefr": "B1",
+        "ipa": "/ˈsaɪkəl/",
+        "pos": "n.",
+        "meaning_zh": "按规律重复的循环；这里指生活周期",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "cycle"
+      },
+      {
+        "lemma": "species",
+        "cefr": "B2",
+        "ipa": "/ˈspiːʃiːz/",
+        "pos": "n.",
+        "meaning_zh": "物种；单复数形式相同",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "species"
+      },
+      {
+        "lemma": "nest",
+        "cefr": "B1",
+        "ipa": "/nest/",
+        "pos": "n.",
+        "meaning_zh": "动物用来栖居的巢穴",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "nests"
+      },
+      {
+        "lemma": "pheromone",
+        "cefr": "C2",
+        "ipa": "/ˈferəmoʊn/",
+        "pos": "n.",
+        "meaning_zh": "同种个体之间可传递信息的化学信号",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "pheromones"
+      },
+      {
+        "lemma": "establish",
+        "cefr": "B2",
+        "ipa": "/ɪˈstæblɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "建立，使某种群体或制度开始存在",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "establish"
+      },
+      {
+        "lemma": "suitable",
+        "cefr": "B1",
+        "ipa": "/ˈsuːtəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "适合某种目的或条件的",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "suitable"
+      },
+      {
+        "lemma": "spot",
+        "cefr": "A2",
+        "ipa": "/spɑːt/",
+        "pos": "n.",
+        "meaning_zh": "一个具体地点",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "spot"
+      },
+      {
+        "lemma": "forage",
+        "cefr": "C1",
+        "ipa": "/ˈfɔːrɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "到周围寻找食物",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "forage"
+      },
+      {
+        "lemma": "intentional",
+        "cefr": "B2",
+        "ipa": "/ɪnˈtenʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "有意图的、特意做的；此处不要与交流能力本身混淆",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "intentional"
+      },
+      {
+        "lemma": "interact",
+        "cefr": "B2",
+        "ipa": "/ˌɪntərˈækt/",
+        "pos": "v.",
+        "meaning_zh": "彼此接触并相互影响",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "interact"
+      },
+      {
+        "lemma": "signal",
+        "cefr": "B1",
+        "ipa": "/ˈsɪɡnəl/",
+        "pos": "n.",
+        "meaning_zh": "能传递信息的信号",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "signals"
+      },
+      {
+        "lemma": "stimulus",
+        "cefr": "C1",
+        "ipa": "/ˈstɪmjələs/",
+        "pos": "n.",
+        "meaning_zh": "引发反应的刺激；stimuli 是复数形式",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "stimuli"
+      },
+      {
+        "lemma": "accomplish",
+        "cefr": "B2",
+        "ipa": "/əˈkɑːmplɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "完成某事、起到某种作用",
+        "cue_ids": [
+          "cue_00044"
+        ],
+        "surface": "accomplish"
+      },
+      {
+        "lemma": "collective",
+        "cefr": "B2",
+        "ipa": "/kəˈlektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "集体的，由多位成员共同形成的",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "collective"
+      },
+      {
+        "lemma": "capability",
+        "cefr": "B2",
+        "ipa": "/ˌkeɪpəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "做到某事的能力",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "capabilities"
+      },
+      {
+        "lemma": "thoroughly",
+        "cefr": "B2",
+        "ipa": "/ˈθɜːroʊli/",
+        "pos": "adv.",
+        "meaning_zh": "彻底而细致地，不漏掉重要部分",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "thoroughly"
+      },
+      {
+        "lemma": "predetermined",
+        "cefr": "C1",
+        "ipa": "/ˌpriːdɪˈtɜːrmɪnd/",
+        "pos": "adj.",
+        "meaning_zh": "预先设定的",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "predetermined"
+      },
+      {
+        "lemma": "vicinity",
+        "cefr": "C1",
+        "ipa": "/vəˈsɪnəti/",
+        "pos": "n.",
+        "meaning_zh": "较近的周边区域",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "vicinity"
+      },
+      {
+        "lemma": "coordination",
+        "cefr": "B2",
+        "ipa": "/koʊˌɔːrdəˈneɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "为了共同活动而安排彼此行动的协调",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "coordination"
+      },
+      {
+        "lemma": "maximize",
+        "cefr": "C1",
+        "ipa": "/ˈmæksəmaɪz/",
+        "pos": "v.",
+        "meaning_zh": "使某个指标尽可能提高",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "maximize"
+      },
+      {
+        "lemma": "antenna",
+        "cefr": "C1",
+        "ipa": "/ænˈtenə/",
+        "pos": "n.",
+        "meaning_zh": "昆虫的触角；在此用复数 antennae",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "antennae"
+      },
+      {
+        "lemma": "convoluted",
+        "cefr": "C2",
+        "ipa": "/ˈkɑːnvəluːtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "曲折迂回的；这里形容行走路线",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "convoluted"
+      },
+      {
+        "lemma": "random",
+        "cefr": "B2",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "没有预先确定顺序或路线的",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "random"
+      },
+      {
+        "lemma": "recruitment",
+        "cefr": "C1",
+        "ipa": "/rɪˈkruːtmənt/",
+        "pos": "n.",
+        "meaning_zh": "招募；生态语境指引导更多同伴参与活动",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "recruitment"
+      },
+      {
+        "lemma": "scent",
+        "cefr": "B2",
+        "ipa": "/sent/",
+        "pos": "n.",
+        "meaning_zh": "气味；这里用于路径标记的语境",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "scent"
+      },
+      {
+        "lemma": "trail",
+        "cefr": "B1",
+        "ipa": "/treɪl/",
+        "pos": "n.",
+        "meaning_zh": "留下的踪迹或可跟随的路线",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "trail"
+      },
+      {
+        "lemma": "renew",
+        "cefr": "B2",
+        "ipa": "/rɪˈnuː/",
+        "pos": "v.",
+        "meaning_zh": "重新补充以持续有效",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "renewing"
+      },
+      {
+        "lemma": "deplete",
+        "cefr": "C1",
+        "ipa": "/dɪˈpliːt/",
+        "pos": "v.",
+        "meaning_zh": "消耗至所剩无几或耗尽",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "depleted"
+      },
+      {
+        "lemma": "dissipate",
+        "cefr": "C2",
+        "ipa": "/ˈdɪsəpeɪt/",
+        "pos": "v.",
+        "meaning_zh": "逐渐分散和消失",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "dissipates"
+      },
+      {
+        "lemma": "crude",
+        "cefr": "C1",
+        "ipa": "/kruːd/",
+        "pos": "adj.",
+        "meaning_zh": "粗略、未经精细设计的",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "crude"
+      },
+      {
+        "lemma": "retrieval",
+        "cefr": "C1",
+        "ipa": "/rɪˈtriːvəl/",
+        "pos": "n.",
+        "meaning_zh": "寻回或取回某物的过程",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "retrieval"
+      },
+      {
+        "lemma": "optimal",
+        "cefr": "C1",
+        "ipa": "/ˈɑːptəməl/",
+        "pos": "adj.",
+        "meaning_zh": "根据给定条件和衡量标准最合适的",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "optimal"
+      },
+      {
+        "lemma": "decentralized",
+        "cefr": "C1",
+        "ipa": "/diːˈsentrəlaɪzd/",
+        "pos": "adj.",
+        "meaning_zh": "没有单一中央指挥点的",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "decentralized"
+      },
+      {
+        "lemma": "observe",
+        "cefr": "B1",
+        "ipa": "/əbˈzɜːrv/",
+        "pos": "v.",
+        "meaning_zh": "留意并观察事物怎样发生",
+        "cue_ids": [
+          "cue_00085"
+        ],
+        "surface": "observe"
+      },
+      {
+        "lemma": "vote",
+        "cefr": "B1",
+        "ipa": "/voʊt/",
+        "pos": "v.",
+        "meaning_zh": "投票表达选择",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "vote"
+      },
+      {
+        "lemma": "function",
+        "cefr": "B2",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "v.",
+        "meaning_zh": "以某种方式运行或发挥作用",
+        "cue_ids": [
+          "cue_00092"
+        ],
+        "surface": "function"
+      },
+      {
+        "lemma": "effectively",
+        "cefr": "B2",
+        "ipa": "/ɪˈfektɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "有效地，取得想要的结果",
+        "cue_ids": [
+          "cue_00092"
+        ],
+        "surface": "effectively"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "for a settlement to thrive",
+        "school_level": "高中",
+        "explanation_zh": "说明为使人类聚居地繁荣所需满足的条件。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "for a human settlement to thrive"
+      },
+      {
+        "expression": "build shelter",
+        "school_level": "小学",
+        "explanation_zh": "搭建可住、可避险的地方。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "building shelter"
+      },
+      {
+        "expression": "distribute labor efficiently",
+        "school_level": "高中",
+        "explanation_zh": "高效分派各项工作。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "distribute labor efficiently"
+      },
+      {
+        "expression": "in the animal kingdom",
+        "school_level": "初中",
+        "explanation_zh": "在整个动物界范围内。",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ],
+        "surface": "in the animal kingdom"
+      },
+      {
+        "expression": "perform specific roles",
+        "school_level": "初中",
+        "explanation_zh": "承担各自特定的角色或职责。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "perform specific roles"
+      },
+      {
+        "expression": "arise from",
+        "school_level": "高中",
+        "explanation_zh": "起源于、由某事引起；原句是否定。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "arise from any higher level decisions"
+      },
+      {
+        "expression": "die off",
+        "school_level": "高中",
+        "explanation_zh": "群体成员或生物相继死去；不必理解成同时发生。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "die off"
+      },
+      {
+        "expression": "establish a new colony",
+        "school_level": "初中",
+        "explanation_zh": "建立一个新的群落。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "establish a new colony"
+      },
+      {
+        "expression": "settle down",
+        "school_level": "初中",
+        "explanation_zh": "安顿下来，在一处合适地方落脚。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "settle down in a suitable spot"
+      },
+      {
+        "expression": "care for",
+        "school_level": "小学",
+        "explanation_zh": "照料某人或生物；不是 care about 的“在意”。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "care for the queen"
+      },
+      {
+        "expression": "forage for food",
+        "school_level": "高中",
+        "explanation_zh": "出去搜寻吃的。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "forage for food"
+      },
+      {
+        "expression": "interact with one another",
+        "school_level": "初中",
+        "explanation_zh": "彼此交流或相互产生影响。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "interact with one another"
+      },
+      {
+        "expression": "serve as an alarm",
+        "school_level": "高中",
+        "explanation_zh": "起到警报的作用。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "serving as an alarm"
+      },
+      {
+        "expression": "near the end of",
+        "school_level": "高中",
+        "explanation_zh": "接近某一个阶段的尾声。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "nearing the end of"
+      },
+      {
+        "expression": "explore large areas",
+        "school_level": "初中",
+        "explanation_zh": "到大片区域探索、搜寻。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "explore large areas"
+      },
+      {
+        "expression": "without any predetermined plan",
+        "school_level": "高中",
+        "explanation_zh": "没有事先确定的方案。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "without any predetermined plan"
+      },
+      {
+        "expression": "sense of sight",
+        "school_level": "初中",
+        "explanation_zh": "视觉，即感知光线和图像的能力。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "sense of sight"
+      },
+      {
+        "expression": "in their vicinity",
+        "school_level": "高中",
+        "explanation_zh": "在它们周围较近的范围内。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "in their vicinity"
+      },
+      {
+        "expression": "movement patterns",
+        "school_level": "高中",
+        "explanation_zh": "活动路线反复出现的形态或特点。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "movement patterns"
+      },
+      {
+        "expression": "based on",
+        "school_level": "初中",
+        "explanation_zh": "依据各成员之间的互动。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "based on individual interactions"
+      },
+      {
+        "expression": "in order to",
+        "school_level": "初中",
+        "explanation_zh": "为了做某事，补充行动目的。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "in order to search more thoroughly"
+      },
+      {
+        "expression": "cover more ground",
+        "school_level": "初中",
+        "explanation_zh": "走过或搜索更大的范围。",
+        "cue_ids": [
+          "cue_00064"
+        ],
+        "surface": "cover more ground"
+      },
+      {
+        "expression": "come across",
+        "school_level": "初中",
+        "explanation_zh": "偶然碰到或发现某事物。",
+        "cue_ids": [
+          "cue_00066"
+        ],
+        "surface": "come across any number of things"
+      },
+      {
+        "expression": "happen to",
+        "school_level": "初中",
+        "explanation_zh": "碰巧做某事或发现某物。",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "happens to find food"
+      },
+      {
+        "expression": "follow a trail",
+        "school_level": "初中",
+        "explanation_zh": "沿着已经留下的踪迹前进。",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "follow this pheromone trail"
+      },
+      {
+        "expression": "food is depleted",
+        "school_level": "高中",
+        "explanation_zh": "某处食物已经被消耗完。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "food in that spot is depleted"
+      },
+      {
+        "expression": "no longer",
+        "school_level": "初中",
+        "explanation_zh": "不再处于原来的状态。",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "no longer attracted to that path"
+      },
+      {
+        "expression": "simple yet effective",
+        "school_level": "初中",
+        "explanation_zh": "虽然简单但有效；yet 连接有反差的特点。",
+        "cue_ids": [
+          "cue_00085"
+        ],
+        "surface": "simple, yet effective"
+      },
+      {
+        "expression": "pay attention to",
+        "school_level": "初中",
+        "explanation_zh": "把注意力放在它们的行为上。",
+        "cue_ids": [
+          "cue_00088"
+        ],
+        "surface": "paying attention to their behavior"
+      },
+      {
+        "expression": "hold meetings",
+        "school_level": "初中",
+        "explanation_zh": "召开会议，hold 不译作徒手拿住。",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "hold meetings"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "for 加名词和不定式",
+        "school_level": "高中",
+        "explanation_zh": "for a human settlement to thrive 整体说明所列事情服务的目标。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ],
+        "surface": "for a human settlement to thrive:"
+      },
+      {
+        "point_name": "并列动词 ing 列举工作",
+        "school_level": "初中",
+        "explanation_zh": "obtaining、building、raising 用相同形式并列举例。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004",
+          "cue_00005"
+        ],
+        "surface": "obtaining food, building shelter, raising children"
+      },
+      {
+        "point_name": "there needs to be 表存在的需要",
+        "school_level": "初中",
+        "explanation_zh": "a way 是单数，所以用 needs，说明需要有一个办法。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "There needs to be a way to divide resources"
+      },
+      {
+        "point_name": "imagine 后接动词 ing",
+        "school_level": "初中",
+        "explanation_zh": "having to do… 整体表示要设想的情形。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "imagine having to do this"
+      },
+      {
+        "point_name": "some of the most 加形容词",
+        "school_level": "初中",
+        "explanation_zh": "表示属于最高程度的一部分，不称其为唯一最复杂。",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ],
+        "surface": "some of the most complex social organization in the animal kingdom"
+      },
+      {
+        "point_name": "containing 作后置修饰",
+        "school_level": "高中",
+        "explanation_zh": "containing different types of members 紧接 colonies 说明蚁群的组成。",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ],
+        "surface": "colonies containing different types of members"
+      },
+      {
+        "point_name": "who 从句修饰成员",
+        "school_level": "初中",
+        "explanation_zh": "who 指 members，在从句中是 perform 的主语。",
+        "cue_ids": [
+          "cue_00015",
+          "cue_00016"
+        ],
+        "surface": "members who perform specific roles"
+      },
+      {
+        "point_name": "although 引出让步",
+        "school_level": "初中",
+        "explanation_zh": "先说听起来相似，后面说明组织的形成机制不同。",
+        "cue_ids": [
+          "cue_00017",
+          "cue_00018"
+        ],
+        "surface": "although this may sound similar to some human societies, this organization doesn't arise"
+      },
+      {
+        "point_name": "while 连接对照",
+        "school_level": "初中",
+        "explanation_zh": "这里并列对照雄蚁和雌蚁随后的不同情况。",
+        "cue_ids": [
+          "cue_00026",
+          "cue_00027"
+        ],
+        "surface": "males die off, while females try to establish a new colony"
+      },
+      {
+        "point_name": "that 限定 the few 的范围",
+        "school_level": "高中",
+        "explanation_zh": "that are successful 说明是少数成功者，不是所有雌蚁。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "The few that are successful"
+      },
+      {
+        "point_name": "who 从句说明后项的角色",
+        "school_level": "初中",
+        "explanation_zh": "who 指 female workers，是 care 的主语。",
+        "cue_ids": [
+          "cue_00032",
+          "cue_00033"
+        ],
+        "surface": "female workers who care for the queen and her eggs"
+      },
+      {
+        "point_name": "until 表持续到某个时点",
+        "school_level": "初中",
+        "explanation_zh": "until 后描述准备好离巢的时刻，等待持续到那里。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "wait until they are ready to leave the nest"
+      },
+      {
+        "point_name": "what to do 表不知道做什么",
+        "school_level": "初中",
+        "explanation_zh": "what 加不定式组成做决定的内容，并和 and when 连接。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "decide what to do and when?"
+      },
+      {
+        "point_name": "do 加原形强调肯定",
+        "school_level": "高中",
+        "explanation_zh": "do interact 用于强调的确会交流，与前一句形成对照。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "individual ants do interact"
+      },
+      {
+        "point_name": "one of 加复数名词，谓语用单数",
+        "school_level": "高中",
+        "explanation_zh": "中心词 one 是单数，故用 is；to explore 说明这项能力。",
+        "cue_ids": [
+          "cue_00047",
+          "cue_00048"
+        ],
+        "surface": "one of the most impressive collective capabilities of an ant colony is to thoroughly and efficiently explore"
+      },
+      {
+        "point_name": "that 从句说明实现方式",
+        "school_level": "高中",
+        "explanation_zh": "that ants maximize… 修饰 way，引出蚂蚁采用的办法。",
+        "cue_ids": [
+          "cue_00054",
+          "cue_00055"
+        ],
+        "surface": "way that ants maximize their searching efficiency"
+      },
+      {
+        "point_name": "by 加 ing 表方法",
+        "school_level": "初中",
+        "explanation_zh": "by changing 表通过改变走法，based on 又交代依据。",
+        "cue_ids": [
+          "cue_00056",
+          "cue_00057"
+        ],
+        "surface": "by changing their movement patterns based on individual interactions"
+      },
+      {
+        "point_name": "by 加 ing 表借助的动作",
+        "school_level": "初中",
+        "explanation_zh": "by touching 说明互相感知时采用的方式。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "sense each other by touching antennae"
+      },
+      {
+        "point_name": "比较级 more thoroughly",
+        "school_level": "初中",
+        "explanation_zh": "more 放在 thoroughly 前，加强“更加仔细地”。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "search more thoroughly"
+      },
+      {
+        "point_name": "while 加 ing 简化时间从句",
+        "school_level": "高中",
+        "explanation_zh": "while exploring 等于 while an ant is exploring，前后主语指同一种动物。",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "While exploring their environment in this way"
+      },
+      {
+        "point_name": "过去分词 known as 修饰名词",
+        "school_level": "高中",
+        "explanation_zh": "known as recruitment 在 capability 后，给出这一能力的名称。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "another capability known as recruitment"
+      },
+      {
+        "point_name": "现在分词描述伴随动作",
+        "school_level": "高中",
+        "explanation_zh": "marking its path 描述返回时同时做的事。",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "it will return with it, marking its path"
+      },
+      {
+        "point_name": "each time 引出每次出现的情形",
+        "school_level": "初中",
+        "explanation_zh": "each time 后接完整从句，说明找到并带回食物时会重复发生的事。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "each time they manage to find food and return"
+      },
+      {
+        "point_name": "once 引出状态变化的起点",
+        "school_level": "初中",
+        "explanation_zh": "食物一旦耗完，后文所述行为就会停止。",
+        "cue_ids": [
+          "cue_00073",
+          "cue_00074"
+        ],
+        "surface": "Once the food in that spot is depleted, the ants stop"
+      },
+      {
+        "point_name": "stop 加 ing 表停止正在做的事",
+        "school_level": "初中",
+        "explanation_zh": "stop marking 指不再标记，不是停下再开始标记。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "stop marking their return"
+      },
+      {
+        "point_name": "so…that 表程度带来的结果",
+        "school_level": "初中",
+        "explanation_zh": "so useful 表很有用，that 从句说因此应用在模型里。",
+        "cue_ids": [
+          "cue_00076",
+          "cue_00077"
+        ],
+        "surface": "so useful that they are applied in computer models"
+      },
+      {
+        "point_name": "yet 连接有反差的形容词",
+        "school_level": "初中",
+        "explanation_zh": "yet 表“却”：过程简单，但有成效。",
+        "cue_ids": [
+          "cue_00085"
+        ],
+        "surface": "fascinatingly simple, yet effective"
+      },
+      {
+        "point_name": "may not be able to 表可能没能力",
+        "school_level": "初中",
+        "explanation_zh": "may not 不表示禁止，此处用来说明蚂蚁不具备人类式组织行为。",
+        "cue_ids": [
+          "cue_00089"
+        ],
+        "surface": "Ants may not be able to vote"
+      },
+      {
+        "point_name": "in such 加形容词和名词",
+        "school_level": "初中",
+        "explanation_zh": "such 强调 ways 是这样的复杂方式，和前面的 effectively 形成关注点。",
+        "cue_ids": [
+          "cue_00092"
+        ],
+        "surface": "in such complex ways"
+      }
+    ]
+  }
+}
