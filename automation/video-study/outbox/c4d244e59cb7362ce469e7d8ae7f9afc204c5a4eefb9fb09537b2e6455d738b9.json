@@ -1,0 +1,1742 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c4d244e59cb7362ce469e7d8ae7f9afc204c5a4eefb9fb09537b2e6455d738b9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p890",
+      "title_zh": "牛顿的三体问题为什么难？",
+      "title_en": "Newton’s Three-Body Problem Explained",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 331,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=890",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 890
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/bvdpwwlu.json",
+        "sha256": "c97a4ab95ebd368dd610400f37ee802c816dbb7a697aa6745bcfc56bf16158db",
+        "count": 74
+      },
+      "zh": {
+        "url": "https://u.pone.rs/tecdichc.json",
+        "sha256": "146beb5553b0c3ad0f3a0b8575b3041918b0fd7f88779335b3ff177cdc8f226a",
+        "count": 74
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "c4d244e59cb7362ce469e7d8ae7f9afc204c5a4eefb9fb09537b2e6455d738b9",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p890",
+  "source_sha256": "260ccc59e8d4c1138299187b51c712a9a66220163af95c3748d23a4e513f2956",
+  "title_zh": "牛顿的三体问题为什么难？",
+  "title_en": "Newton’s Three-Body Problem Explained",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "simulation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "依模型做的模拟，不是实际观察到事件",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "simulations"
+    },
+    {
+      "id": "w02",
+      "lemma": "initial",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "最初的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "initial"
+    },
+    {
+      "id": "w03",
+      "lemma": "orbit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "天体等由于引力而绕行的轨迹",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "orbit"
+    },
+    {
+      "id": "w04",
+      "lemma": "equation",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "方程，用来表达某种关系",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "equations"
+    },
+    {
+      "id": "w05",
+      "lemma": "predict",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "预测",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "predict"
+    },
+    {
+      "id": "w06",
+      "lemma": "relative",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "相对于某种参考物的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "relative"
+    },
+    {
+      "id": "w07",
+      "lemma": "chaotic",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "混沌的；技术含义是较小初始差别能带来较大后续差别",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "chaotic"
+    },
+    {
+      "id": "w08",
+      "lemma": "deterministic",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "确定性的；在同一模型内由初始条件和方程确定",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "deterministic"
+    },
+    {
+      "id": "w09",
+      "lemma": "precision",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "精确度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "precision"
+    },
+    {
+      "id": "w10",
+      "lemma": "approximate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "用近似的数值逼近",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00060",
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "surface": "approximating"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "explanation_zh": "is known as 是一般现在时的被动，用来介绍某现象的名称。",
+      "pattern": "is/are + 过去分词"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "explanation_zh": "if 后用一般现在时说明条件。",
+      "pattern": "if + 主语 + 一般现在时"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "simulation",
+          "zh": "依模型做的模拟，不是实际观察到事件"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "orbit",
+          "zh": "天体等由于引力而绕行的轨迹"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "equation",
+          "zh": "方程，用来表达某种关系"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "precision",
+          "zh": "精确度"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "为什么同一个系统可以既确定又混沌？",
+      "options": [
+        {
+          "id": "A",
+          "text": "相同初始条件对应相同结果，但微小差别也可能在长时间内扩大"
+        },
+        {
+          "id": "B",
+          "text": "混沌意味着一切都是随机的"
+        },
+        {
+          "id": "C",
+          "text": "方程会在没有理由时自行改变"
+        },
+        {
+          "id": "D",
+          "text": "确定性保证所有测量都完全精确"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "确定性说的是同一模型和完全相同的起点；混沌说的是对小的起点差别敏感。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "现代计算机模拟对研究三体问题有什么帮助？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让所有初始数据从此完全准确"
+        },
+        {
+          "id": "B",
+          "text": "可以数值逼近特定情况下的轨迹"
+        },
+        {
+          "id": "C",
+          "text": "证明所有三体系统都会碰撞"
+        },
+        {
+          "id": "D",
+          "text": "让新模型不需要说明初始条件"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "数值近似能用来研究给定初始状态下的运动，不等于有通用的简洁公式，也不是无误差预报。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "最终的"
+        },
+        {
+          "id": "B",
+          "text": "罕见的"
+        },
+        {
+          "id": "C",
+          "text": "最初的"
+        },
+        {
+          "id": "D",
+          "text": "全球的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "initial 指开始时的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "initial",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "audit"
+        },
+        {
+          "id": "B",
+          "text": "order"
+        },
+        {
+          "id": "C",
+          "text": "object"
+        },
+        {
+          "id": "D",
+          "text": "orbit"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "orbit 指轨道。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Mercury’s orbit changed so drastically\nthat it could plunge into the Sun",
+        "answer": "orbit",
+        "start_char": 10,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 41070,
+        "end_ms": 46420
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "chaotic"
+        },
+        {
+          "id": "B",
+          "text": "cautious"
+        },
+        {
+          "id": "C",
+          "text": "chronic"
+        },
+        {
+          "id": "D",
+          "text": "classic"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "chaotic 在这里是混沌的，强调初值敏感。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "This behaviour is known\nas chaotic by physicists,",
+        "answer": "chaotic",
+        "start_char": 27,
+        "end_char": 34
+      },
+      "clip": {
+        "start_ms": 209580,
+        "end_ms": 213740
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The measurements must be made with great ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "predict"
+        },
+        {
+          "id": "B",
+          "text": "precision"
+        },
+        {
+          "id": "C",
+          "text": "simulation"
+        },
+        {
+          "id": "D",
+          "text": "orbit"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "with great precision 表示以很高的精确度。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "This behavior is ___ as chaos.",
+      "options": [
+        {
+          "id": "A",
+          "text": "know"
+        },
+        {
+          "id": "B",
+          "text": "knowing"
+        },
+        {
+          "id": "C",
+          "text": "known"
+        },
+        {
+          "id": "D",
+          "text": "knows"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "is known as 用的是被动结构。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "If the conditions ___ the same, the model will give the same result.",
+      "options": [
+        {
+          "id": "A",
+          "text": "will be"
+        },
+        {
+          "id": "B",
+          "text": "be"
+        },
+        {
+          "id": "C",
+          "text": "being"
+        },
+        {
+          "id": "D",
+          "text": "are"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "if 提出条件时用一般现在时，conditions 为复数，搭配 are。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "orbit：天体等由于引力而绕行的轨迹。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "orbit",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "orbit",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 orbit 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "天体等由于引力而绕行的轨迹"
+        },
+        {
+          "id": "B",
+          "text": "依模型做的模拟，不是实际观察到事件"
+        },
+        {
+          "id": "C",
+          "text": "最初的"
+        },
+        {
+          "id": "D",
+          "text": "方程，用来表达某种关系"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "orbit：天体等由于引力而绕行的轨迹。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "2009年，两位研究人员做了一组计算机模拟实验。",
+    "cue_00002": "他们以当时对太阳系的认识为基础，",
+    "cue_00003": "计算未来五十亿年内行星轨道可能如何演化。",
+    "cue_00004": "他们运行了两千多组数值模拟。",
+    "cue_00005": "这些模拟的初始条件非常接近，差别在于",
+    "cue_00006": "相邻两次模拟采用的水星初始位置略有不同，",
+    "cue_00007": "差距不到一毫米。",
+    "cue_00008": "约百分之一的模拟出现了显著变化：",
+    "cue_00009": "水星轨道变化大到有可能撞入太阳，",
+    "cue_00010": "或者与金星相撞。这是模拟情形的比例，并不是近期预报。",
+    "cue_00011": "其中还有一条模拟轨道，",
+    "cue_00012": "出现了内太阳系整体失稳的情形。",
+    "cue_00013": "模拟结果之所以差异很大，并不是因为计算做错了。",
+    "cue_00014": "它提醒我们，太阳系在极长时间尺度上的演化并不容易精确预测。",
+    "cue_00015": "天体物理学家用多体系统的模型来研究相互引力和运动。",
+    "cue_00016": "这种研究称为N体问题。〔校注：混沌是多体系统可能出现的现象，并非N体问题的定义。〕",
+    "cue_00017": "在理想的牛顿二体模型中，",
+    "cue_00018": "可以解析求出两个相互吸引的天体做怎样的运动。",
+    "cue_00019": "物体增多时，通常不再有像二体问题那样简洁的解法。",
+    "cue_00020": "讲者说，难以写出一个通用公式，",
+    "cue_00021": "来精确描述三个或更多天体的运动。〔校注：一般情形没有像二体那样方便的闭式解；仍可数值求解，也有特殊解和级数表示。〕",
+    "cue_00022": "为什么更难？关键在于多个物体的运动会相互牵连。",
+    "cue_00023": "牛顿定律让我们写出一套方程，",
+    "cue_00024": "来描述不同物体之间的相互引力。",
+    "cue_00025": "但想从这些方程得到适用于各种初始情况的简单公式，",
+    "cue_00026": "就必须处理互相耦合的未知量。",
+    "cue_00027": "讲座把它简化成这样一个限制：",
+    "cue_00028": "每个未知量要有相应的独立方程。",
+    "cue_00029": "〔校注：三体问题并非运动方程不足；给定初始数据可以求轨迹，难点在相互耦合。〕",
+    "cue_00030": "在二体系统中，若分别追踪两个天体，",
+    "cue_00031": "起初需要同时描述它们的位置和速度。",
+    "cue_00032": "这里可以换一个视角：",
+    "cue_00033": "着重看两者相对彼此的位置和速度，",
+    "cue_00034": "并以系统的质心为参考。",
+    "cue_00035": "这样可把问题化简，求得两个物体的相对运动。",
+    "cue_00036": "加入第三个或更多相互吸引的天体，情况就复杂了。",
+    "cue_00037": "即使考虑相对运动，",
+    "cue_00038": "讲座在这里说未知量仍多于方程。〔校注：这里的困难实际是方程相互耦合，并非缺少方程。〕",
+    "cue_00039": "所以一般情况下，不能用二体问题的同一套化简方法",
+    "cue_00040": "得到一个方便使用的通用公式。",
+    "cue_00041": "那么现实中的天体是怎么运动的呢？",
+    "cue_00042": "即使没有简洁的通用公式，仍可以用数值方法来研究。",
+    "cue_00043": "三颗恒星也能构成三体系统，比如半人马座α星系。",
+    "cue_00044": "有些三体模型会出现碰撞，",
+    "cue_00045": "也可能在看似稳定很久之后有天体脱离；这里不是在预测半人马座α星系会发生这些情况。",
+    "cue_00046": "存在稳定的特殊构型，也有许多对初始条件敏感的情况。",
+    "cue_00047": "这些敏感的系统在很长时间尺度上难以精确预测。",
+    "cue_00048": "可能的演化结果范围很广，",
+    "cue_00049": "哪怕位置或速度只有很小差异，也可能导致截然不同的轨迹。",
+    "cue_00050": "物理学把这种对微小初始差异敏感的行为称作混沌。",
+    "cue_00051": "它是许多多体系统的重要特征。",
+    "cue_00052": "这样的系统仍然有确定性——\n即它没有任何随机性。",
+    "cue_00053": "如果多个系统初始条件完全相同，",
+    "cue_00054": "它们总是会得到相同的结果。",
+    "cue_00055": "但如果初始状态改变一点，长期结果就可能大不相同。",
+    "cue_00056": "这对航天任务同样重要，",
+    "cue_00057": "因为涉及复杂轨道的任务需要精确计算和及时修正。",
+    "cue_00058": "计算机模拟的进步让研究者能比较不同情形，",
+    "cue_00059": "并估计误差和潜在风险。",
+    "cue_00060": "更强的处理能力让我们能更精细地逼近方程的解。",
+    "cue_00061": "这样能改善特定时间内的预测；不能消除所有长期不确定性。",
+    "cue_00062": "在三体系统中，如果其中一个物体的质量小得多，",
+    "cue_00063": "可以忽略它对另外两个天体的引力影响。",
+    "cue_00064": "两个大质量天体可按二体模型运行，但第三个小天体仍受到两者的引力。",
+    "cue_00065": "这类简化称为限制性三体问题。",
+    "cue_00066": "实际证明，这种方法非常有用。",
+    "cue_00067": "例如，用来描述地球-太阳\n引力场内的小行星，",
+    "cue_00068": "或黑洞和恒星引力场内\n小一点的行星。",
+    "cue_00069": "回到太阳系，我们没有理由把以上模拟解读成眼前的危险。",
+    "cue_00070": "讲座说，对于未来一段相对较短的天文时间，",
+    "cue_00071": "有理由对太阳系的稳定性保持信心；这不是对每条遥远轨道的精确预测。",
+    "cue_00072": "如果设想另一颗恒星逼近，",
+    "cue_00073": "那就需要从头考虑这个新的引力条件，",
+    "cue_00074": "这只是用来说明初始条件变化的一个假设。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 890,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "calculate",
+        "cefr": "B1",
+        "ipa": "/ˈkælkjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "计算、求出",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "calculated"
+      },
+      {
+        "lemma": "planet",
+        "cefr": "A2",
+        "ipa": "/ˈplænɪt/",
+        "pos": "n.",
+        "meaning_zh": "行星",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "planet"
+      },
+      {
+        "lemma": "numerical",
+        "cefr": "C1",
+        "ipa": "/nuːˈmerɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "数值的、以数字计算的",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "numerical"
+      },
+      {
+        "lemma": "simulation",
+        "cefr": "B2",
+        "ipa": "/ˌsɪmjəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "依模型做的模拟，不是实际观察到事件",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "simulations"
+      },
+      {
+        "lemma": "initial",
+        "cefr": "B1",
+        "ipa": "/ɪˈnɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "最初的",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "initial"
+      },
+      {
+        "lemma": "condition",
+        "cefr": "A2",
+        "ipa": "/kənˈdɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "条件；如初始位置和速度",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "conditions"
+      },
+      {
+        "lemma": "distance",
+        "cefr": "A2",
+        "ipa": "/ˈdɪstəns/",
+        "pos": "n.",
+        "meaning_zh": "距离",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "distance"
+      },
+      {
+        "lemma": "modify",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːdɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "稍加改变",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "modified"
+      },
+      {
+        "lemma": "shockingly",
+        "cefr": "B2",
+        "ipa": "/ˈʃɑːkɪŋli/",
+        "pos": "adv.",
+        "meaning_zh": "令人惊讶地；是解说者的语气",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Shockingly"
+      },
+      {
+        "lemma": "orbit",
+        "cefr": "B1",
+        "ipa": "/ˈɔːrbət/",
+        "pos": "n.",
+        "meaning_zh": "天体等由于引力而绕行的轨迹",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "orbit"
+      },
+      {
+        "lemma": "drastically",
+        "cefr": "C1",
+        "ipa": "/ˈdræstɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "剧烈地、大幅地",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "drastically"
+      },
+      {
+        "lemma": "plunge",
+        "cefr": "C1",
+        "ipa": "/plʌndʒ/",
+        "pos": "v.",
+        "meaning_zh": "突然冲入或坠入",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "plunge"
+      },
+      {
+        "lemma": "collide",
+        "cefr": "B2",
+        "ipa": "/kəˈlaɪd/",
+        "pos": "v.",
+        "meaning_zh": "相互碰撞",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "collide"
+      },
+      {
+        "lemma": "destabilize",
+        "cefr": "C1",
+        "ipa": "/diːˈsteɪbəlaɪz/",
+        "pos": "v.",
+        "meaning_zh": "破坏某事物原有的稳定性",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "destabilized"
+      },
+      {
+        "lemma": "astonishing",
+        "cefr": "B2",
+        "ipa": "/əˈstɑːnɪʃɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "令人吃惊的",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "astonishing"
+      },
+      {
+        "lemma": "stable",
+        "cefr": "B1",
+        "ipa": "/ˈsteɪbəl/",
+        "pos": "adj.",
+        "meaning_zh": "状态在考虑的时间范围内保持稳定的",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "stable"
+      },
+      {
+        "lemma": "astrophysicist",
+        "cefr": "C1",
+        "ipa": "/ˌæstroʊˈfɪzɪsɪst/",
+        "pos": "n.",
+        "meaning_zh": "天体物理学家",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Astrophysicists"
+      },
+      {
+        "lemma": "gravitational",
+        "cefr": "C1",
+        "ipa": "/ˌɡrævəˈteɪʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "引力的",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "gravitational"
+      },
+      {
+        "lemma": "equation",
+        "cefr": "B1",
+        "ipa": "/ɪˈkweɪʒən/",
+        "pos": "n.",
+        "meaning_zh": "方程，用来表达某种关系",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "equations"
+      },
+      {
+        "lemma": "predict",
+        "cefr": "B1",
+        "ipa": "/prɪˈdɪkt/",
+        "pos": "v.",
+        "meaning_zh": "预测",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "predict"
+      },
+      {
+        "lemma": "analytical",
+        "cefr": "C1",
+        "ipa": "/ˌænəˈlɪtɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "分析的；语境中也可指符号推导的",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "analytical"
+      },
+      {
+        "lemma": "formula",
+        "cefr": "B2",
+        "ipa": "/ˈfɔːrmjələ/",
+        "pos": "n.",
+        "meaning_zh": "公式、表达式",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "formula"
+      },
+      {
+        "lemma": "variable",
+        "cefr": "B2",
+        "ipa": "/ˈveriəbəl/",
+        "pos": "n.",
+        "meaning_zh": "可变化的量；状态量不等于没有足够的运动定律",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "variables"
+      },
+      {
+        "lemma": "constraint",
+        "cefr": "C1",
+        "ipa": "/kənˈstreɪnt/",
+        "pos": "n.",
+        "meaning_zh": "约束、限制条件",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "constraint"
+      },
+      {
+        "lemma": "independently",
+        "cefr": "B2",
+        "ipa": "/ˌɪndɪˈpendəntli/",
+        "pos": "adv.",
+        "meaning_zh": "独立地",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "independently"
+      },
+      {
+        "lemma": "initially",
+        "cefr": "B2",
+        "ipa": "/ɪˈnɪʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "起初",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "Initially"
+      },
+      {
+        "lemma": "velocity",
+        "cefr": "B2",
+        "ipa": "/vəˈlɑːsəti/",
+        "pos": "n.",
+        "meaning_zh": "速度；物理上包括大小和方向",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "velocity"
+      },
+      {
+        "lemma": "relative",
+        "cefr": "B2",
+        "ipa": "/ˈrelətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "相对于某种参考物的",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "relative"
+      },
+      {
+        "lemma": "messy",
+        "cefr": "B2",
+        "ipa": "/ˈmesi/",
+        "pos": "adj.",
+        "meaning_zh": "变得难以整理、复杂的；本句并非脏乱",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "messier"
+      },
+      {
+        "lemma": "untangle",
+        "cefr": "C1",
+        "ipa": "/ʌnˈtæŋɡəl/",
+        "pos": "v.",
+        "meaning_zh": "解开缠结；比喻理清复杂关系",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "untangled"
+      },
+      {
+        "lemma": "fling",
+        "cefr": "C1",
+        "ipa": "/flɪŋ/",
+        "pos": "v.",
+        "meaning_zh": "猛然甩出",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "flung"
+      },
+      {
+        "lemma": "apparent",
+        "cefr": "B2",
+        "ipa": "/əˈpærənt/",
+        "pos": "adj.",
+        "meaning_zh": "看上去的，不一定一直如此",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "apparent"
+      },
+      {
+        "lemma": "configuration",
+        "cefr": "C1",
+        "ipa": "/kənˌfɪɡjəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "物体的位置或排列方式",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "configurations"
+      },
+      {
+        "lemma": "unpredictable",
+        "cefr": "B2",
+        "ipa": "/ˌʌnprɪˈdɪktəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "难以预测的",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "unpredictable"
+      },
+      {
+        "lemma": "timescale",
+        "cefr": "B2",
+        "ipa": "/ˈtaɪmskeɪl/",
+        "pos": "n.",
+        "meaning_zh": "时间尺度",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "timescales"
+      },
+      {
+        "lemma": "outcome",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtkʌm/",
+        "pos": "n.",
+        "meaning_zh": "结果或演化走向",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "outcomes"
+      },
+      {
+        "lemma": "chaotic",
+        "cefr": "C1",
+        "ipa": "/keɪˈɑːtɪk/",
+        "pos": "adj.",
+        "meaning_zh": "混沌的；技术含义是较小初始差别能带来较大后续差别",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "chaotic"
+      },
+      {
+        "lemma": "deterministic",
+        "cefr": "C2",
+        "ipa": "/dɪˌtɜːrməˈnɪstɪk/",
+        "pos": "adj.",
+        "meaning_zh": "确定性的；在同一模型内由初始条件和方程确定",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "deterministic"
+      },
+      {
+        "lemma": "random",
+        "cefr": "B1",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "随机的",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "random"
+      },
+      {
+        "lemma": "shove",
+        "cefr": "B2",
+        "ipa": "/ʃʌv/",
+        "pos": "n.",
+        "meaning_zh": "推一下；此处比喻给初始条件微小扰动",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "shove"
+      },
+      {
+        "lemma": "relevant",
+        "cefr": "B1",
+        "ipa": "/ˈreləvənt/",
+        "pos": "adj.",
+        "meaning_zh": "与讨论的问题有关的",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "relevant"
+      },
+      {
+        "lemma": "precision",
+        "cefr": "C1",
+        "ipa": "/prɪˈsɪʒən/",
+        "pos": "n.",
+        "meaning_zh": "精确度",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "precision"
+      },
+      {
+        "lemma": "advancement",
+        "cefr": "B2",
+        "ipa": "/ədˈvænsmənt/",
+        "pos": "n.",
+        "meaning_zh": "方法或技术的进展",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "advancements"
+      },
+      {
+        "lemma": "approximate",
+        "cefr": "C1",
+        "ipa": "/əˈprɑːksɪmeɪt/",
+        "pos": "v.",
+        "meaning_zh": "用近似的数值逼近",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "approximating"
+      },
+      {
+        "lemma": "processor",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːsesər/",
+        "pos": "n.",
+        "meaning_zh": "执行计算的计算机处理器",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "processors"
+      },
+      {
+        "lemma": "exert",
+        "cefr": "C1",
+        "ipa": "/ɪɡˈzɜːrt/",
+        "pos": "v.",
+        "meaning_zh": "施加力或影响",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "exerts"
+      },
+      {
+        "lemma": "significant",
+        "cefr": "B1",
+        "ipa": "/sɪɡˈnɪfɪkənt/",
+        "pos": "adj.",
+        "meaning_zh": "大到不可忽略的，显著的",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "significant"
+      },
+      {
+        "lemma": "restricted",
+        "cefr": "B2",
+        "ipa": "/rɪˈstrɪktɪd/",
+        "pos": "adj.",
+        "meaning_zh": "附带特定近似条件的",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "restricted"
+      },
+      {
+        "lemma": "asteroid",
+        "cefr": "B2",
+        "ipa": "/ˈæstərɔɪd/",
+        "pos": "n.",
+        "meaning_zh": "小行星",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "asteroid"
+      },
+      {
+        "lemma": "stability",
+        "cefr": "B2",
+        "ipa": "/stəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "稳定性",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "stability"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "solar system",
+        "school_level": "小学",
+        "explanation_zh": "太阳和围绕它运行的天体所组成的系统。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "solar system"
+      },
+      {
+        "expression": "up to",
+        "school_level": "初中",
+        "explanation_zh": "表示时间范围可到某个上限，不是只看那一天。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "up to"
+      },
+      {
+        "expression": "run a simulation",
+        "school_level": "高中",
+        "explanation_zh": "按一定的模型和参数执行数值模拟。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "ran over 2,000 numerical simulations"
+      },
+      {
+        "expression": "initial conditions",
+        "school_level": "高中",
+        "explanation_zh": "计算起点的状态，如给定的位置和速度。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "initial conditions"
+      },
+      {
+        "expression": "except for",
+        "school_level": "初中",
+        "explanation_zh": "在整体相同的说法之中指出一个例外。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "except for"
+      },
+      {
+        "expression": "in about one percent of",
+        "school_level": "初中",
+        "explanation_zh": "在大约百分之一的样本中发生；这段只描述模拟样本。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "in about 1 percent of"
+      },
+      {
+        "expression": "collide with",
+        "school_level": "初中",
+        "explanation_zh": "和某物碰撞；with 后是相撞的对象。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "collide with Venus"
+      },
+      {
+        "expression": "worse yet",
+        "school_level": "高中",
+        "explanation_zh": "衔接叙述者认为更不利的一种情形。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "Worse yet"
+      },
+      {
+        "expression": "less stable than it seems",
+        "school_level": "高中",
+        "explanation_zh": "比乍看起来不那么稳定，有比较，不等于马上失稳。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "less stable than it seems"
+      },
+      {
+        "expression": "refer to A as B",
+        "school_level": "高中",
+        "explanation_zh": "给所讨论的事物命名；严谨地区分多体问题和其中的混沌现象。",
+        "cue_ids": [
+          "cue_00015",
+          "cue_00016"
+        ],
+        "surface": "refer to this astonishing property of gravitational systems as the n-body problem"
+      },
+      {
+        "expression": "fall short",
+        "school_level": "高中",
+        "explanation_zh": "方法或工具达不到所需效果；在这里不是向下掉。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "fall short"
+      },
+      {
+        "expression": "lie in",
+        "school_level": "高中",
+        "explanation_zh": "表示问题的原因在某处，不是位置或撒谎。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "lies in"
+      },
+      {
+        "expression": "thanks to",
+        "school_level": "初中",
+        "explanation_zh": "提到某个贡献或原因，多亏了某人。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "Thanks to Isaac Newton"
+      },
+      {
+        "expression": "find a general solution",
+        "school_level": "拓展",
+        "explanation_zh": "尝试得到适用于任意初始数据的简洁公式，不等于不能给定条件做数值求解。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "find a general solution"
+      },
+      {
+        "expression": "at least one",
+        "school_level": "小学",
+        "explanation_zh": "数目至少为一，而不是恰好只有一个。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "at least one"
+      },
+      {
+        "expression": "with respect to",
+        "school_level": "高中",
+        "explanation_zh": "相对于某个参照或就某点而言。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "with respect to"
+      },
+      {
+        "expression": "leave us with",
+        "school_level": "高中",
+        "explanation_zh": "表示经过某过程后剩下某种情况。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "leaves us with"
+      },
+      {
+        "expression": "in the picture",
+        "school_level": "高中",
+        "explanation_zh": "表示被考虑或纳入情境，不是出现在照片上。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "in the picture"
+      },
+      {
+        "expression": "other than",
+        "school_level": "初中",
+        "explanation_zh": "把某种情况从整体里排除。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "Other than"
+      },
+      {
+        "expression": "dependent on",
+        "school_level": "高中",
+        "explanation_zh": "依赖某些因素；这里举的是初始位置和速度。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "dependent on"
+      },
+      {
+        "expression": "be known as",
+        "school_level": "初中",
+        "explanation_zh": "用来介绍名称。chaotic 在物理这里有特定含义。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "known as chaotic"
+      },
+      {
+        "expression": "start from the same conditions",
+        "school_level": "高中",
+        "explanation_zh": "从同一初始状态出发。讨论确定性还必须使用同样的模型。",
+        "cue_ids": [
+          "cue_00053",
+          "cue_00054"
+        ],
+        "surface": "start from the exact same conditions"
+      },
+      {
+        "expression": "all bets are off",
+        "school_level": "拓展",
+        "explanation_zh": "比喻原先的把握不再适用，不建议实际下注。",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "all bets are off"
+      },
+      {
+        "expression": "with great precision",
+        "school_level": "高中",
+        "explanation_zh": "描述计算需要的精确程度，不代表误差完全不存在。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "with great precision"
+      },
+      {
+        "expression": "exert a force on",
+        "school_level": "高中",
+        "explanation_zh": "向某物施加力。这个近似只忽略轻物体对其他两体的作用。",
+        "cue_ids": [
+          "cue_00062",
+          "cue_00063"
+        ],
+        "surface": "exerts no significant force on"
+      },
+      {
+        "expression": "restricted three-body problem",
+        "school_level": "拓展",
+        "explanation_zh": "第三个物体质量很小，对另外两个的影响可忽略，但仍会受到两者引力。",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "restricted three-body problem"
+      },
+      {
+        "expression": "as for",
+        "school_level": "初中",
+        "explanation_zh": "引出另外一个讨论对象，相当于至于。",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "As for"
+      },
+      {
+        "expression": "have reasonable confidence in",
+        "school_level": "高中",
+        "explanation_zh": "有理由抱有一定信心，不等于绝对保证。",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "have reasonable confidence in"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "地点问词引导宾语从句",
+        "school_level": "高中",
+        "explanation_zh": "where every planet would be 保持陈述语序，would 是从过去看未来。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "where every planet would be"
+      },
+      {
+        "point_name": "句首 to do so 引出实现手段",
+        "school_level": "高中",
+        "explanation_zh": "so 代指上一句的目标，后面主句交代用什么做。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "To do so they ran"
+      },
+      {
+        "point_name": "except for 后跟名词短语",
+        "school_level": "初中",
+        "explanation_zh": "one difference 是被排除在相同之外的那一点。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "except for one difference"
+      },
+      {
+        "point_name": "过去分词修饰被改变的量",
+        "school_level": "高中",
+        "explanation_zh": "modified 补充说明每次模拟之间调整了哪个量。",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007"
+        ],
+        "surface": "modified by less than a millimeter"
+      },
+      {
+        "point_name": "so 加副词加 that",
+        "school_level": "高中",
+        "explanation_zh": "so drastically 表变化剧烈的程度，that 后给出一种可能结果。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "so drastically that it could plunge"
+      },
+      {
+        "point_name": "that 同位语从句说明内容",
+        "school_level": "高中",
+        "explanation_zh": "truth 后面的 that 引出所说的事实内容；科学解读应放在特定模型下。",
+        "cue_ids": [
+          "cue_00013",
+          "cue_00014"
+        ],
+        "surface": "the truth that our solar system may be"
+      },
+      {
+        "point_name": "while 表让步和比较",
+        "school_level": "高中",
+        "explanation_zh": "开头承认二体有简洁解，再与多体的求解困难形成对比。",
+        "cue_ids": [
+          "cue_00017",
+          "cue_00018",
+          "cue_00019"
+        ],
+        "surface": "While we have equations that can completely predict"
+      },
+      {
+        "point_name": "when followed by 过去分词",
+        "school_level": "高中",
+        "explanation_zh": "when faced 相当于 when our tools are faced 或「在面对……时」的省略表达。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "when faced with more populated systems"
+      },
+      {
+        "point_name": "that 引导修饰 formula 的定语",
+        "school_level": "高中",
+        "explanation_zh": "that 在从句中作主语，can 后用动词原形 describe。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "that can exactly describe"
+      },
+      {
+        "point_name": "how many 引导嵌入问句",
+        "school_level": "高中",
+        "explanation_zh": "在 in 后整体表示问题有多少未知量，contains 留在主语后。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "how many unknown variables an n-body system contains"
+      },
+      {
+        "point_name": "分词修饰 gravitational force",
+        "school_level": "高中",
+        "explanation_zh": "acting between bodies 修饰 force，说明力在哪些物体之间起作用。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "gravitational force acting between bodies"
+      },
+      {
+        "point_name": "be faced with 表面临",
+        "school_level": "高中",
+        "explanation_zh": "用 faced 后接 with 引出需要面对的困难。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "we’re faced with a mathematical constraint"
+      },
+      {
+        "point_name": "there must be 表推论或要求",
+        "school_level": "初中",
+        "explanation_zh": "must 后用原形 be，there 引出后面的名词。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "there must be"
+      },
+      {
+        "point_name": "more…than… 比较数量",
+        "school_level": "初中",
+        "explanation_zh": "比较变量和方程的数量；这是本段的讲解方式，并非真正证明无解。",
+        "cue_ids": [
+          "cue_00030",
+          "cue_00031"
+        ],
+        "surface": "more unknown variables for position and velocity than equations"
+      },
+      {
+        "point_name": "祈使句建议思考方式",
+        "school_level": "初中",
+        "explanation_zh": "consider 用原形开头，引导听众看相对位置。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "consider the relative position"
+      },
+      {
+        "point_name": "with 加名词说明特定情形",
+        "school_level": "高中",
+        "explanation_zh": "先设定有三个或以上物体的场景，再解释复杂度。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "With three or more orbiting objects"
+      },
+      {
+        "point_name": "get 加过去分词",
+        "school_level": "高中",
+        "explanation_zh": "get flung 相当于被甩出去，强调结果。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "get flung out of orbit"
+      },
+      {
+        "point_name": "形容词短语后置补充条件",
+        "school_level": "高中",
+        "explanation_zh": "dependent on 后说明结果与初始位置和速度相关。",
+        "cue_ids": [
+          "cue_00048",
+          "cue_00049"
+        ],
+        "surface": "dependent on the tiniest of differences"
+      },
+      {
+        "point_name": "be known as + 术语",
+        "school_level": "初中",
+        "explanation_zh": "用被动为现象命名。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "is known as chaotic"
+      },
+      {
+        "point_name": "meaning 后接补充说明",
+        "school_level": "高中",
+        "explanation_zh": "meaning 后的从句交代 deterministic 在模型中是什么意思。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "meaning there’s nothing random about it"
+      },
+      {
+        "point_name": "if 条件句加 will",
+        "school_level": "初中",
+        "explanation_zh": "if 后用一般现在时提出前提，they’ll 表该前提下的结果。",
+        "cue_ids": [
+          "cue_00053",
+          "cue_00054"
+        ],
+        "surface": "they’ll always reach the same result"
+      },
+      {
+        "point_name": "祈使句加 and 表条件后果",
+        "school_level": "高中",
+        "explanation_zh": "give one… and… 相当于 if you give one…，就可能产生后果。",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "give one a little shove at the start, and all bets are off"
+      },
+      {
+        "point_name": "need 后的被动不定式",
+        "school_level": "高中",
+        "explanation_zh": "orbits 是需要别人计算的对象，不是轨道自己做计算。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "need to be calculated"
+      },
+      {
+        "point_name": "by 加动名词表示手段",
+        "school_level": "初中",
+        "explanation_zh": "By approximating 说明如何做出预测。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "By approximating the solutions"
+      },
+      {
+        "point_name": "so 加形容词后省略 that",
+        "school_level": "高中",
+        "explanation_zh": "so light 引出小到可忽略对另两体的作用，后一句可补 that。",
+        "cue_ids": [
+          "cue_00062",
+          "cue_00063"
+        ],
+        "surface": "so light it exerts no significant force"
+      },
+      {
+        "point_name": "for 加时间段说明时长",
+        "school_level": "初中",
+        "explanation_zh": "for 后引出讲者谈的时间尺度，不说明事物在那以后必然改变。",
+        "cue_ids": [
+          "cue_00070",
+          "cue_00071"
+        ],
+        "surface": "for at least the next several hundred million years"
+      }
+    ]
+  }
+}
