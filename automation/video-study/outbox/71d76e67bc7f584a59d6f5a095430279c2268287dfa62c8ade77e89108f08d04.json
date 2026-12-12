@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "71d76e67bc7f584a59d6f5a095430279c2268287dfa62c8ade77e89108f08d04",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb508943-ep27",
+      "title_zh": "火车上的午饭带了吗？",
+      "title_en": "Do You Have Your Lunch for the Train?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg",
+      "duration_seconds": 4883,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-508943"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hhlafgfo.json",
+        "sha256": "8d9686cc12298a9c87a4d2016fb707aac7676719f6558df6e9dc8f655d936a03",
+        "count": 10
+      },
+      "zh": {
+        "url": "https://u.pone.rs/pdkukeon.json",
+        "sha256": "ad291c9589dc2492f96ecb4557ded2bab45e4364f60847ee7f0e77a2a94a36d2",
+        "count": 10
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "71d76e67bc7f584a59d6f5a095430279c2268287dfa62c8ade77e89108f08d04",
+  "course_id": "vs-film-tmdb508943-ep27",
+  "source_sha256": "c6fe23548803b6e189fb3cf3f381454407170877b88a8c0e3ae88758668aade0",
+  "title_zh": "火车上的午饭带了吗？",
+  "title_en": "Do You Have Your Lunch for the Train?",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "lunch",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "午饭",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "lunch"
+    },
+    {
+      "id": "w02",
+      "lemma": "train",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "火车；语境指乘坐火车的旅程",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "train"
+    },
+    {
+      "id": "w03",
+      "lemma": "sweater",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "较保暖的针织上衣",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "Sweater"
+    },
+    {
+      "id": "w04",
+      "lemma": "cold",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "寒冷的，气温较低的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "cold"
+    },
+    {
+      "id": "w05",
+      "lemma": "wait",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "等待；can't wait 表迫不及待",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "wait"
+    },
+    {
+      "id": "w06",
+      "lemma": "race",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "参加比赛",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "race"
+    },
+    {
+      "id": "w07",
+      "lemma": "summer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "夏天",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "summer"
+    },
+    {
+      "id": "w08",
+      "lemma": "fun",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "乐趣；have fun 表玩得开心",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "fun"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "did 是 do 的过去式，庆祝已经做到了。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "if 从句用现在时 gets 表将来可能变冷的条件。",
+      "pattern": "If + 主语 + 一般现在时"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在本集对白里的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "lunch",
+          "zh": "午饭"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "train",
+          "zh": "火车；语境指乘坐火车的旅程"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "sweater",
+          "zh": "较保暖的针织上衣"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "summer",
+          "zh": "夏天"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Sweater? 这句简短的话在问带了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "水杯"
+        },
+        {
+          "id": "B",
+          "text": "毛衣"
+        },
+        {
+          "id": "C",
+          "text": "围巾"
+        },
+        {
+          "id": "D",
+          "text": "点心"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "sweater 是毛衣，后面 If it gets cold 说明考虑到可能变冷。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "can’t wait to race 表示什么心情？",
+      "options": [
+        {
+          "id": "A",
+          "text": "迫不及待想参赛"
+        },
+        {
+          "id": "B",
+          "text": "一点也不想参赛"
+        },
+        {
+          "id": "C",
+          "text": "担心错过眼前的车"
+        },
+        {
+          "id": "D",
+          "text": "没有时间知道结果"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "can’t wait to… 是急切地期待做某事。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "晚饭"
+        },
+        {
+          "id": "B",
+          "text": "火车票"
+        },
+        {
+          "id": "C",
+          "text": "车厢"
+        },
+        {
+          "id": "D",
+          "text": "午饭"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "lunch 指午饭，for the train 指打算在旅途中吃。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "lunch",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "called"
+        },
+        {
+          "id": "B",
+          "text": "coat"
+        },
+        {
+          "id": "C",
+          "text": "cold"
+        },
+        {
+          "id": "D",
+          "text": "could"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "听到 cold，这里指天气冷。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-Sì.\n-Sweater? If it gets cold?",
+        "answer": "cold",
+        "start_char": 26,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 4858442,
+        "end_ms": 4860736
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fun"
+        },
+        {
+          "id": "B",
+          "text": "fan"
+        },
+        {
+          "id": "C",
+          "text": "fine"
+        },
+        {
+          "id": "D",
+          "text": "farm"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "听到 fun，have fun 是玩得开心。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Or we could just have fun.",
+        "answer": "fun",
+        "start_char": 22,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 4872497,
+        "end_ms": 4874583
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "It’s cool today, so I’ll wear a ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "lunch"
+        },
+        {
+          "id": "B",
+          "text": "summer"
+        },
+        {
+          "id": "C",
+          "text": "sweater"
+        },
+        {
+          "id": "D",
+          "text": "train"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "wear 后接可穿戴的东西，sweater 是毛衣。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We ___ it yesterday, just before the shop closed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "do"
+        },
+        {
+          "id": "B",
+          "text": "did"
+        },
+        {
+          "id": "C",
+          "text": "doing"
+        },
+        {
+          "id": "D",
+          "text": "does"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "yesterday 表过去，do 的过去式是 did。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "If it ___ cold tomorrow, take a jacket.",
+      "options": [
+        {
+          "id": "A",
+          "text": "will get"
+        },
+        {
+          "id": "B",
+          "text": "getting"
+        },
+        {
+          "id": "C",
+          "text": "get"
+        },
+        {
+          "id": "D",
+          "text": "gets"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "if 条件从句用一般现在时，it 搭配 gets。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "sweater：较保暖的针织上衣。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "sweater",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sweater",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 sweater 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "较保暖的针织上衣"
+        },
+        {
+          "id": "B",
+          "text": "午饭"
+        },
+        {
+          "id": "C",
+          "text": "火车；语境指乘坐火车的旅程"
+        },
+        {
+          "id": "D",
+          "text": "寒冷的，气温较低的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "sweater：较保暖的针织上衣。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-508943",
+  "series_id": "film-tmdb508943",
+  "series_title_zh": "夏日友晴天",
+  "series_title_en": "Luca",
+  "episode_number": 27,
+  "segment_start_ms": 4854104,
+  "segment_end_ms": 4882341,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "announcement",
+        "cefr": "B1",
+        "ipa": "/əˈnaʊnsmənt/",
+        "pos": "n.",
+        "meaning_zh": "面向公众的通知；此处是车站广播",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "ANNOUNCEMENT"
+      },
+      {
+        "lemma": "lunch",
+        "cefr": "A1",
+        "ipa": "/lʌntʃ/",
+        "pos": "n.",
+        "meaning_zh": "午饭",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "lunch"
+      },
+      {
+        "lemma": "train",
+        "cefr": "A1",
+        "ipa": "/treɪn/",
+        "pos": "n.",
+        "meaning_zh": "火车；语境指乘坐火车的旅程",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "train"
+      },
+      {
+        "lemma": "sweater",
+        "cefr": "A1",
+        "ipa": "/ˈswetər/",
+        "pos": "n.",
+        "meaning_zh": "较保暖的针织上衣",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Sweater"
+      },
+      {
+        "lemma": "cold",
+        "cefr": "A1",
+        "ipa": "/koʊld/",
+        "pos": "adj.",
+        "meaning_zh": "寒冷的，气温较低的",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "cold"
+      },
+      {
+        "lemma": "millionth",
+        "cefr": "B1",
+        "ipa": "/ˈmɪljənθ/",
+        "pos": "ord.",
+        "meaning_zh": "第一百万次；这里夸张表示已重复很多遍",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "millionth"
+      },
+      {
+        "lemma": "love",
+        "cefr": "A1",
+        "ipa": "/lʌv/",
+        "pos": "v.",
+        "meaning_zh": "爱，家人道别时表达感情",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "love"
+      },
+      {
+        "lemma": "too",
+        "cefr": "A1",
+        "ipa": "/tuː/",
+        "pos": "adv.",
+        "meaning_zh": "也，对别人先说的话作回应",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "too"
+      },
+      {
+        "lemma": "wait",
+        "cefr": "A1",
+        "ipa": "/weɪt/",
+        "pos": "v.",
+        "meaning_zh": "等待；can't wait 表迫不及待",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "wait"
+      },
+      {
+        "lemma": "race",
+        "cefr": "A2",
+        "ipa": "/reɪs/",
+        "pos": "v.",
+        "meaning_zh": "参加比赛",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "race"
+      },
+      {
+        "lemma": "summer",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmər/",
+        "pos": "n.",
+        "meaning_zh": "夏天",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "summer"
+      },
+      {
+        "lemma": "fun",
+        "cefr": "A1",
+        "ipa": "/fʌn/",
+        "pos": "n.",
+        "meaning_zh": "乐趣；have fun 表玩得开心",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "fun"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "lunch for the train",
+        "school_level": "小学",
+        "explanation_zh": "准备在火车旅程中吃的午饭。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "lunch for the train"
+      },
+      {
+        "expression": "if it gets cold",
+        "school_level": "小学",
+        "explanation_zh": "如果天气冷下来；父亲用这个条件提醒带毛衣。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "If it gets cold"
+      },
+      {
+        "expression": "for the millionth time",
+        "school_level": "初中",
+        "explanation_zh": "夸张地说已经重复了太多遍，并非真的数过。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "For the millionth time"
+      },
+      {
+        "expression": "I love you, too",
+        "school_level": "小学",
+        "explanation_zh": "以“我也爱你”回应对方，too 说感情是相互的。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I love you, too"
+      },
+      {
+        "expression": "we did it",
+        "school_level": "小学",
+        "explanation_zh": "我们做到了，庆祝已经办成的一件事。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "we did it"
+      },
+      {
+        "expression": "can't wait to",
+        "school_level": "初中",
+        "explanation_zh": "迫不及待想做某事，不是真正不能等。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "can't wait to race"
+      },
+      {
+        "expression": "next summer",
+        "school_level": "小学",
+        "explanation_zh": "明年或下一个夏天，通常不加 in。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "next summer"
+      },
+      {
+        "expression": "have fun",
+        "school_level": "小学",
+        "explanation_zh": "玩得开心。这里提出不用非要比赛，也可以只是享受相聚。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "have fun"
+      },
+      {
+        "expression": "Ciao",
+        "school_level": "拓展",
+        "explanation_zh": "意大利语招呼或告别用语，这里表示再见。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Ciao, Giulia"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "陈述语序配疑问语调",
+        "school_level": "初中",
+        "explanation_zh": "原句把 you 放在 have 前，用语调确认是否带了午饭；完整问法也可用 Do you have…?。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "you have your lunch for the train?"
+      },
+      {
+        "point_name": "单个名词代替完整问句",
+        "school_level": "初中",
+        "explanation_zh": "Sweater? 省去前面重复的 Have you got your…，用来确认毛衣带了没有。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Sweater?"
+      },
+      {
+        "point_name": "if 后用现在时说可能情况",
+        "school_level": "初中",
+        "explanation_zh": "it gets cold 表可能出现的条件，gets 是一般现在时第三人称单数。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "If it gets cold?"
+      },
+      {
+        "point_name": "too 放句末表示也",
+        "school_level": "小学",
+        "explanation_zh": "too 放在所回应的动作后，表示相同感情。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I love you, too"
+      },
+      {
+        "point_name": "一般过去时 did 表已做成",
+        "school_level": "小学",
+        "explanation_zh": "did 是 do 的过去式，表示先前已经办到。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "we did it"
+      },
+      {
+        "point_name": "主语在口语中省略",
+        "school_level": "初中",
+        "explanation_zh": "can't wait to race 前省略 I，车站道别时听者知道是谁期待。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "can't wait to race next summer"
+      },
+      {
+        "point_name": "could 加原形提出另一种选择",
+        "school_level": "初中",
+        "explanation_zh": "could have fun 是提出可能的做法，不是谈过去具备的能力。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "we could just have fun"
+      }
+    ]
+  }
+}
