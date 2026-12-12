@@ -804,5 +804,258 @@
         "end_char": 12
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb364689-ep07/fac847a5b5f742d48f33/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "cash",
+        "cefr": "A1",
+        "ipa": "/kæʃ/",
+        "pos": "n.",
+        "meaning_zh": "现金",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Cash"
+      },
+      {
+        "lemma": "credit",
+        "cefr": "A2",
+        "ipa": "/ˈkredɪt/",
+        "pos": "n.",
+        "meaning_zh": "付款场景中指信用卡支付",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "credit"
+      },
+      {
+        "lemma": "necessary",
+        "cefr": "A2",
+        "ipa": "/ˈnesəseri/",
+        "pos": "adj.",
+        "meaning_zh": "有必要的",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "necessary"
+      },
+      {
+        "lemma": "accident",
+        "cefr": "A2",
+        "ipa": "/ˈæksɪdənt/",
+        "pos": "n.",
+        "meaning_zh": "意外；角色在说明不是故意的",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "accident"
+      },
+      {
+        "lemma": "home",
+        "cefr": "A1",
+        "ipa": "/hoʊm/",
+        "pos": "adv.",
+        "meaning_zh": "回家；在 take him home 里不加 to",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "home"
+      },
+      {
+        "lemma": "gentle",
+        "cefr": "B1",
+        "ipa": "/ˈdʒentəl/",
+        "pos": "adj.",
+        "meaning_zh": "温和的",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "gentle"
+      },
+      {
+        "lemma": "wild",
+        "cefr": "A2",
+        "ipa": "/waɪld/",
+        "pos": "adj.",
+        "meaning_zh": "野生的；这是角色当下的看法，并非叙述者判定",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "wild"
+      },
+      {
+        "lemma": "honey",
+        "cefr": "A2",
+        "ipa": "/ˈhʌni/",
+        "pos": "n.",
+        "meaning_zh": "亲爱的；长辈对孩子的称呼",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "honey"
+      },
+      {
+        "lemma": "something",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmθɪŋ/",
+        "pos": "pron.",
+        "meaning_zh": "某件东西或某件事；这里暂时没说是什么",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "something"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "there he is",
+        "school_level": "小学",
+        "explanation_zh": "指给人看或表示终于发现对方。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "There he is!"
+      },
+      {
+        "expression": "cash or credit",
+        "school_level": "小学",
+        "explanation_zh": "付款时询问付现金还是刷信用卡。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Cash or credit?"
+      },
+      {
+        "expression": "not necessary",
+        "school_level": "小学",
+        "explanation_zh": "没有必要，用于不同意或劝对方别做某事。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "not necessary"
+      },
+      {
+        "expression": "you don't have to",
+        "school_level": "初中",
+        "explanation_zh": "表示没有必要，并非命令“绝对不能”。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "You don't have to do this."
+      },
+      {
+        "expression": "it was an accident",
+        "school_level": "小学",
+        "explanation_zh": "说明这是意外，不是有意造成的。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "It was an accident."
+      },
+      {
+        "expression": "let me take him home",
+        "school_level": "初中",
+        "explanation_zh": "请求让自己带他回家；let 后接人和动词原形。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Let me take him home."
+      },
+      {
+        "expression": "he's gentle",
+        "school_level": "小学",
+        "explanation_zh": "说明对方很温和，是妮娜自己的判断。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "He's gentle."
+      },
+      {
+        "expression": "take him away",
+        "school_level": "初中",
+        "explanation_zh": "把他带离此处，侧重离开现场。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "take him away"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "there 作提示且代词保持在前",
+        "school_level": "小学",
+        "explanation_zh": "he 是代词，用 there he is，不用 there is he。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "There he is!"
+      },
+      {
+        "point_name": "or 连接两项供选择",
+        "school_level": "小学",
+        "explanation_zh": "顾客可以在现金与信用卡间选择；原句省略完整问句。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Cash or credit?"
+      },
+      {
+        "point_name": "be 后接 not 和形容词否定",
+        "school_level": "小学",
+        "explanation_zh": "is not necessary 表此事没必要做。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "This is not necessary."
+      },
+      {
+        "point_name": "don't have to 表没有义务",
+        "school_level": "初中",
+        "explanation_zh": "表示并非必须做，而不是通常表示禁令的 must not。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "You don't have to do this."
+      },
+      {
+        "point_name": "过去时 be 加名词说明事件",
+        "school_level": "小学",
+        "explanation_zh": "was 说刚才发生的是意外。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "It was an accident."
+      },
+      {
+        "point_name": "let 加宾格及不带 to 的不定式",
+        "school_level": "初中",
+        "explanation_zh": "let 后是 me 而不是 I；take 用原形，而且前面不加 to。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Let me take him home."
+      },
+      {
+        "point_name": "what 引导 look 的内容",
+        "school_level": "初中",
+        "explanation_zh": "what he's done 相当于“看看他做了什么”；此处人物在归责，课堂只讲表达。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "Look what he's done."
+      },
+      {
+        "point_name": "something 后可省略作宾语的 that",
+        "school_level": "高中",
+        "explanation_zh": "you need to see 修饰 something，完整可说 something that you need to see。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "something you need to see."
+      }
+    ]
   }
 }
