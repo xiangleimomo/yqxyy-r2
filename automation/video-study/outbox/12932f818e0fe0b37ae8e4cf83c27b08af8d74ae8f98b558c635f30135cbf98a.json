@@ -808,5 +808,267 @@
         "end_char": 24
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb324852-ep16/f2f9daadbff4c00051c9/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "scared",
+        "cefr": "A2",
+        "ipa": "/skerd/",
+        "pos": "adj.",
+        "meaning_zh": "害怕的",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "scared"
+      },
+      {
+        "lemma": "famous",
+        "cefr": "A2",
+        "ipa": "/ˈfeɪməs/",
+        "pos": "adj.",
+        "meaning_zh": "出名的",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "famous"
+      },
+      {
+        "lemma": "hope",
+        "cefr": "A2",
+        "ipa": "/hoʊp/",
+        "pos": "v.",
+        "meaning_zh": "希望",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "hope"
+      },
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "adj.",
+        "meaning_zh": "没事的；安好的",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "okay"
+      },
+      {
+        "lemma": "episode",
+        "cefr": "B1",
+        "ipa": "/ˈepɪsoʊd/",
+        "pos": "n.",
+        "meaning_zh": "电视节目的一集",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "episode"
+      },
+      {
+        "lemma": "mama",
+        "cefr": "A2",
+        "ipa": "/ˈmɑːmə/",
+        "pos": "n.",
+        "meaning_zh": "妈妈；例句含 is 的缩写",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "Mama's"
+      },
+      {
+        "lemma": "slip",
+        "cefr": "B1",
+        "ipa": "/slɪp/",
+        "pos": "v.",
+        "meaning_zh": "滑动；失去抓握",
+        "cue_ids": [
+          "cue_00108"
+        ],
+        "surface": "slipping"
+      },
+      {
+        "lemma": "safe",
+        "cefr": "A1",
+        "ipa": "/seɪf/",
+        "pos": "adj.",
+        "meaning_zh": "安全的",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "safe"
+      },
+      {
+        "lemma": "yet",
+        "cefr": "A2",
+        "ipa": "/jet/",
+        "pos": "adv.",
+        "meaning_zh": "还；尚未",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "yet"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "I'm scared",
+        "school_level": "小学",
+        "explanation_zh": "直接说自己感到害怕。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "I'm scared"
+      },
+      {
+        "expression": "hope someone is okay",
+        "school_level": "小学",
+        "explanation_zh": "希望某人平安无事。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "hope the girls are okay"
+      },
+      {
+        "expression": "I've seen this episode",
+        "school_level": "初中",
+        "explanation_zh": "表示以前看过这一集。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "I've seen this episode"
+      },
+      {
+        "expression": "someone is coming",
+        "school_level": "小学",
+        "explanation_zh": "告诉对方某人就要到了；comin' 是 coming 的口语拼写。",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "Mama's comin', girls"
+      },
+      {
+        "expression": "hang on",
+        "school_level": "初中",
+        "explanation_zh": "原句意思是抓住、撑住；在别的语境也可表示稍等。",
+        "cue_ids": [
+          "cue_00103"
+        ],
+        "surface": "Hang on"
+      },
+      {
+        "expression": "got you",
+        "school_level": "初中",
+        "explanation_zh": "表示我抓住你了；ya 是 you 的口语拼写。",
+        "cue_ids": [
+          "cue_00111"
+        ],
+        "surface": "Got ya"
+      },
+      {
+        "expression": "thank you",
+        "school_level": "小学",
+        "explanation_zh": "向具体的人说谢谢。",
+        "cue_ids": [
+          "cue_00113"
+        ],
+        "surface": "thank you, Lucy"
+      },
+      {
+        "expression": "not safe yet",
+        "school_level": "初中",
+        "explanation_zh": "说明目前还没有脱离险境。",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "not safe yet"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be 加感受形容词",
+        "school_level": "小学",
+        "explanation_zh": "scared 说明说话人心理感受。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "I'm scared"
+      },
+      {
+        "point_name": "hope 后跟从句",
+        "school_level": "初中",
+        "explanation_zh": "the girls are okay 是希望发生或成立的事，前面可省略 that。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "I hope the girls are okay"
+      },
+      {
+        "point_name": "现在完成时表示已有经历",
+        "school_level": "初中",
+        "explanation_zh": "I've seen 表示在此刻之前已经看过，不强调哪一天。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "I've seen this episode"
+      },
+      {
+        "point_name": "主语后 's 缩写 is",
+        "school_level": "小学",
+        "explanation_zh": "Mama's comin' 还原为 Mama is coming。",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "Mama's comin'"
+      },
+      {
+        "point_name": "祈使句省略主语",
+        "school_level": "小学",
+        "explanation_zh": "直接以 Hang 开头对听者说话。",
+        "cue_ids": [
+          "cue_00103"
+        ],
+        "surface": "Hang on"
+      },
+      {
+        "point_name": "现在进行时表当下",
+        "school_level": "初中",
+        "explanation_zh": "am slipping 表示正在打滑。",
+        "cue_ids": [
+          "cue_00108"
+        ],
+        "surface": "I'm slipping"
+      },
+      {
+        "point_name": "用逗号引出称呼",
+        "school_level": "小学",
+        "explanation_zh": "Lucy 是称呼的人名，用逗号与感谢语隔开。",
+        "cue_ids": [
+          "cue_00113"
+        ],
+        "surface": "thank you, Lucy"
+      },
+      {
+        "point_name": "let's 加原形表示共同建议",
+        "school_level": "小学",
+        "explanation_zh": "Let's go 相当于 Let us go。",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "Let's go"
+      },
+      {
+        "point_name": "yet 放在否定句末",
+        "school_level": "初中",
+        "explanation_zh": "表示到目前为止仍未安全。",
+        "cue_ids": [
+          "cue_00114"
+        ],
+        "surface": "We're not safe yet"
+      }
+    ]
   }
 }
