@@ -828,5 +828,258 @@
         "end_char": 51
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb278154-ep06/f9c5522a3f09a31b9a5a/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "cool",
+        "cefr": "A1",
+        "ipa": "/kuːl/",
+        "pos": "adj.",
+        "meaning_zh": "很酷、很棒；这里不指温度低",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "cool"
+      },
+      {
+        "lemma": "stuff",
+        "cefr": "B1",
+        "ipa": "/stʌf/",
+        "pos": "n.",
+        "meaning_zh": "东西；在不清楚是什么时笼统称呼",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "stuff"
+      },
+      {
+        "lemma": "hear",
+        "cefr": "A1",
+        "ipa": "/hɪr/",
+        "pos": "v.",
+        "meaning_zh": "听见；heard 是过去式",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "heard"
+      },
+      {
+        "lemma": "change",
+        "cefr": "A1",
+        "ipa": "/tʃeɪndʒ/",
+        "pos": "v.",
+        "meaning_zh": "改变；角色说情况变了",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "changes"
+      },
+      {
+        "lemma": "freezing",
+        "cefr": "B1",
+        "ipa": "/ˈfriːzɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "冰冷的；这里夸张形容感觉很冷",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "freezing"
+      },
+      {
+        "lemma": "parakeet",
+        "cefr": "C1",
+        "ipa": "/ˈperəkiːt/",
+        "pos": "n.",
+        "meaning_zh": "小型鹦鹉；这里用于说明角色声音让人联想到什么",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "parakeet"
+      },
+      {
+        "lemma": "hurtful",
+        "cefr": "B2",
+        "ipa": "/ˈhɜːrtfəl/",
+        "pos": "adj.",
+        "meaning_zh": "伤人感情的；是对别人说的话的评价",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "hurtful"
+      },
+      {
+        "lemma": "far",
+        "cefr": "A1",
+        "ipa": "/fɑːr/",
+        "pos": "adv.",
+        "meaning_zh": "远；这里说距离远",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "far"
+      },
+      {
+        "lemma": "home",
+        "cefr": "A1",
+        "ipa": "/hoʊm/",
+        "pos": "adv.",
+        "meaning_zh": "回家；与 go 搭配不加 to",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "home"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "look so cool",
+        "school_level": "小学",
+        "explanation_zh": "看起来很酷；look 后接形容词说明看上去怎样。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "look so cool"
+      },
+      {
+        "expression": "what is this stuff?",
+        "school_level": "小学",
+        "explanation_zh": "这是什么东西？stuff 用来笼统说眼前的东西。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "What is this stuff?"
+      },
+      {
+        "expression": "this changes things",
+        "school_level": "初中",
+        "explanation_zh": "这样一来情况就不同了，不是说有形物件变了。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "This changes things."
+      },
+      {
+        "expression": "it's freezing up here",
+        "school_level": "初中",
+        "explanation_zh": "上面冷极了；up here 指说话人所在的高处。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "It's freezing up here."
+      },
+      {
+        "expression": "would you please",
+        "school_level": "初中",
+        "explanation_zh": "可以请你……吗？是礼貌句型；具体语气由说话时语境决定。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "Would you please"
+      },
+      {
+        "expression": "what do you see?",
+        "school_level": "小学",
+        "explanation_zh": "你看见了什么？助动词 do 提前。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "What do you see?"
+      },
+      {
+        "expression": "that's too bad",
+        "school_level": "初中",
+        "explanation_zh": "那太可惜了；表示遗憾。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "That's too bad."
+      },
+      {
+        "expression": "let's go home",
+        "school_level": "小学",
+        "explanation_zh": "咱们还是回家吧；just 让建议更直接。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "Let's just go home."
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "look 加形容词作表语",
+        "school_level": "小学",
+        "explanation_zh": "cool 描述看上去怎么样；so 加强程度。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "We look so cool."
+      },
+      {
+        "point_name": "what 加 be 用来问物品",
+        "school_level": "小学",
+        "explanation_zh": "this stuff 是询问的对象；stuff 不可数，动词用 is。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "What is this stuff?"
+      },
+      {
+        "point_name": "不规则动词的过去式 heard",
+        "school_level": "小学",
+        "explanation_zh": "heard 用来提起不久前听到的事。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "you heard them."
+      },
+      {
+        "point_name": "第三人称单数谓语加 s",
+        "school_level": "小学",
+        "explanation_zh": "This 指刚提到的情况，用 changes。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "This changes things."
+      },
+      {
+        "point_name": "stop 后接 -ing 表停止正在做的事",
+        "school_level": "初中",
+        "explanation_zh": "stop acting 是停止这种表现，不是先停下再去表演。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "stop acting like a parakeet?"
+      },
+      {
+        "point_name": "that is 加形容词表达感受判断",
+        "school_level": "小学",
+        "explanation_zh": "that's 是 that is；hurtful 表觉得这句话让人难受。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "that's just hurtful."
+      },
+      {
+        "point_name": "really 修饰 far away 强调程度",
+        "school_level": "小学",
+        "explanation_zh": "really 在这里强调距离很远。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "He is really far away."
+      },
+      {
+        "point_name": "let's 后接原形",
+        "school_level": "小学",
+        "explanation_zh": "let's 是 let us 的缩写；just 放在 go 前。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "Let's just go home."
+      }
+    ]
   }
 }
