@@ -819,5 +819,392 @@
         "end_char": 51
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb425-ep11/b8b426412a46d88e8b0f/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "clean",
+        "cefr": "A1",
+        "ipa": "/kliːn/",
+        "pos": "v.",
+        "meaning_zh": "把原本不干净的东西擦干净或清理好",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "cleaned"
+      },
+      {
+        "lemma": "daddy",
+        "cefr": "A1",
+        "ipa": "/ˈdædi/",
+        "pos": "n.",
+        "meaning_zh": "爸爸；较亲昵、常用于和孩子说话",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "daddy"
+      },
+      {
+        "lemma": "schmutzy",
+        "cefr": "C2",
+        "ipa": "/ˈʃmʊtsi/",
+        "pos": "adj.",
+        "meaning_zh": "脏兮兮的；日常用 dirty 更常见",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "schmutzy"
+      },
+      {
+        "lemma": "stinky",
+        "cefr": "B1",
+        "ipa": "/ˈstɪŋki/",
+        "pos": "adj.",
+        "meaning_zh": "气味难闻的，较口语",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "stinky"
+      },
+      {
+        "lemma": "fella",
+        "cefr": "B2",
+        "ipa": "/ˈfelə/",
+        "pos": "n.",
+        "meaning_zh": "小伙计；非正式且较亲昵的称呼",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "fella"
+      },
+      {
+        "lemma": "think",
+        "cefr": "A1",
+        "ipa": "/θɪŋk/",
+        "pos": "v.",
+        "meaning_zh": "认为、怎么看一件事",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "think"
+      },
+      {
+        "lemma": "maybe",
+        "cefr": "A1",
+        "ipa": "/ˈmeɪbi/",
+        "pos": "adv.",
+        "meaning_zh": "或许；让提议听起来没那么强硬",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Maybe"
+      },
+      {
+        "lemma": "fur",
+        "cefr": "A2",
+        "ipa": "/fɜːr/",
+        "pos": "n.",
+        "meaning_zh": "动物身上的毛",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "fur"
+      },
+      {
+        "lemma": "freeze",
+        "cefr": "B1",
+        "ipa": "/friːz/",
+        "pos": "v.",
+        "meaning_zh": "非常冷；这里是角色夸张说自己快冻僵",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "freezing"
+      },
+      {
+        "lemma": "herd",
+        "cefr": "B2",
+        "ipa": "/hɜːrd/",
+        "pos": "n.",
+        "meaning_zh": "兽群；角色把同行的小组也称为兽群",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "herd"
+      },
+      {
+        "lemma": "sorry",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "pos": "adj.",
+        "meaning_zh": "感到抱歉",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "sorry"
+      },
+      {
+        "lemma": "trust",
+        "cefr": "B1",
+        "ipa": "/trʌst/",
+        "pos": "v.",
+        "meaning_zh": "信任，相信对方会兑现所说的话",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "trust"
+      },
+      {
+        "lemma": "chance",
+        "cefr": "A2",
+        "ipa": "/tʃæns/",
+        "pos": "n.",
+        "meaning_zh": "机会；这里指可依靠的唯一希望",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "chance"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get someone cleaned up",
+        "school_level": "初中",
+        "explanation_zh": "帮某人弄干净；all 表示把该清理的地方都做好。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "get you all cleaned up"
+      },
+      {
+        "expression": "a little bit",
+        "school_level": "小学",
+        "explanation_zh": "一点点；这里指还有一小处要处理。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "A little bit here"
+      },
+      {
+        "expression": "clean up nice",
+        "school_level": "高中",
+        "explanation_zh": "很随意地说“收拾干净后真好看”；较正式表达可用 nicely。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "clean up nice"
+      },
+      {
+        "expression": "look like",
+        "school_level": "小学",
+        "explanation_zh": "外表看起来像某人。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "look like me"
+      },
+      {
+        "expression": "what do you think?",
+        "school_level": "小学",
+        "explanation_zh": "询问别人的看法，而非询问对方正在做什么。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "what do you think?"
+      },
+      {
+        "expression": "why not?",
+        "school_level": "小学",
+        "explanation_zh": "在这里是追问“为什么不？”，不同于用 Why not…? 向别人提建议。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Why not?"
+      },
+      {
+        "expression": "freeze one's tail off",
+        "school_level": "拓展",
+        "explanation_zh": "夸张地说冷坏了，不能按尾巴真的掉了来理解。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "freezing my tail off"
+      },
+      {
+        "expression": "back there",
+        "school_level": "小学",
+        "explanation_zh": "在后面那儿；说话人朝队伍后方打招呼。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "back there"
+      },
+      {
+        "expression": "that's it",
+        "school_level": "初中",
+        "explanation_zh": "到此为止、够了；在这里表示说话人作了决定。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "That's it"
+      },
+      {
+        "expression": "I'm sorry",
+        "school_level": "小学",
+        "explanation_zh": "直接道歉的常用说法。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "I'm sorry"
+      },
+      {
+        "expression": "not yet",
+        "school_level": "小学",
+        "explanation_zh": "还没有；单独说时可从前一句理解没发生的事。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "Not yet"
+      },
+      {
+        "expression": "why in the world",
+        "school_level": "高中",
+        "explanation_zh": "带强烈惊讶或不解的“到底为什么”，不是问地理上的位置。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "Why in the world"
+      },
+      {
+        "expression": "your only chance",
+        "school_level": "初中",
+        "explanation_zh": "唯一还有希望的选择。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "your only chance"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "let's 表一起采取行动",
+        "school_level": "小学",
+        "explanation_zh": "let's 后不用 to，get 说明接下来一起做什么。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "let's get you all cleaned up"
+      },
+      {
+        "point_name": "get 加宾语及过去分词表示结果",
+        "school_level": "高中",
+        "explanation_zh": "cleaned up 说明整理以后的状态，get 之后先说需要清理的对象 you。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "get you all cleaned up"
+      },
+      {
+        "point_name": "if 从句设定假想情境",
+        "school_level": "初中",
+        "explanation_zh": "if 后用 go 的当前形式，说话人想象孩子如果这样回去会怎样。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "if you go back all schmutzy and stinky like this"
+      },
+      {
+        "point_name": "look 加形容词",
+        "school_level": "小学",
+        "explanation_zh": "looks good 表从外观上觉得不错，good 不修饰动作速度。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "That looks good"
+      },
+      {
+        "point_name": "start 后接不定式",
+        "school_level": "初中",
+        "explanation_zh": "starting to look 指越来越像，强调变化刚开始。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "starting to look like me"
+      },
+      {
+        "point_name": "maybe 加 shouldn't 表温和反对",
+        "school_level": "初中",
+        "explanation_zh": "maybe 放句首，说明说话人还不确定，提出不该继续的可能。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Maybe we shouldn't do this"
+      },
+      {
+        "point_name": "will 加原形在想象中说将来",
+        "school_level": "初中",
+        "explanation_zh": "he'll grow 说的是角色假想的可能，并未发生。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "he'll grow fur"
+      },
+      {
+        "point_name": "what's 用来问哪里不对",
+        "school_level": "小学",
+        "explanation_zh": "What's 是 What is 的缩写，在这里问对方为何这么说。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "What's your problem"
+      },
+      {
+        "point_name": "现在进行时强调当前感受",
+        "school_level": "初中",
+        "explanation_zh": "I'm freezing 表这会儿冷得厉害，而非描述长期习惯。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "I'm freezing my tail off"
+      },
+      {
+        "point_name": "be out of 表不再在某群体里",
+        "school_level": "初中",
+        "explanation_zh": "You're out of the herd 把退出或被排除的状态说得很直接。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "You're out of the herd"
+      },
+      {
+        "point_name": "not 加 yet 表尚未发生或达到",
+        "school_level": "初中",
+        "explanation_zh": "not yet 可以和前一句一起用，强调现在还未达到对方心里所说的状态。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "Not yet"
+      },
+      {
+        "point_name": "would 提出假想中的疑问",
+        "school_level": "高中",
+        "explanation_zh": "Why would we trust you? 比 Why do we trust you? 更像是在问为什么要选择信任。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "would we trust you"
+      },
+      {
+        "point_name": "because 省略前句提问的重复部分",
+        "school_level": "初中",
+        "explanation_zh": "Because 后直接回答为何需要信任，不必再把问题重复一遍。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "Because I'm your only chance"
+      }
+    ]
   }
 }
