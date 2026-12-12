@@ -749,5 +749,410 @@
         "end_char": 60
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb425-ep10/45a53cf15bf30f1ff225/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "wind",
+        "cefr": "A1",
+        "ipa": "/wɪnd/",
+        "pos": "n.",
+        "meaning_zh": "风；这句话讲找个地方避风",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "wind"
+      },
+      {
+        "lemma": "further",
+        "cefr": "A2",
+        "ipa": "/ˈfɜːrðər/",
+        "pos": "adv.",
+        "meaning_zh": "更远；问距离到达还要走多远",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "further"
+      },
+      {
+        "lemma": "mile",
+        "cefr": "A2",
+        "ipa": "/maɪl/",
+        "pos": "n.",
+        "meaning_zh": "英里，计量距离的单位",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "miles"
+      },
+      {
+        "lemma": "realistic",
+        "cefr": "B2",
+        "ipa": "/ˌriːəˈlɪstɪk/",
+        "pos": "adj.",
+        "meaning_zh": "看起来接近真实情形或实际样子的",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "realistic"
+      },
+      {
+        "lemma": "draw",
+        "cefr": "A1",
+        "ipa": "/drɔː/",
+        "pos": "v.",
+        "meaning_zh": "画画，在表面画出形象",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "draw"
+      },
+      {
+        "lemma": "round",
+        "cefr": "A2",
+        "ipa": "/raʊnd/",
+        "pos": "adj.",
+        "meaning_zh": "圆的；rounder 指更圆一些",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "rounder"
+      },
+      {
+        "lemma": "perfect",
+        "cefr": "A2",
+        "ipa": "/ˈpɜːrfɪkt/",
+        "pos": "adj.",
+        "meaning_zh": "非常合适的；单独回一句也能表示认可",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "Perfect"
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记；原句用过去式 forgot",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "forgot"
+      },
+      {
+        "lemma": "genius",
+        "cefr": "B2",
+        "ipa": "/ˈdʒiːniəs/",
+        "pos": "n.",
+        "meaning_zh": "天才、有杰出才能的人；角色在自夸",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "genius"
+      },
+      {
+        "lemma": "biped",
+        "cefr": "C2",
+        "ipa": "/ˈbaɪped/",
+        "pos": "n.",
+        "meaning_zh": "用两只脚行走的生物；这里是宝宝刚学走路的俏皮称呼",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "biped"
+      },
+      {
+        "lemma": "practice",
+        "cefr": "A2",
+        "ipa": "/ˈpræktɪs/",
+        "pos": "v.",
+        "meaning_zh": "反复练习某项技能",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "practicing"
+      },
+      {
+        "lemma": "little",
+        "cefr": "A1",
+        "ipa": "/ˈlɪtəl/",
+        "pos": "adj.",
+        "meaning_zh": "小的；在 little guy 中是亲昵的说法",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "little"
+      },
+      {
+        "lemma": "guy",
+        "cefr": "A2",
+        "ipa": "/ɡaɪ/",
+        "pos": "n.",
+        "meaning_zh": "口语用来称呼或描述某个人；这里是好伙伴",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "guy"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get out of the wind",
+        "school_level": "初中",
+        "explanation_zh": "从风吹得到的地方转到避风处。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "get this kid out of the wind"
+      },
+      {
+        "expression": "how much further?",
+        "school_level": "初中",
+        "explanation_zh": "询问剩下的距离：“还要走多远？”",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "How much further"
+      },
+      {
+        "expression": "get there",
+        "school_level": "小学",
+        "explanation_zh": "到达上文提到的地方。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "get there in the morning"
+      },
+      {
+        "expression": "put someone on the map",
+        "school_level": "拓展",
+        "explanation_zh": "让人广为人知；不是把名字真的写在地图上。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "putting sloths on the map"
+      },
+      {
+        "expression": "lie down",
+        "school_level": "小学",
+        "explanation_zh": "躺下；这里是指想象中画里的姿势。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "lying down"
+      },
+      {
+        "expression": "forget how to",
+        "school_level": "初中",
+        "explanation_zh": "忘记怎样做某事；这句是玩笑，不是真的失去笑的能力。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "forgot how to laugh"
+      },
+      {
+        "expression": "from now on",
+        "school_level": "初中",
+        "explanation_zh": "从现在开始继续实行的做法；不追溯到过去。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "From now on"
+      },
+      {
+        "expression": "look at this",
+        "school_level": "小学",
+        "explanation_zh": "请别人注意自己眼前发现的事。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "Look at this"
+      },
+      {
+        "expression": "I don't believe it",
+        "school_level": "初中",
+        "explanation_zh": "口语中也可表示惊喜和难以置信，并不是指责别人说假话。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "I don't believe it"
+      },
+      {
+        "expression": "this way",
+        "school_level": "小学",
+        "explanation_zh": "邀请别人朝自己指的方向走。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "This way"
+      },
+      {
+        "expression": "good job",
+        "school_level": "小学",
+        "explanation_zh": "称赞对方做得好；不表示正在找工作。",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "Good job"
+      },
+      {
+        "expression": "grow up",
+        "school_level": "小学",
+        "explanation_zh": "长大，发生在一个持续阶段。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "growing up"
+      },
+      {
+        "expression": "a good guy",
+        "school_level": "小学",
+        "explanation_zh": "一个好人、靠得住的伙伴。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "a good guy"
+      },
+      {
+        "expression": "good night",
+        "school_level": "小学",
+        "explanation_zh": "晚安；晚上告别或去睡觉前说。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "good night"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "gotta 后用动词原形",
+        "school_level": "初中",
+        "explanation_zh": "gotta 在非正式口语里表示得做某事，get 保持原形。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "we gotta get this kid"
+      },
+      {
+        "point_name": "how much 修饰比较级",
+        "school_level": "初中",
+        "explanation_zh": "much 在提问里问的是“远多少”，而 further 是距离比较级。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "How much further"
+      },
+      {
+        "point_name": "will 加动词原形谈将来",
+        "school_level": "初中",
+        "explanation_zh": "We'll 是 We will；get 用原形，表示预计早上到。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "We'll get there in the morning"
+      },
+      {
+        "point_name": "what 加现在进行时问正在做什么",
+        "school_level": "小学",
+        "explanation_zh": "are you doing 为现在进行时疑问语序。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "What are you doing?"
+      },
+      {
+        "point_name": "现在进行时说明当下动作",
+        "school_level": "初中",
+        "explanation_zh": "I'm putting 用 am 加动词 ing；句中的动作带有夸张玩笑。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "I'm putting sloths on the map"
+      },
+      {
+        "point_name": "why don't you 加原形提出建议",
+        "school_level": "初中",
+        "explanation_zh": "Why don't you make…? 可以表示“不如这样做”，不是追问对方的理由。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "why don't you make it realistic"
+      },
+      {
+        "point_name": "画某人正在做某事",
+        "school_level": "高中",
+        "explanation_zh": "draw him lying down 意思是画下他躺着的样子；lying down 描述画中人物。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "draw him lying down"
+      },
+      {
+        "point_name": "make 加宾语和比较级形容词",
+        "school_level": "初中",
+        "explanation_zh": "him 是画里的对象，rounder 描述调整后更圆的样子。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "make him rounder"
+      },
+      {
+        "point_name": "how to 加动词原形",
+        "school_level": "初中",
+        "explanation_zh": "how to laugh 整体是忘掉的内容，表示“怎么笑”。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "I forgot how to laugh"
+      },
+      {
+        "point_name": "will 和 have to 可组合",
+        "school_level": "高中",
+        "explanation_zh": "you'll have to… 表将来得做某事；此处是角色要求别人用新称呼的玩笑。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "you'll have to refer to me"
+      },
+      {
+        "point_name": "come 开头的祈使句表邀请",
+        "school_level": "小学",
+        "explanation_zh": "Come to… 没有写出主语，却清楚说的是请眼前的孩子过来。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "Come to Uncle Sid"
+      },
+      {
+        "point_name": "keep 加动词 ing",
+        "school_level": "初中",
+        "explanation_zh": "keep practicing 表继续练习一项动作。",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "keep practicing"
+      },
+      {
+        "point_name": "名词加 's 缩写成 is",
+        "school_level": "初中",
+        "explanation_zh": "guy's 在此是 guy is，不表示所有关系；接 growing up 构成进行时。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "Our little guy's growing up"
+      },
+      {
+        "point_name": "简短肯定句描述性格",
+        "school_level": "小学",
+        "explanation_zh": "He's 是 He is；后面接 a good guy 描述这个人。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "He's a good guy"
+      }
+    ]
   }
 }
