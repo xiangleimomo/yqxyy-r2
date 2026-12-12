@@ -146,6 +146,8 @@ window.MediaShelf = {
     if(mode==='episodes')items=items;
     if(mode==='favorites')items=allItems.filter(row=>states.get(row.key)?.favorite);
     if(mode==='recent')items=allItems.filter(row=>!row.disabled&&this.stateFor(row,states)?.last_read_at).sort((a,b)=>String(this.stateFor(b,states).last_read_at).localeCompare(String(this.stateFor(a,states).last_read_at)));
+    const needle=app.normalizeSearch(query);
+    if(needle&&scope==='movies')items=items.filter(row=>app.normalizeSearch([row.title,row.search,row.id].join(' ')).includes(needle));
     let content;
     if(mode==='episodes'||mode==='direct')content=items.length?this.cards(app,items,states):'';
     else if(mode==='favorites'){
@@ -153,8 +155,6 @@ window.MediaShelf = {
       content=[...groups].sort(([a],[b])=>a.localeCompare(b,'zh-CN')).map(([name,list])=>`<details class="book-category-shelf"><summary><span>${e(name)}</span><small>${list.length} 部</small></summary>${this.cards(app,list,states,scope==='animation',scope==='animation')}</details>`).join('');
     }else if(mode==='recent')content=items.length?this.cards(app,items,states,true):'';
     else if(scope==='movies'){
-      const needle=query.trim().toLowerCase();
-      if(needle)items=allItems.filter(row=>!row.key.startsWith('film-series-')&&`${row.title} ${row.search} ${row.id}`.toLowerCase().includes(needle));
       content=this.cards(app,items,states);
     }else{
       const levelNumber=value=>Number(value);
@@ -164,7 +164,7 @@ window.MediaShelf = {
       items=items.filter(row=>(level==='all'||String(levelNumber(row.level))===String(level))&&(!needle||`${row.title} ${row.search||''} ${row.id}`.toLowerCase().includes(needle)));
       content=filters+levels.filter(value=>level==='all'||String(value)===String(level)).map(value=>{const group=items.filter(row=>levelNumber(row.level)===value);return group.length?`<section class="media-level-group"><h2>Level ${e(value)}</h2>${this.cards(app,group,states)}</section>`:'';}).join('');
     }
-    app.el().innerHTML=`${this.nav(scope,mode)}<section class="media-catalog">${content||'<div class="empty">暂无内容。</div>'}${mode==='all'&&!items.length?'<div class="empty">没有找到对应内容。</div>':''}</section>`;
+    app.el().innerHTML=`${this.nav(scope,mode)}<section class="media-catalog">${query&&!items.length?'<div class="empty">没有找到匹配的影视资源。</div>':content||'<div class="empty">暂无内容。</div>'}${mode==='all'&&!items.length?'<div class="empty">没有找到对应内容。</div>':''}</section>`;
     this.bindCards(app);
     const shelves=app.el().querySelectorAll('.book-category-shelf');shelves.forEach(shelf=>shelf.addEventListener('toggle',()=>{if(shelf.open)shelves.forEach(other=>{if(other!==shelf)other.open=false;});}));
     app.el().querySelectorAll('[data-media-level]').forEach(button=>button.onclick=()=>this.render(app,scope,{mode,query,level:button.dataset.mediaLevel}));

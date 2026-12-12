@@ -34,12 +34,15 @@ const App = {
     window.addEventListener('hashchange', () => this.render());
     document.getElementById('searchBtn').addEventListener('click', () => this.globalSearch());
     const searchInput=document.getElementById('globalSearch');
-    searchInput.addEventListener('keydown', e=>{ if(e.key==='Enter') this.globalSearch(); if(e.key==='Escape') this.hideSearchSuggestions(); });
+    searchInput.addEventListener('keydown', e=>{ if(e.key==='Enter'&&!e.isComposing){e.preventDefault();this.globalSearch();} if(e.key==='Escape') this.hideSearchSuggestions(); });
+    searchInput.addEventListener('search',()=>{if(!searchInput.value.trim()&&this.routeSearchQuery())this.globalSearch();});
     searchInput.addEventListener('input',()=>this.queueSearchSuggestions());
     searchInput.addEventListener('blur',()=>setTimeout(()=>this.hideSearchSuggestions(),160));
-    document.getElementById('globalSearchSuggestions').addEventListener('mousedown',event=>{
-      const target=event.target.closest('[data-search-href]'); if(!target) return;
-      event.preventDefault(); this.hideSearchSuggestions(); location.hash=target.dataset.searchHref;
+    const suggestions=document.getElementById('globalSearchSuggestions');
+    suggestions.addEventListener('pointerdown',event=>{if(event.target.closest('[data-search-href]'))event.preventDefault();});
+    suggestions.addEventListener('click',event=>{
+      const target=event.target.closest('[data-search-href]'); if(!target)return;
+      this.hideSearchSuggestions(); searchInput.blur(); location.hash=target.dataset.searchHref;
     });
     window.SFFamily?.init(this);
     window.SFMedals?.init(this);
@@ -61,22 +64,32 @@ const App = {
     }
     window.SiteAnnouncements?.mount();
   },
+  normalizeSearch(value){return String(value??'').normalize('NFKC').trim().toLowerCase();},
+  routeSearchQuery(){
+    const [page,a,b]=this.route();
+    const q=page==='search'?a:a==='search'&&['video-study','reading','magazines','movie-hub','movies'].includes(page)?b:page==='movies'&&['animated','kids','documentary','episodes','favorites','recent'].includes(a)?b:'';
+    try{return decodeURIComponent(q||'')}catch{return q||''}
+  },
   async globalSearch(){
-    const q = document.getElementById('globalSearch').value.trim();
-    if(!q) return;
-    this.hideSearchSuggestions();
-    if(['books','magazines'].includes(this.searchScope())){location.hash=(this.searchScope()==='magazines'?'#/magazines':'#/reading')+'/search/'+encodeURIComponent(q);return;}
-    if(this.route()[0]==='movie-hub') {location.hash='#/movie-hub/search/'+encodeURIComponent(q);return;}
-    if(this.searchScope()==='movies') {
-      location.hash = '#/movies/' + encodeURIComponent(q);
-      return;
-    }
-    location.hash = '#/search/' + encodeURIComponent(q);
+    const input=document.getElementById('globalSearch'),q=input.value.trim(),scope=this.searchScope(),[page,a]=this.route();
+    if(!q&&!this.routeSearchQuery())return;
+    this.hideSearchSuggestions(); input.blur();
+    const encoded=encodeURIComponent(q);
+    let href;
+    if(scope==='video-study')href=q?'#/video-study/search/'+encoded:'#/video-study';
+    else if(scope==='books'||scope==='magazines'){const root=scope==='magazines'?'#/magazines':'#/reading';href=q?root+'/search/'+encoded:root;}
+    else if(page==='movie-hub')href=q?'#/movie-hub/search/'+encoded:'#/movie-hub';
+    else if(scope==='movies'){
+      const mode=page==='movies'&&['animated','kids','documentary','episodes','favorites','recent'].includes(a)?a:'animated';
+      href='#/movies/'+mode+(q?'/'+encoded:'');
+    }else href=q?'#/search/'+encoded:'#/home/all';
+    if(location.hash===href)await this.render();else location.hash=href;
   },
   searchScope(){
     const [page,id]=this.route();
+    if(page==='video-study')return 'video-study';
     if(['magazines','magazine-reader'].includes(page))return 'magazines';
-    if(['reading','reader','series-books'].includes(page))return 'books';
+    if(['reading','reader','series-books','mobile-reading'].includes(page))return 'books';
     if(['movies','movie','movie-series','movie-hub'].includes(page)||(['series','lesson'].includes(page)&&String(id||'').startsWith('movie-')))return 'movies';
     return 'animation';
   },
@@ -89,11 +102,11 @@ const App = {
     clearTimeout(this.searchTimer);
     const input=document.getElementById('globalSearch');
     if(!input?.value.trim() || this.searchScope()!=='animation') return this.hideSearchSuggestions();
-    this.searchTimer=setTimeout(()=>this.showSearchSuggestions(input.value),180);
+    this.searchTimer=setTimeout(()=>this.showSearchSuggestions(input.value).catch(()=>this.hideSearchSuggestions()),180);
   },
   async showSearchSuggestions(query){
     const request=++this.searchRequest;
-    const normalized=query.trim().toLowerCase();
+    const normalized=this.normalizeSearch(query);
     if(!normalized) return this.hideSearchSuggestions();
     const index=await this.getJSON('data/search-index.json');
     if(request!==this.searchRequest || this.searchScope()!=='animation') return;
@@ -137,7 +150,9 @@ const App = {
     const honorsNav=document.getElementById('navHonors');if(page==='honors')honorsNav?.setAttribute('aria-current','page');else honorsNav?.removeAttribute('aria-current');
     if(['homework','family','parent','child'].includes(page)) homeworkNav?.setAttribute('aria-current','page');
     else homeworkNav?.removeAttribute('aria-current');
-    document.getElementById('globalSearch').placeholder = isVideoStudyPage ? '搜索视频精学课程' : isMoviePage ? '搜索电影中英文名称' : isMagazinePage ? '搜索期刊杂志、上传者' : (isReadingPage ? '搜索绘本、上传者或配套资源' : '搜索故事、单词或集数');
+    const searchInput=document.getElementById('globalSearch'),scope=this.searchScope();
+    searchInput.placeholder=({ 'video-study':'搜索中英文精学课程', movies:'搜索中英文影视名称', magazines:'搜索期刊杂志、上传者', books:'搜索绘本、上传者或配套资源', animation:'搜索故事、单词或集数' })[scope];
+    searchInput.value=this.routeSearchQuery();
     this.updateUtilityNav();
     this.el().classList.remove('series-page-shell','book-reader-shell','video-study-shell');
     document.body.classList.remove('flipbook-active');
@@ -160,9 +175,9 @@ const App = {
       if(page === 'honors') return await window.SFMedals.render(this,a||'works',b||'');
       if(['homework','family','parent','child'].includes(page)) return await window.SFFamily.render(this);
       if((page==='movies'||page==='home')&&!window.MediaShelf?.render){
-        await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='js/media-shelf.js?v=20261209-preflight-1';script.onload=()=>window.MediaShelf?.render?resolve():reject(new Error('光影课堂模块未正确初始化'));script.onerror=()=>reject(new Error('光影课堂模块下载失败'));document.head.appendChild(script);});
+        await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='js/media-shelf.js?v=20261212-unified-search-1';script.onload=()=>window.MediaShelf?.render?resolve():reject(new Error('光影课堂模块未正确初始化'));script.onerror=()=>reject(new Error('光影课堂模块下载失败'));document.head.appendChild(script);});
       }
-      if(page === 'movies') return await window.MediaShelf.render(this,'movies',{mode:['animated','kids','documentary','episodes','favorites','recent'].includes(a)?a:'animated',query:a==='search'?decodeURIComponent(b||''):''});
+      if(page === 'movies') return await window.MediaShelf.render(this,'movies',{mode:['animated','kids','documentary','episodes','favorites','recent'].includes(a)?a:'animated',query:this.routeSearchQuery()});
       if(page === 'movie-hub') return await window.MovieHub.render(this,a==='search'?'':a,a==='search'?decodeURIComponent(b||''):'');
       if(page === 'movie-admin') return await window.MovieLibrary.renderAdmin(this);
       if(page === 'movie-source-admin') return await window.MovieSourceAdmin.render(this);
@@ -2179,18 +2194,36 @@ addPoints(n=1){
     if(!series.length)this.getJSON('data/series-list.json').then(rows=>{if(!current())return;for(const row of rows)titles.set(row.seriesId,row.titleZh||row.title);draw();}).catch(()=>{});
   },
   async renderSearch(q){
-    const all=await this.getJSON('data/series-list.json');
-    const animations=all.filter(s=>!String(s.seriesId||'').startsWith('movie-'));
-    const list=this.isGuest()?animations.filter(s=>!this.isGuestRestrictedLevel(s.level,s.seriesId)):animations;
-    const results=[];
-    for(const s of list.filter(x=>!['coming','locked'].includes(x.status))){
-      try{
-        const [eps, voc] = await Promise.all([this.getJSON(`data/${s.seriesId}/episodes.json`), this.getJSON(`data/${s.seriesId}/vocabulary.json`)]);
-        eps.filter(e=>(e.title+' '+(e.titleZh||'')).toLowerCase().includes(q.toLowerCase()) || String(e.episodeId)===q).slice(0,10).forEach(e=>results.push({type:'episode',series:s,ep:e}));
-        Object.entries(voc).forEach(([eid,words])=>words.filter(w=>(w.word+' '+(w.meaningZh||'')).toLowerCase().includes(q.toLowerCase())).slice(0,5).forEach(w=>results.push({type:'word',series:s,eid,w})));
-      }catch(e){}
+    const route=location.hash,needle=this.normalizeSearch(q),e=value=>this.escapeHtml(String(value??''));
+    this.el().innerHTML='<section class="hero"><div><h1>搜索：'+e(q)+'</h1><p>搜索系列标题、集数和单词。</p></div></section><div class="content-panel" data-search-results role="status">正在搜索…</div>';
+    const host=this.el().querySelector('[data-search-results]'),current=()=>route===location.hash&&host.isConnected;
+    const [all,index]=await Promise.all([this.getJSON('data/series-list.json'),this.getJSON('data/search-index.json').catch(()=>null)]);
+    if(!current())return;
+    const list=all.filter(s=>!String(s.seriesId||'').startsWith('movie-')&&!['coming','locked','draft'].includes(s.status)&&(!this.isGuest()||!this.isGuestRestrictedLevel(s.level,s.seriesId)));
+    const byId=new Map(list.map(s=>[s.seriesId,s])),matches=(...v)=>v.some(x=>this.normalizeSearch(x).includes(needle));
+    const series=list.filter(s=>matches(s.title,s.titleZh,s.seriesId)),episodes=[];
+    if(Array.isArray(index?.items)){
+      for(const x of index.items)if(x.type==='episode'&&byId.has(x.seriesId)&&(matches(x.title,x.titleZh)||String(x.episodeId)===needle))episodes.push(x);
     }
-    this.el().innerHTML=`<section class="hero"><div><h1>搜索：${q}</h1><p>搜索系列标题、集数和单词。</p></div></section><div class="content-panel">${results.length?results.map(r=>r.type==='episode'?`<p><a href="#/lesson/${r.series.seriesId}/${r.ep.episodeId}"><strong>${r.series.title}</strong> Episode ${r.ep.episodeId} · ${r.ep.title}</a></p>`:`<p><a href="#/lesson/${r.series.seriesId}/${r.eid}"><strong>${r.w.word}</strong></a> · ${r.w.meaningZh||''} <span class="muted">${r.series.title} Episode ${r.eid}</span></p>`).join(''):'<div class="empty">没有找到相关结果。</div>'}</div>`;
+    const episodeHtml=x=>'<p><a href="#/lesson/'+encodeURIComponent(x.seriesId)+'/'+encodeURIComponent(x.episodeId)+'"><strong>'+e(byId.get(x.seriesId)?.titleZh||byId.get(x.seriesId)?.title)+'</strong> · 第 '+e(x.episodeId)+' 集 · '+e(x.titleZh||x.title)+'</a></p>';
+    const titleHtml=(series.length?'<h2>故事系列</h2>'+series.map(s=>'<p><a href="#/series/'+encodeURIComponent(s.seriesId)+'"><strong>'+e(s.titleZh||s.title)+'</strong> · '+e(s.title)+'</a></p>').join(''):'')+(episodes.length?'<h2>匹配集数</h2>'+episodes.slice(0,150).map(episodeHtml).join(''):'');
+    if(titleHtml&&Array.isArray(index?.items)){host.innerHTML=titleHtml;return;}
+    // Vocabulary is not in the lightweight title index. Only load it when title lookup has no result.
+    host.innerHTML=titleHtml||'正在查找课程及单词…';
+    let cursor=0;const words=[],fallbackEpisodes=[];
+    async function worker(app){
+      while(current()&&cursor<list.length){
+        const s=list[cursor++];
+        const jobs=[app.getJSON('data/'+s.seriesId+'/vocabulary.json').catch(()=>null)];
+        if(!Array.isArray(index?.items))jobs.push(app.getJSON('data/'+s.seriesId+'/episodes.json').catch(()=>[]));
+        const [voc,eps]=await Promise.all(jobs);
+        for(const ep of eps||[])if(ep.status==='published'&&(matches(ep.title,ep.titleZh)||String(ep.episodeId)===needle))fallbackEpisodes.push({...ep,seriesId:s.seriesId});
+        if(voc&&typeof voc==='object')for(const [eid,entries] of Object.entries(voc))if(Array.isArray(entries))for(const w of entries.filter(w=>matches(w.word,w.meaningZh)).slice(0,5))words.push({s,eid,w});
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(6,list.length)},()=>worker(this)));
+    if(!current())return;
+    host.innerHTML=titleHtml+(fallbackEpisodes.length?'<h2>匹配集数</h2>'+fallbackEpisodes.slice(0,150).map(episodeHtml).join(''):'')+(words.length?'<h2>匹配单词</h2>'+words.slice(0,150).map(({s,eid,w})=>'<p><a href="#/lesson/'+encodeURIComponent(s.seriesId)+'/'+encodeURIComponent(eid)+'"><strong>'+e(w.word)+'</strong></a> · '+e(w.meaningZh)+' <span class="muted">'+e(s.titleZh||s.title)+' · 第 '+e(eid)+' 集</span></p>').join(''):'')||'<div class="empty">没有找到相关结果。</div>';
   }
 };
 App.start();

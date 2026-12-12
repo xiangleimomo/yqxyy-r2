@@ -39,7 +39,8 @@ window.MobileApp = {
     this.app=app;this.refreshIdentity();document.body.dataset.mobilePage=page;
     const selected=page==='home'&&!a?'home':['reading','reader','magazines','magazine-reader','series-books','mobile-reading'].includes(page)?'reading':['mobile-me','account','checkin','homework','family','wordbank','writing','honors','rewards'].includes(page)?'mine':'audiovisual';
     this.bottom.querySelectorAll('a').forEach(link=>{const on=link.dataset.mobileTab===selected;if(on)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
-    this.header.querySelector('.sf-app-search-slot').hidden=true;this.header.querySelector('.sf-app-search-toggle').setAttribute('aria-expanded','false');
+    const open=!!app.routeSearchQuery?.();
+    this.header.querySelector('.sf-app-search-slot').hidden=!open;this.header.querySelector('.sf-app-search-toggle').setAttribute('aria-expanded',String(open));
   },
   section(title,url,content) {return `<section class="sf-app-section"><div class="sf-app-section-head"><h2>${title}</h2>${url?`<a href="${url}">查看全部 ›</a>`:''}</div>${content}</section>`;},
   async home(app) {
