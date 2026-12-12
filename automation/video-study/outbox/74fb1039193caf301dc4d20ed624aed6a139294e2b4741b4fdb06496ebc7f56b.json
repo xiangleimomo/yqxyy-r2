@@ -738,5 +738,325 @@
         "end_char": 45
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb585-ep14/6dbd6e54bdba3463336b/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "care",
+        "cefr": "A2",
+        "ipa": "/ker/",
+        "pos": "v.",
+        "meaning_zh": "在意，关心；说话人首先否认自己不在乎",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "care"
+      },
+      {
+        "lemma": "mad",
+        "cefr": "A2",
+        "ipa": "/mæd/",
+        "pos": "adj.",
+        "meaning_zh": "生气的；美式口语常这样用",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "mad"
+      },
+      {
+        "lemma": "honest",
+        "cefr": "A2",
+        "ipa": "/ˈɑːnɪst/",
+        "pos": "adj.",
+        "meaning_zh": "诚实的，坦诚的；h 不发音",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "honest"
+      },
+      {
+        "lemma": "team",
+        "cefr": "A1",
+        "ipa": "/tiːm/",
+        "pos": "n.",
+        "meaning_zh": "团队；这里表示两人应互相支持",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "team"
+      },
+      {
+        "lemma": "friendship",
+        "cefr": "A2",
+        "ipa": "/ˈfrendʃɪp/",
+        "pos": "n.",
+        "meaning_zh": "友谊；friend 加后缀 -ship",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "friendship"
+      },
+      {
+        "lemma": "sensitive",
+        "cefr": "B1",
+        "ipa": "/ˈsensətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "敏感的；语境中指容易受情绪触动",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "sensitive"
+      },
+      {
+        "lemma": "pal",
+        "cefr": "A2",
+        "ipa": "/pæl/",
+        "pos": "n.",
+        "meaning_zh": "朋友，伙计；非正式称呼",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "pal"
+      },
+      {
+        "lemma": "sorry",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的；这里用来承认自己没能及时支持对方",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "sorry"
+      },
+      {
+        "lemma": "glad",
+        "cefr": "A2",
+        "ipa": "/ɡlæd/",
+        "pos": "adj.",
+        "meaning_zh": "高兴的；后面的从句说明为何高兴",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "glad"
+      },
+      {
+        "lemma": "truth",
+        "cefr": "B1",
+        "ipa": "/truːθ/",
+        "pos": "n.",
+        "meaning_zh": "事实，真相；讲话人用这句宣布接下来会说实话",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "truth"
+      },
+      {
+        "lemma": "lie",
+        "cefr": "A2",
+        "ipa": "/laɪ/",
+        "pos": "n.",
+        "meaning_zh": "谎话；这里是名词复数，不是“躺下”",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "lies"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "it's not that",
+        "school_level": "高中",
+        "explanation_zh": "并不是我不在乎；用来否定别人可能误解的原因。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "It's not that I don't care."
+      },
+      {
+        "expression": "that's all",
+        "school_level": "小学",
+        "explanation_zh": "就是这样，没别的；这里把原因归结为当时生气。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "that's all"
+      },
+      {
+        "expression": "need some time to think",
+        "school_level": "初中",
+        "explanation_zh": "需要一点时间想一想；在缓和情绪或做决定时常用。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "needed some time to think"
+      },
+      {
+        "expression": "hear someone out",
+        "school_level": "高中",
+        "explanation_zh": "先听我把话说完；me 要放在 hear 和 out 中间。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "Hear me out."
+      },
+      {
+        "expression": "be a team",
+        "school_level": "小学",
+        "explanation_zh": "你和我是一队；这里强调并肩做事。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "You and I are a team."
+      },
+      {
+        "expression": "get through this",
+        "school_level": "初中",
+        "explanation_zh": "把眼前的事坚持做完；这里指继续把话说完。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "get through this"
+      },
+      {
+        "expression": "be there for someone",
+        "school_level": "初中",
+        "explanation_zh": "在某人需要时支持对方；不仅是出现在某处。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "there for you"
+      },
+      {
+        "expression": "bare one's soul",
+        "school_level": "拓展",
+        "explanation_zh": "袒露心声；比喻把内心想法向人说出来。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "baring my soul"
+      },
+      {
+        "expression": "the least you can do",
+        "school_level": "高中",
+        "explanation_zh": "你至少可以做的事；常带抱怨或请求对方回应的语气。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "The least you can do"
+      },
+      {
+        "expression": "come back",
+        "school_level": "小学",
+        "explanation_zh": "回来；过去式用 came back。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "came back"
+      },
+      {
+        "expression": "a pack of lies",
+        "school_level": "拓展",
+        "explanation_zh": "一派谎话；在这里不是按包计量。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "pack of lies"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "that 引导被否定的解释",
+        "school_level": "高中",
+        "explanation_zh": "It's not that 后的从句不是在陈述事实，而是用来排除一种解释。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "It's not that I don't care."
+      },
+      {
+        "point_name": "just 修饰形容词谓语",
+        "school_level": "初中",
+        "explanation_zh": "was just mad 的 just 相当于“只是”，不表示“刚刚”。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "I was just mad"
+      },
+      {
+        "point_name": "不定式说明时间用来做什么",
+        "school_level": "初中",
+        "explanation_zh": "to think 修饰 some time，说明需要一点时间思考。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "some time to think"
+      },
+      {
+        "point_name": "try to 加原形表示努力",
+        "school_level": "初中",
+        "explanation_zh": "trying to be honest 表示努力坦白，to 后接 be。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "I'm trying to be honest."
+      },
+      {
+        "point_name": "nothing 加比较级表达最高重要性",
+        "school_level": "高中",
+        "explanation_zh": "没有什么比友谊重要，等于强调友谊最重要。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "Nothing is more important than our friendship."
+      },
+      {
+        "point_name": "if 条件句搭配口语未来表达",
+        "school_level": "初中",
+        "explanation_zh": "if 从句用 start；主句 I'm gonna 等同 I'm going to。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "If you start crying, I'm gonna cry."
+      },
+      {
+        "point_name": "sorry 后接省略 that 的原因从句",
+        "school_level": "初中",
+        "explanation_zh": "I wasn't there for you 说明对此表示抱歉的事情。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "I'm sorry I wasn't there for you"
+      },
+      {
+        "point_name": "the least 引出的主语和省略 to",
+        "school_level": "高中",
+        "explanation_zh": "The least you can do 整体作主语；句中 is 后接 pay attention，口语常省略前面的 to。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "The least you can do is pay attention."
+      },
+      {
+        "point_name": "glad 后省略 that",
+        "school_level": "初中",
+        "explanation_zh": "you came back 解释说话人为什么高兴；came 是 come 的过去式。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "I'm glad you came back"
+      },
+      {
+        "point_name": "expect 加宾语和不定式",
+        "school_level": "高中",
+        "explanation_zh": "expect me to believe 表“指望我相信”，me 是预期做出动作的人。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "expect me to believe"
+      }
+    ]
   }
 }
