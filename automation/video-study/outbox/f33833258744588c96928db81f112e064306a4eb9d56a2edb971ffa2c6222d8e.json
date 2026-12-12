@@ -769,5 +769,356 @@
         "end_char": 21
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb425-ep03/9ba80cebf3a45fbf0941/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "adj.",
+        "meaning_zh": "平安、没有受伤；在这里 不是表示同意",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "okay"
+      },
+      {
+        "lemma": "gone",
+        "cefr": "A2",
+        "ipa": "/ɡɔːn/",
+        "pos": "adj.",
+        "meaning_zh": "不在这里了、已经离开或不见了；话本身没有说明细节",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "gone"
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记或没有想到某件事",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "forgetting"
+      },
+      {
+        "lemma": "just",
+        "cefr": "A1",
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning_zh": "刚刚；这里强调事情才发生",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "just"
+      },
+      {
+        "lemma": "save",
+        "cefr": "A2",
+        "ipa": "/seɪv/",
+        "pos": "v.",
+        "meaning_zh": "援救；帮助某人脱离危险",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "saved"
+      },
+      {
+        "lemma": "leave",
+        "cefr": "A1",
+        "ipa": "/liːv/",
+        "pos": "v.",
+        "meaning_zh": "离开时把人或东西留在原处",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "leave"
+      },
+      {
+        "lemma": "smoke",
+        "cefr": "A2",
+        "ipa": "/smoʊk/",
+        "pos": "n.",
+        "meaning_zh": "烟；角色看到的远处烟迹",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "smoke"
+      },
+      {
+        "lemma": "herd",
+        "cefr": "B2",
+        "ipa": "/hɜːrd/",
+        "pos": "n.",
+        "meaning_zh": "一起生活或移动的一群动物；角色借用这个词指孩子的族群",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "herd"
+      },
+      {
+        "lemma": "hill",
+        "cefr": "A1",
+        "ipa": "/hɪl/",
+        "pos": "n.",
+        "meaning_zh": "小山、山丘",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "hill"
+      },
+      {
+        "lemma": "carefully",
+        "cefr": "A2",
+        "ipa": "/ˈkerfəli/",
+        "pos": "adv.",
+        "meaning_zh": "仔细地；此处要求对方注意听",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "carefully"
+      },
+      {
+        "lemma": "even",
+        "cefr": "A2",
+        "ipa": "/ˈiːvən/",
+        "pos": "adv.",
+        "meaning_zh": "连……都；用来强调自理是最基本的事",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "even"
+      },
+      {
+        "lemma": "yourself",
+        "cefr": "A2",
+        "ipa": "/jərˈself/",
+        "pos": "pron.",
+        "meaning_zh": "你自己；前面说到的是同一个人",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "yourself"
+      },
+      {
+        "lemma": "return",
+        "cefr": "A2",
+        "ipa": "/rɪˈtɜːrn/",
+        "pos": "v.",
+        "meaning_zh": "把人送回原处；这里不是自己回去",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "return"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "look at that",
+        "school_level": "小学",
+        "explanation_zh": "请对方注意眼前的情况。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "Look at that"
+      },
+      {
+        "expression": "are you forgetting something?",
+        "school_level": "初中",
+        "explanation_zh": "提醒对方可能漏掉一件事，问的不是对方有没有健忘的习惯。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "are you forgetting something?"
+      },
+      {
+        "expression": "get rid of",
+        "school_level": "高中",
+        "explanation_zh": "摆脱不想要的东西或处境。这里只说明台词中的习语，不是礼貌请人离开的说法。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "get rid of"
+      },
+      {
+        "expression": "right up the hill",
+        "school_level": "初中",
+        "explanation_zh": "就在上面的山丘上，right 强调位置明确。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "right up the hill"
+      },
+      {
+        "expression": "get something straight",
+        "school_level": "高中",
+        "explanation_zh": "把一件事说清楚，让对方不要误会；straight 在这里不表示走直线。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "get something straight"
+      },
+      {
+        "expression": "in fact",
+        "school_level": "初中",
+        "explanation_zh": "介绍一个用于澄清或加强前面说法的事实。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "In fact"
+      },
+      {
+        "expression": "listen carefully",
+        "school_level": "小学",
+        "explanation_zh": "仔细听；very 进一步加强 carefully。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "Listen very carefully"
+      },
+      {
+        "expression": "take care of",
+        "school_level": "初中",
+        "explanation_zh": "照顾他，确保他的需要得到照料。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "take care of him"
+      },
+      {
+        "expression": "this I gotta see",
+        "school_level": "拓展",
+        "explanation_zh": "口语中把 This 放句首强调“这个我倒一定要看看”；gotta 非正式，相当于 have got to。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "This I gotta see"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be 加形容词表示当前状态",
+        "school_level": "小学",
+        "explanation_zh": "He's 是 He is 的缩写，okay 说明他现在没事。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "He's okay"
+      },
+      {
+        "point_name": "gone 表人已经不在",
+        "school_level": "初中",
+        "explanation_zh": "She's gone 传达她已不在这里；没有具体地点，因此不能理解成她去了一个已经说明的地方。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "She's gone"
+      },
+      {
+        "point_name": "现在进行时疑问句",
+        "school_level": "初中",
+        "explanation_zh": "把 are 放在 you 前，are forgetting 表此刻可能漏掉了一件事。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "are you forgetting something?"
+      },
+      {
+        "point_name": "一般过去时配 just",
+        "school_level": "初中",
+        "explanation_zh": "saved 是过去式，just 说明是刚发生的事；美式口语常见。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "you just saved him"
+      },
+      {
+        "point_name": "省略宾语关系词的从句",
+        "school_level": "高中",
+        "explanation_zh": "I saved 修饰 the last thing，若加 that，它在从句里作宾语。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "the last thing I saved"
+      },
+      {
+        "point_name": "can't 加原形表示反对",
+        "school_level": "初中",
+        "explanation_zh": "这里不是真的说没有离开的能力，而是强烈反对把他留下。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "you can't leave him here"
+      },
+      {
+        "point_name": "there is 加不可数名词",
+        "school_level": "小学",
+        "explanation_zh": "smoke 是不可数名词，用 is；there's 等于 there is。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "there's smoke"
+      },
+      {
+        "point_name": "should 加原形提出建议",
+        "school_level": "初中",
+        "explanation_zh": "should 后用 return 原形，表示认为把孩子送回去是合适的。",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "We should return him"
+      },
+      {
+        "point_name": "without 加名词或代词构成假想前提",
+        "school_level": "高中",
+        "explanation_zh": "without me 是假设没有我的帮助，wouldn't 表对该假想情况的推断。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "without me, there wouldn't even be a \"you.\""
+      },
+      {
+        "point_name": "现在进行时否定表示已决定不做",
+        "school_level": "初中",
+        "explanation_zh": "I'm not going 在这段对话中是表态“我不去”，不是说明此刻腿没在走。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "I'm not going"
+      },
+      {
+        "point_name": "反身代词指同一个人",
+        "school_level": "初中",
+        "explanation_zh": "you 和 yourself 指同一个人，所以用反身代词表达照顾自己。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "You can't even take care of yourself"
+      },
+      {
+        "point_name": "will 表作出承诺",
+        "school_level": "初中",
+        "explanation_zh": "I'll 是 I will，后面用 return 原形，角色承诺会送对方回去。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "I'll return you"
+      },
+      {
+        "point_name": "用助动词代替重复谓语",
+        "school_level": "初中",
+        "explanation_zh": "don't 后不重复前面问过的动词短语，直接回应“不需要”。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "No, we don't"
+      }
+    ]
   }
 }
