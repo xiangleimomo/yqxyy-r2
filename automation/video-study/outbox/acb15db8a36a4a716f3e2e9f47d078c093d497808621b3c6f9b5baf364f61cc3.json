@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "acb15db8a36a4a716f3e2e9f47d078c093d497808621b3c6f9b5baf364f61cc3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb508943-ep20",
+      "title_zh": "我是不是对他太严了？",
+      "title_en": "Was I Too Hard on Him?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg",
+      "duration_seconds": 3636,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-508943"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ebvtccgk.json",
+        "sha256": "1ba459896cc639aff25f936c4cb747f867ccc11c650f5e845ca5f8c0f3cb5106",
+        "count": 10
+      },
+      "zh": {
+        "url": "https://u.pone.rs/gisnudup.json",
+        "sha256": "04883eada4923d3c15fb19108ebca8b00f29822e1b64ebb99c5802b4e995f2e6",
+        "count": 10
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "acb15db8a36a4a716f3e2e9f47d078c093d497808621b3c6f9b5baf364f61cc3",
+  "course_id": "vs-film-tmdb508943-ep20",
+  "source_sha256": "88d6ddf1adaece4c0fbab755f35476e7d9f26ce2a63ebb3f6fcee3da399f72ef",
+  "title_zh": "我是不是对他太严了？",
+  "title_en": "Was I Too Hard on Him?",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "hard",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "严厉的；hard on someone 表对某人要求过严",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "hard"
+    },
+    {
+      "id": "w02",
+      "lemma": "try",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "试着、努力做某事，不保证已经做到",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "trying"
+    },
+    {
+      "id": "w03",
+      "lemma": "keep",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "让人或事保持某种状态",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "keep"
+    },
+    {
+      "id": "w04",
+      "lemma": "safe",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "安全的、没有受到伤害的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "safe"
+    },
+    {
+      "id": "w05",
+      "lemma": "fault",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "某件事没处理好应负的责任；这里是角色自责",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "fault"
+    },
+    {
+      "id": "w06",
+      "lemma": "enough",
+      "type": "word",
+      "pos": "det.",
+      "meaning_zh": "足够的；在名词 attention 前修饰其程度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "enough"
+    },
+    {
+      "id": "w07",
+      "lemma": "attention",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "关注或专注",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "attention"
+    },
+    {
+      "id": "w08",
+      "lemma": "away",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "离开原来的地方；send away 指让某人离开",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "away"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "wasn’t paying 是过去进行时的否定，说过去没有持续给予足够关注。",
+      "pattern": "主语 + was/were not + 动词 ing"
+    },
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "who 指 the one，是定语从句 tried 的主语。",
+      "pattern": "指人的名词 + who + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在本集对白里的意思。",
+      "word_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "safe",
+          "zh": "安全的、没有受到伤害的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "fault",
+          "zh": "某件事没处理好应负的责任；这里是角色自责"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "enough",
+          "zh": "足够的；在名词 attention 前修饰其程度"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "attention",
+          "zh": "关注或专注"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Was I too hard on him? 这句话在反思什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是不是对他太严厉"
+        },
+        {
+          "id": "B",
+          "text": "是不是等了他很久"
+        },
+        {
+          "id": "C",
+          "text": "是不是离他太远"
+        },
+        {
+          "id": "D",
+          "text": "是不是忘了见面时间"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "be hard on someone 是对某个人很严厉；too 再强调程度过头。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "It’s my fault 表示说话人怎么看？",
+      "options": [
+        {
+          "id": "A",
+          "text": "认为大家可以开始了"
+        },
+        {
+          "id": "B",
+          "text": "认为自己应该为此负责"
+        },
+        {
+          "id": "C",
+          "text": "认为没必要继续讨论"
+        },
+        {
+          "id": "D",
+          "text": "认为别人给了他好建议"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "my fault 表自己的过错，但这里只是角色的自我评价。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "消息"
+        },
+        {
+          "id": "B",
+          "text": "地点"
+        },
+        {
+          "id": "C",
+          "text": "关注"
+        },
+        {
+          "id": "D",
+          "text": "勇气"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "attention 在 pay attention to 中指给对方的关注。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "attention",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "save"
+        },
+        {
+          "id": "B",
+          "text": "same"
+        },
+        {
+          "id": "C",
+          "text": "safe"
+        },
+        {
+          "id": "D",
+          "text": "side"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "听到 safe；keep him safe 是让他保持安全。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "No. You were just trying\nto keep him safe.",
+        "answer": "safe",
+        "start_char": 37,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 3616617,
+        "end_ms": 3619953
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "awake"
+        },
+        {
+          "id": "B",
+          "text": "alone"
+        },
+        {
+          "id": "C",
+          "text": "about"
+        },
+        {
+          "id": "D",
+          "text": "away"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "听到 away，send him away 意思是让他离开。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But I was the one who tried\nto send him away. (SIGHS)",
+        "answer": "away",
+        "start_char": 40,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 3624541,
+        "end_ms": 3627753
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "We have ___ time to finish before lunch.",
+      "options": [
+        {
+          "id": "A",
+          "text": "attention"
+        },
+        {
+          "id": "B",
+          "text": "safe"
+        },
+        {
+          "id": "C",
+          "text": "enough"
+        },
+        {
+          "id": "D",
+          "text": "fault"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "enough time 表示足够的时间；enough 放在 time 前。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I wasn’t ___ when you called my name.",
+      "options": [
+        {
+          "id": "A",
+          "text": "listened"
+        },
+        {
+          "id": "B",
+          "text": "listen"
+        },
+        {
+          "id": "C",
+          "text": "listens"
+        },
+        {
+          "id": "D",
+          "text": "listening"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "wasn’t 后接 listening，描述那时没在听。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "She’s the one ___ helped us yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "where"
+        },
+        {
+          "id": "B",
+          "text": "who"
+        },
+        {
+          "id": "C",
+          "text": "why"
+        },
+        {
+          "id": "D",
+          "text": "when"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "who 修饰指人的 the one，在从句中作 helped 的主语。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "safe：安全的、没有受到伤害的。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "safe",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "safe",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 safe 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "安全的、没有受到伤害的"
+        },
+        {
+          "id": "B",
+          "text": "严厉的；hard on someone 表对某人要求过严"
+        },
+        {
+          "id": "C",
+          "text": "试着、努力做某事，不保证已经做到"
+        },
+        {
+          "id": "D",
+          "text": "让人或事保持某种状态"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "safe：安全的、没有受到伤害的。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-508943",
+  "series_id": "film-tmdb508943",
+  "series_title_zh": "夏日友晴天",
+  "series_title_en": "Luca",
+  "episode_number": 20,
+  "segment_start_ms": 3613238,
+  "segment_end_ms": 3635719,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "hard",
+        "cefr": "A2",
+        "ipa": "/hɑːrd/",
+        "pos": "adj.",
+        "meaning_zh": "严厉的；hard on someone 表对某人要求过严",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "hard"
+      },
+      {
+        "lemma": "just",
+        "cefr": "A1",
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning_zh": "只是；在安慰对方时把重点放在她的本意上",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "just"
+      },
+      {
+        "lemma": "try",
+        "cefr": "A1",
+        "ipa": "/traɪ/",
+        "pos": "v.",
+        "meaning_zh": "试着、努力做某事，不保证已经做到",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "trying"
+      },
+      {
+        "lemma": "keep",
+        "cefr": "A1",
+        "ipa": "/kiːp/",
+        "pos": "v.",
+        "meaning_zh": "让人或事保持某种状态",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "keep"
+      },
+      {
+        "lemma": "safe",
+        "cefr": "A1",
+        "ipa": "/seɪf/",
+        "pos": "adj.",
+        "meaning_zh": "安全的、没有受到伤害的",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "safe"
+      },
+      {
+        "lemma": "fault",
+        "cefr": "B1",
+        "ipa": "/fɔːlt/",
+        "pos": "n.",
+        "meaning_zh": "某件事没处理好应负的责任；这里是角色自责",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "fault"
+      },
+      {
+        "lemma": "pay",
+        "cefr": "A1",
+        "ipa": "/peɪ/",
+        "pos": "v.",
+        "meaning_zh": "这里和 attention 连用，表示投入注意而不是付钱",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "paying"
+      },
+      {
+        "lemma": "enough",
+        "cefr": "A2",
+        "ipa": "/ɪˈnʌf/",
+        "pos": "det.",
+        "meaning_zh": "足够的；在名词 attention 前修饰其程度",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "enough"
+      },
+      {
+        "lemma": "attention",
+        "cefr": "A2",
+        "ipa": "/əˈtenʃən/",
+        "pos": "n.",
+        "meaning_zh": "关注或专注",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "attention"
+      },
+      {
+        "lemma": "away",
+        "cefr": "A1",
+        "ipa": "/əˈweɪ/",
+        "pos": "adv.",
+        "meaning_zh": "离开原来的地方；send away 指让某人离开",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "away"
+      },
+      {
+        "lemma": "do",
+        "cefr": "A1",
+        "ipa": "/duː/",
+        "pos": "v.",
+        "meaning_zh": "做、完成；You can do it 是一句鼓励的话",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "do"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be hard on someone",
+        "school_level": "初中",
+        "explanation_zh": "对某人过于严厉；这里说话人反思自己对孩子的态度。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "hard on him"
+      },
+      {
+        "expression": "try to keep someone safe",
+        "school_level": "初中",
+        "explanation_zh": "努力让某人处于安全状态，强调出发点。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "trying to keep him safe"
+      },
+      {
+        "expression": "it's my fault",
+        "school_level": "初中",
+        "explanation_zh": "说话人认为责任在自己；不表示事实已经查清。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "It's my fault"
+      },
+      {
+        "expression": "pay attention to",
+        "school_level": "小学",
+        "explanation_zh": "留意、关注某人或某事；enough 表示关心的程度。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "paying enough attention to him"
+      },
+      {
+        "expression": "send someone away",
+        "school_level": "初中",
+        "explanation_zh": "让某人离开当前的地方，代词放在 send 和 away 之间。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "send him away"
+      },
+      {
+        "expression": "never in a million years",
+        "school_level": "拓展",
+        "explanation_zh": "夸张地说完全想不到；不以一百万年作字面时间。",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007"
+        ],
+        "surface": "never in a million years"
+      },
+      {
+        "expression": "it's like…",
+        "school_level": "初中",
+        "explanation_zh": "口语里说明自己的感受，类似“感觉好像……”。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "It's like I don't even know"
+      },
+      {
+        "expression": "you can do it",
+        "school_level": "小学",
+        "explanation_zh": "直接鼓励别人“你能行”，并非说明每一步怎么做。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "You can do it"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be 过去式提前构成疑问句",
+        "school_level": "小学",
+        "explanation_zh": "Was I…? 将 was 放在主语 I 前，回顾过去的态度。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Was I too hard on him?"
+      },
+      {
+        "point_name": "too 加形容词表示过度",
+        "school_level": "初中",
+        "explanation_zh": "too hard 表过于严厉，不只是很严厉。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "too hard on him"
+      },
+      {
+        "point_name": "过去进行时回顾当时的用意",
+        "school_level": "初中",
+        "explanation_zh": "were trying 描述当时的努力，just 强调只是出于关心。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "You were just trying"
+      },
+      {
+        "point_name": "keep 加宾语再加形容词",
+        "school_level": "初中",
+        "explanation_zh": "him 是宾语，safe 补充说明希望他保持的状态。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "keep him safe"
+      },
+      {
+        "point_name": "过去进行时的否定缩写",
+        "school_level": "初中",
+        "explanation_zh": "wasn't 等于 was not；后接 paying，说过去没有充分关注。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "I wasn't paying enough attention to him"
+      },
+      {
+        "point_name": "who 作定语从句主语",
+        "school_level": "高中",
+        "explanation_zh": "who 指 the one，在从句里是 tried 的主语，不能省略。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "the one who tried"
+      },
+      {
+        "point_name": "would have thought 表回顾时的设想",
+        "school_level": "高中",
+        "explanation_zh": "would have thought 表在事情发生前原本可能怎样想，never 说明她半点都没料到。",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007"
+        ],
+        "surface": "never in a million years would have thought"
+      },
+      {
+        "point_name": "'d 结合后文表示 would",
+        "school_level": "初中",
+        "explanation_zh": "he'd do this 中 'd 是 would，do 是原形，用来转述早先设想中的将来。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "he'd do this"
+      },
+      {
+        "point_name": "can 加原形表示鼓励",
+        "school_level": "小学",
+        "explanation_zh": "can 后用原形 do，说话人相信对方能做到。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "You can do it"
+      }
+    ]
+  }
+}
