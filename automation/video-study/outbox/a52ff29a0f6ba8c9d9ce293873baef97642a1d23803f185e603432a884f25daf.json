@@ -1,0 +1,1419 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a52ff29a0f6ba8c9d9ce293873baef97642a1d23803f185e603432a884f25daf",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p785",
+      "title_zh": "博弈论挑战：能预测别人的选择吗？",
+      "title_en": "Game Theory Challenge: Can You Predict Human Behavior?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 299,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=785",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 785
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/auiqjubn.json",
+        "sha256": "0ebecd7af28dc8b2b6412c1e6295ef1d84a628f7eab19a75010ae0f369cd4de8",
+        "count": 67
+      },
+      "zh": {
+        "url": "https://u.pone.rs/jqithxxp.json",
+        "sha256": "78f9f4a16117e78f51569d0dec0926e426c980fb47cddda8a3bfa07e560d856d",
+        "count": 67
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a52ff29a0f6ba8c9d9ce293873baef97642a1d23803f185e603432a884f25daf",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p785",
+  "source_sha256": "2c5a0af176364dbeb3f0b5da3eabb4bcf9a6e558e0186873f8f7626c78220afd",
+  "title_zh": "博弈论挑战：能预测别人的选择吗？",
+  "title_en": "Game Theory Challenge: Can You Predict Human Behavior?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "integer",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "整数",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "integers"
+    },
+    {
+      "id": "w02",
+      "lemma": "average",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "平均数",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "average"
+    },
+    {
+      "id": "w03",
+      "lemma": "reason",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "推理",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "reason"
+    },
+    {
+      "id": "w04",
+      "lemma": "conclusion",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "结论",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "conclusion"
+    },
+    {
+      "id": "w05",
+      "lemma": "equilibrium",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "均衡",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "Equilibrium"
+    },
+    {
+      "id": "w06",
+      "lemma": "strategy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "策略、选择方式",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "strategy"
+    },
+    {
+      "id": "w07",
+      "lemma": "rational",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "按理性判断的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "rational"
+    },
+    {
+      "id": "w08",
+      "lemma": "assume",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "假设",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "assume"
+    },
+    {
+      "id": "w09",
+      "lemma": "evidence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "证据",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "evidence"
+    },
+    {
+      "id": "w10",
+      "lemma": "tendency",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "倾向",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "tendency"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "is played 是一般现在时被动，用来介绍游戏一般怎样进行。",
+      "pattern": "is/are + 过去分词"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "if the average is 60 引出一个条件，后面算这个条件下的答案。",
+      "pattern": "if + 条件从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "integer",
+          "zh": "整数"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "average",
+          "zh": "平均数"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "strategy",
+          "zh": "策略、选择方式"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "evidence",
+          "zh": "证据"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "纳什均衡中，如果其他人保持原选法，单个玩家能靠自己换选法提高收益吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不能，原选法已经是给定其他人选择下的最佳回应之一"
+        },
+        {
+          "id": "B",
+          "text": "一定可以，只要换成平均数"
+        },
+        {
+          "id": "C",
+          "text": "一定可以，只要换成0"
+        },
+        {
+          "id": "D",
+          "text": "要等所有其他玩家先换数字才知道均衡的定义"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "均衡考察别人不变、只改自己是否更好。全选0是这里讲的一个均衡例子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "第1层玩家在这个模型里假设了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "其他人都选33"
+        },
+        {
+          "id": "B",
+          "text": "其他人都按第0层随机选择"
+        },
+        {
+          "id": "C",
+          "text": "所有人都知道自己会赢"
+        },
+        {
+          "id": "D",
+          "text": "实际平均数已经是31.3"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "assume 是假设，不是已经观察到的事实。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "规则范围"
+        },
+        {
+          "id": "B",
+          "text": "平均值"
+        },
+        {
+          "id": "C",
+          "text": "结论"
+        },
+        {
+          "id": "D",
+          "text": "新闻来源"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "come to the same conclusion 表示得出相同结论。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "conclusion",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "advantage"
+        },
+        {
+          "id": "B",
+          "text": "avenue"
+        },
+        {
+          "id": "C",
+          "text": "arrival"
+        },
+        {
+          "id": "D",
+          "text": "average"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "average 指平均数。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "guess the whole number closest to 2/3\nof the average of all numbers guessed.",
+        "answer": "average",
+        "start_char": 45,
+        "end_char": 52
+      },
+      "clip": {
+        "start_ms": 15190,
+        "end_ms": 22060
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "integers"
+        },
+        {
+          "id": "B",
+          "text": "intervals"
+        },
+        {
+          "id": "C",
+          "text": "interests"
+        },
+        {
+          "id": "D",
+          "text": "indicators"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "integers 是整数。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We asked everyone: given a range of\nintegers from 0 to 100,",
+        "answer": "integers",
+        "start_char": 36,
+        "end_char": 44
+      },
+      "clip": {
+        "start_ms": 10300,
+        "end_ms": 15190
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The result is a general ___, not a strict rule.",
+      "options": [
+        {
+          "id": "A",
+          "text": "equilibrium"
+        },
+        {
+          "id": "B",
+          "text": "tendency"
+        },
+        {
+          "id": "C",
+          "text": "average"
+        },
+        {
+          "id": "D",
+          "text": "integer"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "tendency 是倾向，not a strict rule 说明并非一律如此。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The game is ___ under the same rules for everyone.",
+      "options": [
+        {
+          "id": "A",
+          "text": "play"
+        },
+        {
+          "id": "B",
+          "text": "playing"
+        },
+        {
+          "id": "C",
+          "text": "played"
+        },
+        {
+          "id": "D",
+          "text": "plays"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "is + 过去分词 played 是一般现在时被动。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "___ the average is 60, the target is 40.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Despite"
+        },
+        {
+          "id": "B",
+          "text": "Without"
+        },
+        {
+          "id": "C",
+          "text": "Suddenly"
+        },
+        {
+          "id": "D",
+          "text": "If"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "If 后接条件；60乘以三分之二等于40。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "equilibrium：均衡。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "equilibrium",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "equilibrium",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 equilibrium 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "均衡"
+        },
+        {
+          "id": "B",
+          "text": "整数"
+        },
+        {
+          "id": "C",
+          "text": "平均数"
+        },
+        {
+          "id": "D",
+          "text": "推理"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "equilibrium：均衡。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "几个月前，我们向观众社群出了一道题。",
+    "cue_00002": "请每个人从0到100（含两端）的整数中选一个数，",
+    "cue_00003": "看谁的选择最接近所有人所选数字的平均数的三分之二。",
+    "cue_00004": "比如，平均数若是60，离目标最近的整数就是40。",
+    "cue_00005": "你认为哪个数字会是 平均数 2/3 的正确猜测呢？",
+    "cue_00006": "让我们看看是否可以尝试并推理出 我们猜测答案的方法。",
+    "cue_00007": "博弈论里，这个例子假定规则属于“共同知识”。",
+    "cue_00008": "不但每个人知道规则，",
+    "cue_00009": "而且每个人都知道其他人也知道规则，",
+    "cue_00010": "也知道其他人了解这一点，如此层层延伸。",
+    "cue_00011": "现在，如果每个人都猜 100， 那最大的可能平均数将会出现。",
+    "cue_00012": "这种情况下，目标值是66又三分之二。",
+    "cue_00013": "既然每个人可以明白这个道理，",
+    "cue_00014": "如果只考虑哪一个整数更接近目标，上界约为67。",
+    "cue_00015": "如果每个人都在博弈中 得出同样的结论，",
+    "cue_00016": "在这个推理假设下，就不会有人选择大于67的数。",
+    "cue_00017": "于是下一轮推理把67当作平均数的新上界，",
+    "cue_00018": "67的三分之二约为44.67；按题目的最接近整数口径，是45。",
+    "cue_00019": "用类似的方法，可以推演下去。",
+    "cue_00020": "在连续值的简化推演里，每一步的上界都会下降。",
+    "cue_00021": "所以，只看这种不断缩小的上界，最低的数0是一个自然的候选。",
+    "cue_00022": "确实，如果每个人都选择 0，",
+    "cue_00023": "这个博弈将会达到“纳什均衡”。",
+    "cue_00024": "这表示当别人都保持原来的选法时，",
+    "cue_00025": "自己的选择已经是最佳回应之一，",
+    "cue_00026": "没有任何一个人能单独换个数字来获益。",
+    "cue_00027": "不过，现实参与者并不总是全选0。",
+    "cue_00028": "参与者不一定按同样的方式推理，",
+    "cue_00029": "或不一定预期别人会按同样的方式推理，",
+    "cue_00030": "也可能两点都有。",
+    "cue_00031": "当这个博弈在真实世界中发生时，",
+    "cue_00032": "在片中提到的实验里，常见的平均数在20到35之间。",
+    "cue_00033": "丹麦《政治报》曾有一万九千多名读者参加这项游戏，",
+    "cue_00034": "片中说，平均数约为22，实际获胜的猜测是14。这里的22是近似值。",
+    "cue_00035": "而我们的观众参与者， 平均数为 31.3。",
+    "cue_00036": "31.3的三分之二约为20.87，最接近的整数是21。",
+    "cue_00037": "经济博弈论有一种描述人怎样思考他人选择的方法，",
+    "cue_00038": "叫分层推理，也就是 k 层推理。",
+    "cue_00039": "k 表示推理反复了几层。",
+    "cue_00040": "在这种模型里，第0层是一个简化的起点：",
+    "cue_00041": "从范围里随机选一个数，不先猜其他人的策略。",
+    "cue_00042": "第1层的玩家会暂时假设别人都是第0层，",
+    "cue_00043": "在均匀随机的假设下，平均数预期为50，于是选择33。",
+    "cue_00044": "第2层的玩家则假设别人都在第1层，",
+    "cue_00045": "因此会猜22。",
+    "cue_00046": "如果按连续值反复乘三分之二、到最后才取最接近的整数，第12层会取整到0；逐层取整不一定得到同样结果。",
+    "cue_00047": "某些实验结果符合一两层推理的模式，但这不是对每个人的定论。",
+    "cue_00048": "而知道这一点很有用，",
+    "cue_00049": "这能帮助我们理解一些后果较大的决策是怎样形成的。",
+    "cue_00050": "比如影片举例，交易员在估计股票价值时可能既看财报，",
+    "cue_00051": "也考虑其他人怎样解读这些数字。",
+    "cue_00052": "又比如足球的点球环节，",
+    "cue_00053": "踢球者与守门员都要选择往哪边行动，",
+    "cue_00054": "他们会把自己对对方想法的猜测纳入考虑。",
+    "cue_00055": "守门员有时会事先研究对手的习惯，",
+    "cue_00056": "踢球的人可能知道这点，并相应调整计划。",
+    "cue_00057": "这些情况下，参与者既要考虑自己认为",
+    "cue_00058": "怎样做最合适，也要考虑其他人可能",
+    "cue_00059": "会怎样理解同一个情境。",
+    "cue_00060": "但只做一两层推理，绝不是一条不可变通的规则。",
+    "cue_00061": "只要认识到这种倾向，人们自己也可能调整预期。",
+    "cue_00062": "比如，如果大家先了解推演与常见实际选择之间的不同，",
+    "cue_00063": "然后再玩一次“三分之二平均数”的游戏，",
+    "cue_00064": "结果会怎样呢？",
+    "cue_00065": "原视频邀请观众再猜一次新平均数的三分之二，",
+    "cue_00066": "当时可以用影片下方的表格提交，",
+    "cue_00067": "大家就可以比较第二次的结果。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 785,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "pose",
+        "cefr": "B2",
+        "ipa": "/pəʊz/",
+        "pos": "v.",
+        "meaning_zh": "提出问题或挑战",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "posed"
+      },
+      {
+        "lemma": "community",
+        "cefr": "A2",
+        "ipa": "/kəˈmjuːnəti/",
+        "pos": "n.",
+        "meaning_zh": "社群",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "community"
+      },
+      {
+        "lemma": "integer",
+        "cefr": "B2",
+        "ipa": "/ˈɪntɪdʒər/",
+        "pos": "n.",
+        "meaning_zh": "整数",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "integers"
+      },
+      {
+        "lemma": "range",
+        "cefr": "B1",
+        "ipa": "/reɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "范围",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "range"
+      },
+      {
+        "lemma": "guess",
+        "cefr": "A2",
+        "ipa": "/ɡes/",
+        "pos": "v.",
+        "meaning_zh": "猜测",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "guess"
+      },
+      {
+        "lemma": "average",
+        "cefr": "A2",
+        "ipa": "/ˈævərɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "平均数",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "average"
+      },
+      {
+        "lemma": "reason",
+        "cefr": "B2",
+        "ipa": "/ˈriːzən/",
+        "pos": "v.",
+        "meaning_zh": "推理",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "reason"
+      },
+      {
+        "lemma": "theorist",
+        "cefr": "C1",
+        "ipa": "/ˈθɪərɪst/",
+        "pos": "n.",
+        "meaning_zh": "理论研究者",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "theorists"
+      },
+      {
+        "lemma": "infinitely",
+        "cefr": "C1",
+        "ipa": "/ˈɪnfɪnətli/",
+        "pos": "adv.",
+        "meaning_zh": "无限地",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "infinitely"
+      },
+      {
+        "lemma": "occur",
+        "cefr": "B1",
+        "ipa": "/əˈkɜːr/",
+        "pos": "v.",
+        "meaning_zh": "发生、出现",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "occur"
+      },
+      {
+        "lemma": "conclusion",
+        "cefr": "B1",
+        "ipa": "/kənˈkluːʒən/",
+        "pos": "n.",
+        "meaning_zh": "结论",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "conclusion"
+      },
+      {
+        "lemma": "reasonable",
+        "cefr": "B1",
+        "ipa": "/ˈriːzənəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "合理的",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "reasonable"
+      },
+      {
+        "lemma": "logical",
+        "cefr": "B1",
+        "ipa": "/ˈlɒdʒɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "合乎逻辑的",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "logical"
+      },
+      {
+        "lemma": "sensible",
+        "cefr": "B1",
+        "ipa": "/ˈsensəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "明智的",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "sensible"
+      },
+      {
+        "lemma": "equilibrium",
+        "cefr": "C1",
+        "ipa": "/ˌiːkwɪˈlɪbriəm/",
+        "pos": "n.",
+        "meaning_zh": "均衡",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "Equilibrium"
+      },
+      {
+        "lemma": "strategy",
+        "cefr": "B1",
+        "ipa": "/ˈstrætədʒi/",
+        "pos": "n.",
+        "meaning_zh": "策略、选择方式",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "strategy"
+      },
+      {
+        "lemma": "individual",
+        "cefr": "B1",
+        "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+        "pos": "adj.",
+        "meaning_zh": "个别的、单个的",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "individual"
+      },
+      {
+        "lemma": "benefit",
+        "cefr": "B1",
+        "ipa": "/ˈbenɪfɪt/",
+        "pos": "v.",
+        "meaning_zh": "从中受益",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "benefit"
+      },
+      {
+        "lemma": "rational",
+        "cefr": "B2",
+        "ipa": "/ˈræʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "按理性判断的",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "rational"
+      },
+      {
+        "lemma": "expect",
+        "cefr": "A2",
+        "ipa": "/ɪkˈspekt/",
+        "pos": "v.",
+        "meaning_zh": "预料、期待",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "expect"
+      },
+      {
+        "lemma": "participate",
+        "cefr": "B1",
+        "ipa": "/pɑːˈtɪsɪpeɪt/",
+        "pos": "v.",
+        "meaning_zh": "参加",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "participating"
+      },
+      {
+        "lemma": "roughly",
+        "cefr": "B1",
+        "ipa": "/ˈrʌfli/",
+        "pos": "adv.",
+        "meaning_zh": "大约",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "roughly"
+      },
+      {
+        "lemma": "interplay",
+        "cefr": "C1",
+        "ipa": "/ˈɪntəpleɪ/",
+        "pos": "n.",
+        "meaning_zh": "相互影响",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "interplay"
+      },
+      {
+        "lemma": "practicality",
+        "cefr": "C1",
+        "ipa": "/ˌpræktɪˈkæləti/",
+        "pos": "n.",
+        "meaning_zh": "现实可行性",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "practicality"
+      },
+      {
+        "lemma": "naively",
+        "cefr": "B2",
+        "ipa": "/naɪˈiːvli/",
+        "pos": "adv.",
+        "meaning_zh": "不考虑复杂条件地",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "naively"
+      },
+      {
+        "lemma": "assume",
+        "cefr": "B2",
+        "ipa": "/əˈsjuːm/",
+        "pos": "v.",
+        "meaning_zh": "假设",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "assume"
+      },
+      {
+        "lemma": "evidence",
+        "cefr": "B1",
+        "ipa": "/ˈevɪdəns/",
+        "pos": "n.",
+        "meaning_zh": "证据",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "evidence"
+      },
+      {
+        "lemma": "evaluate",
+        "cefr": "B2",
+        "ipa": "/ɪˈvæljueɪt/",
+        "pos": "v.",
+        "meaning_zh": "评估",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "evaluate"
+      },
+      {
+        "lemma": "goalie",
+        "cefr": "B1",
+        "ipa": "/ˈɡəʊli/",
+        "pos": "n.",
+        "meaning_zh": "守门员",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "goalie"
+      },
+      {
+        "lemma": "memorize",
+        "cefr": "B1",
+        "ipa": "/ˈmeməraɪz/",
+        "pos": "v.",
+        "meaning_zh": "记住",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "memorize"
+      },
+      {
+        "lemma": "accordingly",
+        "cefr": "B2",
+        "ipa": "/əˈkɔːdɪŋli/",
+        "pos": "adv.",
+        "meaning_zh": "相应地",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "accordingly"
+      },
+      {
+        "lemma": "weigh",
+        "cefr": "B2",
+        "ipa": "/weɪ/",
+        "pos": "v.",
+        "meaning_zh": "权衡",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "weigh"
+      },
+      {
+        "lemma": "tendency",
+        "cefr": "B2",
+        "ipa": "/ˈtendənsi/",
+        "pos": "n.",
+        "meaning_zh": "倾向",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "tendency"
+      },
+      {
+        "lemma": "expectation",
+        "cefr": "B2",
+        "ipa": "/ˌekspekˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "预期",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "expectations"
+      },
+      {
+        "lemma": "submit",
+        "cefr": "B1",
+        "ipa": "/səbˈmɪt/",
+        "pos": "v.",
+        "meaning_zh": "提交",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "Submit"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "pose a challenge",
+        "school_level": "高中",
+        "explanation_zh": "提出一个挑战请别人参与。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "posed a challenge"
+      },
+      {
+        "expression": "given a range",
+        "school_level": "高中",
+        "explanation_zh": "题目已指定某个范围。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "given a range"
+      },
+      {
+        "expression": "reason your way to",
+        "school_level": "高中",
+        "explanation_zh": "通过推理找到答案。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "reason our way to"
+      },
+      {
+        "expression": "common knowledge",
+        "school_level": "拓展",
+        "explanation_zh": "共同知识，在本题指人人知道且层层互相知道，而不是普通常识。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "common knowledge"
+      },
+      {
+        "expression": "and so on",
+        "school_level": "初中",
+        "explanation_zh": "一直按同样方式继续下去。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "and so on"
+      },
+      {
+        "expression": "in that case",
+        "school_level": "初中",
+        "explanation_zh": "在那种情况或假设下。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "In that case"
+      },
+      {
+        "expression": "figure out",
+        "school_level": "初中",
+        "explanation_zh": "经过思考，把这一点弄明白。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "figure this out"
+      },
+      {
+        "expression": "come to a conclusion",
+        "school_level": "高中",
+        "explanation_zh": "得出结论。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "comes to this same conclusion"
+      },
+      {
+        "expression": "keep getting smaller",
+        "school_level": "初中",
+        "explanation_zh": "持续变小。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "keeps getting smaller"
+      },
+      {
+        "expression": "Nash equilibrium",
+        "school_level": "拓展",
+        "explanation_zh": "别人策略不变时，没有参与者能通过单独改变策略提高收益。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "Nash Equilibrium"
+      },
+      {
+        "expression": "as it turns out",
+        "school_level": "高中",
+        "explanation_zh": "后来发现实际结果是这样。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "as it turns out"
+      },
+      {
+        "expression": "at random",
+        "school_level": "初中",
+        "explanation_zh": "随机地选，没有设定某个固定答案。",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ],
+        "surface": "at random"
+      },
+      {
+        "expression": "come into play",
+        "school_level": "高中",
+        "explanation_zh": "开始起作用。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "comes into play"
+      },
+      {
+        "expression": "ahead of time",
+        "school_level": "初中",
+        "explanation_zh": "事先、提前。",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "ahead of time"
+      },
+      {
+        "expression": "weigh A against B",
+        "school_level": "高中",
+        "explanation_zh": "比较并权衡两方面。",
+        "cue_ids": [
+          "cue_00057",
+          "cue_00058"
+        ],
+        "surface": "weigh their own understanding of the best course of action against"
+      },
+      {
+        "expression": "hard and fast rule",
+        "school_level": "高中",
+        "explanation_zh": "不能变通的严格规定，不是“速成”。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "hard and fast rule"
+      },
+      {
+        "expression": "for instance",
+        "school_level": "初中",
+        "explanation_zh": "举一个例子。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "For instance"
+      },
+      {
+        "expression": "find out",
+        "school_level": "初中",
+        "explanation_zh": "查明或发现结果。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "find out"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "from…to… 表范围",
+        "school_level": "小学",
+        "explanation_zh": "用两个端点说明可以选的数。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "from 0 to 100"
+      },
+      {
+        "point_name": "closest to 作后置修饰",
+        "school_level": "高中",
+        "explanation_zh": "closest to…说明要猜哪个整数，选与目标数最接近的。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "whole number closest to"
+      },
+      {
+        "point_name": "if 引出示例的条件",
+        "school_level": "初中",
+        "explanation_zh": "60 是假设的平均数，不是普遍固定答案。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "if the average of all guesses is 60"
+      },
+      {
+        "point_name": "do you think 插入语",
+        "school_level": "高中",
+        "explanation_zh": "do you think 插在疑问词后，邀请对方给自己的判断。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "What number do you think"
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "explanation_zh": "is played 描述游戏一般怎样进行。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "This game is played"
+      },
+      {
+        "point_name": "not only 前置引发倒装",
+        "school_level": "高中",
+        "explanation_zh": "not only 在句首，助动词 does 提到主语 every player 前。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Not only does every player have"
+      },
+      {
+        "point_name": "that 后省略已知谓语",
+        "school_level": "高中",
+        "explanation_zh": "does 在这里代替 has the same information，避免重复。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "they also know that everyone else does"
+      },
+      {
+        "point_name": "would 描述设定条件下的结果",
+        "school_level": "高中",
+        "explanation_zh": "would occur 讨论大家都选100的假设。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "would occur if every person guessed"
+      },
+      {
+        "point_name": "形式主语 it",
+        "school_level": "高中",
+        "explanation_zh": "真正说不合理的是后面的 to guess，不是 it 指代的某样东西。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "it wouldn’t make sense to guess"
+      },
+      {
+        "point_name": "can be + 过去分词",
+        "school_level": "初中",
+        "explanation_zh": "can be extended 表逻辑可以被进一步用下去。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "can be extended"
+      },
+      {
+        "point_name": "if 过去式与 would",
+        "school_level": "高中",
+        "explanation_zh": "用 chose 和 would reach 设想“大家都选0”的结果。",
+        "cue_ids": [
+          "cue_00022",
+          "cue_00023"
+        ],
+        "surface": "if everyone chose zero, the game would reach"
+      },
+      {
+        "point_name": "where 表抽象状态",
+        "school_level": "高中",
+        "explanation_zh": "where 后说明在某个均衡状态中，玩家怎样选择。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "a state where every player has chosen"
+      },
+      {
+        "point_name": "either…or… 连接两种解释",
+        "school_level": "初中",
+        "explanation_zh": "区分人不完全理性和人不预期别人完全理性。",
+        "cue_ids": [
+          "cue_00028",
+          "cue_00029"
+        ],
+        "surface": "or don’t expect each other"
+      },
+      {
+        "point_name": "tend to 表一种倾向",
+        "school_level": "初中",
+        "explanation_zh": "tends to 并不表示每个实验都落在同一区间。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "tends to be"
+      },
+      {
+        "point_name": "the number of + 复数名词",
+        "school_level": "初中",
+        "explanation_zh": "the number of times 指总共重复多少次。",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "the number of times"
+      },
+      {
+        "point_name": "without + 动名词",
+        "school_level": "初中",
+        "explanation_zh": "without thinking about 描述没有先考虑别人策略。",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ],
+        "surface": "without thinking about"
+      },
+      {
+        "point_name": "what 引导嵌套从句",
+        "school_level": "高中",
+        "explanation_zh": "what they think the other person is thinking 指对对方想法的猜测。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "what they think the other person is thinking"
+      },
+      {
+        "point_name": "by no means 强烈否定",
+        "school_level": "高中",
+        "explanation_zh": "表示完全不能把该现象当成固定规则。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "by no means a hard and fast rule"
+      },
+      {
+        "point_name": "make + 宾语 + 原形",
+        "school_level": "初中",
+        "explanation_zh": "make people adjust 说明信息导致人改变预期，adjust 不加 to。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "make people adjust"
+      },
+      {
+        "point_name": "what 引导间接问句",
+        "school_level": "高中",
+        "explanation_zh": "guess at 后面用 what…will be，主语在 will 前。",
+        "cue_ids": [
+          "cue_00065"
+        ],
+        "surface": "what 2/3 of the new average will be"
+      }
+    ]
+  }
+}
