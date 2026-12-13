@@ -9,7 +9,7 @@
   "cefr": "B1",
   "source_url": "https://u.pone.rs/qjmctrfb.json",
   "source_sha256": "fbddc5b7cb7112106dd04e2910c7f9a335f8346d61a4189cf1b24f99095611ee",
-  "expected_previous_path": "/data/video-study/published/vs-bili-bv1gf4y1y7wc-p1/af99c367e57c6e388644/course.json",
+  "expected_previous_path": "/data/video-study/published/vs-bili-bv1gf4y1y7wc-p1/bb1c785a2f02beb05b5e/course.json",
   "grammar_reference_version": 1,
   "reviewNotes": "中小学适龄教学增补版：保持原课程ID、B1难度标签、原始95条英文及91条中文独立字幕和时间轴；基于已下载核对的原始素材 Artifact 48222321255 选择5个高频单词与5个实用短语（合计10项）。专业术语只供理解视频原文，不列入正式背诵或测验；语法保留4个适龄知识点，对应 L1-09、L3-14、L3-22、L3-18，不改变85课体系。测验10道独立题、四选一唯一答案、原文证据及解析、口语等价备用题；B站嵌入源没有可控 video_url，原定2道视频填空使用真实字幕语境填空替代，保留对应cue引用，不冒充视频片段可播放。未核验单词CEFR/词频标签不猜测。新试题采用新ID以避免复用旧版答题进度，原字幕ID及仍保留的词条/语法ID不变。",
   "words": [
@@ -674,5 +674,1016 @@
   "series_id": "bili-bv1gf4y1y7wc",
   "series_title_zh": "TED-Ed 双语精学",
   "series_title_en": "TED-Ed",
-  "episode_number": 1
+  "episode_number": 1,
+  "enrichment_only": true,
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "probably",
+        "cefr": "A2",
+        "ipa": "/ˈprɑː.bə.bli/",
+        "pos": "adv.",
+        "meaning_zh": "大概、很可能",
+        "surface": "probably",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "know",
+        "cefr": "A1",
+        "ipa": "/noʊ/",
+        "pos": "v.",
+        "meaning_zh": "知道；此处用于从听者已有知识引入话题",
+        "surface": "know",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "stuff",
+        "cefr": "A2",
+        "ipa": "/stʌf/",
+        "pos": "n.",
+        "meaning_zh": "东西、物质；较口语，通常不可数",
+        "surface": "stuff",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "atom",
+        "cefr": "B1",
+        "ipa": "/ˈæt.əm/",
+        "pos": "n.",
+        "meaning_zh": "原子",
+        "surface": "atoms",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "tiny",
+        "cefr": "A2",
+        "ipa": "/ˈtaɪ.ni/",
+        "pos": "adj.",
+        "meaning_zh": "很小的、微小的",
+        "surface": "tiny",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "particle",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːr.t̬ɪ.kəl/",
+        "pos": "n.",
+        "meaning_zh": "粒子",
+        "surface": "particle",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "core",
+        "cefr": "B1",
+        "ipa": "/kɔːr/",
+        "pos": "n.",
+        "meaning_zh": "核心；此处指原子核",
+        "surface": "core",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "charged",
+        "cefr": "B2",
+        "ipa": "/tʃɑːrdʒd/",
+        "pos": "adj.",
+        "meaning_zh": "带电的；此处描述粒子电荷",
+        "surface": "charged",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006",
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "proton",
+        "cefr": "C1",
+        "ipa": "/ˈproʊ.tɑːn/",
+        "pos": "n.",
+        "meaning_zh": "质子；原子核中带正电的粒子",
+        "surface": "proton",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "neutral",
+        "cefr": "B2",
+        "ipa": "/ˈnuː.trəl/",
+        "pos": "adj.",
+        "meaning_zh": "中性的；这里指不带净电荷",
+        "surface": "neutral",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "neutron",
+        "cefr": "C1",
+        "ipa": "/ˈnuː.trɑːn/",
+        "pos": "n.",
+        "meaning_zh": "中子；净电荷为零",
+        "surface": "neutrons",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "surround",
+        "cefr": "B1",
+        "ipa": "/səˈraʊnd/",
+        "pos": "v.",
+        "meaning_zh": "围绕；此处是描述结构，并非沿固定轨道一圈圈跑",
+        "surface": "surrounded",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "electron",
+        "cefr": "C1",
+        "ipa": "/iˈlek.trɑːn/",
+        "pos": "n.",
+        "meaning_zh": "电子",
+        "surface": "electrons",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "identity",
+        "cefr": "B2",
+        "ipa": "/aɪˈden.t̬ə.t̬i/",
+        "pos": "n.",
+        "meaning_zh": "身份；这里指属于哪种元素",
+        "surface": "identity",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "determine",
+        "cefr": "B2",
+        "ipa": "/dɪˈtɝː.mɪn/",
+        "pos": "v.",
+        "meaning_zh": "决定；此处指依据某一特征确定种类",
+        "surface": "determined",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "nucleus",
+        "cefr": "C1",
+        "ipa": "/ˈnuː.kli.əs/",
+        "pos": "n.",
+        "meaning_zh": "原子核；这里不是细胞核",
+        "surface": "nucleus",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "momentary",
+        "cefr": "C1",
+        "ipa": "/ˈmoʊ.mən.ter.i/",
+        "pos": "adj.",
+        "meaning_zh": "短暂的",
+        "surface": "momentary",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "tangent",
+        "cefr": "C1",
+        "ipa": "/ˈtæn.dʒənt/",
+        "pos": "n.",
+        "meaning_zh": "题外话；这里不是数学中的切线",
+        "surface": "tangent",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "atomic",
+        "cefr": "B2",
+        "ipa": "/əˈtɑː.mɪk/",
+        "pos": "adj.",
+        "meaning_zh": "原子的",
+        "surface": "atomic",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "structure",
+        "cefr": "B1",
+        "ipa": "/ˈstrʌk.tʃɚ/",
+        "pos": "n.",
+        "meaning_zh": "结构",
+        "surface": "structure",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "develop",
+        "cefr": "A2",
+        "ipa": "/dɪˈvel.əp/",
+        "pos": "v.",
+        "meaning_zh": "形成、建立；此处是建立解释模型",
+        "surface": "develop",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "model",
+        "cefr": "A2",
+        "ipa": "/ˈmɑː.dəl/",
+        "pos": "n.",
+        "meaning_zh": "模型；这里是解释现象的框架，不是成比例的模型玩具",
+        "surface": "model",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "agree",
+        "cefr": "A1",
+        "ipa": "/əˈɡriː/",
+        "pos": "v.",
+        "meaning_zh": "一致、吻合；这里是结果和模型是否符合",
+        "surface": "agree",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "different",
+        "cefr": "A1",
+        "ipa": "/ˈdɪf.ɚ.ənt/",
+        "pos": "adj.",
+        "meaning_zh": "不同的",
+        "surface": "different",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "free",
+        "cefr": "A2",
+        "ipa": "/friː/",
+        "pos": "adj.",
+        "meaning_zh": "可以自由活动的；这里不是免费的",
+        "surface": "free",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "weird",
+        "cefr": "B1",
+        "ipa": "/wɪrd/",
+        "pos": "adj.",
+        "meaning_zh": "奇怪的、不那么好理解的；口语",
+        "surface": "weird",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "appear",
+        "cefr": "A2",
+        "ipa": "/əˈpɪr/",
+        "pos": "v.",
+        "meaning_zh": "似乎、看起来；不是突然出现",
+        "surface": "appear",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "behave",
+        "cefr": "B1",
+        "ipa": "/bɪˈheɪv/",
+        "pos": "v.",
+        "meaning_zh": "表现、呈现某种特性；不只是人的行为举止",
+        "surface": "behave",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "wave",
+        "cefr": "A2",
+        "ipa": "/weɪv/",
+        "pos": "n.",
+        "meaning_zh": "波；水波是旁白用的类比",
+        "surface": "waves",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "equipment",
+        "cefr": "B1",
+        "ipa": "/ɪˈkwɪp.mənt/",
+        "pos": "n.",
+        "meaning_zh": "设备、器材；通常不可数",
+        "surface": "equipment",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "uncertainty",
+        "cefr": "B2",
+        "ipa": "/ʌnˈsɝː.tən.ti/",
+        "pos": "n.",
+        "meaning_zh": "不确定性",
+        "surface": "uncertainty",
+        "cue_ids": [
+          "cue_00045",
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "pinpoint",
+        "cefr": "C1",
+        "ipa": "/ˈpɪn.pɔɪnt/",
+        "pos": "v.",
+        "meaning_zh": "精确定位",
+        "surface": "pinpoint",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑː.bəˈbɪl.ə.t̬i/",
+        "pos": "n.",
+        "meaning_zh": "概率、某种结果出现的可能性",
+        "surface": "probability",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "sure",
+        "cefr": "A1",
+        "ipa": "/ʃʊr/",
+        "pos": "adj.",
+        "meaning_zh": "确信、有把握的",
+        "surface": "sure",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "shape",
+        "cefr": "A1",
+        "ipa": "/ʃeɪp/",
+        "pos": "n.",
+        "meaning_zh": "形状；图示不是电子运动路线",
+        "surface": "shapes",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "orbital",
+        "cefr": "C2",
+        "ipa": "/ˈɔːr.bə.t̬əl/",
+        "pos": "n.",
+        "meaning_zh": "原子轨道；这里指量子模型中可用于描述电子位置概率分布的状态，而非固定路线",
+        "surface": "orbitals",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "energy",
+        "cefr": "A2",
+        "ipa": "/ˈen.ɚ.dʒi/",
+        "pos": "n.",
+        "meaning_zh": "能量；这里是在解释轨道形状和电子状态时的物理量",
+        "surface": "energy",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "density",
+        "cefr": "B2",
+        "ipa": "/ˈden.sə.t̬i/",
+        "pos": "n.",
+        "meaning_zh": "密度；这里说概率在空间中分布得怎样，并非物质质量密度",
+        "surface": "density",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "quirk",
+        "cefr": "C1",
+        "ipa": "/kwɝːk/",
+        "pos": "n.",
+        "meaning_zh": "古怪之处；让人意外的小特点",
+        "surface": "quirk",
+        "cue_ids": [
+          "cue_00066",
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "decrease",
+        "cefr": "B1",
+        "ipa": "/dɪˈkriːs/",
+        "pos": "v.",
+        "meaning_zh": "减少、下降",
+        "surface": "decrease",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "approach",
+        "cefr": "B2",
+        "ipa": "/əˈproʊtʃ/",
+        "pos": "v.",
+        "meaning_zh": "接近；这里指数值逐渐接近一个值",
+        "surface": "approach",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "interact",
+        "cefr": "B2",
+        "ipa": "/ˌɪn.t̬ɚˈækt/",
+        "pos": "v.",
+        "meaning_zh": "相互作用",
+        "surface": "interact",
+        "cue_ids": [
+          "cue_00083"
+        ]
+      },
+      {
+        "lemma": "share",
+        "cefr": "A1",
+        "ipa": "/ʃer/",
+        "pos": "v.",
+        "meaning_zh": "共享；这里是原子间相互作用的一种说法",
+        "surface": "share",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "lemma": "chemistry",
+        "cefr": "A2",
+        "ipa": "/ˈkem.ə.stri/",
+        "pos": "n.",
+        "meaning_zh": "化学",
+        "surface": "chemistry",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "lemma": "complexity",
+        "cefr": "B2",
+        "ipa": "/kəmˈplek.sə.t̬i/",
+        "pos": "n.",
+        "meaning_zh": "复杂性",
+        "surface": "complexity",
+        "cue_ids": [
+          "cue_00091"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be made up of",
+        "school_level": "初中",
+        "explanation_zh": "表示由哪些成分组成；be 随主语变化。",
+        "surface": "is made up of atoms",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "at least",
+        "school_level": "小学",
+        "explanation_zh": "表示至少，给出数量下限。",
+        "surface": "at least one",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "in most cases",
+        "school_level": "高中",
+        "explanation_zh": "表示多数情况下，为说法留出例外。",
+        "surface": "in most cases",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "be surrounded by",
+        "school_level": "初中",
+        "explanation_zh": "表示周围是什么；此处不是说电子处处等量分布或沿固定路线运动。",
+        "surface": "is surrounded by negatively charged particles",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "be determined by",
+        "school_level": "高中",
+        "explanation_zh": "表示由某个条件决定；这里只是在确定元素种类。",
+        "surface": "is determined only by the number of protons",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "and so on",
+        "school_level": "初中",
+        "explanation_zh": "用于列举后，表示还有类似例子。",
+        "surface": "and so on",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "a momentary tangent",
+        "school_level": "拓展",
+        "explanation_zh": "旁白请听众容许自己暂时岔开话题；不是在讲数学切线。",
+        "surface": "Indulge me in a momentary tangent",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "know about",
+        "school_level": "初中",
+        "explanation_zh": "表示了解某个主题；know 后加 about 引出主题。",
+        "surface": "know about atomic structure",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "develop a model",
+        "school_level": "高中",
+        "explanation_zh": "建立一个用来解释和预测现象的模型；不是制造原子。",
+        "surface": "develop a model",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "agree with",
+        "school_level": "初中",
+        "explanation_zh": "这里指结果与模型相符；也可以表示赞同某人的观点。",
+        "surface": "agree with the model",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "it might be time for",
+        "school_level": "高中",
+        "explanation_zh": "委婉地表示也许该换一种办法或解释了。",
+        "surface": "it might be time for a new model",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "models for",
+        "school_level": "初中",
+        "explanation_zh": "for 引出模型打算解释的对象，不是该对象真实的模样。",
+        "surface": "very different models for atoms",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "tend to do",
+        "school_level": "高中",
+        "explanation_zh": "表示通常倾向于怎样，不保证没有例外。",
+        "surface": "tend to stick together",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "be free to do",
+        "school_level": "初中",
+        "explanation_zh": "表示不受该动作的约束；这里是物理语境，不是说完全不与其他事物相互作用。",
+        "surface": "are free to move",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "appear to do",
+        "school_level": "高中",
+        "explanation_zh": "表示看来像这样；表达观察到的现象。",
+        "surface": "appear to behave",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "expression": "either A or B",
+        "school_level": "初中",
+        "explanation_zh": "连接平行的两个选项；例子是理解特性的类比，不是真有棒球在原子里。",
+        "surface": "either as particles, like little baseballs, or as waves",
+        "cue_ids": [
+          "cue_00038",
+          "cue_00039",
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "part of",
+        "school_level": "初中",
+        "explanation_zh": "指出某个概念是整体中的一部分。",
+        "surface": "part of our model of the electron",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "a probability of",
+        "school_level": "高中",
+        "explanation_zh": "后接事件或动名词，说明算的是什么概率，不是给出必然结果。",
+        "surface": "a certain probability of finding an electron",
+        "cue_ids": [
+          "cue_00048",
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "in a given space",
+        "school_level": "高中",
+        "explanation_zh": "在某个指定区域内；given 在这里相当于 specified。",
+        "surface": "in a given space",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "what would it look like?",
+        "school_level": "初中",
+        "explanation_zh": "问假设中的样子，不保证现实中有这条硬边界。",
+        "surface": "what would it look like",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "among other things",
+        "school_level": "高中",
+        "explanation_zh": "表示只是多个因素中的部分因素。",
+        "surface": "among other things",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "approach zero",
+        "school_level": "拓展",
+        "explanation_zh": "表示数值渐近零，不等于已经等于零。",
+        "surface": "approach zero",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "interact with",
+        "school_level": "高中",
+        "explanation_zh": "表示与某个对象相互作用。",
+        "surface": "interact with electrons",
+        "cue_ids": [
+          "cue_00083"
+        ]
+      },
+      {
+        "expression": "give up",
+        "school_level": "初中",
+        "explanation_zh": "在此句中指失去或交出电子；不是放弃某项努力。",
+        "surface": "give up their electrons",
+        "cue_ids": [
+          "cue_00085"
+        ]
+      },
+      {
+        "expression": "from A to B",
+        "school_level": "初中",
+        "explanation_zh": "从一个例子到另一个例子，强调覆盖范围很广。",
+        "surface": "From plain old rocks to the beautiful complexity of life",
+        "cue_ids": [
+          "cue_00090",
+          "cue_00091"
+        ]
+      },
+      {
+        "expression": "at the atomic level",
+        "school_level": "拓展",
+        "explanation_zh": "从原子尺度讨论现象；是观察和解释的层级。",
+        "surface": "at the atomic level",
+        "cue_ids": [
+          "cue_00095"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "that 开始引出知道的内容",
+        "school_level": "初中",
+        "explanation_zh": "know 后的 that 引出整个说明，后面延续到 is made up of atoms。",
+        "surface": "You probably know that all stuff",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "一般现在时的被动式结构",
+        "school_level": "初中",
+        "explanation_zh": "is made up of 说明成分；中心主语是不可数的 stuff。",
+        "surface": "is made up of atoms",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "两个并列的宾语从句",
+        "school_level": "高中",
+        "explanation_zh": "第二个 that 从句与前面 all stuff… 并列，同受 know 支配。",
+        "surface": "and that an atom is a really, really, really, really tiny particle",
+        "cue_ids": [
+          "cue_00002",
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "非限制性 which 定语从句",
+        "school_level": "高中",
+        "explanation_zh": "逗号后 which 指 core，补充介绍它的组成，说明延续到后面字幕。",
+        "surface": "Every atom has a core, which is made up of at least one",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "过去分词短语作后置定语",
+        "school_level": "高中",
+        "explanation_zh": "called a proton 说明这种粒子的名称；positively 修饰 charged。",
+        "surface": "positively charged particle called a proton",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "复数名词与后置分词",
+        "school_level": "初中",
+        "explanation_zh": "particles 表示不止一个粒子，called neutrons 补充它们的名称。",
+        "surface": "particles called neutrons",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "only 与被动句中的 by 短语",
+        "school_level": "高中",
+        "explanation_zh": "only 说明决定元素种类的依据是质子数，is determined 是被动。",
+        "surface": "The identity of an atom is determined only by the number of protons in its nucleus.",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "because 引出理由",
+        "school_level": "初中",
+        "explanation_zh": "because 后接有主语 it 和谓语 has 的句子。",
+        "surface": "Hydrogen is hydrogen because it has just one proton",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "what 引出名词性从句",
+        "school_level": "高中",
+        "explanation_zh": "这段所指是「我们认为存在的东西」，不是直接问句，所以 we think 不倒装。",
+        "surface": "what we think is there",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "if 引出是否一致",
+        "school_level": "高中",
+        "explanation_zh": "if 这里相当于 whether，说明要看是否符合，不是一个「如果……那么……」结构。",
+        "surface": "see if they agree with the model",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "现在完成时搭配 since",
+        "school_level": "初中",
+        "explanation_zh": "have had 关联过去跨度与现在；since 后引出起始参照点。",
+        "surface": "We've had lots of very different models for atoms since Democritus in 400 BC",
+        "cue_ids": [
+          "cue_00027",
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "there will be 与概率副词",
+        "school_level": "初中",
+        "explanation_zh": "will 后接 be；almost certainly 很有把握，但仍留有余地。",
+        "surface": "there will almost certainly be many more to come",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "tend 加 to 不定式",
+        "school_level": "初中",
+        "explanation_zh": "tend 后接 to 加原形，表示一般倾向。",
+        "surface": "The cores of atoms tend to stick together",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "why 从句解释原因",
+        "school_level": "高中",
+        "explanation_zh": "why chemists love electrons 是陈述语序，在 is 后作表语。",
+        "surface": "this is why chemists love electrons",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "假设条件句与 would 省略",
+        "school_level": "高中",
+        "explanation_zh": "could 和 would 用来构造玩笑式设想，后面的 would 省略了前句已经出现的动作。",
+        "surface": "If we could marry them, we probably would.",
+        "cue_ids": [
+          "cue_00035",
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "either…or… 的平行比较",
+        "school_level": "初中",
+        "explanation_zh": "either 和 or 后都以 as 开头，两边形式一致。",
+        "surface": "either as particles, like little baseballs, or as waves",
+        "cue_ids": [
+          "cue_00038",
+          "cue_00039",
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "one of 做主语与间接问句",
+        "school_level": "高中",
+        "explanation_zh": "主语中心是 one，谓语 is 用单数。where they are 用陈述语序。",
+        "surface": "One of the weirdest things about electrons is that we can't exactly say where they are.",
+        "cue_ids": [
+          "cue_00042",
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "not that…it's that…纠正解释",
+        "school_level": "高中",
+        "explanation_zh": "前半先排除一个原因，后半再给真正强调的理由；is part of our model 在下一条。",
+        "surface": "It's not that we don't have the equipment, it's that this uncertainty",
+        "cue_ids": [
+          "cue_00044",
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "there is 加名词和动名词说明",
+        "school_level": "初中",
+        "explanation_zh": "there's 是 there is；of 后用 finding 补充说明哪个事件的概率。",
+        "surface": "there's a certain probability of finding an electron",
+        "cue_ids": [
+          "cue_00048",
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "过去式和 would 表示设想",
+        "school_level": "拓展",
+        "explanation_zh": "drew 在这里不是历史事件；这是为解释图形而设的概率范围，并非精确位置。",
+        "surface": "If we drew a shape around the nucleus such that we would be 95% sure of finding a given electron within that shape, what would it look like?",
+        "cue_ids": [
+          "cue_00052",
+          "cue_00053",
+          "cue_00054",
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "主语从句和介词宾语从句",
+        "school_level": "拓展",
+        "explanation_zh": "what each one looks like 是主语，how much energy it has 是 depends on 的一个内容。",
+        "surface": "what each one looks like depends on, among other things, how much energy it has.",
+        "cue_ids": [
+          "cue_00058",
+          "cue_00059",
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "the more…the farther…",
+        "school_level": "高中",
+        "explanation_zh": "结构表示两个量随彼此变化。这里仅示范句型：不同轨道的实际分布细节不能仅凭这一句定论。",
+        "surface": "The more energy an orbital has, the farther most of its density is from the nucleus.",
+        "cue_ids": [
+          "cue_00061",
+          "cue_00062",
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "while 表示对照",
+        "school_level": "高中",
+        "explanation_zh": "此处 while 不是「与此同时」；前一分句说逐渐接近，后一分句区分「已经等于」。",
+        "surface": "while it will approach zero, it'll never actually hit zero.",
+        "cue_ids": [
+          "cue_00072",
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "how 从句作主语",
+        "school_level": "高中",
+        "explanation_zh": "整个 how 从句描述相互作用的方式，determines 与整个从句搭配。almost 留有余地，不表示绝对。",
+        "surface": "How electrons from one atom interact with electrons from another determines almost everything.",
+        "cue_ids": [
+          "cue_00082",
+          "cue_00083",
+          "cue_00084"
+        ]
+      },
+      {
+        "point_name": "现在分词插入补充动作",
+        "school_level": "高中",
+        "explanation_zh": "surrendering 补充第一种情况中电子的去向，or 引出另一种情况。",
+        "surface": "Atoms can give up their electrons, surrendering them to other atoms, or they can share electrons.",
+        "cue_ids": [
+          "cue_00085",
+          "cue_00086",
+          "cue_00087"
+        ]
+      },
+      {
+        "point_name": "长主语中的定语从句与主谓一致",
+        "school_level": "高中",
+        "explanation_zh": "中心词是单数 nature。we see、hear 等用于修饰 everything，不改变 is 的数。",
+        "surface": "the nature of everything we see, hear, smell, taste, touch, and even feel is determined at the atomic level.",
+        "cue_ids": [
+          "cue_00092",
+          "cue_00093",
+          "cue_00094",
+          "cue_00095"
+        ]
+      }
+    ]
+  }
 }
