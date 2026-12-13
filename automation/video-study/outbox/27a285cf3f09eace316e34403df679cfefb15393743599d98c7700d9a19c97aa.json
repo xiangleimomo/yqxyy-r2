@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "27a285cf3f09eace316e34403df679cfefb15393743599d98c7700d9a19c97aa",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb516729-ep05",
+      "title_zh": "布朗太太的《沙发岁月》",
+      "title_en": "Mrs Brown’s Sofa Years",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1ffZAucqfvQu36x1C49XfOdjuOG.jpg",
+      "duration_seconds": 536,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-516729"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/fpeghlzk.json",
+        "sha256": "548eaeb7f6ca43eca85436cfc3aebadbe64e0a03e3c4537dac28ff9fd4011ac9",
+        "count": 6
+      },
+      "zh": {
+        "url": "https://u.pone.rs/sivkmiuk.json",
+        "sha256": "bfd00c1f400b9466a2e32ecd70e6a701c4377e6bbfb6203628c2c48a8fa975ef",
+        "count": 6
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "27a285cf3f09eace316e34403df679cfefb15393743599d98c7700d9a19c97aa",
+  "course_id": "vs-film-tmdb516729-ep05",
+  "source_sha256": "d13b25afd52879d82a538f6fab073faaf8c0c8a07232c65766042c037a6e24fb",
+  "title_zh": "布朗太太的《沙发岁月》",
+  "title_en": "Mrs Brown’s Sofa Years",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "brilliant",
+      "cefr": "B1",
+      "pos": "adj.",
+      "meaning_zh": "太棒了、太好了；英式口语中用来表达高兴和肯定",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "brilliant"
+    },
+    {
+      "id": "w02",
+      "type": "phrase",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "grow up",
+      "cefr": "A2",
+      "pos": "phr. v.",
+      "meaning_zh": "长大；grown up 是这里的过去分词形式",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "grown up"
+    },
+    {
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "project",
+      "cefr": "A2",
+      "pos": "n.",
+      "meaning_zh": "有计划做的一件事；这里指艺术创作项目",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "project"
+    },
+    {
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004",
+      "lemma": "sofa",
+      "cefr": "A1",
+      "pos": "n.",
+      "meaning_zh": "沙发",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "sofa"
+    },
+    {
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004",
+      "lemma": "remember",
+      "cefr": "A1",
+      "pos": "v.",
+      "meaning_zh": "记得、想起以前发生的事",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "remember"
+    },
+    {
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004",
+      "lemma": "whole",
+      "cefr": "A2",
+      "pos": "adj.",
+      "meaning_zh": "整个的、全部的；our whole family 指全家人",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "whole"
+    },
+    {
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004",
+      "lemma": "fit",
+      "cefr": "A2",
+      "pos": "v.",
+      "meaning_zh": "容得下、挤得下；这里不是「身体健康」",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "fit"
+    },
+    {
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "crossword",
+      "cefr": "B1",
+      "pos": "n.",
+      "meaning_zh": "填字游戏；此处指一份完整的填字谜题",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "crossword"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "have 加过去分词 grown，突出孩子已经长大与现在家庭状态之间的联系。",
+      "pattern": "主语 + have/has + 过去分词"
+    },
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "could fit 说那时候能挤得下；could 后用原形 fit。",
+      "pattern": "主语 + could + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把英文词语和它们在本集里的中文意思配对。",
+      "explanation_zh": "这四个词依次指沙发、填字游戏、项目和整个的。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w04",
+        "w08",
+        "w03",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "sofa",
+          "zh": "沙发"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "crossword",
+          "zh": "填字游戏"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "project",
+          "zh": "项目"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "whole",
+          "zh": "整个的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "布朗太太现在为什么有更多时间做艺术项目？",
+      "explanation_zh": "because 连接两个想法：孩子们长大了，所以她现在有大把时间做艺术项目。",
+      "options": [
+        {
+          "id": "A",
+          "text": "她刚完成一份填字游戏"
+        },
+        {
+          "id": "B",
+          "text": "家里换了一张更大的沙发"
+        },
+        {
+          "id": "C",
+          "text": "孩子们已经长大了"
+        },
+        {
+          "id": "D",
+          "text": "她不再做艺术项目了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "谈到过去时，布朗太太想起了什么画面？",
+      "explanation_zh": "our whole family could all fit on one sofa 指过去全家都能坐在一张沙发上。",
+      "options": [
+        {
+          "id": "A",
+          "text": "全家挤在同一张沙发上"
+        },
+        {
+          "id": "B",
+          "text": "全家各有一张沙发"
+        },
+        {
+          "id": "C",
+          "text": "全家一起装饰校园"
+        },
+        {
+          "id": "D",
+          "text": "一家人围坐在艺术品前"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词示范，选出它在本集中的意思。",
+      "explanation_zh": "crossword 是填字游戏，角色回忆自己很久都没做完过一份。",
+      "options": [
+        {
+          "id": "A",
+          "text": "画册"
+        },
+        {
+          "id": "B",
+          "text": "填字游戏"
+        },
+        {
+          "id": "C",
+          "text": "书信"
+        },
+        {
+          "id": "D",
+          "text": "照片"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crossword",
+        "lang": "en-GB"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第1段原声，选择你听到的表达。",
+      "explanation_zh": "她现在有时间做新的艺术项目。",
+      "options": [
+        {
+          "id": "A",
+          "text": "new art project"
+        },
+        {
+          "id": "B",
+          "text": "new family photo"
+        },
+        {
+          "id": "C",
+          "text": "new art book"
+        },
+        {
+          "id": "D",
+          "text": "old art project"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "'because now she's got lots of time\nfor her new art project.'",
+        "answer": "new art project",
+        "start_char": 44,
+        "end_char": 59
+      },
+      "clip": {
+        "start_ms": 490625,
+        "end_ms": 494417
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第2段原声，选择你听到的表达。",
+      "explanation_zh": "回忆中，全家人一张沙发就能坐下。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sit by the window"
+        },
+        {
+          "id": "B",
+          "text": "meet on Sunday"
+        },
+        {
+          "id": "C",
+          "text": "fit on one sofa"
+        },
+        {
+          "id": "D",
+          "text": "sit on two chairs"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "answer": "fit on one sofa",
+        "start_char": 48,
+        "end_char": 63
+      },
+      "clip": {
+        "start_ms": 496667,
+        "end_ms": 501542
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：Only two chairs will ___ in this tiny room. There’s no space for a third.",
+      "explanation_zh": "fit 在这里是「容得下」；后句说明房间没有空间放第三把椅子。",
+      "options": [
+        {
+          "id": "A",
+          "text": "grow"
+        },
+        {
+          "id": "B",
+          "text": "finish"
+        },
+        {
+          "id": "C",
+          "text": "remember"
+        },
+        {
+          "id": "D",
+          "text": "fit"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Look how tall the kids are now! They have ___ up.",
+      "explanation_zh": "have 后用过去分词 grown；grow 的三个形式是 grow、grew、grown。",
+      "options": [
+        {
+          "id": "A",
+          "text": "grown"
+        },
+        {
+          "id": "B",
+          "text": "grow"
+        },
+        {
+          "id": "C",
+          "text": "grew"
+        },
+        {
+          "id": "D",
+          "text": "growing"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Years ago, we could all ___ on a single bench.",
+      "explanation_zh": "could 表过去的能力，后面用动词原形 sit。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sat"
+        },
+        {
+          "id": "B",
+          "text": "sitting"
+        },
+        {
+          "id": "C",
+          "text": "to sit"
+        },
+        {
+          "id": "D",
+          "text": "sit"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可答备用题。",
+      "explanation_zh": "sofa 是沙发；注意此处是家具，不是项目名称本身。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "sofa",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sofa",
+        "lang": "en-GB"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "sofa 在全家一起坐着的回忆里指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "窗户"
+        },
+        {
+          "id": "B",
+          "text": "沙发"
+        },
+        {
+          "id": "C",
+          "text": "长桌"
+        },
+        {
+          "id": "D",
+          "text": "扶梯"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "sofa 表示沙发。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-516729",
+  "series_id": "film-tmdb516729",
+  "series_title_zh": "帕丁顿熊3：秘鲁大冒险",
+  "series_title_en": "Paddington in Peru",
+  "episode_number": 5,
+  "segment_start_ms": 486083,
+  "segment_end_ms": 535667,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅取布朗太太的艺术创作与全家同坐沙发的回忆，由“接下来会怎样？”作自然收尾。6条字幕之间原有画面间隔保留，未倒排或填充台词；不混入 EN67 的布朗先生办公室。综合现在完成时、过去能力和温和的家庭回忆判为 B1；词汇、用法只选有教益者。未实播、未上传或发布。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "brilliant",
+        "cefr": "B1",
+        "ipa": "/ˈbrɪliənt/",
+        "pos": "adj.",
+        "meaning_zh": "太棒了、太好了；英式口语中用来表达高兴和肯定",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "brilliant",
+        "example_en": "'Mrs Brown says,\n\"It's brilliant that the kids have grown up\",",
+        "example_zh": "“布朗太太说：‘孩子们长大了，太好了。’"
+      },
+      {
+        "lemma": "grow up",
+        "cefr": "A2",
+        "ipa": "/ɡrəʊ ʌp/",
+        "pos": "phr. v.",
+        "meaning_zh": "长大；grown up 是这里的过去分词形式",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "grown up",
+        "example_en": "'Mrs Brown says,\n\"It's brilliant that the kids have grown up\",",
+        "example_zh": "“布朗太太说：‘孩子们长大了，太好了。’"
+      },
+      {
+        "lemma": "project",
+        "cefr": "A2",
+        "ipa": "/ˈprɒdʒekt/",
+        "pos": "n.",
+        "meaning_zh": "有计划做的一件事；这里指艺术创作项目",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "project",
+        "example_en": "'because now she's got lots of time\nfor her new art project.'",
+        "example_zh": "这样她就有大把时间做新的艺术项目。”"
+      },
+      {
+        "lemma": "sofa",
+        "cefr": "A1",
+        "ipa": "/ˈsəʊfə/",
+        "pos": "n.",
+        "meaning_zh": "沙发",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "sofa",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "lemma": "remember",
+        "cefr": "A1",
+        "ipa": "/rɪˈmembə/",
+        "pos": "v.",
+        "meaning_zh": "记得、想起以前发生的事",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "remember",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "lemma": "whole",
+        "cefr": "A2",
+        "ipa": "/həʊl/",
+        "pos": "adj.",
+        "meaning_zh": "整个的、全部的；our whole family 指全家人",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "whole",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "lemma": "fit",
+        "cefr": "A2",
+        "ipa": "/fɪt/",
+        "pos": "v.",
+        "meaning_zh": "容得下、挤得下；这里不是「身体健康」",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "fit",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "lemma": "crossword",
+        "cefr": "B1",
+        "ipa": "/ˈkrɒswɜːd/",
+        "pos": "n.",
+        "meaning_zh": "填字游戏；此处指一份完整的填字谜题",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "crossword",
+        "example_en": "I didn't finish a crossword\nin ten years.",
+        "example_zh": "那十年我就没做完过一份填字游戏。"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "lots of time for…",
+        "school_level": "小学",
+        "explanation_zh": "有很多时间可以用于某件事；time 在此不可数。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "lots of time for her new art project",
+        "example_en": "'because now she's got lots of time\nfor her new art project.'",
+        "example_zh": "这样她就有大把时间做新的艺术项目。”"
+      },
+      {
+        "expression": "Do you remember when…?",
+        "school_level": "初中",
+        "explanation_zh": "问对方是否还记得以前某个时光；when 后用陈述语序，不另加 did。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Do you remember when our whole family",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "expression": "fit on one sofa",
+        "school_level": "初中",
+        "explanation_zh": "说全家挤在同一张沙发上也坐得下；on 指坐在沙发上。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "fit on one sofa",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "expression": "finish a crossword",
+        "school_level": "小学",
+        "explanation_zh": "把一份填字游戏做完；区别于开始填或做了一部分。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "finish a crossword",
+        "example_en": "I didn't finish a crossword\nin ten years.",
+        "example_zh": "那十年我就没做完过一份填字游戏。"
+      },
+      {
+        "expression": "What happens next?",
+        "school_level": "小学",
+        "explanation_zh": "接下来会怎样？可用于期待故事下一步，也可以用来谈下一阶段。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "What happens next",
+        "example_en": "What happens next?",
+        "example_zh": "接下来会怎样呢？"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "It’s + 形容词 + that 从句",
+        "school_level": "初中",
+        "explanation_zh": "it 为形式主语；后面 that 从句才说明布朗太太觉得为什么太好了。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "It's brilliant that the kids have grown up",
+        "example_en": "'Mrs Brown says,\n\"It's brilliant that the kids have grown up\",",
+        "example_zh": "“布朗太太说：‘孩子们长大了，太好了。’"
+      },
+      {
+        "point_name": "现在完成时：have grown up",
+        "school_level": "初中",
+        "explanation_zh": "have 加过去分词 grown，突出孩子已经长大与现在家庭状态之间的联系。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "have grown up",
+        "example_en": "'Mrs Brown says,\n\"It's brilliant that the kids have grown up\",",
+        "example_zh": "“布朗太太说：‘孩子们长大了，太好了。’"
+      },
+      {
+        "point_name": "has got 表现在拥有",
+        "school_level": "初中",
+        "explanation_zh": "she’s got 是 she has got，英式口语里可用来表示「她有」；此处不是 got up「起床」。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "she's got lots of time",
+        "example_en": "'because now she's got lots of time\nfor her new art project.'",
+        "example_zh": "这样她就有大把时间做新的艺术项目。”"
+      },
+      {
+        "point_name": "remember 后的 when 从句",
+        "school_level": "初中",
+        "explanation_zh": "when 从句描述想起的旧时情形，里面用 our whole family 作主语。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "remember when our whole family",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "point_name": "could 加动词原形表示过去的能力",
+        "school_level": "初中",
+        "explanation_zh": "could fit 说那时候能挤得下；could 后用原形 fit。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "could all fit",
+        "example_en": "Do you remember when our whole family\ncould all fit on one sofa?",
+        "example_zh": "你还记得我们全家挤得下一张沙发的时候吗？"
+      },
+      {
+        "point_name": "一般过去时否定：didn’t + 动词原形",
+        "school_level": "初中",
+        "explanation_zh": "didn’t 已表现过去，后面用 finish，不用 finished；强调过去那段时期没完成过。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "didn't finish",
+        "example_en": "I didn't finish a crossword\nin ten years.",
+        "example_zh": "那十年我就没做完过一份填字游戏。"
+      }
+    ]
+  }
+}
