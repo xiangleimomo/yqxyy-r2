@@ -1,5 +1,6 @@
 /* Lobby and page styling; all games still use their original start functions. */
 function arcadePreview(id) {
+  if (id === 'G17') return 'assets/v2/breakout-cover.webp';
   if (id === 'G16') return 'assets/v2/space-cover.webp';
   if (id === 'G15') return 'assets/v2/magnet-cover.webp';
   if (id === 'G14') return 'assets/v2/target-cover.webp';

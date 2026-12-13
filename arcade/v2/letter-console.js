@@ -1,5 +1,5 @@
 // Shared letter-voyage controls. The host owns inputs, account and results.
-ArcadeKit.letterConsole=function(e,action){
+ArcadeKit.letterConsole=function(e,action,activate){
   'use strict';
   const {canvas,ctx}=e, stage=canvas.closest('.stage'), find=q=>stage.querySelector(q);
   const audio=ArcadeKit.sound(round.abort.signal);
@@ -58,7 +58,8 @@ ArcadeKit.letterConsole=function(e,action){
   }
   on(window,'blur',resetInput);on(pause,'click',resetInput);
   on(window,'keydown',ev=>{if(ev.key.toLowerCase()==='p')resetInput()});
-  on(pull,'pointerdown',ev=>{
+  if(activate)on(pull,'click',()=>{if(active())activate()});
+  else on(pull,'pointerdown',ev=>{
     if(!active()||ev.button!==0||hold!==null)return;
     ev.preventDefault();pull.setPointerCapture(ev.pointerId);hold=ev.pointerId;
   });
@@ -75,6 +76,7 @@ ArcadeKit.letterConsole=function(e,action){
     pull.classList.toggle('engaged',pulling());
   },{capture:true,passive:true,signal:round.abort.signal});
   on(pull,'keydown',ev=>{
+    if(activate){if(ev.repeat&&['Enter',' '].includes(ev.key))ev.preventDefault();return}
     if(active()&&['Enter',' '].includes(ev.key)){ev.preventDefault();if(!ev.repeat)hold='key'}
   });
   on(pull,'keyup',()=>{if(hold==='key')hold=null});
@@ -90,5 +92,5 @@ ArcadeKit.letterConsole=function(e,action){
   function held(){
     const down=pulling();pull.classList.toggle('engaged',down);return down;
   }
-  return {canvas,ctx,audio,lite,density,prompt,active,held,resetInput,get drag(){return drag}};
+  return {canvas,ctx,audio,lite,density,prompt,term,glossary,pull,active,held,resetInput,get drag(){return drag}};
 };

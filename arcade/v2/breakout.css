@@ -1,0 +1,33 @@
+/* G17 · Ruins of Luma. Numbers stay tied to the same terms for a whole wave. */
+[data-view=game][data-game=G17] #arcade-canvas {
+  background:linear-gradient(#03171042,#061a180a 70%,#07181155),url(../assets/v2/breakout-ruins.webp) center/100% 100% no-repeat,#12362f;
+  touch-action:none;
+}
+[data-view=game][data-game=G17] #arcade-cover h2::before { content:"RUINS OF LUMA"; color:#ffdc96 }
+body[data-view=game][data-game=G17] { background:#0e1e1b }
+[data-view=game][data-game=G17] .stage { background:linear-gradient(#23483f,#102d29) }
+[data-view=game][data-game=G17] .play-panel { background:#19322d; border-color:#557361 }
+[data-view=game][data-game=G17] .word-reader { background:#102520; border-color:#465a45 }
+[data-view=game][data-game=G17] .arcade-actions button:not(.flux-pull) { background:linear-gradient(#37594c,#25382e) }
+[data-view=game][data-game=G17] #mission {
+  display:grid; align-items:stretch; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:3px; min-height:0; overflow:visible;
+}
+[data-view=game][data-game=G17] #mission button {
+  display:flex; align-items:center; gap:5px; min-height:44px; padding:5px;
+  font-size:14px; line-height:1.18; font-weight:700; background:#112d26; color:#fff7dd;
+  overflow-wrap:anywhere; white-space:normal; border:1px solid #779580; text-align:left;
+}
+[data-view=game][data-game=G17] #mission button.current { border-color:#ffe28e; background:#375441 }
+[data-view=game][data-game=G17] #mission b { color:#151825; background:var(--gem); min-width:20px; padding:4px; border-radius:6px; text-align:center }
+[data-view=game][data-game=G17] #mission span { min-width:0 }
+body.mobile-canvas[data-view=game][data-game=G17] .word-reader-list { display:none }
+[data-view=game][data-game=G17] .word-reader-chip { background:#234339; border-color:#507355 }
+[data-view=game][data-game=G17] .flux-term { font-size:15px; line-height:1.2 }
+@media(orientation:landscape) and (max-height:540px){
+  body.mobile-canvas[data-game=G17] .stage:has(.arcade-screen) { grid-template-columns:minmax(0,1fr) min(225px,36vw) }
+  [data-view=game][data-game=G17] #mission button { min-height:34px; padding:3px; font-size:12px }
+}
+@media(orientation:portrait) {
+  body.mobile-canvas[data-game=G17] #arcade-canvas { max-height:140vw }
+}
