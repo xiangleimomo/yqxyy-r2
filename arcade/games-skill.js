@@ -1,12 +1,3 @@
-Arcade.register('G11',()=>{
- const e=Arcade.start('G11','货物在传送带上移动，把英文货物拖入对应中文分区。也可以选货物后按 1、2、3 对应的方向键（左、下、右）。错分或漏分扣命，分对 20 件完成。',[{key:'z',label:'左分区'},{key:' ',label:'中分区'},{key:'x',label:'右分区'}]);
- const bins=ArcadeRules.shuffle(e.pool).slice(0,3);let boxes=[],selected=null,spawn=0,correct=0;
- function sort(index){if(!selected||index<0||index>=bins.length)return;let ok=selected.word.en===bins[index].en;if(ok){e.score+=50;correct++}else e.hit();boxes=boxes.filter(b=>b!==selected);selected=null;if(correct>=20)e.end(true,'分拣任务完成！');hud()}
- function hud(){e.hud(`分对 ${correct}/20 · 生命 ${e.lives}`);e.mission('把传送带上的英文货物送进对应中文分区')}
- e.tap=p=>{if(p.y>390){sort(Math.floor((p.x-60)/260));return}selected=boxes.find(b=>Math.abs(b.x-p.x)<65&&Math.abs(b.y-p.y)<35)||null};e.release=p=>{if(selected&&p.y>390){let i=Math.floor((p.x-60)/260);if(i>=0&&i<3)sort(i)}};
- e.update=dt=>{spawn-=dt;if(spawn<0){boxes.push({x:-70,y:245,word:Arcade.pick(bins)});spawn=Math.max(.7,2-correct*.04)}for(const b of boxes){b.x+=(65+correct*2)*dt;if(b.x>970){if(selected===b)selected=null;b.remove=true;e.hit()}}boxes=boxes.filter(b=>!b.remove);if(!selected)selected=boxes[0]||null;let i=e.pressed.has('z')||e.pressed.has('ArrowLeft')?0:e.pressed.has(' ')||e.pressed.has('ArrowDown')?1:e.pressed.has('x')||e.pressed.has('ArrowRight')?2:-1;if(i>=0)sort(i)};
- e.draw=()=>{e.rect(0,210,900,80,'#425168');for(let x=0;x<900;x+=38)e.circle(x,290,12,'#1a263a');boxes.forEach(b=>{e.word(b.word,b.x,b.y,b===selected?'#f7c775':'#9cbbe2')});bins.forEach((w,i)=>{e.rect(60+i*260,410,245,135,['#4a7c66','#6c6c96','#9b6e50'][i],12);e.text(w.zh,183+i*260,466,25);e.text(['Z / ←','空格 / ↓','X / →'][i],183+i*260,510,18)});if(e.pointer.down&&selected)e.word(selected.word,e.pointer.x,e.pointer.y)};e.state={bins,get boxes(){return boxes}};hud();
-});
 Arcade.register('G12',()=>{
  const e=Arcade.start('G12','气球不断升起，点击目标英文气球。点错或漏掉目标扣生命。60 秒内尽量得分；键盘左右移动准星，空格爆破。',[{key:' ',label:'爆破'}]);
  let balloons=[],spawn=0,aim=450;function mission(){e.mission(`爆破：${e.target.zh} · ${e.target.en}`)}mission();function pop(p){let b=[...balloons].reverse().find(b=>Math.hypot(p.x-b.x,(p.y-b.y)*.8)<45);if(!b)return;balloons=balloons.filter(a=>a!==b);if(b.word.en===e.target.en){e.score+=50;e.nextWord();mission()}else e.hit();e.hud()}

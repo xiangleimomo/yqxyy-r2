@@ -1,0 +1,79 @@
+/* G11 • identical hit regions for dragging and native keyboard/touch buttons. */
+body[data-view=game][data-game=G11] { background:#0e2024 }
+[data-view=game][data-game=G11] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G11] #game-wallet { padding:1px 6px; margin:0; background:none; border:none; box-shadow:none; color:#cadfd9 }
+[data-view=game][data-game=G11] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G11] .play-panel { padding:0; overflow:hidden; background:#143236; border-color:#405b5f }
+[data-view=game][data-game=G11] .gamebar { padding:6px 10px; align-items:center; flex-direction:row; color:#ffedb9 }
+[data-view=game][data-game=G11] .campaign-progress { margin:0; background:none; border:none; padding:0 10px 6px; font-size:11px; color:#d1deda }
+[data-view=game][data-game=G11] .stage { background:linear-gradient(#214344,#0e272a); padding:10px; border:0; border-radius:0; min-height:0 }
+[data-view=game][data-game=G11] .arcade-screen { position:relative; min-width:0; background:none; border:none; box-shadow:none }
+[data-view=game][data-game=G11] #arcade-canvas {
+  background:url(../assets/v2/sort-workshop.webp) center/100% 100% no-repeat,linear-gradient(#8d7652,#395d60,#1c4449);
+  cursor:grab; touch-action:none;
+}
+[data-view=game][data-game=G11] #arcade-canvas:active { cursor:grabbing }
+[data-view=game][data-game=G11] .arcade-dpad { display:none }
+[data-view=game][data-game=G11] #arcade-cover { background:radial-gradient(ellipse at center,#152825f2,#16262bc4 60%,#1b150822); backdrop-filter:none; padding:7px; z-index:2 }
+[data-view=game][data-game=G11] #arcade-cover h2 { color:#ffebb3; margin:0 0 6px }
+[data-view=game][data-game=G11] #arcade-cover h2::before { content:"PARCEL WORKS"; margin-bottom:6px; color:#dbfbec }
+[data-view=game][data-game=G11] #arcade-cover p { color:#fcf8eb; max-width:340px; line-height:1.55 }
+.sort-zones:not([hidden]) { position:absolute; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); z-index:1 }
+.sort-zones .sort-zone {
+  display:flex; align-items:center; justify-content:center; flex-direction:column;
+  position:relative; box-sizing:border-box; padding:0; color:white; background:none;
+  box-shadow:none; border:0; border-radius:12px; min-width:0; min-height:44px;
+  touch-action:manipulation; white-space:normal; transform:none;
+}
+.sort-zones .sort-zone:hover,.sort-zones .sort-zone.sort-over { background:#ffeb9830; outline:2px solid #fff5a7; outline-offset:-4px; transform:none }
+.sort-zone b {
+  position:absolute; top:0; border:1px solid #ffdc8b; font-size:14px; line-height:1.4;
+  padding:0 8px; background:#382d1c; color:#ffe6a4; border-radius:18px;
+}
+.sort-zone span {
+  display:block; padding:3px 7px; margin:0; border-radius:8px; background:#182b2ddd;
+  color:#fff9e7; font-size:clamp(14px,1.6vw,23px); max-width:87%; max-height:46%;
+  overflow:auto; overflow-wrap:anywhere; font-weight:700; line-height:1.3;
+}
+[data-view=game][data-game=G11] #mission { padding:0; margin:0; min-height:0; border:none; background:none }
+[data-view=game][data-game=G11] .sort-current {
+  width:100%; padding:7px; overflow-wrap:anywhere; min-height:44px; background:#0d2426; border-color:#dfa96d;
+  color:#ffebbd; font-weight:700; font-size:17px; line-height:1.4;
+}
+[data-view=game][data-game=G11] .word-reader { padding:9px; margin:0; background:#0b2427; border:1px solid #55716f; min-width:0; overflow:auto }
+[data-view=game][data-game=G11] .word-reader-focus { color:#f6f2df; font-size:14px; line-height:1.4; font-weight:500 }
+[data-view=game][data-game=G11] .word-reader-list { display:grid; grid-template-columns:minmax(0,1fr) }
+[data-view=game][data-game=G11] .word-reader-chip {
+  color:#bbeadf; background:#1a3839; min-height:44px; border:1px solid #526f72; gap:4px 10px; text-align:left;
+}
+[data-view=game][data-game=G11] .word-reader-chip span { color:#eee9d9 }
+[data-view=game][data-game=G11] .arcade-controls { padding:0; margin:0 }
+[data-view=game][data-game=G11] .arcade-actions { width:100%; display:grid; grid-template-columns:1fr 1fr }
+[data-view=game][data-game=G11] .arcade-actions button { min-height:44px; color:#fff2ca; background:linear-gradient(#355857,#203d41); border-color:#628486; box-shadow:0 2px #0a1a1b }
+[data-view=game][data-game=G11] .stage .primary { min-height:44px; color:#332414; background:linear-gradient(#fff3bd,#e6a353); box-shadow:0 2px #824d2b }
+[data-view=game][data-game=G11] .stage :focus-visible { outline:3px solid #ffedb3; outline-offset:-3px }
+[data-view=game][data-game=G11] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+[data-view=game][data-game=G11] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:20px auto; padding:20px }
+body[data-view=game][data-game=G11]:not(.mobile-game) .stage:has(canvas):not(:has(.result-banner)) {
+  display:grid; grid-template-columns:minmax(0,1fr) clamp(200px,22%,265px);
+  grid-template-rows:auto minmax(0,1fr) auto; gap:10px;
+}
+body[data-view=game][data-game=G11]:not(.mobile-game) .arcade-screen { grid-column:1; grid-row:1/4; align-self:center }
+body[data-view=game][data-game=G11]:not(.mobile-game) .word-reader { max-height:42vh }
+body.mobile-canvas[data-game=G11] .stage { padding:4px 3px 6px; gap:4px }
+body.mobile-canvas[data-game=G11] .sort-current { padding:4px; font-size:14px }
+body.mobile-canvas[data-game=G11] .word-reader { padding:3px }
+body.mobile-canvas[data-game=G11] .word-reader-focus { font-size:12px; min-height:0; text-align:center }
+body.mobile-canvas[data-game=G11] .word-reader-list { display:none }
+body.mobile-canvas[data-game=G11] .sort-zone b { font-size:11px; padding:0 5px }
+body.mobile-canvas[data-game=G11] .sort-zone span { font-size:13px; padding:2px 4px }
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G11] #arcade-canvas { width:100%!important; height:100%!important; max-height:120vw }
+}
+@media(orientation:portrait) and (min-height:720px) {
+  body.mobile-canvas[data-game=G11] .word-reader-list { display:flex; flex-wrap:wrap; justify-content:center; gap:4px; margin-top:4px; max-height:98px; overflow:auto }
+  body.mobile-canvas[data-game=G11] .word-reader-chip { line-height:1.2; font-size:12px; padding:5px; gap:3px 6px }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-view=game][data-game=G11] #app * { transition:none!important; animation:none!important }
+}
