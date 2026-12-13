@@ -117,5 +117,56 @@
     "en_count": 1315,
     "zh_count": 1181,
     "coverage": "feature_en_dialogue_zh_includes_end_credit_song_and_banter"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb508943",
+    "episode_number": 1,
+    "segment_start_ms": 1835,
+    "segment_end_ms": 5662079,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-508943",
+    "course_id": "vs-tmdb-movie-508943-full-subtitle-source",
+    "task_id": "16e19d15b905c2afacc8a1edd9bf59410dae24bfd92744e89fcf082cbb3cece2",
+    "source_sha256": "c1bf52a9d17f0df94ce280ace70c8873ec8b0820cadfb830aea3e65148b08a0d",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "16e19d15b905c2afacc8a1edd9bf59410dae24bfd92744e89fcf082cbb3cece2",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-508943-full-subtitle-source",
+        "title_zh": "夏日友晴天",
+        "title_en": "Luca",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg",
+        "duration_seconds": 5663,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-508943"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/uaypwlcj.json",
+          "sha256": "f336cf9a8a30adbc99940eb00fea6c37c12fa1c3438f1ba5f937608a5a7001b1",
+          "count": 1989
+        },
+        "zh": {
+          "url": "https://u.pone.rs/nxfemacc.json",
+          "sha256": "ee64deb3092a970a26539330b9844f065da1fce6f1194ebb7c5633ee8d93c1b1",
+          "count": 1989
+        }
+      }
+    },
+    "en_count": 1989,
+    "zh_count": 1989,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
