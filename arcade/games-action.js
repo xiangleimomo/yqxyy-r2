@@ -231,12 +231,220 @@ Arcade.register('G22',()=>{
   hud('下方青拍 · 点词发音');
 });
 Arcade.register('G23',()=>{
- const e=Arcade.start('G23','左右移动，发射子弹消灭逐步下降的敌阵。掩体会被敌我子弹破坏；敌人越少移动越快。守住底线，清空 3 波敌阵获胜。',[{key:' ',label:'射击'}]);
- let x=450,shots=[],enemyShots=[],enemies=[],shields=[],dir=1,step=0,fire=0,enemyFire=0,ufo={x:-80,y:35};function setup(){enemies=Array.from({length:40},(_,i)=>({x:110+i%10*65,y:90+Math.floor(i/10)*45,word:e.pool[i%e.pool.length]}));shields=[];for(let k=0;k<4;k++)for(let r=0;r<3;r++)for(let c=0;c<7;c++)if(!(r===2&&c>1&&c<5))shields.push({x:150+k*180+c*12,y:440+r*12});dir=1;shots=[];enemyShots=[];e.nextWord();e.mission(`优先击中 ${e.target.zh} · ${e.target.en} 可得额外奖励；消灭所有敌人通关`)}setup();e.move=p=>x=Arcade.clamp(p.x,30,870);e.tap=()=>{if(fire<=0){shots.push({x,y:530});fire=.28}};
- e.update=dt=>{x=Arcade.clamp(x+((e.keys.has('ArrowRight')?1:0)-(e.keys.has('ArrowLeft')?1:0))*320*dt,30,870);fire-=dt;enemyFire-=dt;if(e.keys.has(' ')&&fire<=0)e.tap();step+=dt;if(step>Math.max(.07,.62-enemies.length*.001-(40-enemies.length)*.012-e.level*.05)){step=0;let edge=enemies.some(a=>a.x+dir*15<40||a.x+dir*15>860);if(edge){dir*=-1;enemies.forEach(a=>a.y+=22)}else enemies.forEach(a=>a.x+=dir*15)}if(enemyFire<=0&&enemies.length){let a=Arcade.pick(enemies);enemyShots.push({x:a.x,y:a.y});enemyFire=Math.max(.28,1.15-e.level*.18)}ufo.x+=65*dt;if(ufo.x>980)ufo.x=-180;
-   for(const s of shots){s.y-=470*dt;let a=enemies.find(a=>Math.abs(a.x-s.x)<25&&Math.abs(a.y-s.y)<18);if(a){a.dead=true;s.dead=true;e.score+=a.word.en===e.target.en?60:20}if(Math.abs(s.x-ufo.x)<35&&Math.abs(s.y-ufo.y)<15){e.score+=150;ufo.x=-300;s.dead=true}}
-   for(const s of enemyShots){s.y+=(170+e.level*35)*dt;if(Math.abs(s.x-x)<24&&s.y>515&&s.y<553){s.dead=true;e.hit()}}for(const s of [...shots,...enemyShots]){let shield=shields.find(a=>Math.abs(a.x-s.x)<8&&Math.abs(a.y-s.y)<9);if(shield){shield.dead=true;s.dead=true}}shots=shots.filter(s=>s.y>-20&&!s.dead);enemyShots=enemyShots.filter(s=>s.y<610&&!s.dead);shields=shields.filter(a=>!a.dead);enemies=enemies.filter(a=>!a.dead);if(enemies.some(a=>a.y>490))e.end(false,'敌阵突破防线');else if(!enemies.length){if(e.level>=e.stageLimit)e.end(true,'本盘敌阵全部击退！');else {e.level++;setup()}}e.hud()};
- e.draw=()=>{enemies.forEach(a=>{e.rect(a.x-22,a.y-13,44,26,['#e9bf6d','#a6d39b','#9db9e6'][e.level-1],5);e.label(a.word,a.x,a.y+5,40,11,'#17243b')});shields.forEach(a=>e.rect(a.x,a.y,11,11,'#7bd0ae'));shots.forEach(s=>e.rect(s.x-2,s.y,4,14,'#e9f8bf'));enemyShots.forEach(s=>e.rect(s.x-3,s.y,6,12,'#f389a1'));e.rect(x-25,535,50,16,'#77e6bd',5);e.rect(x-4,522,8,15,'#77e6bd');e.rect(ufo.x-30,25,60,20,'#d6819f',10)};e.state={get enemies(){return enemies},get shields(){return shields},get shots(){return shots}};
+  'use strict';
+  const e=Arcade.start('G23','左右移动观测镜，点按或按住空格点亮晶石。编号对应下方单词，重点词 +60，其他词 +20，太阳 +150。薄雾吸收光点，避开粉色回光，晶石到达底线前收齐。',[{key:' ',label:'点亮'}]);
+  const {canvas,ctx}=e,host=round,signal=host.abort.signal;
+  const stage=canvas.closest('.stage'),find=s=>stage.querySelector(s),audio=ArcadeKit.sound(signal);
+  ArcadeKit.quality(stage,signal);
+  const lite=()=>stage.classList.contains('kit-lite');
+  const live=()=>round===host&&!host.done&&e.running&&!e.paused;
+  const density=lite()?1:2,colors=['#7cffee','#ffadd4','#ffda6f','#ceb3ff'];
+  canvas.width=900*density;canvas.height=600*density;
+  canvas.setAttribute('aria-label','左右移动观测镜，轻点或按住空格点亮，P 暂停');
+  const focus=find('.word-reader-focus'),glossary=find('.word-reader-list');
+  const sound=document.createElement('button'),term=document.createElement('button');
+  term.className='prism-term';term.title='听重点词发音';
+  find('#mission').append(term);find('#arcade-pause').after(sound);
+  function soundText(){sound.textContent=audio.enabled?'声音开':'声音关';sound.setAttribute('aria-pressed',String(audio.enabled))}
+  soundText();on(sound,'click',()=>{audio.toggle();soundText()});
+  function read(w){
+    focus.textContent=w.en+' · '+w.zh;
+    if(!audio.enabled){focus.textContent+='（声音已关）';return}
+    audio.pronounce(w.en,()=>{focus.textContent=w.en+' · '+w.zh+'（暂无本地发音）'});
+  }
+  on(term,'click',()=>read(e.target));
+  glossary.replaceChildren();
+  const chips=e.pool.map((w,i)=>{
+    const b=document.createElement('button'),badge=document.createElement('b'),name=document.createElement('strong'),zh=document.createElement('span');
+    badge.textContent=i+1;name.textContent=w.en;zh.textContent=w.zh;
+    b.style.setProperty('--prism',colors[i%4]);b.append(badge,name,zh);glossary.append(b);
+    on(b,'click',()=>read(w));return b;
+  });
+  const sun={x:-80,y:35};
+  let x=450,lights=[],echoes=[],crystals=[],shade=[],dir=1,step=0,interval=0,drift=0;
+  let gesture=null,dirty=true,oldHud='',glow=null;
+  function hud(){
+    const line='生命 '+e.lives+' · 剩余 '+crystals.length;
+    if(oldHud!==e.score+line){e.hud(line);oldHud=e.score+line}
+  }
+  function setup(){
+    crystals=Array.from({length:40},(_,i)=>({x:110+i%10*65,y:90+Math.floor(i/10)*45,index:i%e.pool.length}));
+    shade=[];
+    for(let k=0;k<4;k++)for(let r=0;r<3;r++)for(let c=0;c<7;c++)if(!(r===2&&c>1&&c<5))shade.push({x:150+k*180+c*12,y:440+r*12});
+    dir=1;lights=[];echoes=[];e.nextWord();
+    const i=e.pool.indexOf(e.target);
+    term.textContent='重点 '+(i+1)+' · '+e.target.en+' · '+e.target.zh+'  +60';
+    term.style.setProperty('--prism',colors[i%4]);
+    chips.forEach((b,j)=>b.classList.toggle('key-term',i===j));
+    focus.textContent='点单词听发音 · 避开粉色回光';
+    hud();
+  }
+  function illuminate(){
+    if(!live()||interval>0)return;
+    lights.push({x,y:530});interval=.28;dirty=true;
+  }
+  function cancel(){
+    gesture=null;e.pointer.down=false;e.keys.clear();e.pressed.clear();
+  }
+  const move=p=>{x=Arcade.clamp(p.x,30,870);dirty=true};
+  e.tap=(p,ev)=>{
+    if(ev.button!==0||!ev.isPrimary||gesture!==null)return;
+    gesture=ev.pointerId;move(p);illuminate();
+  };
+  on(canvas,'pointermove',ev=>{
+    if(!live()||!ev.isPrimary)return;
+    if(gesture===ev.pointerId||gesture===null&&ev.pointerType==='mouse')move(e.pointer);
+  });
+  for(const k of ['pointerup','pointercancel','lostpointercapture'])on(canvas,k,ev=>{if(gesture===ev.pointerId)gesture=null});
+  on(window,'blur',cancel);on(find('#arcade-pause'),'click',cancel);
+  on(window,'keydown',ev=>{if(ev.key.toLowerCase()==='p')cancel()});
+  on(document,'visibilitychange',()=>{if(document.hidden&&live())find('#arcade-pause').click()});
+  stage.addEventListener('touchcancel',cancel,{capture:true,passive:true,signal});
+  for(const b of stage.querySelectorAll('[data-key]')){
+    const k=b.dataset.key;
+    if(['ArrowUp','ArrowDown'].includes(k)){b.hidden=true;continue}
+    on(b,'pointercancel',cancel);on(b,'lostpointercapture',()=>e.keys.delete(k));
+    on(b,'pointerdown',ev=>{if(!live()||!ev.isPrimary){e.keys.delete(k);e.pressed.delete(k)}});
+    on(b,'click',ev=>{
+      if(!live()||ev.detail)return;
+      if(k===' ')illuminate();
+      else{e.pressed.add(k);canvas.focus({preventScroll:true})}
+    });
+  }
+  function absorb(light){
+    const tile=shade.find(t=>!t.faded&&Math.abs(t.x-light.x)<8&&Math.abs(t.y-light.y)<9);
+    if(tile){tile.faded=true;light.faded=true;return true}
+    return false;
+  }
+  function sparkle(point,label,color){
+    if(!lite())glow={x:point.x,y:point.y,label,color,time:e.elapsed};
+  }
+  function lightUp(s){
+    if(absorb(s))return;
+    const crystal=crystals.find(a=>!a.faded&&Math.abs(a.x-s.x)<25&&Math.abs(a.y-s.y)<18);
+    if(crystal){
+      crystal.faded=s.faded=true;
+      const w=e.pool[crystal.index],bonus=w.en===e.target.en,points=bonus?60:20;
+      e.score+=points;
+      focus.textContent=w.en+' · '+w.zh+'  +'+points;
+      sparkle(crystal,'+'+points,colors[crystal.index%4]);audio.notes(bonus?[523,784]:[494],.1);
+    }else if(Math.abs(s.x-sun.x)<35&&Math.abs(s.y-sun.y)<15){
+      e.score+=150;s.faded=true;sun.x=-300;focus.textContent='太阳 +150';
+      sparkle(s,'+150','#ffe79a');audio.notes([587,784,988]);
+    }
+  }
+  e.update=dt=>{
+    if(!live())return;
+    const held=k=>e.keys.has(k)||e.pressed.has(k)?1:0;
+    x=Arcade.clamp(x+(held('ArrowRight')-held('ArrowLeft'))*320*dt,30,870);
+    interval-=dt;drift-=dt;
+    if(held(' ')||gesture!==null)illuminate();
+    step+=dt;
+    if(step>Math.max(.07,.62-crystals.length*.001-(40-crystals.length)*.012-e.level*.05)){
+      step=0;
+      if(crystals.some(a=>a.x+dir*15<40||a.x+dir*15>860)){
+        dir*=-1;crystals.forEach(a=>a.y+=22);
+      }else crystals.forEach(a=>a.x+=dir*15);
+    }
+    if(drift<=0&&crystals.length){
+      const a=Arcade.pick(crystals);echoes.push({x:a.x,y:a.y});drift=Math.max(.28,1.15-e.level*.18);
+    }
+    sun.x+=65*dt;if(sun.x>980)sun.x=-180;
+    for(const s of lights){s.y-=470*dt;lightUp(s)}
+    for(const s of echoes){
+      s.y+=(170+e.level*35)*dt;
+      if(absorb(s))continue;
+      if(Math.abs(s.x-x)<24&&s.y>515&&s.y<553){
+        s.faded=true;
+        if(!e.invincible){audio.notes([349,247]);focus.textContent='回光 · 生命 −1'}
+        e.hit();if(!live())return;
+      }
+    }
+    lights=lights.filter(s=>s.y>-20&&!s.faded);
+    echoes=echoes.filter(s=>s.y<610&&!s.faded);
+    shade=shade.filter(a=>!a.faded);crystals=crystals.filter(a=>!a.faded);
+    if(crystals.some(a=>a.y>490)){e.end(false,'晶石已到达底线');return}
+    if(!crystals.length){
+      if(e.level>=e.stageLimit){e.end(true,'本盘晶石收集完成！');return}
+      e.level++;setup();
+    }
+    hud();
+  };
+  const atlas=new Image(),sky=new Image(),stamps=[];
+  let field=null,aspect=1,drawn=-1;
+  const observer=new ResizeObserver(([entry])=>{
+    const {width,height}=entry.contentRect;
+    if(width&&height){aspect=width*2/(height*3);dirty=true}
+  });
+  observer.observe(canvas);signal.addEventListener('abort',()=>observer.disconnect(),{once:true});
+  atlas.onload=()=>{
+    for(let i=0;i<6;i++){
+      const tile=document.createElement('canvas');tile.width=tile.height=112;
+      const g=tile.getContext('2d');g.imageSmoothingQuality='high';
+      g.drawImage(atlas,i%3*256,Math.floor(i/3)*256,256,256,0,0,112,112);stamps.push(tile);
+    }
+    dirty=true;
+  };
+  sky.onload=()=>{field=null;dirty=true};
+  atlas.src='assets/v2/prism-atlas.webp';sky.src='assets/v2/prism-sky.webp';
+  function backdrop(){
+    field=document.createElement('canvas');field.width=canvas.width;field.height=canvas.height;
+    const g=field.getContext('2d');g.scale(density,density);
+    g.fillStyle='#0c1636';g.fillRect(0,0,900,600);
+    if(sky.naturalWidth)g.drawImage(sky,0,0,900,600);
+    const wash=g.createLinearGradient(0,0,0,600);
+    wash.addColorStop(0,'#0a103348');wash.addColorStop(.5,'#080d2d25');wash.addColorStop(1,'#07123298');
+    g.fillStyle=wash;g.fillRect(0,0,900,600);
+    g.fillStyle='#ffdcb398';g.fillRect(18,490,864,2);
+    g.fillStyle='#c4f8ff68';g.fillRect(18,558,864,2);
+  }
+  function stamp(i,u,v,w,h){
+    if(stamps[i])ctx.drawImage(stamps[i],u-w/2,v-h/2,w,h);
+    else{ctx.fillStyle=colors[i%4];ctx.beginPath();ctx.ellipse(u,v,w*.4,h*.4,0,0,Math.PI*2);ctx.fill()}
+  }
+  function pearl(s,color){
+    ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(s.x,s.y,12,12*aspect,0,0,Math.PI*2);ctx.fill();
+    ctx.lineWidth=2;ctx.strokeStyle='#fff';ctx.stroke();
+    ctx.fillStyle='#ffffffdd';ctx.beginPath();ctx.arc(s.x-3,s.y-3,3,0,Math.PI*2);ctx.fill();
+  }
+  e.shouldDraw=()=>dirty||live()&&(e.elapsed-drawn>(lite()?.03:.012)||gesture!==null);
+  e.draw=()=>{
+    dirty=false;drawn=e.elapsed;if(!field)backdrop();
+    ctx.drawImage(field,0,0);ctx.save();ctx.scale(density,density);
+    ctx.textAlign='center';ctx.textBaseline='middle';
+    const size=Math.min(60,49/aspect);
+    for(const a of crystals){
+      const k=a.index;
+      stamp(k%4,a.x,a.y,size,size*aspect*(k%4===3?1.38:1));
+      ctx.fillStyle='#071632d9';ctx.beginPath();ctx.ellipse(a.x,a.y,16,16*aspect,0,0,Math.PI*2);ctx.fill();
+      ctx.save();ctx.translate(a.x,a.y);ctx.scale(1,aspect);
+      ctx.font='800 30px system-ui';ctx.fillStyle='#fffefa';ctx.fillText(k+1,0,-.5);
+      ctx.restore();
+    }
+    stamp(4,sun.x,sun.y,64,64*aspect);
+    for(const t of shade){
+      ctx.fillStyle='#8fdee8a6';ctx.beginPath();ctx.roundRect(t.x-5.5,t.y-5.5,11,11,3);ctx.fill();
+      ctx.fillStyle='#e2fdffab';ctx.fillRect(t.x-4,t.y-4,8,2);
+    }
+    for(const s of lights)pearl(s,'#50f8f8');
+    for(const s of echoes){
+      pearl(s,'#ec497c');
+      ctx.strokeStyle='#ff75a5';ctx.beginPath();ctx.ellipse(s.x,s.y,17,17*aspect,0,0,Math.PI*2);ctx.stroke();
+    }
+    if(e.invincible){
+      ctx.strokeStyle='#beffff';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(x,535,42,23,0,0,Math.PI*2);ctx.stroke();
+    }
+    stamp(5,x,536,78,Math.min(78,78*aspect));
+    if(glow&&!lite()){
+      const t=(e.elapsed-glow.time)/.42;
+      if(t>=1)glow=null;
+      else{
+        ctx.globalAlpha=1-t;ctx.fillStyle=glow.color;ctx.font='bold 26px system-ui';ctx.fillText(glow.label,glow.x,glow.y-28*t);
+      }
+    }
+    ctx.restore();
+  };
+  setup();
 });
 Arcade.register('G27',()=>{
  const e=Arcade.start('G27','四方向驾驶飞机并射击。每关 3 次翻滚可短暂无敌；击破编队、捡取火力补给，击败关底大型飞机。共 3 关，碰撞或中弹扣生命。',[{key:' ',label:'射击'},{key:'x',label:'翻滚'}]);

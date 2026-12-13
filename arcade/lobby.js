@@ -1,5 +1,6 @@
 /* Lobby and page styling; all games still use their original start functions. */
 function arcadePreview(id) {
+  if(id==='G23')return 'assets/v2/prism-cover.webp';
   if(id==='G22')return 'assets/v2/rink-cover.webp';
   if(id==='G21')return 'assets/v2/grove-cover.webp';
   if (id === "G20") return "assets/v2/ruins-cover.webp";
