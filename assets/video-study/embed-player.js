@@ -2,15 +2,15 @@
  * and existing Player.js advertised capabilities. No cross-origin DOM access. */
 (function(root){
 function create(frame,source,onState,host=window){
- const url=new URL(source),origin=url.origin,provider=origin==="https://embed.vidrift.net"?"VidRift":origin==="https://flixcloud.cc"?"FlixCloud":origin==="https://vidsrc.sh"?"VidSrc.sh":origin==="https://vidlink.pro"?"VidLink":origin==="https://vidfast.vc"?"VidFast":origin==="https://vidbolt.xyz"?"VidBolt":"Player.js";
- const identity=["VidRift","VidSrc.sh"].includes(provider)?/^\/embed\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/.exec(url.pathname):null;
+ const url=new URL(source),origin=url.origin,provider=origin==="https://embed.vidrift.net"?"VidRift":origin==="https://flixcloud.cc"?"FlixCloud":origin==="https://vidsrc.sh"?"VidSrc.sh":origin==="https://vidlink.pro"?"VidLink":origin==="https://vidfast.vc"?"VidFast":origin==="https://vidbolt.xyz"?"VidBolt":origin==="https://mapple.fun"?"MappleTV":origin==="https://autoembed.me"?"AutoEmbed":origin==="https://vaplayer.ru"?"VidAPI":origin==="https://vidnest.streamy.org.uk"?"VidNest":origin==="https://vidcore.org"?"VidCore":origin==="https://vidzen.fun"?"VidZen":"Player.js";
+ const identity=(["VidRift","VidSrc.sh","VidAPI"].includes(provider)?/^\/embed\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/:provider==="MappleTV"?/^\/watch\/(movie|tv)\/(\d+)(?:-(\d+)-(\d+))?$/:provider==="AutoEmbed"?/^\/(movie|tv)\/tmdb\/(\d+)(?:-(\d+)-(\d+))?$/:["VidBolt","VidFast","VidLink","VidNest","VidZen"].includes(provider)?/^\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/:null)?.exec(url.pathname)||null;
  let methods=new Set(),clock=false,playing=false,position=0,duration=0,rate=1,active=true,version="0.0.11",ready=false,error="",lastEvent="",received=0,lastSample=0,seekPending=null;
  let timer=null,tick=null;
  const now=()=>Date.now();
  const numeric=v=>typeof v==="number"&&Number.isFinite(v)&&v>=0;
- const controls=()=>["VidRift","VidSrc.sh"].includes(provider)&&ready&&!!identity&&!identityBlocked;
+ const controls=()=>["VidRift","VidSrc.sh","VidBolt","VidFast"].includes(provider)&&ready&&clock&&!!identity&&!identityBlocked;
  let identityBlocked=false;
- const snapshot=()=>({provider,clock,playing,position,duration,rate,seek:controls()||methods.has("setCurrentTime"),play:controls()||methods.has("play"),pause:controls()||methods.has("pause"),rateControl:controls(),received,lastEvent,error,seekPending:seekPending!==null});
+ const snapshot=()=>({provider,clock,playing,position,duration,rate,seek:controls()||methods.has("setCurrentTime"),play:controls()||methods.has("play"),pause:controls()||methods.has("pause"),rateControl:controls()&&["VidRift","VidSrc.sh"].includes(provider),received,lastEvent,error,seekPending:seekPending!==null});
  const emit=()=>{if(active)onState(snapshot())};
  const send=m=>{if(!active||!frame.contentWindow)return false;frame.contentWindow.postMessage(m,origin);return true};
  const post=(method,value,listener)=>send(JSON.stringify({context:"player.js",version,method,...(value===undefined?{}:{value}),...(listener?{listener}:{})}));
@@ -63,7 +63,14 @@ function create(frame,source,onState,host=window){
    }
    return;
   }
-  if(provider==="VidSrc.sh"&&m.type==="PLAYER_EVENT"&&m.data?.player_info){
+  if(provider==="VidBolt"&&["ready","play","pause","timeupdate","durationchange","ended"].includes(m.type)){
+   if(!verify(m))return;
+   if(m.type==="ready")ready=true;
+   if(m.type==="timeupdate"&&!numeric(m.time))return;
+   received++;lastEvent=m.type;
+   update(m.type,m.type==="timeupdate"?m.time:undefined,m.type==="durationchange"?m.duration:undefined,undefined);return;
+  }
+  if(["VidSrc.sh","AutoEmbed","VidAPI"].includes(provider)&&m.type==="PLAYER_EVENT"&&m.data?.player_info){
    const d=m.data,i=d.player_info,event={playing:"play",paused:"pause",completed:"ended",seeked:"seeked"}[d.player_status];
    if(!event||!numeric(d.player_progress)||!verify({tmdbId:i.tmdb,mediaType:i.mediaType,season:i.season,episode:i.episode}))return;
    if(matchTitle({tmdbId:i.tmdb,mediaType:i.mediaType,season:i.season,episode:i.episode})==="match")ready=true;
@@ -82,7 +89,14 @@ function create(frame,source,onState,host=window){
     }
    }
   }
-  if(m.type==="PLAYER_EVENT"){const d=m.data;if(!d||!["play","playing","pause","paused","ended","timeupdate","seeked","ratechange"].includes(d.event))return;received++;lastEvent=d.event;update(d.event,d.currentTime,d.duration,d.playbackRate);return;}
+  if(m.type==="PLAYER_EVENT"){
+   const d=m.data;if(!d||!["play","playing","pause","paused","ended","timeupdate","seeked","ratechange"].includes(d.event))return;
+   const idFields={tmdbId:d.tmdbId??d.mtmdbId,mediaType:d.mediaType,season:d.season,episode:d.episode};
+   if(identity&&!verify(idFields))return;
+   // VidFast controls are experimental: require matching film/episode and a real clock before enabling.
+   if(provider==="VidFast"&&matchTitle(idFields)==="match"&&numeric(d.currentTime))ready=true;
+   received++;lastEvent=d.event;update(d.event,d.currentTime,d.duration,d.playbackRate);return;
+  }
   if(m.context!=="player.js")return;
   if(m.event==="ready"){
    version=typeof m.version==="string"?m.version:"0.0.11";
@@ -108,12 +122,20 @@ function create(frame,source,onState,host=window){
    const age=(now()-lastSample)/1000;
    if(age>12&&playing){if(clock){clock=false;playing=false;seekPending=null;emit()}return;}
    // Only interpolate VidRift's observed running clock, within its five-second reporting cadence.
-   if(["VidRift","VidSrc.sh"].includes(provider)&&clock&&playing&&seekPending===null&&age<=5.5){
+   if(["VidRift","VidSrc.sh","AutoEmbed","VidAPI","MappleTV","VidBolt","VidFast","VidLink"].includes(provider)&&clock&&playing&&seekPending===null&&age<=5.5){
     const s=snapshot();s.position=Math.min(duration||Infinity,position+age*rate);onState(s);
    }
   },250);
  }
  return {snapshot,probe,command(command,value){
+  if(provider==="VidBolt"&&controls()){
+   if(command==="play"||command==="pause")return send({type:command});
+   if(command==="seek"&&numeric(value))return send({type:"seek",time:Math.min(duration||value,value)});
+  }
+  if(provider==="VidFast"&&controls()){
+   if(command==="play"||command==="pause")return send({command});
+   if(command==="seek"&&numeric(value))return send({command:"seek",time:Math.min(duration||value,value)});
+  }
   if(provider==="VidSrc.sh"&&controls()){
    if(command==="play"||command==="pause")return send({player:true,action:command});
    if(command==="seek"&&numeric(value))return send({player:true,action:"seek"+Math.round(Math.min(duration||value,value))});

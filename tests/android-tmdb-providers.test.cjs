@@ -182,3 +182,27 @@ test('VidLink uses documented progress events without inventing commands',()=>{
  listeners.get('message')({source:frame.contentWindow,origin,data:{type:'PLAYER_EVENT',data:{event:'timeupdate',currentTime:12,duration:6024,mtmdbId:14836,mediaType:'movie'}}});
  assert.equal(b.snapshot().provider,'VidLink');assert.equal(b.snapshot().position,12);assert.equal(b.command('seek',30),false);b.dispose();
 });
+
+test('VidBolt uses flat events and documented controls only after ready and real time',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://vidbolt.xyz',b=create(frame,origin+'/movie/14836',()=>{},host),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+ assert.equal(b.command('play'),false);receive({type:'ready'});assert.equal(b.command('play'),false);receive({type:'durationchange',duration:6024});receive({type:'play'});receive({type:'timeupdate',time:12});
+ assert.equal(b.snapshot().play,true);assert.equal(b.snapshot().position,12);b.command('pause');assert.deepEqual(sent.at(-1),[{type:'pause'},origin]);b.command('seek',33);assert.deepEqual(sent.at(-1)[0],{type:'seek',time:33});assert.equal(b.command('setRate',2),false);b.dispose();
+});
+test('MappleTV, AutoEmbed and VidAPI provide read-only playback clocks',()=>{
+ const {create}=require('../assets/video-study/embed-player.js');
+ for(const [origin,path,structured] of [['https://mapple.fun','/watch/tv/123-2-3',false],['https://autoembed.me','/tv/tmdb/123-2-3',true],['https://vaplayer.ru','/embed/tv/123/2/3',true]]){
+  const listeners=new Map(),frame={contentWindow:{postMessage(){throw Error('unexpected command')}}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+  const b=create(frame,origin+path,()=>{},host),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+  const event=(episode)=>({type:'PLAYER_EVENT',data:structured?{player_info:{tmdb:123,mediaType:'tv',season:2,episode},player_status:'playing',player_progress:12,player_duration:100}:{tmdbId:123,mediaType:'tv',season:2,episode,event:'play',currentTime:12,duration:100}});
+  receive(event(3));assert.equal(b.snapshot().position,12);assert.equal(b.snapshot().clock,true);assert.equal(b.command('seek',30),false);
+  receive(event(4));assert.equal(b.snapshot().clock,false);receive(event(3));assert.equal(b.snapshot().clock,true);b.dispose();
+ }
+});
+test('VidFast experimental controls require identified progress',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://vidfast.vc',b=create(frame,origin+'/movie/14836',()=>{},host),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+ receive({type:'PLAYER_EVENT',data:{event:'timeupdate',currentTime:12,duration:6024}});assert.equal(b.command('play'),false);
+ receive({type:'PLAYER_EVENT',data:{event:'play',tmdbId:14836,mediaType:'movie',currentTime:12,duration:6024}});
+ assert.equal(b.command('seek',33),true);assert.deepEqual(sent.at(-1),[{command:'seek',time:33},origin]);b.dispose();
+});
