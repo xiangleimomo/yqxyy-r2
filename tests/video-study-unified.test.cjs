@@ -227,3 +227,19 @@ test('Native movie subtitle discovery uses actual player manifest and distinguis
  assert.match(app,/Promise\.allSettled\(selected\.map/);
  assert.match(app,/mediaType:tv\?"tv":"movie",season,episode/);
 });
+
+test('Native study cast reuses existing DLNA session, current single-file URL and system fallback',()=>{
+ const player=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'),main=read('android/app/src/main/java/com/yqxyy/english/MainActivity.java'),cast=read('android/app/src/main/java/com/yqxyy/english/DlnaCast.java'),app=read('assets/video-study/v1-app.js');
+ assert.equal((player.match(/installCastControl\(v\)/g)||[]).length,2);
+ assert.match(player,/castMediaUrl=if\(DlnaCast.validMedia\(url\)\)url else ""/);
+ assert.match(player,/castMediaUrl=uri.toString\(\).takeIf\{DlnaCast.validMedia\(it\)\}/);
+ assert.match(player,/if\(video!=null\)\{\s*castMediaUrl=""/);
+ assert.match(player,/result.durl\?\.size==1&&DlnaCast.validMedia\(url\)/);
+ assert.match(player,/d.optString\("command"\)!="cast"\|\|reply===proxy/);
+ assert.match(player,/drmInitData!=null/);
+ assert.match(player,/if\(token==generation&&player===p&&trusted\(\)\)p.pause\(\)/);
+ assert.match(main,/dlna.open\(media,seconds,onPlay\)/);
+ assert.match(cast,/if\(!validMedia\(url\)\)\{[\s\S]*?setPositiveButton\("系统投屏"/);
+ assert.match(app,/nativeSend\(\{action:"command",command:"cast"\}\)/);
+ assert.match(app,/mobileSheetRow\("投屏到电视","",openStudyCast\)/);
+});

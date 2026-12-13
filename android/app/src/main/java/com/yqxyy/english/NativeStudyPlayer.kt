@@ -64,6 +64,9 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var directMode = false
     private var directRouteKey = ""
     private var directUrl = ""
+    // Only the actual current single-file media URL, never Bilibili cookies,
+    // headers, split DASH tracks or a URL supplied by a web cast command.
+    private var castMediaUrl = ""
     private var directHls = false
     private var loginOpen = false
     private var adminLoginReply: JavaScriptReplyProxy? = null
@@ -130,12 +133,12 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 "layout" -> if(reply===proxy || (!directMode&&player!=null)){layout(d)}
                 "login" -> if(reply!=null&&!loginOpen){player?.pause();loginOpen=true;activity.startActivityForResult(android.content.Intent(activity,BiliStudyLoginActivity::class.java),LOGIN_REQUEST)}
                 "logout" -> if(reply!=null&&!loginOpen){
-                    player?.pause();mediaAllowed=false;verified=false
+                    player?.pause();mediaAllowed=false;verified=false;castMediaUrl=""
                     task?.cancel();ccTask?.cancel();player?.stop();player?.clearMediaItems()
                     clearLocalBiliSession()
                     emit(JSONObject().put("event","login_return").put("message","已退出本机B站账号，切换游客模式"))
                 }
-                "command" -> if(player!=null&&(!directMode||reply===proxy))command(d)
+                "command" -> if(player!=null&&(!directMode||reply===proxy)&&(d.optString("command")!="cast"||reply===proxy))command(d)
                 "cc" -> if(player!=null)subtitles()
                 "direct_cc" -> if(directMode&&directHls&&reply===proxy)readDirectSubtitles(d.optBoolean("en",true),d.optBoolean("zh",true))
                 "close" -> if(!directMode||reply===proxy)close()
@@ -146,12 +149,13 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
     // Do not share the Bilibili OkHttp client, credentials or request headers.
     private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean,prepared:ExoPlayer?=null){
-        directMode=true;directRouteKey=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'));directUrl=url;directHls=kind=="HLS";mediaAllowed=true
+        directMode=true;directRouteKey=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'));directUrl=url;directHls=kind=="HLS";mediaAllowed=true;castMediaUrl=if(DlnaCast.validMedia(url))url else ""
         val token=++generation
         val p=prepared?:ExoPlayer.Builder(activity).build();player=p
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
         v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
         v.setFullscreenButtonClickListener{emit(JSONObject().put("event","fullscreen"))}
+        installCastControl(v)
         v.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener{visibility->
             if(token==generation&&landscapeControlsMode)emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
         })
@@ -231,6 +235,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
         v.player=p;v.visibility=View.INVISIBLE;view=v;root.addView(v,FrameLayout.LayoutParams(1,1))
         v.setFullscreenButtonClickListener { emit(JSONObject().put("event","fullscreen")) }
+        installCastControl(v)
         v.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener { visibility ->
             if (token==generation && landscapeControlsMode) emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
         })
@@ -277,6 +282,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     val uri=Uri.parse(segment.url)
                     if(uri.scheme!="https"||uri.host.isNullOrBlank()||uri.userInfo!=null)throw IllegalStateException("无有效HTTPS视频流")
                     p.setMediaSource(factory.createMediaSource(MediaItem.fromUri(uri)))
+                    castMediaUrl=uri.toString().takeIf{DlnaCast.validMedia(it)}.orEmpty()
                     mediaAllowed=true
                     emit(JSONObject().put("event","source").put("mode","MP4").put("requested_qn",80).put("returned_qn",data.quality).put("qn",data.quality))
                     p.prepare();p.playWhenReady=false
@@ -292,6 +298,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     ?:videos.filter{it.id<target}.maxByOrNull{it.id}
                     ?:videos.minByOrNull{it.id}
                 if(video!=null){
+                    castMediaUrl="" // DASH audio and video are separate; never cast only the video track.
                     val vs=factory.createMediaSource(MediaItem.fromUri(video.getUrl()))
                     val audio=dash?.audio?.firstOrNull()?:dash?.flac?.audio
                     val media=audio?.let{MergingMediaSource(vs,factory.createMediaSource(MediaItem.fromUri(it.getUrl())))}?:vs
@@ -299,6 +306,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     emit(JSONObject().put("event","source").put("mode","DASH").put("requested_qn",80).put("returned_qn",result.quality).put("qn",video.id))
                 }else{
                     val url=result.durl?.firstOrNull()?.url?:throw IllegalStateException("无可用视频")
+                    castMediaUrl=if(result.durl?.size==1&&DlnaCast.validMedia(url))url else ""
                     p.setMediaSource(factory.createMediaSource(MediaItem.fromUri(url)))
                     emit(JSONObject().put("event","source").put("mode","MP4").put("requested_qn",80).put("returned_qn",result.quality).put("qn",result.quality))
                 }
@@ -306,6 +314,38 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 p.prepare();p.playWhenReady=false
             }catch(e:CancellationException){throw e}catch(e:Exception){if(token==generation)error("视频加载失败："+e.javaClass.simpleName+"；请检查视频权限或网络")}
         }
+    }
+    private fun installCastControl(v:PlayerView){
+        // Add the cast icon to the existing Media3 controls, not a persistent overlay.
+        val settings=v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?:return
+        val controls=settings.parent as? LinearLayout?:return
+        val cast=android.widget.ImageButton(activity).apply{
+            setImageResource(R.drawable.ic_study_cast)
+            setColorFilter(Color.WHITE)
+            setBackgroundColor(Color.TRANSPARENT)
+            contentDescription="投屏"
+            scaleType=android.widget.ImageView.ScaleType.CENTER_INSIDE
+            setPadding(dp(8f),dp(8f),dp(8f),dp(8f))
+            setOnClickListener{openCast()}
+        }
+        val lp=LinearLayout.LayoutParams(dp(40f),dp(40f)).apply{gravity=Gravity.CENTER_VERTICAL}
+        controls.addView(cast,controls.indexOfChild(settings),lp)
+    }
+    private fun openCast(){
+        val p=player?:return
+        if(!trusted()||!mediaAllowed||p.playbackState!=Player.STATE_READY){
+            android.widget.Toast.makeText(activity,"请先加载视频再投屏",android.widget.Toast.LENGTH_SHORT).show();return
+        }
+        // No raw direct casting of encrypted/DRM tracks.
+        val protected=p.currentTracks.groups.any{group->
+            (0 until group.length).any{i->group.isTrackSelected(i)&&group.getTrackFormat(i).drmInitData!=null}
+        }
+        val url=if(protected)"" else castMediaUrl
+        val seconds=(p.currentPosition/1000).coerceIn(0L,86400L).toInt()
+        val token=generation
+        (activity as? MainActivity)?.openStudyCast(url,seconds,Runnable{
+            if(token==generation&&player===p&&trusted())p.pause()
+        })
     }
     private fun dp(value:Float):Int=(value*activity.resources.displayMetrics.density).roundToInt()
     private fun removeFloatingCaptions(){
@@ -400,6 +440,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 nativeSettingsVisible=true;v.showController()
                 v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.let{b->b.visibility=View.VISIBLE;b.performClick();b.postDelayed({nativeSettingsVisible=false;if(landscapeControlsMode)b.visibility=View.GONE},1200)}
             }}
+            "cast" -> openCast()
             "pause" -> p.pause()
             "play" -> p.play()
             "setRate" -> {val speed=d.optDouble("value",1.0);if(speed.isFinite()&&speed in 0.5..2.0)p.setPlaybackSpeed(speed.toFloat())}
@@ -470,6 +511,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
-    fun close(){removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun close(){removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }

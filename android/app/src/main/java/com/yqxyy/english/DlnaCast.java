@@ -59,7 +59,12 @@ final class DlnaCast {
     void open(String url, int seconds, Runnable onPlay) {
         if(busy||activity.isFinishing())return;
         if(active!=null){controls();return;}
-        if(!validMedia(url)){toast("当前视频不支持直投，请使用系统无线投屏。");return;}
+        if(!validMedia(url)){
+            new AlertDialog.Builder(activity).setTitle("投屏到电视")
+                .setMessage("当前播放格式不支持电视直接加载（例如音视频分离的 DASH、需要专用请求头的地址）。可尝试手机系统无线投屏，保留手机上的原播放画面。")
+                .setPositiveButton("系统投屏",(dialog,which)->systemCast())
+                .setNegativeButton("取消",null).show();return;
+        }
         new AlertDialog.Builder(activity).setTitle("投屏到电视")
             .setMessage("请让手机与电视连接同一 Wi-Fi，并开启电视的媒体投屏功能。电视将直接加载当前视频地址。")
             .setPositiveButton("搜索电视",(d,w)->search(url,seconds,onPlay))
@@ -131,7 +136,12 @@ final class DlnaCast {
             }catch(Exception ignored){}
             final boolean ok=success,atPosition=seeked;
             activity.runOnUiThread(()->{busy=false;if(activity.isFinishing())return;
-                if(!ok){toast("电视拒绝播放，可能不支持当前视频格式或网络地址。");return;}
+                if(!ok){
+                    new AlertDialog.Builder(activity).setTitle("电视直投失败")
+                        .setMessage("电视可能不支持该视频格式，或无法直接访问当前媒体地址。可尝试系统无线投屏。")
+                        .setPositiveButton("系统投屏",(dialog,which)->systemCast())
+                        .setNegativeButton("取消",null).show();return;
+                }
                 active=r;onPlay.run();if(!atPosition)toast("电视不支持跳转到当前时间，已尝试从头播放。");controls();
             });
         });

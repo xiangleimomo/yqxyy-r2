@@ -75,6 +75,11 @@ public class MainActivity extends Activity {
     private MovieNativeHandoff movieHandoff;
     private R2DiskCache r2DiskCache;
     private DlnaCast dlna;
+    // Reuse the same local-network renderer/session as the original player.
+    // Called only by NativeStudyPlayer for its current authorized media.
+    void openStudyCast(String media,int seconds,Runnable onPlay) {
+        if(isTrustedAppPage()&&dlna!=null&&!isFinishing())dlna.open(media,seconds,onPlay);
+    }
     private FrameLayout root;
     private TextView errorPanel;
     private View fullScreenView;
