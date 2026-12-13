@@ -270,5 +270,56 @@
     "en_count": 2402,
     "zh_count": 2402,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb1022789",
+    "episode_number": 1,
+    "segment_start_ms": 3375,
+    "segment_end_ms": 5715750,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-1022789",
+    "course_id": "vs-tmdb-movie-1022789-full-subtitle-source",
+    "task_id": "73573a3e9bca403e7de3ecd480cc3c531c5a82b2e1d196b8abcc92f8f0f1cf0a",
+    "source_sha256": "a0e29d6588bd1fa95344f04450891f3d306e0c4b79e1fd15e2fa16c7d7ef2d53",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "73573a3e9bca403e7de3ecd480cc3c531c5a82b2e1d196b8abcc92f8f0f1cf0a",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-1022789-full-subtitle-source",
+        "title_zh": "头脑特工队2",
+        "title_en": "Inside Out 2",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+        "duration_seconds": 5716,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-1022789"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/mljfzdue.json",
+          "sha256": "a1153d57f9cf9f0bf37ee44d2a5b9108d913edcd57795aad1b4cac07c74610da",
+          "count": 2146
+        },
+        "zh": {
+          "url": "https://u.pone.rs/yappmzof.json",
+          "sha256": "dc05808daf0d6fce31fd8fe9fa5ab49b38ab227a8de4295b940b18b87db9915b",
+          "count": 2146
+        }
+      }
+    },
+    "en_count": 2146,
+    "zh_count": 2146,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
