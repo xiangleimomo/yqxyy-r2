@@ -732,5 +732,297 @@
         "end_char": 13
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb49519-ep16/156f573b350482df3d03/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "do",
+        "cefr": "A1",
+        "ipa": "/duː/",
+        "pos": "v.",
+        "meaning_zh": "做成，完成；这里是过去式 did。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "did"
+      },
+      {
+        "lemma": "trouble",
+        "cefr": "A2",
+        "ipa": "/ˈtrʌbəl/",
+        "pos": "n.",
+        "meaning_zh": "困难、麻烦；in trouble 表示处境不顺。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "trouble"
+      },
+      {
+        "lemma": "across",
+        "cefr": "A2",
+        "ipa": "/əˈkrɔːs/",
+        "pos": "adv.",
+        "meaning_zh": "到对面、从一边到另一边；这里单独用，不接宾语。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "across"
+      },
+      {
+        "lemma": "think",
+        "cefr": "A1",
+        "ipa": "/θɪŋk/",
+        "pos": "v.",
+        "meaning_zh": "想办法、思考；这里不表示“认为某句话是真的”。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "think"
+      },
+      {
+        "lemma": "idea",
+        "cefr": "A1",
+        "ipa": "/aɪˈdiːə/",
+        "pos": "n.",
+        "meaning_zh": "点子、主意，前面用 an。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "idea"
+      },
+      {
+        "lemma": "guy",
+        "cefr": "A2",
+        "ipa": "/ɡaɪ/",
+        "pos": "n.",
+        "meaning_zh": "那个人、那家伙；此处指认出来的对象，不等同于角色名 Guy。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "guy"
+      },
+      {
+        "lemma": "safe",
+        "cefr": "A1",
+        "ipa": "/seɪf/",
+        "pos": "adj.",
+        "meaning_zh": "安全的；not safe 是否定形式。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "safe"
+      },
+      {
+        "lemma": "tell",
+        "cefr": "A1",
+        "ipa": "/tel/",
+        "pos": "v.",
+        "meaning_zh": "告诉；her 指接收消息的人。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "tell"
+      },
+      {
+        "lemma": "never",
+        "cefr": "A1",
+        "ipa": "/ˈnevər/",
+        "pos": "adv.",
+        "meaning_zh": "从未；这里说一直没能找到说话的机会。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "never"
+      },
+      {
+        "lemma": "sound",
+        "cefr": "A1",
+        "ipa": "/saʊnd/",
+        "pos": "v.",
+        "meaning_zh": "听起来；和声音有关的第一印象。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "sound"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "I did it",
+        "school_level": "小学",
+        "explanation_zh": "我做到了；it 指对话双方已经知道的事。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "I did it"
+      },
+      {
+        "expression": "be in trouble",
+        "school_level": "初中",
+        "explanation_zh": "碰到困难、处在麻烦中，不必指受责罚。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "in trouble"
+      },
+      {
+        "expression": "have to think",
+        "school_level": "小学",
+        "explanation_zh": "得想想；have to 表有必要，不是单独表示拥有。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "have to think"
+      },
+      {
+        "expression": "what would … do?",
+        "school_level": "初中",
+        "explanation_zh": "设想换成某个人会怎样做；不等于他实际做了什么。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "What would Guy do?"
+      },
+      {
+        "expression": "have an idea",
+        "school_level": "小学",
+        "explanation_zh": "有个点子；停顿之后补全 idea。",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ],
+        "surface": "I have... an idea"
+      },
+      {
+        "expression": "know that guy",
+        "school_level": "小学",
+        "explanation_zh": "认识说话时指到的那个人；know 在此不只表示知道名字。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "know that guy"
+      },
+      {
+        "expression": "get to tell",
+        "school_level": "初中",
+        "explanation_zh": "有机会告诉；never got to tell 指一直没有机会，不是“不必告诉”。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "got to tell"
+      },
+      {
+        "expression": "sound just like",
+        "school_level": "初中",
+        "explanation_zh": "听起来简直一模一样；just 加强相似程度。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "sound just like"
+      },
+      {
+        "expression": "not very well",
+        "school_level": "小学",
+        "explanation_zh": "做得不太好；well 说明动作完成情况，语气比 badly 缓和。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "not very well"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "不规则过去式 did",
+        "school_level": "小学",
+        "explanation_zh": "do 的过去式是 did；短句回顾刚做成的事情。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "I did it"
+      },
+      {
+        "point_name": "复数主语搭配 are",
+        "school_level": "小学",
+        "explanation_zh": "They're 等于 They are；in trouble 说他们现在的处境。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "They're in trouble"
+      },
+      {
+        "point_name": "how 加助动词 do 构成疑问句",
+        "school_level": "初中",
+        "explanation_zh": "do 提到 I 前，get 保持原形；这是语言结构，不是具体通过方式。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "How do I get across"
+      },
+      {
+        "point_name": "would 后接动词原形",
+        "school_level": "初中",
+        "explanation_zh": "would 用于设想；第二个 do 是实义动词原形。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "What would I do"
+      },
+      {
+        "point_name": "元音音素前用 an",
+        "school_level": "小学",
+        "explanation_zh": "idea 开头读元音 /aɪ/，所以说 an idea。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "an idea"
+      },
+      {
+        "point_name": "be 加 not 否定形容词表语",
+        "school_level": "小学",
+        "explanation_zh": "It's not safe 描述当前状况；not 放在 is 后。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "It's not safe here"
+      },
+      {
+        "point_name": "I'll 表示主动承担",
+        "school_level": "小学",
+        "explanation_zh": "I'll 是 I will；此处临时决定由自己告诉她。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "I'll tell her"
+      },
+      {
+        "point_name": "if 加 were 表假设",
+        "school_level": "高中",
+        "explanation_zh": "用 if your dad were here 来想象和眼前认知不同的情形；主句用 would。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "if your dad were here"
+      },
+      {
+        "point_name": "sound 后接 like 短语",
+        "school_level": "初中",
+        "explanation_zh": "like 表“像”，代词在介词后用宾格 him。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "You sound just like him"
+      },
+      {
+        "point_name": "省略上句已出现的动作",
+        "school_level": "初中",
+        "explanation_zh": "But, not very well 省略了上句描述的动作，只补充动作完成得不太好。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "not very well"
+      }
+    ]
   }
 }
