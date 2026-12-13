@@ -1,0 +1,1570 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f6bf76d8ef6b6b84359d7c0cc4ee849c2d658bf6cb632a41c50d7c3bb7dabf78",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p915",
+      "title_zh": "从排队谜题认识概率与平均数",
+      "title_en": "A Queue Riddle About Probability and Averages",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 300,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=915",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 915
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/anrsznia.json",
+        "sha256": "8f314b862ac42335b87494f8abd9012c5bb5e31669337216e93639741beb6141",
+        "count": 71
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yrzdkobe.json",
+        "sha256": "ecf4f2cb4e1c87bb52cc0d98d8fd293f96b45d359c2b6cca10602f2f31ca2220",
+        "count": 72
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f6bf76d8ef6b6b84359d7c0cc4ee849c2d658bf6cb632a41c50d7c3bb7dabf78",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p915",
+  "source_sha256": "547100351f89ef38191867668260d2e773626da80e7e7ed74f042c47331239a9",
+  "title_zh": "从排队谜题认识概率与平均数",
+  "title_en": "A Queue Riddle About Probability and Averages",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "calculate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "计算求出",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "calculate"
+    },
+    {
+      "id": "w02",
+      "lemma": "probability",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "概率",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "probability"
+    },
+    {
+      "id": "w03",
+      "lemma": "spot",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "这里指位置、名次",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "spots"
+    },
+    {
+      "id": "w04",
+      "lemma": "solution",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "解题答案或办法",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "solution"
+    },
+    {
+      "id": "w05",
+      "lemma": "random",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "随机的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "random"
+    },
+    {
+      "id": "w06",
+      "lemma": "average",
+      "type": "word",
+      "pos": "n./v.",
+      "meaning_zh": "平均数；作动词是求平均",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "average"
+    },
+    {
+      "id": "w07",
+      "lemma": "shortcut",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "捷径、少走弯路的方法",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "shortcut"
+    },
+    {
+      "id": "w08",
+      "lemma": "value",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "数值",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00039",
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "surface": "value"
+    },
+    {
+      "id": "w09",
+      "lemma": "maximum",
+      "type": "word",
+      "pos": "n./adj.",
+      "meaning_zh": "最大值；或最大的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00048",
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "surface": "maximum"
+    },
+    {
+      "id": "w10",
+      "lemma": "consider",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "考虑、比较",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00053",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "surface": "consider"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "explanation_zh": "比较级 simpler 前可用 much 加强程度。",
+      "pattern": "much + 比较级"
+    },
+    {
+      "point_id": "L3-22",
+      "point_name": "原因与结果状语从句",
+      "curriculum_point_id": "L3-22",
+      "curriculum_point_name": "原因与结果状语从句",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "explanation_zh": "Since 在这里不是「自从」，而是引出原因。",
+      "pattern": "Since + 原因从句，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w06",
+        "w02",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w06",
+          "en": "average",
+          "zh": "平均数；作动词是求平均"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "probability",
+          "zh": "概率"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "shortcut",
+          "zh": "捷径、少走弯路的方法"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "maximum",
+          "zh": "最大值；或最大的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "几个数的平均值与其中最大数的关系是怎样的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "平均值不大于最大值"
+        },
+        {
+          "id": "B",
+          "text": "平均值一定更大"
+        },
+        {
+          "id": "C",
+          "text": "平均值一定严格更小"
+        },
+        {
+          "id": "D",
+          "text": "与最大值没有任何关系"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "平均数必须在最小值和最大值之间，也可以与端点相等。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "find a shortcut 在本课是哪种做法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "忽略规则随便选数"
+        },
+        {
+          "id": "B",
+          "text": "用更简短的方法求解"
+        },
+        {
+          "id": "C",
+          "text": "让题目的数字变得更大"
+        },
+        {
+          "id": "D",
+          "text": "按相反的顺序读字幕"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "shortcut 可指少走弯路的办法，平均值性质让我们不用逐个计算。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "最大值"
+        },
+        {
+          "id": "B",
+          "text": "等式"
+        },
+        {
+          "id": "C",
+          "text": "概率"
+        },
+        {
+          "id": "D",
+          "text": "端点"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "probability 表发生某事的可能性。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "probability",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "move to the final spot"
+        },
+        {
+          "id": "B",
+          "text": "pick the smallest value"
+        },
+        {
+          "id": "C",
+          "text": "wait for a certain result"
+        },
+        {
+          "id": "D",
+          "text": "pick someone at random"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声是 at random，意思是随机地。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Way up at the front, one of the three\nheads will pick someone at random,",
+        "answer": "pick someone at random",
+        "start_char": 49,
+        "end_char": 71
+      },
+      "clip": {
+        "start_ms": 112310,
+        "end_ms": 116410
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "the extreme values"
+        },
+        {
+          "id": "B",
+          "text": "the smaller averages"
+        },
+        {
+          "id": "C",
+          "text": "the exact places"
+        },
+        {
+          "id": "D",
+          "text": "the closest numbers"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原声 extreme values 指最大值和最小值。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "These three spots must contain\nthe extreme values—",
+        "answer": "the extreme values",
+        "start_char": 31,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 177360,
+        "end_ms": 181940
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：Of 4, 6 and 8, the ___ is 8.",
+      "options": [
+        {
+          "id": "A",
+          "text": "probability"
+        },
+        {
+          "id": "B",
+          "text": "maximum"
+        },
+        {
+          "id": "C",
+          "text": "average"
+        },
+        {
+          "id": "D",
+          "text": "shortcut"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "8 是最大值，选 maximum；平均数是6。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：This method is much ___ than calculating each position separately.",
+      "options": [
+        {
+          "id": "A",
+          "text": "simple"
+        },
+        {
+          "id": "B",
+          "text": "simplest"
+        },
+        {
+          "id": "C",
+          "text": "simpler"
+        },
+        {
+          "id": "D",
+          "text": "more simpler"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "much 可以加强比较级，simple 的比较级是 simpler。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：___ the three outcomes are equally likely, we can use a simple average.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Until"
+        },
+        {
+          "id": "B",
+          "text": "Although"
+        },
+        {
+          "id": "C",
+          "text": "Before"
+        },
+        {
+          "id": "D",
+          "text": "Since"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "两件事是因果关系：因为三种结果等可能，才能用简单平均。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "grammar_point_ids": [
+        "L3-22"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "average：平均数；作动词是求平均。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "average",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "average",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 average 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "平均数；作动词是求平均"
+        },
+        {
+          "id": "B",
+          "text": "计算求出"
+        },
+        {
+          "id": "C",
+          "text": "概率"
+        },
+        {
+          "id": "D",
+          "text": "这里指位置、名次"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "average：平均数；作动词是求平均。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "这是一个借用希腊神话人物创作的排队概率谜题。",
+    "cue_00002": "故事中出现波塞冬等神话角色。",
+    "cue_00003": "设定是冥界排队的人越来越多，",
+    "cue_00004": "宙斯让哈得斯选出一些亡灵返回人间。",
+    "cue_00005": "哈得斯排成一列，由神话中的三头犬刻耳柏洛斯随机选择。",
+    "cue_00006": "三个头之一被抽中，就选中排在相应位置的亡灵。",
+    "cue_00007": "被选中的那个可以返回人间。",
+    "cue_00008": "排在它前面的亡灵退出这轮，仍留在冥界。",
+    "cue_00009": "剩下的人依次前移，进入下一轮随机选择。",
+    "cue_00010": "模型假定每一轮三个结果各有三分之一的概率。",
+    "cue_00011": "每次只发生一种结果。",
+    "cue_00012": "故事中的你最后得知规则，",
+    "cue_00013": "队列刚好还有九十九个位置已被占用。",
+    "cue_00014": "题目限定你只能在开始时选择一次位置。",
+    "cue_00015": "在虚构故事里，赫尔墨斯突然出现。",
+    "cue_00016": "他愿意帮你选择队列中的位置。",
+    "cue_00017": "之后仍按同样的随机规则进行。",
+    "cue_00018": "他请你先想一想，",
+    "cue_00019": "怎样利用这些规则来比较各位置。",
+    "cue_00020": "选出概率最大的位置。",
+    "cue_00021": "这是虚构的数学游戏，并不是古代故事原有的规则。",
+    "cue_00022": "你会选哪里？",
+    "cue_00023": "【暂停视频，思考一下吧】",
+    "cue_00024": "【答案揭晓 3 】",
+    "cue_00025": "【答案揭晓 2 】",
+    "cue_00026": "【答案揭晓 1 】",
+    "cue_00027": "能算出每个位置获得指定结果的精确概率。",
+    "cue_00028": "是有可能的。",
+    "cue_00029": "也可以使用更简单的解题方法，",
+    "cue_00030": "不需要对百个位置逐个计算。",
+    "cue_00031": "先想象自己在前三名之后的一个位置。",
+    "cue_00032": "每轮队首随机出现三个可能结果之一，",
+    "cue_00033": "于是你会向前挪一格、两格或三格。",
+    "cue_00034": "在这三个情形都等可能时，",
+    "cue_00035": "当前位置最终成功的概率，",
+    "cue_00036": "就是前面三个紧邻位置成功概率的平均值。",
+    "cue_00037": "也就是说，你可以从中\n找到一个很大的捷径。",
+    "cue_00038": "平均数一定不小于被平均值的最小值，也不大于最大值。",
+    "cue_00039": "平均数不会高于最高值，",
+    "cue_00040": "也不会低于最低值。",
+    "cue_00041": "因此从第四位往后，任给一个位置，",
+    "cue_00042": "它前面的三个位置中，至少有一个不比它差。",
+    "cue_00043": "但在数值相等时，不一定严格更好。",
+    "cue_00044": "这一观察结果具有强大的力量。",
+    "cue_00045": "对前三名之外的位置，",
+    "cue_00046": "向前找至少不差的选择，比逐个从头算更直接。",
+    "cue_00047": "先把每三个相邻位置作为一组。",
+    "cue_00048": "加入的下一个概率是这三个的平均，因此不会超出已有最大值和最小值。",
+    "cue_00049": "继续往前追溯，最终到达队首。",
+    "cue_00050": "最小值和最大值就可以在最前面的三个位置里找到。",
+    "cue_00051": "后面由前三项不断求平均，不会突破两端。",
+    "cue_00052": "所以这个结论对整条队列成立。",
+    "cue_00053": "换句话说，这些就是\n我们需要思考的全部数值。",
+    "cue_00054": "第1位的概率较低。",
+    "cue_00055": "只有第一种结果让第1位直接成功，其他两种在这一轮排除第1位。",
+    "cue_00056": "成功概率为三分之一。",
+    "cue_00057": "第2位遇到第二种结果直接成功，",
+    "cue_00058": "第三种结果被排除；第一种结果则转为第1位。平均后是九分之四。",
+    "cue_00059": "第3位遇到第三种结果直接成功，",
+    "cue_00060": "其余两种会分别转为第2位、第1位。",
+    "cue_00061": "因此，第3位成功概率是三种等可能情形的平均：",
+    "cue_00062": "（1 + 4/9 + 1/3）÷ 3 = 16/27，约59.3%。",
+    "cue_00063": "更后的各位置概率逐渐接近一半，但并非每个位置都正好一半。",
+    "cue_00064": "为什么长期趋近一半？",
+    "cue_00065": "在足够长的队列模型中，每轮平均有一个位置达到题目目标。",
+    "cue_00066": "另外会有零个、一个或两个前方位置被排除。",
+    "cue_00067": "平均每轮也排除一个，因此成功与未成功的长期比例趋近一半。",
+    "cue_00068": "但靠比较前三个位置，可以确切选出更有利的一位。",
+    "cue_00069": "虚构故事在此继续展开。",
+    "cue_00070": "题目安排你在第3位。",
+    "cue_00071": "最优选择提高概率，不意味着结果一定会成功。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 915,
+  "grammar_reference_version": 1,
+  "reviewNotes": "核用户原双轨/BV/分P/CID，71EN/72ZH含署名，71对绝对轴。B2依据三值递推、等可能、概率与间接问句。题目原创的队列规则与古典神话人物分开，开场及结尾的虚构威胁、动作或角色行为不作为教学锚。逐项以分数复核前三概率、之后均值界限、长队趋近而不恒等于一半；不使用赌注或相关引导。希腊人物文献参照 Apollodorus Library 2.5.12，排队故事非古典文本。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "calculate",
+        "cefr": "B1",
+        "ipa": "/ˈkælkjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "计算求出",
+        "surface": "calculate",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "exact",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzækt/",
+        "pos": "adj.",
+        "meaning_zh": "精确的",
+        "surface": "exact",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑːbəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "概率",
+        "surface": "probability",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "spot",
+        "cefr": "A2",
+        "ipa": "/spɑːt/",
+        "pos": "n.",
+        "meaning_zh": "这里指位置、名次",
+        "surface": "spots",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "simpler",
+        "cefr": "A2",
+        "ipa": "/ˈsɪmplər/",
+        "pos": "adj.",
+        "meaning_zh": "更简单的",
+        "surface": "simpler",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "path",
+        "cefr": "A2",
+        "ipa": "/pæθ/",
+        "pos": "n.",
+        "meaning_zh": "路径；比喻解题办法",
+        "surface": "path",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "solution",
+        "cefr": "B1",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "解题答案或办法",
+        "surface": "solution",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "require",
+        "cefr": "B1",
+        "ipa": "/rɪˈkwaɪər/",
+        "pos": "v.",
+        "meaning_zh": "需要",
+        "surface": "requires",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "surprisingly",
+        "cefr": "B2",
+        "ipa": "/sərˈpraɪzɪŋli/",
+        "pos": "adv.",
+        "meaning_zh": "出人意料地",
+        "surface": "surprisingly",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "calculation",
+        "cefr": "B1",
+        "ipa": "/ˌkælkjəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "计算",
+        "surface": "calculation",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "imagine",
+        "cefr": "A2",
+        "ipa": "/ɪˈmædʒɪn/",
+        "pos": "v.",
+        "meaning_zh": "设想、想象",
+        "surface": "Imagine",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "anywhere",
+        "cefr": "A2",
+        "ipa": "/ˈeniwer/",
+        "pos": "adv.",
+        "meaning_zh": "任何一个地方",
+        "surface": "anywhere",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "random",
+        "cefr": "B1",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "随机的",
+        "surface": "random",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "forward",
+        "cefr": "A2",
+        "ipa": "/ˈfɔːrwərd/",
+        "pos": "adv.",
+        "meaning_zh": "向前",
+        "surface": "forward",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "space",
+        "cefr": "A2",
+        "ipa": "/speɪs/",
+        "pos": "n.",
+        "meaning_zh": "此处指一格、一个队列位置",
+        "surface": "spaces",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "equally",
+        "cefr": "B1",
+        "ipa": "/ˈiːkwəli/",
+        "pos": "adv.",
+        "meaning_zh": "同等地",
+        "surface": "equally",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "likely",
+        "cefr": "B1",
+        "ipa": "/ˈlaɪkli/",
+        "pos": "adj.",
+        "meaning_zh": "很可能的；equally likely 指等可能",
+        "surface": "likely",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "chance",
+        "cefr": "A2",
+        "ipa": "/tʃæns/",
+        "pos": "n.",
+        "meaning_zh": "某件事发生的机会",
+        "surface": "chance",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "wherever",
+        "cefr": "B1",
+        "ipa": "/werˈevər/",
+        "pos": "conj.",
+        "meaning_zh": "无论哪里；from wherever 引导起点",
+        "surface": "wherever",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "average",
+        "cefr": "B1",
+        "ipa": "/ˈævərɪdʒ/",
+        "pos": "n./v.",
+        "meaning_zh": "平均数；作动词是求平均",
+        "surface": "average",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "shortcut",
+        "cefr": "B1",
+        "ipa": "/ˈʃɔːrtkʌt/",
+        "pos": "n.",
+        "meaning_zh": "捷径、少走弯路的方法",
+        "surface": "shortcut",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "extreme",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstriːm/",
+        "pos": "n.",
+        "meaning_zh": "最小值和最大值这类端点",
+        "surface": "extremes",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "value",
+        "cefr": "A2",
+        "ipa": "/ˈvæljuː/",
+        "pos": "n.",
+        "meaning_zh": "数值",
+        "surface": "value",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "lower",
+        "cefr": "A2",
+        "ipa": "/ˈloʊər/",
+        "pos": "adj.",
+        "meaning_zh": "较低的",
+        "surface": "lower",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "whatever",
+        "cefr": "B1",
+        "ipa": "/wɑːtˈevər/",
+        "pos": "conj.",
+        "meaning_zh": "无论是什么",
+        "surface": "whatever",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːbəbli/",
+        "pos": "adv.",
+        "meaning_zh": "很可能；原片这里不是数学上一定严格变好",
+        "surface": "probably",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "observation",
+        "cefr": "B2",
+        "ipa": "/ˌɑːbzərˈveɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "观察得出的规律",
+        "surface": "observation",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "powerful",
+        "cefr": "B1",
+        "ipa": "/ˈpaʊərfəl/",
+        "pos": "adj.",
+        "meaning_zh": "有效的、作用很大的",
+        "surface": "powerful",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "wise",
+        "cefr": "B1",
+        "ipa": "/waɪz/",
+        "pos": "adj.",
+        "meaning_zh": "明智的",
+        "surface": "wise",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "trade",
+        "cefr": "B1",
+        "ipa": "/treɪd/",
+        "pos": "v.",
+        "meaning_zh": "交换",
+        "surface": "trade",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "ignore",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈnɔːr/",
+        "pos": "v.",
+        "meaning_zh": "暂时不考虑",
+        "surface": "ignore",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "trio",
+        "cefr": "B2",
+        "ipa": "/ˈtriːoʊ/",
+        "pos": "n.",
+        "meaning_zh": "三者组成的一组",
+        "surface": "trio",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "maximum",
+        "cefr": "B1",
+        "ipa": "/ˈmæksɪməm/",
+        "pos": "n./adj.",
+        "meaning_zh": "最大值；或最大的",
+        "surface": "maximum",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "contain",
+        "cefr": "A2",
+        "ipa": "/kənˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "包含",
+        "surface": "contain",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "entire",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtaɪər/",
+        "pos": "adj.",
+        "meaning_zh": "整个的",
+        "surface": "entire",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "line",
+        "cefr": "A1",
+        "ipa": "/laɪn/",
+        "pos": "n.",
+        "meaning_zh": "排成的一列",
+        "surface": "line",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "consider",
+        "cefr": "B1",
+        "ipa": "/kənˈsɪdər/",
+        "pos": "v.",
+        "meaning_zh": "考虑、比较",
+        "surface": "consider",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "odds",
+        "cefr": "B2",
+        "ipa": "/ɑːdz/",
+        "pos": "n.",
+        "meaning_zh": "口语常用来表示成功的可能性",
+        "surface": "odds",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "freed",
+        "cefr": "B1",
+        "ipa": "/friːd/",
+        "pos": "adj./v.",
+        "meaning_zh": "获释的；题目里是获得指定结果",
+        "surface": "freed",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "it's possible to calculate",
+        "school_level": "初中",
+        "explanation_zh": "可以算出；这里不代表必须逐个位置都算。",
+        "surface": "It’s possible to calculate",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "a path to the solution",
+        "school_level": "初中",
+        "explanation_zh": "得到答案的一种办法。",
+        "surface": "a much simpler path to the solution",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "little calculation",
+        "school_level": "初中",
+        "explanation_zh": "计算量很少；little 修饰不可数名词。",
+        "surface": "little calculation",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "at random",
+        "school_level": "初中",
+        "explanation_zh": "随机选择，而不是按固定顺序。",
+        "surface": "pick someone at random",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "move forward",
+        "school_level": "小学",
+        "explanation_zh": "向前移，数量由规则决定。",
+        "surface": "move forward",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "equally likely",
+        "school_level": "初中",
+        "explanation_zh": "每种情况的机会相同。",
+        "surface": "each is equally likely",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "the average of",
+        "school_level": "初中",
+        "explanation_zh": "后面说明用哪些值来求平均。",
+        "surface": "the average of the chances",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "in front of you",
+        "school_level": "小学",
+        "explanation_zh": "在你前面；这里指队列的位置。",
+        "surface": "in front of you",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "find a shortcut",
+        "school_level": "初中",
+        "explanation_zh": "找到算得更少但结果相同的解法。",
+        "surface": "find a huge shortcut",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "higher than the highest value",
+        "school_level": "初中",
+        "explanation_zh": "比最大值还高，平均值不会出现这种情况。",
+        "surface": "higher than the highest value",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "lower than the lowest",
+        "school_level": "初中",
+        "explanation_zh": "比最小值低，平均值也不可能如此。",
+        "surface": "lower than the lowest",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "at least as good",
+        "school_level": "初中",
+        "explanation_zh": "至少一样好，只能保证不差，不能保证严格更好。",
+        "surface": "is at least as good",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "trade your place for",
+        "school_level": "初中",
+        "explanation_zh": "拿自己的位置与另一个位置交换。",
+        "surface": "trade your place for one",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "for now",
+        "school_level": "小学",
+        "explanation_zh": "暂时先这样处理。",
+        "surface": "for now",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "think of them as",
+        "school_level": "初中",
+        "explanation_zh": "把几个对象作为一组来考虑。",
+        "surface": "think of them as a trio",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "and so on",
+        "school_level": "初中",
+        "explanation_zh": "以此类推。",
+        "surface": "and so on",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "keep going",
+        "school_level": "小学",
+        "explanation_zh": "继续往下做。",
+        "surface": "Keep going",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "contain the extreme values",
+        "school_level": "高中",
+        "explanation_zh": "包含最大和最小的可能概率。",
+        "surface": "contain the extreme values",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "in other words",
+        "school_level": "小学",
+        "explanation_zh": "换种方式概括刚才的意思。",
+        "surface": "In other words",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "give extra chances",
+        "school_level": "初中",
+        "explanation_zh": "给额外机会；这里依照规则指进入另一个状态。",
+        "surface": "give you extra chances",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "consider the exact probabilities",
+        "school_level": "高中",
+        "explanation_zh": "比较准确的概率，而不只是判断哪个较优。",
+        "surface": "consider the exact probabilities",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "sixteen out of twenty-seven",
+        "school_level": "初中",
+        "explanation_zh": "分数十六除以二十七，约59.3%。",
+        "surface": "16 out of 27",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "close to 60%",
+        "school_level": "初中",
+        "explanation_zh": "接近六成，并非正好六成。",
+        "surface": "close to 60%",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "tend to be close to",
+        "school_level": "高中",
+        "explanation_zh": "倾向接近，不代表所有位置都正好相等。",
+        "surface": "tend to be very close to",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "average out to",
+        "school_level": "高中",
+        "explanation_zh": "若把许多轮合起来看，平均达到某个水平。",
+        "surface": "averages out to one person",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "it 作形式主语",
+        "school_level": "初中",
+        "explanation_zh": "it’s possible to ... 把真正要做的动作放到后面。",
+        "surface": "It’s possible to calculate",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "there is 引出较简单的方法",
+        "school_level": "初中",
+        "explanation_zh": "there’s 接单数 path，表示有一条可走的解法。",
+        "surface": "there’s a much simpler path",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "much 修饰比较级",
+        "school_level": "初中",
+        "explanation_zh": "much simpler 表简单得多，不是把 much 当 very 在此使用。",
+        "surface": "much simpler path",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "that 从句修饰 path",
+        "school_level": "高中",
+        "explanation_zh": "that requires 说明前句的路径需要多少计算。",
+        "surface": "that requires surprisingly little calculation",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "imagine 后接动名词",
+        "school_level": "初中",
+        "explanation_zh": "imagine being 是设想自己处于某个位置。",
+        "surface": "Imagine being anywhere in line",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "will 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "you’ll 是 you will，指规则产生的下一步结果。",
+        "surface": "you’ll move forward",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "since 交代理由",
+        "school_level": "初中",
+        "explanation_zh": "since 在这里等于 because，因为三种情况等可能才取简单平均。",
+        "surface": "Since each is equally likely",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "from 后接 wherever 从句",
+        "school_level": "高中",
+        "explanation_zh": "wherever you started 说明从哪个起点开始都适用。",
+        "surface": "from wherever you started",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "each of 加复数名词",
+        "school_level": "初中",
+        "explanation_zh": "强调三个位置中的每一个。",
+        "surface": "each of the three spaces",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "must 表数学上的必然",
+        "school_level": "初中",
+        "explanation_zh": "must be 表一定在端点之内，不是命令人去做。",
+        "surface": "Averages must be on or between",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "never 加比较级和 than",
+        "school_level": "初中",
+        "explanation_zh": "在这些值的平均数中，永远不能高于最大值。",
+        "surface": "can never be higher than the highest value",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "whatever 表让步条件",
+        "school_level": "高中",
+        "explanation_zh": "无论当前值是多少，接着都能找到至少不差的相邻位置。",
+        "surface": "whatever your chances of survival are",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "as ... as ... 的同级比较",
+        "school_level": "初中",
+        "explanation_zh": "as good 省去对照的一方，at least 表至少等于。",
+        "surface": "is at least as good",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "wherever 引出位置让步",
+        "school_level": "高中",
+        "explanation_zh": "无论你在队列的哪个位置；只对前三名之外讨论前方三项递推。",
+        "surface": "wherever you are in line",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "it’d = it would",
+        "school_level": "初中",
+        "explanation_zh": "用来讨论假设情形下哪个选择明智。",
+        "surface": "it’d be wise to trade",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "Let's 加两个并列动词",
+        "school_level": "初中",
+        "explanation_zh": "ignore 与 think 共用 Let's，一起提出两个解题步骤。",
+        "surface": "Let’s ignore which for now and think",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "所有格代替重复名词",
+        "school_level": "高中",
+        "explanation_zh": "this trio’s 指这一组的最大值，不重复 value。",
+        "surface": "this trio’s",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "祈使句 + and + 结果",
+        "school_level": "初中",
+        "explanation_zh": "先给出处理办法，再说结果。",
+        "surface": "Keep going and you’ll reach",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "must contain 表确定推断",
+        "school_level": "初中",
+        "explanation_zh": "利用平均值范围，推出前三项一定包含全队列的端点。",
+        "surface": "must contain the extreme values",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "point_name": "关系从句省略宾语",
+        "school_level": "高中",
+        "explanation_zh": "we need to consider 修饰 all，宾语的位置留在 consider 后。",
+        "surface": "they’re all we need to consider",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "while 并列对比",
+        "school_level": "初中",
+        "explanation_zh": "句子比较不同随机结果。",
+        "surface": "while heads 1 and 2 both",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "did 加原形表强调",
+        "school_level": "高中",
+        "explanation_zh": "did want 中 did 强调假设，而不是讲以前想过。",
+        "surface": "If you did want to consider",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "close to 加具体数值",
+        "school_level": "初中",
+        "explanation_zh": "用约数表达16/27和60%的关系。",
+        "surface": "close to 60%",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "tend to 加原形",
+        "school_level": "初中",
+        "explanation_zh": "表示后面位置有接近一半的趋势，不是每个都一样。",
+        "surface": "tend to be very",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "for each 表一对一的比较尺度",
+        "school_level": "高中",
+        "explanation_zh": "描述长队模型里每一个成功位置相对平均剩下的数量。",
+        "surface": "for each one who gets freed",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      }
+    ]
+  }
+}
