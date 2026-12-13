@@ -222,6 +222,8 @@ test('Native movie subtitle discovery uses actual player manifest and distinguis
  assert.match(j,/String manifest=get\(url\);url=effectiveUrl/);
  assert.match(j,/已发现轨道但字幕正文读取失败/);
  assert.match(app,/function movieSubtitleLookupSheet\(/);
- assert.match(app,/确认该字幕版本与当前视频匹配/);
+ assert.match(app,/确认所选字幕与当前视频版本匹配/);
+ assert.match(app,/language:"both"/);
+ assert.match(app,/Promise\.allSettled\(selected\.map/);
  assert.match(app,/mediaType:tv\?"tv":"movie",season,episode/);
 });

@@ -32,7 +32,7 @@ test("media core is loaded once and before the app", () => {
 test("direct and Bilibili playback share one time-control path", () => {
   assert.doesNotMatch(app, /\bmediaMode\b/);
   assert.match(app, /function currentTime\(\)/);
-  assert.match(app, /!mediaPlaying&&currentTime\(\)>=c\.end_ms/);
+  assert.match(app, /!mediaPlaying&&currentTime\(\)>=shiftedRange\(c\.start_ms,c\.end_ms\)\[1\]\/1000/);
   assert.match(app, /biliFrame\.addEventListener\("load"/);
   assert.match(app, /bilibili_url:sourceUrl/);
   assert.match(app, /M\.mergeEnglishCues/);
