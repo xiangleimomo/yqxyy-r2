@@ -1,0 +1,86 @@
+/* A fixed 3:2 touch surface keeps the same physics on every viewport. */
+body[data-view=game][data-game=G09] { background:#10251f }
+[data-view=game][data-game=G09] #app { width:100%; max-width:1230px; padding:6px; margin:auto }
+[data-view=game][data-game=G09] #game-wallet { color:#c9dad0; background:none; border:0; box-shadow:none; margin:0; padding:1px 6px }
+[data-view=game][data-game=G09] .round-toolbar { margin:4px 0 }
+[data-view=game][data-game=G09] .play-panel { background:#16392a; border:1px solid #497157; padding:0; overflow:hidden }
+[data-view=game][data-game=G09] .gamebar { flex-direction:row; align-items:center; padding:6px 10px; color:#fff0be }
+[data-view=game][data-game=G09] .campaign-progress { margin:0; padding:0 10px 5px; background:none; border:0; color:#c6e1ce; font-size:11px }
+[data-view=game][data-game=G09] .stage { padding:10px; min-height:0; border:0; border-radius:0; background:radial-gradient(ellipse at top,#526238,#14291f 85%) }
+[data-view=game][data-game=G09] .arcade-screen { min-width:0; background:none; border:0; box-shadow:none }
+[data-view=game][data-game=G09] #arcade-canvas {
+  cursor:none; touch-action:none; background:url(../assets/v2/fruit-orchard.webp) center/100% 100% no-repeat,linear-gradient(#b1d7df,#a1b785,#70502f);
+}
+[data-view=game][data-game=G09] .arcade-dpad { display:none }
+[data-view=game][data-game=G09] #arcade-cover {
+  background:radial-gradient(ellipse at center,#132819ed,#15271ac7 54%,#171e1129); backdrop-filter:none;
+}
+[data-view=game][data-game=G09] #arcade-cover h2 { color:#fff8d0; margin:0 0 7px; text-shadow:0 2px 8px #281603 }
+[data-view=game][data-game=G09] #arcade-cover h2::before { content:"WORD SLICE"; color:#ffda85; margin-bottom:6px }
+[data-view=game][data-game=G09] #arcade-cover p { color:#ffffef; line-height:1.5; max-width:360px }
+[data-view=game][data-game=G09] #mission { padding:0; margin:0; border:0; background:none; min-height:0 }
+[data-view=game][data-game=G09] .fruit-task {
+  width:100%; padding:10px 12px; min-height:44px; background:linear-gradient(#f7dc92,#ecc471); border:1px solid #ffebb7;
+  overflow-wrap:anywhere; color:#302915; font-size:17px; line-height:1.35; box-shadow:0 2px #926841;
+}
+[data-view=game][data-game=G09] .word-reader {
+  margin:0; min-width:0; background:#0d211ded; border-color:#688569; color:#fff4c8; padding:10px; overflow:auto;
+}
+[data-view=game][data-game=G09] .word-reader-focus { font-size:14px; line-height:1.5; font-weight:500 }
+[data-view=game][data-game=G09] .word-reader-list { display:grid; grid-template-columns:minmax(0,1fr) }
+[data-view=game][data-game=G09] .word-reader-chip {
+  background:#193e30; border:1px solid #496850; gap:3px 9px; min-height:44px; color:#c6fcd1; text-align:left;
+}
+[data-view=game][data-game=G09] .word-reader-chip span { color:#edf6e8 }
+[data-view=game][data-game=G09] .arcade-controls { padding:0; margin:0 }
+[data-view=game][data-game=G09] .arcade-actions { display:grid; width:100%; grid-template-columns:1fr 1fr }
+[data-view=game][data-game=G09] .arcade-actions button {
+  background:linear-gradient(#34563a,#213d29); border:1px solid #73916b; min-height:44px;
+  color:#fcfcee; white-space:nowrap; box-shadow:0 2px #06150f;
+}
+[data-view=game][data-game=G09] :is(.stage .primary,.arcade-actions [data-key=" "]) {
+  grid-column:1/3; min-height:44px; color:#202b15; background:linear-gradient(#f4fbc2,#a9d36c);
+  box-shadow:0 2px #355321; border:1px solid #edffc1;
+}
+[data-view=game][data-game=G09] .stage :focus-visible { outline:3px solid #fff7af; outline-offset:-3px }
+[data-view=game][data-game=G09] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+[data-view=game][data-game=G09] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:25px auto }
+body[data-view=game][data-game=G09]:not(.mobile-game) .stage:has(canvas):not(:has(.result-banner)) {
+  display:grid; grid-template-columns:minmax(0,1fr) clamp(195px,22%,275px);
+  grid-template-rows:auto minmax(0,1fr) auto; gap:12px;
+}
+body[data-view=game][data-game=G09]:not(.mobile-game) .arcade-screen { grid-column:1; grid-row:1/4; align-self:center }
+body[data-view=game][data-game=G09]:not(.mobile-game) .word-reader { max-height:40vh }
+body.mobile-canvas[data-game=G09] .stage { padding:4px 4px 7px; gap:4px }
+body.mobile-canvas[data-game=G09] .fruit-task { padding:4px; font-size:14px }
+body.mobile-canvas[data-game=G09] .word-reader { padding:4px }
+body.mobile-canvas[data-game=G09] .word-reader-focus { font-size:13px; min-height:0; text-align:center }
+body.mobile-canvas[data-game=G09] .word-reader-list { display:none }
+@media(orientation:portrait) {
+  body.mobile-canvas[data-game=G09] .arcade-screen { background:radial-gradient(ellipse at center,#83925c,#102c20 88%) }
+  body.mobile-canvas[data-game=G09] .arcade-actions { grid-template-columns:repeat(3,1fr) }
+  body.mobile-canvas[data-game=G09] .arcade-actions [data-key=" "] { grid-column:auto }
+}
+@media(orientation:portrait) and (min-height:630px) {
+  body.mobile-canvas[data-game=G09] .word-reader-list {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; margin-top:4px; max-height:128px; overflow:auto;
+  }
+  body.mobile-canvas[data-game=G09] .word-reader-chip { line-height:1.2; padding:4px 6px; font-size:12px }
+}
+@media(orientation:landscape) {
+  body.mobile-canvas[data-game=G09] .stage:has(.arcade-screen) { grid-template-columns:minmax(0,1fr) 168px }
+  body.mobile-canvas[data-game=G09] .fruit-task { font-size:12px }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-view=game][data-game=G09] #app * { animation:none!important; transition:none!important }
+}
+@media(orientation:portrait) {
+  body.mobile-canvas[data-game=G09] .arcade-screen { isolation:isolate }
+  body.mobile-canvas[data-game=G09] .arcade-screen::before {
+    content:""; position:absolute; inset:-12px; z-index:-1; pointer-events:none;
+    background:linear-gradient(#1d371bbb,#0a2018cc),url(../assets/v2/fruit-orchard.webp) center/cover;
+    filter:blur(8px);
+  }
+  body.mobile-canvas[data-game=G09] #arcade-canvas { box-shadow:0 8px 22px #0b1a0fb3 }
+  body.mobile-canvas[data-game=G09] .kit-lite .arcade-screen::before { filter:none }
+}
