@@ -330,3 +330,26 @@ test('Browser keeps all 18 App rows, even when the old catalogue contains only A
  assert.equal(dub.length,2);assert.ok(dub.every(x=>x.englishDub&&!x.autoHandoff&&!x.webUnavailable));
  assert.equal(dub[0].label,'DUB HD-2');
 });
+
+test('Ordinary Android uses flat embed rows; only a matching formal lesson activates study modes',()=>{
+ const app=classroom('YQXYYAndroid/1.8.32');
+ const movie={id:'tmdb-movie-671',tmdbId:671,mediaType:'movie',directSources:[{url:'https://example.test/direct.mp4'}]},group={dynamicCategory:'animated'};
+ const ordinary=app.androidOrdinarySources(movie,group);
+ assert.equal(ordinary.length,13);
+ assert.deepEqual(Array.from(ordinary.slice(0,2),s=>s.label.slice(0,2)),['26','09']);
+ assert.ok(ordinary.every(s=>s.embedded&&!s.autoHandoff&&!s.playbackMode));
+ assert.equal(new Set(ordinary.map(s=>s.url)).size,13);
+ const dub=app.androidOrdinarySources({...movie,originalEmbedSources:[{label:'DUB HD-1',url:'https://example.test/dub1'},{label:'DUB HD-2',url:'https://example.test/dub2'}]},group);
+ assert.equal(dub.length,2);assert.equal(dub[0].label,'DUB HD-2');assert.ok(dub.every(s=>s.englishDub&&!s.autoHandoff));
+ assert.equal(app.activeMovieLesson(movie.id,movie.id,'#/movie/'+movie.id),null);
+ const route='#/movie/'+movie.id+'/vs-film-tmdb671-ep01',lesson={id:movie.id,route,pack:{course:{id:'vs-film-tmdb671-ep01'}}};
+ app.movieLesson=lesson;
+ assert.equal(app.activeMovieLesson(movie.id,movie.id,route),lesson);
+ assert.equal(app.activeMovieLesson(movie.id,movie.id,'#/movie/'+movie.id),null);
+ assert.equal(app.activeMovieLesson('another','another',route),null);
+ assert.match(js,/const productionSources=androidApp&&sharedLesson\?this.androidProductionSources/);
+ assert.match(js,/if\(ordinaryAndroid\)\{[\s\S]*?requestNativeHandoff=false;embeddedOnly=true/);
+ assert.match(js,/desktopWeb\|\|androidApp&&!!sharedLesson/);
+ assert.match(js,/handoffSource=production&&sharedLesson&&!embeddedOnly/);
+ assert.match(js,/directSources=production\|\|browserDub\|\|ordinaryAndroid\?\[\]/);
+});
