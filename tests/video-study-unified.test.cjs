@@ -208,7 +208,7 @@ test('Animation and movie Watch share the same portrait subtitle rows, not the o
  assert.match(app,/function renderSubs\(\)\{if\(phoneStudy\(\)\)return mobileRenderSubs\(\)/);
  assert.doesNotMatch(app,/function renderAnimationWatch\(/);
  assert.match(app,/if\(viewingMode\)tabs\.splice\(1\)/);
- assert.match(app,/if\(viewingMode\)return viewingSettingsSheet\(\)/);
+ assert.match(app,/if\(viewingMode\|\|movieContext\?\.sources\?\.length\)return viewingSettingsSheet\(\)/);
  assert.match(app,/animationListEnglish\(c,i\)/);
  assert.match(app,/animationContext\.openModule\(key\)/);
  assert.match(app,/if\(!viewingMode\)actions\.append\(mic\)/);
