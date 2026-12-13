@@ -780,5 +780,56 @@
     "en_count": 1550,
     "zh_count": 1276,
     "coverage": "reviewed_original_bilingual_dialogue_and_post_credit_scenes_independent_tracks"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb62211",
+    "episode_number": 1,
+    "segment_start_ms": 56600,
+    "segment_end_ms": 6223320,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-62211",
+    "course_id": "vs-tmdb-movie-62211-full-subtitle-source",
+    "task_id": "c8453fb0c74da4bef9d9e1adcddbefa10f09ebb1ce8e30216687b4e9ff2fbbfe",
+    "source_sha256": "501f265ff36c85de424e9dfe80032a59605cc952f2cf34ff24b77decb4b2e075",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "c8453fb0c74da4bef9d9e1adcddbefa10f09ebb1ce8e30216687b4e9ff2fbbfe",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-62211-full-subtitle-source",
+        "title_zh": "怪兽大学",
+        "title_en": "Monsters University",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+        "duration_seconds": 6224,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-62211"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/banvlynn.json",
+          "sha256": "3386deafbd2d410d1b72c80014a5f4eae0abb7326cba5f6fa2245d3e2b0dea48",
+          "count": 1849
+        },
+        "zh": {
+          "url": "https://u.pone.rs/yuohteer.json",
+          "sha256": "4ef4f68a847e1743ece79336be228db72441a5e4c4449589358c4257ea0e15f5",
+          "count": 1340
+        }
+      }
+    },
+    "en_count": 1849,
+    "zh_count": 1340,
+    "coverage": "reviewed_original_bilingual_dialogue_and_post_credit_scenes_independent_tracks"
   }
 ]
