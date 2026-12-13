@@ -837,5 +837,266 @@
         "end_char": 15
       }
     ]
+  },
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb324852-ep09/4ccb368daa016f744eec/course.json",
+  "enrichment_only": true,
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "yeah",
+        "cefr": "A1",
+        "ipa": "/jeə/",
+        "pos": "interj.",
+        "meaning_zh": "是啊、好；日常口语回应，比 yes 随意",
+        "surface": "Yeah",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "interj.",
+        "meaning_zh": "好、行；在快速回应时表示接受或准备结束话题",
+        "surface": "okay",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "wait",
+        "cefr": "A1",
+        "ipa": "/weɪt/",
+        "pos": "v.",
+        "meaning_zh": "等待、等候",
+        "surface": "Wait",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "here",
+        "cefr": "A1",
+        "ipa": "/hɪr/",
+        "pos": "adv.",
+        "meaning_zh": "在这里；常指说话人所处的位置",
+        "surface": "here",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "effort",
+        "cefr": "B1",
+        "ipa": "/ˈef.ɚt/",
+        "pos": "n.",
+        "meaning_zh": "付出的心力；台词夸张地在比较所付出的力气和结果",
+        "surface": "effort",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "lollipop",
+        "cefr": "A2",
+        "ipa": "/ˈlɑː.li.pɑːp/",
+        "pos": "n.",
+        "meaning_zh": "棒棒糖",
+        "surface": "lollipops",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "fun",
+        "cefr": "A1",
+        "ipa": "/fʌn/",
+        "pos": "adj.",
+        "meaning_zh": "有趣、好玩的；这是人物当时的看法，不是对剧情做法的赞同",
+        "surface": "fun",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "crazy",
+        "cefr": "A2",
+        "ipa": "/ˈkreɪ.zi/",
+        "pos": "adj.",
+        "meaning_zh": "太夸张、太离谱了；这里说事情，不应用来贬低人",
+        "surface": "crazy",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "Have a good one.",
+        "school_level": "初中",
+        "explanation_zh": "随意的道别，通常相当于「祝你接下来过得愉快」。这里的原中文字幕按语境处理为告辞，不是逐字翻译。",
+        "surface": "Have a good one.",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "wait for someone",
+        "school_level": "小学",
+        "explanation_zh": "wait for 后接等候的对象，可以用在约见等日常场合。",
+        "surface": "Wait for me here.",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "a lot of effort",
+        "school_level": "初中",
+        "explanation_zh": "表示费了不少心力；effort 在这里是不可数用法。",
+        "surface": "a lot of effort",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "a lot of effort for…",
+        "school_level": "高中",
+        "explanation_zh": "for 后举出结果，用来比较付出是否值得；只分析评价句型。",
+        "surface": "a lot of effort for two lollipops",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "be going to be fun",
+        "school_level": "初中",
+        "explanation_zh": "gonna 是 be going to 结构中 going to 的非正式发音写法，正式写作不用它。",
+        "surface": "gonna be fun",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "be back",
+        "school_level": "小学",
+        "explanation_zh": "说某人回来了；这句非常简短，具体是谁要看前后对白。",
+        "surface": "They're back!",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "All right.",
+        "school_level": "初中",
+        "explanation_zh": "这里是口语回应，可表示「好、行」或表示准备开始做点什么。",
+        "surface": "All right.",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "That was crazy!",
+        "school_level": "初中",
+        "explanation_zh": "感叹刚过去的事非常夸张；用作口语评价，不用来给别人贴标签。",
+        "surface": "that was crazy!",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "Tell me about it.",
+        "school_level": "高中",
+        "explanation_zh": "在对方先说某事很难或很激动之后，可表达「可不是嘛」。这里不是字面上要求对方重讲。",
+        "surface": "Tell me about it.",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "用动词原形引出祝愿",
+        "school_level": "小学",
+        "explanation_zh": "以 Have 开始，整句是约定俗成的祝愿语；不是在要求别人照做。",
+        "surface": "Have a good one.",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "动词原形与地点副词",
+        "school_level": "小学",
+        "explanation_zh": "wait 用原形，for me 说明等谁，here 说明在哪里。",
+        "surface": "Wait for me here.",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "现在进行时的特殊疑问句",
+        "school_level": "初中",
+        "explanation_zh": "What 后是 are、主语 you 和 doing，问眼下在做什么；本项只学问句。",
+        "surface": "What are you doing?",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "a lot of 加不可数名词",
+        "school_level": "初中",
+        "explanation_zh": "effort 说整体花的力气，所以用 a lot of，不用 many。",
+        "surface": "a lot of effort",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "数量词与复数形式",
+        "school_level": "小学",
+        "explanation_zh": "two 后放复数 lollipops，不用单数。",
+        "surface": "two lollipops",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "be going to 加动词原形",
+        "school_level": "初中",
+        "explanation_zh": "口语中常听到 going to 缩成 gonna，后面仍接 be 的原形。",
+        "surface": "this is gonna be fun",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "主语加 be 和副词表状态",
+        "school_level": "小学",
+        "explanation_zh": "They're 是 They are；back 表示已回来，所以不用再加 come。",
+        "surface": "They're back!",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "过去式 be 用于回顾及评价",
+        "school_level": "小学",
+        "explanation_zh": "was 把评价指向刚刚过去的事情。that 指此前谈到的事。",
+        "surface": "that was crazy!",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "从过去视角看接下来可能发生的事",
+        "school_level": "高中",
+        "explanation_zh": "thought 给出过去视角，were going to 说那时以为接下来会发生的事，未必成真。",
+        "surface": "I thought you were going to",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      }
+    ]
   }
 }
