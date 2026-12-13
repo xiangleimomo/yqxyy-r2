@@ -423,5 +423,56 @@
     "en_count": 1195,
     "zh_count": 1195,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb431580",
+    "episode_number": 1,
+    "segment_start_ms": 80414,
+    "segment_end_ms": 5193647,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-431580",
+    "course_id": "vs-tmdb-movie-431580-full-subtitle-source",
+    "task_id": "2455e9c5f44cabb08aa90fab498e878afb0f12d62b9b8f67fa78385a1be30f9c",
+    "source_sha256": "cacdcf5b0761d4ad18965c24d8e5a90e17a6fa4f326393a8804b445f5155f4c9",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "2455e9c5f44cabb08aa90fab498e878afb0f12d62b9b8f67fa78385a1be30f9c",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-431580-full-subtitle-source",
+        "title_zh": "雪人奇缘",
+        "title_en": "Abominable",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/20djTLqppfBx5WYA67Y300S6aPD.jpg",
+        "duration_seconds": 5194,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-431580"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/tpmncaak.json",
+          "sha256": "76e084a99acb13f4ebe4b68706886e8ff5f4abaf34d3c7a94fc73bc83ec084f2",
+          "count": 1084
+        },
+        "zh": {
+          "url": "https://u.pone.rs/kbughgcf.json",
+          "sha256": "bf4ddea860f0d9fd970c6e7ed072fa5bf443d2a640fe1687898a70fdbf669f1d",
+          "count": 1084
+        }
+      }
+    },
+    "en_count": 1084,
+    "zh_count": 1084,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
