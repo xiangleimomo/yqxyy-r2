@@ -1,5 +1,6 @@
 /* Lobby and page styling; all games still use their original start functions. */
 function arcadePreview(id) {
+  if (id === 'G13') return 'assets/v2/bowling-cover.webp';
   if (id === 'G12') return 'assets/v2/balloon-cover.webp';
   if (id === 'G11') return 'assets/v2/sort-cover.webp';
   if (id === 'G10') return 'assets/v2/fishing-cover.webp';
