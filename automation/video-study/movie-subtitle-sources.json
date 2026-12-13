@@ -168,5 +168,56 @@
     "en_count": 1989,
     "zh_count": 1989,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb109445",
+    "episode_number": 1,
+    "segment_start_ms": 3440,
+    "segment_end_ms": 6114960,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-109445",
+    "course_id": "vs-tmdb-movie-109445-full-subtitle-source",
+    "task_id": "c2e94d1a5e67f35caab34d8a6c8207359fd7ab05538fa419b699386d8c16b985",
+    "source_sha256": "7859d0cf81385c1d9248b3da50072e3d0dfd67196d13c63dc0e998aa31b95a5e",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "c2e94d1a5e67f35caab34d8a6c8207359fd7ab05538fa419b699386d8c16b985",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-109445-full-subtitle-source",
+        "title_zh": "冰雪奇缘",
+        "title_en": "Frozen",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+        "duration_seconds": 6115,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-109445"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/kpnvolqm.json",
+          "sha256": "b424bddd10f2d0dbea8b18f1cb729a20add45fbcc76889956b4efd8c20b6eba4",
+          "count": 1994
+        },
+        "zh": {
+          "url": "https://u.pone.rs/qageindu.json",
+          "sha256": "0fc2bac914b3ada6bbbcbd99097377c37899bf8a3d9e99ed18bf7be97d28d37c",
+          "count": 1994
+        }
+      }
+    },
+    "en_count": 1994,
+    "zh_count": 1994,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
