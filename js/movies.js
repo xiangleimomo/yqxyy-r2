@@ -147,25 +147,16 @@ window.MovieClassroom = {
     }).filter(Boolean));
   },
 
-  // Browser uses the same reviewed roster, but never advertises Android-only
-  // native extraction or WebView control. Only retain existing configured
-  // browser sources, ordered by the common provider numbers.
+  // The browser shares Android's exact numbered roster and group ordering.
+  // Do not intersect it with the legacy catalogue or deduplicate across modes.
+  // Browser capabilities are distinct from the configured playback mode.
   browserProductionSources(movie,group){
     const roster=this.androidProductionSources(movie,group,true);
     if(roster===null)return null;
-    if(roster.some(s=>s.englishDub))return roster.map(s=>({...s,playbackMode:"embed",autoHandoff:false,label:s.label}));
-    const configured=[...(movie.embeddedSources||[]),...(movie.originalEmbedSources||[]),...(movie.embedUrl?[{url:movie.embedUrl,label:movie.sourceLabel}]:[])];
-    const hostOf=value=>{try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.hostname:""}catch{return ""}};
-    const seen=new Set();
-    return [...roster.filter(s=>s.playbackMode==="protocol"),...roster.filter(s=>s.playbackMode==="webview")].flatMap(s=>{
-      const host=hostOf(s.url);
-      if(!host||seen.has(host))return [];
-      const existing=configured.find(x=>x.url===s.url)||configured.find(x=>hostOf(x.url)===host);
-      if(!existing)return [];
-      seen.add(host);
-      const mode=s.playbackMode==="protocol"?"protocol":"embed";
-      return [{...s,url:existing.url,autoHandoff:false,playbackMode:mode,label:s.label.replace(/ · (WebView控制|专用接口)$/,"")}];
-    });
+    return roster.map(s=>({...s,autoHandoff:false,
+      webUnavailable:s.playbackMode==="native",
+      webHint:s.playbackMode==="native"?"仅 App 支持原生切换":s.playbackMode==="webview"?"网页嵌入 · 通用联动待适配":""
+    }));
   },
 
   providerSource(provider,metadata,automatic=false){
@@ -575,11 +566,12 @@ window.MovieClassroom = {
       embeddedOnly=!requestNativeHandoff;
       sourceChoice='provider-'+providerIndex;transportChoice=requestNativeHandoff?'native-handoff':'embed-only';
     }
-    if(browserCurated&&transportChoice!=="cloud"&&transportChoice!=="dulo-direct"&&!/^direct-\d+$/.test(sourceChoice)){
-      if(providerIndex<0||providerIndex>=embeddedAlternatives.length){
+    if(browserCurated&&(browserDub||transportChoice!=="cloud"&&transportChoice!=="dulo-direct"&&!/^direct-\d+$/.test(sourceChoice))){
+      if(providerIndex<0||providerIndex>=embeddedAlternatives.length||embeddedAlternatives[providerIndex].webUnavailable){
         let saved=null;try{saved=JSON.parse(localStorage.getItem("yqx-web-movie-playback-mode")||"null")}catch{}
-        const preferred=browserDub?-1:embeddedAlternatives.findIndex(x=>x.playbackMode===saved?.mode&&x.number===saved?.number);
-        providerIndex=preferred>=0?preferred:0;
+        const preferred=browserDub?-1:embeddedAlternatives.findIndex(x=>!x.webUnavailable&&x.playbackMode===saved?.mode&&x.number===saved?.number);
+        const firstProtocol=embeddedAlternatives.findIndex(x=>!x.webUnavailable&&x.playbackMode==="protocol");
+        providerIndex=preferred>=0?preferred:firstProtocol>=0?firstProtocol:embeddedAlternatives.findIndex(x=>!x.webUnavailable);
       }
       requestNativeHandoff=false;embeddedOnly=true;sourceChoice='provider-'+providerIndex;transportChoice='embed-only';
     }
@@ -618,18 +610,19 @@ window.MovieClassroom = {
     // Logical provider/line identity, not short-lived resolved HLS tokens.
     const offsetSource=[sourceChoice,transportChoice,movie.sourceLabel||"",movie.playerMode||""].join("|");
     const sharedLesson=this.movieLesson?.route===location.hash&&[id,resourceId].includes(this.movieLesson.id)?this.movieLesson:null;
-    const switchProvider=(n)=>{if(generation!==this.generation)return;const chosen=embeddedAlternatives[n];if(!chosen)return;
+    const switchProvider=(n)=>{if(generation!==this.generation)return;const chosen=embeddedAlternatives[n];if(!chosen||chosen.webUnavailable)return;
       if((production||browserCurated)&&!chosen.englishDub){try{localStorage.setItem(browserCurated?"yqx-web-movie-playback-mode":"yqx-movie-playback-mode",JSON.stringify({mode:chosen.playbackMode,number:chosen.number}));}catch{}}
       this.cleanup();this.renderWatch(app,id,'provider-'+n,'embed-only').catch(()=>{});};
     const modeSources=(current,observed=()=> "待检测")=>embeddedAlternatives.map((s,n)=>({
       label:s.englishDub?s.label:s.label.replace(/ · (原生播放器|WebView控制|专用接口)$/,""),
       selected:n===current,mode:s.englishDub?"dub":s.playbackMode,
+      disabled:!!s.webUnavailable,hint:s.webHint||"",
       group:s.englishDub?"英配线路":s.playbackMode==="native"?"原生播放":s.playbackMode==="webview"?"通用交互":s.playbackMode==="embed"?"网页嵌入":"专用接口",
       capability:()=>s.playbackMode==="native"?"原生模式":observed(s.url,s.playbackMode),select:()=>switchProvider(n)
     }));
     // Full films and formal lessons use one subtitle workspace. The existing
     // browser guard remains mandatory; Android native handoff stays separate.
-    const webDirectRows=()=>directSources.map((s,n)=>({label:s.label,mode:"direct",group:"网页直链",selected:!embedded&&directIndex===n,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'direct-'+n,'auto').catch(()=>{});}}));
+    const webDirectRows=()=>directSources.map((s,n)=>({label:browserCurated?"网页直链 · "+s.label:s.label,mode:browserCurated?"native":"direct",group:browserCurated?"原生播放":"网页直链",selected:!embedded&&directIndex===n,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'direct-'+n,'auto').catch(()=>{});}}));
     if(embedded&&sourceUrl&&!requestNativeHandoff&&!classicWeb&&(desktopWeb||/YQXYYAndroid\//i.test(navigator.userAgent||''))){
       const child=document.createElement('iframe');child.className='video-study-frame';child.title='光影课堂 · 第三方字幕学习';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
       const switchTo=(choice,transport)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,choice,transport).catch(()=>{});};
@@ -690,7 +683,7 @@ window.MovieClassroom = {
       embedButton.after(cloudButton);
     }
     embedSources.forEach(source=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方备用 ${source.index+1}`;button.setAttribute('aria-pressed',String(embedded&&index===source.index));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,source.index===0?'backup':`backup-${source.index}`,'embed');};lines.append(button);});
-    embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方线路 ${n+1}`;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>switchProvider(n);lines.append(button);});
+    embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=(source.label||`第三方线路 ${n+1}`)+(source.webHint?" · "+source.webHint:"");button.disabled=!!source.webUnavailable;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>switchProvider(n);lines.append(button);});
     window.MediaShelf.bindCards(app);
     const report = (message, failed=false) => { if (generation !== this.generation) return; const status = document.getElementById('moviePlayerStatus'); if (status) { status.textContent = message; status.classList.toggle('failed', failed); } };
     if (embedded) {

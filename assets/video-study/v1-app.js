@@ -69,7 +69,7 @@ function setupWebMovieSource(){
 }
 function embedSourceSheet(){mobileSheet("播放源",body=>{
  const sources=movieContext?.sources||[];
- const modes=[["native","原生播放"],["webview","通用交互"],["direct","网页直链"],["protocol","专用接口"],["embed","网页嵌入"]].filter(([key])=>sources.some(x=>x.mode===key));
+ const modes=[["native","原生播放"],["webview","通用交互"],["protocol","专用接口"],["direct","网页直链"],["embed","网页嵌入"]].filter(([key])=>sources.some(x=>x.mode===key));
  const categorized=modes.length>0&&sources.every(x=>modes.some(([key])=>key===x.mode));
  let activeMode=sources.find(x=>x.selected)?.mode||modes[0]?.[0];
  function draw(){
@@ -81,7 +81,8 @@ function embedSourceSheet(){mobileSheet("播放源",body=>{
   }
   const visible=categorized?sources.filter(x=>x.mode===activeMode):sources;
   for(const x of visible){
-   const b=mobileSheetRow(x.label,x.selected?"当前线路":"",()=>{$("studySheet").close();x.select()});
+   const b=mobileSheetRow(x.label,x.selected?["当前线路",x.hint].filter(Boolean).join(" · "):x.hint||"",()=>{if(x.disabled)return;$("studySheet").close();x.select()});
+   b.disabled=!!x.disabled;
    if(x.selected)b.setAttribute("aria-current","true");body.append(b);
    if(x.native)body.append(mobileSheetRow(x.label+" · 原生模式","备用",()=>{$("studySheet").close();x.native()}));
   }

@@ -313,3 +313,20 @@ test('Clean full-film source selector uses three exclusive mode tabs, DUB stays 
  assert.match(study,/mobileSheetRow\("播放源",movieContext\.sources\.find/);
  assert.match(study,/function subtitleDiagnosticsSheet\(\).*embedStatusText\(\)/);
 });
+
+test('Browser keeps all 18 App rows, even when the old catalogue contains only AutoEmbed; native and WebView capabilities are not misrepresented',()=>{
+ const app=classroom('Mozilla/5.0 Chrome/120');
+ const movie={id:'tmdb-movie-671',tmdbId:671,mediaType:'movie',embeddedSources:[{url:'https://autoembed.me/movie/tmdb/671'}]};
+ const group={dynamicCategory:'animated'},shared=app.androidProductionSources(movie,group,true),rows=app.browserProductionSources(movie,group);
+ assert.equal(rows.length,18);
+ assert.deepEqual(Array.from(rows,x=>x.number),[26,9,26,9,2,3,10,14,15,30,2,3,4,12,15,16,22,37]);
+ assert.deepEqual(Array.from(rows,x=>x.playbackMode),Array.from(shared,x=>x.playbackMode));
+ assert.deepEqual(Array.from(rows,x=>x.url),Array.from(shared,x=>x.url));
+ assert.equal(new Set(Array.from(rows,x=>x.id)).size,18);
+ assert.ok(rows.every(x=>!x.autoHandoff));
+ assert.deepEqual(Array.from(rows.filter(x=>x.webUnavailable),x=>x.number),[26,9]);
+ assert.ok(rows.filter(x=>x.playbackMode==='webview').every(x=>x.webHint.includes('待适配')));
+ const dub=app.browserProductionSources({...movie,originalEmbedSources:[{label:'DUB HD-1',url:'https://example.test/dub1'},{label:'DUB HD-2',url:'https://example.test/dub2'}]},group);
+ assert.equal(dub.length,2);assert.ok(dub.every(x=>x.englishDub&&!x.autoHandoff&&!x.webUnavailable));
+ assert.equal(dub[0].label,'DUB HD-2');
+});
