@@ -1,0 +1,64 @@
+/* G22 · Glass Circuit. Court and practice controls. */
+body[data-view=game][data-game=G22] { background:#081627 }
+[data-view=game][data-game=G22] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G22] #game-wallet { margin:0; padding:1px 6px; color:#cfebe5; background:none; border:0; box-shadow:none }
+[data-view=game][data-game=G22] .play-panel { padding:0; overflow:hidden; background:#132c47; border-color:#537997 }
+[data-view=game][data-game=G22] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G22] .gamebar { padding:6px 10px; flex-direction:row; align-items:center; color:#ffecb8 }
+[data-view=game][data-game=G22] .campaign-progress { padding:0 10px 6px; background:none; border:0; margin:0; font-size:11px; color:#cae4de }
+[data-game=G22][data-view=game] .stage { min-height:0; padding:6px; gap:6px; background:linear-gradient(#0a153055,#0f15344d),url(../assets/v2/rink-arena.webp) center/cover }
+[data-game=G22] .arcade-screen { border:0; background:none; box-shadow:none; display:flex; align-items:center; justify-content:center; aspect-ratio:auto }
+[data-game=G22] #arcade-canvas { display:block; width:min(100%,74vh); max-width:100%; height:auto; aspect-ratio:6/5; border-radius:12px; touch-action:none; outline-offset:-2px; box-shadow:0 8px 20px #0a231f99,0 0 0 2px #b2f5ff7a }
+[data-game=G22][data-view=game] #mission {
+  display:flex; align-items:center; justify-content:space-between; gap:4px; flex:none;
+  border-radius:12px; padding:2px 8px; margin:0; background:#0b2243ec; border:1px solid #6da39177; color:#ffeba8; max-height:none; font-size:13px
+}
+[data-game=G22] .rink-status { flex:none; color:#bafcdf; font-size:12px }
+[data-game=G22][data-view=game] .rink-word {
+  flex:1; min-width:0; font-size:clamp(14px,1.8vw,18px); line-height:1.3; min-height:42px; max-height:64px; padding:3px; white-space:normal;
+  overflow-wrap:anywhere; overflow:auto; background:none; border:0; color:#ffebae; box-shadow:none; text-align:left
+}
+[data-game=G22][data-view=game] .arcade-controls { padding:4px; border-radius:14px; border:1px solid #9ec5935c; background:#0b1d40ed; margin:0; gap:7px; display:flex; justify-content:space-evenly; align-items:center }
+[data-game=G22] .arcade-controls button { min-height:44px; border-radius:12px; border:1px solid #91ccbd99; background:linear-gradient(#2b5575,#0e2845); color:#f5fff4; touch-action:none; padding:5px 10px; font-size:14px }
+[data-game=G22] .arcade-dpad button { color:#fff2c6; font-size:20px; font-weight:700; box-shadow:inset 0 1px 0 #ecffbd60,0 3px 0 #0a2225 }
+[data-game=G22] .arcade-controls button:active { background:#b8efd9; color:#143640 }
+[data-game=G22] .arcade-actions { display:flex; flex-wrap:wrap; gap:4px; align-items:center; justify-content:center }
+[data-game=G22] .arcade-cover { background:radial-gradient(#041d36fa,#061735c7); color:#fff1c7; border-radius:12px }
+[data-game=G22] .arcade-cover p { color:#e4fff1; max-width:400px }
+[data-game=G22] #arcade-start { background:linear-gradient(#fff3ba,#ebae55); color:#322a14; min-height:44px; border:0 }
+[data-game=G22] .stage:has(.result-banner)>:not(.result-banner) { display:none }
+[data-game=G22] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:16px auto; padding:18px; background:#0d3032f2 }
+body:not(.mobile-game)[data-game=G22] .stage:has(canvas):not(:has(.result-banner)) { display:grid; grid-template-columns:minmax(0,1fr) 174px; align-items:center; grid-template-rows:1fr 1fr; gap:12px; min-height:410px }
+body:not(.mobile-game)[data-game=G22] .arcade-screen { grid-area:1/1/3/2 }
+body:not(.mobile-game)[data-game=G22] #mission { grid-area:1/2; flex-direction:column; align-self:end; padding:12px }
+body:not(.mobile-game)[data-game=G22] .arcade-controls { grid-area:2/2; flex-direction:column; align-self:start; padding:12px }
+body.mobile-canvas[data-game=G22] .arcade-screen { background:none }
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G22] .arcade-actions { display:grid; grid-template-columns:1fr }
+}
+@media(orientation:landscape){
+  body.mobile-canvas[data-game=G22] .stage:has(.arcade-screen){ grid-template-columns:minmax(0,1fr) 195px; grid-template-rows:auto 1fr }
+  body.mobile-canvas[data-game=G22] #mission { flex-direction:column; padding:2px }
+  body.mobile-canvas[data-game=G22] .rink-word { min-height:34px; max-height:45px; line-height:1.2; text-align:center }
+  body.mobile-canvas[data-game=G22] .arcade-controls { gap:4px; padding:3px; max-height:100%; overflow:auto }
+  body.mobile-canvas[data-game=G22] .arcade-controls button { min-width:40px; min-height:40px; padding:3px 6px }
+}
+@media(prefers-reduced-motion:reduce){[data-game=G22] #app * { animation:none!important; transition:none!important }}
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G22] .stage { background-position:left center }
+}
+[data-game=G22] #arcade-canvas { cursor:grab; border-radius:5% }
+[data-game=G22] #arcade-canvas:active { cursor:grabbing }
+[data-game=G22] #score { border:1px solid #87e7e386; background:#102141; color:#bcffed }
+[data-game=G22] .arcade-actions [data-key=" "] { color:#143337; background:linear-gradient(#c7fff7,#62dfd1) }
+[data-game=G22] .arcade-actions [aria-disabled=true] { background:#19364e; color:#b2cccc }
+[data-game=G22] #arcade-cover { overflow:auto; max-height:100% }
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G22] .arcade-actions { grid-template-columns:repeat(2,minmax(0,1fr)); flex:1 }
+  body.mobile-canvas[data-game=G22] .arcade-actions [data-key=" "] { grid-column:1/-1 }
+  body.mobile-canvas[data-game=G22] .arcade-actions button { padding:4px 2px }
+}
+@media(orientation:landscape){
+  body.mobile-canvas[data-game=G22] .arcade-actions { flex-wrap:nowrap }
+  body.mobile-canvas[data-game=G22] .arcade-actions button { min-width:0; font-size:12px; padding:2px 5px }
+}
