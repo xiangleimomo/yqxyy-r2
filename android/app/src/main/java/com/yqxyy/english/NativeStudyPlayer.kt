@@ -170,8 +170,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 emit(JSONObject().put("event","direct_tracks").put("tracks",rows))
             }
             override fun onPlaybackStateChanged(state:Int){
-                if(token!=generation||state!=Player.STATE_READY||readyReported)return
-                if(!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
+                if(token!=generation||state!=Player.STATE_READY)return
+                if(!listening&&!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
                     p.pause();error("媒体没有可播放的视频轨道");return
                 }
                 if(englishDub){
@@ -182,8 +182,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     }
                     if(!english){p.pause();error("无法确认英文音轨，保留原英配线路");return}
                 }
-                readyReported=true
-                emit(JSONObject().put("event","ready").put("duration",p.duration))
+                if(!readyReported){readyReported=true;emit(JSONObject().put("event","ready").put("duration",p.duration))}
             }
             override fun onVideoSizeChanged(size:androidx.media3.common.VideoSize){
                 if(token==generation&&size.width>0&&size.height>0)emit(JSONObject().put("event","resolution").put("width",size.width).put("height",size.height))
@@ -345,7 +344,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     private fun setListening(enabled:Boolean){
         val p=player?:return
-        if(!trusted()||!mediaAllowed||p.playbackState!=Player.STATE_READY)return
+        if(!trusted()||!mediaAllowed||(enabled&&p.playbackState!=Player.STATE_READY))return
         if(enabled&&!p.currentTracks.isTypeSelected(C.TRACK_TYPE_AUDIO)){
             android.widget.Toast.makeText(activity,"当前没有可用音轨",android.widget.Toast.LENGTH_SHORT).show();return
         }

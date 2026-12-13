@@ -128,6 +128,11 @@ public final class PlayerActivity extends Activity {
         reveal();
       }
       @Override public void onPlaybackStateChanged(int state){
+        if(state==Player.STATE_READY&&listening&&!player.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)){
+          listening=false;listeningButton.setText("熏听");
+          player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,false).build());
+          Toast.makeText(PlayerActivity.this,"当前线路没有可用音轨，已恢复视频",Toast.LENGTH_SHORT).show();
+        }
         if(state==Player.STATE_READY&&!seekApplied){
           progressReady=true;
           seekApplied=true;
@@ -206,7 +211,7 @@ public final class PlayerActivity extends Activity {
   }
 
   private void toggleListening(){
-    if(player==null||player.getPlaybackState()!=Player.STATE_READY)return;
+    if(player==null||(!listening&&player.getPlaybackState()!=Player.STATE_READY))return;
     if(!listening&&!player.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)){
       Toast.makeText(this,"当前没有可用音轨",Toast.LENGTH_SHORT).show();return;
     }

@@ -187,7 +187,7 @@ public final class PlayerActivity extends Activity {
     player.addListener(new Player.Listener(){
       @Override public void onPlaybackStateChanged(int state){
         if(token!=generation)return;
-        if(state==Player.STATE_READY){ready=true;status.setVisibility(View.GONE);}
+        if(state==Player.STATE_READY){ready=true;status.setVisibility(View.GONE);if(listening&&!player.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)){listening=false;listeningButton.setText("熏听");player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,false).build());applyListeningMask();Toast.makeText(PlayerActivity.this,"当前线路没有可用音轨，已恢复视频",Toast.LENGTH_SHORT).show();}}
         else if(state==Player.STATE_ENDED)onFinished();
       }
       @Override public void onVideoSizeChanged(VideoSize size){
@@ -231,7 +231,7 @@ public final class PlayerActivity extends Activity {
     }else fail((firstEngineFailure.isEmpty()?"":"Media3："+firstEngineFailure+"\n")+(usingExo?"Media3 · ":"系统 · ")+reason+"。可按“线路”切换播放器或网页线路。");
   }
   private void toggleListening(){
-    if(!ready||(video==null&&exo==null))return;
+    if((!ready&&!listening)||(video==null&&exo==null))return;
     if(!listening&&exo!=null&&!exo.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)){
       Toast.makeText(this,"当前没有可用音轨",Toast.LENGTH_SHORT).show();return;
     }

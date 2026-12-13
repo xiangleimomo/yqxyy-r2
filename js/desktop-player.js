@@ -163,7 +163,7 @@ window.SFDesktopPlayer = {
 };
 
 // Plain, first-party HTML video fallbacks (no third-party iframe manipulation).
-document.addEventListener('click',event=>{
+if(typeof document!=='undefined')document.addEventListener('click',event=>{
   const button=event.target.closest?.('[data-sf-listen]');if(!button)return;
   const host=button.closest('.direct-video-panel,.local-video-panel,.movie-watch-frame');
   const player=host?.querySelector('video');
