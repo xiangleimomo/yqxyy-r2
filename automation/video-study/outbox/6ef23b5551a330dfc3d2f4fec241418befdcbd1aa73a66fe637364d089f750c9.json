@@ -1,0 +1,994 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "6ef23b5551a330dfc3d2f4fec241418befdcbd1aa73a66fe637364d089f750c9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb127380-ep08",
+      "title_zh": "多莉试着讲起自己的家人",
+      "title_en": "Dory Tries to Talk About Her Family",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3UVe8NL1E2ZdUZ9EDLKGJY5UzE.jpg",
+      "duration_seconds": 639,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-127380"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mlmrjqox.json",
+        "sha256": "6011c13a5aa243c24353dda9b7ac4d56b340153cb55f8ae17d7e377de15741e2",
+        "count": 13
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ucwabzpa.json",
+        "sha256": "dddd39fa78dd7f169dcb2475008119e5047de7f8413b860a5083c714d547178b",
+        "count": 13
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "6ef23b5551a330dfc3d2f4fec241418befdcbd1aa73a66fe637364d089f750c9",
+  "course_id": "vs-film-tmdb127380-ep08",
+  "source_sha256": "54623b0f53fea945d2a342f46bc4b9cfb4bdc5f6d52f3f88a1a369f11f77ae77",
+  "title_zh": "多莉试着讲起自己的家人",
+  "title_en": "Dory Tries to Talk About Her Family",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "help",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "帮助。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "help"
+    },
+    {
+      "id": "w02",
+      "lemma": "forget",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "忘记。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "forget"
+    },
+    {
+      "id": "w03",
+      "lemma": "again",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "又一次；说话人问是否又忘了。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "again"
+    },
+    {
+      "id": "w04",
+      "lemma": "remember",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "记得、想得起来。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "remember"
+    },
+    {
+      "id": "w05",
+      "lemma": "family",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "家人；家庭的组成并不只限于某一种形式。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "family"
+    },
+    {
+      "id": "w06",
+      "lemma": "question",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "问题，需要有人回答的询问。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "question"
+    },
+    {
+      "id": "w07",
+      "lemma": "sense",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "道理；在 make sense 里指能解释得通。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "sense"
+    },
+    {
+      "id": "w08",
+      "lemma": "somewhere",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "某个地方，具体地点没有说。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "somewhere"
+    },
+    {
+      "id": "w09",
+      "lemma": "name",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "名字。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "names"
+    },
+    {
+      "id": "w10",
+      "lemma": "even",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "甚至，再加一层较难预料的情况。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "even"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "Did 已表过去时，后跟动词原形 forget。",
+      "pattern": "Did + 主语 + 动词原形？"
+    },
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "were talking 表问话前正在讨论的事。",
+      "pattern": "was/were + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w06",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "help",
+          "zh": "帮助。"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "family",
+          "zh": "家人；家庭的组成并不只限于某一种形式。"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "question",
+          "zh": "问题，需要有人回答的询问。"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "name",
+          "zh": "名字。"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Can I help you? 表示说话者想做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "主动询问对方是否需要帮助"
+        },
+        {
+          "id": "B",
+          "text": "请对方介绍名字"
+        },
+        {
+          "id": "C",
+          "text": "告诉对方马上离开"
+        },
+        {
+          "id": "D",
+          "text": "请对方帮自己做事"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Can I help you? 是我主动问能不能帮你。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "多莉用什么话回应同学的问题？",
+      "options": [
+        {
+          "id": "A",
+          "text": "这个问题不对"
+        },
+        {
+          "id": "B",
+          "text": "问得好"
+        },
+        {
+          "id": "C",
+          "text": "我只想说再见"
+        },
+        {
+          "id": "D",
+          "text": "请不要再问"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Good question 是肯定对方问得好。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "某个地方"
+        },
+        {
+          "id": "B",
+          "text": "所有地方"
+        },
+        {
+          "id": "C",
+          "text": "没有地方"
+        },
+        {
+          "id": "D",
+          "text": "就在这里"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "somewhere 指某个还没有明确说出的地方。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "somewhere",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "among"
+        },
+        {
+          "id": "B",
+          "text": "again"
+        },
+        {
+          "id": "C",
+          "text": "away"
+        },
+        {
+          "id": "D",
+          "text": "along"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "again 表示“又一次”。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm sorry. Did I forget again?\nYou see, I suffer from--",
+        "answer": "again",
+        "start_char": 24,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 606280,
+        "end_ms": 608960
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "games"
+        },
+        {
+          "id": "B",
+          "text": "names"
+        },
+        {
+          "id": "C",
+          "text": "aims"
+        },
+        {
+          "id": "D",
+          "text": "nights"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "names 指名字。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I may not remember their names\nand what they look like.",
+        "answer": "names",
+        "start_char": 25,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 624800,
+        "end_ms": 627080
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Now that you have explained the last step, the instructions make ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "sense"
+        },
+        {
+          "id": "B",
+          "text": "family"
+        },
+        {
+          "id": "C",
+          "text": "even"
+        },
+        {
+          "id": "D",
+          "text": "again"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "make sense 是“说得通”。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Did I ___ my notebook on the desk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "left"
+        },
+        {
+          "id": "B",
+          "text": "leaving"
+        },
+        {
+          "id": "C",
+          "text": "leave"
+        },
+        {
+          "id": "D",
+          "text": "leaves"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "did 后面用原形 leave。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "What ___ you talking about when I walked in?",
+      "options": [
+        {
+          "id": "A",
+          "text": "did"
+        },
+        {
+          "id": "B",
+          "text": "was"
+        },
+        {
+          "id": "C",
+          "text": "were"
+        },
+        {
+          "id": "D",
+          "text": "are"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "过去进行时主语 you 配 were talking。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "remember：记得、想得起来。。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "remember",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "remember",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 remember 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "记得、想得起来。"
+        },
+        {
+          "id": "B",
+          "text": "帮助。"
+        },
+        {
+          "id": "C",
+          "text": "忘记。"
+        },
+        {
+          "id": "D",
+          "text": "又一次；说话人问是否又忘了。"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "remember：记得、想得起来。。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-127380",
+  "series_id": "film-tmdb127380",
+  "series_title_zh": "海底总动员2：多莉去哪儿",
+  "series_title_en": "Finding Dory",
+  "episode_number": 8,
+  "segment_start_ms": 604000,
+  "segment_end_ms": 638560,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "help",
+        "cefr": "A1",
+        "ipa": "/help/",
+        "pos": "v.",
+        "meaning_zh": "帮助。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "help"
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "forget"
+      },
+      {
+        "lemma": "again",
+        "cefr": "A1",
+        "ipa": "/əˈɡen/",
+        "pos": "adv.",
+        "meaning_zh": "又一次；说话人问是否又忘了。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "again"
+      },
+      {
+        "lemma": "remember",
+        "cefr": "A1",
+        "ipa": "/rɪˈmembər/",
+        "pos": "v.",
+        "meaning_zh": "记得、想得起来。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "remember"
+      },
+      {
+        "lemma": "family",
+        "cefr": "A1",
+        "ipa": "/ˈfæməli/",
+        "pos": "n.",
+        "meaning_zh": "家人；家庭的组成并不只限于某一种形式。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "family"
+      },
+      {
+        "lemma": "question",
+        "cefr": "A1",
+        "ipa": "/ˈkwestʃən/",
+        "pos": "n.",
+        "meaning_zh": "问题，需要有人回答的询问。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "question"
+      },
+      {
+        "lemma": "some",
+        "cefr": "A1",
+        "ipa": "/sʌm/",
+        "pos": "det.",
+        "meaning_zh": "一些，指其中一部分。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "some"
+      },
+      {
+        "lemma": "because",
+        "cefr": "A1",
+        "ipa": "/bɪˈkɔːz/",
+        "pos": "conj.",
+        "meaning_zh": "因为；后面准备引出原因。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "because"
+      },
+      {
+        "lemma": "sense",
+        "cefr": "A2",
+        "ipa": "/sens/",
+        "pos": "n.",
+        "meaning_zh": "道理；在 make sense 里指能解释得通。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "sense"
+      },
+      {
+        "lemma": "somewhere",
+        "cefr": "A2",
+        "ipa": "/ˈsʌmwer/",
+        "pos": "adv.",
+        "meaning_zh": "某个地方，具体地点没有说。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "somewhere"
+      },
+      {
+        "lemma": "everyone",
+        "cefr": "A1",
+        "ipa": "/ˈevriwʌn/",
+        "pos": "pron.",
+        "meaning_zh": "每个人；这里是角色自己的说法。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Everyone"
+      },
+      {
+        "lemma": "name",
+        "cefr": "A1",
+        "ipa": "/neɪm/",
+        "pos": "n.",
+        "meaning_zh": "名字。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "names"
+      },
+      {
+        "lemma": "even",
+        "cefr": "A2",
+        "ipa": "/ˈiːvən/",
+        "pos": "adv.",
+        "meaning_zh": "甚至，再加一层较难预料的情况。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "even"
+      },
+      {
+        "lemma": "ever",
+        "cefr": "A2",
+        "ipa": "/ˈevər/",
+        "pos": "adv.",
+        "meaning_zh": "在任何时候；这里在否定可能性的句子中加强语气。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "ever"
+      },
+      {
+        "lemma": "mommy",
+        "cefr": "A1",
+        "ipa": "/ˈmɑːmi/",
+        "pos": "n.",
+        "meaning_zh": "妈妈，儿童用语；复数把 y 改为 ies。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "Mommies"
+      },
+      {
+        "lemma": "daddy",
+        "cefr": "A1",
+        "ipa": "/ˈdædi/",
+        "pos": "n.",
+        "meaning_zh": "爸爸，儿童用语。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "daddies"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "can I help you",
+        "school_level": "小学",
+        "explanation_zh": "主动问别人是否需要自己的帮助。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Can I help you"
+      },
+      {
+        "expression": "I'm sorry",
+        "school_level": "小学",
+        "explanation_zh": "对刚才造成的打扰或误会表示抱歉。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "I'm sorry"
+      },
+      {
+        "expression": "you see",
+        "school_level": "初中",
+        "explanation_zh": "引出接下来要解释的原因或背景，不是说对方看见了东西。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "You see"
+      },
+      {
+        "expression": "good question",
+        "school_level": "小学",
+        "explanation_zh": "先肯定别人问得好，给接下来的解释做准备。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Good question"
+      },
+      {
+        "expression": "make sense",
+        "school_level": "初中",
+        "explanation_zh": "说得通、合乎道理；不是 make 加具体物品。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "make sense"
+      },
+      {
+        "expression": "come from somewhere",
+        "school_level": "小学",
+        "explanation_zh": "原来来自某个地方，地点尚未说清。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "come from somewhere"
+      },
+      {
+        "expression": "right",
+        "school_level": "小学",
+        "explanation_zh": "放在句尾作简短追问，试着请对方认同。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Right"
+      },
+      {
+        "expression": "what someone looks like",
+        "school_level": "初中",
+        "explanation_zh": "谈某人的外貌长什么样，不是问像另一个具体的人。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "what they look like"
+      },
+      {
+        "expression": "be able to",
+        "school_level": "初中",
+        "explanation_zh": "有能力做到、能做到；后面跟动作。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "be able to"
+      },
+      {
+        "expression": "talk about",
+        "school_level": "小学",
+        "explanation_zh": "谈论某个主题或人物。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "talking about"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Can I 加动词原形主动提议",
+        "school_level": "小学",
+        "explanation_zh": "Can I help you 是主动提出帮助，而不是要求别人帮自己。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Can I help you"
+      },
+      {
+        "point_name": "did 加原形形成过去问句",
+        "school_level": "初中",
+        "explanation_zh": "过去时由 Did 承担，forget 保持原形。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Did I forget again"
+      },
+      {
+        "point_name": "can 加原形说能做到的事",
+        "school_level": "小学",
+        "explanation_zh": "can 后的 remember 不加 s 或 to，讲人物自己认为能记起的内容。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I can remember"
+      },
+      {
+        "point_name": "because 后的原因可以被停顿打断",
+        "school_level": "初中",
+        "explanation_zh": "片中 because well... 显示她一边想一边说，未立刻给出完整原因。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "some things because well"
+      },
+      {
+        "point_name": "like 作举例提示",
+        "school_level": "初中",
+        "explanation_zh": "口语用 Like 引出一个例子，后面还可插入 um 表犹豫。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Like, um, I have a family"
+      },
+      {
+        "point_name": "must have 加过去分词表过去推测",
+        "school_level": "高中",
+        "explanation_zh": "她根据眼下线索推想自己一定来自某个地方，不是在回忆确切地点。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "I must have come from somewhere"
+      },
+      {
+        "point_name": "everyone 作单数主语",
+        "school_level": "初中",
+        "explanation_zh": "everyone 虽指许多人，语法上用单数 has。例句是影片里的角色发言。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Everyone has a family"
+      },
+      {
+        "point_name": "may not 表不确定而非禁止",
+        "school_level": "初中",
+        "explanation_zh": "may not remember 是“可能不记得”，并不表示不允许记得。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "I may not remember their names"
+      },
+      {
+        "point_name": "what 宾语从句用陈述语序",
+        "school_level": "高中",
+        "explanation_zh": "what they look like 是 remember 的内容，they 在 look 前。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "what they look like"
+      },
+      {
+        "point_name": "may not even be able to 表更低的把握",
+        "school_level": "高中",
+        "explanation_zh": "may not 是不确定性，even 加强语气，be able to 后接 find 原形。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "I may not even be able to ever find them again"
+      },
+      {
+        "point_name": "过去进行时询问前一刻的话题",
+        "school_level": "初中",
+        "explanation_zh": "were we talking about 指刚才正在谈的话题；about 留在句末。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "What were we talking about"
+      },
+      {
+        "point_name": "why 问原因而非内容",
+        "school_level": "初中",
+        "explanation_zh": "what 问“在谈什么”，why 问“为什么谈”；are we talking 表正在谈。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "Why are we talking about"
+      }
+    ]
+  }
+}
