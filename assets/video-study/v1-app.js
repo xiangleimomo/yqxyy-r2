@@ -226,43 +226,83 @@ function offsetControls(body,redraw){
  body.append(button("恢复默认",()=>{changeSubtitleOffset(0);redraw()}),note("正值延后字幕，负值提前；同一影片同一线路的分集共享偏移，其他课程独立保存。"));
 }
 function offsetSheet(){mobileSheet("字幕偏移",body=>{function draw(){body.replaceChildren();offsetControls(body,draw)}draw()})}
-function subtitleDiagnosticsSheet(){mobileSheet("字幕检测记录",body=>{body.append(note(trackStatus()));if(movieContext?.movieResourceId){body.append(note("电影资源ID："+movieContext.movieResourceId),note(movieSubtitleMessage||"尚未读取整片字幕"),button("重新读取已有整片字幕",()=>{$("studySheet").close();void loadPublishedMovieSubtitles(course)}));}for(const x of nativeTextTracks)body.append(note("ExoPlayer: "+[x.language,x.name,x.mime].filter(Boolean).join(" · ")));for(const x of subtitleDiagnostics)body.append(note([x.language,x.name,x.status,x.count].filter(Boolean).join(" · ")));if(!nativeTextTracks.length&&!subtitleDiagnostics.length)body.append(note("尚未取得轨道检测结果"));body.append(note("M3U8 媒体分片本身可能没有独立字幕；内嵌 CC 也不一定能导出完整时间轴。"),button("重新检测字幕",()=>{$("studySheet").close();requestNativeTracks()}),button("导入字幕文件",()=>{$("studySheet").close();$("sources").open=true;$("subtitleFile").click()}));if(movieContext)body.append(button("查找外挂英文字幕",movieSubtitleLookupSheet));})}
+function subtitleDiagnosticsSheet(){mobileSheet("字幕检测记录",body=>{body.append(note(trackStatus()));if(movieContext?.movieResourceId){body.append(note("电影资源ID："+movieContext.movieResourceId),note(movieSubtitleMessage||"尚未读取整片字幕"),button("重新读取已有整片字幕",()=>{$("studySheet").close();void loadPublishedMovieSubtitles(course)}));}for(const x of nativeTextTracks)body.append(note("ExoPlayer: "+[x.language,x.name,x.mime].filter(Boolean).join(" · ")));for(const x of subtitleDiagnostics)body.append(note([x.language,x.name,x.status,x.count].filter(Boolean).join(" · ")));if(!nativeTextTracks.length&&!subtitleDiagnostics.length)body.append(note("尚未取得轨道检测结果"));body.append(note("M3U8 媒体分片本身可能没有独立字幕；内嵌 CC 也不一定能导出完整时间轴。"),button("重新检测字幕",()=>{$("studySheet").close();requestNativeTracks()}),button("导入字幕文件",()=>{$("studySheet").close();$("sources").open=true;$("subtitleFile").click()}));if(movieContext)body.append(button("查找外挂中英文字幕",movieSubtitleLookupSheet));})}
 function movieSubtitleLookupSheet(){
  if(!movieContext)return;
- mobileSheet("查找外挂英文字幕",body=>{
-  const meta=movieContext.subtitleLookup||{},title=el("input"),year=el("input"),results=el("div","row"),status=note("请核对影片、季集及字幕版本，只使用获准的字幕。");
+ mobileSheet("查找外挂中英文字幕",body=>{
+  const meta=movieContext.subtitleLookup||{},title=el("input"),year=el("input"),results=el("div"),status=note("选择与当前片源匹配的字幕版本。已有字幕默认保留。");
   title.value=meta.query||"";title.placeholder="英文片名或 IMDb 编号";title.setAttribute("aria-label","片名 / IMDb 编号");
   year.type="number";year.min="1900";year.max="2100";year.value=meta.year||"";year.placeholder="年份（选填）";year.setAttribute("aria-label","年份");
   const tv=meta.mediaType==="tv",season=Number(meta.season),episode=Number(meta.episode);
   if(tv&&(!Number.isSafeInteger(season)||season<1||!Number.isSafeInteger(episode)||episode<1)){body.append(note("缺少可靠季集信息，请手动导入字幕。"));return}
-  const target=course;
+  const target=course,source=course.media?.video_url,context=movieContext;
+  const current=()=>course===target&&course.media?.video_url===source&&movieContext===context&&results.isConnected&&$("studySheet").open;
+  const native=/YQXYYAndroid\//i.test(navigator.userAgent||"")&&window.VSSubtitleLookup;
+  const nativeApi=native?window.VSSubtitleLookup.createPublicSubtitles(async r=>{if(!r.ok)throw Error("字幕服务 HTTP "+r.status);return r.text()},(url,options)=>fetch("/.netlify/functions/native-subtitle-fetch?url="+encodeURIComponent(url),{signal:options.signal,cache:"no-store"}),{clean:v=>String(v||"").replace(/<[^>]*>/g,"").trim(),normalize:v=>String(v||"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,""),toVtt:v=>v}):null;
   const api=async payload=>{
+   if(nativeApi)return nativeApi(payload);
    const response=await fetch("/.netlify/functions/source-explorer-api",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:AbortSignal.timeout(20000)});
    const data=await response.json();if(!response.ok||data.error)throw Error(data.error||"字幕服务暂不可用");return data;
   };
-  let request=0;
+  let request=0,busy=false;
+  const present=lang=>target.sourceTracks?.[lang]?.length||target.subtitles?.filter(c=>c[lang]).length||0;
+  const searchButton=button("同时查找中英文字幕",()=>search());
   async function search(imdbId){
-   const serial=++request;results.replaceChildren();status.textContent="正在查找匹配版本…";
+   if(busy)return;
+   const serial=++request;results.replaceChildren();status.textContent="正在查找中英文字幕版本…";searchButton.disabled=true;
    try{
-    const query=title.value.trim();if(!query&&!imdbId)throw Error("请输入片名");
-    const data=await api({action:"subtitles",query,year:year.value||undefined,imdbId,mediaType:tv?"tv":"movie",season,episode});
-    if(serial!==request||course!==target||!results.isConnected)return;
-    status.textContent=data.message||"请选择与当前片源匹配的字幕版本。";
+    const query=title.value.trim()||imdbId;if(!query)throw Error("请输入片名");
+    const data=await api({action:"subtitles",query,year:year.value||undefined,imdbId,language:"both",mediaType:tv?"tv":"movie",season,episode});
+    if(serial!==request||!current())return;
+    status.textContent=data.message||"请选择同一影片版本的中英文字幕。";
     for(const film of data.films||[])results.append(button(film.name+" · "+film.year,()=>search(film.id)));
-    for(const file of data.list||[])results.append(button(file.label||"英文字幕",async()=>{
-     if(!confirm("确认该字幕版本与当前视频匹配，并且你有权使用该字幕？"))return;
-     const current=++request;status.textContent="正在读取所选字幕…";
+    if(data.films?.length)return;
+    const picks={},choices={};
+    for(const [lang,label] of [["en","英文字幕"],["zh","中文字幕"]]){
+     const files=(data.list||[]).filter(f=>(f.language||"en")===lang);
+     choices[lang]=files;const select=el("select"),wrap=el("label");select.setAttribute("aria-label",label);
+     const keep=el("option","",present(lang)?"保留现有 "+present(lang)+" 句":"暂不加载");keep.value="";select.append(keep);
+     files.forEach((file,i)=>{const opt=el("option","",file.label||label+" "+(i+1));opt.value=String(i);select.append(opt)});
+     if(!present(lang)&&files.length)select.value="0";
+     select.style.width="100%";wrap.append(el("strong","",label+" · "+files.length+" 个版本"),select);results.append(wrap);
+     picks[lang]=select;
+    }
+    if(!choices.en.length&&!choices.zh.length)return;
+    const load=button("加载所选中英文字幕",async()=>{
+     if(busy||!current())return;
+     const selected=["en","zh"].filter(lang=>picks[lang].value!=="").map(lang=>[lang,choices[lang][Number(picks[lang].value)]]);
+     if(!selected.length){status.textContent="未选择新的字幕；已保留现有字幕。";return}
+     if(!confirm("确认所选字幕与当前视频版本匹配，并且你有权使用这些字幕？"))return;
+     busy=true;load.disabled=true;searchButton.disabled=true;const serial=++request;status.textContent="正在并行读取所选字幕…";
      try{
-      const result=await api({action:"subtitle-download",fileId:file.id,provider:file.provider,imdbId:file.imdbId||data.film?.id,mediaType:tv?"tv":"movie",season,episode});
-      if(current!==request||course!==target||!results.isConnected)return;
-      const rows=M.parseText(result.text);if(!rows.length)throw Error("所选字幕无有效正文");
-      if(Number.isFinite(landscapeDuration)&&landscapeDuration>0&&rows.at(-1).end_ms>landscapeDuration*1000+15000)throw Error("字幕超出当前视频时长，请选其他版本");
-      applyImportedCues(rows,"en");$("studySheet").close();notify("已导入所选英文字幕，请核对同步");
-     }catch(e){if(current===request)status.textContent=e.message}
-    }));
-   }catch(e){if(serial===request)status.textContent=e.message}
+      const outcomes=await Promise.allSettled(selected.map(async ([lang,file])=>{
+       const result=await api({action:"subtitle-download",fileId:file.id,provider:file.provider,imdbId:file.imdbId||data.film?.id,language:lang,mediaType:tv?"tv":"movie",season,episode});
+       if(result.language&&result.language!==lang)throw Error("返回字幕语言不匹配");
+       const rows=M.normalizeRuntimeTrack(M.parseText(result.text));if(!rows.length)throw Error("所选字幕无有效正文");
+       if(Number.isFinite(landscapeDuration)&&landscapeDuration>0&&rows.at(-1).end_ms>landscapeDuration*1000+15000)throw Error("字幕超出当前视频时长，请选其他版本");
+       return rows;
+      }));
+      if(serial!==request||!current())return;
+      const tracks={},messages=[];
+      outcomes.forEach((result,i)=>{const lang=selected[i][0],label=lang==="en"?"英文":"中文";if(result.status==="fulfilled"){tracks[lang]=result.value;messages.push(label+" "+result.value.length+" 句")}else messages.push(label+"失败："+result.reason.message)});
+      if(Object.keys(tracks).length){
+       if(viewingMode){
+        const existing=target.sourceTracks||{},fallback=lang=>(target.subtitles||[]).filter(c=>c[lang]).map(c=>({start_ms:c.start_ms,end_ms:c.end_ms,text:c[lang]}));
+        target.sourceTracks={en:existing.en?.length?existing.en:fallback("en"),zh:existing.zh?.length?existing.zh:fallback("zh"),...tracks};
+        target.subtitles=M.runtimeSubtitles(target.sourceTracks.en,target.sourceTracks.zh,C.subtitlePreviews);
+        for(const lang of Object.keys(tracks))runtimeTrackState[lang]="loaded";
+        refreshSubtitlePreviews();active=-1;mobileSelected=0;refreshAnimationWords();refreshRuntimeStatus();syncSubtitleTime(currentTime());
+       }else for(const lang of ["en","zh"])if(tracks[lang])applyImportedCues(tracks[lang],lang);
+      }
+      status.textContent=messages.join(" · ")+"。未选或失败的字幕保持原样。";
+      if(outcomes.every(r=>r.status==="fulfilled")){$("studySheet").close();notify(messages.join(" · ")+"；请核对同步")}
+     }catch(e){if(current())status.textContent=e.message}
+     finally{busy=false;load.disabled=false;searchButton.disabled=false}
+    },"primary");results.append(load);
+   }catch(e){if(serial===request&&current())status.textContent=e.message}
+   finally{if(serial===request)searchButton.disabled=false}
   }
-  body.append(title,year);if(tv)body.append(note("第"+season+"季 · 第"+episode+"集"));body.append(button("查找字幕",()=>search()),status,results);
+  body.append(title,year);if(tv)body.append(note("第"+season+"季 · 第"+episode+"集"));body.append(searchButton,status,results);
  })
 }
 function mobileCaptionSheet(){mobileSheet("字幕设置",body=>{
@@ -306,7 +346,7 @@ function viewingSettingsSheet(){
    body.replaceChildren();
    body.append(mobileSheetRow("字幕设置","语言 / 遮挡",mobileCaptionSheet),mobileSheetRow("字幕偏移",offsetLabel(),offsetSheet),mobileSheetRow("字幕字号","",mobileFontSheet),mobileSheetRow("播放倍速",(bridgeMedia()?mediaRate:video.playbackRate)+"×",mobileRateSheet),mobileSheetRow("单句循环",mobileLoop?"开启":"关闭",()=>{mobileToggleLoop();draw()}),mobileSheetRow("字幕自动滚动",mobilePrefs.follow?"开启":"关闭",()=>{mobileToggleFollow();draw()}));
    if(animationContext)body.append(mobileSheetRow("逐词高亮",mobilePrefs.marks?"开启":"关闭",()=>{mobilePrefs.marks=!mobilePrefs.marks;mobileSavePrefs();render();draw()}));
-   body.append(mobileSheetRow("字幕检测记录",trackStatus(),subtitleDiagnosticsSheet),mobileSheetRow("导入外挂字幕","SRT / VTT / JSON",()=>open(()=>{$("sources").open=true;$("subtitleFile").click()})));if(movieContext)body.append(mobileSheetRow("查找外挂英文字幕","手动核对版本",movieSubtitleLookupSheet));
+   body.append(mobileSheetRow("字幕检测记录",trackStatus(),subtitleDiagnosticsSheet),mobileSheetRow("导入外挂字幕","SRT / VTT / JSON",()=>open(()=>{$("sources").open=true;$("subtitleFile").click()})));if(movieContext)body.append(mobileSheetRow("查找外挂中英文字幕","手动核对版本",movieSubtitleLookupSheet));
    if(animationContext){
     body.append(note("动画故事"),mobileSheetRow("完成观看","",()=>{animationContext.complete();notify("已记录观看完成")}),mobileSheetRow("画质 / 线路","",()=>open(()=>{$("sources").open=true})));
     for(const [key,label] of animationContext.modules||[])body.append(mobileSheetRow(label,"原有课程",()=>open(()=>{nativeClose();animationContext.openModule(key)})));

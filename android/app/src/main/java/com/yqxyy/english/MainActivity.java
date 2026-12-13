@@ -245,6 +245,9 @@ public class MainActivity extends Activity {
                 WebResourceResponse nativeBackdrop = MovieBackdropResolver.intercept(
                     request, Uri.parse(BuildConfig.APP_URL).getHost());
                 if (nativeBackdrop != null) return nativeBackdrop;
+                WebResourceResponse subtitleLookup = SubtitleLookupProxy.intercept(
+                    request, Uri.parse(BuildConfig.APP_URL).getHost());
+                if (subtitleLookup != null) return subtitleLookup;
                 return bundledWebsiteFile(request);
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
