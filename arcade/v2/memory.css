@@ -1,0 +1,156 @@
+/* G03 alone: let the original shell own the wallet, navigation and checkpoints. */
+body[data-view=game][data-game=G03] {
+  --obs-ink:#0f2233;
+  --obs-light:#ffe5b0;
+  background:#071222;
+}
+body[data-view=game][data-game=G03] #app {
+  width:100%; max-width:1240px; padding:8px; margin:auto;
+}
+body[data-view=game][data-game=G03] .round-toolbar { margin:0 0 6px }
+body[data-view=game][data-game=G03] #game-wallet {
+  background:none; color:#bacbdd; border:0; box-shadow:none; padding:2px 6px; margin:0 0 4px;
+}
+body[data-view=game][data-game=G03] .play-panel {
+  background:#102435; border:1px solid #52647a; padding:0; overflow:hidden; border-radius:18px;
+}
+body[data-view=game][data-game=G03] .gamebar {
+  padding:8px 14px 4px; flex-flow:row wrap; align-items:center; color:var(--obs-light);
+}
+body[data-view=game][data-game=G03] .campaign-progress {
+  background:none; color:#c6ddeb; border:0; padding:2px 14px 8px;
+  font-size:12px;
+}
+body[data-view=game][data-game=G03] .stage {
+  background:radial-gradient(ellipse at 50% 80%,#1222354d,#02142511),
+    url(../assets/v2/memory-observatory.webp) center 32%/cover no-repeat,
+    radial-gradient(ellipse at 50% 85%,#397f94,#142341);
+  padding:0; border:0; border-radius:0; display:grid; place-items:center;
+  min-height:min(62vh,570px);
+}
+.observatory {
+  width:100%; min-width:0; align-self:stretch;
+  padding:12px clamp(10px,3vw,38px) 16px;
+  display:grid; align-items:center; gap:14px; grid-template-rows:auto 1fr auto;
+}
+.obs-meta, .obs-stars, .obs-dock { display:flex; align-items:center; gap:10px }
+.obs-meta { justify-content:space-between; margin-bottom:clamp(8px,6vh,66px) }
+.obs-stars, .obs-dock, .observatory .obs-sound, .observatory .obs-read {
+  border:1px solid #efda9a66; border-radius:26px; background:#071828e8;
+  color:#fff2cc; box-shadow:0 4px 12px #0316284a,inset 0 1px #ffe9bd24;
+}
+.obs-stars { padding:12px 18px; gap:12px }
+.obs-stars i {
+  width:9px; height:9px; transform:rotate(45deg); background:#29465c;
+  border:1px solid #89a5b9; box-shadow:0 0 0 2px #16202c;
+}
+.obs-stars .lit {
+  background:#ffe7a0; border-color:white; box-shadow:0 0 14px 3px #ffbc56;
+}
+.observatory .obs-sound, .observatory .obs-read {
+  font-size:14px; line-height:1.2; padding:0 16px; min-height:44px; flex:none;
+}
+.observatory .obs-read { background:#ffdb92; color:#132c40 }
+.obs-dock {
+  justify-self:center; min-width:0; max-width:min(100%,650px); font-size:15px;
+  line-height:1.4; min-height:52px; padding:3px 16px; overflow-wrap:anywhere;
+}
+.obs-dock:has(.obs-read:not([hidden])) { padding-right:4px }
+.obs-grid {
+  --cols:clamp(2, var(--pairs), 4);
+  width:min(100%,calc(var(--cols) * 156px)); justify-self:center;
+  display:grid; grid-template-columns:repeat(var(--cols), minmax(0,1fr));
+  gap:clamp(8px,1.3vw,16px);
+}
+.obs-grid .memory-card {
+  width:100%; height:clamp(90px,15vh,166px)!important;
+  position:relative; padding:0; border:0!important; background:none!important;
+  border-radius:14px; overflow:visible; perspective:720px; box-shadow:none;
+  touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+}
+.observatory button:focus-visible { outline:3px solid #fff8af; outline-offset:3px }
+.obs-turn, .obs-cover, .obs-grid .card-face {
+  position:absolute; inset:0; display:grid; place-items:center; border-radius:inherit;
+}
+.obs-turn { transform-style:preserve-3d; transition:transform .32s cubic-bezier(.22,.7,.33,1) }
+.open .obs-turn { transform:rotateY(180deg) }
+.obs-cover, .obs-grid .memory-card .card-face {
+  border:2px solid #e1aa62; -webkit-backface-visibility:hidden; backface-visibility:hidden;
+  box-shadow:inset 0 2px 1px #fff4c599, inset 0 -3px 5px #70371c55,
+    0 3px #925936,0 5px #492c25,0 10px 14px #00132588;
+}
+.obs-cover {
+  background:radial-gradient(ellipse at 50% 50%,#438b9d99,transparent 63%),
+    linear-gradient(140deg,#36597a,#173554 45%,#102941 70%,#29435c);
+  transform:translateZ(.4px);
+}
+.obs-cover::before, .obs-grid .card-face::before {
+  content:""; position:absolute; inset:5px; border:1px solid #f8cc797a; border-radius:10px;
+}
+.obs-cover svg { position:absolute; width:80%; height:80%; filter:drop-shadow(0 2px 2px #001731) }
+.obs-grid .memory-card .card-face {
+  transform:rotateY(180deg) translateZ(.4px); transition:none;
+  background:linear-gradient(145deg,#fffcf2,#f8e4be); color:#182c41;
+  padding:9px; font-weight:750; line-height:1.2; text-align:center; overflow:hidden;
+}
+.obs-grid .card-face::before { border-color:#aa692948 }
+.obs-grid .aligned .card-face {
+  background:linear-gradient(145deg,#f7fff7,#afe5d8); color:#0d3941;
+  border-color:#a3fff1; box-shadow:0 3px #467e7c,0 5px #183a44,0 9px 16px #03233791;
+}
+.obs-grid .aligned .card-face::after {
+  content:""; border:solid #18746b; border-width:0 2px 2px 0;
+  width:4px; height:8px; transform:rotate(45deg); position:absolute; right:10px; top:7px;
+}
+.obs-grid .miss .card-face { border-color:#ff9175; background:#ffddce }
+.observatory:not(.kit-lite) .aligned:not(.matched) { animation:obs-lift .38s ease-out }
+.observatory:not(.kit-lite) .miss { animation:obs-shake .28s ease-out }
+@keyframes obs-lift { 45% { transform:translateY(-6px) scale(1.04) } }
+@keyframes obs-shake { 30% { transform:translateX(-4px) } 75% { transform:translateX(4px) } }
+.obs-grid .memory-card:disabled { opacity:1; cursor:default; transform:none }
+.observatory.kit-lite .obs-turn { transition:none }
+.observatory.kit-lite svg { filter:none }
+body[data-view=game][data-game=G03] :is(.campaign-checkpoint,.result-banner) {
+  background:linear-gradient(145deg,#193c4df5,#0e1f32fa); border:1px solid #e6c07e;
+  color:#ffefd5; border-radius:22px; padding:24px; margin:20px;
+  box-shadow:0 12px 48px #081724a8; text-align:center;
+}
+body[data-view=game][data-game=G03] :is(.campaign-checkpoint,.result-banner) .primary {
+  background:linear-gradient(#ffedbe,#ecb86d); color:#132939; min-height:44px;
+}
+body[data-view=game][data-game=G03] .stage:has(.result-banner) .campaign-checkpoint { display:none }
+@media(max-width:640px), (pointer:coarse) and (max-width:1024px) {
+  body[data-view=game][data-game=G03] #app { padding:3px }
+  body[data-view=game][data-game=G03] .stage { min-height:0 }
+  body[data-view=game][data-game=G03] .campaign-progress { font-size:10px; padding:1px 9px 5px }
+  body[data-view=game][data-game=G03] .gamebar { padding:4px 9px }
+  .observatory { gap:10px; padding:6px 10px 10px }
+  .obs-meta { margin-bottom:0 }
+  .obs-grid { --cols:clamp(2,var(--pairs),3) }
+  .obs-grid .memory-card { height:clamp(60px,calc((100dvh - 325px)/4),140px)!important }
+  .obs-dock { font-size:13px }
+}
+@media(max-height:540px) and (min-width:550px) {
+  .observatory { grid-template-columns:1fr 3fr; grid-template-rows:auto 1fr; gap:8px }
+  .obs-meta { margin:0; flex-wrap:wrap }
+  .obs-grid { grid-column:2; grid-row:1/3; --cols:clamp(2,var(--pairs)*2,6); gap:8px }
+  .obs-grid .memory-card { height:clamp(56px,calc((100dvh - 240px)/2),110px)!important }
+  .obs-dock { flex-wrap:wrap; justify-content:center; padding:8px }
+}
+@media(prefers-reduced-motion:reduce) {
+  .observatory * { animation:none!important; transition:none!important }
+}
+
+.obs-review { display:flex; justify-content:center; flex-wrap:wrap; gap:6px; margin:16px 0 }
+.obs-review button {
+  min-height:44px; background:#092438; color:#eefbff; border-color:#548696;
+  overflow-wrap:anywhere; line-height:1.35; padding:7px 12px;
+}
+.obs-review b { color:#ffe0a5 }
+.obs-review small { width:100%; color:#bedfe4 }
+@media(max-width:640px) {
+  body[data-view=game][data-game=G03] :is(.campaign-checkpoint,.result-banner) {
+    padding:14px; margin:5px;
+  }
+  .obs-review button { font-size:13px }
+}
