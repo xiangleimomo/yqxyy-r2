@@ -233,3 +233,46 @@ test('FlixCloud page bridge requires direct trusted parent, user-started video a
  videos=[video,{...video}];send('pause');assert.equal(pauses,1);assert.equal(sent.at(-1)[0].available,false);
  send('detach');assert.equal(sent.at(-1)[1],origin);
 });
+
+test('Universal policy exact configured origins and paths',()=>{
+ const policy=require('../assets/video-study/embed-control-policy.js'),origins=policy.origins();
+ assert.equal(origins.length,29);assert.equal(new Set(origins).size,29);
+ const java=fs.readFileSync(path.join(__dirname,'../android/app/src/main/java/com/yqxyy/english/FlixCloudControl.java'),'utf8');
+ for(const o of origins)assert.ok(java.includes('"'+o+'"'));
+ assert.equal(policy.match('https://flixcloud.cc','/e/example'),'FlixCloud');
+ assert.equal(policy.match('https://vidsrc.mov','/embed/movie/14836'),'VidSrc.mov');
+ assert.equal(policy.match('https://vidsrc.mov','/login'),'');
+ assert.equal(policy.match('https://vidsrc.mov.evil.example','/embed/movie/14836'),'');
+});
+test('Universal native control validates source route and session, with confirmed seek',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={navigator:{userAgent:'YQXYYAndroid/1.8.31'},crypto:{getRandomValues:b=>b.fill(6)},addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://vidsrc.mov',route='/embed/movie/14836',b=create(frame,origin+route,()=>{},host),receive=(data,o=origin)=>listeners.get('message')({source:frame.contentWindow,origin:o,data});
+ b.probe();const request=sent.at(-1)[0];assert.equal(request.type,'YQX_EMBED_CONTROL_V1');assert.equal(request.route,route);
+ const state={type:'YQX_EMBED_STATE_V1',route,session:request.session,available:true,currentTime:18,duration:6024,paused:false,rate:1,seekable:true};
+ receive({...state,route:'/embed/movie/999'});receive(state,'https://unknown.example');assert.equal(b.snapshot().nativeBridge,false);
+ receive(state);assert.equal(b.snapshot().nativeBridge,true);assert.equal(b.command('pause'),true);
+ assert.equal(b.command('seek',33),true);assert.equal(b.snapshot().seekPending,true);
+ receive({...state,currentTime:18,paused:true});assert.equal(b.snapshot().seekPending,true);
+ receive({...state,currentTime:33,paused:true});assert.equal(b.snapshot().seekPending,false);
+ receive({...state,available:false});assert.equal(b.snapshot().nativeBridge,false);assert.equal(b.command('seek',33),false);b.dispose();
+});
+test('Universal bridge preserves established provider protocol',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={navigator:{userAgent:'YQXYYAndroid/1.8.31'},crypto:{getRandomValues:b=>b.fill(6)},addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://embed.vidrift.net',route='/embed/movie/14836',b=create(frame,origin+route,()=>{},host),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+ b.probe();const request=sent.find(([m])=>m.type==='YQX_EMBED_CONTROL_V1')[0];
+ receive({type:'vidrift:state',tmdbId:14836,mediaType:'movie',currentTime:23,duration:6024,paused:false,speed:1});
+ receive({type:'YQX_EMBED_STATE_V1',route,session:request.session,available:true,currentTime:18,duration:6024,paused:false,rate:1,seekable:true});
+ assert.equal(b.snapshot().nativeBridge,false);assert.equal(b.snapshot().position,23);assert.equal(sent.at(-1)[0].command,'detach');
+ b.command('pause');assert.equal(sent.at(-1)[0].type,'vidrift:pause');b.dispose();
+});
+test('General page bridge refuses encrypted video, changed route and unknown origin',()=>{
+ const {install}=require('../assets/video-study/flixcloud-control.js'),sent=[],listeners=new Map(),docListeners=new Map();
+ const video={tagName:'VIDEO',isConnected:true,duration:100,readyState:4,mediaKeys:null,currentTime:10,paused:false,playbackRate:1,ended:false,seekable:{length:1,start:()=>0,end:()=>90},getBoundingClientRect:()=>({width:640,height:360}),pause(){this.paused=true}};
+ const origin='https://yqxxyy.netlify.app',parent={postMessage:(m,o)=>sent.push([m,o])},route='/embed/movie/14836';
+ const win={parent,location:{origin:'https://vidsrc.mov',pathname:route,search:''},document:{addEventListener:(n,f)=>docListeners.set(n,f),removeEventListener:n=>docListeners.delete(n),querySelectorAll:()=>[video]},getComputedStyle:()=>({display:'block',visibility:'visible'}),addEventListener:(n,f)=>listeners.set(n,f),removeEventListener:n=>listeners.delete(n),setInterval:()=>1,clearInterval(){}};
+ install(win,origin);const session='a'.repeat(32),send=(command,r=route)=>listeners.get('message')({source:parent,origin,data:{type:'YQX_EMBED_CONTROL_V1',session,route:r,command}});
+ send('attach','/embed/movie/999');assert.equal(sent.length,0);send('attach');assert.equal(sent.at(-1)[0].available,true);
+ docListeners.get('encrypted')({target:video});send('pause');assert.equal(video.paused,false);assert.equal(sent.at(-1)[0].available,false);
+ win.location.pathname='/embed/movie/999';send('pause');assert.equal(video.paused,false);
+ install({...win,location:{origin:'https://vidsrc.mov.evil.example',pathname:route},addEventListener(){throw Error('unknown origin must not attach')}},origin);
+});

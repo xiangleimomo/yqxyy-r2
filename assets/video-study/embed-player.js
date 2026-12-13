@@ -1,13 +1,15 @@
 /* Official VidRift messages, experimental FlixCloud read-only getTime,
  * and existing Player.js advertised capabilities. No cross-origin DOM access. */
 (function(root){
+const policy=typeof module!=="undefined"&&module.exports?require("./embed-control-policy.js"):root.YQXEmbedControlPolicy;
 function create(frame,source,onState,host=window){
- const url=new URL(source),origin=url.origin,provider=origin==="https://embed.vidrift.net"?"VidRift":origin==="https://flixcloud.cc"?"FlixCloud":origin==="https://vidsrc.sh"?"VidSrc.sh":origin==="https://vidlink.pro"?"VidLink":origin==="https://vidfast.vc"?"VidFast":origin==="https://vidbolt.xyz"?"VidBolt":origin==="https://mapple.fun"?"MappleTV":origin==="https://autoembed.me"?"AutoEmbed":origin==="https://vaplayer.ru"?"VidAPI":origin==="https://vidnest.streamy.org.uk"?"VidNest":origin==="https://vidcore.org"?"VidCore":origin==="https://vidzen.fun"?"VidZen":"Player.js";
+ const url=new URL(source),origin=url.origin,knownProvider=policy?.match(origin,url.pathname),provider=origin==="https://embed.vidrift.net"?"VidRift":origin==="https://flixcloud.cc"?"FlixCloud":origin==="https://vidsrc.sh"?"VidSrc.sh":origin==="https://vidlink.pro"?"VidLink":origin==="https://vidfast.vc"?"VidFast":origin==="https://vidbolt.xyz"?"VidBolt":origin==="https://mapple.fun"?"MappleTV":origin==="https://autoembed.me"?"AutoEmbed":origin==="https://vaplayer.ru"?"VidAPI":origin==="https://vidnest.streamy.org.uk"?"VidNest":origin==="https://vidcore.org"?"VidCore":origin==="https://vidzen.fun"?"VidZen":knownProvider||"Player.js";
+ const legacy=provider==="FlixCloud",nativeRoute=url.pathname+(url.search||""),nativeCommand=legacy?"YQX_FLIX_CONTROL_V1":"YQX_EMBED_CONTROL_V1",nativeState=legacy?"YQX_FLIX_STATE_V1":"YQX_EMBED_STATE_V1";
  const identity=(["VidRift","VidSrc.sh","VidAPI"].includes(provider)?/^\/embed\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/:provider==="MappleTV"?/^\/watch\/(movie|tv)\/(\d+)(?:-(\d+)-(\d+))?$/:provider==="AutoEmbed"?/^\/(movie|tv)\/tmdb\/(\d+)(?:-(\d+)-(\d+))?$/:["VidBolt","VidFast","VidLink","VidNest","VidZen"].includes(provider)?/^\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/:null)?.exec(url.pathname)||null;
  let methods=new Set(),clock=false,playing=false,position=0,duration=0,rate=1,active=true,version="0.0.11",ready=false,error="",lastEvent="",received=0,lastSample=0,seekPending=null;
  let timer=null,tick=null,nativeReady=false,nativeSeek=false,nativeSession="";
  const newNativeSession=()=>{
-  if(provider!=="FlixCloud"||!/^\/e\/[A-Za-z0-9]+\/?$/.test(url.pathname)||!/YQXYYAndroid\//i.test(host.navigator?.userAgent||"")||!host.crypto?.getRandomValues)return "";
+  if(!knownProvider||url.username||url.password||!/YQXYYAndroid\//i.test(host.navigator?.userAgent||"")||!host.crypto?.getRandomValues)return "";
   const bytes=new Uint8Array(16);host.crypto.getRandomValues(bytes);return Array.from(bytes,x=>x.toString(16).padStart(2,"0")).join("");
  };
  nativeSession=newNativeSession();
@@ -15,17 +17,17 @@ function create(frame,source,onState,host=window){
  const numeric=v=>typeof v==="number"&&Number.isFinite(v)&&v>=0;
  const controls=()=>["VidRift","VidSrc.sh","VidBolt","VidFast"].includes(provider)&&ready&&clock&&!!identity&&!identityBlocked;
  let identityBlocked=false;
- const snapshot=()=>({provider,clock,playing,position,duration,rate,seek:nativeReady&&nativeSeek||controls()||methods.has("setCurrentTime"),play:nativeReady||controls()||methods.has("play"),pause:nativeReady||controls()||methods.has("pause"),rateControl:nativeReady||controls()&&["VidRift","VidSrc.sh"].includes(provider),nativeBridge:nativeReady,received,lastEvent,error,seekPending:seekPending!==null});
+ const snapshot=()=>({provider,clock,playing,position,duration,rate,seek:nativeReady&&nativeSeek||controls()||methods.has("setCurrentTime"),play:nativeReady||controls()||methods.has("play"),pause:nativeReady||controls()||methods.has("pause"),rateControl:nativeReady||controls()&&["VidRift","VidSrc.sh"].includes(provider),nativeBridge:nativeReady,webviewCandidate:!!nativeSession,received,lastEvent,error,seekPending:seekPending!==null});
  const emit=()=>{if(active)onState(snapshot())};
  const send=m=>{if(!active||!frame.contentWindow)return false;frame.contentWindow.postMessage(m,origin);return true};
- const nativePost=(command,value)=>nativeSession&&send({type:"YQX_FLIX_CONTROL_V1",session:nativeSession,command,...(value===undefined?{}:{value})});
+ const nativePost=(command,value)=>nativeSession&&send({type:nativeCommand,session:nativeSession,command,...(!legacy?{route:nativeRoute}:{}),...(value===undefined?{}:{value})});
  const post=(method,value,listener)=>send(JSON.stringify({context:"player.js",version,method,...(value===undefined?{}:{value}),...(listener?{listener}:{})}));
  const vidrift=(type,fields={})=>send({type:"vidrift:"+type,...fields});
  const update=(event,t,d,r)=>{
   if(numeric(d)&&d>0)duration=d;
   if(numeric(r)&&r>0&&r<=4)rate=r;
   if(numeric(t)&&(!duration||t<=duration+5)){
-   if(seekPending!==null&&Math.abs(t-seekPending)>3&&!["pause","paused","ended"].includes(event))return;
+   if(seekPending!==null&&Math.abs(t-seekPending)>3&&(nativeReady||!["pause","paused","ended"].includes(event)))return;
    seekPending=null;position=t;clock=true;lastSample=now();
   }
   if(["play","playing"].includes(event))playing=true;
@@ -50,6 +52,23 @@ function create(frame,source,onState,host=window){
   if(!active||e.source!==frame.contentWindow||e.origin!==origin)return;
   let m=e.data;if(typeof m==="string"){try{m=JSON.parse(m)}catch{return}}
   if(!m||typeof m!=="object")return;
+  if(m.type===nativeState){
+   if(!legacy&&m.route!==nativeRoute)return;
+   if(identityBlocked)return;
+   if(!nativeSession||m.session!==nativeSession)return;
+   if(m.available!==true){
+    if(nativeReady){nativeReady=nativeSeek=clock=playing=false;seekPending=null;error="";emit()}
+    return;
+   }
+   if(!numeric(m.currentTime)||!numeric(m.duration)||m.duration<60||m.currentTime>m.duration+1||typeof m.paused!=="boolean")return;
+   if(!legacy&&!nativeReady&&publicFull()){nativePost("detach");return;}
+   nativeReady=true;nativeSeek=m.seekable===true;
+   received++;lastEvent="WebView HTML5 state";
+   error=["PLAY_REJECTED","SEEK_NOT_AVAILABLE","CONTROL_REJECTED"].includes(m.error)?m.error:"";
+   if(error)seekPending=null;
+   update(m.paused?"pause":"play",m.currentTime,m.duration,m.rate);return;
+  }
+  if(nativeReady)return;
   if(provider==="VidRift"&&typeof m.type==="string"&&m.type.startsWith("vidrift:")){
    // UI-only messages can omit film metadata. Do not disable the valid clock.
    if(!["vidrift:state","vidrift:progress","vidrift:paused","vidrift:unpaused","vidrift:ended","vidrift:command-error","vidrift:wont-play","vidrift:episode"].includes(m.type))return;
@@ -82,20 +101,6 @@ function create(frame,source,onState,host=window){
    if(matchTitle({tmdbId:i.tmdb,mediaType:i.mediaType,season:i.season,episode:i.episode})==="match")ready=true;
    received++;lastEvent=d.player_status;update(event,d.player_progress,d.player_duration,undefined);return;
   }
-  if(provider==="FlixCloud"&&m.type==="YQX_FLIX_STATE_V1"){
-   if(!nativeSession||m.session!==nativeSession)return;
-   if(m.available!==true){
-    if(nativeReady){nativeReady=nativeSeek=clock=playing=false;seekPending=null;error="";emit()}
-    return;
-   }
-   if(!numeric(m.currentTime)||!numeric(m.duration)||m.duration<60||m.currentTime>m.duration+1||typeof m.paused!=="boolean")return;
-   nativeReady=true;nativeSeek=m.seekable===true;
-   received++;lastEvent="WebView HTML5 state";
-   error=["PLAY_REJECTED","SEEK_NOT_AVAILABLE","CONTROL_REJECTED"].includes(m.error)?m.error:"";
-   if(error)seekPending=null;
-   update(m.paused?"pause":"play",m.currentTime,m.duration,m.rate);return;
-  }
-  if(provider==="FlixCloud"&&nativeReady)return;
   if(provider==="FlixCloud"){
    // Only accept named time responses; never infer a clock from arbitrary numbers.
    const tag=m.type||m.event||m.command||m.action;
@@ -131,16 +136,23 @@ function create(frame,source,onState,host=window){
   if(m.event==="getPaused"&&m.listener==="yqxyy-paused"&&typeof m.value==="boolean"){playing=!m.value;emit();return;}
   if(["timeupdate","play","pause","ended","seeked"].includes(m.event)&&m.listener==="yqxyy-"+m.event)update(m.event,m.value?.seconds,m.value?.duration);
  };
- const probe=()=>{if(provider==="VidRift")return vidrift("get-state");if(provider==="FlixCloud"){if(nativeSession)nativePost("attach");if(!nativeReady)return send({command:"getTime"});return true;}return false};
+ const publicFull=()=>clock&&!error&&(controls()||["play","pause","setCurrentTime"].every(m=>methods.has(m)));
+ const probe=()=>{
+  if(nativeSession&&(nativeReady||legacy||!publicFull()))nativePost("attach");
+  if(nativeReady)return true;
+  if(provider==="VidRift")return vidrift("get-state");
+  if(provider==="FlixCloud")return send({command:"getTime"});
+  return !!nativeSession;
+ };
  const loaded=()=>{methods.clear();nativeReady=nativeSeek=false;nativeSession=newNativeSession();identityBlocked=false;ready=clock=playing=false;position=duration=received=lastSample=0;seekPending=null;error=lastEvent="";emit();probe()};
  host.addEventListener("message",onMessage);
  frame.addEventListener?.("load",loaded);
- if(typeof host.setInterval==="function"&&provider!=="Player.js"){
-  if(["VidRift","FlixCloud"].includes(provider))timer=host.setInterval(probe,provider==="VidRift"?2000:1500);
+ if(typeof host.setInterval==="function"&&(provider!=="Player.js"||nativeSession)){
+  if(nativeSession||["VidRift","FlixCloud"].includes(provider))timer=host.setInterval(probe,provider==="VidRift"?2000:1500);
   tick=host.setInterval(()=>{
    if(!lastSample)return;
    const age=(now()-lastSample)/1000;
-   if(nativeReady&&age>5){nativeReady=nativeSeek=clock=playing=false;seekPending=null;emit();return;}
+   if(nativeReady&&age>5){nativeReady=nativeSeek=clock=playing=false;seekPending=null;error="";emit();return;}
    if(age>12&&playing){if(clock){clock=false;playing=false;seekPending=null;emit()}return;}
    // Only interpolate VidRift's observed running clock, within its five-second reporting cadence.
    if(["VidRift","VidSrc.sh","AutoEmbed","VidAPI","MappleTV","VidBolt","VidFast","VidLink"].includes(provider)&&clock&&playing&&seekPending===null&&age<=5.5){
@@ -149,9 +161,13 @@ function create(frame,source,onState,host=window){
   },250);
  }
  return {snapshot,probe,command(command,value){
-  if(provider==="FlixCloud"&&nativeReady){
+  if(nativeReady){
    if(command==="play"||command==="pause")return nativePost(command);
-   if(command==="seek"&&nativeSeek&&numeric(value)&&value<=duration)return nativePost(command,value);
+   if(command==="seek"&&nativeSeek&&numeric(value)&&value<=duration){
+    seekPending=value;const ok=nativePost(command,value);if(!ok)seekPending=null;
+    if(typeof host.setTimeout==="function")host.setTimeout(()=>{if(active&&seekPending===value){seekPending=null;error="seek-unconfirmed";emit();probe()}},4000);
+    return ok;
+   }
    if(command==="setRate"&&numeric(value)&&value>=.5&&value<=2)return nativePost(command,value);
    return false;
   }

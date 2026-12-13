@@ -2,16 +2,23 @@
  * authentication, audio-track or access-control operations. */
 (function(){
 "use strict";
+const policy=typeof module!=="undefined"&&module.exports?require("./embed-control-policy.js"):globalThis.YQXEmbedControlPolicy;
 function install(win,appOrigin){
- const doc=win.document;
- if(win.parent===win||win.location.origin!=="https://flixcloud.cc"||!/^\/e\/[A-Za-z0-9]+\/?$/.test(win.location.pathname)||!/^https:\/\/[^/]+$/.test(appOrigin))return;
+ const doc=win.document,origin=win.location.origin,path=win.location.pathname,query=win.location.search||"";
+ const provider=policy?.match(origin,path);
+ if(win.parent===win||!provider||!/^https:\/\/[^/]+$/.test(appOrigin))return;
+ const legacy=provider==="FlixCloud",commandType=legacy?"YQX_FLIX_CONTROL_V1":"YQX_EMBED_CONTROL_V1",stateType=legacy?"YQX_FLIX_STATE_V1":"YQX_EMBED_STATE_V1";
+ const route=path+query;
+ const samePage=()=>win.location.origin===origin&&win.location.pathname+(win.location.search||"")===route;
  const observed=new WeakSet();
  let session="",lastPing=0,timer=null,video=null,problem="";
  const now=()=>Date.now(),valid=n=>typeof n==="number"&&Number.isFinite(n);
  const notePlaying=e=>{if(e.target?.tagName==="VIDEO")observed.add(e.target)};
  doc.addEventListener("playing",notePlaying,true);
+ const encrypted=new WeakSet(),noteEncrypted=e=>{if(e.target?.tagName==="VIDEO")encrypted.add(e.target)};
+ doc.addEventListener("encrypted",noteEncrypted,true);
  const eligible=v=>{
-  if(!v.isConnected||v.mediaKeys||!valid(v.duration)||v.duration<60||v.readyState<1)return false;
+  if(!samePage()||!v.isConnected||v.mediaKeys||encrypted.has(v)||!valid(v.duration)||v.duration<60||v.readyState<1)return false;
   const rect=v.getBoundingClientRect(),style=win.getComputedStyle(v);
   return rect.width>=80&&rect.height>=45&&style.display!=="none"&&style.visibility!=="hidden";
  };
@@ -23,7 +30,7 @@ function install(win,appOrigin){
   video=observed.has(v)?v:null;return video;
  }
  const respond=payload=>{
-  if(session)win.parent.postMessage({type:"YQX_FLIX_STATE_V1",session,...payload},appOrigin);
+  if(session)win.parent.postMessage({type:stateType,session,...(!legacy?{route}:{}),...payload},appOrigin);
  };
  function report(){
   if(!session)return;
@@ -40,7 +47,7 @@ function install(win,appOrigin){
  function onMessage(e){
   if(e.source!==win.parent||e.origin!==appOrigin)return;
   const m=e.data;
-  if(!m||m.type!=="YQX_FLIX_CONTROL_V1"||typeof m.session!=="string"||!/^[a-f0-9]{32}$/.test(m.session))return;
+  if(!m||m.type!==commandType||typeof m.session!=="string"||!/^[a-f0-9]{32}$/.test(m.session)||(!legacy&&m.route!==route)||!samePage())return;
   if(m.command==="attach"){
    if(session!==m.session){detach();session=m.session}
    lastPing=now();
@@ -72,7 +79,7 @@ function install(win,appOrigin){
   report();
  }
  win.addEventListener("message",onMessage);
- win.addEventListener("pagehide",()=>{detach();win.removeEventListener("message",onMessage);doc.removeEventListener("playing",notePlaying,true)},{once:true});
+ win.addEventListener("pagehide",()=>{detach();win.removeEventListener("message",onMessage);doc.removeEventListener("playing",notePlaying,true);doc.removeEventListener("encrypted",noteEncrypted,true)},{once:true});
 }
 if(typeof module!=="undefined"&&module.exports)module.exports={install};
 else install(window,"__YQX_APP_ORIGIN__");

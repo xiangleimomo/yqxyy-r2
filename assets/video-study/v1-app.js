@@ -16,7 +16,7 @@ const bridgeMedia=()=>mediaType==="bilibili"||mediaType==="native-direct"||media
 let embedController=null,embedState={clock:false,seek:false,play:false,pause:false},embedStatus=null;
 const thirdParty=()=>mediaType==="third-party";
 const embedFullControl=()=>embedState.clock&&embedState.seek&&embedState.play&&embedState.pause;
-function embedStatusText(){const name=(embedState.provider||"第三方播放器")+(embedState.nativeBridge?" · WebView控制":"");return name+" · "+(embedState.error?"接口提示："+embedState.error:embedFullControl()?"已收到进度，可请求播放控制":embedState.clock?"已收到进度，字幕自动跟随":"等待进度接口；可手动对时或切换线路")+(embedState.clock?" · "+time(mediaTime*1000):"");}
+function embedStatusText(){const name=(embedState.provider||"第三方播放器")+(embedState.nativeBridge?" · WebView控制":"");return name+" · "+(embedState.error?"接口提示："+embedState.error:embedFullControl()?"已收到进度，可请求播放控制":embedState.clock?"已收到进度，字幕自动跟随":(embedState.webviewCandidate?"等待正常播放后识别视频；可手动对时":"等待进度接口；可手动对时或切换线路"))+(embedState.clock?" · "+time(mediaTime*1000):"");}
 function refreshEmbedStatus(){if(embedStatus)embedStatus.textContent=embedStatusText();const b=document.getElementById("studyPlay");if(b&&thirdParty()){b.disabled=!(embedState.play&&embedState.pause);b.title=b.disabled?"请使用画面内播放控件":b.getAttribute("aria-label");}}
 function startEmbeddedMovie(){
  const url=new URL(movieContext.url,location.href);if(url.protocol!=="https:"||url.username||url.password)throw Error("无效第三方播放器地址");
@@ -25,17 +25,19 @@ function startEmbeddedMovie(){
  embedStatus=el("div","embed-link-status",embedStatusText());$("tabs").after(embedStatus);
  const sourceTrigger=button("播放源",embedSourceSheet,"embed-source-trigger");sourceTrigger.setAttribute("aria-label","切换播放源");sourceTrigger.title="切换播放源";biliFrame.after(sourceTrigger);
  embedController=window.VSEmbedPlayer.create(biliFrame,url.href,state=>{
-  const was=embedState.clock;embedState=state;mediaPlaying=state.playing;mediaRate=state.rate;landscapeDuration=state.duration;
+  const was=[embedState.clock,embedState.play,embedState.pause,embedState.seek,embedState.rateControl].join("|");embedState=state;mediaPlaying=state.playing;mediaRate=state.rate;landscapeDuration=state.duration;
+  const capability=embedFullControl()?(state.nativeBridge?"WebView双向":"接口双向"):state.clock?"字幕跟随":state.error?"接口异常":"待检测";
+  if(capability!==movieContext.lastCapability){movieContext.lastCapability=capability;movieContext.recordCapability?.(capability);}
   if(state.error){stopAt=null;loop=false;}
   if(state.clock&&!state.seekPending){mediaTime=state.position;syncSubtitleTime(mediaTime);}
-  if(was!==state.clock)mobileRenderControls();
+  if(was!==[state.clock,state.play,state.pause,state.seek,state.rateControl].join("|"))mobileRenderControls();
   refreshEmbedStatus();mobileRefreshControls();
  });
  biliFrame.src=url.href;window.addEventListener("pagehide",()=>embedController?.dispose(),{once:true});
  movieContext.ready();refreshEmbedStatus();
 }
 function embedSourceSheet(){mobileSheet("播放源",body=>{
- for(const x of movieContext.sources||[]){body.append(mobileSheetRow(x.label,x.selected?"当前线路":"",()=>{$("studySheet").close();x.select()}));if(x.native)body.append(mobileSheetRow(x.label+" · 原生模式","备用",()=>{$("studySheet").close();x.native()}));}
+ for(const x of movieContext.sources||[]){body.append(mobileSheetRow(x.label,[x.selected?"当前线路":"",x.capability?.()||"待检测"].filter(Boolean).join(" · "),()=>{$("studySheet").close();x.select()}));if(x.native)body.append(mobileSheetRow(x.label+" · 原生模式","备用",()=>{$("studySheet").close();x.native()}));}
  if(movieContext.prev)body.append(mobileSheetRow("上一集","",movieContext.prev));
  if(movieContext.next)body.append(mobileSheetRow("下一集","",movieContext.next));
 })}

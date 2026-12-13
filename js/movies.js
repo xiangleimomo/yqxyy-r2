@@ -564,10 +564,14 @@ window.MovieClassroom = {
     if(embedded&&sourceUrl&&!sharedLesson&&!requestNativeHandoff&&/YQXYYAndroid\//i.test(navigator.userAgent||'')){
       const child=document.createElement('iframe');child.className='video-study-frame';child.title='光影课堂 · 第三方字幕学习';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
       const switchTo=(choice,transport)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,choice,transport).catch(()=>{});};
-      const context={frame:child,url:sourceUrl,embedded:true,duration:null,position:0,movieResourceId:resourceId,offsetSource,
+      const results=this.embedCapabilityResults||(this.embedCapabilityResults=new Map());
+      const resultKey=url=>JSON.stringify([resourceId,url]);
+      const observed=url=>results.get(resultKey(url))||"待检测";
+      const recordCapability=value=>{if(generation!==this.generation)return;results.delete(resultKey(sourceUrl));results.set(resultKey(sourceUrl),value);while(results.size>120)results.delete(results.keys().next().value);};
+      const context={frame:child,url:sourceUrl,embedded:true,duration:null,position:0,movieResourceId:resourceId,offsetSource,recordCapability,
         subtitleLookup:{query:movie.mediaType==='tv'?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||''):(movie.title||movie.titleZh||''),year:movie.year||'',mediaType:movie.mediaType==='tv'?'tv':'movie',season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
         meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,source_label:movie.sourceLabel},
-        sources:[...directSources.map((s,n)=>({label:s.label,select:()=>switchTo('direct-'+n,'auto')})),...embeddedAlternatives.map((s,n)=>({label:s.label,selected:n===providerIndex,select:()=>switchTo('provider-'+n,'embed-only'),native:s.autoHandoff?()=>switchTo('provider-'+n,'native-handoff'):null})),...embedSources.map(s=>({label:s.label,select:()=>switchTo(s.index===0?'backup':'backup-'+s.index,'embed-only')}))],
+        sources:[...directSources.map((s,n)=>({label:s.label,capability:()=>"原生播放",select:()=>switchTo('direct-'+n,'auto')})),...embeddedAlternatives.map((s,n)=>({label:s.label,selected:s.url===sourceUrl,capability:()=>observed(s.url),select:()=>switchTo('provider-'+n,'embed-only'),native:s.autoHandoff?()=>switchTo('provider-'+n,'native-handoff'):null})),...embedSources.map(s=>({label:s.label,selected:s.url===sourceUrl,capability:()=>observed(s.url),select:()=>switchTo(s.index===0?'backup':'backup-'+s.index,'embed-only')}))],
         ready:()=>generation===this.generation,failed:()=>{},back:()=>{location.hash=this.watchReturn||'#/movies';},
         prev:nav?.prev?()=>this.goEpisode(nav.prev.id):null,next:nav?.next?()=>this.goEpisode(nav.next.id):null};
       this.movieStudyContext=context;
