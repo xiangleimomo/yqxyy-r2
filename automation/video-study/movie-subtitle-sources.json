@@ -831,5 +831,56 @@
     "en_count": 1849,
     "zh_count": 1340,
     "coverage": "reviewed_original_bilingual_dialogue_and_post_credit_scenes_independent_tracks"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb862",
+    "episode_number": 1,
+    "segment_start_ms": 57553,
+    "segment_end_ms": 4744193,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-862",
+    "course_id": "vs-tmdb-movie-862-full-subtitle-source",
+    "task_id": "3e28d23f6a8eb53ffdf781aabcdc20ad5ca42e6061e835b74f19b679dab76078",
+    "source_sha256": "b7d99e6e20ee81e7426017d29fa2e9b5eb607f7041ec69d78d878a515086689d",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "3e28d23f6a8eb53ffdf781aabcdc20ad5ca42e6061e835b74f19b679dab76078",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-862-full-subtitle-source",
+        "title_zh": "玩具总动员",
+        "title_en": "Toy Story",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+        "duration_seconds": 4745,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-862"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/mkbqilld.json",
+          "sha256": "1443fa4282edf1169f190d27b7bf48b41f934e15315cdeb318505a377d2148e6",
+          "count": 1386
+        },
+        "zh": {
+          "url": "https://u.pone.rs/ofxdlznk.json",
+          "sha256": "452ccf0bcd4e6cfcbeb3299af61f9a79556f2177109e8efadca732f506c211a9",
+          "count": 1146
+        }
+      }
+    },
+    "en_count": 1386,
+    "zh_count": 1146,
+    "coverage": "reviewed_original_bilingual_dialogue_and_post_credit_scenes_independent_tracks"
   }
 ]
