@@ -882,5 +882,56 @@
     "en_count": 1386,
     "zh_count": 1146,
     "coverage": "reviewed_original_bilingual_dialogue_and_post_credit_scenes_independent_tracks"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb425",
+    "episode_number": 1,
+    "segment_start_ms": 1960,
+    "segment_end_ms": 4862482,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-425",
+    "course_id": "vs-tmdb-movie-425-full-subtitle-source",
+    "task_id": "657dfaeb823d962df13e499866f1044dac3cc3e3a90995be7ff8d9bb986a53b2",
+    "source_sha256": "2b3efddb78642b8a5dfbfe4a7a7b9635d68f586489352ae4906dc0ea27e5ed5b",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "657dfaeb823d962df13e499866f1044dac3cc3e3a90995be7ff8d9bb986a53b2",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-425-full-subtitle-source",
+        "title_zh": "冰河世纪",
+        "title_en": "Ice Age",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+        "duration_seconds": 4863,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-425"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/gxydmxsg.json",
+          "sha256": "2225f53468aaad722b96b1ff47398c1ebc06bd7ff394205539e899b3d6168c58",
+          "count": 821
+        },
+        "zh": {
+          "url": "https://u.pone.rs/ilitjdog.json",
+          "sha256": "918679aa3e1ae1e6a103c6abfccd7f2e7c7edb29dab270f8ba368e9c66d5be1a",
+          "count": 569
+        }
+      }
+    },
+    "en_count": 821,
+    "zh_count": 569,
+    "coverage": "reviewed_original_full_film_english_sdh_and_chinese_dialogue_with_two_reviewed_source_cue_supplements"
   }
 ]
