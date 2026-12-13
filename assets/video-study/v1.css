@@ -335,3 +335,10 @@
 }
 .third-party-watch-mode .player>.sf-embed-guard-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 10px;font-size:12px;color:#64748b}
 .third-party-watch-mode .player>.sf-embed-guard-bar button{font-size:12px;padding:6px 8px}
+
+#webLocalPanel[hidden]{display:none!important}
+#webLocalPanel:not([hidden]){padding:12px;background:#fff;border:1px solid var(--line);border-radius:9px;margin:8px 0;line-height:1.55}
+#webLocalStatus{font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.web-local-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+#webLocalHelp{color:#68646f;display:block;font-size:12px}
+#app.study-landscape #webLocalPanel{display:none!important}

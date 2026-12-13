@@ -58,6 +58,50 @@ function startEmbeddedMovie(){
  movieContext.ready();refreshEmbedStatus();
  if(movieContext.lessonPack){const b=episodeBounds();if(b&&!embedFullControl())notify("本集 "+time(b[0])+" – "+time(b[1])+"；若线路未开放控制，请在播放器内定位");}
 }
+function setupWebLocal(){
+ const panel=$("webLocalPanel"),status=$("webLocalStatus"),connect=$("webLocalConnect"),cancel=$("webLocalCancel");
+ if(!movieContext?.localImport||nativeBridge)return;
+ panel.hidden=false;
+ const mark="YQX_LOCAL_MEDIA_V1",resourceId=movieContext.movieResourceId;
+ let pending=null,timer=0,accepted=false;
+ const send=(kind,id)=>window.postMessage({mark,channel:"page",kind,id,resourceId,title:String(movieContext.meta?.title_zh||movieContext.meta?.title_en||resourceId).slice(0,120)},location.origin);
+ const finish=()=>{clearTimeout(timer);pending=null;connect.disabled=false;cancel.hidden=true;};
+ connect.textContent=movieContext.localPlayback?"重新获取播放地址":"连接本地播放助手";
+ status.textContent=movieContext.localPlayback?"已接收本地播放地址，播放是否成功以视频实际加载为准。":"本地动态直链 · 等待地址";
+ connect.onclick=()=>{
+  if(running||VSAuto.active())return notify("请先结束跟读");
+  if(pending)return;
+  if(!window.crypto?.getRandomValues){status.textContent="浏览器不支持安全会话";return;}
+  accepted=false;
+  pending=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
+  connect.disabled=true;cancel.hidden=false;
+  status.textContent="正在检测 Chrome 扩展…";
+  send("prepare",pending);
+  timer=setTimeout(()=>{if(pending){send("cancel",pending);finish();status.textContent="未检测到扩展。请安装或重新加载扩展，再刷新网页。"}},2500);
+ };
+ cancel.onclick=()=>{if(pending)send("cancel",pending);finish();status.textContent="已取消等待。";};
+ window.addEventListener("message",e=>{
+  const d=e.data;if(e.source!==window||e.origin!==location.origin||d?.mark!==mark||d.channel!=="extension"||!pending||d.id!==pending||d.resourceId!==resourceId)return;
+  if(d.kind==="prepared"){
+   clearTimeout(timer);status.textContent="扩展已连接。打开授权片源标签页，点击 Chrome 扩展图标并发送地址。";
+   timer=setTimeout(()=>{if(pending)send("cancel",pending);finish();status.textContent="连接已过期，请重新连接。"},600000);
+  }else if(d.kind==="error"){finish();status.textContent="扩展连接失败："+String(d.message||"请重试").slice(0,160);}
+  else if(d.kind==="media"&&!accepted){
+   let u;try{u=new URL(d.url);if(u.protocol!=="https:"||u.username||u.password||u.port||! /\.(m3u8|mp4)$/i.test(u.pathname))throw Error()}catch{finish();status.textContent="扩展返回的地址不合法。";return;}
+   accepted=true;finish();
+   if(running||VSAuto.active()){status.textContent="请结束跟读后重新获取播放地址。";return;}
+   status.textContent="已接收地址，正在切换自建播放器…";
+   if(!movieContext.localImport({resourceId,url:u.href}))status.textContent="影片已切换，请重新连接。";
+  }
+ });
+ window.addEventListener("pagehide",()=>{if(pending)send("cancel",pending);clearTimeout(timer);},{once:true});
+ if(movieContext.localWaiting){video.hidden=true;biliFrame.hidden=true;}
+ if(movieContext.localPlayback){
+  video.addEventListener("playing",()=>{if(video.currentTime>0)status.textContent="本地直链正在播放";});
+  video.addEventListener("timeupdate",()=>{if(!video.paused&&video.currentTime>0)status.textContent="本地直链正在播放";});
+  video.addEventListener("error",()=>{status.textContent="本地直链播放失败：请确认地址有效、允许跨域及独立播放，或重新获取。";});
+ }
+}
 function setupWebMovieSource(){
  const bar=$("webMovieSourceBar"),trigger=$("webMovieSource"),current=$("webMovieSourceCurrent");
  const sources=movieContext?.sources||[];
@@ -69,7 +113,7 @@ function setupWebMovieSource(){
 }
 function embedSourceSheet(){mobileSheet("播放源",body=>{
  const sources=movieContext?.sources||[];
- const modes=[["native","原生播放"],["webview","通用交互"],["protocol","专用接口"],["direct","网页直链"],["embed","网页嵌入"]].filter(([key])=>sources.some(x=>x.mode===key));
+ const modes=[["native","原生播放"],["webview","通用交互"],["protocol","专用接口"],["local","动态直链"],["direct","网页直链"],["embed","第三方备用"],["dub","英配备用"]].filter(([key])=>sources.some(x=>x.mode===key));
  const categorized=modes.length>0&&sources.every(x=>modes.some(([key])=>key===x.mode));
  let activeMode=sources.find(x=>x.selected)?.mode||modes[0]?.[0];
  function draw(){
@@ -135,7 +179,7 @@ function playRange(start,end){return playVideoRange(...shiftedRange(start,end))}
 function playCue(c){return playRange(c.start_ms,c.end_ms)}
 function biliCommand(command,value){if(thirdParty())return embedController?.command(command,value)||false;if(nativeActive){if(command==="seek"){nativeSeekPending=Number(value);setTimeout(()=>{if(nativeSeekPending===Number(value))nativeSeekPending=null},2000)}nativeSend({action:"command",command,value});return;}if(!biliFrame?.contentWindow)return notify("B站播放器尚未加载");window.postMessage({__yqx:"YQX_BILI_BRIDGE_V1",frame:"bilibili",command,value,requestId:String(Date.now())},"*")}
 function setBiliSource(url){landscapeDuration=0;let src,x;try{x=M.identifySource(url);if(x.type!=="bilibili")throw Error("不是 B站视频链接");src="https://player.bilibili.com/player.html?bvid="+encodeURIComponent(x.bvid)+"&p="+x.p+"&autoplay=0&high_quality=1&danmaku=0"}catch(e){return notify(e.message)}ensureDraftCourse();const sourceUrl="https://www.bilibili.com/video/"+x.bvid+"/?p="+x.p;const {video_url:oldVideoUrl,...media}=course.media||{};course.media={...media,bilibili_url:sourceUrl};$("videoUrl").value=sourceUrl;$("mediaStatus").dataset.bvid=x.bvid;$("mediaStatus").dataset.page=String(x.p);stopAt=null;loop=false;mediaPlaying=false;mediaTime=0;hls?.destroy();hls=null;video.pause();video.removeAttribute("src");video.load();video.hidden=true;mediaType="bilibili";if(nativeBridge&&window.parent!==window&&window.parent.location.hash.startsWith("#/video-study/")){biliFrame.hidden=true;biliFrame.removeAttribute("src");nativeActive=true;nativeReady=false;nativeSlot.hidden=false;nativeLogin.hidden=true;nativeLogout.hidden=true;nativeIdentity=nativeSource=nativeResolution="";nativeAccount.textContent="正在核验B站登录";nativeSend({action:"load",bvid:x.bvid,part:x.p});nativeLayout();$("mediaStatus").textContent="正在加载原生播放器…";return true}nativeClose();if(/YQXYYAndroid\//i.test(navigator.userAgent||"")){biliFrame.hidden=true;biliFrame.removeAttribute("src");$("mediaStatus").textContent="当前APP不支持原生双模式播放，请更新APP后使用B站视频精学";return false}biliFrame.hidden=false;biliFrame.src=src;$("mediaStatus").textContent="B站嵌入播放；安装 extensions/bili-subtitle-bridge 扩展后可启用逐句跳转、进度同步和自动跟读。";return true}
-function setMedia(url){if(!url)return;landscapeDuration=0;nativeClose();let u;try{u=new URL(url,location.href);if(!["http:","https:"].includes(u.protocol))throw Error()}catch{return notify("请输入有效的视频直链")}ensureDraftCourse();const {bilibili_url:oldBilibiliUrl,...media}=course.media||{};course.media={...media,video_url:u.href};$("videoUrl").value=u.href;stopAt=null;loop=false;mediaPlaying=false;mediaTime=0;biliFrame.hidden=true;biliFrame.src="";video.hidden=false;mediaType="direct";video.pause();hls?.destroy();hls=null;video.removeAttribute("src");video.load();$("mediaStatus").textContent="正在加载视频源…";if(nativeBridge&&window.parent!==window&&studyRoute()){if(u.protocol!=="https:"||! /\.(m3u8|mp4)$/i.test(u.pathname)){notify("APP直链仅支持HTTPS M3U8 / MP4");return false}video.hidden=true;mediaType="native-direct";nativeActive=true;nativeReady=false;nativeSlot.hidden=false;nativeLogin.hidden=true;nativeLogout.hidden=true;nativeIdentity="ExoPlayer";nativeSource=/\.m3u8$/i.test(u.pathname)?"HLS":"MP4";nativeLabel();const preparedOffer=movieContext?.preparedOffer;if(movieContext)movieContext.preparedOffer=null;nativeSend({action:"load_direct",url:u.href,englishDub:!!movieContext?.englishDub,autoplay:!movieContext&&!episodeBounds(),...(Number.isSafeInteger(preparedOffer)&&preparedOffer>0?{preparedOffer}:{})});nativeLayout();return true}if(/\.m3u8(?:[?#]|$)/i.test(u.href)&&!video.canPlayType("application/vnd.apple.mpegurl")){if(!window.Hls?.isSupported())return $("mediaStatus").textContent="设备不支持 HLS";hls=new Hls();hls.loadSource(u.href);hls.attachMedia(video);hls.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal)$("mediaStatus").textContent="HLS 播放失败，请更换可用直链"})}else video.src=u.href}
+function setMedia(url){if(!url)return;landscapeDuration=0;nativeClose();let u;try{u=new URL(url,location.href);if(!["http:","https:"].includes(u.protocol))throw Error()}catch{return notify("请输入有效的视频直链")}ensureDraftCourse();const {bilibili_url:oldBilibiliUrl,...media}=course.media||{};course.media={...media,video_url:u.href};$("videoUrl").value=u.href;stopAt=null;loop=false;mediaPlaying=false;mediaTime=0;biliFrame.hidden=true;biliFrame.src="";video.hidden=false;mediaType="direct";video.pause();hls?.destroy();hls=null;video.removeAttribute("src");video.load();$("mediaStatus").textContent="正在加载视频源…";if(nativeBridge&&window.parent!==window&&studyRoute()){if(u.protocol!=="https:"||! /\.(m3u8|mp4)$/i.test(u.pathname)){notify("APP直链仅支持HTTPS M3U8 / MP4");return false}video.hidden=true;mediaType="native-direct";nativeActive=true;nativeReady=false;nativeSlot.hidden=false;nativeLogin.hidden=true;nativeLogout.hidden=true;nativeIdentity="ExoPlayer";nativeSource=/\.m3u8$/i.test(u.pathname)?"HLS":"MP4";nativeLabel();const preparedOffer=movieContext?.preparedOffer;if(movieContext)movieContext.preparedOffer=null;nativeSend({action:"load_direct",url:u.href,englishDub:!!movieContext?.englishDub,autoplay:!movieContext&&!episodeBounds(),...(Number.isSafeInteger(preparedOffer)&&preparedOffer>0?{preparedOffer}:{})});nativeLayout();return true}if(/\.m3u8(?:[?#]|$)/i.test(u.href)&&!video.canPlayType("application/vnd.apple.mpegurl")){if(!window.Hls?.isSupported())return $("mediaStatus").textContent="设备不支持 HLS";hls=new Hls();hls.loadSource(u.href);hls.attachMedia(video);hls.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal){$("mediaStatus").textContent="HLS 播放失败，请更换可用直链";if(movieContext?.localPlayback)$("webLocalStatus").textContent="HLS 播放失败：请检查跨域许可、地址有效期或更换授权来源。";}})}else video.src=u.href}
 video.addEventListener("loadedmetadata",()=>{$("mediaStatus").textContent="";if(episodeBounds())positionEpisode();if(course?.subtitles?.at(-1)?.end_ms>video.duration*1000+1000)$("mediaStatus").textContent="视频时长与字幕不一致，请核验版本"});
 video.addEventListener("error",()=>{$("mediaStatus").textContent="视频无法加载，请检查来源"});video.addEventListener("play",()=>{mediaPlaying=true;mobileRefreshControls()});video.addEventListener("pause",()=>{mediaPlaying=false;mobileRefreshControls()});video.addEventListener("ended",()=>{mediaPlaying=false;mobileRefreshControls()});
 let sourceZhPreviews=null,sourceZhLiveRow=null;
@@ -759,6 +803,7 @@ $("studySheetClose").onclick=()=>$("studySheet").close();$("studySheet").addEven
   const back=document.querySelector(".study-back");back.href="#";back.setAttribute("aria-label","返回原嵌入播放器");back.onclick=e=>{e.preventDefault();nativeClose();movieContext.back();};
   const draft={schemaVersion:"1.0",status:"draft",course:movieContext.meta,media:{video_url:movieContext.url},sourceTracks:{en:[],zh:[]},subtitles:[],words:[],grammar:[],quiz:[],quiz_fallbacks:[]};
    if(movieContext.lessonPack){document.documentElement.classList.add("movie-study-lesson");const p=JSON.parse(JSON.stringify(movieContext.lessonPack));if(movieContext.embedded){install(p,false,true);startEmbeddedMovie();render();}else{p.media={...p.media,video_url:movieContext.url};install(p);}back.setAttribute("aria-label","返回分集目录");$("courseUrl").value=""}else{animationTracksPending=!!movieContext.movieResourceId;if(movieContext.embedded){install(draft,false,true);startEmbeddedMovie();render();}else install(draft);$("meta").textContent="光影课堂 · "+trackStatus();$("viewSubtitleStatus").textContent=trackStatus();$("courseUrl").value="";if(animationTracksPending)void loadPublishedMovieSubtitles(course);}
+  setupWebLocal();
  }
 }else{let url=new URLSearchParams(location.search).get("lesson")||"/data/video-study/three-kingdoms/C0013397.json";$("courseUrl").value=url;if(!embeddedLesson)render();let saved=local.get("vs-v1:imported",null);if(saved&&!new URLSearchParams(location.search).has("lesson")){try{install(saved)}catch{load(url)}}else load(url);}
 

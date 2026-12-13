@@ -546,6 +546,9 @@ window.MovieClassroom = {
     const browserCurated=Array.isArray(browserSources)&&browserSources.length>0;
     if(production&&!productionSources.length){app.el().innerHTML='<div class="empty">本片尚无已配置的新版播放线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;}
     const browserDub=browserCurated&&browserSources.some(s=>s.englishDub);
+    const localWeb=desktopWeb&&!production&&!classicWeb;
+    const localWaiting=localWeb&&(transportChoice==='local-wait'||sourceChoice==='primary'&&transportChoice==='auto');
+    const localPlayback=localWeb&&transportChoice==='local-extension';
     const directSources=production||browserDub?[]:movie.directSources||[];
     const embeddedAlternatives=production?productionSources:browserCurated?browserSources:movie.embeddedSources||[];
     let providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
@@ -566,7 +569,7 @@ window.MovieClassroom = {
       embeddedOnly=!requestNativeHandoff;
       sourceChoice='provider-'+providerIndex;transportChoice=requestNativeHandoff?'native-handoff':'embed-only';
     }
-    if(browserCurated&&(browserDub||transportChoice!=="cloud"&&transportChoice!=="dulo-direct"&&!/^direct-\d+$/.test(sourceChoice))){
+    if(browserCurated&&!localWaiting&&!localPlayback&&(browserDub||transportChoice!=="cloud"&&transportChoice!=="dulo-direct"&&!/^direct-\d+$/.test(sourceChoice))){
       if(providerIndex<0||providerIndex>=embeddedAlternatives.length||embeddedAlternatives[providerIndex].webUnavailable){
         let saved=null;try{saved=JSON.parse(localStorage.getItem("yqx-web-movie-playback-mode")||"null")}catch{}
         const preferred=browserDub?-1:embeddedAlternatives.findIndex(x=>!x.webUnavailable&&x.playbackMode===saved?.mode&&x.number===saved?.number);
@@ -581,8 +584,13 @@ window.MovieClassroom = {
     if((transportChoice==='embed'||embeddedOnly||requestNativeHandoff)&&embeddedAlternatives[providerIndex])movie={...movie,embedUrl:embeddedAlternatives[providerIndex].url,sourceLabel:embeddedAlternatives[providerIndex].label,backupSources:[],playerMode:'embed-fallback'};
     const embedSources=(production||browserCurated?[]:movie.backupSources||[]).map((source,index)=>({...source,index})).filter(source=>source.embedded);
     const directIndex=/^direct-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(7)):0;
-    const direct=transportChoice!=='embed'&&!embeddedOnly&&!requestNativeHandoff&&transportChoice!=='dulo-direct'&&transportChoice!=='cloud'&&directSources[directIndex];
+    const direct=!localWaiting&&!localPlayback&&transportChoice!=='embed'&&!embeddedOnly&&!requestNativeHandoff&&transportChoice!=='dulo-direct'&&transportChoice!=='cloud'&&directSources[directIndex];
     if(direct)movie={...movie,embedUrl:'',hlsUrl:direct.url,backupHlsUrl:'',backupSources:[],playerMode:'catalog-direct',sourceLabel:direct.label};
+    if(localPlayback){
+      if(cloudSource?.resourceId!==resourceId)return;
+      let u;try{u=new URL(cloudSource.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!/\.(m3u8|mp4)$/i.test(u.pathname))throw Error()}catch{return;}
+      movie={...movie,embedUrl:'',hlsUrl:u.href,backupHlsUrl:'',backupSources:[],playerMode:'local-extension',sourceLabel:'本地播放助手'};
+    }
     if(transportChoice==='cloud'){
       if(!cloudSource||Number(movie.tmdbId||movie.directRuleMetadata?.tmdb_id)!==cloudSource.tmdbId)return;
       movie={...movie,embedUrl:'',hlsUrl:cloudSource.url,backupHlsUrl:'',backupSources:[],playerMode:'cloud-direct',sourceLabel:'云端解析源'};
@@ -606,7 +614,7 @@ window.MovieClassroom = {
     const index = sourceChoice === 'backup' ? 0 : /^backup-\d+$/.test(sourceChoice) ? Number(sourceChoice.slice(7)) : -1;
     const usingBackup = index >= 0 && index < backups.length;
     const selectedChoice = direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
-    const {url: sourceUrl, embedded} = this.playbackSource(movie, usingBackup ? backups[index] : false);
+    const {url: sourceUrl, embedded} = localWaiting?{url:'',embedded:false}:localPlayback?{url:movie.hlsUrl,embedded:false}:this.playbackSource(movie, usingBackup ? backups[index] : false);
     // Compatibility is a transient explicit choice for this exact source URL.
     // A different source, film or ordinary route navigation starts protected.
     const webCompatibility=!!(desktopWeb&&embedded&&sourceUrl&&sourceUrl===webCompatibilityUrl);
@@ -625,7 +633,13 @@ window.MovieClassroom = {
     }));
     // Full films and formal lessons use one subtitle workspace. The existing
     // browser guard remains mandatory; Android native handoff stays separate.
-    const webDirectRows=()=>directSources.map((s,n)=>({label:browserCurated?"网页直链 · "+s.label:s.label,mode:browserCurated?"native":"direct",group:browserCurated?"原生播放":"网页直链",selected:!embedded&&directIndex===n,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'direct-'+n,'auto').catch(()=>{});}}));
+    const webDirectRows=()=>directSources.map((s,n)=>({label:s.label,mode:"direct",group:"网页直链",selected:!localWaiting&&!localPlayback&&!embedded&&directIndex===n,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'direct-'+n,'auto').catch(()=>{});}}));
+    const localRows=()=>localWeb?[{label:'本地播放助手',mode:'local',group:'动态直链',selected:localWaiting||localPlayback,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'local','local-wait').catch(()=>{});}}]:[];
+    const localContext=()=>localWeb?{localWaiting,localPlayback,localImport:result=>{
+      if(generation!==this.generation||result?.resourceId!==resourceId)return false;
+      this.cleanup();this.renderWatch(app,id,'local','local-extension',{resourceId,url:result.url}).catch(()=>{});return true;
+    }}:{};
+    const webStudyRows=(current,observed)=>[...localRows(),...webDirectRows(),...modeSources(current,observed).filter(s=>s.mode!=="native").map(s=>({...s,mode:s.mode==="dub"?"dub":"embed",group:"第三方备用"}))];
     if(embedded&&sourceUrl&&!requestNativeHandoff&&!classicWeb&&(desktopWeb||/YQXYYAndroid\//i.test(navigator.userAgent||''))){
       const child=document.createElement('iframe');child.className='video-study-frame';child.title='光影课堂 · 第三方字幕学习';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
       const switchTo=(choice,transport)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,choice,transport).catch(()=>{});};
@@ -638,12 +652,13 @@ window.MovieClassroom = {
       const context={frame:child,url:sourceUrl,embedded:true,duration:null,position:0,movieResourceId:resourceId,offsetSource,recordCapability,
         playbackMode:production?selectedProvider?.playbackMode:desktopWeb?"protocol":"auto",
         lessonPack:sharedLesson?.pack||null,
+        ...localContext(),
         desktopWeb,secureEmbed:desktopWeb?(frame=>!!webGuard?.secure(frame,sourceUrl,window.location.origin,{strict:webGuard.strictMode(),compatibility:webCompatibility})):null,
         addGuardControls:desktopWeb?((host,frame,onClose)=>webGuard?.addControls(host,frame,()=>reopen(false),onClose,{inside:true,compatibility:webCompatibility,onCompatibility:enabled=>reopen(false,enabled)})):null,
         classicPlayback:desktopWeb&&!sharedLesson?()=>reopen(true):null,reloadEmbed:()=>reopen(false),
         subtitleLookup:{query:movie.mediaType==='tv'?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||''):(movie.title||movie.titleZh||''),year:movie.year||'',mediaType:movie.mediaType==='tv'?'tv':'movie',season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
         meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,source_label:movie.sourceLabel},
-        sources:production?modeSources(providerIndex,observed):browserCurated?[...webDirectRows(),...modeSources(providerIndex,observed)]:[...directSources.map((s,n)=>({label:s.label,capability:()=>desktopWeb?"网页直链":"原生播放",select:()=>switchTo('direct-'+n,'auto')})),...(desktopWeb&&providerIndex<0&&index<0?[{label:movie.sourceLabel||"默认第三方播放器",selected:true,capability:()=>observed(sourceUrl),select:()=>reopen(false)}]:[]),...embeddedAlternatives.map((s,n)=>({label:s.label,selected:s.url===sourceUrl,capability:()=>observed(s.url),select:()=>switchTo('provider-'+n,'embed-only'),native:!desktopWeb&&s.autoHandoff?()=>switchTo('provider-'+n,'native-handoff'):null})),...embedSources.map(s=>({label:s.label,selected:s.url===sourceUrl,capability:()=>observed(s.url),select:()=>switchTo(s.index===0?'backup':'backup-'+s.index,'embed-only')}))],
+        sources:production?modeSources(providerIndex,observed):localWeb?webStudyRows(providerIndex,observed):[...directSources.map((s,n)=>({label:s.label,capability:()=>desktopWeb?"网页直链":"原生播放",select:()=>switchTo('direct-'+n,'auto')})),...(desktopWeb&&providerIndex<0&&index<0?[{label:movie.sourceLabel||"默认第三方播放器",selected:true,capability:()=>observed(sourceUrl),select:()=>reopen(false)}]:[]),...embeddedAlternatives.map((s,n)=>({label:s.label,selected:s.url===sourceUrl,capability:()=>observed(s.url),select:()=>switchTo('provider-'+n,'embed-only'),native:!desktopWeb&&s.autoHandoff?()=>switchTo('provider-'+n,'native-handoff'):null})),...embedSources.map(s=>({label:s.label,selected:s.url===sourceUrl,capability:()=>observed(s.url),select:()=>switchTo(s.index===0?'backup':'backup-'+s.index,'embed-only')}))],
         ready:()=>generation===this.generation,failed:()=>{},back:()=>{location.hash=sharedLesson?.back||this.watchReturn||'#/movies';},
         prev:!sharedLesson&&nav?.prev?()=>this.goEpisode(nav.prev.id):null,next:!sharedLesson&&nav?.next?()=>this.goEpisode(nav.next.id):null};
       this.movieStudyContext=context;
@@ -651,12 +666,12 @@ window.MovieClassroom = {
       child.src='/assets/video-study/?embed=1&movie=1';app.el().classList.add('video-study-shell');app.el().replaceChildren(child);
       window.MediaShelf.record('film-'+id,watchMetadata);return;
     }
-    if((sharedLesson||desktopWeb&&!classicWeb)&&!embedded&&sourceUrl){
+    if((sharedLesson||desktopWeb&&!classicWeb)&&!embedded&&(sourceUrl||localWaiting)){
       const child=document.createElement('iframe');child.className='video-study-frame';child.title='电影分集精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
       const back=()=>{location.hash=sharedLesson?.back||this.watchReturn||'#/movies';};
-      this.movieStudyContext={frame:child,url:new URL(sourceUrl,location.href).href,duration:null,position:(sharedLesson?.pack?.media?.segment_start_ms||0)/1000,movieResourceId:resourceId,offsetSource,lessonPack:sharedLesson?.pack||null,desktopWeb,
+      this.movieStudyContext={frame:child,url:localWaiting?'':new URL(sourceUrl,location.href).href,...localContext(),duration:null,position:(sharedLesson?.pack?.media?.segment_start_ms||0)/1000,movieResourceId:resourceId,offsetSource,lessonPack:sharedLesson?.pack||null,desktopWeb,
         meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId},
-        sources:desktopWeb?[...webDirectRows(),...modeSources(-1)]:null,
+        sources:desktopWeb?webStudyRows(-1):null,
         ready:()=>generation===this.generation,failed:()=>{},back};
       this.disposeHandoff=()=>{if(this.movieStudyContext?.frame===child)this.movieStudyContext=null;child.remove();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
       child.src='/assets/video-study/?embed=1&movie=1';app.el().classList.add('video-study-shell');app.el().replaceChildren(child);return;
@@ -679,7 +694,7 @@ window.MovieClassroom = {
     const primaryDirect=lines.querySelector(':scope > button');
     if(!production&&!browserCurated)(primaryDirect||heading).after(embedButton);
     const cloudTmdb = Number(movie.tmdbId || movie.directRuleMetadata?.tmdb_id);
-    if(desktopWeb&&!browserCurated&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv'&&Number.isSafeInteger(cloudTmdb)&&cloudTmdb>0){
+    if(desktopWeb&&!localWeb&&!browserCurated&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv'&&Number.isSafeInteger(cloudTmdb)&&cloudTmdb>0){
       const cloudButton=document.createElement('button');cloudButton.type='button';cloudButton.className='btn secondary';cloudButton.textContent='云端解析源';cloudButton.dataset.movieCloudSource='true';
       cloudButton.setAttribute('aria-pressed',String(transportChoice==='cloud'));
       cloudButton.onclick=()=>this.selectCloudSource(app,id,movie,cloudButton);
