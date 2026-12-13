@@ -1,20 +1,3 @@
-Arcade.register('G05',()=>{
- const e=Arcade.start('G05','交换相邻的两个方块，横向或纵向凑齐 3 个即可消除。无消除的交换会退回。25 步内收集目标词，四连或五连制造特殊方块。',[{key:' ',label:'重排（扣分）'}]);
- const types=e.pool.slice(0,5),N=7,S=64,ox=226,oy=85;let b=Array.from({length:N},()=>Array(N).fill(0)),special=new Map(),selected=null,moves=25,collected=0,goal=15,busy=0;
- function fresh(){for(let r=0;r<N;r++)for(let c=0;c<N;c++){do{b[r][c]=Math.floor(Math.random()*types.length)}while((c>1&&b[r][c]===b[r][c-1]&&b[r][c]===b[r][c-2])||(r>1&&b[r][c]===b[r-1][c]&&b[r][c]===b[r-2][c]))}}fresh();
- const swap=(a,d)=>{[b[a.r][a.c],b[d.r][d.c]]=[b[d.r][d.c],b[a.r][a.c]];let i=a.r*N+a.c,j=d.r*N+d.c,sp=special.get(i),sq=special.get(j);special.delete(i);special.delete(j);if(sp)special.set(j,sp);if(sq)special.set(i,sq)};
- function possible(){for(let r=0;r<N;r++)for(let c=0;c<N;c++)for(let [dr,dc]of [[0,1],[1,0]])if(r+dr<N&&c+dc<N){let a={r,c},d={r:r+dr,c:c+dc};swap(a,d);let yes=Arcade.matches(b).length;swap(a,d);if(yes)return true}return false}
- function hud(){e.hud(`剩余 ${moves} 步 · 目标 ${collected}/${goal}`);e.mission(`收集 ${types[0].zh} · ${types[0].en}　目标 ${goal} 个`)}
- function resolve(depth=1){let matches=Arcade.matches(b);if(!matches.length){busy=0;if(collected>=goal)e.end(true);else if(moves<=0)e.end(false,'步数用完，再挑战一次！');else if(!possible()){fresh();special.clear();e.mission('没有可交换组合，已自动重新排列。')}hud();return}let clear=new Set(matches),newSpecial=null;
-   if(depth===1){for(const i of matches){let r=Math.floor(i/N),c=i%N,v=b[r][c],horizontal=[],vertical=[];for(let x=c;x<N&&b[r][x]===v;x++)horizontal.push(r*N+x);for(let y=r;y<N&&b[y][c]===v;y++)vertical.push(y*N+c);let run=horizontal.length>=4?horizontal:vertical.length>=4?vertical:null;if(run){newSpecial={i:run[Math.floor(run.length/2)],type:run.length>=5?'burst':'row'};break}}}
-   for(const i of [...clear])if(special.has(i)){let r=Math.floor(i/N),c=i%N;if(special.get(i)==='row')for(let x=0;x<N;x++)clear.add(r*N+x);else for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(b[y][x]===b[r][c])clear.add(y*N+x);special.delete(i)}
-   clear.forEach(i=>{let r=Math.floor(i/N),c=i%N;if(b[r][c]===0)collected++;b[r][c]=-1});e.score+=clear.size*10*depth;hud();busy=.22;
-   later(()=>{for(let c=0;c<N;c++){let column=[];for(let r=N-1;r>=0;r--)if(b[r][c]>=0)column.push(b[r][c]);for(let r=N-1;r>=0;r--)b[r][c]=column[N-1-r]??Math.floor(Math.random()*types.length)}special.clear();if(newSpecial)special.set(newSpecial.i,newSpecial.type);resolve(depth+1)},240);
- }
- e.tap=p=>{if(busy||moves<=0)return;let c=Math.floor((p.x-ox)/S),r=Math.floor((p.y-oy)/S);if(r<0||c<0||r>=N||c>=N)return;let cell={r,c};if(!selected){selected=cell;return}if(Math.abs(selected.r-r)+Math.abs(selected.c-c)!==1){selected=cell;return}swap(selected,cell);if(!Arcade.matches(b).length)swap(selected,cell);else {moves--;busy=1;resolve()}selected=null;hud()};
- e.update=()=>{if(e.pressed.has(' ')&&!busy){fresh();special.clear();e.score=Math.max(0,e.score-50);hud()}};
- e.draw=()=>{for(let r=0;r<N;r++)for(let c=0;c<N;c++){let v=b[r][c],x=ox+c*S,y=oy+r*S;e.rect(x+2,y+2,S-4,S-4,['#6bd2aa','#f4c875','#91baf8','#ed8aac','#c6a4ed'][v]||'#20314c',9);if(v>=0){e.label(types[v],x+S/2,y+S/2+5,S-10,15,'#14223b');if(special.has(r*N+c))e.text('★',x+S-12,y+17,16,'#fff')}if(selected?.r===r&&selected?.c===c){e.ctx.strokeStyle='#fff';e.ctx.lineWidth=4;e.ctx.strokeRect(x+3,y+3,S-6,S-6)}}e.text('交换相邻方块 · 三连消除 · 连锁加分',450,570,19)};e.state={get board(){return b},get moves(){return moves}};hud();
-});
 Arcade.register('G07',()=>{
  const e=Arcade.start('G07','调整方向，发射泡泡。3 个以上同色泡泡相连即消除，悬空泡泡会掉落。墙壁可反弹，每 5 次射击顶部下降。清空即可获胜。',[{key:' ',label:'发射'},{key:'x',label:'换球'}]);
  const R=23,dx=48,dy=41,cols=13,ox=138,oy=45,colors=['#f0b75b','#76c9a4','#8db7ef','#ec89b5'];let cells=new Map(),ball=null,angle=-Math.PI/2,current=0,next=1,shots=0,drop=0;
