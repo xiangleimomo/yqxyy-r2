@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "16dd1dd8acf2e6ae6c364fca742388f68fda9bada10587bf3706da7153aac324",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p475",
+      "title_zh": "用整除找出缺失的鱼缸",
+      "title_en": "The Fish Tank Riddle: Finding the Missing Number",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 290,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=475",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 475
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/pdwobzzz.json",
+        "sha256": "7d5a24c728486783aaa4b3fe7f2f1f599425e0dd7140ca1b04d6378da537b0fb",
+        "count": 68
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zfbnvcmo.json",
+        "sha256": "aac21277e5d08ff0d96b409620a16ee75ad2dc6898323099817608cdd8a5c123",
+        "count": 69
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "16dd1dd8acf2e6ae6c364fca742388f68fda9bada10587bf3706da7153aac324",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p475",
+  "source_sha256": "2b7b34ca4016bcacc99b65be2bd89655728db5031e5b3d68aec7bb394f61a427",
+  "title_zh": "用整除找出缺失的鱼缸",
+  "title_en": "The Fish Tank Riddle: Finding the Missing Number",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "tank",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "容器、水箱；在此用来装鱼。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "tanks"
+    },
+    {
+      "id": "w02",
+      "lemma": "sector",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "分区；题目用三个互不相同的区域做统计。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "sectors"
+    },
+    {
+      "id": "w03",
+      "lemma": "organism",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "生物个体；题设的50个包括鱼和鲨鱼。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "organisms"
+    },
+    {
+      "id": "w04",
+      "lemma": "blank",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "空白的，没有显示数据。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "blank"
+    },
+    {
+      "id": "w05",
+      "lemma": "partial",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "部分的、不完整的。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00045",
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "surface": "partial"
+    },
+    {
+      "id": "w06",
+      "lemma": "total",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "总计的，指把多个区域合起来的数。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00048",
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "surface": "total"
+    },
+    {
+      "id": "w07",
+      "lemma": "maximum",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "最大值、上限。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00056",
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "surface": "maximum"
+    },
+    {
+      "id": "w08",
+      "lemma": "equally",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "以相同数量、平均地。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00058",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "surface": "equally"
+    },
+    {
+      "id": "w09",
+      "lemma": "divisible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "可整除的；除完没有余数。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "divisible"
+    },
+    {
+      "id": "w10",
+      "lemma": "combination",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "组合；这里把两个可能的数字配对。",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "combination"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "explanation_zh": "鱼是被分配的对象，are distributed 是一般现在时的被动形式。",
+      "pattern": "be + 过去分词"
+    },
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "explanation_zh": "must be 在这里表示根据已知条件作出的逻辑推断。",
+      "pattern": "must + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "sector",
+          "zh": "分区；题目用三个互不相同的区域做统计。"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "organism",
+          "zh": "生物个体；题设的50个包括鱼和鲨鱼。"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "partial",
+          "zh": "部分的、不完整的。"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "divisible",
+          "zh": "可整除的；除完没有余数。"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "为什么鱼的总条数必须能被鱼缸总数整除？",
+      "options": [
+        {
+          "id": "A",
+          "text": "两个区域鲨鱼一样多"
+        },
+        {
+          "id": "B",
+          "text": "每个鱼缸里必须有同样多的鱼"
+        },
+        {
+          "id": "C",
+          "text": "鱼缸的容量相同就一定装满"
+        },
+        {
+          "id": "D",
+          "text": "鱼缸总数必须是偶数"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "每缸一样多，鱼总数＝缸总数×每缸鱼数，因此必须整除。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "按题目，伽马区有几个鱼缸？",
+      "options": [
+        {
+          "id": "A",
+          "text": "3个"
+        },
+        {
+          "id": "B",
+          "text": "5个"
+        },
+        {
+          "id": "C",
+          "text": "6个"
+        },
+        {
+          "id": "D",
+          "text": "7个"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "阿尔法4缸、贝塔2缸，已知6缸；唯一合规的是39条鱼分13缸，每缸3条。伽马是13−6＝7缸。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "中间值"
+        },
+        {
+          "id": "B",
+          "text": "随机数"
+        },
+        {
+          "id": "C",
+          "text": "最大值"
+        },
+        {
+          "id": "D",
+          "text": "最小值"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "maximum 是允许范围内的最大值。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00056"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "maximum",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "blank"
+        },
+        {
+          "id": "B",
+          "text": "black"
+        },
+        {
+          "id": "C",
+          "text": "blind"
+        },
+        {
+          "id": "D",
+          "text": "blue"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "is blank 指该区图像一片空白，不等于没有鱼缸。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and the image for Sector Gamma\nis blank.",
+        "answer": "blank",
+        "start_char": 34,
+        "end_char": 39
+      },
+      "clip": {
+        "start_ms": 86740,
+        "end_ms": 89940
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "practical"
+        },
+        {
+          "id": "B",
+          "text": "partial"
+        },
+        {
+          "id": "C",
+          "text": "physical"
+        },
+        {
+          "id": "D",
+          "text": "personal"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "partial information 指不完整的信息。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00045"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "to compare multiple pieces\nof partial information - a table.",
+        "answer": "partial",
+        "start_char": 30,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 166390,
+        "end_ms": 171780
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Twelve is ___ by four because twelve divided by four has no remainder.",
+      "options": [
+        {
+          "id": "A",
+          "text": "equally"
+        },
+        {
+          "id": "B",
+          "text": "partial"
+        },
+        {
+          "id": "C",
+          "text": "divisible"
+        },
+        {
+          "id": "D",
+          "text": "blank"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "divisible by 指能被整除。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The counters are ___ equally across the groups.",
+      "options": [
+        {
+          "id": "A",
+          "text": "distribute"
+        },
+        {
+          "id": "B",
+          "text": "distributing"
+        },
+        {
+          "id": "C",
+          "text": "distribution"
+        },
+        {
+          "id": "D",
+          "text": "distributed"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "计数块是被分配的对象，用 are distributed。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "The clues show there must ___ at least six tanks.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "be"
+        },
+        {
+          "id": "C",
+          "text": "been"
+        },
+        {
+          "id": "D",
+          "text": "being"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "must 后接 be 原形；这里是从已知线索得到的推断。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "divisible：可整除的；除完没有余数。。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "divisible",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "divisible",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 divisible 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "可整除的；除完没有余数。"
+        },
+        {
+          "id": "B",
+          "text": "容器、水箱；在此用来装鱼。"
+        },
+        {
+          "id": "C",
+          "text": "分区；题目用三个互不相同的区域做统计。"
+        },
+        {
+          "id": "D",
+          "text": "生物个体；题设的50个包括鱼和鲨鱼。"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "divisible：可整除的；除完没有余数。。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "你是“浮力号”首航的货运负责人，",
+    "cue_00002": "你答应运送几个水箱，里面装着",
+    "cue_00003": "这个极度濒危鱼种仅存的个体，",
+    "cue_00004": "要把它们送到新的水族馆。",
+    "cue_00005": "不幸的是，在你穿过鲨鱼聚集的水域时，",
+    "cue_00006": "船遭遇猛烈风暴，珍贵的货物被甩出了船外。",
+    "cue_00007": "更糟糕的是，",
+    "cue_00008": "没人确定少了多少个鱼缸。",
+    "cue_00009": "幸运的是，你手头有一个救援潜艇，",
+    "cue_00010": "但燃料只够潜艇去一趟海底。",
+    "cue_00011": "你需要知道鱼缸在哪里，",
+    "cue_00012": "才能一次性的全部收集好它们。",
+    "cue_00013": "一条鱼也不能丢。",
+    "cue_00014": "你决定扫描鱼缸可能掉在",
+    "cue_00015": "海底的三个区域。",
+    "cue_00016": "热成像显示这片区域共有50个生物个体，",
+    "cue_00017": "你立刻意识到这个数字既包括了你的鱼，",
+    "cue_00018": "也包括了一些饥饿的鲨鱼。",
+    "cue_00019": "你打开声呐，想看得更清楚。",
+    "cue_00020": "阿尔法区有4个水箱和2条鲨鱼，",
+    "cue_00021": "贝塔区有2个水箱和4条鲨鱼，",
+    "cue_00022": "伽马区域的图像一片空白。",
+    "cue_00023": "声呐出故障了，",
+    "cue_00024": "你只能使用现有的信息。",
+    "cue_00025": "你查了查货运记录，",
+    "cue_00026": "只知道每个鱼缸内有着相同数目的鱼。",
+    "cue_00027": "货船可以容纳1到13个鱼缸。",
+    "cue_00028": "最后，老船长告诉你，这片海域有个奇怪的特点，",
+    "cue_00029": "没有两个区域可以有相同数目的鲨鱼，",
+    "cue_00030": "但是每个区域至少会有一条鲨鱼，",
+    "cue_00031": "不会超过七条。",
+    "cue_00032": "没有时间可以浪费了。",
+    "cue_00033": "水箱再撑不了多久了。",
+    "cue_00034": "当你乘着潜艇下潜时， 你回顾所有你知道的东西。",
+    "cue_00035": "你需要在伽马区域找到多少个鱼缸？",
+    "cue_00036": "快点，整个物种的命运取决于你。",
+    "cue_00037": "如果想自己解题，请先暂停。",
+    "cue_00038": "3秒后公布答案",
+    "cue_00039": "2秒后公布答案",
+    "cue_00040": "1秒后公布答案",
+    "cue_00041": "乍一看，好像缺了太多信息。",
+    "cue_00042": "毕竟，你不知道鱼的总数，也不知道鱼缸的总数，",
+    "cue_00043": "更不要说每个鱼缸里有多少条鱼了。",
+    "cue_00044": "但接着你想起，比较多项不完整信息，",
+    "cue_00045": "最好的办法是用表格。",
+    "cue_00046": "既然我们知道最多有13个鱼缸，",
+    "cue_00047": "而且我们已经在阿尔法和贝塔区域看到了6个鱼缸，",
+    "cue_00048": "那么我们就知道总的鱼缸数目一定在6到13之间。",
+    "cue_00049": "我们还知道每个区域有不同数目的鲨鱼，",
+    "cue_00050": "而且每个区域最多不会超过7条。",
+    "cue_00051": "既然阿尔法区域有2条，贝塔区域有4条，",
+    "cue_00052": "那么伽马区域可以有1、3、5、6或7条鲨鱼。",
+    "cue_00053": "有多少条濒危的鱼呢？",
+    "cue_00054": "在三个区域内50个生命体之中，",
+    "cue_00055": "我们知道至少有7条鲨鱼，",
+    "cue_00056": "那么所有鱼缸里至多有43条鱼。",
+    "cue_00057": "伽马区的鲨鱼越多，鱼缸里的鱼就越少。",
+    "cue_00058": "记住，所有鱼缸里的鱼的数目是相等的。",
+    "cue_00059": "为什么这很重要？",
+    "cue_00060": "因为这意味着可能的鱼的总条数，",
+    "cue_00061": "必须能被某个可能的鱼缸总数整除。",
+    "cue_00062": "看表格就知道，唯一符合条件的组合",
+    "cue_00063": "是39条鱼分到13个鱼缸里，每个鱼缸3条。",
+    "cue_00064": "鲨鱼在旁边游动，",
+    "cue_00065": "你驾驶潜艇快速经过前两个区域，",
+    "cue_00066": "随后从伽马区找回剩下的7个鱼缸。",
+    "cue_00067": "你救了这个鱼种，也临时来了一次潜水。",
+    "cue_00068": "总的说来这一天过得还不错，除非你恰好是条饥饿的鲨鱼。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 475,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "cargo",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːrɡoʊ/",
+        "pos": "n.",
+        "meaning_zh": "船等运输工具装载的货物。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "cargo"
+      },
+      {
+        "lemma": "maiden",
+        "cefr": "C1",
+        "ipa": "/ˈmeɪdən/",
+        "pos": "adj.",
+        "meaning_zh": "首次的；maiden voyage 指首航。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "maiden"
+      },
+      {
+        "lemma": "voyage",
+        "cefr": "B2",
+        "ipa": "/ˈvɔɪɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "航行、航程，通常指较长的旅程。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "voyage"
+      },
+      {
+        "lemma": "transport",
+        "cefr": "B1",
+        "ipa": "/trænˈspɔːrt/",
+        "pos": "v.",
+        "meaning_zh": "运送；这里是把鱼缸运到新地点。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "transport"
+      },
+      {
+        "lemma": "tank",
+        "cefr": "A2",
+        "ipa": "/tæŋk/",
+        "pos": "n.",
+        "meaning_zh": "容器、水箱；在此用来装鱼。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "tanks"
+      },
+      {
+        "lemma": "specimen",
+        "cefr": "C1",
+        "ipa": "/ˈspesəmən/",
+        "pos": "n.",
+        "meaning_zh": "个体、标本；这里说的是活的鱼，不是博物馆里的标本。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "specimens"
+      },
+      {
+        "lemma": "endangered",
+        "cefr": "B2",
+        "ipa": "/ɪnˈdeɪndʒərd/",
+        "pos": "adj.",
+        "meaning_zh": "濒临灭绝的；说明虚构题设里的鱼种很稀少。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "endangered"
+      },
+      {
+        "lemma": "species",
+        "cefr": "B2",
+        "ipa": "/ˈspiːʃiːz/",
+        "pos": "n.",
+        "meaning_zh": "物种；单复数形式相同。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "species"
+      },
+      {
+        "lemma": "aquarium",
+        "cefr": "B2",
+        "ipa": "/əˈkweriəm/",
+        "pos": "n.",
+        "meaning_zh": "水族馆；也可指水族箱，这里是目的地。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "aquarium"
+      },
+      {
+        "lemma": "unfortunately",
+        "cefr": "A2",
+        "ipa": "/ʌnˈfɔːrtʃənətli/",
+        "pos": "adv.",
+        "meaning_zh": "不幸的是，用来引出意外。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Unfortunately"
+      },
+      {
+        "lemma": "fierce",
+        "cefr": "B2",
+        "ipa": "/fɪrs/",
+        "pos": "adj.",
+        "meaning_zh": "猛烈的，形容风暴很强。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "fierce"
+      },
+      {
+        "lemma": "precious",
+        "cefr": "B1",
+        "ipa": "/ˈpreʃəs/",
+        "pos": "adj.",
+        "meaning_zh": "珍贵的，表示货物的重要性。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "precious"
+      },
+      {
+        "lemma": "certain",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrtən/",
+        "pos": "adj.",
+        "meaning_zh": "确定的；seems certain 表看起来有把握。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "certain"
+      },
+      {
+        "lemma": "missing",
+        "cefr": "A2",
+        "ipa": "/ˈmɪsɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "找不到的、缺失的。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "missing"
+      },
+      {
+        "lemma": "fuel",
+        "cefr": "B1",
+        "ipa": "/ˈfjuːəl/",
+        "pos": "n.",
+        "meaning_zh": "燃料；这里是故事里的限制条件。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "fuel"
+      },
+      {
+        "lemma": "gather",
+        "cefr": "B1",
+        "ipa": "/ˈɡæðər/",
+        "pos": "v.",
+        "meaning_zh": "聚集、收集到一起。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "gather"
+      },
+      {
+        "lemma": "sector",
+        "cefr": "B2",
+        "ipa": "/ˈsektər/",
+        "pos": "n.",
+        "meaning_zh": "分区；题目用三个互不相同的区域做统计。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "sectors"
+      },
+      {
+        "lemma": "organism",
+        "cefr": "B2",
+        "ipa": "/ˈɔːrɡənɪzəm/",
+        "pos": "n.",
+        "meaning_zh": "生物个体；题设的50个包括鱼和鲨鱼。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "organisms"
+      },
+      {
+        "lemma": "ravenous",
+        "cefr": "C2",
+        "ipa": "/ˈrævənəs/",
+        "pos": "adj.",
+        "meaning_zh": "极其饥饿的；不是“凶猛”的同义词。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "ravenous"
+      },
+      {
+        "lemma": "sonar",
+        "cefr": "C1",
+        "ipa": "/ˈsoʊnɑːr/",
+        "pos": "n.",
+        "meaning_zh": "声呐；不同于 radar“雷达”，这里是题目提供数据的来源。",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "sonar"
+      },
+      {
+        "lemma": "blank",
+        "cefr": "A2",
+        "ipa": "/blæŋk/",
+        "pos": "adj.",
+        "meaning_zh": "空白的，没有显示数据。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "blank"
+      },
+      {
+        "lemma": "malfunction",
+        "cefr": "C1",
+        "ipa": "/ˌmælˈfʌŋkʃən/",
+        "pos": "v.",
+        "meaning_zh": "发生故障、不能正常运作。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "malfunctioned"
+      },
+      {
+        "lemma": "shipping",
+        "cefr": "B1",
+        "ipa": "/ˈʃɪpɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "发运、运输；shipping notes 是运输记录。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "shipping"
+      },
+      {
+        "lemma": "property",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːpərti/",
+        "pos": "n.",
+        "meaning_zh": "特性、性质，不是房产；这里是题设规定。",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "property"
+      },
+      {
+        "lemma": "withstand",
+        "cefr": "C1",
+        "ipa": "/wɪðˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "经受、承受。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "withstand"
+      },
+      {
+        "lemma": "review",
+        "cefr": "B1",
+        "ipa": "/rɪˈvjuː/",
+        "pos": "v.",
+        "meaning_zh": "回顾、重新检查已知信息。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "review"
+      },
+      {
+        "lemma": "fate",
+        "cefr": "B2",
+        "ipa": "/feɪt/",
+        "pos": "n.",
+        "meaning_zh": "命运；在故事中指这个物种最终会怎样。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "fate"
+      },
+      {
+        "lemma": "multiple",
+        "cefr": "B2",
+        "ipa": "/ˈmʌltəpəl/",
+        "pos": "adj.",
+        "meaning_zh": "多个的。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "multiple"
+      },
+      {
+        "lemma": "partial",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːrʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "部分的、不完整的。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "partial"
+      },
+      {
+        "lemma": "total",
+        "cefr": "A2",
+        "ipa": "/ˈtoʊtəl/",
+        "pos": "adj.",
+        "meaning_zh": "总计的，指把多个区域合起来的数。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "total"
+      },
+      {
+        "lemma": "maximum",
+        "cefr": "B1",
+        "ipa": "/ˈmæksɪməm/",
+        "pos": "n.",
+        "meaning_zh": "最大值、上限。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "maximum"
+      },
+      {
+        "lemma": "equally",
+        "cefr": "B1",
+        "ipa": "/ˈiːkwəli/",
+        "pos": "adv.",
+        "meaning_zh": "以相同数量、平均地。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "equally"
+      },
+      {
+        "lemma": "distribute",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrɪbjuːt/",
+        "pos": "v.",
+        "meaning_zh": "分配；被动 distributed 指分到各个缸中。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "distributed"
+      },
+      {
+        "lemma": "value",
+        "cefr": "B1",
+        "ipa": "/ˈvæljuː/",
+        "pos": "n.",
+        "meaning_zh": "数值；不是金额或价值观。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "values"
+      },
+      {
+        "lemma": "divisible",
+        "cefr": "C1",
+        "ipa": "/dɪˈvɪzəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可整除的；除完没有余数。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "divisible"
+      },
+      {
+        "lemma": "combination",
+        "cefr": "B2",
+        "ipa": "/ˌkɑːmbəˈneɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "组合；这里把两个可能的数字配对。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "combination"
+      },
+      {
+        "lemma": "remaining",
+        "cefr": "B1",
+        "ipa": "/rɪˈmeɪnɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "剩余的。",
+        "cue_ids": [
+          "cue_00066"
+        ],
+        "surface": "remaining"
+      },
+      {
+        "lemma": "impromptu",
+        "cefr": "C2",
+        "ipa": "/ɪmˈprɑːmptuː/",
+        "pos": "adj.",
+        "meaning_zh": "临时的，即兴的；事情并未事先安排。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "impromptu"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "maiden voyage",
+        "school_level": "拓展",
+        "explanation_zh": "船的第一次航行，即首航。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "maiden voyage"
+      },
+      {
+        "expression": "critically endangered",
+        "school_level": "拓展",
+        "explanation_zh": "极度濒危，是说明危险程度的表达；片中物种是虚构题设。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "critically endangered"
+      },
+      {
+        "expression": "to make matters worse",
+        "school_level": "高中",
+        "explanation_zh": "更糟的是；用来引出在原问题之外的不利情况。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "to make matters worse"
+      },
+      {
+        "expression": "just how many",
+        "school_level": "初中",
+        "explanation_zh": "究竟有多少；just 加强疑问。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "just how many"
+      },
+      {
+        "expression": "at your disposal",
+        "school_level": "拓展",
+        "explanation_zh": "可由你支配、手头可以使用。这里是设定中可用的资源，不是操作方法。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "at your disposal"
+      },
+      {
+        "expression": "not a single",
+        "school_level": "初中",
+        "explanation_zh": "一个也不、一条也不；强调零容许。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "Not a single"
+      },
+      {
+        "expression": "go with the info you have",
+        "school_level": "初中",
+        "explanation_zh": "先用已有信息继续推理；不表示同意某人的看法。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "go with the info you have"
+      },
+      {
+        "expression": "anywhere from … to …",
+        "school_level": "高中",
+        "explanation_zh": "可以落在从某个数到另一个数的范围内。",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "anywhere from 1 to 13"
+      },
+      {
+        "expression": "at least",
+        "school_level": "小学",
+        "explanation_zh": "至少，表示包含该数的下限。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "at least"
+      },
+      {
+        "expression": "no more than",
+        "school_level": "初中",
+        "explanation_zh": "不超过某个数，包含上限。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "no more than"
+      },
+      {
+        "expression": "no time to waste",
+        "school_level": "初中",
+        "explanation_zh": "时间紧、不能浪费时间；故事用它增加紧张感。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "no time to waste"
+      },
+      {
+        "expression": "depend on",
+        "school_level": "初中",
+        "explanation_zh": "取决于；on 后接决定结果的因素。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "depends on"
+      },
+      {
+        "expression": "figure it out",
+        "school_level": "初中",
+        "explanation_zh": "想明白、解出来；it 放在 figure 与 out 中间。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "figure it out"
+      },
+      {
+        "expression": "at first",
+        "school_level": "小学",
+        "explanation_zh": "一开始；后面通常会有变化。",
+        "cue_ids": [
+          "cue_00041"
+        ],
+        "surface": "At first"
+      },
+      {
+        "expression": "let alone",
+        "school_level": "高中",
+        "explanation_zh": "更不用说；前一个问题都不清楚，更别提后面更细的问题。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "let alone"
+      },
+      {
+        "expression": "pieces of information",
+        "school_level": "初中",
+        "explanation_zh": "几项信息；information 不可数，借助 piece 计数。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "pieces of partial information"
+      },
+      {
+        "expression": "at most",
+        "school_level": "初中",
+        "explanation_zh": "最多，和 at least 的方向相反。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "at most"
+      },
+      {
+        "expression": "the total number of",
+        "school_level": "初中",
+        "explanation_zh": "某类事物合计多少；这里说鱼缸总数。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "the total number of tanks"
+      },
+      {
+        "expression": "a maximum of",
+        "school_level": "高中",
+        "explanation_zh": "上限为某个数量；这里的43是可能的最大鱼数。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "a maximum of"
+      },
+      {
+        "expression": "equally distributed",
+        "school_level": "高中",
+        "explanation_zh": "平均分配；在本题里意味着每个鱼缸的鱼数相同。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "equally distributed"
+      },
+      {
+        "expression": "be divisible by",
+        "school_level": "拓展",
+        "explanation_zh": "能被某个整数整除；例如本题39能被13整除，每缸3条。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "be divisible by"
+      },
+      {
+        "expression": "all in all",
+        "school_level": "初中",
+        "explanation_zh": "总的来说，常在结尾总结。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "All in all"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在完成时引出已作承诺",
+        "school_level": "初中",
+        "explanation_zh": "you've agreed 是 you have agreed，说明此前的同意仍和眼前情况有关。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "you've agreed to transport"
+      },
+      {
+        "point_name": "现在分词短语修饰名词",
+        "school_level": "高中",
+        "explanation_zh": "containing 接在 tanks 后，说明这些缸里装着什么。",
+        "cue_ids": [
+          "cue_00002",
+          "cue_00003"
+        ],
+        "surface": "tanks containing the last specimens"
+      },
+      {
+        "point_name": "how many 引导间接问句",
+        "school_level": "初中",
+        "explanation_zh": "这段从句是 certain 所关联的内容；主语 fish tanks 在 are 之前。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "how many fish tanks are missing"
+      },
+      {
+        "point_name": "enough 加不可数名词",
+        "school_level": "小学",
+        "explanation_zh": "fuel 在这里不可数，enough 直接放名词前。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "enough fuel"
+      },
+      {
+        "point_name": "where 从句作 know 的宾语",
+        "school_level": "初中",
+        "explanation_zh": "where the tanks are 用陈述顺序；直接问才是 Where are the tanks?。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "where the tanks are"
+      },
+      {
+        "point_name": "so 引出目的",
+        "school_level": "初中",
+        "explanation_zh": "so you can … 说明先有这些信息是为了能收集全部物品。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "so you can gather them all"
+      },
+      {
+        "point_name": "can 加被动语态",
+        "school_level": "初中",
+        "explanation_zh": "fish 是可能被丢失的对象，用 can be lost，not a single 说明要求不能丢任何一条。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "Not a single fish can be lost"
+      },
+      {
+        "point_name": "where 修饰地点",
+        "school_level": "初中",
+        "explanation_zh": "where the cargo could have landed 描述所说的海底分区是哪一带。",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ],
+        "surface": "where the cargo could have landed"
+      },
+      {
+        "point_name": "现在完成时表示故障结果",
+        "school_level": "初中",
+        "explanation_zh": "has malfunctioned 表示故障已经发生，现在还影响结果。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "Your sonar has malfunctioned"
+      },
+      {
+        "point_name": "going to have to 加原形",
+        "school_level": "高中",
+        "explanation_zh": "表示接下来不得不采取的选择，have to 后面接 go。",
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "surface": "you're going to have to go"
+      },
+      {
+        "point_name": "each 加单数名词",
+        "school_level": "小学",
+        "explanation_zh": "each tank 指逐个鱼缸；the same number 则表每缸条数相同。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "each tank had the same number of fish"
+      },
+      {
+        "point_name": "no two 加复数名词",
+        "school_level": "初中",
+        "explanation_zh": "no two sectors 表没有任意两个区域的鲨鱼数相同，不是说所有区域无鲨鱼。",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "no two sectors can have the same number of sharks"
+      },
+      {
+        "point_name": "how many 加复数可数名词",
+        "school_level": "小学",
+        "explanation_zh": "问鱼缸数量用 how many fish tanks，fish 在这里修饰 tanks。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "How many fish tanks"
+      },
+      {
+        "point_name": "if 引出暂停的条件",
+        "school_level": "初中",
+        "explanation_zh": "if you want … 表若想自己解题，就可以先暂停。",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "if you want to figure it out"
+      },
+      {
+        "point_name": "并列的间接问句",
+        "school_level": "高中",
+        "explanation_zh": "how many fish 和 how many tanks 共用末尾的 there are；并列处省去重复内容。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "how many fish or how many tanks there are"
+      },
+      {
+        "point_name": "since 引出推理的原因",
+        "school_level": "初中",
+        "explanation_zh": "since 表“既然”，把已知上限和已见数量作为得出区间的理由。",
+        "cue_ids": [
+          "cue_00046",
+          "cue_00047",
+          "cue_00048"
+        ],
+        "surface": "Since we know there are thirteen tanks at most"
+      },
+      {
+        "point_name": "must 表强推断",
+        "school_level": "初中",
+        "explanation_zh": "must be 基于已知条件推断上限下限，不是命令鱼缸怎样做。",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "must be between 6 and 13"
+      },
+      {
+        "point_name": "the more … the fewer …",
+        "school_level": "高中",
+        "explanation_zh": "一个量增加时另一个量减少；fish 可数，故用 fewer。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "the more sharks we find in Sector 3, the fewer fish"
+      },
+      {
+        "point_name": "are 加过去分词表示被动",
+        "school_level": "初中",
+        "explanation_zh": "are distributed 表鱼被分配，equally 说明分配结果一致。",
+        "cue_ids": [
+          "cue_00058"
+        ],
+        "surface": "the fish are equally distributed"
+      },
+      {
+        "point_name": "one of 后接复数名词",
+        "school_level": "初中",
+        "explanation_zh": "one of the possible values 表多个候选值中的一个。",
+        "cue_ids": [
+          "cue_00060",
+          "cue_00061"
+        ],
+        "surface": "one of the possible values"
+      },
+      {
+        "point_name": "that 限定唯一的组合",
+        "school_level": "高中",
+        "explanation_zh": "that works 修饰 combination，指真正满足题设的那一组。",
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "surface": "the only combination that works"
+      },
+      {
+        "point_name": "过去分词短语说明分配方式",
+        "school_level": "高中",
+        "explanation_zh": "divided between 13 tanks 修饰39条鱼；with three fish in each 再说明每个缸3条。",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "39 fish divided between 13 tanks"
+      },
+      {
+        "point_name": "unless 引出例外",
+        "school_level": "高中",
+        "explanation_zh": "unless 等于 if … not 的意思；结尾用鲨鱼的不同立场开玩笑。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "unless you happen to be a hungry shark"
+      }
+    ]
+  }
+}
