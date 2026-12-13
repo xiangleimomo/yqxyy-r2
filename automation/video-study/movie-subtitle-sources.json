@@ -729,5 +729,56 @@
     "en_count": 1575,
     "zh_count": 1575,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb10193",
+    "episode_number": 1,
+    "segment_start_ms": 52520,
+    "segment_end_ms": 5862800,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-10193",
+    "course_id": "vs-tmdb-movie-10193-full-subtitle-source",
+    "task_id": "7d0edbd4520794a718c3a48c48330bd795fe968d098b4c1d23a92a515739b0b7",
+    "source_sha256": "667df938a1791ed2839c68adc2230cbe4e7c21e69fec9262a425e5c8a364ea33",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "7d0edbd4520794a718c3a48c48330bd795fe968d098b4c1d23a92a515739b0b7",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-10193-full-subtitle-source",
+        "title_zh": "玩具总动员3",
+        "title_en": "Toy Story 3",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://media.themoviedb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+        "duration_seconds": 5863,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-10193"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/pjseozyp.json",
+          "sha256": "8be027bb94ed3aafe97e76283da8608772cb4d66a8859e3881e757f2bc022971",
+          "count": 1550
+        },
+        "zh": {
+          "url": "https://u.pone.rs/vucqliol.json",
+          "sha256": "8683c010c598801b57d262ccb04193ff5aaaa3ef695587d9e489610f451f5ef6",
+          "count": 1276
+        }
+      }
+    },
+    "en_count": 1550,
+    "zh_count": 1276,
+    "coverage": "reviewed_original_bilingual_dialogue_and_post_credit_scenes_independent_tracks"
   }
 ]
