@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "6c592f9735ddad388de50b7dd00eab25c33532c21be723ada7ee1ad126effc48",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p887",
+      "title_zh": "六边形蜂巢谜题：怎样用最少的格子启动？",
+      "title_en": "Can You Solve the Honeybee Riddle?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 333,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=887",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 887
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/pfhhthut.json",
+        "sha256": "477ee278523ea8a3174b00f6e3de64bfb8220a5bb476ad737f33c32f5c58ff71",
+        "count": 78
+      },
+      "zh": {
+        "url": "https://u.pone.rs/akinicul.json",
+        "sha256": "51912ec3a20baaf6b4a9341347106b0566b9a595744e7cf6440bd97a10aa663a",
+        "count": 79
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "6c592f9735ddad388de50b7dd00eab25c33532c21be723ada7ee1ad126effc48",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p887",
+  "source_sha256": "d7aeea6ade54deb873c62dfba3e6c852228762b40c569af567563555bc2ad3b3",
+  "title_zh": "六边形蜂巢谜题：怎样用最少的格子启动？",
+  "title_en": "Can You Solve the Honeybee Riddle?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "extinct",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "灭绝的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "extinct"
+    },
+    {
+      "id": "w02",
+      "lemma": "frame",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "框架、支撑结构",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "frames"
+    },
+    {
+      "id": "w03",
+      "lemma": "hex",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "hexagon 的简称；这里指一个六边形格子",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "hex"
+    },
+    {
+      "id": "w04",
+      "lemma": "neighboring",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "相邻的；在问题地图上指共享一条边",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "neighboring"
+    },
+    {
+      "id": "w05",
+      "lemma": "transform",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "改变状态；在题里指格子变成已填的格子",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "transform"
+    },
+    {
+      "id": "w06",
+      "lemma": "additional",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "额外的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "additional"
+    },
+    {
+      "id": "w07",
+      "lemma": "approach",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "办法、解决问题的思路",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "approach"
+    },
+    {
+      "id": "w08",
+      "lemma": "perimeter",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "周长；本题用单位边的条数来数",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "perimeter"
+    },
+    {
+      "id": "w09",
+      "lemma": "shrink",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "变小；本题指周长变短",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "shrink"
+    },
+    {
+      "id": "w10",
+      "lemma": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "可以辨认和复用的规律",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00069",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "surface": "pattern"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "explanation_zh": "that has at least three sides 修饰 each hex，说明符合什么条件的格子。",
+      "pattern": "名词 + that + 谓语"
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "explanation_zh": "can 后用 extend 的原形。把 can 放到主语 we 前构成疑问。",
+      "pattern": "Can + 主语 + 动词原形？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w08",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "hex",
+          "zh": "hexagon 的简称；这里指一个六边形格子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "neighboring",
+          "zh": "相邻的；在问题地图上指共享一条边"
+        },
+        {
+          "id": "p3",
+          "word_id": "w08",
+          "en": "perimeter",
+          "zh": "周长；本题用单位边的条数来数"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "pattern",
+          "zh": "可以辨认和复用的规律"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "clever approach 在这道题里指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "新的蜂巢材料"
+        },
+        {
+          "id": "B",
+          "text": "一个巧妙的解题方法"
+        },
+        {
+          "id": "C",
+          "text": "一段更长的视频"
+        },
+        {
+          "id": "D",
+          "text": "把所有格子都涂成一种颜色"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "approach 是处理问题的方法；下文用周长找起始格的下界。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "按题设，符合条件的新格被填上时，已填区域的周长会怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定增加六条边"
+        },
+        {
+          "id": "B",
+          "text": "变成两倍"
+        },
+        {
+          "id": "C",
+          "text": "不变或缩短"
+        },
+        {
+          "id": "D",
+          "text": "不再能数边"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "stay the same 表不变，shrink 表缩短。新格至少消去三条共用边，最多新增三条外边。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "外边界的总长度"
+        },
+        {
+          "id": "B",
+          "text": "图形内部的面积"
+        },
+        {
+          "id": "C",
+          "text": "格子的颜色"
+        },
+        {
+          "id": "D",
+          "text": "图形被填满的速度"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "perimeter 指周长；本题用等长小边数周长。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "perimeter",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "numbering"
+        },
+        {
+          "id": "B",
+          "text": "neighboring"
+        },
+        {
+          "id": "C",
+          "text": "narrowing"
+        },
+        {
+          "id": "D",
+          "text": "newly formed"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声是 neighboring，表示相邻的。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "if at any point an unfilled hex has three\nor more neighboring wax-filled hexes,",
+        "answer": "neighboring",
+        "start_char": 50,
+        "end_char": 61
+      },
+      "clip": {
+        "start_ms": 43760,
+        "end_ms": 50150
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "partner"
+        },
+        {
+          "id": "B",
+          "text": "picture"
+        },
+        {
+          "id": "C",
+          "text": "problem"
+        },
+        {
+          "id": "D",
+          "text": "pattern"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声是 pattern，指用小图找出的规律。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It looks like we have\nthe beginning of a pattern.",
+        "answer": "pattern",
+        "start_char": 41,
+        "end_char": 48
+      },
+      "clip": {
+        "start_ms": 259480,
+        "end_ms": 262430
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The plan needs one ___ step after we fill in the grid.",
+      "options": [
+        {
+          "id": "A",
+          "text": "neighboring"
+        },
+        {
+          "id": "B",
+          "text": "extinct"
+        },
+        {
+          "id": "C",
+          "text": "additional"
+        },
+        {
+          "id": "D",
+          "text": "equal"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "additional 表额外的；这是仿写句。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We need a hex ___ shares at least three sides with the filled area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "whose"
+        },
+        {
+          "id": "B",
+          "text": "that"
+        },
+        {
+          "id": "C",
+          "text": "where"
+        },
+        {
+          "id": "D",
+          "text": "what"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "that 指 hex，并在后面的限定性定语从句中作主语。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Can we ___ the pattern to a bigger grid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "extends"
+        },
+        {
+          "id": "B",
+          "text": "extended"
+        },
+        {
+          "id": "C",
+          "text": "to extend"
+        },
+        {
+          "id": "D",
+          "text": "extend"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "情态动词 can 后用动词原形 extend。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "transform：改变状态；在题里指格子变成已填的格子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "transform",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "transform",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 transform 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "改变状态；在题里指格子变成已填的格子"
+        },
+        {
+          "id": "B",
+          "text": "灭绝的"
+        },
+        {
+          "id": "C",
+          "text": "框架、支撑结构"
+        },
+        {
+          "id": "D",
+          "text": "hexagon 的简称；这里指一个六边形格子"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "transform：改变状态；在题里指格子变成已填的格子。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "你是一名正在执行任务的生物学家，",
+    "cue_00002": "要让一种名叫 Apis Trifecta 的虚构稀有蜜蜂免于灭绝。",
+    "cue_00003": "这个物种最后的60只蜜蜂，就在你的饲养箱里。",
+    "cue_00004": "你已经做好了尺寸和形状都合适的线框。",
+    "cue_00005": "现在要把这些框变成能用的蜂巢，",
+    "cue_00006": "让蜜蜂用蜂蜡填满每个六边形格子。",
+    "cue_00007": "要填满指定的格子，有两种办法。",
+    "cue_00008": "第一种是在格子里放一只蜜蜂。",
+    "cue_00009": "一旦放进去，就无法在不使它死亡的情况下移走它。［本段是数学题设。］",
+    "cue_00010": "第二种是：",
+    "cue_00011": "如果某个空格在任何时候有三个或更多已经填满的相邻格，",
+    "cue_00012": "蜂巢里的蜜蜂就会填上这一格。",
+    "cue_00013": "当蜜蜂把一个蜂巢里的每个格子都填好，",
+    "cue_00014": "你就可以再放一只蜜蜂进去，按题设，它会成为蜂后。",
+    "cue_00015": "按题设，如果蜂巢照料得当，之后会产生新的蜜蜂，",
+    "cue_00016": "让这个物种延续下去。",
+    "cue_00017": "如果一个空格也没有三个或更多已经填满的相邻格，",
+    "cue_00018": "蜜蜂就只会待着等。",
+    "cue_00019": "一只蜜蜂只要填过格子，就不会再成为蜂后。",
+    "cue_00020": "你可以把59只放进同一个线框，等它们填满所有格子，",
+    "cue_00021": "然后再加入一只来做蜂后。",
+    "cue_00022": "但只要这一个蜂巢失败，物种就会灭绝。",
+    "cue_00023": "现在能做出的可持续蜂巢越多越好。",
+    "cue_00024": "那么，用60只蜜蜂最多能做几个？",
+    "cue_00025": "暂停视频，自己想一想。",
+    "cue_00026": "答案将在3秒后揭晓。",
+    "cue_00027": "还有2秒。",
+    "cue_00028": "还有1秒。",
+    "cue_00029": "揭晓。",
+    "cue_00030": "我们寻找的是一种能够自己持续下去的连锁反应，",
+    "cue_00031": "让少量蜜蜂填满整个蜂巢。",
+    "cue_00032": "需要的起始蜜蜂越少越好。",
+    "cue_00033": "那么，最少需要多少？又怎样触发这个连锁变化？",
+    "cue_00034": "从第一个问题说起。",
+    "cue_00035": "有个很巧妙的解法：",
+    "cue_00036": "数一数填满的六边形有多少条边在外面，",
+    "cue_00037": "看看它们的总周长。",
+    "cue_00038": "假设我们把蜜蜂放进这三个格子。",
+    "cue_00039": "此时已填区域的边界有18条边。",
+    "cue_00040": "不过，中间那格有三个已经填满的邻格，",
+    "cue_00041": "所以它也会被填上。",
+    "cue_00042": "周长会怎样变化？",
+    "cue_00043": "还是18条边！",
+    "cue_00044": "即使下一批有三个已填邻格的格子也填上，",
+    "cue_00045": "周长仍然不变。",
+    "cue_00046": "这是怎么回事？",
+    "cue_00047": "每个至少有三条边挨着已填区域的格子，",
+    "cue_00048": "在填上之后，会把这些共用边从外部边界上去掉，",
+    "cue_00049": "然后最多新增三条外部边。",
+    "cue_00050": "所以已填区域的周长要么不变，要么变短。",
+    "cue_00051": "整个蜂巢填完后，周长是54条边。",
+    "cue_00052": "因此，起初放了蜜蜂的格子合起来，",
+    "cue_00053": "外部边数也至少要有54条。",
+    "cue_00054": "54除以每个互不相邻的初始格所贡献的6条边，",
+    "cue_00055": "就知道至少要9只蜜蜂才能填完整个蜂巢。",
+    "cue_00056": "这是一个不错的起点。",
+    "cue_00057": "难题仍然是，这9只应该放在哪里，",
+    "cue_00058": "以及需不需要再增加。",
+    "cue_00059": "先把图形缩小一点。",
+    "cue_00060": "我们已经知道，三个起始格就能填满这么大的蜂巢。",
+    "cue_00061": "换成稍大一点的呢？",
+    "cue_00062": "这个蜂巢的周长有30条边，",
+    "cue_00063": "因此填满它至少需要5只蜜蜂。",
+    "cue_00064": "如果用6只，就很简单。",
+    "cue_00065": "像图中这样放，只需三步就会填满整个蜂巢。",
+    "cue_00066": "但还能做得更好！",
+    "cue_00067": "其实没必要在这一个格子里放蜜蜂，",
+    "cue_00068": "因为其他蜜蜂会自动填上这里。",
+    "cue_00069": "看来我们找到一个可以继续扩展的规律。",
+    "cue_00070": "能不能把它用到完整的蜂巢上？",
+    "cue_00071": "那就照图中这样布置9只。",
+    "cue_00072": "它们开始行动后，就会触发连锁反应，",
+    "cue_00073": "从蜂巢中央填起，再扩展到边缘。",
+    "cue_00074": "每个填满的蜂巢再加上第10只，按题设它会成为蜂后。",
+    "cue_00075": "再重复五次，",
+    "cue_00076": "你便帮助最后60只 Apis Trifecta 蜜蜂",
+    "cue_00077": "组成了6个能延续下去的蜂巢。",
+    "cue_00078": "总的来说，这是个不错的“蜂”起点。［bee-ginning 是 bee 和 beginning 的双关。］"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 887,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "biologist",
+        "cefr": "B2",
+        "ipa": "/baɪˈɑlədʒɪst/",
+        "pos": "n.",
+        "meaning_zh": "生物学家；此处是解谜者的虚构身份",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "biologist"
+      },
+      {
+        "lemma": "mission",
+        "cefr": "B1",
+        "ipa": "/ˈmɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "需要努力完成的任务",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "mission"
+      },
+      {
+        "lemma": "rare",
+        "cefr": "B1",
+        "ipa": "/rer/",
+        "pos": "adj.",
+        "meaning_zh": "稀有的",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "rare"
+      },
+      {
+        "lemma": "extinct",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstɪŋkt/",
+        "pos": "adj.",
+        "meaning_zh": "灭绝的",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "extinct"
+      },
+      {
+        "lemma": "species",
+        "cefr": "B2",
+        "ipa": "/ˈspiːʃiːz/",
+        "pos": "n.",
+        "meaning_zh": "物种，单复数同形",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "species"
+      },
+      {
+        "lemma": "terrarium",
+        "cefr": "C1",
+        "ipa": "/təˈreriəm/",
+        "pos": "n.",
+        "meaning_zh": "用于容纳陆生生物的小型饲养箱；是题设道具",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "terrarium"
+      },
+      {
+        "lemma": "construct",
+        "cefr": "B2",
+        "ipa": "/kənˈstrʌkt/",
+        "pos": "v.",
+        "meaning_zh": "建成、搭起",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "constructed"
+      },
+      {
+        "lemma": "frame",
+        "cefr": "B1",
+        "ipa": "/freɪm/",
+        "pos": "n.",
+        "meaning_zh": "框架、支撑结构",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "frames"
+      },
+      {
+        "lemma": "appropriate",
+        "cefr": "B2",
+        "ipa": "/əˈproʊpriət/",
+        "pos": "adj.",
+        "meaning_zh": "与用途相合适的",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "appropriate"
+      },
+      {
+        "lemma": "beehive",
+        "cefr": "B2",
+        "ipa": "/ˈbiːhaɪv/",
+        "pos": "n.",
+        "meaning_zh": "蜂巢、蜂箱；在此指题图六边形格子组成的结构",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "beehives"
+      },
+      {
+        "lemma": "hex",
+        "cefr": "C1",
+        "ipa": "/heks/",
+        "pos": "n.",
+        "meaning_zh": "hexagon 的简称；这里指一个六边形格子",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "hex"
+      },
+      {
+        "lemma": "wax",
+        "cefr": "B1",
+        "ipa": "/wæks/",
+        "pos": "n.",
+        "meaning_zh": "蜡；本题指蜂蜡",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "wax"
+      },
+      {
+        "lemma": "given",
+        "cefr": "B2",
+        "ipa": "/ˈɡɪvən/",
+        "pos": "adj.",
+        "meaning_zh": "指定的、所讨论的",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "given"
+      },
+      {
+        "lemma": "place",
+        "cefr": "A2",
+        "ipa": "/pleɪs/",
+        "pos": "v.",
+        "meaning_zh": "把物放到指定位置",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "place"
+      },
+      {
+        "lemma": "unfilled",
+        "cefr": "B2",
+        "ipa": "/ʌnˈfɪld/",
+        "pos": "adj.",
+        "meaning_zh": "还未被填满的",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "unfilled"
+      },
+      {
+        "lemma": "neighboring",
+        "cefr": "B2",
+        "ipa": "/ˈneɪbərɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "相邻的；在问题地图上指共享一条边",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "neighboring"
+      },
+      {
+        "lemma": "transform",
+        "cefr": "B2",
+        "ipa": "/trænsˈfɔrm/",
+        "pos": "v.",
+        "meaning_zh": "改变状态；在题里指格子变成已填的格子",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "transform"
+      },
+      {
+        "lemma": "additional",
+        "cefr": "B1",
+        "ipa": "/əˈdɪʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "额外的",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "additional"
+      },
+      {
+        "lemma": "eventually",
+        "cefr": "B1",
+        "ipa": "/ɪˈventʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "过了一段时间后终于",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "eventually"
+      },
+      {
+        "lemma": "collapse",
+        "cefr": "B2",
+        "ipa": "/kəˈlæps/",
+        "pos": "n.",
+        "meaning_zh": "崩溃、失败；在题境指一个蜂巢没能延续",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "collapse"
+      },
+      {
+        "lemma": "viable",
+        "cefr": "C1",
+        "ipa": "/ˈvaɪəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可行、能持续运作的",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "viable"
+      },
+      {
+        "lemma": "self-sustaining",
+        "cefr": "C1",
+        "ipa": "/ˌself səˈsteɪnɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "无需持续外力、能自行维持的",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "self-sustaining"
+      },
+      {
+        "lemma": "entire",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtaɪər/",
+        "pos": "adj.",
+        "meaning_zh": "整个的",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "entire"
+      },
+      {
+        "lemma": "engineer",
+        "cefr": "C1",
+        "ipa": "/ˌendʒəˈnɪr/",
+        "pos": "v.",
+        "meaning_zh": "巧妙安排以促成某种结果",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "engineer"
+      },
+      {
+        "lemma": "clever",
+        "cefr": "A2",
+        "ipa": "/ˈklevər/",
+        "pos": "adj.",
+        "meaning_zh": "巧妙、有创意的",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "clever"
+      },
+      {
+        "lemma": "approach",
+        "cefr": "B2",
+        "ipa": "/əˈproʊtʃ/",
+        "pos": "n.",
+        "meaning_zh": "办法、解决问题的思路",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "approach"
+      },
+      {
+        "lemma": "involve",
+        "cefr": "B1",
+        "ipa": "/ɪnˈvɑlv/",
+        "pos": "v.",
+        "meaning_zh": "包含、需要做某项工作",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "involves"
+      },
+      {
+        "lemma": "examine",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈzæmɪn/",
+        "pos": "v.",
+        "meaning_zh": "仔细观察或研究",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "examining"
+      },
+      {
+        "lemma": "perimeter",
+        "cefr": "C1",
+        "ipa": "/pəˈrɪmətər/",
+        "pos": "n.",
+        "meaning_zh": "周长；本题用单位边的条数来数",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "perimeter"
+      },
+      {
+        "lemma": "shrink",
+        "cefr": "B2",
+        "ipa": "/ʃrɪŋk/",
+        "pos": "v.",
+        "meaning_zh": "变小；本题指周长变短",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "shrink"
+      },
+      {
+        "lemma": "divide",
+        "cefr": "A2",
+        "ipa": "/dɪˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "除以，进行除法",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "Dividing"
+      },
+      {
+        "lemma": "non-adjacent",
+        "cefr": "C1",
+        "ipa": "/ˌnɑn əˈdʒeɪsənt/",
+        "pos": "adj.",
+        "meaning_zh": "不相邻的",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "non-adjacent"
+      },
+      {
+        "lemma": "tough",
+        "cefr": "B1",
+        "ipa": "/tʌf/",
+        "pos": "adj.",
+        "meaning_zh": "难办的、难解决的",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "tough"
+      },
+      {
+        "lemma": "actually",
+        "cefr": "A2",
+        "ipa": "/ˈæktʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "实际上；这里引出比预想更省的办法",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "actually"
+      },
+      {
+        "lemma": "pattern",
+        "cefr": "B1",
+        "ipa": "/ˈpætərn/",
+        "pos": "n.",
+        "meaning_zh": "可以辨认和复用的规律",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "pattern"
+      },
+      {
+        "lemma": "extend",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstend/",
+        "pos": "v.",
+        "meaning_zh": "扩展到更大范围",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "extend"
+      },
+      {
+        "lemma": "edge",
+        "cefr": "B1",
+        "ipa": "/edʒ/",
+        "pos": "n.",
+        "meaning_zh": "边缘",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "edges"
+      },
+      {
+        "lemma": "process",
+        "cefr": "B1",
+        "ipa": "/ˈprɑses/",
+        "pos": "n.",
+        "meaning_zh": "一套连续的步骤或过程",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "process"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "on a mission",
+        "school_level": "高中",
+        "explanation_zh": "在执行一项明确的任务。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "on a mission"
+      },
+      {
+        "expression": "keep A from doing B",
+        "school_level": "高中",
+        "explanation_zh": "由前后字幕组成 keep A from doing，即使某事不发生。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "keep the rare honeybee Apis Trifecta from going extinct"
+      },
+      {
+        "expression": "turn A into B",
+        "school_level": "初中",
+        "explanation_zh": "前一句 turn 与后一句 them into 构成“把……变成……”。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "turn them into working beehives"
+      },
+      {
+        "expression": "at any point",
+        "school_level": "初中",
+        "explanation_zh": "在任意一个时刻，不要求在开始时就满足。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "at any point"
+      },
+      {
+        "expression": "three or more",
+        "school_level": "小学",
+        "explanation_zh": "至少三个，三个本身也符合。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "three or more"
+      },
+      {
+        "expression": "once … have transformed",
+        "school_level": "高中",
+        "explanation_zh": "表示一旦满足前面的条件，就可以做后面的事。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "Once the bees have transformed"
+      },
+      {
+        "expression": "figure it out",
+        "school_level": "初中",
+        "explanation_zh": "发现答案、想明白；代词 it 在 figure 和 out 之间。",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "figure it out yourself"
+      },
+      {
+        "expression": "chain reaction",
+        "school_level": "高中",
+        "explanation_zh": "连锁反应；在题中刚填好的格子可能使更多空格满足条件。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "chain reaction"
+      },
+      {
+        "expression": "an approach to this",
+        "school_level": "高中",
+        "explanation_zh": "解决这个问题的办法；to 后面是所面对的问题。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "approach to this"
+      },
+      {
+        "expression": "what happens to",
+        "school_level": "初中",
+        "explanation_zh": "询问某个量或对象发生了什么变化。",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "What happens to the perimeter"
+      },
+      {
+        "expression": "at least",
+        "school_level": "初中",
+        "explanation_zh": "至少，即包括所说的这个数或比它多。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "at least three sides"
+      },
+      {
+        "expression": "at most",
+        "school_level": "初中",
+        "explanation_zh": "至多，即不超过这个数。",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "at most three new sides"
+      },
+      {
+        "expression": "stay the same",
+        "school_level": "初中",
+        "explanation_zh": "保持不变。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "stay the same"
+      },
+      {
+        "expression": "divide A by B",
+        "school_level": "初中",
+        "explanation_zh": "用 54 除以 6；被除数放在 divide 后。",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "Dividing that 54 by the six sides"
+      },
+      {
+        "expression": "at least 9",
+        "school_level": "初中",
+        "explanation_zh": "这里是下界：少于9肯定不够，并不单凭这句话就证明9能做到。",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "at least 9 bees"
+      },
+      {
+        "expression": "think smaller",
+        "school_level": "初中",
+        "explanation_zh": "先考虑更小的情况；此处指缩小问题找规律。",
+        "cue_ids": [
+          "cue_00059"
+        ],
+        "surface": "think smaller"
+      },
+      {
+        "expression": "on their own",
+        "school_level": "初中",
+        "explanation_zh": "自行、无需额外介入；题中指不再另设一个起始格。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "on their own"
+      },
+      {
+        "expression": "like so",
+        "school_level": "高中",
+        "explanation_zh": "像演示的这样；意义依赖画面中的手势或图案。",
+        "cue_ids": [
+          "cue_00071"
+        ],
+        "surface": "like so"
+      },
+      {
+        "expression": "get to work",
+        "school_level": "初中",
+        "explanation_zh": "开始做事。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "get to work"
+      },
+      {
+        "expression": "fill in",
+        "school_level": "初中",
+        "explanation_zh": "把原本空着的部分填上。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "fills in the center"
+      },
+      {
+        "expression": "all in all",
+        "school_level": "高中",
+        "explanation_zh": "总的来说；放在句首总结前面的过程。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "All in all"
+      },
+      {
+        "expression": "bee-ginning",
+        "school_level": "拓展",
+        "explanation_zh": "把 beginning 与 bee 拼在一起的文字双关，并不是正式拼写。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "bee-ginning"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "不定式说明目的",
+        "school_level": "初中",
+        "explanation_zh": "to keep…说明任务的目的。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ],
+        "surface": "on a mission to keep"
+      },
+      {
+        "point_name": "现在完成时说明准备已做完",
+        "school_level": "初中",
+        "explanation_zh": "already 提示准备已完成，对接下来要做的事仍有影响。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "You’ve already constructed wire frames"
+      },
+      {
+        "point_name": "by + 动名词说明方式",
+        "school_level": "初中",
+        "explanation_zh": "by helping 说明用题设的哪种办法完成目标。",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006"
+        ],
+        "surface": "beehives by helping the bees fill"
+      },
+      {
+        "point_name": "two ways to do",
+        "school_level": "初中",
+        "explanation_zh": "to fill 修饰 ways，说明这些方法是做什么的。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "two ways to fill a given hex"
+      },
+      {
+        "point_name": "once 后的过去分词省略",
+        "school_level": "高中",
+        "explanation_zh": "Once placed 可展开成 Once a bee is placed，强调条件。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Once placed"
+      },
+      {
+        "point_name": "if 引导条件",
+        "school_level": "初中",
+        "explanation_zh": "if 后用现在时列条件，结果用 will 表示接下来会发生的事。",
+        "cue_ids": [
+          "cue_00011",
+          "cue_00012"
+        ],
+        "surface": "if at any point an unfilled hex has three or more neighboring wax-filled hexes, the bees already in the hive will move in"
+      },
+      {
+        "point_name": "省略主语后的并列结果",
+        "school_level": "高中",
+        "explanation_zh": "you can place… 和 it’ll specialize… 用 and 连接；后半主语转成 it。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "you can place an additional bee inside and it’ll specialize into a queen"
+      },
+      {
+        "point_name": "if well cared for 的从句省略",
+        "school_level": "高中",
+        "explanation_zh": "如果主句和从句主语相同，可理解成 if it is well cared for。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "if well cared for"
+      },
+      {
+        "point_name": "would 表假设后果",
+        "school_level": "高中",
+        "explanation_zh": "叙述假设选择可能造成的后果，不保证会发生。",
+        "cue_ids": [
+          "cue_00022"
+        ],
+        "surface": "just one collapse would end the species"
+      },
+      {
+        "point_name": "the + 比较级，the + 比较级",
+        "school_level": "高中",
+        "explanation_zh": "前项说可持续蜂巢越多，后项说结果越好。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "The more viable hives you can make now, the better"
+      },
+      {
+        "point_name": "非限定性 which 从句",
+        "school_level": "高中",
+        "explanation_zh": "逗号后 which 补充说这个方法包含什么。",
+        "cue_ids": [
+          "cue_00035",
+          "cue_00036"
+        ],
+        "surface": "a really clever approach to this, which involves counting the sides"
+      },
+      {
+        "point_name": "involve 后接动名词",
+        "school_level": "高中",
+        "explanation_zh": "counting 和 examining 并列，说明方法包含的步骤。",
+        "cue_ids": [
+          "cue_00036",
+          "cue_00037"
+        ],
+        "surface": "involves counting the sides of the filled-in hexes, and examining"
+      },
+      {
+        "point_name": "suppose 后接陈述内容",
+        "school_level": "初中",
+        "explanation_zh": "Let’s suppose 引出一个用来推理的假设。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "Let’s suppose we put bees"
+      },
+      {
+        "point_name": "even after 强调到某时仍如此",
+        "school_level": "高中",
+        "explanation_zh": "even after 引出又一轮填格后，周长仍保持不变。",
+        "cue_ids": [
+          "cue_00044",
+          "cue_00045"
+        ],
+        "surface": "And even after the bees transform the next sets of hexes with three neighbors, it still won’t change"
+      },
+      {
+        "point_name": "that引导限定性定语从句",
+        "school_level": "高中",
+        "explanation_zh": "that has…限制所讨论的 hex，说明具有怎样的相邻边。",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "Each hex that has at least three sides"
+      },
+      {
+        "point_name": "either … or … 连接两种可能",
+        "school_level": "初中",
+        "explanation_zh": "stay 和 shrink 共用 will，表示只能不变或减小。",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "will either stay the same or shrink"
+      },
+      {
+        "point_name": "省略宾语关系代词",
+        "school_level": "高中",
+        "explanation_zh": "we place bees in 补充限定前面的 hexes，in 的宾语在从句前面。",
+        "cue_ids": [
+          "cue_00052"
+        ],
+        "surface": "the hexes we place bees in"
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "高中",
+        "explanation_zh": "Dividing…是整个主语，这项计算告诉我们所需下界。",
+        "cue_ids": [
+          "cue_00054",
+          "cue_00055"
+        ],
+        "surface": "Dividing that 54 by the six sides on each non-adjacent hex tells us"
+      },
+      {
+        "point_name": "where 从句作介词宾语",
+        "school_level": "高中",
+        "explanation_zh": "of 后接 where 从句说明难题内容；使用陈述语序。",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "the tough question of where the nine bees should go"
+      },
+      {
+        "point_name": "need … to do 说明所需条件",
+        "school_level": "初中",
+        "explanation_zh": "to fill it in 说明至少五只用来完成什么。",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "we’ll need at least 5 bees to fill it in"
+      },
+      {
+        "point_name": "since 说明原因",
+        "school_level": "高中",
+        "explanation_zh": "since 在此相当于 because，不是“自……以来”。",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "since the other bees will transform that spot"
+      },
+      {
+        "point_name": "It looks like + 从句",
+        "school_level": "初中",
+        "explanation_zh": "表示根据观察作出的初步判断。",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "It looks like we have the beginning of a pattern"
+      },
+      {
+        "point_name": "祈使句加 and 引出题设结果",
+        "school_level": "高中",
+        "explanation_zh": "祈使句说题设的一步，and 后交代假想的结果。",
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "surface": "Add a 10th bee to the completed hive and it becomes a queen"
+      }
+    ]
+  }
+}
