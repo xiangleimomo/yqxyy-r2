@@ -933,5 +933,56 @@
     "en_count": 821,
     "zh_count": 569,
     "coverage": "reviewed_original_full_film_english_sdh_and_chinese_dialogue_with_two_reviewed_source_cue_supplements"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb8355",
+    "episode_number": 1,
+    "segment_start_ms": 3461,
+    "segment_end_ms": 5584245,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-8355",
+    "course_id": "vs-tmdb-movie-8355-full-subtitle-source",
+    "task_id": "4db4236ef8f5825fd022ddf54ff6a47d5475618a13afa55c86bd4f9f67a21394",
+    "source_sha256": "7ffc5a853ec2e3191b39ed087ad895112fdcb35744f33e7e9d747266d3022364",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "4db4236ef8f5825fd022ddf54ff6a47d5475618a13afa55c86bd4f9f67a21394",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-8355-full-subtitle-source",
+        "title_zh": "冰河世纪3：恐龙的黎明",
+        "title_en": "Ice Age: Dawn of the Dinosaurs",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+        "duration_seconds": 5585,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-8355"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/mdnkryyh.json",
+          "sha256": "14224c2fe3e0a8ecab05111c251d7887e3626d4676eadd399a73e891d081f309",
+          "count": 2113
+        },
+        "zh": {
+          "url": "https://u.pone.rs/opxbsrrj.json",
+          "sha256": "724b339cce0a8b566718aee1143f78b9c6378b23242fbf5425fe50867ec6325e",
+          "count": 819
+        }
+      }
+    },
+    "en_count": 2113,
+    "zh_count": 819,
+    "coverage": "reviewed_original_full_film_english_sdh_and_chinese_dialogue_with_two_reviewed_source_cue_supplements"
   }
 ]
