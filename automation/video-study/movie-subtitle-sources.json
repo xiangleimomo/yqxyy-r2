@@ -525,5 +525,56 @@
     "en_count": 1443,
     "zh_count": 1443,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb920",
+    "episode_number": 1,
+    "segment_start_ms": 45120,
+    "segment_end_ms": 6956400,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-920",
+    "course_id": "vs-tmdb-movie-920-full-subtitle-source",
+    "task_id": "cafe679a8574972f9eddc05edcb41c945af4fe6d402eae8515145f0ad4987c39",
+    "source_sha256": "741b750d8c68a0c7e7172d1f009e951e81305e245e5d29b9801c64475b0bea23",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "cafe679a8574972f9eddc05edcb41c945af4fe6d402eae8515145f0ad4987c39",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-920-full-subtitle-source",
+        "title_zh": "赛车总动员",
+        "title_en": "Cars",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+        "duration_seconds": 6957,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-920"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/pgmwlwbm.json",
+          "sha256": "5c405905458144128e83ba706f952413b8a15fcb583191d2e1cad27225ecc1d5",
+          "count": 1729
+        },
+        "zh": {
+          "url": "https://u.pone.rs/jqzvzznl.json",
+          "sha256": "616f4bb902c6743282165209bf563b3170f6211962e37b56ecbf845ceb79cd04",
+          "count": 1729
+        }
+      }
+    },
+    "en_count": 1729,
+    "zh_count": 1729,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
