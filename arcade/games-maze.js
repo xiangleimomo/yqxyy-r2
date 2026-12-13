@@ -243,16 +243,190 @@ Arcade.register('G21',()=>{
   setup();
 });
 Arcade.register('G24',()=>{
- const e=Arcade.start('G24','方向键驾驶坦克，按住射击。砖墙可打碎，钢墙阻挡，水域不可通行。保护底部基地，击毁本关 12 辆敌车进入下一关，共 3 关；基地被击中立即失败。',[{key:' ',label:'射击'}]);
- const W=21,H=17,S=31,ox=124,oy=34;let map,player,bullets=[],enemies=[],spawn=0,kills=0,spawned=0,fire=0,base={c:10,r:15},drops=[],freeze=0;const dirs=[[0,-1],[1,0],[0,1],[-1,0]];
- function setup(){map=Array.from({length:H},(_,r)=>Array.from({length:W},(_,c)=>r===0||c===0||r===H-1||c===W-1?2:0));for(let r=3;r<13;r++)for(let c=2;c<W-2;c++)if(Math.random()<.25)map[r][c]=Math.random()<.12?2:1;for(let c=8;c<=12;c++)map[14][c]=1;map[15][9]=map[15][11]=1;map[15][10]=4;map[8][5]=map[8][6]=3;player={x:ox+7*S+S/2,y:oy+15*S+S/2,dir:0,upgrade:0};bullets=[];enemies=[];spawned=0;kills=0;drops=[];e.nextWord();e.mission(`保护基地 · 击毁 12 辆敌车　目标词 ${e.target.zh} · ${e.target.en}`)}
- const tile=(x,y)=>({c:Math.floor((x-ox)/S),r:Math.floor((y-oy)/S)});function blocked(x,y){for(let [dx,dy]of [[-11,-11],[11,-11],[-11,11],[11,11]]){let p=tile(x+dx,y+dy);if(!map[p.r]||map[p.r][p.c]!==0)return true}return false}
- function shoot(a,enemy){let d=dirs[a.dir];bullets.push({x:a.x+d[0]*19,y:a.y+d[1]*19,dx:d[0],dy:d[1],enemy,owner:a})}
- e.update=dt=>{freeze=Math.max(0,freeze-dt);spawn-=dt;fire-=dt;if(spawn<0&&spawned<12&&enemies.length<4){let c=[2,10,18][spawned%3];enemies.push({x:ox+c*S+S/2,y:oy+S*1.5,dir:2,timer:0,fire:1.5,word:e.pool[spawned%e.pool.length]});spawned++;spawn=2}let dir=e.keys.has('ArrowUp')?0:e.keys.has('ArrowRight')?1:e.keys.has('ArrowDown')?2:e.keys.has('ArrowLeft')?3:-1;if(dir>=0){player.dir=dir;let d=dirs[dir],nx=player.x+d[0]*140*dt,ny=player.y+d[1]*140*dt;if(!blocked(nx,ny)){player.x=nx;player.y=ny}}if((e.keys.has(' ')||e.pointer.down)&&fire<0&&bullets.filter(b=>!b.enemy).length<(player.upgrade?2:1)){shoot(player,false);fire=.3}
-   for(const a of enemies)if(!freeze){a.timer-=dt;a.fire-=dt;let d=dirs[a.dir],nx=a.x+d[0]*70*dt,ny=a.y+d[1]*70*dt;if(blocked(nx,ny)||a.timer<0){a.dir=Math.random()<.5?2:Math.floor(Math.random()*4);a.timer=Arcade.rand(.5,1.5)}else {a.x=nx;a.y=ny}if(a.fire<0){shoot(a,true);a.fire=Arcade.rand(.9,2)}if(Arcade.dist(a,player)<25)e.hit()}
-   for(const b of bullets){b.x+=b.dx*(b.enemy?240:360)*dt;b.y+=b.dy*(b.enemy?240:360)*dt;let p=tile(b.x,b.y),t=map[p.r]?.[p.c];if(t===undefined){b.dead=true;continue}if(t===1){map[p.r][p.c]=0;b.dead=true}else if(t===2)b.dead=true;else if(t===4){b.dead=true;e.end(false,'基地被击毁');return}if(b.enemy){if(Arcade.dist(b,player)<19){b.dead=true;e.hit()}}else {let a=enemies.find(a=>Arcade.dist(a,b)<21);if(a){a.dead=true;b.dead=true;kills++;e.score+=a.word.en===e.target.en?200:100;if(Math.random()<.3)drops.push({x:a.x,y:a.y,type:Math.random()<.5?'star':'freeze'})}}}
-   for(const b of bullets)if(!b.dead&&bullets.some(a=>a!==b&&a.enemy!==b.enemy&&Arcade.dist(a,b)<10)){b.dead=true}bullets=bullets.filter(b=>!b.dead);enemies=enemies.filter(a=>!a.dead);drops.forEach(d=>{if(Arcade.dist(player,d)<28){if(d.type==='star')player.upgrade=1;else freeze=5;d.dead=true;e.score+=50}});drops=drops.filter(d=>!d.dead);if(kills>=12){if(e.level>=e.stageLimit){e.end(true,'基地守住了，本盘完成！');return}e.level++;setup()}e.hud(`生命 ${e.lives} · 敌车 ${kills}/12 · 第 ${e.level} 关`)};
- e.draw=()=>{for(let r=0;r<H;r++)for(let c=0;c<W;c++){let t=map[r][c],x=ox+c*S,y=oy+r*S;if(t===1){e.rect(x+1,y+1,S-2,S-2,'#a86c4c');e.rect(x,y+14,S,2,'#d49b72');e.rect(x+14,y,2,14,'#d49b72')}if(t===2)e.rect(x+1,y+1,S-2,S-2,'#788a9d');if(t===3)e.rect(x,y,S,S,'#4b93bc');if(t===4){e.rect(x+1,y+1,S-2,S-2,'#f0c76f');e.text('基',x+S/2,y+23,20,'#14253b')}}function tank(a,color){e.rect(a.x-14,a.y-14,28,28,color,3);e.circle(a.x,a.y,9,'#1a3041');let d=dirs[a.dir];e.rect(a.x+(d[0]<0?-22:-3),a.y+(d[1]<0?-22:-3),d[0]?25:6,d[1]?25:6,color)}tank(player,'#79e0ba');enemies.forEach(a=>tank(a,'#e7a07e'));bullets.forEach(b=>e.circle(b.x,b.y,3,'#f9f0c0'));drops.forEach(d=>e.word(d.type==='star'?'★':'❄',d.x,d.y))};e.state={get map(){return map},get player(){return player},get enemies(){return enemies},get bullets(){return bullets}};setup();
+  'use strict';
+  const host=round,signal=host.abort.signal,audio=ArcadeKit.sound(signal);
+  const course=ArcadeRules.normalize(words),level=(ArcadeCampaign.current()?.index??0)+1;
+  const slots=ArcadeRules.shuffle(course.slice(0,4));
+  const order=course.slice(0,slots.length);
+  const maps=[
+    [8,12,16,18,30,32,36,40],
+    [2,9,11,12,19,22,26,29,36,37,39,46],
+    [3,11,16,18,21,23,25,27,30,32,37,45]
+  ];
+  const leaves=new Set(maps[level-1]),corners=[0,6,48,42],center=24;
+  const help='看中文，走到对应英文编号的花芽。横竖移动，不能穿过树叶。按顺序点亮所有花芽后，回中央修复棱镜。点词听发音，P 暂停。';
+  shell('G24','晶格守护',`
+    <section class="garden">
+      <div class="garden-tray">
+        <div class="garden-grid" role="group" aria-label="花园，方向键或 WASD 移动，P 暂停"></div>
+      </div>
+      <div class="garden-console">
+        <div class="garden-caption"><span>寻找</span><strong class="garden-clue" aria-live="polite"></strong><time class="garden-clock"></time></div>
+        <div class="garden-bank"></div>
+        <div class="garden-note" role="status"></div>
+        <div class="garden-actions">
+          <div class="garden-arrows">
+            <button data-step="-1" aria-label="左">←</button><button data-step="-7" aria-label="上">↑</button>
+            <button data-step="7" aria-label="下">↓</button><button data-step="1" aria-label="右">→</button>
+          </div>
+          <button class="garden-sound"></button><button id="arcade-pause">暂停</button>
+        </div>
+      </div>
+      <div class="garden-curtain"><div>
+        <small>PRISM GARDEN</small><h2>晶格守护</h2>
+        <p>读中文，找对应的英文编号。<br>点同排或同列的格子，也可以拖动光盘。<br>绕开树叶，点亮花芽后回中央。</p>
+        <button id="arcade-start">进入花园</button>
+      </div></div>
+    </section>`,help);
+  const garden=document.querySelector('.garden'),find=q=>garden.querySelector(q);
+  ArcadeKit.quality(garden,signal);
+  const grid=find('.garden-grid'),bank=find('.garden-bank'),clue=find('.garden-clue'),note=find('.garden-note');
+  const clock=find('.garden-clock'),curtain=find('.garden-curtain'),start=find('#arcade-start'),sound=find('.garden-sound');
+  const panel=find('.garden-console'),pause=find('#arcade-pause');
+  const fresh=()=>host===round&&!host.done&&!signal.aborted;
+  const lit=new Set();
+  let current=center,score=0,playing=false,gesture=null,remaining=[90,75,60][level-1]*1000;
+  let deadline=0,clockJob=0,lastSecond=-1;
+  const petals=slots.map((w,i)=>{
+    const b=document.createElement('button'),badge=document.createElement('b'),word=document.createElement('strong');
+    b.className='garden-word';b.dataset.bud=i;b.dataset.tint=i%3;
+    badge.textContent=i+1;word.textContent=w.en;
+    b.setAttribute('aria-label','听发音 '+(i+1)+' '+w.en);
+    b.append(badge,word);bank.append(b);
+    on(b,'click',()=>{
+      if(!playing||!fresh())return;
+      if(!audio.enabled){note.textContent='声音已关';return}
+      audio.pronounce(w.en,()=>{if(playing&&fresh())note.textContent='暂无本机英文发音'});
+    });
+    return b;
+  });
+  const cells=Array.from({length:49},(_,i)=>{
+    const b=document.createElement('button'),n=corners.indexOf(i),bud=n>=0&&n<slots.length;
+    b.dataset.cell=i;b.tabIndex=-1;
+    b.dataset.kind=leaves.has(i)?'leaf':i===center?'prism':bud?'bud':'path';
+    if(bud){b.dataset.bud=n;b.dataset.tint=n%3;b.textContent=n+1}
+    const label=bud?'花芽 '+(n+1):i===center?'中央棱镜':leaves.has(i)?'树叶':'小径';
+    b.setAttribute('aria-label',(1+Math.floor(i/7))+'行'+(i%7+1)+'列 '+label);
+    grid.append(b);on(b,'click',ev=>{if(!ev.detail&&!gesture)travel(i)});
+    return b;
+  });
+  const disc=document.createElement('span');disc.className='garden-disc';disc.setAttribute('aria-hidden','true');grid.append(disc);
+  function render(message='点英文听发音 · 光盘可横竖移动'){
+    cells.forEach((b,i)=>{
+      const here=i===current;
+      b.dataset.current=here;b.tabIndex=here?0:-1;
+      if(here)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
+    });
+    disc.style.transform='translate('+(current%7)*100+'%,'+Math.floor(current/7)*100+'%)';
+    petals.forEach((b,i)=>{
+      const done=lit.has(i);
+      b.classList.toggle('lit',done);cells[corners[i]].classList.toggle('lit',done);
+    });
+    const w=order[lit.size];
+    // Repeated translations need a distinguishing clue without changing the lesson.
+    const ambiguous=w&&slots.some(t=>t!==w&&t.zh.trim()===w.zh.trim());
+    clue.textContent=w?w.zh+(ambiguous?' · '+(slots.indexOf(w)+1)+' 号':''):'回到中央棱镜';
+    find('.garden-caption span').textContent=w?'寻找':'完成';
+    note.textContent=message;
+    updateScore('得分 '+score+' · '+lit.size+'/'+slots.length);
+    sound.textContent=audio.enabled?'声音开':'声音关';sound.setAttribute('aria-pressed',String(audio.enabled));
+  }
+  function stopClock(){clearTimeout(clockJob);gesture=null}
+  signal.addEventListener('abort',stopClock,{once:true});
+  function end(win){
+    if(!playing||!fresh())return;
+    playing=false;stopClock();
+    finish('G24',score,win?'棱镜恢复了光彩！':'时间到 · 已点亮 '+lit.size+' 朵花芽',win);
+  }
+  function tick(){
+    if(!playing||!fresh())return;
+    remaining=Math.max(0,deadline-performance.now());
+    const sec=Math.ceil(remaining/1000);
+    if(sec!==lastSecond){
+      lastSecond=sec;clock.textContent=sec+' 秒';clock.classList.toggle('urgent',sec<=10);
+    }
+    if(!remaining){end(false);return}
+    clearTimeout(clockJob);
+    clockJob=setTimeout(tick,remaining-(sec-1)*1000+2);
+  }
+  function visit(i){
+    current=i;
+    const n=corners.indexOf(i),w=slots[n];
+    if(i===center&&lit.size===slots.length){score+=100;end(true);return}
+    if(w&&!lit.has(n)){
+      if(w===order[lit.size]){
+        lit.add(n);score+=100;audio.notes([440,554,659]);
+        render(w.en+' · '+w.zh+'  +100');
+      }else{
+        audio.notes([330,262]);render(w.en+' · '+w.zh+'，再找找');
+      }
+    }else render(lit.size===slots.length?'所有花芽已亮，回中央 +100':'横竖走到对应的花芽');
+  }
+  function travel(to){
+    if(!playing||!fresh()||!cells[to]||to===current)return;
+    if(performance.now()>=deadline){end(false);return}
+    const row=Math.floor(current/7),sameRow=Math.floor(to/7)===row;
+    if(!sameRow&&current%7!==to%7){note.textContent='先横走，再竖走，或反过来';return}
+    const step=Math.sign(to-current)*(sameRow?1:7);
+    for(let i=current+step;;i+=step){
+      if(leaves.has(i)){note.textContent='树叶挡住了，换条小径';break}
+      visit(i);
+      if(!playing||i===to)break;
+    }
+    if(playing)cells[current].focus({preventScroll:true});
+  }
+  function advance(delta){
+    const to=current+delta;
+    if(Math.abs(delta)===1&&Math.floor(to/7)!==Math.floor(current/7))return;
+    travel(to);
+  }
+  function cellAt(ev){
+    const b=document.elementFromPoint(ev.clientX,ev.clientY);
+    return b?.parentElement===grid&&b.hasAttribute('data-cell')?Number(b.dataset.cell):-1;
+  }
+  on(grid,'pointerdown',ev=>{
+    if(!playing||!fresh()||gesture||!ev.isPrimary||ev.button!==0)return;
+    const i=cellAt(ev);if(i<0)return;
+    ev.preventDefault();grid.setPointerCapture(ev.pointerId);
+    gesture={id:ev.pointerId,from:i,last:i,moved:false};
+  });
+  on(grid,'pointermove',ev=>{
+    if(!gesture||gesture.id!==ev.pointerId)return;
+    const i=cellAt(ev);if(i<0||i===gesture.last)return;
+    gesture.last=i;gesture.moved=true;travel(i);
+  });
+  on(grid,'pointerup',ev=>{
+    if(!gesture||gesture.id!==ev.pointerId)return;
+    const i=cellAt(ev),g=gesture;gesture=null;
+    if(i>=0&&(!g.moved||i!==g.last))travel(i);
+  });
+  for(const key of ['pointercancel','lostpointercapture'])on(grid,key,ev=>{if(gesture?.id===ev.pointerId)gesture=null});
+  grid.addEventListener('touchcancel',()=>{gesture=null},{signal,capture:true,passive:true});
+  for(const b of garden.querySelectorAll('[data-step]'))on(b,'click',()=>advance(Number(b.dataset.step)));
+  function rest(){
+    if(!playing||!fresh())return;
+    tick();if(!playing)return;
+    stopClock();playing=false;grid.inert=panel.inert=true;curtain.hidden=false;
+    find('.garden-curtain h2').textContent='已暂停';start.textContent='继续探索';start.focus({preventScroll:true});
+  }
+  on(start,'click',()=>{
+    if(playing||!fresh())return;
+    playing=true;deadline=performance.now()+remaining;curtain.hidden=true;grid.inert=panel.inert=false;
+    tick();cells[current].focus({preventScroll:true});
+  });
+  on(pause,'click',rest);
+  on(sound,'click',()=>{audio.toggle();render()});
+  on(window,'blur',rest);on(document,'visibilitychange',()=>{if(document.hidden)rest()});
+  on(window,'keydown',ev=>{
+    if(!fresh()||ev.ctrlKey||ev.metaKey||ev.altKey)return;
+    const k=ev.key.toLowerCase();
+    if(k==='p'&&!ev.repeat){ev.preventDefault();if(playing)rest();else if(start.textContent==='继续探索')start.click();return}
+    if(!playing||gesture)return;
+    const delta={a:-1,d:1,w:-7,s:7,arrowleft:-1,arrowright:1,arrowup:-7,arrowdown:7}[k];
+    if(delta){ev.preventDefault();advance(delta)}
+  });
+  clock.textContent=remaining/1000+' 秒';grid.inert=panel.inert=true;
+  render();
 });
 Arcade.register('G25',()=>{
  const e=Arcade.start('G25','在网格中放置炸弹，3 秒后十字爆炸。石柱挡爆炸，木箱可炸毁，炸弹会连锁。捡火力与容量奖励，消灭敌人并找到箱子下的出口。爆炸也会伤到自己。共 3 关。',[{key:' ',label:'放炸弹'}]);

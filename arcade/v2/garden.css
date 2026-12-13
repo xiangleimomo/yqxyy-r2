@@ -1,0 +1,87 @@
+/* G24 · Prism Garden. Quarter-turn paths and bilingual blossoms. */
+body[data-view=game][data-game=G24] { background:#081627 }
+[data-view=game][data-game=G24] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G24] #game-wallet { margin:0; padding:1px 6px; color:#cfebe5; background:none; border:0; box-shadow:none }
+[data-view=game][data-game=G24] .play-panel { padding:0; overflow:hidden; background:#132c47; border-color:#537997 }
+[data-view=game][data-game=G24] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G24] .gamebar { padding:6px 10px; flex-direction:row; align-items:center; color:#ffecb8 }
+[data-view=game][data-game=G24] .campaign-progress { padding:0 10px 6px; background:none; border:0; margin:0; font-size:11px; color:#cae4de }
+[data-game=G24][data-view=game] .stage { display:block; min-height:0; padding:0; background:#082f34 }
+.garden { position:relative; display:grid; align-items:center; grid-template-columns:minmax(0,1fr) minmax(250px,32%); padding:18px; gap:12px;
+  background:#123932 url(../assets/v2/garden-board.webp) center/cover; color:#eef9f2; min-height:min(70vh,610px); isolation:isolate }
+.garden-tray { min-width:0; padding:10px; display:grid; place-items:center }
+.garden-grid { position:relative; display:grid; grid-template-columns:repeat(7,1fr); width:100%; aspect-ratio:1;
+  max-width:clamp(245px,calc(100vh - 195px),548px); isolation:isolate; touch-action:none; user-select:none; -webkit-user-select:none;
+  background:linear-gradient(135deg,#0d302fdf,#102529ef); box-shadow:0 0 0 4px #182b2b,0 0 0 6px #d5b976,0 18px 30px #062021ba; border-radius:14px }
+[data-game=G24] .garden button { padding:4px; min-width:0; min-height:40px; font-size:14px; line-height:1.2; color:#def9e9; box-shadow:0 2px 4px #03202361; border:1px solid #61948e; border-radius:11px; background:linear-gradient(#245550,#143234); touch-action:manipulation; overflow-wrap:anywhere; white-space:normal }
+[data-game=G24] .garden button:focus-visible { outline:2px solid #ffeca7; outline-offset:-2px; z-index:3 }
+[data-game=G24] .garden-grid button {
+  margin:0; padding:0; width:100%; height:auto; aspect-ratio:1; min-height:0; touch-action:none; position:relative; z-index:1;
+  border:2px solid #0b292939; border-radius:15%; box-shadow:inset 0 2px 1px #a5f3df22,inset 0 -3px 2px #0b212a80;
+  background:radial-gradient(ellipse at 36% 16%,#356460c9,#163b3cbd); font-size:clamp(16px,3vw,25px); color:white;
+  text-shadow:0 1px 3px #061525,0 0 4px #07101e; font-weight:800; transform:none
+}
+.garden-grid button::before,.garden-disc { position:absolute; inset:0; z-index:-1; pointer-events:none; content:''; background:url(../assets/v2/garden-atlas.webp) 0 0/300% 200% no-repeat }
+.garden-grid [data-kind=path]::before { background:none; width:7%; height:7%; border-radius:50%; background-color:#a6e3c681; inset:46% }
+.garden-grid [data-kind=leaf]::before { background-position:100% 0; inset:-8% }
+.garden-grid [data-kind=bud]::before { background-position:var(--column) 100%; inset:-5% }
+.garden [data-tint="0"] { --tint:#dabaff; --column:0% }
+.garden [data-tint="1"] { --tint:#75f7df; --column:50% }
+.garden [data-tint="2"] { --tint:#ffe19b; --column:100% }
+[data-game=G24] .garden-grid [data-kind=bud] { border-color:var(--tint) }
+[data-game=G24] .garden-grid button.lit { background:#feefab; box-shadow:0 0 14px #ffe99b; border-color:#fff6c9 }
+.garden-grid button.lit::after { content:'✓'; position:absolute; right:0; top:0; color:#113f30; font-size:12px; line-height:1.2; background:#c9ffcb; border-radius:50%; width:1.2em; text-shadow:none }
+.garden-disc { inset:0 auto auto 0; width:calc(100% / 7); height:calc(100% / 7); background-position:50% 0; z-index:4; filter:drop-shadow(0 2px 3px #04272993) }
+.garden:not(.kit-lite) .garden-disc { transition:transform .105s ease-out }
+.garden-console,.garden-curtain>div { display:grid; gap:12px; min-width:0; padding:15px; border-radius:16px; background:linear-gradient(155deg,#092d31f5,#102e24ef); border:1px solid #c5c68894; box-shadow:0 8px 25px #0b1629a1 }
+.garden-bank,.garden-caption,.garden-arrows,.garden-actions { display:grid; align-items:center; gap:5px; grid-template-columns:repeat(2,minmax(0,1fr)) }
+.garden-caption { grid-template-columns:auto 1fr auto; color:#bcf6e9; font-size:14px }
+.garden-clue { text-align:center; color:#ffebaf; font-size:18px; overflow-wrap:anywhere; line-height:1.3 }
+.garden-clock { font-variant-numeric:tabular-nums; font-size:14px }
+.garden-clock.urgent { color:#ffa995; font-weight:700 }
+.garden-note { font-size:13px; color:#d0f7df; overflow-wrap:anywhere; text-align:center; line-height:1.25 }
+[data-game=G24] .garden-word { display:flex; align-items:center; gap:6px; text-align:left; height:100%; font-size:15px; background:#173b3e; border-color:#719a925e }
+.garden-word b { width:21px; height:21px; flex:none; text-align:center; font-size:14px; line-height:21px; color:#0f2530; border-radius:50%; background:var(--tint) }
+.garden-word.lit b::before { content:'✓'; font-size:13px }
+.garden-word.lit b { font-size:0; background:#fff4ad }
+.garden-word.lit strong { color:#ffefad }
+.garden-arrows { grid-template-columns:repeat(4,minmax(0,1fr)); grid-column:1/-1 }
+[data-game=G24] .garden-arrows button { font-size:19px; font-weight:800; touch-action:none }
+.garden-curtain:not([hidden]) { position:absolute; inset:0; z-index:6; background:#0422278c; display:grid; place-items:center; padding:7px; text-align:center; overflow:auto }
+.garden-curtain h2,.garden-curtain p { margin:0; color:#fff0bb }
+.garden-curtain small { letter-spacing:.17em; color:#97ffdf; font-size:11px }
+.garden-curtain p { color:#e5f6ea; font-size:14px; line-height:1.5 }
+[data-game=G24] #arcade-start { color:#30301a; background:linear-gradient(#fff0b7,#ecb96d); min-height:44px; border:0; font-weight:bold }
+[data-game=G24] .stage:has(.result-banner)>:not(.result-banner) { display:none }
+[data-game=G24] .stage :is(.campaign-checkpoint,.result-banner) { margin:14px auto; padding:18px; text-align:center }
+body.mobile-playing[data-game=G24] .garden { min-height:100% }
+@media(max-width:680px) and (orientation:portrait),(max-width:540px){
+  .garden { grid-template-columns:100%; align-content:space-evenly; padding:6px; gap:6px; background-position:left center }
+  .garden-tray { padding:7px 16px }
+  .garden-grid { max-width:clamp(210px,calc(100vh - 346px),408px) }
+  .garden-console { padding:5px; gap:5px }
+  .garden-actions { grid-template-columns:1fr auto auto }
+  .garden-arrows { grid-column:1 }
+  [data-game=G24] .garden-word { font-size:13px; min-height:36px; padding:3px; gap:3px }
+  .garden-word b { width:18px; height:18px; font-size:12px; line-height:18px }
+}
+@media(max-height:500px) and (min-width:541px) {
+  .garden { grid-template-columns:1fr 48%; padding:5px; gap:4px; min-height:0 }
+  .garden-tray { padding:7px }
+  .garden-grid { max-width:clamp(185px,calc(100vh - 143px),325px) }
+  .garden-console { padding:5px; gap:5px }
+  .garden-actions { grid-template-columns:1fr auto auto }
+  .garden-arrows { grid-column:1 }
+  [data-game=G24] .garden-word { min-height:34px; font-size:13px }
+  .garden-curtain>div { gap:5px; padding:8px }
+}
+@media(prefers-reduced-motion:reduce){[data-game=G24] #app * { animation:none!important; transition:none!important }}
+[data-game=G24] .garden .garden-arrows button { font-size:18px; padding:2px }
+@media(max-width:350px),(max-height:600px) and (orientation:portrait){
+  [data-game=G24][data-view=game] .campaign-progress { font-size:10px; line-height:1.2; padding-bottom:3px }
+  .garden { padding:3px 5px; gap:3px }
+  .garden-grid { max-width:clamp(191px,calc(100vh - 365px),225px) }
+  .garden-console { padding:4px; gap:3px }
+  [data-game=G24] .garden .garden-word { min-height:36px; font-size:13px; padding:2px }
+  .garden-note { font-size:12px }
+}
