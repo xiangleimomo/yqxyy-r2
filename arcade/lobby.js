@@ -1,5 +1,6 @@
 /* Lobby and page styling; all games still use their original start functions. */
 function arcadePreview(id) {
+  if (id === 'G02') return 'assets/v2/crossword-cover.webp';
   return id === 'G03' ? 'assets/v2/memory-cover.webp' : `assets/previews/${id}.png`;
 }
 const gameGroups={G02:'益智',G03:'益智',G04:'技巧',G05:'益智',G06:'益智',G07:'技巧',G08:'技巧',G09:'技巧',G10:'技巧',G11:'技巧',G12:'技巧',G13:'运动',G14:'运动',G15:'技巧',G16:'探索',G17:'经典',G18:'探索',G19:'技巧',G20:'益智',G21:'经典',G22:'运动',G23:'经典',G24:'经典',G25:'经典',G26:'经典',G27:'经典',G28:'经典'};

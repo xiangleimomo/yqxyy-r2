@@ -1,0 +1,40 @@
+.binder{--paper:#f8e7bd;--brass:#e4bd7d;--lamp:#fff2d6;--ink:#312019;--tile:clamp(30px,5.5vw,44px);position:relative;isolation:isolate;color:#f8e7cc;background:#241a17;border:1px solid #b4824b60;border-radius:14px;overflow:hidden;min-width:0;padding:clamp(10px,2.5vw,24px);box-shadow:inset 0 1px 0 #f1cd7155,0 15px 32px #120e1380}
+.binder::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#21171350,#211513dd 78%),url('../assets/v2/crossword-archive.webp') center / cover no-repeat;pointer-events:none}
+.binder-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:1rem}
+.binder-head p{font:700 clamp(.62rem,1.8vw,.75rem)/1.3 Georgia,serif;letter-spacing:.18em;color:var(--brass);margin:0 0 .4rem}
+.binder h2{font-size:clamp(1.3rem,4vw,2.2rem);color:var(--lamp);letter-spacing:.06em;margin:0;line-height:1.15;text-shadow:0 2px 5px #120b08}
+.binder button{font:inherit;color:var(--lamp);background:#372621;border:1px solid #a78456;border-radius:6px;min-height:42px;padding:7px 12px;touch-action:manipulation}
+.binder button:focus-visible,.binder .cross-scroll:focus-visible{outline:3px solid #ffd78c;outline-offset:2px}
+.binder button[aria-pressed=false]#binder-sound{opacity:.65}
+.binder button:disabled{opacity:.48;cursor:default}
+.binder-current{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:12px;background:#2a1b19eb;border:1px solid #a68356;border-radius:8px;padding:5px 7px}
+.binder-current .cross-current{margin:0;padding:5px 3px;min-width:0;overflow-wrap:anywhere;background:none;border:0;font-size:clamp(.85rem,2.5vw,1.06rem);color:var(--lamp)}
+.binder-current button{flex:none}
+.binder-play{display:grid;grid-template-columns:minmax(0,2fr) minmax(145px,1fr);gap:14px;align-items:start}
+.binder .cross-scroll{max-width:100%;overflow:auto;overscroll-behavior-inline:contain;padding:6px 7px 10px;scrollbar-color:#b68c59 #302321;background:#362923e6;border:1px solid #a68154;border-radius:9px}
+.binder .classic-cross{width:max-content;max-width:none;margin:0 auto;grid-template-columns:repeat(var(--cols),var(--tile));gap:3px;padding:2px;background:none;border:0;box-shadow:none}
+.binder .cross-block{background:none;width:var(--tile);height:var(--tile)}
+.binder label.cross-square{position:relative;display:block;width:var(--tile);height:var(--tile);box-sizing:border-box;background:linear-gradient(155deg,#fff2d1,#edcb9d);border:1px solid #bf9b74;border-radius:4px;box-shadow:0 2px 0 #745239,0 3px 5px #09050080;color:#39281b}
+.binder label.cross-square.word-active{background:linear-gradient(160deg,#fff1ab,#ebbe70)}
+.binder label.cross-square.cell-active{outline:2px solid #ffee96;outline-offset:0;z-index:1}
+.binder label.cross-square.incorrect{background:#f3b7ae;outline:2px solid #b3333b}
+.binder label.cross-square small{position:absolute;top:0;left:2px;z-index:1;font-size:9px;line-height:12px;color:#603e26;pointer-events:none}
+.binder label.cross-square input.cell{color:inherit;background:none;border:0;width:100%;height:100%;font-size:clamp(17px,3.7vw,24px);text-align:center;padding:4px 1px 0;font-weight:730;border-radius:inherit;outline:0;text-transform:uppercase;caret-color:#6a3a18}
+.binder label.cross-square:focus-within{outline:2px solid #fff1ad;box-shadow:0 0 0 4px #1e1209}
+.binder .cross-clues{min-width:0;display:grid;grid-template-columns:1fr;gap:10px;margin:0}
+.binder .cross-clues section{min-width:0;background:#301f1bef;border:1px solid #a68356;border-radius:8px;padding:8px}
+.binder .cross-clues h3{color:var(--brass);font-size:.84rem;letter-spacing:.11em;margin:1px 0 6px}
+.binder .cross-clues button{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:7px;width:100%;text-align:left;font-size:.81rem;line-height:1.3;min-height:40px;margin:3px 0;padding:7px 6px}
+.binder .cross-clues button span{overflow-wrap:anywhere;min-width:0}
+.binder .cross-clues button small{color:#e6bf87;white-space:nowrap}
+.binder .cross-clues button.clue-active{background:#644017;border-color:#ffd68e}
+.binder-controls{display:flex;align-items:center;gap:10px;margin-top:12px}
+.binder-controls button.primary{flex:none;color:#3c2518;background:#edc278;border-color:#ffe7ac;box-shadow:0 2px 0 #84532b}
+.binder-controls p,.binder-note{margin:0;font-size:.8rem;color:#ffdfac}
+.binder-note{padding-top:8px}
+body[data-game="G02"] .campaign-checkpoint{border:1px solid #a68356;border-radius:12px;background:linear-gradient(125deg,#2b1c18ee,#201713ec), url('../assets/v2/crossword-archive.webp') center / cover;box-shadow:inset 0 1px 0 #ffd59740}
+body[data-game="G02"] .result-banner{background:#332317;border-color:#b98d56}
+body[data-game="G02"] .result-banner h2{color:#f9d497}
+@media(max-width:700px){.binder{--tile:40px}.binder-play{grid-template-columns:minmax(0,1fr)}.binder .cross-clues{grid-template-columns:repeat(auto-fit,minmax(min(125px,100%),1fr))}.binder .cross-clues button{min-height:44px}.binder .cross-scroll{max-height:54vh}}
+@media(max-width:360px){.binder-current button,.binder button#binder-sound{padding:5px 7px;font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){.binder *{scroll-behavior:auto!important}}
