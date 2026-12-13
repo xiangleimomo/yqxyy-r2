@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_requires_official_verification",
+  "publicationAuthorized": false,
+  "seriesId": "three-kingdoms",
+  "officialSeriesId": "FS0182",
+  "episodeNumber": 18,
+  "level": 5,
+  "title": "Diao Chan's Plan",
+  "releaseDate": "2026-12-09",
+  "contentId": "C0013414",
+  "videoUrl": "https://cdn.littlefox.com/contents_5/hls/1080/02c1100684/1796278123803ae237d2df8bdde7bcbd872396d192/stream.m3u8",
+  "provenance": {
+    "method": "user_authorized_previous_episode_plus_one_and_supplied_hls_url",
+    "previousContentId": "C0013413",
+    "calendarSource": "automation/littlefox-daily/inbox/2026-12-09.json",
+    "note": "Official daily collector previously verified this exact ID and title, but its one-day source artifact is no longer listed. Refresh the official source and read-only R2 state before editorial approval."
+  },
+  "officialSourceUrlsToVerify": {
+    "textOriginal": "https://cn.littlefox.com/cn/supplement/org/C0013414",
+    "caption": "https://cdn.littlefox.com/contents/caption/C0013414.xml",
+    "storybook": "https://res.littlefox.com/en/supplement/load_pdf/C0013414"
+  },
+  "verificationRequest": {
+    "workflow": "littlefox-verify-cid-hint.yml",
+    "mode": "read_only_no_publish",
+    "reason": "Refresh expired verified daily artifact for user-requested episode 18."
+  }
+}
