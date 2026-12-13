@@ -89,10 +89,10 @@ window.VideoStudyCatalog=(()=>{
    }};
   }
   async function openMovieLesson(app,id,lessonId){
-   const route=location.hash;app.el().textContent="正在读取电影分集课件…";
-   try{const items=await rows();if(route!==location.hash)return;const row=items.find(x=>x.id===lessonId&&x.status==="published"&&movieId(x)===id&&x.registry==="r2");if(!row||catalogSnapshot?.registryOK===false)throw Error("课程未发布或影片资源不匹配");
+   const route=location.hash,scope=catalogueScope();app.el().textContent="正在读取电影分集课件…";
+   try{const items=await rows();if(route!==location.hash||scope!==catalogueScope())return;const row=items.find(x=>x.id===lessonId&&x.status==="published"&&movieId(x)===id&&x.registry==="r2");if(!row||catalogSnapshot?.registryOK===false)throw Error("课程未发布或影片资源不匹配");
     if(!accessibleRows(items).some(x=>x.id===row.id))return guestGate(app);
-    const pack=window.VSCore.validateMovieLesson(await window.VSStorage.readPack(row.course_path),row);if(route!==location.hash)return;if(!accessibleRows(items).some(x=>x.id===row.id))return guestGate(app);remember(row,items);
+    const pack=window.VSCore.validateMovieLesson(await window.VSStorage.readPack(row.course_path),row);if(route!==location.hash||scope!==catalogueScope())return;if(!accessibleRows(items).some(x=>x.id===row.id))return guestGate(app);remember(row,items);
     const g=groups(items).find(g=>g.episodes.some(x=>x.id===row.id));window.MovieClassroom.movieLesson={route,id,pack,back:g?groupHref(g):"#/video-study"};
     return await window.MovieClassroom.renderWatch(app,id);
    }catch(e){if(route===location.hash){app.el().textContent="电影分集暂不可用："+(e.message||"读取失败");const retry=document.createElement("button");retry.className="btn";retry.textContent="重新加载";retry.onclick=()=>{invalidateCatalogue();window.MovieClassroom.invalidateLibrary();void openMovieLesson(app,id,lessonId)};const a=document.createElement("a");a.href="#/video-study";a.textContent=" 返回视频精学";app.el().append(retry,a)}}
@@ -100,7 +100,7 @@ window.VideoStudyCatalog=(()=>{
  function completion(x){try{const state=JSON.parse(localStorage.getItem("vs-v1-state:"+catalogueScope()+":"+x.id)||"null");const s=state?.items?.lastSummary?.v;return !!(s?.total>0&&s.passed===s.total)}catch{return false}}
  function visited(g){try{return localStorage.getItem("vs-series-last:"+catalogueScope()+":"+g.id)}catch{return null}}
  function remember(row,items){const g=groups(items).find(g=>g.episodes.some(e=>e.id===row.id));if(g)try{localStorage.setItem("vs-series-last:"+catalogueScope()+":"+g.id,row.id)}catch{}}
- function nextEpisode(id){const g=groups(cachedRows()).find(g=>g.episodes.some(e=>e.id===id));if(!g)return null;return g.episodes[g.episodes.findIndex(e=>e.id===id)+1]||null}
+ function nextEpisode(id){const g=groups(accessibleRows(cachedRows())).find(g=>g.episodes.some(e=>e.id===id));if(!g)return null;return g.episodes[g.episodes.findIndex(e=>e.id===id)+1]||null}
  // Use the same TMDB backdrop endpoint and cache keys as the original movie player.
  const landscapeCdn=url=>/^https:\/\/image\.tmdb\.org\/t\/p\/w1280\/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp)$/.test(url||"");
  const landscapeRequests=new Map(),landscapeMemory=new Map();
@@ -148,9 +148,10 @@ window.VideoStudyCatalog=(()=>{
   return cover;
  }
  async function seriesPage(app,id,route){
+  const scope=catalogueScope();
   app.el().innerHTML='<section class="vs-catalog"><header><h1>系列选集</h1><a href="#/video-study">返回大厅</a></header><div role="status">正在读取系列…</div></section>';
   let items;try{items=await rows()}catch{if(location.hash===route)app.el().querySelector('[role="status"]').textContent="系列暂不可用，请返回大厅重试";return}
-  if(route!==location.hash)return;
+  if(route!==location.hash||scope!==catalogueScope())return;
   const g=groups(items).find(g=>g.id===id);
   if(!g){app.el().querySelector('[role="status"]').textContent="系列暂无已上架课程";return}
   const root=app.el().querySelector(".vs-catalog");root.querySelector('[role="status"]').remove();
@@ -162,10 +163,10 @@ window.VideoStudyCatalog=(()=>{
   const h=document.createElement("h2");h.textContent="全部选集";root.append(h);const list=document.createElement("div");list.className="vs-episodes";
   g.episodes.forEach((x,i)=>{const a=document.createElement("a");a.className="vs-episode";const locked=studyGuest()&&i>=3;a.href=locked?"#/account":lessonHref(x);const no=x.episode_number||x.bili_page||i+1;a.innerHTML='<span class="vs-episode-no">'+String(no).padStart(2,"0")+'</span><span class="vs-episode-title"><strong>'+esc(x.title_zh||x.title_en)+'</strong><small>'+esc(x.title_en||"")+'</small></span><span>'+esc(locked?"登录解锁":completion(x)?"已完成":dur(x.duration_seconds)||"开始学习")+'</span>';if(locked)a.onclick=e=>{e.preventDefault();cloud()?.open()};else a.addEventListener("pointerdown",()=>prefetchLesson(x),{passive:true});list.append(a)});root.append(list);
  }
- async function render(app,mode,id){const route=location.hash;
+ async function render(app,mode,id){const route=location.hash,scope=catalogueScope();
   if(mode==="admin")return admin(app);
   if(mode==="series")return seriesPage(app,id,route);
-  if(mode==="lesson"||mode==="preview"){const isPreview=mode==="preview"&&cloud()?.isAdmin?.();let row;try{const fresh=!isPreview&&freshRows();if(!fresh){app.el().innerHTML='<div class="vs-route-loading" role="status"><span class="vs-loading-spinner"></span></div>'}const r=fresh||await rows(!!isPreview);if(route!==location.hash)return;row=r.find(x=>x.id===id)}catch(e){if(route===location.hash)app.el().innerHTML='<p class="vs-empty">课程暂时无法打开。<a href="#/video-study">返回课程大厅</a></p>';return}if(!row||(!isPreview&&(row.status!=="published"||(row.registry==="r2"&&catalogSnapshot?.registryOK===false)))){app.el().innerHTML='<p class="vs-empty">'+(catalogIssue?"课程目录暂未完整读取，请返回重试。":"课程尚未上架或已下架。")+'<a href="#/video-study">返回课程大厅</a></p>';return}if(!isPreview){const allowed=accessibleRows(freshRows()||cachedRows());if(!allowed.some(x=>x.id===row.id))return guestGate(app);prefetchLesson(row);remember(row,cachedRows());if(movieId(row)){location.replace(lessonHref(row));return}}return showLesson(app,row.course_path)}
+  if(mode==="lesson"||mode==="preview"){const isPreview=mode==="preview"&&cloud()?.isAdmin?.();let row,lessonRows;try{const fresh=!isPreview&&freshRows();if(!fresh){app.el().innerHTML='<div class="vs-route-loading" role="status"><span class="vs-loading-spinner"></span></div>'}const r=fresh||await rows(!!isPreview);if(route!==location.hash||scope!==catalogueScope())return;lessonRows=r;row=r.find(x=>x.id===id)}catch(e){if(route===location.hash)app.el().innerHTML='<p class="vs-empty">课程暂时无法打开。<a href="#/video-study">返回课程大厅</a></p>';return}if(!row||(!isPreview&&(row.status!=="published"||(row.registry==="r2"&&catalogSnapshot?.registryOK===false)))){app.el().innerHTML='<p class="vs-empty">'+(catalogIssue?"课程目录暂未完整读取，请返回重试。":"课程尚未上架或已下架。")+'<a href="#/video-study">返回课程大厅</a></p>';return}if(!isPreview){const allowed=accessibleRows(lessonRows);if(!allowed.some(x=>x.id===row.id))return guestGate(app);prefetchLesson(row);remember(row,cachedRows());if(movieId(row)){location.replace(lessonHref(row));return}}return showLesson(app,row.course_path)}
   const query=mode==="search"?app.routeSearchQuery():"";
   app.el().innerHTML='<section class="vs-catalog vs-public-catalog"><header><h1>视频精学</h1>'+ (cloud()?.isAdmin?.()?'<a href="#/video-study/admin">课程管理</a>':'')+'</header><div class="vs-filter" id="vsFilter"></div><div class="vs-difficulty"><label for="vsLevel">课程难度</label><select id="vsLevel">'+levels.map(l=>'<option>'+l+'</option>').join("")+'</select></div><div class="vs-list" id="vsList" aria-busy="true"><div class="vs-skeleton"><i></i><span></span></div><div class="vs-skeleton"><i></i><span></span></div></div><div id="vsCatalogStatus" role="status"></div></section>';
   const root=app.el(),list=root.querySelector("#vsList"),filter=root.querySelector("#vsFilter"),level=root.querySelector("#vsLevel");let cat=categories[0],items=cachedRows(),ready=!!freshRows()||items.length>0;const catalogStatus=root.querySelector("#vsCatalogStatus");
@@ -179,7 +180,7 @@ window.VideoStudyCatalog=(()=>{
   }
   for(const c of categories){const b=document.createElement("button");b.textContent=c;b.classList.toggle("active",c===cat);b.onclick=()=>{cat=c;for(const n of filter.children)n.classList.toggle("active",n===b);draw()};filter.append(b)}
   level.onchange=draw;
-  if(ready)draw();try{const next=await rows();if(route!==location.hash)return;const changed=JSON.stringify(next)!==JSON.stringify(items);items=next;if(!ready||changed){ready=true;draw()}catalogStatus.textContent=catalogIssue}catch(e){if(route===location.hash){list.setAttribute("aria-busy","false");if(!ready)list.textContent="课程目录暂不可用";catalogStatus.textContent="网络读取失败，请刷新重试。";const retry=document.createElement("button");retry.textContent="重试";retry.onclick=()=>render(app,mode,id);catalogStatus.append(retry)}}
+  if(ready)draw();try{const next=await rows();if(route!==location.hash||scope!==catalogueScope())return;const changed=JSON.stringify(next)!==JSON.stringify(items);items=next;if(!ready||changed){ready=true;draw()}catalogStatus.textContent=catalogIssue}catch(e){if(route===location.hash){list.setAttribute("aria-busy","false");if(!ready)list.textContent="课程目录暂不可用";catalogStatus.textContent="网络读取失败，请刷新重试。";const retry=document.createElement("button");retry.textContent="重试";retry.onclick=()=>render(app,mode,id);catalogStatus.append(retry)}}
  }
  async function admin(app){
  if(!cloud()?.isAdmin?.()){app.el().textContent="仅站点管理员可管理视频精学";return}

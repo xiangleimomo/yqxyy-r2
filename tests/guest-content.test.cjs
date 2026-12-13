@@ -15,3 +15,10 @@ test("video-study preview is first three PUBLISHED episodes per ordered series, 
  const ids=v.accessibleRows(rows).map(x=>x.id).sort().join(",");assert.equal(ids,"a1,a2,a3,b1,b2,b3");
  w.SFCloud={user:{id:"member"}};assert.equal(v.accessibleRows(rows).length,rows.length);
 });
+test("direct lessons and episode advancement use the same guest policy",()=>{
+ const s=read("js/video-study-catalog.js");
+ assert.match(s,/groups\(accessibleRows\(cachedRows\(\)\)\)/);
+ assert.match(s,/accessibleRows\(items\)\.find\(x=>x.id===nextId\)/);
+ assert.match(s,/accessibleRows\(lessonRows\)/);
+ assert.match(s,/scope!==catalogueScope\(\)/);
+});
