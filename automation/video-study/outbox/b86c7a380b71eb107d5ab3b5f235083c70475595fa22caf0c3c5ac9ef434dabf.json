@@ -1,0 +1,1887 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b86c7a380b71eb107d5ab3b5f235083c70475595fa22caf0c3c5ac9ef434dabf",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p464",
+      "title_zh": "什么是熵？从概率看热量如何分散",
+      "title_en": "What Is Entropy?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 320,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=464",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 464
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ypmzzvjt.json",
+        "sha256": "a843d2ff6fcc61237ab743b0762be6ab704556bc8922fba93ec333973867c559",
+        "count": 81
+      },
+      "zh": {
+        "url": "https://u.pone.rs/znpjjgwf.json",
+        "sha256": "7c1796e7c1578e3c3e1f596e9087c5734ed1691e8017a00c25d545dd35e2b3e3",
+        "count": 82
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b86c7a380b71eb107d5ab3b5f235083c70475595fa22caf0c3c5ac9ef434dabf",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p464",
+  "source_sha256": "d1487b0cbf59f17a95eddd7f459f8e370d02344a4f1ee533914c530aa11b1a92",
+  "title_zh": "什么是熵？从概率看热量如何分散",
+  "title_en": "What Is Entropy?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "crucial",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "非常重要的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "crucial"
+    },
+    {
+      "id": "w02",
+      "lemma": "melt",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "融化",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "melts"
+    },
+    {
+      "id": "w03",
+      "lemma": "entropy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "熵",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "entropy"
+    },
+    {
+      "id": "w04",
+      "lemma": "misleading",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "容易使人误解的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "misleading"
+    },
+    {
+      "id": "w05",
+      "lemma": "probability",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "概率",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "probability"
+    },
+    {
+      "id": "w06",
+      "lemma": "distribute",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "分配；分散到各处",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "distributed"
+    },
+    {
+      "id": "w07",
+      "lemma": "microstate",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "微态；系统的一种具体微观排布",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "microstate"
+    },
+    {
+      "id": "w08",
+      "lemma": "cool down",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "冷却下来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "cooling down"
+    },
+    {
+      "id": "w09",
+      "lemma": "stay put",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "待在原处",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "stay put"
+    },
+    {
+      "id": "w10",
+      "lemma": "spread out",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "分散开",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00057",
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "surface": "spread out"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "explanation_zh": "in which 衔接上一条的 energy configuration，为这个状态补充它怎样分配能量。",
+      "pattern": "名词 + in which + 从句"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "explanation_zh": "if 引出模型假设，下一条给出假设成立时可以作出的推断。",
+      "pattern": "If + 条件从句，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w05",
+        "w07",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "melt",
+          "zh": "融化"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "probability",
+          "zh": "概率"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "microstate",
+          "zh": "微态；系统的一种具体微观排布"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "stay put",
+          "zh": "待在原处"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "旁白说 entropy 很难 wrap our heads around，是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "这个概念很容易拼写"
+        },
+        {
+          "id": "B",
+          "text": "这个概念很难真正理解"
+        },
+        {
+          "id": "C",
+          "text": "这个词只能描述天气"
+        },
+        {
+          "id": "D",
+          "text": "这个词只和冰块有关"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "wrap one’s head around 意思是理解有些复杂的内容。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "旁白把「熵等于看上去乱」称为 misleading，是怎么评价这种说法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "太短，所以错了"
+        },
+        {
+          "id": "B",
+          "text": "让人更容易算出准确数字"
+        },
+        {
+          "id": "C",
+          "text": "虽然好懂，但容易给人错误印象"
+        },
+        {
+          "id": "D",
+          "text": "只有数字大小需要改"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "misleading 指容易误导，特别是把肉眼看到的杂乱当成熵。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "昂贵的"
+        },
+        {
+          "id": "B",
+          "text": "规定的"
+        },
+        {
+          "id": "C",
+          "text": "经常变化的"
+        },
+        {
+          "id": "D",
+          "text": "至关重要的"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "crucial 强调对于理解一件事而言非常重要。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crucial",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "through probability"
+        },
+        {
+          "id": "B",
+          "text": "during the process"
+        },
+        {
+          "id": "C",
+          "text": "without a model"
+        },
+        {
+          "id": "D",
+          "text": "beyond the proof"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "旁白提出，从概率角度可以更容易理解这个概念。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "So here's another way of thinking\nabout it through probability.",
+        "answer": "through probability",
+        "start_char": 43,
+        "end_char": 62
+      },
+      "clip": {
+        "start_ms": 49070,
+        "end_ms": 52900
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "warm up"
+        },
+        {
+          "id": "B",
+          "text": "stay put"
+        },
+        {
+          "id": "C",
+          "text": "spread out"
+        },
+        {
+          "id": "D",
+          "text": "come back"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这里说明能量较倾向于分散开。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00057"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "the energy tends to spread out.",
+        "answer": "spread out",
+        "start_char": 20,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 210030,
+        "end_ms": 212560
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The teacher ___ the cards among four groups.",
+      "options": [
+        {
+          "id": "A",
+          "text": "melted"
+        },
+        {
+          "id": "B",
+          "text": "distributed"
+        },
+        {
+          "id": "C",
+          "text": "leaked"
+        },
+        {
+          "id": "D",
+          "text": "returned"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "把卡片分给四组，是 distribute 的过去式 distributed。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "This is the state ___ the energy is most spread out.",
+      "options": [
+        {
+          "id": "A",
+          "text": "in which"
+        },
+        {
+          "id": "B",
+          "text": "for who"
+        },
+        {
+          "id": "C",
+          "text": "at what"
+        },
+        {
+          "id": "D",
+          "text": "what"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "in which 可以替换为 in that state，在这里引导描述该状态的定语从句。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "___ we assume the choices are equally likely, we can compare them.",
+      "options": [
+        {
+          "id": "A",
+          "text": "When to"
+        },
+        {
+          "id": "B",
+          "text": "Because of"
+        },
+        {
+          "id": "C",
+          "text": "If"
+        },
+        {
+          "id": "D",
+          "text": "Despite"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "if 引出假设条件，后面是完整主谓结构。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "entropy：熵。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "entropy",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "entropy",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 entropy 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "熵"
+        },
+        {
+          "id": "B",
+          "text": "非常重要的"
+        },
+        {
+          "id": "C",
+          "text": "融化"
+        },
+        {
+          "id": "D",
+          "text": "容易使人误解的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "entropy：熵。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "在化学和物理领域里\n有一个非常重要的概念。",
+    "cue_00002": "它能帮助我们理解，有些物理过程为什么自发朝一个方向发生，而不是反过来：",
+    "cue_00003": "为什么冰会融化，",
+    "cue_00004": "为什么奶油会在咖啡中扩散，",
+    "cue_00005": "为什么空气会从扎破的轮胎里漏出来。",
+    "cue_00006": "这个概念就是熵，出了名的不容易理解。",
+    "cue_00007": "熵常被通俗地比作「无序程度」。",
+    "cue_00008": "这个比喻便于想象，却容易让人误以为眼睛所见的杂乱就是熵。",
+    "cue_00009": "比如说，以下哪种情形\n更加的无规则呢？",
+    "cue_00010": "是一杯碎冰块，还是一杯室温的水？",
+    "cue_00011": "大多数人会说冰块会更无规则，",
+    "cue_00012": "但这个例子里，冰的熵比液态水低。",
+    "cue_00013": "这儿有另一种理解熵的方法，\n那就是通过概率。",
+    "cue_00014": "这个角度也许有些难懂，但花点时间把思路弄明白，",
+    "cue_00015": "你就会对熵有一个更深刻的理解。",
+    "cue_00016": "想象两个小块的固体，",
+    "cue_00017": "在这套简化模型里，每块固体用六个可存放能量的振动单元表示。",
+    "cue_00018": "我们用这些单元来记账，表示每块固体分到的能量。",
+    "cue_00019": "可以把这些单元想象成小容器，",
+    "cue_00020": "盛放一份一份的能量；最小的一份在这里叫量子。",
+    "cue_00021": "在这个对称模型里，同样大小的固体分到的能量越多，就用来代表温度较高。",
+    "cue_00022": "给定两块固体各自分到的能量，",
+    "cue_00023": "能量在每块固体内部的小单元之间仍有多种分法，",
+    "cue_00024": "每种分法都不改变两块固体原先各自的总量。",
+    "cue_00025": "这样一组具体的分配方法叫一个微观状态，简称微态。",
+    "cue_00026": "比如，A 有六份能量，B 有两份，",
+    "cue_00027": "这一总体分配对应 9,702 种微态。",
+    "cue_00028": "把两块固体合起来看，八份能量还可以这样分：",
+    "cue_00029": "比如说，所有的量子可以全都\n分布在固体A中，而B中没有量子，",
+    "cue_00030": "还可以A，B固体各分一半量子。",
+    "cue_00031": "在模型中先假设所有合乎条件的微态等可能，",
+    "cue_00032": "就能看出，有些总体能量分配",
+    "cue_00033": "比别的分配更有可能出现。",
+    "cue_00034": "因为这些分配对应更多微态。",
+    "cue_00035": "这里熵不等于概率。微态等可能时，一个宏观状态的熵与其兼容微态数的自然对数成正比；微态越多，该宏观状态通常越可能出现。",
+    "cue_00036": "我们所观察到的是，",
+    "cue_00037": "在这套模型中，两块固体分到的能量最接近时，",
+    "cue_00038": "对应的微态数最多，因此熵最高。",
+    "cue_00039": "所以总体而言，",
+    "cue_00040": "在这个例子里，可以用能量较均匀地分散来帮助理解较高的熵。",
+    "cue_00041": "相对低熵的例子里，能量更集中。",
+    "cue_00042": "相对高熵的例子里，能量更分散。",
+    "cue_00043": "为了理解为什么熵的概念\n可以解释自然发生的过程，",
+    "cue_00044": "比如说热的物体会冷却，",
+    "cue_00045": "我们需要理解能量流动的动态系统。",
+    "cue_00046": "实际上，能量不会一直停在一个地方。",
+    "cue_00047": "在模型图里，它可以在相邻单元间转移。",
+    "cue_00048": "随着能量的移动，",
+    "cue_00049": "能量的分布也会随之改变。",
+    "cue_00050": "由于微态的分布，",
+    "cue_00051": "按这个小模型对等可能微态的计数，约 21% 对应",
+    "cue_00052": "两边能量相等的分配状态，",
+    "cue_00053": "约 13% 对应原来的六比二分配状态，",
+    "cue_00054": "约 8% 对应 A 比起初分到更多能量，不是说任意时刻都会按这个概率发生变化。",
+    "cue_00055": "这是因为，能量较分散的分配方式",
+    "cue_00056": "往往有比能量集中状态更多的微态。",
+    "cue_00057": "因此总体上，能量倾向于分散。",
+    "cue_00058": "这也有助于理解日常的热传递：两物体能交换热量、没有外界做功时，",
+    "cue_00059": "较冷的一方变暖，较热的一方变凉。",
+    "cue_00060": "不过，注意别把上面的模型结果当作日常概率：",
+    "cue_00061": "约 8% 只属于两块各有六个单元的小模型，不是说家里的热物体有 8% 的机会自己变得更热。",
+    "cue_00062": "为什么在日常尺度上看不到这种反向变化？",
+    "cue_00063": "关键之一是系统的大小。",
+    "cue_00064": "刚才每块假想固体只有六个单元。",
+    "cue_00065": "现在把模型扩大：每块有 6,000 个单元，两块共分 8,000 份能量。",
+    "cue_00066": "我们再次将四分之三的能量分配给A，",
+    "cue_00067": "四分之一的能量分配给B。",
+    "cue_00068": "这时，A 自发分到更多能量的概率",
+    "cue_00069": "就变得极小。",
+    "cue_00070": "日常物体含有的粒子往往比模型多得多。",
+    "cue_00071": "在类似的孤立系统中，宏观物体的热量自发明显反向流动，",
+    "cue_00072": "这种可能性极低，",
+    "cue_00073": "所以日常几乎观察不到。",
+    "cue_00074": "冰块融化，",
+    "cue_00075": "奶油在咖啡里混开，",
+    "cue_00076": "轮胎泄气，",
+    "cue_00077": "都是从较受限制的状态走向更可能出现的状态的例子；这些过程并不全靠能量分散这一项来解释。",
+    "cue_00078": "并没有神秘的力把系统推向更高的熵。",
+    "cue_00079": "而是对这样的孤立宏观系统来说，兼容微态较多的状态，在统计上通常更可能出现。",
+    "cue_00080": "因而熵的变化和物理学所说的「时间箭头」有关。",
+    "cue_00081": "在这里讨论的条件下，能量往往会向更分散的状态变化。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 464,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "concept",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːn.sept/",
+        "pos": "n.",
+        "meaning_zh": "概念",
+        "surface": "concept",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "crucial",
+        "cefr": "B2",
+        "ipa": "/ˈkruː.ʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "至关重要的",
+        "surface": "crucial",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "chemistry",
+        "cefr": "B1",
+        "ipa": "/ˈkem.ə.stri/",
+        "pos": "n.",
+        "meaning_zh": "化学",
+        "surface": "chemistry",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "physics",
+        "cefr": "A2",
+        "ipa": "/ˈfɪz.ɪks/",
+        "pos": "n.",
+        "meaning_zh": "物理学",
+        "surface": "physics",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "physical",
+        "cefr": "B1",
+        "ipa": "/ˈfɪz.ɪ.kəl/",
+        "pos": "adj.",
+        "meaning_zh": "物理的；此处说自然过程",
+        "surface": "physical",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "process",
+        "cefr": "B1",
+        "ipa": "/ˈprɑː.ses/",
+        "pos": "n.",
+        "meaning_zh": "过程",
+        "surface": "processes",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "melt",
+        "cefr": "B1",
+        "ipa": "/melt/",
+        "pos": "v.",
+        "meaning_zh": "融化",
+        "surface": "melts",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "spread",
+        "cefr": "B1",
+        "ipa": "/spred/",
+        "pos": "v.",
+        "meaning_zh": "扩散；分散开",
+        "surface": "spreads",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "leak",
+        "cefr": "B1",
+        "ipa": "/liːk/",
+        "pos": "v.",
+        "meaning_zh": "漏出",
+        "surface": "leaks",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "punctured",
+        "cefr": "B2",
+        "ipa": "/ˈpʌŋk.tʃɚd/",
+        "pos": "adj.",
+        "meaning_zh": "被扎破的；只描述状态",
+        "surface": "punctured",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "tire",
+        "cefr": "A2",
+        "ipa": "/taɪr/",
+        "pos": "n.",
+        "meaning_zh": "轮胎；英式拼写 tyre",
+        "surface": "tire",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "entropy",
+        "cefr": "C2",
+        "ipa": "/ˈen.trə.pi/",
+        "pos": "n.",
+        "meaning_zh": "熵；在等可能模型中与相应微态数的自然对数成正比",
+        "surface": "entropy",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "notoriously",
+        "cefr": "C1",
+        "ipa": "/noʊˈtɔːr.i.əs.li/",
+        "pos": "adv.",
+        "meaning_zh": "出了名地；此处形容难懂",
+        "surface": "notoriously",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "measurement",
+        "cefr": "B1",
+        "ipa": "/ˈmeʒ.ɚ.mənt/",
+        "pos": "n.",
+        "meaning_zh": "测量；衡量指标",
+        "surface": "measurement",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "disorder",
+        "cefr": "B2",
+        "ipa": "/dɪˈsɔːr.dɚ/",
+        "pos": "n.",
+        "meaning_zh": "无序；这里是通俗类比，不是熵的定义",
+        "surface": "disorder",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "convenient",
+        "cefr": "A2",
+        "ipa": "/kənˈviː.ni.ənt/",
+        "pos": "adj.",
+        "meaning_zh": "方便的；这里指便于想象",
+        "surface": "convenient",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "misleading",
+        "cefr": "B2",
+        "ipa": "/mɪsˈliː.dɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "容易误导的",
+        "surface": "misleading",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "crushed",
+        "cefr": "B1",
+        "ipa": "/krʌʃt/",
+        "pos": "adj.",
+        "meaning_zh": "碎的；被压碎的",
+        "surface": "crushed",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑː.bəˈbɪl.ə.t̬i/",
+        "pos": "n.",
+        "meaning_zh": "概率；事件发生的可能性大小",
+        "surface": "probability",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "tricky",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪk.i/",
+        "pos": "adj.",
+        "meaning_zh": "棘手的；此处指更难弄懂的",
+        "surface": "trickier",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "internalize",
+        "cefr": "C1",
+        "ipa": "/ɪnˈtɝː.nəl.aɪz/",
+        "pos": "v.",
+        "meaning_zh": "真正理解并融会贯通",
+        "surface": "internalize",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "solid",
+        "cefr": "B1",
+        "ipa": "/ˈsɑː.lɪd/",
+        "pos": "n.",
+        "meaning_zh": "固体",
+        "surface": "solids",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "atomic",
+        "cefr": "B2",
+        "ipa": "/əˈtɑː.mɪk/",
+        "pos": "adj.",
+        "meaning_zh": "原子的",
+        "surface": "atomic",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "store",
+        "cefr": "A2",
+        "ipa": "/stɔːr/",
+        "pos": "v.",
+        "meaning_zh": "储存；此处是简化模型",
+        "surface": "stored",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "container",
+        "cefr": "A2",
+        "ipa": "/kənˈteɪ.nɚ/",
+        "pos": "n.",
+        "meaning_zh": "容器；模型里用小容器作比喻",
+        "surface": "containers",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "indivisible",
+        "cefr": "C1",
+        "ipa": "/ˌɪn.dɪˈvɪz.ə.bəl/",
+        "pos": "adj.",
+        "meaning_zh": "不可再分割的",
+        "surface": "indivisible",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "quantum",
+        "cefr": "C2",
+        "ipa": "/ˈkwɑːn.təm/",
+        "pos": "n.",
+        "meaning_zh": "量子；quanta 是复数",
+        "surface": "quanta",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "numerous",
+        "cefr": "B2",
+        "ipa": "/ˈnuː.mə.rəs/",
+        "pos": "adj.",
+        "meaning_zh": "许多的",
+        "surface": "numerous",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "distribute",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrɪb.juːt/",
+        "pos": "v.",
+        "meaning_zh": "分配；分布",
+        "surface": "distributed",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "total",
+        "cefr": "A2",
+        "ipa": "/ˈtoʊ.t̬əl/",
+        "pos": "adj.",
+        "meaning_zh": "总计的",
+        "surface": "total",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "microstate",
+        "cefr": "C2",
+        "ipa": "/ˈmaɪ.kroʊ.steɪt/",
+        "pos": "n.",
+        "meaning_zh": "微态；一个确定的微观排布",
+        "surface": "microstate",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "arrange",
+        "cefr": "A2",
+        "ipa": "/əˈreɪndʒ/",
+        "pos": "v.",
+        "meaning_zh": "排布",
+        "surface": "arranged",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "assume",
+        "cefr": "B2",
+        "ipa": "/əˈsuːm/",
+        "pos": "v.",
+        "meaning_zh": "假设；先当作成立来推理",
+        "surface": "assume",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "equally",
+        "cefr": "B1",
+        "ipa": "/ˈiː.kwə.li/",
+        "pos": "adv.",
+        "meaning_zh": "同等地",
+        "surface": "equally",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "configuration",
+        "cefr": "C1",
+        "ipa": "/kənˌfɪɡ.jəˈreɪ.ʃən/",
+        "pos": "n.",
+        "meaning_zh": "配置；这里指两块固体之间的总体能量分配",
+        "surface": "configurations",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "occur",
+        "cefr": "B1",
+        "ipa": "/əˈkɝː/",
+        "pos": "v.",
+        "meaning_zh": "发生；出现",
+        "surface": "occurring",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "concentrate",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːn.sən.treɪt/",
+        "pos": "v.",
+        "meaning_zh": "集中",
+        "surface": "concentrated",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "spontaneous",
+        "cefr": "B2",
+        "ipa": "/spɑːnˈteɪ.ni.əs/",
+        "pos": "adj.",
+        "meaning_zh": "自发的；在给定条件下自然发生",
+        "surface": "spontaneous",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "dynamic",
+        "cefr": "B2",
+        "ipa": "/daɪˈnæm.ɪk/",
+        "pos": "adj.",
+        "meaning_zh": "动态的；能变化的",
+        "surface": "dynamic",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "continuously",
+        "cefr": "B2",
+        "ipa": "/kənˈtɪn.ju.əs.li/",
+        "pos": "adv.",
+        "meaning_zh": "持续不断地",
+        "surface": "continuously",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "neighboring",
+        "cefr": "B1",
+        "ipa": "/ˈneɪ.bɚ.ɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "相邻的",
+        "surface": "neighboring",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "distribution",
+        "cefr": "B2",
+        "ipa": "/ˌdɪs.trəˈbjuː.ʃən/",
+        "pos": "n.",
+        "meaning_zh": "分布",
+        "surface": "distribution",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "disperse",
+        "cefr": "C1",
+        "ipa": "/dɪˈspɝːs/",
+        "pos": "v.",
+        "meaning_zh": "使分散；散开",
+        "surface": "dispersed",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "hypothetical",
+        "cefr": "C1",
+        "ipa": "/ˌhaɪ.pəˈθet̬.ɪ.kəl/",
+        "pos": "adj.",
+        "meaning_zh": "假设的；并非真实物体",
+        "surface": "hypothetical",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "acquire",
+        "cefr": "B2",
+        "ipa": "/əˈkwaɪr/",
+        "pos": "v.",
+        "meaning_zh": "获得",
+        "surface": "acquiring",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "everyday",
+        "cefr": "A2",
+        "ipa": "/ˈev.ri.deɪ/",
+        "pos": "adj.",
+        "meaning_zh": "日常的；不等于副词短语 every day",
+        "surface": "everyday",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "particle",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːr.t̬ɪ.kəl/",
+        "pos": "n.",
+        "meaning_zh": "粒子",
+        "surface": "particles",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "absurdly",
+        "cefr": "C1",
+        "ipa": "/əbˈsɝːd.li/",
+        "pos": "adv.",
+        "meaning_zh": "极其；这里用夸张语气强调概率太小",
+        "surface": "absurdly",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "deflate",
+        "cefr": "C1",
+        "ipa": "/dɪˈfleɪt/",
+        "pos": "v.",
+        "meaning_zh": "泄气；瘪下去",
+        "surface": "deflate",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "mysterious",
+        "cefr": "B1",
+        "ipa": "/mɪˈstɪr.i.əs/",
+        "pos": "adj.",
+        "meaning_zh": "神秘的",
+        "surface": "mysterious",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "nudge",
+        "cefr": "B2",
+        "ipa": "/nʌdʒ/",
+        "pos": "v.",
+        "meaning_zh": "轻推；此处用作打比方",
+        "surface": "nudging",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "statistically",
+        "cefr": "C1",
+        "ipa": "/stəˈtɪs.tɪ.kəl.i/",
+        "pos": "adv.",
+        "meaning_zh": "从统计角度看",
+        "surface": "statistically",
+        "cue_ids": [
+          "cue_00079"
+        ]
+      },
+      {
+        "lemma": "opportunity",
+        "cefr": "B1",
+        "ipa": "/ˌɑː.pɚˈtuː.nə.t̬i/",
+        "pos": "n.",
+        "meaning_zh": "机会；此处是具备发生条件的比喻",
+        "surface": "opportunity",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be crucial to",
+        "school_level": "高中",
+        "explanation_zh": "对某事至关重要；to 后是受影响的对象。",
+        "surface": "crucial to chemistry and physics",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "go one way and not the other",
+        "school_level": "初中",
+        "explanation_zh": "朝一个方向变化，而不朝相反方向变化。",
+        "surface": "one way and not the other",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "leak out of",
+        "school_level": "初中",
+        "explanation_zh": "从某处漏出来；out of 引出原来存着气体的地方。",
+        "surface": "leaks out of",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "wrap one's head around",
+        "school_level": "拓展",
+        "explanation_zh": "理解复杂难懂的事情；不是真把头绕在物体周围。",
+        "surface": "wrap our heads around",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "be described as",
+        "school_level": "初中",
+        "explanation_zh": "常被描述为；并不保证接下来的说法是严格定义。",
+        "surface": "is often described as",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "a convenient image",
+        "school_level": "高中",
+        "explanation_zh": "便于理解的比喻性画面；convenient 在这儿不指使用某种设备方便。",
+        "surface": "a convenient image",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "room-temperature water",
+        "school_level": "初中",
+        "explanation_zh": "与周围室温接近的水，不是说所有房间对应同一固定温度。",
+        "surface": "room temperature water",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "a way of thinking about something",
+        "school_level": "初中",
+        "explanation_zh": "提供看问题的另一种角度。",
+        "surface": "another way of thinking about it",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "take the time to do",
+        "school_level": "初中",
+        "explanation_zh": "愿意花一定时间认真做一件事。",
+        "surface": "take the time to",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "a much better understanding of",
+        "school_level": "高中",
+        "explanation_zh": "对某事理解好得多，much 加强比较级 better。",
+        "surface": "a much better understanding",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "be comprised of",
+        "school_level": "高中",
+        "explanation_zh": "由……组成；这里六个是示意模型的设定。",
+        "surface": "are comprised of",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "think of A as B",
+        "school_level": "高中",
+        "explanation_zh": "可以把 A 想象成 B；容器不是能量的实际外壳。",
+        "surface": "can be thought of as",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "known as",
+        "school_level": "初中",
+        "explanation_zh": "被称作；引出专业术语。",
+        "surface": "known as quanta",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "numerous ways",
+        "school_level": "初中",
+        "explanation_zh": "有多种可行方式，不表示已经数过每个方式。",
+        "surface": "numerous ways",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "be called",
+        "school_level": "小学",
+        "explanation_zh": "被称作；这里是给具体排布命名。",
+        "surface": "is called a microstate",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "of course",
+        "school_level": "小学",
+        "explanation_zh": "引入显而易见或合乎上下文的补充。",
+        "surface": "Of course",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "half … and half …",
+        "school_level": "小学",
+        "explanation_zh": "分成相等的两部分，一半在 A，另一半在 B。",
+        "surface": "half in A and half in B",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "equally likely",
+        "school_level": "高中",
+        "explanation_zh": "同等可能。短片只在给定的模型和约束中作此假设。",
+        "surface": "equally likely",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "be due to",
+        "school_level": "初中",
+        "explanation_zh": "由于；引出原因。",
+        "surface": "due to",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "a measure of",
+        "school_level": "高中",
+        "explanation_zh": "衡量某事的量。原话把关系说得过于直接：熵本身不是概率。给定约束且微态等可能时，熵与微态数的自然对数成正比。",
+        "surface": "a direct measure of",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "in a general sense",
+        "school_level": "高中",
+        "explanation_zh": "在较宽泛的意义上，表示下面先给直观理解，而不是严格定义。",
+        "surface": "in a general sense",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "spontaneous process",
+        "school_level": "高中",
+        "explanation_zh": "在给定条件下自然发生的过程，如无外界做功时热物体冷却。",
+        "surface": "spontaneous processes, like hot objects cooling down",
+        "cue_ids": [
+          "cue_00043",
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "a dynamic system",
+        "school_level": "高中",
+        "explanation_zh": "内部状态会随时间变化的系统。",
+        "surface": "a dynamic system",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "stay put",
+        "school_level": "初中",
+        "explanation_zh": "留在原地不动；这里是能量不会停在原处的比喻。",
+        "surface": "stay put",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "return to a starting point",
+        "school_level": "初中",
+        "explanation_zh": "回到起初的状态，这里不是说物体在空间中移回去。",
+        "surface": "return to its starting point",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "tend to do",
+        "school_level": "高中",
+        "explanation_zh": "有这种倾向；不是说每一种小模型微态都以同一方式变化。",
+        "surface": "tends to spread out",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "expression": "next to",
+        "school_level": "小学",
+        "explanation_zh": "在旁边；此处说明两物体能交换热量的生活情境。",
+        "surface": "next to",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "warm up",
+        "school_level": "小学",
+        "explanation_zh": "变暖；也可指运动前热身，这里不是。",
+        "surface": "warm up",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "cool down",
+        "school_level": "小学",
+        "explanation_zh": "由热变凉；在其他语境也可指情绪慢慢平静。",
+        "surface": "cool down",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "in real life",
+        "school_level": "小学",
+        "explanation_zh": "在现实生活中，与短片的简化模型对照。",
+        "surface": "in real life",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "scale up",
+        "school_level": "高中",
+        "explanation_zh": "按同一思路把模型扩展至更大规模；不是实际烘烤或加热实验。",
+        "surface": "scale the solids up",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "three-quarters of…",
+        "school_level": "初中",
+        "explanation_zh": "四分之三；分子大于一，quarter 用复数。",
+        "surface": "three-quarters of the energy",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "many times more",
+        "school_level": "高中",
+        "explanation_zh": "数量多很多倍；重复 many 是口语强调。",
+        "surface": "many, many times more particles",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "nudge someone or something towards",
+        "school_level": "拓展",
+        "explanation_zh": "轻推向某个方向的比喻；实际并没有额外的「熵力」。",
+        "surface": "nudging the system towards higher entropy",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "expression": "time's arrow",
+        "school_level": "拓展",
+        "explanation_zh": "「时间箭头」是常用比喻，描述我们宏观观察中自然过程常有时间方向。",
+        "surface": "time's arrow",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "expression": "have the opportunity to",
+        "school_level": "初中",
+        "explanation_zh": "有机会做某事。这里把物理过程拟人化，所指是满足条件后可能发生的变化。",
+        "surface": "has the opportunity to",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "that 引导定语从句",
+        "school_level": "初中",
+        "explanation_zh": "that 指 concept，和 is 一起说明这个概念重要在哪里。",
+        "surface": "a concept that's crucial to chemistry and physics",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "why 引导宾语从句",
+        "school_level": "初中",
+        "explanation_zh": "why 从句给出 explain 的对象，内部不是疑问倒装。",
+        "surface": "why physical processes go one way",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "三个同构从句并列",
+        "school_level": "高中",
+        "explanation_zh": "三个 why 从句都补充说明前一句所说的物理过程。",
+        "surface": "why ice melts, why cream spreads in coffee, why air leaks out of a punctured tire",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "it is + 形容词 + 不定式",
+        "school_level": "高中",
+        "explanation_zh": "不定式说明“难”具体难在哪里，前文对象是 entropy。",
+        "surface": "it's notoriously difficult to wrap our heads around",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "被动语态中的频率副词",
+        "school_level": "初中",
+        "explanation_zh": "often 放在 is 与过去分词 described 之间。",
+        "surface": "is often described as",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "which 选择问句与比较级",
+        "school_level": "初中",
+        "explanation_zh": "which 从两个东西中选一个，more disordered 比较它们在旁白设问中的表现。",
+        "surface": "which is more disordered - a cup of crushed ice or a glass of room temperature water",
+        "cue_ids": [
+          "cue_00009",
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "would 表预想回答与 but 转折",
+        "school_level": "高中",
+        "explanation_zh": "would 先预想回答；but 再提醒这个直观判断不可靠。",
+        "surface": "Most people would say the ice, but that actually has lower entropy",
+        "cue_ids": [
+          "cue_00011",
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "may + be + 形容词比较级",
+        "school_level": "初中",
+        "explanation_zh": "may 表可能，trickier 表示更难，不保证所有人感受一样。",
+        "surface": "This may be trickier to understand",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "祈使句加 and 引出结果",
+        "school_level": "初中",
+        "explanation_zh": "先建议花时间理解，再用 and 交代预期效果。",
+        "surface": "take the time to internalize it and you'll have",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "which 引导限制性定语从句",
+        "school_level": "高中",
+        "explanation_zh": "which 修饰 solids；each 表示两块各有六个，不是合计六个。",
+        "surface": "two small solids which are comprised of six atomic bonds each",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动语态",
+        "school_level": "初中",
+        "explanation_zh": "能量在模型里被储在这些单元中，用 is 加过去分词 stored。",
+        "surface": "the energy in each solid is stored in the bonds",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "which 引导补充说明",
+        "school_level": "初中",
+        "explanation_zh": "逗号里的 which 说明想象中的容器可以容纳什么。",
+        "surface": "simple containers, which can hold",
+        "cue_ids": [
+          "cue_00019",
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "the more…, the …er…",
+        "school_level": "高中",
+        "explanation_zh": "两个比较结构表示一起变化；解释范围是片中的同类模型固体。",
+        "surface": "The more energy a solid has, the hotter it is",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "it turns out that…",
+        "school_level": "初中",
+        "explanation_zh": "用 that 引出发现的内容；it 不是指某个小固体。",
+        "surface": "It turns out that there are numerous ways",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "each of + 复数名词作单数主语",
+        "school_level": "初中",
+        "explanation_zh": "each 强调逐个，因此谓语用 is。",
+        "surface": "Each of these options is",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "情态动词后的被动语态",
+        "school_level": "高中",
+        "explanation_zh": "can 后加 be arranged，强调能量份额可以怎样被排布。",
+        "surface": "our eight quanta of energy can be arranged",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "if 条件从句嵌套 that 从句",
+        "school_level": "高中",
+        "explanation_zh": "if 引出整个假设；that 交代 assume 的具体内容。",
+        "surface": "If we assume that each microstate is equally likely",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "比较级与代词省略",
+        "school_level": "高中",
+        "explanation_zh": "others 指其他能量配置，避免重复 configurations。",
+        "surface": "some of the energy configurations have a higher probability of occurring than others",
+        "cue_ids": [
+          "cue_00032",
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "in which 定语从句",
+        "school_level": "高中",
+        "explanation_zh": "which 指 configuration，in which 是「在这种状态中」；从句结束后 has 是主句的谓语。",
+        "surface": "the energy configuration in which the energy is most spread out between the solids has the highest entropy",
+        "cue_ids": [
+          "cue_00036",
+          "cue_00037",
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "句首不定式表示目的",
+        "school_level": "高中",
+        "explanation_zh": "To see why… 说明为何需要进一步看动态系统，like 插入例子。",
+        "surface": "To see why entropy is useful for explaining spontaneous processes, like hot objects cooling down, we need to look at",
+        "cue_ids": [
+          "cue_00043",
+          "cue_00044",
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "as 引导相伴的变化",
+        "school_level": "初中",
+        "explanation_zh": "as 表示随着能量移动，而不是因为说话者假设如此。",
+        "surface": "As the energy moves, the energy configuration can change",
+        "cue_ids": [
+          "cue_00048",
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "被动或状态描述中的程度副词",
+        "school_level": "高中",
+        "explanation_zh": "maximally 放在 is 与 spread out 中间，表示在该模型中尽可能分散。",
+        "surface": "in which the energy is maximally spread out",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "if 条件句和 one 替代名词",
+        "school_level": "初中",
+        "explanation_zh": "one 代替 object，后句用 will 说该生活情境的通常结果。",
+        "surface": "if you put a hot object next to a cold one, the cold one will warm up and the hot one will cool down",
+        "cue_ids": [
+          "cue_00058",
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "each 说明逐个数量",
+        "school_level": "初中",
+        "explanation_zh": "each 在句末补充说明每个固体各有多少单元。",
+        "surface": "Our hypothetical solids only had six bonds each",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "point_name": "of 后的动名词结构",
+        "school_level": "高中",
+        "explanation_zh": "of 后是 A acquiring…，指出正在讨论哪件事的概率。",
+        "surface": "chance of A spontaneously acquiring more energy is this tiny number",
+        "cue_ids": [
+          "cue_00068",
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "口语省略 that 的结果句",
+        "school_level": "高中",
+        "explanation_zh": "so small… 引出结果，口语可省 that；此处 never 强调宏观极少见，并非数学上严格为零。",
+        "surface": "so absurdly small, it just never happens",
+        "cue_ids": [
+          "cue_00072",
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "现在分词修饰 force",
+        "school_level": "高中",
+        "explanation_zh": "nudging 补充说明假想的推力在做什么，no 否定这种推力的存在。",
+        "surface": "There's no mysterious force nudging the system",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "point_name": "现在完成时被动语态",
+        "school_level": "高中",
+        "explanation_zh": "has been called 表示早先已有这种称呼并延用，不表示它是严格的术语定义。",
+        "surface": "entropy has been called time's arrow",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "point_name": "will 后省略重复内容",
+        "school_level": "高中",
+        "explanation_zh": "it will 后省去 spread out。这是模型与所述条件下的趋势，不是对每个孤立微态的保证。",
+        "surface": "If energy has the opportunity to spread out, it will",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ]
+  }
+}
