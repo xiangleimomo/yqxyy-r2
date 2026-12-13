@@ -102,7 +102,7 @@ window.SFCloud = {
       if(version!==this.adminCheckVersion||this.user?.id!==user.id)return;
       if(!error&&data.user?.id===user.id&&data.user.app_metadata?.site_admin===true){this.adminVerified=true;this.adminUserId=user.id;}
     }catch{/* Fail closed when administrator verification is unavailable. */}
-    if(version===this.adminCheckVersion)document.dispatchEvent(new CustomEvent('sf-access-change'));
+    if(version===this.adminCheckVersion){document.dispatchEvent(new CustomEvent('sf-access-change'));window.GuestContent?.mountAdmin();}
   },
 
   configured(){
@@ -328,7 +328,7 @@ window.SFCloud = {
     this.adminCheckVersion++;this.adminVerified=false;this.adminUserId=null;
     if(this.timer)clearTimeout(this.timer);
     this.app?.windowLayer?.replaceChildren();
-    this.user=null;this.active=false;this.pending=false;
+    this.user=null;this.active=false;this.pending=false;window.GuestContent?.mountAdmin();
     document.dispatchEvent(new CustomEvent('sf-access-change'));
     this.updateHeader();this.app?.updateUtilityNav();this.app?.render();
     this.setMessage('已退出账号，当前处于游客模式。');
@@ -393,6 +393,7 @@ window.SFCloud = {
     else {window.SFMembership?.reset();if(window.SFFamily)window.SFFamily.settingsVersion++;document.getElementById('familyAccountSettings')?.replaceChildren();}
     document.getElementById('accountForm').hidden=mode==='account';
     document.getElementById('accountActions').hidden=mode!=='account';
+    window.GuestContent?.mountAdmin();
     document.getElementById('authPasswordRow').hidden=mode==='reset';
     const confirmRow=document.getElementById('authPasswordConfirmRow');if(confirmRow)confirmRow.hidden=mode!=='signup';
     const confirmInput=document.getElementById('accountPasswordConfirm');if(confirmInput)confirmInput.required=mode==='signup';

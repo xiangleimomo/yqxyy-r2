@@ -108,6 +108,7 @@ const App = {
     const request=++this.searchRequest;
     const normalized=this.normalizeSearch(query);
     if(!normalized) return this.hideSearchSuggestions();
+    await window.GuestContent?.refresh();
     const index=await this.getJSON('data/search-index.json');
     if(request!==this.searchRequest || this.searchScope()!=='animation') return;
     const score=item=>{
@@ -127,6 +128,7 @@ const App = {
     box.hidden=false; input.setAttribute('aria-expanded','true');
   },
   async render(){
+    const policyRoute=location.hash;await window.GuestContent?.refresh();if(policyRoute!==location.hash)return;
     window.YQXAnimationStudyContext=null;
     const [page, a, b] = this.route();
     window.MovieClassroom?.trackRoute?.(location.hash||'#/home');

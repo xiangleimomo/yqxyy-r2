@@ -48,10 +48,10 @@ window.VideoStudyCatalog=(()=>{
  const studyGuest=()=>!cloud()?.user?.id;
  function accessibleRows(items){
   if(!studyGuest())return items;
-  const permitted=new Set(groups(items).flatMap(g=>g.episodes.slice(0,3).map(x=>x.id)));
+  const permitted=new Set(groups(items).flatMap(g=>g.episodes.slice(0,window.GuestContent?.studyLimit??3).map(x=>x.id)));
   return items.filter(x=>permitted.has(x.id));
  }
- function guestGate(app){if(window.GuestContent)return window.GuestContent.gate(app,"视频精学游客每个系列可学习前3集，注册并登录后解锁全部已上架课程。");}
+ function guestGate(app){if(window.GuestContent)return window.GuestContent.gate(app,"视频精学游客每个系列可学习前"+(window.GuestContent?.studyLimit??3)+"集，注册并登录后解锁全部已上架课程。");}
  async function allowLessonPath(path){const items=await rows(!!cloud()?.isAdmin?.());return (cloud()?.isAdmin?.()?items:accessibleRows(items)).some(x=>x.course_path===path&&(x.status==="published"||cloud()?.isAdmin?.()));}
  const groupHref=g=>"#/video-study/series/"+encodeURIComponent(g.id);
  const movieId=x=>typeof x?.movie_resource_id==="string"&&/^[A-Za-z0-9_.-]{1,160}$/.test(x.movie_resource_id)&&![".",".."].includes(x.movie_resource_id)?x.movie_resource_id:null;
