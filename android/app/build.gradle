@@ -20,9 +20,9 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    // v1.8.29: VidRift protocol, FlixCloud probe and source menu.
-    versionCode 76
-    versionName '1.8.29'
+    // v1.8.30: FlixCloud WebView controls and expanded third-party player adapters.
+    versionCode 77
+    versionName '1.8.30'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
