@@ -429,15 +429,216 @@ Arcade.register('G24',()=>{
   render();
 });
 Arcade.register('G25',()=>{
- const e=Arcade.start('G25','在网格中放置炸弹，3 秒后十字爆炸。石柱挡爆炸，木箱可炸毁，炸弹会连锁。捡火力与容量奖励，消灭敌人并找到箱子下的出口。爆炸也会伤到自己。共 3 关。',[{key:' ',label:'放炸弹'}]);
- const W=13,H=11,S=46,ox=151,oy=48,key=(c,r)=>c+','+r;let grid,player,bombs=[],flames=[],enemies=[],drops=[],capacity=1,range=2,moveClock=0,enemyClock=0,exit={c:11,r:9},time=120;const dirs=[[0,-1],[1,0],[0,1],[-1,0]];
- function setup(){grid=Array.from({length:H},(_,r)=>Array.from({length:W},(_,c)=>r===0||c===0||r===H-1||c===W-1||r%2===0&&c%2===0?2:Math.random()<.48?1:0));for(let [c,r]of [[1,1],[2,1],[1,2],[11,1],[10,1],[11,2],[1,9],[2,9],[1,8],[11,9],[10,9],[11,8]])grid[r][c]=0;grid[exit.r][exit.c]=1;player={c:1,r:1};enemies=[{c:11,r:1},{c:1,r:9},{c:11,r:8}];bombs=[];flames=[];drops=[];time=120;e.nextWord();e.mission(`炸箱、击败追兵、走入右下出口 · 词汇 ${e.target.en} = ${e.target.zh}`)}
- function allowed(c,r){return grid[r]?.[c]===0&&!bombs.some(b=>b.c===c&&b.r===r)}
- function place(){if(bombs.length<capacity&&!bombs.some(b=>b.c===player.c&&b.r===player.r))bombs.push({c:player.c,r:player.r,time:3,range})}
- function explode(b){if(b.dead)return;b.dead=true;let cells=[{c:b.c,r:b.r}];for(let [dc,dr]of dirs)for(let n=1;n<=b.range;n++){let c=b.c+dc*n,r=b.r+dr*n,t=grid[r]?.[c];if(t===undefined||t===2)break;cells.push({c,r});if(t===1){grid[r][c]=0;e.score+=15;if(Math.random()<.3&&!(c===exit.c&&r===exit.r))drops.push({c,r,type:Math.random()<.5?'fire':'bomb',word:Arcade.pick(e.pool)});break}}for(const p of cells){flames.push({...p,time:.65});let chain=bombs.find(q=>q!==b&&!q.dead&&q.c===p.c&&q.r===p.r);if(chain)explode(chain)}}
- e.tap=p=>{let c=Math.floor((p.x-ox)/S),r=Math.floor((p.y-oy)/S),dc=c-player.c,dr=r-player.r;if(Math.abs(dc)+Math.abs(dr)===1&&allowed(c,r))Object.assign(player,{c,r});else place()};
- e.update=dt=>{time-=dt;moveClock-=dt;enemyClock-=dt;if(e.pressed.has(' '))place();if(moveClock<=0){let dir=e.keys.has('ArrowUp')?0:e.keys.has('ArrowRight')?1:e.keys.has('ArrowDown')?2:e.keys.has('ArrowLeft')?3:-1;if(dir>=0){let [dc,dr]=dirs[dir],c=player.c+dc,r=player.r+dr;if(allowed(c,r))Object.assign(player,{c,r});moveClock=.12}}for(const b of bombs){b.time-=dt;if(b.time<=0)explode(b)}bombs=bombs.filter(b=>!b.dead);flames.forEach(f=>f.time-=dt);flames=flames.filter(f=>f.time>0);
-   if(enemyClock<=0){enemyClock=.38;for(const a of enemies){let options=ArcadeRules.shuffle(dirs).map(([dc,dr])=>({c:a.c+dc,r:a.r+dr})).filter(p=>allowed(p.c,p.r)&&!flames.some(f=>f.c===p.c&&f.r===p.r));options.sort((a,b)=>Math.abs(a.c-player.c)+Math.abs(a.r-player.r)-Math.abs(b.c-player.c)-Math.abs(b.r-player.r));if(options.length)Object.assign(a,Math.random()<.65?options[0]:Arcade.pick(options))}}
-   for(const a of enemies)if(flames.some(f=>f.c===a.c&&f.r===a.r)){a.dead=true;e.score+=150}enemies=enemies.filter(a=>!a.dead);if(flames.some(f=>f.c===player.c&&f.r===player.r)||enemies.some(a=>a.c===player.c&&a.r===player.r)){if(!e.invincible){e.hit();player={c:1,r:1}}}drops.forEach(d=>{if(d.c===player.c&&d.r===player.r){if(d.type==='fire')range=Math.min(5,range+1);else capacity=Math.min(4,capacity+1);e.score+=50;d.dead=true}});drops=drops.filter(d=>!d.dead);if(!enemies.length&&grid[exit.r][exit.c]===0&&player.c===exit.c&&player.r===exit.r){if(e.level>=e.stageLimit){e.end(true,'本盘炸弹迷宫完成！');return}e.level++;setup()}if(time<=0)e.end(false,'本关时间用完');e.hud(`生命 ${e.lives} · 敌人 ${enemies.length} · 炸弹 ${capacity} / 火力 ${range} · ${Math.ceil(time)} 秒`)};
- e.draw=()=>{for(let r=0;r<H;r++)for(let c=0;c<W;c++){let x=ox+c*S,y=oy+r*S,t=grid[r][c];e.rect(x+1,y+1,S-2,S-2,t===2?'#607087':t===1?'#a47a52':'#234d46',5);if(t===1)e.label(e.pool[(r*W+c)%e.pool.length],x+S/2,y+S/2+4,S-6,13,'#f7dfb1')}if(!grid[exit.r][exit.c]){e.rect(ox+exit.c*S+6,oy+exit.r*S+4,S-12,S-8,enemies.length?'#7d8790':'#f3cb78',6);e.text('门',ox+exit.c*S+S/2,oy+exit.r*S+30,20,'#24354a')}flames.forEach(f=>e.rect(ox+f.c*S+2,oy+f.r*S+2,S-4,S-4,'#f4b154',8));bombs.forEach(b=>{e.circle(ox+b.c*S+S/2,oy+b.r*S+S/2,15,'#182334');e.text(Math.ceil(b.time),ox+b.c*S+S/2,oy+b.r*S+S/2+5,14,'#f9d789')});drops.forEach(d=>e.text(d.type==='fire'?'F':'B',ox+d.c*S+S/2,oy+d.r*S+30,24,'#f7d581'));enemies.forEach(a=>e.circle(ox+a.c*S+S/2,oy+a.r*S+S/2,15,'#e894a3'));e.player(ox+player.c*S+S/2,oy+player.r*S+S/2-7)};e.state={get grid(){return grid},get player(){return player},get bombs(){return bombs},get flames(){return flames},explode};setup();
+  'use strict';
+  const host=round,signal=host.abort.signal,audio=ArcadeKit.sound(signal);
+  const level=(ArcadeCampaign.current()?.index??0)+1;
+  const wordsInOrder=ArcadeRules.normalize(words).slice(0,4);
+  const tokens=ArcadeRules.shuffle(wordsInOrder);
+  const corner=[0,4,24,20],center=12,cardinal='NESW',steps=[-5,1,5,-1];
+  const routes=[[12,7,2,1,0],[12,7,6,1,0],[12,7,2,1,6,5,0]];
+  const rotate=i=>i%5*5+4-Math.floor(i/5);
+  const turn=ports=>[...ports].map(p=>cardinal[(cardinal.indexOf(p)+1)%4]).join('');
+  const bearing=(i,j)=>cardinal[steps.indexOf(j-i)];
+  const tiles=Array.from({length:25},()=>({kind:'decor',ports:'',angle:0,channel:-1}));
+  tiles[center]={kind:'source',ports:'NESW',channel:-1};
+  let route=routes[level-1];
+  for(let n=0;n<tokens.length;n++){
+    tiles[corner[n]]={kind:'node',ports:'NESW',channel:n};
+    // Rotate one solvable quarter across the board. Each color remains independent.
+    const changed=ArcadeRules.shuffle(route.slice(1,-1)).slice(0,level);
+    for(let k=1;k<route.length-1;k++){
+      const i=route[k];
+      let ports=bearing(i,route[k-1])+bearing(i,route[k+1]);
+      if(changed.includes(i)){
+        const turns=level===1?3:1+Math.floor(Math.random()*2)*2;
+        for(let j=0;j<turns;j++)ports=turn(ports);
+      }
+      tiles[i]={kind:'pipe',ports,angle:0,channel:n};
+    }
+    route=route.map(rotate);
+  }
+  const help='读中文，找到对应的英文编号。点击光路顺时针旋转，让中央的光沿同色线路到达角落，再点编号确认。全亮后点中央出口。方向键移动，回车或空格选择，P 暂停。';
+  shell('G25','光路连锁',`
+    <section class="lumen">
+      <div class="lumen-frame"><div class="lumen-grid" role="group" aria-label="光路，方向键移动，回车旋转或确认"></div></div>
+      <div class="lumen-console">
+        <div class="lumen-bar"><span>寻找</span><strong class="lumen-clue" aria-live="polite"></strong><time class="lumen-clock"></time></div>
+        <div class="lumen-bank"></div>
+        <div class="lumen-note" role="status"></div>
+        <div class="lumen-actions"><button class="lumen-sound"></button><button id="arcade-pause">暂停</button></div>
+      </div>
+      <div class="lumen-cover"><div>
+        <small>LUMEN LINKS</small><h2>光路连锁</h2>
+        <p>看中文，找对应的英文编号。<br>点格子旋转光路，从中央连到同色角落。<br>点编号确认，全部点亮后点中央出口。</p>
+        <button id="arcade-start">开启光路</button>
+      </div></div>
+    </section>`,help);
+  const game=document.querySelector('.lumen'),find=s=>game.querySelector(s);
+  ArcadeKit.quality(game,signal);
+  const grid=find('.lumen-grid'),bank=find('.lumen-bank'),panel=find('.lumen-console');
+  const clock=find('.lumen-clock'),clue=find('.lumen-clue'),note=find('.lumen-note');
+  const cover=find('.lumen-cover'),start=find('#arcade-start'),sound=find('.lumen-sound');
+  const current=()=>host===round&&!host.done&&!signal.aborted;
+  let playing=false,focus=center,press=null,remaining=[90,80,70][level-1]*1000,deadline=0,job=0;
+  const lit=new Set();
+  const chips=tokens.map((w,i)=>{
+    const b=document.createElement('button'),label=document.createElement('b'),word=document.createElement('strong');
+    b.className='lumen-word';b.dataset.channel=i;
+    label.textContent=i+1;word.textContent=w.en;b.append(label,word);
+    b.setAttribute('aria-label','听发音 '+(i+1)+' '+w.en);
+    bank.append(b);
+    on(b,'click',()=>{
+      if(!current()||!playing)return;
+      if(!audio.enabled){note.textContent='声音已关';return}
+      audio.pronounce(w.en,()=>{if(current()&&playing)note.textContent='暂无本机英语发音'});
+    });
+    return b;
+  });
+  const cells=tiles.map((t,i)=>{
+    const b=document.createElement('button');
+    b.dataset.cell=i;b.dataset.channel=t.channel;b.dataset.kind=t.kind;b.tabIndex=-1;
+    if(t.kind==='node')b.textContent=t.channel+1;
+    if(t.kind==='pipe'){
+      const path=document.createElement('span');path.className='lumen-line';
+      for(const letter of t.ports){
+        const arm=document.createElement('i');arm.className='port-'+letter;path.append(arm);
+      }
+      b.append(path);
+    }
+    grid.append(b);
+    on(b,'click',ev=>{if(!ev.detail&&!press)choose(i)});
+    return b;
+  });
+  function connected(){
+    const queue=[center],active=new Set(queue);
+    for(const i of queue){
+      const t=tiles[i];if(t.kind==='node')continue;
+      for(const p of t.ports){
+        const d=cardinal.indexOf(p),j=i+steps[d],other=tiles[j];
+        if(!other||active.has(j)||Math.abs(i%5-j%5)>1)continue;
+        if(i!==center&&other.channel!==t.channel)continue;
+        if(!other.ports.includes(cardinal[(d+2)%4]))continue;
+        active.add(j);queue.push(j);
+      }
+    }
+    return active;
+  }
+  function render(message='点英文听发音 · 点光路旋转'){
+    const active=connected();
+    const ready=lit.size===tokens.length;
+    for(let i=0;i<tiles.length;i++){
+      const t=tiles[i],b=cells[i];
+      const locked=lit.has(t.channel);
+      b.dataset.ports=t.ports;b.dataset.powered=active.has(i);
+      b.classList.toggle('lit',locked);
+      let label='星纹装饰';
+      if(t.kind==='pipe'){
+        b.firstChild.style.transform='rotate('+t.angle+'deg)';
+        label='光路 '+[...t.ports].map(p=>'上右下左'[cardinal.indexOf(p)]).join('、')+(active.has(i)?'，已接通':'，未接通');
+      }else if(t.kind==='source'){
+        b.dataset.open=ready;label=ready?'打开出口':'中央光源';
+      }else if(t.kind==='node'){
+        label=(t.channel+1)+' 号 '+tokens[t.channel].en+(locked?'，已确认':active.has(i)?'，可确认':'，未连通');
+      }
+      b.setAttribute('aria-label',label);
+    }
+    chips.forEach((b,i)=>b.classList.toggle('lit',lit.has(i)));
+    const w=wordsInOrder[lit.size];
+    const duplicate=w&&tokens.some(t=>t!==w&&t.zh.trim()===w.zh.trim());
+    clue.textContent=w?w.zh+(duplicate?' · '+(tokens.indexOf(w)+1)+' 号':''):'点击中央出口';
+    find('.lumen-bar span').textContent=w?'寻找':'完成';
+    note.textContent=message;
+    updateScore('得分 '+lit.size*100+' · '+lit.size+'/'+tokens.length);
+    sound.textContent=audio.enabled?'声音开':'声音关';sound.setAttribute('aria-pressed',String(audio.enabled));
+  }
+  function end(win){
+    if(!current()||!playing)return;
+    playing=false;clearTimeout(job);press=null;
+    finish('G25',lit.size*100+(win?100:0),win?'光路全部连通！':'时间到 · 已点亮 '+lit.size+' 个词',win);
+  }
+  function tick(){
+    if(!current()||!playing)return;
+    remaining=Math.max(0,deadline-performance.now());
+    if(!remaining){end(false);return}
+    const sec=Math.ceil(remaining/1000);
+    clock.textContent=sec+' 秒';clock.classList.toggle('urgent',sec<=10);
+    clearTimeout(job);job=setTimeout(tick,remaining-(sec-1)*1000+2);
+  }
+  function move(i){
+    cells[focus].tabIndex=-1;focus=i;cells[i].tabIndex=0;cells[i].focus({preventScroll:true});
+  }
+  on(grid,'focusin',ev=>{
+    const b=ev.target.closest('[data-cell]');
+    if(!b)return;
+    cells[focus].tabIndex=-1;focus=Number(b.dataset.cell);b.tabIndex=0;
+  });
+  function choose(i){
+    if(!current()||!playing||!tiles[i])return;
+    if(performance.now()>=deadline){end(false);return}
+    move(i);
+    const t=tiles[i],k=t.channel;
+    if(i===center){
+      if(lit.size===tokens.length)end(true);
+      else note.textContent='点亮所有编号，中央出口就会打开';
+      return;
+    }
+    if(t.kind==='decor'){note.textContent='转动有光线的格子';return}
+    if(lit.has(k)){note.textContent='这条光路已点亮';return}
+    if(t.kind==='pipe'){
+      t.ports=turn(t.ports);t.angle+=90;
+      audio.notes([415],.08);
+      render(connected().has(corner[k])?'已连通 · 核对中文后点编号':'接通同色光路，再点角落编号');
+      return;
+    }
+    if(!connected().has(i)){note.textContent='还没接通，从中央检查同色光路';return}
+    const w=tokens[k];
+    if(w!==wordsInOrder[lit.size]){audio.notes([330,277]);note.textContent=w.en+' · '+w.zh+'，再找找';return}
+    lit.add(k);audio.notes([494,659,784]);
+    render(w.en+' · '+w.zh+'  +100');
+  }
+  function cancel(){press=null}
+  on(grid,'pointerdown',ev=>{
+    const b=ev.target.closest('[data-cell]');
+    if(!playing||!current()||press||!b||!ev.isPrimary||ev.button!==0)return;
+    ev.preventDefault();grid.setPointerCapture(ev.pointerId);
+    press={id:ev.pointerId,cell:b};
+  });
+  on(grid,'pointerup',ev=>{
+    if(press?.id!==ev.pointerId)return;
+    const b=press.cell;cancel();
+    if(document.elementFromPoint(ev.clientX,ev.clientY)?.closest('[data-cell]')===b)choose(+b.dataset.cell);
+  });
+  for(const k of ['pointercancel','lostpointercapture'])on(grid,k,ev=>{if(ev.pointerId===press?.id)cancel()});
+  grid.addEventListener('touchcancel',cancel,{capture:true,passive:true,signal});
+  signal.addEventListener('abort',()=>{clearTimeout(job);cancel()},{once:true});
+  function rest(){
+    if(!playing||!current())return;
+    tick();if(!playing)return;
+    clearTimeout(job);cancel();playing=false;
+    grid.inert=panel.inert=true;cover.hidden=false;start.textContent='继续探索';
+    find('.lumen-cover h2').textContent='已暂停';start.focus({preventScroll:true});
+  }
+  on(start,'click',()=>{
+    if(!current()||playing)return;
+    deadline=performance.now()+remaining;playing=true;cover.hidden=true;
+    grid.inert=panel.inert=false;tick();move(focus);
+  });
+  on(find('#arcade-pause'),'click',rest);
+  on(sound,'click',()=>{audio.toggle();render()});
+  on(window,'blur',rest);on(document,'visibilitychange',()=>{if(document.hidden)rest()});
+  on(window,'keydown',ev=>{
+    if(!current()||ev.altKey||ev.metaKey||ev.ctrlKey)return;
+    if(ev.key.toLowerCase()==='p'){
+      ev.preventDefault();if(!ev.repeat){if(playing)rest();else if(start.textContent==='继续探索')start.click()}return;
+    }
+    if(!playing||press)return;
+    if(grid.contains(ev.target)&&['Enter',' '].includes(ev.key)){
+      ev.preventDefault();if(!ev.repeat)choose(Number(ev.target.closest('[data-cell]').dataset.cell));return;
+    }
+    const delta={ArrowLeft:-1,ArrowRight:1,ArrowUp:-5,ArrowDown:5}[ev.key];
+    if(!delta)return;
+    ev.preventDefault();
+    const next=focus+delta;if(cells[next]&&Math.abs(next%5-focus%5)<=1)move(next);
+  });
+  grid.inert=panel.inert=true;clock.textContent=remaining/1000+' 秒';render();
 });
