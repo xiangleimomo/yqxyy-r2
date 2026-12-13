@@ -43,7 +43,7 @@
   function strictMode(){
     try{return sessionStorage.getItem('sf-web-embed-strict')==='1';}catch{return false;}
   }
-  function addControls(host,frame,reload){
+  function addControls(host,frame,reload,onClose){
     const bar=document.createElement('div');bar.className='sf-embed-guard-bar';
     const text=document.createElement('span');text.textContent='弹窗及外部跳转防护已开启';
     const strict=document.createElement('button');strict.type='button';strict.className='btn secondary';
@@ -51,7 +51,7 @@
     strict.title='加强跨域隔离，可能影响部分播放器；两种模式均拦截弹窗和外部跳转';
     strict.onclick=()=>{try{sessionStorage.setItem('sf-web-embed-strict',strictMode()?'0':'1');}catch{return;}reload();};
     const close=document.createElement('button');close.type='button';close.className='btn secondary';close.textContent='关闭第三方播放器';
-    close.onclick=()=>{frame.remove();text.textContent='已关闭第三方播放器；请选择其他播放源或重新加载。';close.disabled=true;};
+    close.onclick=()=>{if(typeof onClose==='function')onClose();frame.remove();text.textContent='已关闭第三方播放器；请选择其他播放源或重新加载。';close.disabled=true;};
     bar.append(text,strict,close);host.insertAdjacentElement('afterend',bar);
     return bar;
   }

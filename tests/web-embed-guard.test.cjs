@@ -27,3 +27,17 @@ test('both PC player entry points use guard before assigning source; native HLS 
   assert.ok(html.indexOf('js/web-embed-guard.js')<html.indexOf('js/movies.js'));
   assert.ok(html.indexOf('js/web-embed-guard.js')<html.indexOf('js/movie-hub.js'));
 });
+
+test('PC full film uses unified subtitle workspace while retaining pre-navigation guard and classic fallback',()=>{
+ const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
+ const movies=read('js/movies.js'),study=read('assets/video-study/v1-app.js');
+ assert.match(movies,/!requestNativeHandoff&&!classicWeb&&\(desktopWeb\|\|/);
+ assert.match(movies,/secureEmbed:desktopWeb\?/);
+ assert.match(movies,/classicPlayback:desktopWeb\?\(\)=>reopen\(true\)/);
+ assert.ok(study.indexOf('movieContext.secureEmbed?.(biliFrame)')<study.indexOf('biliFrame.src=url.href'));
+ assert.match(study,/if\(!secured\)\{biliFrame.hidden=true/);
+ assert.match(study,/function desktopEmbedControls\(/);
+ assert.match(study,/play.disabled=!\(embedState.play&&embedState.pause\)/);
+ assert.match(study,/speed.disabled=!embedState.rateControl/);
+ assert.match(movies,/!embeddedOnly&&!requestNativeHandoff&&transportChoice/);
+});
