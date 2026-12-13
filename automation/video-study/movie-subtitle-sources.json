@@ -321,5 +321,56 @@
     "en_count": 2146,
     "zh_count": 2146,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb150540",
+    "episode_number": 1,
+    "segment_start_ms": 49920,
+    "segment_end_ms": 5291080,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-150540",
+    "course_id": "vs-tmdb-movie-150540-full-subtitle-source",
+    "task_id": "5eac282d9b197a3ab203b8562519bb8e74f2dbaa9cefa8b6a7ca1f7bb8c5d1b0",
+    "source_sha256": "ac1e93344aa1a9a47adbffddae639dab73c4386346914a106194ef090fecd39b",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "5eac282d9b197a3ab203b8562519bb8e74f2dbaa9cefa8b6a7ca1f7bb8c5d1b0",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-150540-full-subtitle-source",
+        "title_zh": "头脑特工队",
+        "title_en": "Inside Out",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+        "duration_seconds": 5292,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-150540"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/ydytigdc.json",
+          "sha256": "0f0923db561166a4dd51388c0c204097a1c6c8ee72b07ef4774ddda76ecba47c",
+          "count": 1845
+        },
+        "zh": {
+          "url": "https://u.pone.rs/rniwlpde.json",
+          "sha256": "5c260b001c0ac5eb8f802cb1a17905060dec59fd5ce3432b945cae621ead0c30",
+          "count": 1845
+        }
+      }
+    },
+    "en_count": 1845,
+    "zh_count": 1845,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
