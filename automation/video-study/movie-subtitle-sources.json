@@ -1086,5 +1086,56 @@
     "en_count": 1207,
     "zh_count": 1193,
     "coverage": "reviewed_original_full_film_independent_chinese_dialogue_with_targeted_translation_repairs"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb127380",
+    "episode_number": 1,
+    "segment_start_ms": 47500,
+    "segment_end_ms": 5768520,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-127380",
+    "course_id": "vs-tmdb-movie-127380-full-subtitle-source",
+    "task_id": "24802c2171ec0e12b69de9863e8e2f735409e5045e721daf415796182958018e",
+    "source_sha256": "34e8b17a11f963ceace755ad73cbfeea67685b612191db460a3a41c511dbc896",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "24802c2171ec0e12b69de9863e8e2f735409e5045e721daf415796182958018e",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-127380-full-subtitle-source",
+        "title_zh": "海底总动员2：多莉去哪儿",
+        "title_en": "Finding Dory",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
+        "duration_seconds": 5769,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-127380"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/mhqsrgki.json",
+          "sha256": "d95a9701b345935d891f982ca0b3a60a1faefe83f7c9972ba95dc6731a619c7b",
+          "count": 1764
+        },
+        "zh": {
+          "url": "https://u.pone.rs/qufvimon.json",
+          "sha256": "4ef43f3c6b214b5d766d9f2aa3adefa397018b27cd5eb26b7f960db510a90dd8",
+          "count": 1554
+        }
+      }
+    },
+    "en_count": 1764,
+    "zh_count": 1554,
+    "coverage": "reviewed_original_full_film_independent_chinese_dialogue_with_targeted_translation_repairs"
   }
 ]
