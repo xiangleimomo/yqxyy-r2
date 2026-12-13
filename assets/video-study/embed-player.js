@@ -2,13 +2,14 @@
  * and existing Player.js advertised capabilities. No cross-origin DOM access. */
 (function(root){
 function create(frame,source,onState,host=window){
- const url=new URL(source),origin=url.origin,provider=origin==="https://embed.vidrift.net"?"VidRift":origin==="https://flixcloud.cc"?"FlixCloud":"Player.js";
- const identity=provider==="VidRift"?/^\/embed\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/.exec(url.pathname):null;
+ const url=new URL(source),origin=url.origin,provider=origin==="https://embed.vidrift.net"?"VidRift":origin==="https://flixcloud.cc"?"FlixCloud":origin==="https://vidsrc.sh"?"VidSrc.sh":origin==="https://vidlink.pro"?"VidLink":origin==="https://vidfast.vc"?"VidFast":origin==="https://vidbolt.xyz"?"VidBolt":"Player.js";
+ const identity=["VidRift","VidSrc.sh"].includes(provider)?/^\/embed\/(movie|tv)\/(\d+)(?:\/(\d+)\/(\d+))?$/.exec(url.pathname):null;
  let methods=new Set(),clock=false,playing=false,position=0,duration=0,rate=1,active=true,version="0.0.11",ready=false,error="",lastEvent="",received=0,lastSample=0,seekPending=null;
  let timer=null,tick=null;
  const now=()=>Date.now();
  const numeric=v=>typeof v==="number"&&Number.isFinite(v)&&v>=0;
- const controls=()=>provider==="VidRift"&&ready&&clock&&!error&&!!identity;
+ const controls=()=>["VidRift","VidSrc.sh"].includes(provider)&&ready&&!!identity&&!identityBlocked;
+ let identityBlocked=false;
  const snapshot=()=>({provider,clock,playing,position,duration,rate,seek:controls()||methods.has("setCurrentTime"),play:controls()||methods.has("play"),pause:controls()||methods.has("pause"),rateControl:controls(),received,lastEvent,error,seekPending:seekPending!==null});
  const emit=()=>{if(active)onState(snapshot())};
  const send=m=>{if(!active||!frame.contentWindow)return false;frame.contentWindow.postMessage(m,origin);return true};
@@ -18,34 +19,55 @@ function create(frame,source,onState,host=window){
   if(numeric(d)&&d>0)duration=d;
   if(numeric(r)&&r>0&&r<=4)rate=r;
   if(numeric(t)&&(!duration||t<=duration+5)){
-   if(seekPending!==null&&Math.abs(t-seekPending)>3)return;
+   if(seekPending!==null&&Math.abs(t-seekPending)>3&&!["pause","paused","ended"].includes(event))return;
    seekPending=null;position=t;clock=true;lastSample=now();
   }
   if(["play","playing"].includes(event))playing=true;
   if(["pause","paused","ended"].includes(event))playing=false;
   emit();
  };
- const sameTitle=m=>!identity||String(m.tmdbId)===identity[2]&&m.mediaType===identity[1]&&(identity[1]!=="tv"||Number(m.season)===Number(identity[3])&&Number(m.episode)===Number(identity[4]));
+ // Missing metadata is not a mismatch. Never accept an explicitly different title.
+ const matchTitle=m=>{
+  if(!identity)return "unknown";
+  const expected={tmdbId:identity[2],mediaType:identity[1],...(identity[1]==="tv"?{season:identity[3],episode:identity[4]}:{})};
+  const present=v=>v!==undefined&&v!==null&&v!=="";
+  if(Object.entries(expected).some(([k,v])=>present(m[k])&&String(m[k]).toLowerCase()!==String(v).toLowerCase()))return "mismatch";
+  return Object.keys(expected).every(k=>present(m[k]))?"match":"unknown";
+ };
+ const verify=m=>{
+  const match=matchTitle(m);
+  if(match==="mismatch"){identityBlocked=true;clock=false;ready=false;playing=false;error="影片或集数不一致";emit();return false;}
+  if(match==="match"){identityBlocked=false;if(error==="影片或集数不一致")error="";}
+  return !identityBlocked;
+ };
  const onMessage=e=>{
   if(!active||e.source!==frame.contentWindow||e.origin!==origin)return;
   let m=e.data;if(typeof m==="string"){try{m=JSON.parse(m)}catch{return}}
   if(!m||typeof m!=="object")return;
   if(provider==="VidRift"&&typeof m.type==="string"&&m.type.startsWith("vidrift:")){
-   if(!sameTitle(m)){clock=false;ready=false;playing=false;error="影片或集数不一致";emit();return;}
+   // UI-only messages can omit film metadata. Do not disable the valid clock.
+   if(!["vidrift:state","vidrift:progress","vidrift:paused","vidrift:unpaused","vidrift:ended","vidrift:command-error","vidrift:wont-play","vidrift:episode"].includes(m.type))return;
+   if(!verify(m))return;
    received++;lastEvent=m.type;
    if(m.type==="vidrift:command-error"){error=String(m.reason||"command-error").slice(0,80);seekPending=null;emit();return;}
    if(m.type==="vidrift:wont-play"||m.type==="vidrift:episode"){ready=false;clock=false;playing=false;error="影片不可用或已切集";emit();return;}
    if(m.type==="vidrift:state"){
-    ready=true;
-    if(error==="not-ready"||error==="click-required")error="";
+    if(matchTitle(m)==="match")ready=true;
+    if(error==="not-ready"||error==="click-required"||error==="seek-unconfirmed")error="";
     update(m.paused===true?"pause":m.paused===false?"play":"",m.currentTime,m.duration,m.speed);return;
    }
-   if(m.type==="vidrift:progress"){update("play",m.currentTime,m.duration,m.speed);return;}
+   if(m.type==="vidrift:progress"){if(matchTitle(m)==="match")ready=true;update("play",m.currentTime,m.duration,m.speed);return;}
    if(["vidrift:paused","vidrift:unpaused","vidrift:ended"].includes(m.type)){
     if(m.type==="vidrift:unpaused"&&error==="click-required")error="";
     update(m.type==="vidrift:unpaused"?"play":"pause",m.currentTime,m.duration,m.speed);return;
    }
    return;
+  }
+  if(provider==="VidSrc.sh"&&m.type==="PLAYER_EVENT"&&m.data?.player_info){
+   const d=m.data,i=d.player_info,event={playing:"play",paused:"pause",completed:"ended",seeked:"seeked"}[d.player_status];
+   if(!event||!numeric(d.player_progress)||!verify({tmdbId:i.tmdb,mediaType:i.mediaType,season:i.season,episode:i.episode}))return;
+   if(matchTitle({tmdbId:i.tmdb,mediaType:i.mediaType,season:i.season,episode:i.episode})==="match")ready=true;
+   received++;lastEvent=d.player_status;update(event,d.player_progress,d.player_duration,undefined);return;
   }
   if(provider==="FlixCloud"){
    // Only accept named time responses; never infer a clock from arbitrary numbers.
@@ -76,22 +98,27 @@ function create(frame,source,onState,host=window){
   if(["timeupdate","play","pause","ended","seeked"].includes(m.event)&&m.listener==="yqxyy-"+m.event)update(m.event,m.value?.seconds,m.value?.duration);
  };
  const probe=()=>{if(provider==="VidRift")return vidrift("get-state");if(provider==="FlixCloud")return send({command:"getTime"});return false};
- const loaded=()=>{methods.clear();ready=clock=playing=false;position=duration=received=lastSample=0;seekPending=null;error=lastEvent="";emit();probe()};
+ const loaded=()=>{methods.clear();identityBlocked=false;ready=clock=playing=false;position=duration=received=lastSample=0;seekPending=null;error=lastEvent="";emit();probe()};
  host.addEventListener("message",onMessage);
  frame.addEventListener?.("load",loaded);
  if(typeof host.setInterval==="function"&&provider!=="Player.js"){
-  timer=host.setInterval(probe,provider==="VidRift"?2000:1500);
+  if(["VidRift","FlixCloud"].includes(provider))timer=host.setInterval(probe,provider==="VidRift"?2000:1500);
   tick=host.setInterval(()=>{
    if(!lastSample)return;
    const age=(now()-lastSample)/1000;
-   if(age>12){if(clock){clock=false;playing=false;seekPending=null;emit()}return;}
+   if(age>12&&playing){if(clock){clock=false;playing=false;seekPending=null;emit()}return;}
    // Only interpolate VidRift's observed running clock, within its five-second reporting cadence.
-   if(provider==="VidRift"&&clock&&playing&&seekPending===null&&age<=5.5){
+   if(["VidRift","VidSrc.sh"].includes(provider)&&clock&&playing&&seekPending===null&&age<=5.5){
     const s=snapshot();s.position=Math.min(duration||Infinity,position+age*rate);onState(s);
    }
   },250);
  }
  return {snapshot,probe,command(command,value){
+  if(provider==="VidSrc.sh"&&controls()){
+   if(command==="play"||command==="pause")return send({player:true,action:command});
+   if(command==="seek"&&numeric(value))return send({player:true,action:"seek"+Math.round(Math.min(duration||value,value))});
+   if(command==="setRate"&&numeric(value)&&value>=.25&&value<=4)return send({player:true,action:"rate",value});
+  }
   if(provider==="VidRift"&&controls()){
    if(command==="seek"&&numeric(value)){seekPending=Math.min(duration||value,value);const target=seekPending;const ok=vidrift("resume",{currentTime:target});if(typeof host.setTimeout==="function")host.setTimeout(()=>{if(seekPending===target){seekPending=null;error="seek-unconfirmed";emit();probe()}},6500);return ok;}
    if(command==="play"||command==="pause")return vidrift(command);

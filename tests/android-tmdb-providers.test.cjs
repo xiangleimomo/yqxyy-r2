@@ -156,3 +156,29 @@ test('FlixCloud probes read-only time and does not invent control support',()=>{
  listeners.get('message')({source:frame.contentWindow,origin,data:{type:'time',currentTime:18,duration:120}});
  assert.equal(state.clock,true);assert.equal(state.position,18);assert.equal(b.command('seek',50),false);b.dispose();
 });
+
+test('VidRift ignores identity-free UI events, recovers from stale mismatch and keeps pause available',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:m=>sent.push(m)}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://embed.vidrift.net',b=create(frame,origin+'/embed/movie/14836',()=>{},host),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+ receive({type:'vidrift:progress',tmdbId:14836,mediaType:'movie',currentTime:45,duration:6024});assert.equal(b.snapshot().play,true);
+ receive({type:'vidrift:ui-hidden'});assert.equal(b.snapshot().play,true);
+ receive({type:'vidrift:state',tmdbId:999,mediaType:'movie',currentTime:2});assert.equal(b.snapshot().play,false);
+ receive({type:'vidrift:state',tmdbId:14836,mediaType:'movie',currentTime:46,paused:true});assert.equal(b.snapshot().play,true);assert.equal(b.snapshot().error,'');
+ assert.equal(b.command('play'),true);assert.equal(sent.at(-1).type,'vidrift:play');b.dispose();
+});
+test('VidSrc.sh uses documented event fields and commands only after verified title',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:m=>sent.push(m)}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://vidsrc.sh',b=create(frame,origin+'/embed/movie/14836',()=>{},host),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+ assert.equal(b.command('play'),false);
+ receive({type:'PLAYER_EVENT',data:{player_info:{tmdb:14836,mediaType:'movie'},player_status:'playing',player_progress:12,player_duration:6024}});
+ assert.equal(b.snapshot().position,12);assert.equal(b.snapshot().play,true);
+ b.command('pause');assert.deepEqual(sent.at(-1),{player:true,action:'pause'});
+ b.command('seek',33);assert.deepEqual(sent.at(-1),{player:true,action:'seek33'});
+ b.dispose();
+});
+test('VidLink uses documented progress events without inventing commands',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),listeners=new Map(),frame={contentWindow:{postMessage(){throw Error('unexpected command')}}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://vidlink.pro',b=create(frame,origin+'/movie/14836',()=>{},host);
+ listeners.get('message')({source:frame.contentWindow,origin,data:{type:'PLAYER_EVENT',data:{event:'timeupdate',currentTime:12,duration:6024,mtmdbId:14836,mediaType:'movie'}}});
+ assert.equal(b.snapshot().provider,'VidLink');assert.equal(b.snapshot().position,12);assert.equal(b.command('seek',30),false);b.dispose();
+});
