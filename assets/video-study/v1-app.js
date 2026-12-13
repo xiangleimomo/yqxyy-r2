@@ -62,10 +62,17 @@ function setupWebLocal(){
  const panel=$("webLocalPanel"),status=$("webLocalStatus"),connect=$("webLocalConnect"),cancel=$("webLocalCancel");
  if(!movieContext?.localImport||nativeBridge)return;
  panel.hidden=false;
- const mark="YQX_LOCAL_MEDIA_V1",resourceId=movieContext.movieResourceId;
+ const mark="YQX_LOCAL_MEDIA_V1",resourceId=movieContext.movieResourceId,sourcePage=movieContext.localSelected?.url||"",sourceLabel=movieContext.localSelected?.label||"授权直链";
+ const picker=$("webLocalPick"),open=$("webLocalOpen");
+ const candidates=movieContext.localCandidates||[];
+ $("webLocalPickLabel").hidden=!candidates.length;
+ candidates.forEach((s,n)=>{const o=document.createElement("option");o.value=String(n);o.textContent=s.label;picker.append(o);});
+ picker.value=String(movieContext.localIndex||0);
+ picker.onchange=()=>movieContext.chooseLocal(Number(picker.value));
+ if(sourcePage){open.href=sourcePage;open.textContent="打开 "+sourceLabel;}
  let pending=null,timer=0,accepted=false;
- const send=(kind,id)=>window.postMessage({mark,channel:"page",kind,id,resourceId,title:String(movieContext.meta?.title_zh||movieContext.meta?.title_en||resourceId).slice(0,120)},location.origin);
- const finish=()=>{clearTimeout(timer);pending=null;connect.disabled=false;cancel.hidden=true;};
+ const send=(kind,id)=>window.postMessage({mark,channel:"page",kind,id,resourceId,sourcePage,sourceLabel,title:String(movieContext.meta?.title_zh||movieContext.meta?.title_en||resourceId).slice(0,120)},location.origin);
+ const finish=()=>{clearTimeout(timer);pending=null;connect.disabled=false;cancel.hidden=true;open.hidden=true;picker.disabled=false;};
  connect.textContent=movieContext.localPlayback?"重新获取播放地址":"连接本地播放助手";
  status.textContent=movieContext.localPlayback?"已接收本地播放地址，播放是否成功以视频实际加载为准。":"本地动态直链 · 等待地址";
  connect.onclick=()=>{
@@ -74,7 +81,7 @@ function setupWebLocal(){
   if(!window.crypto?.getRandomValues){status.textContent="浏览器不支持安全会话";return;}
   accepted=false;
   pending=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
-  connect.disabled=true;cancel.hidden=false;
+  connect.disabled=true;cancel.hidden=false;picker.disabled=true;
   status.textContent="正在检测 Chrome 扩展…";
   send("prepare",pending);
   timer=setTimeout(()=>{if(pending){send("cancel",pending);finish();status.textContent="未检测到扩展。请安装或重新加载扩展，再刷新网页。"}},2500);
@@ -83,15 +90,15 @@ function setupWebLocal(){
  window.addEventListener("message",e=>{
   const d=e.data;if(e.source!==window||e.origin!==location.origin||d?.mark!==mark||d.channel!=="extension"||!pending||d.id!==pending||d.resourceId!==resourceId)return;
   if(d.kind==="prepared"){
-   clearTimeout(timer);status.textContent="扩展已连接。打开授权片源标签页，点击 Chrome 扩展图标并发送地址。";
+   clearTimeout(timer);status.textContent=sourcePage?"扩展已连接，请打开所选片源，在该标签页使用扩展读取并发送地址。":"扩展已连接，请打开授权片源标签页。";open.hidden=!sourcePage;
    timer=setTimeout(()=>{if(pending)send("cancel",pending);finish();status.textContent="连接已过期，请重新连接。"},600000);
   }else if(d.kind==="error"){finish();status.textContent="扩展连接失败："+String(d.message||"请重试").slice(0,160);}
-  else if(d.kind==="media"&&!accepted){
+  else if(d.kind==="media"&&!accepted&&d.sourcePage===sourcePage){
    let u;try{u=new URL(d.url);if(u.protocol!=="https:"||u.username||u.password||u.port||! /\.(m3u8|mp4)$/i.test(u.pathname))throw Error()}catch{finish();status.textContent="扩展返回的地址不合法。";return;}
    accepted=true;finish();
    if(running||VSAuto.active()){status.textContent="请结束跟读后重新获取播放地址。";return;}
    status.textContent="已接收地址，正在切换自建播放器…";
-   if(!movieContext.localImport({resourceId,url:u.href}))status.textContent="影片已切换，请重新连接。";
+   if(!movieContext.localImport({resourceId,sourcePage,url:u.href}))status.textContent="影片已切换，请重新连接。";
   }
  });
  window.addEventListener("pagehide",()=>{if(pending)send("cancel",pending);clearTimeout(timer);},{once:true});

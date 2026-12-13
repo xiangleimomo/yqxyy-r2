@@ -159,6 +159,22 @@ window.MovieClassroom = {
     }));
   },
 
+  // The local browser assistant uses the existing source pages as entry
+  // points, once per URL. It does not grant new media access or change Android.
+  localBrowserSources(movie,group){
+    const roster=this.browserProductionSources(movie,group);
+    const configured=roster&&roster.length?roster:[...(movie.embeddedSources||[]),...(movie.embedUrl?[{url:movie.embedUrl,label:movie.sourceLabel}]:[])];
+    const seen=new Set();
+    return configured.flatMap(s=>{
+      try{
+        const u=new URL(s.url);
+        if(u.protocol!=='https:'||u.username||u.password||u.port||seen.has(u.href))return [];
+        seen.add(u.href);
+        return [{url:u.href,label:String(s.label||'已配置片源').replace(/ · (原生播放器|WebView控制|专用接口)$/,""),englishDub:!!s.englishDub}];
+      }catch{return [];}
+    });
+  },
+
   providerSource(provider,metadata,automatic=false){
     const tmdb=Number(metadata.tmdb),tv=metadata.mediaType==='tv';
     if(!Number.isSafeInteger(tmdb)||tmdb<1)return null;
@@ -549,6 +565,9 @@ window.MovieClassroom = {
     const localWeb=desktopWeb&&!production&&!classicWeb;
     const localWaiting=localWeb&&(transportChoice==='local-wait'||sourceChoice==='primary'&&transportChoice==='auto');
     const localPlayback=localWeb&&transportChoice==='local-extension';
+    const localCandidates=localWeb?this.localBrowserSources(movie,group):[];
+    const localIndex=/^local-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(6)):0;
+    const localSelected=localCandidates[localIndex]||null;
     const directSources=production||browserDub?[]:movie.directSources||[];
     const embeddedAlternatives=production?productionSources:browserCurated?browserSources:movie.embeddedSources||[];
     let providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
@@ -589,7 +608,7 @@ window.MovieClassroom = {
     if(localPlayback){
       if(cloudSource?.resourceId!==resourceId)return;
       let u;try{u=new URL(cloudSource.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!/\.(m3u8|mp4)$/i.test(u.pathname))throw Error()}catch{return;}
-      movie={...movie,embedUrl:'',hlsUrl:u.href,backupHlsUrl:'',backupSources:[],playerMode:'local-extension',sourceLabel:'本地播放助手'};
+      movie={...movie,embedUrl:'',hlsUrl:u.href,backupHlsUrl:'',backupSources:[],playerMode:'local-extension',sourceLabel:localSelected?.label||'本地播放助手'};
     }
     if(transportChoice==='cloud'){
       if(!cloudSource||Number(movie.tmdbId||movie.directRuleMetadata?.tmdb_id)!==cloudSource.tmdbId)return;
@@ -634,10 +653,11 @@ window.MovieClassroom = {
     // Full films and formal lessons use one subtitle workspace. The existing
     // browser guard remains mandatory; Android native handoff stays separate.
     const webDirectRows=()=>directSources.map((s,n)=>({label:s.label,mode:"direct",group:"网页直链",selected:!localWaiting&&!localPlayback&&!embedded&&directIndex===n,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'direct-'+n,'auto').catch(()=>{});}}));
-    const localRows=()=>localWeb?[{label:'本地播放助手',mode:'local',group:'动态直链',selected:localWaiting||localPlayback,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'local','local-wait').catch(()=>{});}}]:[];
-    const localContext=()=>localWeb?{localWaiting,localPlayback,localImport:result=>{
-      if(generation!==this.generation||result?.resourceId!==resourceId)return false;
-      this.cleanup();this.renderWatch(app,id,'local','local-extension',{resourceId,url:result.url}).catch(()=>{});return true;
+    const chooseLocal=n=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'local-'+n,'local-wait').catch(()=>{});};
+    const localRows=()=>localWeb?(localCandidates.length?localCandidates.map((s,n)=>({label:s.label,mode:'local',group:'动态直链',selected:(localWaiting||localPlayback)&&n===localIndex,select:()=>chooseLocal(n)})):[{label:'授权直链导入',mode:'local',group:'动态直链',selected:localWaiting||localPlayback,select:()=>chooseLocal(0)}]):[];
+    const localContext=()=>localWeb?{localWaiting,localPlayback,localCandidates,localSelected,localIndex,chooseLocal,localImport:result=>{
+      if(generation!==this.generation||result?.resourceId!==resourceId||result.sourcePage!==(localSelected?.url||""))return false;
+      this.cleanup();this.renderWatch(app,id,'local-'+localIndex,'local-extension',{resourceId,url:result.url}).catch(()=>{});return true;
     }}:{};
     const webStudyRows=(current,observed)=>[...localRows(),...webDirectRows(),...modeSources(current,observed).filter(s=>s.mode!=="native").map(s=>({...s,mode:s.mode==="dub"?"dub":"embed",group:"第三方备用"}))];
     if(embedded&&sourceUrl&&!requestNativeHandoff&&!classicWeb&&(desktopWeb||/YQXYYAndroid\//i.test(navigator.userAgent||''))){

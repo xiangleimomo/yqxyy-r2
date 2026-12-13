@@ -8,6 +8,10 @@ $("authorized").onchange=update;$("url").oninput=update;
 // Runs only after the extension action grants activeTab for the chosen page.
 // Only direct URLs exposed by a visible media element or a publisher's
 // explicit HLS/MP4 declaration are accepted. No hidden-frame or request interception.
+function matchesSourcePage(actual,expected){
+ if(!expected)return true;
+ try{const a=new URL(actual),b=new URL(expected);return a.origin===b.origin&&a.pathname===b.pathname&&a.search===b.search}catch{return false}
+}
 function inspectMedia(){
  if(location.protocol!=="https:")return {error:"仅支持 HTTPS 授权片源。"};
  const videos=[...document.querySelectorAll("video")].filter(v=>{const r=v.getBoundingClientRect(),s=getComputedStyle(v);return r.width>=160&&r.height>=90&&s.visibility!=="hidden"&&s.display!=="none"&&!v.ended;});
@@ -28,6 +32,7 @@ $("scan").onclick=async()=>{
  try{
   const [tab]=await chrome.tabs.query({active:true,currentWindow:true});
   if(!Number.isInteger(tab?.id))throw Error("找不到当前标签页");
+  if(!matchesSourcePage(tab.url,pending.sourcePage))throw Error("请返回当前课程所选片源标签页；若片源跳转，请核对后使用其正式提供的授权直链。");
   const [r]=await chrome.scripting.executeScript({target:{tabId:tab.id},func:inspectMedia});
   if(!r?.result?.urls?.length)throw Error(r?.result?.error||"没有读取到可用地址");
   $("url").value=r.result.urls[0];say(r.result.urls.length>1?"检测到多个公开地址，已填入当前视频优先地址，请核对片源。":"读取成功，请核对影片版本后发送。");
@@ -43,4 +48,4 @@ $("send").onclick=async()=>{
   pending=null;$("url").value="";$("target").textContent="地址已发送";say("返回一起学英语标签页，查看播放器实际加载结果。");
  }catch(e){say(e.message||"发送失败");}finally{update()}
 };
-(async()=>{try{const r=await chrome.runtime.sendMessage({kind:"pending"});pending=r?.pending||null;$("target").textContent=pending?"当前课程："+pending.title+" · "+pending.resourceId:"尚未连接课程，请在一起学英语网页点击连接本地播放助手。";}catch{say("扩展初始化失败，请重新加载。")}update()})();
+(async()=>{try{const r=await chrome.runtime.sendMessage({kind:"pending"});pending=r?.pending||null;$("target").textContent=pending?"当前课程："+pending.title+" · "+(pending.sourceLabel||pending.resourceId):"尚未连接课程，请在一起学英语网页点击连接本地播放助手。";}catch{say("扩展初始化失败，请重新加载。")}update()})();

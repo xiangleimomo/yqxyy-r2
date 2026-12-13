@@ -11,7 +11,7 @@
    pending=null;try{await chrome.runtime.sendMessage({kind:"cancel",id:d.id});}catch{}return;
   }
   if(typeof d.resourceId!=="string"||!/^[A-Za-z0-9_.-]{1,160}$/.test(d.resourceId))return;
-  pending={id:d.id,resourceId:d.resourceId};
+  pending={id:d.id,resourceId:d.resourceId,sourcePage:typeof d.sourcePage==="string"?d.sourcePage:"",sourceLabel:String(d.sourceLabel||"").slice(0,120)};
   try{
    const result=await chrome.runtime.sendMessage({kind:"prepare",...pending,title:String(d.title||d.resourceId).slice(0,120)});
    if(pending?.id!==d.id)return;
@@ -19,8 +19,8 @@
   }catch{if(pending?.id===d.id)post("error",{message:"扩展已更新，请刷新页面"});}
  });
  chrome.runtime.onMessage.addListener((d,sender,reply)=>{
-  if(sender.id!==chrome.runtime.id||d?.kind!=="deliver"||!pending||pending.id!==d.id||pending.resourceId!==d.resourceId)return;
-  post("media",{url:d.url});pending=null;reply({ok:true});
+  if(sender.id!==chrome.runtime.id||d?.kind!=="deliver"||!pending||pending.id!==d.id||pending.resourceId!==d.resourceId||pending.sourcePage!==d.sourcePage)return;
+  post("media",{url:d.url,sourcePage:d.sourcePage});pending=null;reply({ok:true});
  });
  window.addEventListener("pagehide",()=>{if(pending)chrome.runtime.sendMessage({kind:"cancel",id:pending.id}).catch(()=>{});pending=null;},{once:true});
 })();

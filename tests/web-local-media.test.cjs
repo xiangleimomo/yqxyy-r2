@@ -23,3 +23,15 @@ test("web-only route opens direct study workspace and keeps lesson package",()=>
  assert.match(a,/d.id!==pending\|\|d.resourceId!==resourceId/);
  assert.match(a,/setupWebLocal\(\);/);
 });
+
+test("local browser choices reuse existing source roster, deduplicate only locally, and isolate DUB",()=>{
+ const m=read("js/movies.js"),context={window:{},navigator:{userAgent:"Chrome/120"},URL};
+ vm.runInNewContext(m,context);const app=context.window.MovieClassroom,group={dynamicCategory:"animated"},movie={id:"tmdb-movie-671",tmdbId:671,mediaType:"movie"};
+ const original=app.browserProductionSources(movie,group),local=app.localBrowserSources(movie,group);
+ assert.equal(original.length,18);assert.equal(local.length,13);assert.equal(new Set(local.map(s=>s.url)).size,13);
+ assert.deepEqual(Array.from(local.slice(0,2),s=>s.label.slice(0,2)),["26","09"]);
+ const dub=app.localBrowserSources({...movie,originalEmbedSources:[{label:"DUB HD-1",url:"https://example.test/dub1"},{label:"DUB HD-2",url:"https://example.test/dub2"}]},group);
+ assert.equal(dub.length,2);assert.equal(dub[0].label,"DUB HD-2");
+ assert.match(read(root+"worker.js"),/sourcePage:p.sourcePage,url/);
+ assert.match(read(root+"popup.js"),/matchesSourcePage\(tab.url,pending.sourcePage\)/);
+});

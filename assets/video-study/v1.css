@@ -342,3 +342,5 @@
 .web-local-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 #webLocalHelp{color:#68646f;display:block;font-size:12px}
 #app.study-landscape #webLocalPanel{display:none!important}
+
+#webLocalPickLabel:not([hidden]){display:flex;align-items:center;gap:8px;margin-top:8px;font-size:13px}#webLocalPick{flex:1;min-width:0;padding:7px;border:1px solid var(--line);border-radius:7px;background:white}#webLocalOpen:not([hidden]){display:inline-flex;align-items:center;padding:7px 10px;border:1px solid var(--line);border-radius:7px;color:var(--purple);text-decoration:none}
