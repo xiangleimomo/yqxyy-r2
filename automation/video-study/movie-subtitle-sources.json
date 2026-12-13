@@ -576,5 +576,56 @@
     "en_count": 1729,
     "zh_count": 1729,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb260514",
+    "episode_number": 1,
+    "segment_start_ms": 43920,
+    "segment_end_ms": 6092240,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-260514",
+    "course_id": "vs-tmdb-movie-260514-full-subtitle-source",
+    "task_id": "e24cebc7a1ebbd81bde30e9ef1e76fe1e891470ccebaa47f2ba77ebb67699662",
+    "source_sha256": "c8be44ddaa33c64d0fa2840406c3bcf3ae4a9604bd7674814aadbbbc4ef9373a",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "e24cebc7a1ebbd81bde30e9ef1e76fe1e891470ccebaa47f2ba77ebb67699662",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-260514-full-subtitle-source",
+        "title_zh": "赛车总动员3",
+        "title_en": "Cars 3",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg",
+        "duration_seconds": 6093,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-260514"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/sdvngptm.json",
+          "sha256": "4399184888d5be837249e9ec9f67f23d0533d99a5548025d531ba1d3062fc618",
+          "count": 1929
+        },
+        "zh": {
+          "url": "https://u.pone.rs/hdyliizn.json",
+          "sha256": "41c0b0c86e45ea3dcf6bdeeb88fae86fb4c0adaeeeb7e3079d03c965e8ab6193",
+          "count": 1929
+        }
+      }
+    },
+    "en_count": 1929,
+    "zh_count": 1929,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
