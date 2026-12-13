@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "478571f8dabb4a3273c518e886e3e11ea31f440108efad38368371b6f9e4bf87",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p899",
+      "title_zh": "为什么重复博弈可能带来合作？",
+      "title_en": "How to Outsmart the Prisoner’s Dilemma",
+      "category": "英语学习",
+      "cefr_hint": "C1",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 345,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=899",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 899
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ekahruwv.json",
+        "sha256": "f6e35d04c8ccfeec2be38e0a7094aebecd29a7985d1151ef9af7102c09556d43",
+        "count": 82
+      },
+      "zh": {
+        "url": "https://u.pone.rs/jrnlmdqc.json",
+        "sha256": "2a8c41973a6d9f71343a60f1b27af7bef565a21b8b594991ccc3cfdd76e751e2",
+        "count": 83
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "478571f8dabb4a3273c518e886e3e11ea31f440108efad38368371b6f9e4bf87",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p899",
+  "source_sha256": "686e7d6f706f71729a0fd276865fdfbef7698aa370f4416e22d011586e484a42",
+  "title_zh": "为什么重复博弈可能带来合作？",
+  "title_en": "How to Outsmart the Prisoner’s Dilemma",
+  "cefr": "C1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "rational",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "按理性和模型设定的收益作选择的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "rational"
+    },
+    {
+      "id": "w02",
+      "lemma": "dilemma",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "两难处境，两个选择各有难处",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "dilemma"
+    },
+    {
+      "id": "w03",
+      "lemma": "outcome",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "某个选择带来的结果",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00016",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "surface": "outcomes"
+    },
+    {
+      "id": "w04",
+      "lemma": "strategy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一套用来指导选择的规则",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00031",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "surface": "strategy"
+    },
+    {
+      "id": "w05",
+      "lemma": "deviate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "偏离原先的选择或规则",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "deviating"
+    },
+    {
+      "id": "w06",
+      "lemma": "cooperate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "合作",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "cooperate"
+    },
+    {
+      "id": "w07",
+      "lemma": "discount",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "降低未来结果在当前决策里的权重",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "discount"
+    },
+    {
+      "id": "w08",
+      "lemma": "series",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "级数；一串数值相加形成的表达",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00068",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "surface": "series"
+    },
+    {
+      "id": "w09",
+      "lemma": "optimal",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "在给定条件下最优的；临界值时也可能并列最优",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00072",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "surface": "optimal"
+    },
+    {
+      "id": "w10",
+      "lemma": "incentive",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "促使作某种选择的激励、诱因",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00078",
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "surface": "incentives"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "explanation_zh": "is called 用被动语态说明这种情境叫什么。",
+      "pattern": "主语 + is + 过去分词"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "explanation_zh": "agree 后可接 to 加原形，表示同意采用一种做法。",
+      "pattern": "agree + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "dilemma",
+          "zh": "两难处境，两个选择各有难处"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "outcome",
+          "zh": "某个选择带来的结果"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "strategy",
+          "zh": "一套用来指导选择的规则"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "incentive",
+          "zh": "促使作某种选择的激励、诱因"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“map the outcomes” 在这段分析中具体是做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "确认整个游戏只有一个选择"
+        },
+        {
+          "id": "B",
+          "text": "把每组选择对应的结果列成表"
+        },
+        {
+          "id": "C",
+          "text": "猜主持人会怎么做"
+        },
+        {
+          "id": "D",
+          "text": "只看双方最满意的一格"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "outcome 指选择带来的结果，表格帮助系统地比较结果。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "在片中的模型里，δ 正好等于三分之一时，哪个说法最准确？",
+      "options": [
+        {
+          "id": "A",
+          "text": "现实中所有人肯定永久合作"
+        },
+        {
+          "id": "B",
+          "text": "双方每一轮的选择都相同"
+        },
+        {
+          "id": "C",
+          "text": "在给定规则下，两种策略的比较收益相等"
+        },
+        {
+          "id": "D",
+          "text": "δ 大于零就一定要合作"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "三分之一是让两种收益表达式相等的阈值。在此点，合作不比另一种策略差，但没有严格优势。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使人更愿意作出某种选择的因素"
+        },
+        {
+          "id": "B",
+          "text": "比赛已经结束后的报告"
+        },
+        {
+          "id": "C",
+          "text": "无限重复的次数"
+        },
+        {
+          "id": "D",
+          "text": "两人在现实中的性格"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "incentive 指诱因或激励。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00078"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "incentive",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "statistics"
+        },
+        {
+          "id": "B",
+          "text": "structure"
+        },
+        {
+          "id": "C",
+          "text": "strategy"
+        },
+        {
+          "id": "D",
+          "text": "struggle"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "听到 strategy，表示指导选择的策略。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Their strategy to unconditionally\nsacrifice their companion",
+        "answer": "strategy",
+        "start_char": 6,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 123350,
+        "end_ms": 127590
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "serious"
+        },
+        {
+          "id": "B",
+          "text": "series"
+        },
+        {
+          "id": "C",
+          "text": "scenes"
+        },
+        {
+          "id": "D",
+          "text": "seasons"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "infinite series 指无穷级数，累加每期的收益。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "by writing the infinite series\nthat represents each strategy,",
+        "answer": "series",
+        "start_char": 24,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 262900,
+        "end_ms": 267140
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：The two teams agreed to ___ on a shared project.",
+      "options": [
+        {
+          "id": "A",
+          "text": "deviate"
+        },
+        {
+          "id": "B",
+          "text": "stroll"
+        },
+        {
+          "id": "C",
+          "text": "cooperate"
+        },
+        {
+          "id": "D",
+          "text": "erode"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "cooperate on a project 是共同完成一个项目。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "This situation is ___ a social dilemma.",
+      "options": [
+        {
+          "id": "A",
+          "text": "calling"
+        },
+        {
+          "id": "B",
+          "text": "call"
+        },
+        {
+          "id": "C",
+          "text": "called"
+        },
+        {
+          "id": "D",
+          "text": "calls"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "situation 是被命名的对象，is 后接过去分词 called。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Both teams agreed ___ the same rules the next time they played.",
+      "options": [
+        {
+          "id": "A",
+          "text": "following"
+        },
+        {
+          "id": "B",
+          "text": "follow"
+        },
+        {
+          "id": "C",
+          "text": "followed"
+        },
+        {
+          "id": "D",
+          "text": "to follow"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "agree to do 表示同意去做某事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": [
+        "L2-16"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "rational：按理性和模型设定的收益作选择的。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "rational",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "rational",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 rational 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按理性和模型设定的收益作选择的"
+        },
+        {
+          "id": "B",
+          "text": "两难处境，两个选择各有难处"
+        },
+        {
+          "id": "C",
+          "text": "某个选择带来的结果"
+        },
+        {
+          "id": "D",
+          "text": "一套用来指导选择的规则"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "rational：按理性和模型设定的收益作选择的。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "两个完全按理性作判断的姜饼人，脆脆和软软，",
+    "cue_00002": "正在散步时，被一只狐狸捉住了。",
+    "cue_00003": "狐狸见他们那么开心，便决定",
+    "cue_00004": "不直接把他们吃掉，",
+    "cue_00005": "而拿一个残酷的两难题考验他们的友谊。［以下为虚构的博弈模型。］",
+    "cue_00006": "他要分别问两个姜饼人，选择放过对方，还是牺牲对方。",
+    "cue_00007": "两人可以商量，",
+    "cue_00008": "但必须等彼此都不能再改答案，才知道对方选了什么。",
+    "cue_00009": "如果两人都放过对方，狐狸就各吃掉他们一条胳膊或腿；",
+    "cue_00010": "如果一人放过对方，另一人却选择牺牲对方，",
+    "cue_00011": "作出放过选择的一方就会被整个吃掉，",
+    "cue_00012": "而背弃同伴的一方能完整无损地跑掉。",
+    "cue_00013": "如果两人都选牺牲对方，狐狸就各吃掉他们三条胳膊或腿。",
+    "cue_00014": "在博弈论中，这个情境叫作“囚徒困境”。",
+    "cue_00015": "要理解这两个姜饼人按理性会怎么选，",
+    "cue_00016": "可以把每个决定的结果列出来。",
+    "cue_00017": "每一行代表脆脆的一个选择，每一列代表软软的一个选择。",
+    "cue_00018": "每个格子里的数字，",
+    "cue_00019": "代表相应选择带来的结果，",
+    "cue_00020": "这个模型用各自剩余的胳膊和腿的总数来计分。",
+    "cue_00021": "那么，你觉得他们的友谊能撑过这一局吗？",
+    "cue_00022": "先考虑软软的选择。",
+    "cue_00023": "如果脆脆选择放过他，软软牺牲对方就能毫发无损地离开。",
+    "cue_00024": "但是，如果脆脆选择牺牲他，",
+    "cue_00025": "软软也选牺牲对方的话，就至少还能留下一条胳膊或腿。",
+    "cue_00026": "无论脆脆怎么决定，",
+    "cue_00027": "软软选牺牲对方都能得到更好的本轮结果。",
+    "cue_00028": "脆脆也是一样。",
+    "cue_00029": "这就是一次性囚徒困境的常见结论：",
+    "cue_00030": "两个角色都会背弃对方。",
+    "cue_00031": "不论对方怎么选，他们都选择牺牲同伴，",
+    "cue_00032": "这就构成博弈论所说的“纳什均衡”：",
+    "cue_00033": "两人中任何一方单独改变自己的决定，都不能获得更好的结果。",
+    "cue_00034": "脆脆和软软于是照此行动。",
+    "cue_00035": "得意的狐狸吃了一肚子姜饼就走了，",
+    "cue_00036": "留下两个曾经的朋友，各自仅剩一条腿。",
+    "cue_00037": "一般来说，故事到这里就结束了，",
+    "cue_00038": "但有位巫师恰好看见了整个经过。",
+    "cue_00039": "他告诉脆脆和软软，既然他们背弃了对方，",
+    "cue_00040": "他们就得在余生里反复面对这个难题，",
+    "cue_00041": "每次日出，两人都从完整的四肢开始新一局。",
+    "cue_00042": "现在情况又如何？",
+    "cue_00043": "这叫无限重复囚徒困境。重复会改变博弈。",
+    "cue_00044": "因为两个姜饼人现在可以用以后的选择，",
+    "cue_00045": "来影响当前这一轮的选择。",
+    "cue_00046": "设想一种策略：双方同意每天都放过对方。",
+    "cue_00047": "如果某一方有一天选择背离，",
+    "cue_00048": "另一方就会从此一直选择背离。［这是模型中指定的反应，不是现实建议。］",
+    "cue_00049": "这样足以让这两个会思考的姜饼人",
+    "cue_00050": "同意合作吗？",
+    "cue_00051": "要判断这一点，还得把另一个因素算进去：",
+    "cue_00052": "两个姜饼人对未来的在意程度，",
+    "cue_00053": "很可能没有对现在那么高。",
+    "cue_00054": "也就是说，他们会把未来的结果",
+    "cue_00055": "按某个比例打个折，",
+    "cue_00056": "我们把这个比例叫作 δ。",
+    "cue_00057": "有点像通胀会让同样的钱将来没那么值钱。［这里只是类比。］",
+    "cue_00058": "如果 δ 等于二分之一，",
+    "cue_00059": "在第一天看来，第二天的结果价值是第一天的二分之一，",
+    "cue_00060": "第三天的则是四分之一，依此类推。",
+    "cue_00061": "δ 等于零，意味着未来的结果对他们完全不重要，",
+    "cue_00062": "他们就会永远重复起初双方都背离的选择。",
+    "cue_00063": "但是，当 δ 接近一时，他们非常看重未来，",
+    "cue_00064": "就会想避免每天都承受背离带来的损失，",
+    "cue_00065": "在模型里，这会支持两人选择放过对方。",
+    "cue_00066": "在两端之间的某一点，两种选择也许都行。",
+    "cue_00067": "我们可以算出那个点在哪里：",
+    "cue_00068": "写出代表两种策略各自收益的无穷级数，",
+    "cue_00069": "让二者相等，再求出 δ。",
+    "cue_00070": "算出的临界值是三分之一。只要脆脆和软软对明天的重视程度",
+    "cue_00071": "至少达到对今天的三分之一，",
+    "cue_00072": "在这些假设下，一直合作就不比背离差。［正好等于阈值时，两者收益相同。］",
+    "cue_00073": "这种分析并不只出现在饼干和巫师的故事里；",
+    "cue_00074": "现实中也可用类似思路来理解一些情况，",
+    "cue_00075": "例如贸易谈判或国际政治。",
+    "cue_00076": "从理性决策模型来看，领导者必须考虑，",
+    "cue_00077": "今天的选择可能影响对手明天的行动。",
+    "cue_00078": "自利可能带来短期优势，但有合适的激励时，",
+    "cue_00079": "在这个数学模型的假设下，和平合作不仅可能，而且可以成为较好的选择。",
+    "cue_00080": "至于两个姜饼人嘛，余生或许还是会“碎屑”不断，",
+    "cue_00081": "但只要肯为了信任对方冒一点风险，",
+    "cue_00082": "他们的友谊就不会再“半生不熟”。［结尾用饼干词汇和惯用语作双关。］"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 899,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "rational",
+        "cefr": "B2",
+        "ipa": "/ˈræʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "按理性和模型设定的收益作选择的",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "rational"
+      },
+      {
+        "lemma": "stroll",
+        "cefr": "B2",
+        "ipa": "/stroʊl/",
+        "pos": "v.",
+        "meaning_zh": "悠闲地走、散步",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "strolling"
+      },
+      {
+        "lemma": "dilemma",
+        "cefr": "B2",
+        "ipa": "/dɪˈlemə/",
+        "pos": "n.",
+        "meaning_zh": "两难处境，两个选择各有难处",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "dilemma"
+      },
+      {
+        "lemma": "opt",
+        "cefr": "C1",
+        "ipa": "/ɑpt/",
+        "pos": "v.",
+        "meaning_zh": "选择某种做法",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "opt"
+      },
+      {
+        "lemma": "spare",
+        "cefr": "B2",
+        "ipa": "/sper/",
+        "pos": "v.",
+        "meaning_zh": "放过；在模型里对应选择合作",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Spare"
+      },
+      {
+        "lemma": "sacrifice",
+        "cefr": "B2",
+        "ipa": "/ˈsækrəfaɪs/",
+        "pos": "v.",
+        "meaning_zh": "牺牲；本课中是虚构选择名称",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Sacrifice"
+      },
+      {
+        "lemma": "intact",
+        "cefr": "C1",
+        "ipa": "/ɪnˈtækt/",
+        "pos": "adj.",
+        "meaning_zh": "完好无损的",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "intact"
+      },
+      {
+        "lemma": "scenario",
+        "cefr": "B2",
+        "ipa": "/səˈnerioʊ/",
+        "pos": "n.",
+        "meaning_zh": "设定的情况",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "scenario"
+      },
+      {
+        "lemma": "rationality",
+        "cefr": "C1",
+        "ipa": "/ˌræʃəˈnæləti/",
+        "pos": "n.",
+        "meaning_zh": "理性；以所设目标作判断的能力或性质",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "rationality"
+      },
+      {
+        "lemma": "map",
+        "cefr": "B2",
+        "ipa": "/mæp/",
+        "pos": "v.",
+        "meaning_zh": "列出对应关系；此处把选择与给分结果列成表",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "map"
+      },
+      {
+        "lemma": "outcome",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtkʌm/",
+        "pos": "n.",
+        "meaning_zh": "某个选择带来的结果",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "outcomes"
+      },
+      {
+        "lemma": "row",
+        "cefr": "A2",
+        "ipa": "/roʊ/",
+        "pos": "n.",
+        "meaning_zh": "横排，表格的行",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "rows"
+      },
+      {
+        "lemma": "column",
+        "cefr": "B1",
+        "ipa": "/ˈkɑləm/",
+        "pos": "n.",
+        "meaning_zh": "竖列",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "columns"
+      },
+      {
+        "lemma": "cell",
+        "cefr": "B1",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "表格中的一格；这里不是细胞",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "cell"
+      },
+      {
+        "lemma": "decide",
+        "cefr": "A1",
+        "ipa": "/dɪˈsaɪd/",
+        "pos": "v.",
+        "meaning_zh": "作决定",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "decides"
+      },
+      {
+        "lemma": "conclusion",
+        "cefr": "B1",
+        "ipa": "/kənˈkluːʒən/",
+        "pos": "n.",
+        "meaning_zh": "根据推理得出的结论",
+        "cue_ids": [
+          "cue_00029"
+        ],
+        "surface": "conclusion"
+      },
+      {
+        "lemma": "betray",
+        "cefr": "B2",
+        "ipa": "/bɪˈtreɪ/",
+        "pos": "v.",
+        "meaning_zh": "背弃、辜负对方；此处描述角色选择",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "betray"
+      },
+      {
+        "lemma": "strategy",
+        "cefr": "B1",
+        "ipa": "/ˈstrætədʒi/",
+        "pos": "n.",
+        "meaning_zh": "一套用来指导选择的规则",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "strategy"
+      },
+      {
+        "lemma": "unconditionally",
+        "cefr": "C1",
+        "ipa": "/ˌʌnkənˈdɪʃənəli/",
+        "pos": "adv.",
+        "meaning_zh": "不受条件限制，无论对方怎么选",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "unconditionally"
+      },
+      {
+        "lemma": "equilibrium",
+        "cefr": "C1",
+        "ipa": "/ˌiːkwəˈlɪbriəm/",
+        "pos": "n.",
+        "meaning_zh": "均衡；本段是双方各自都没动力单独换策略的组合",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "Equilibrium"
+      },
+      {
+        "lemma": "deviate",
+        "cefr": "C1",
+        "ipa": "/ˈdiːvieɪt/",
+        "pos": "v.",
+        "meaning_zh": "偏离原先的选择或规则",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "deviating"
+      },
+      {
+        "lemma": "accordingly",
+        "cefr": "C1",
+        "ipa": "/əˈkɔrdɪŋli/",
+        "pos": "adv.",
+        "meaning_zh": "照此、据此",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "accordingly"
+      },
+      {
+        "lemma": "smug",
+        "cefr": "C1",
+        "ipa": "/smʌɡ/",
+        "pos": "adj.",
+        "meaning_zh": "洋洋自得的",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "smug"
+      },
+      {
+        "lemma": "unfold",
+        "cefr": "B2",
+        "ipa": "/ʌnˈfoʊld/",
+        "pos": "v.",
+        "meaning_zh": "逐步发生、展开",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "unfold"
+      },
+      {
+        "lemma": "infinite",
+        "cefr": "B2",
+        "ipa": "/ˈɪnfənət/",
+        "pos": "adj.",
+        "meaning_zh": "无限的，没有规定最后一轮",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "Infinite"
+      },
+      {
+        "lemma": "retaliate",
+        "cefr": "C1",
+        "ipa": "/rɪˈtælieɪt/",
+        "pos": "v.",
+        "meaning_zh": "对先前行为作出报复性回应；此处仅描述模型",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "retaliate"
+      },
+      {
+        "lemma": "eternity",
+        "cefr": "C1",
+        "ipa": "/ɪˈtɜrnəti/",
+        "pos": "n.",
+        "meaning_zh": "无限长的时间",
+        "cue_ids": [
+          "cue_00048"
+        ],
+        "surface": "eternity"
+      },
+      {
+        "lemma": "sentient",
+        "cefr": "C2",
+        "ipa": "/ˈsenʃənt/",
+        "pos": "adj.",
+        "meaning_zh": "有感知的；这里幽默地形容能思考的饼干角色",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "sentient"
+      },
+      {
+        "lemma": "cooperate",
+        "cefr": "B2",
+        "ipa": "/koʊˈɑpəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "合作",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "cooperate"
+      },
+      {
+        "lemma": "consideration",
+        "cefr": "B2",
+        "ipa": "/kənˌsɪdəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "要考虑的因素",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "consideration"
+      },
+      {
+        "lemma": "discount",
+        "cefr": "C1",
+        "ipa": "/dɪˈskaʊnt/",
+        "pos": "v.",
+        "meaning_zh": "降低未来结果在当前决策里的权重",
+        "cue_ids": [
+          "cue_00054"
+        ],
+        "surface": "discount"
+      },
+      {
+        "lemma": "delta",
+        "cefr": "C1",
+        "ipa": "/ˈdeltə/",
+        "pos": "n.",
+        "meaning_zh": "希腊字母 δ；片中用于记折扣因子",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "delta"
+      },
+      {
+        "lemma": "inflation",
+        "cefr": "B2",
+        "ipa": "/ɪnˈfleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "通货膨胀；此处只用作理解折扣的类比",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "inflation"
+      },
+      {
+        "lemma": "erode",
+        "cefr": "C1",
+        "ipa": "/ɪˈroʊd/",
+        "pos": "v.",
+        "meaning_zh": "逐渐削弱、减少",
+        "cue_ids": [
+          "cue_00057"
+        ],
+        "surface": "eroding"
+      },
+      {
+        "lemma": "approach",
+        "cefr": "B2",
+        "ipa": "/əˈproʊtʃ/",
+        "pos": "v.",
+        "meaning_zh": "越来越接近某个数值",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "approaches"
+      },
+      {
+        "lemma": "series",
+        "cefr": "B2",
+        "ipa": "/ˈsɪriːz/",
+        "pos": "n.",
+        "meaning_zh": "级数；一串数值相加形成的表达",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "series"
+      },
+      {
+        "lemma": "yield",
+        "cefr": "C1",
+        "ipa": "/jiːld/",
+        "pos": "v.",
+        "meaning_zh": "得出、产生一个结果",
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "surface": "yields"
+      },
+      {
+        "lemma": "optimal",
+        "cefr": "C1",
+        "ipa": "/ˈɑptəməl/",
+        "pos": "adj.",
+        "meaning_zh": "在给定条件下最优的；临界值时也可能并列最优",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "optimal"
+      },
+      {
+        "lemma": "negotiation",
+        "cefr": "B2",
+        "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "协商、谈判",
+        "cue_ids": [
+          "cue_00075"
+        ],
+        "surface": "negotiations"
+      },
+      {
+        "lemma": "adversary",
+        "cefr": "C1",
+        "ipa": "/ˈædvərseri/",
+        "pos": "n.",
+        "meaning_zh": "利益相对的对方、对手",
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "surface": "adversaries"
+      },
+      {
+        "lemma": "incentive",
+        "cefr": "B2",
+        "ipa": "/ɪnˈsentɪv/",
+        "pos": "n.",
+        "meaning_zh": "促使作某种选择的激励、诱因",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "incentives"
+      },
+      {
+        "lemma": "demonstrably",
+        "cefr": "C1",
+        "ipa": "/dɪˈmɑnstrəbli/",
+        "pos": "adv.",
+        "meaning_zh": "在给定假设下可证明地",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "demonstrably"
+      },
+      {
+        "lemma": "half-baked",
+        "cefr": "C1",
+        "ipa": "/ˌhæf ˈbeɪkt/",
+        "pos": "adj.",
+        "meaning_zh": "考虑不周的、不成熟的；与故事里烘烤的字面义双关",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "half-baked"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "put something to the test",
+        "school_level": "高中",
+        "explanation_zh": "检验某件事情是否经得起考验。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "put their friendship to the test"
+      },
+      {
+        "expression": "opt to do",
+        "school_level": "高中",
+        "explanation_zh": "在备选做法中选择做某事。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "opt to Spare"
+      },
+      {
+        "expression": "lock in a decision",
+        "school_level": "高中",
+        "explanation_zh": "把选择敲定，不再更改。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "decisions are locked in"
+      },
+      {
+        "expression": "game theory",
+        "school_level": "高中",
+        "explanation_zh": "博弈论，研究多方选择怎样相互影响。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "game theory"
+      },
+      {
+        "expression": "Prisoner's Dilemma",
+        "school_level": "拓展",
+        "explanation_zh": "囚徒困境：各自的单轮诱因可能造成双方都较不理想的结果。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "Prisoner's Dilemma"
+      },
+      {
+        "expression": "map the outcomes",
+        "school_level": "高中",
+        "explanation_zh": "列出每种决定的可能结果。",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "map the outcomes of each decision"
+      },
+      {
+        "expression": "as measured in",
+        "school_level": "高中",
+        "explanation_zh": "说明用什么量来衡量。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "as measured in the number"
+      },
+      {
+        "expression": "run away scot-free",
+        "school_level": "拓展",
+        "explanation_zh": "毫无损失地脱身、未受惩罚；是虚构叙事里的用语。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "run away scot-free"
+      },
+      {
+        "expression": "no matter what",
+        "school_level": "初中",
+        "explanation_zh": "无论对方怎样选。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "No matter what Crispy decides"
+      },
+      {
+        "expression": "Nash equilibrium",
+        "school_level": "拓展",
+        "explanation_zh": "其他人不变时，没有任何一方仅改变自己的选择就能提高收益。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "Nash Equilibrium"
+      },
+      {
+        "expression": "deviate from",
+        "school_level": "高中",
+        "explanation_zh": "偏离已经说过的选择或规则。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "deviating from it"
+      },
+      {
+        "expression": "watch something unfold",
+        "school_level": "高中",
+        "explanation_zh": "看着整件事发展展开。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "watching the whole mess unfold"
+      },
+      {
+        "expression": "for the rest of one's life",
+        "school_level": "初中",
+        "explanation_zh": "在余下的一生里。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "for the rest of their lives"
+      },
+      {
+        "expression": "a game changer",
+        "school_level": "高中",
+        "explanation_zh": "足以改变局面的因素；这里实际发生在博弈模型中。",
+        "cue_ids": [
+          "cue_00043"
+        ],
+        "surface": "game changer"
+      },
+      {
+        "expression": "bargaining chips",
+        "school_level": "拓展",
+        "explanation_zh": "谈判筹码；这里比喻未来的选择会影响这一轮。",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "bargaining chips"
+      },
+      {
+        "expression": "factor in",
+        "school_level": "高中",
+        "explanation_zh": "把另一个因素纳入考虑。",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "factor in another consideration"
+      },
+      {
+        "expression": "and so on",
+        "school_level": "初中",
+        "explanation_zh": "依此类推，说明还有遵循规律的项。",
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "surface": "and so on"
+      },
+      {
+        "expression": "not care at all",
+        "school_level": "初中",
+        "explanation_zh": "一点也不在意；所指为模型里的未来收益。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "don't care about their future limbs at all"
+      },
+      {
+        "expression": "go either way",
+        "school_level": "高中",
+        "explanation_zh": "两种选择都有可能。",
+        "cue_ids": [
+          "cue_00066"
+        ],
+        "surface": "go either way"
+      },
+      {
+        "expression": "set them equal",
+        "school_level": "高中",
+        "explanation_zh": "让两个表达式相等；用来找到临界点。",
+        "cue_ids": [
+          "cue_00069"
+        ],
+        "surface": "setting them equal to each other"
+      },
+      {
+        "expression": "at least a third as much as",
+        "school_level": "高中",
+        "explanation_zh": "至少是作比较的量的三分之一，包含等号。",
+        "cue_ids": [
+          "cue_00070",
+          "cue_00071"
+        ],
+        "surface": "at least 1/3 as much as today"
+      },
+      {
+        "expression": "not unique to",
+        "school_level": "高中",
+        "explanation_zh": "不是某个对象独有的情况。",
+        "cue_ids": [
+          "cue_00073"
+        ],
+        "surface": "isn't unique to"
+      },
+      {
+        "expression": "win out in the short term",
+        "school_level": "高中",
+        "explanation_zh": "短期内占优势，不代表长期优势。",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "win out in the short-term"
+      },
+      {
+        "expression": "as for",
+        "school_level": "初中",
+        "explanation_zh": "至于……，切换到新话题。",
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "surface": "As for the gingerbread men"
+      },
+      {
+        "expression": "go out on a limb",
+        "school_level": "拓展",
+        "explanation_zh": "冒险支持或信任；故事里也借用 limb 的字面意思做双关。",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "go out on a limb"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在分词短语说明原因",
+        "school_level": "高中",
+        "explanation_zh": "Seeing…交代狐狸为什么作出随后这个决定。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Seeing how happy they are"
+      },
+      {
+        "point_name": "instead of 后用动名词",
+        "school_level": "初中",
+        "explanation_zh": "instead of 表不做某一件事，eating 用动名词。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "instead of simply eating them"
+      },
+      {
+        "point_name": "whether 后作选择问句",
+        "school_level": "高中",
+        "explanation_zh": "whether 引导各自会选什么，he'd 是 he would。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "whether he'd opt to Spare or Sacrifice"
+      },
+      {
+        "point_name": "neither 作主语",
+        "school_level": "高中",
+        "explanation_zh": "neither 指两个角色都不知道，后面用 will know。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "neither will know what the other chose"
+      },
+      {
+        "point_name": "until 加被动说明时间界线",
+        "school_level": "高中",
+        "explanation_zh": "必须到决定被锁定之后；are locked in 为一般现在时被动。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "until their decisions are locked in"
+      },
+      {
+        "point_name": "if 加一般现在时说题设后果",
+        "school_level": "初中",
+        "explanation_zh": "if 从句说两方选什么，主句用 will 给定模型结果。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "If both choose to spare the other, the fox will eat"
+      },
+      {
+        "point_name": "一般现在时被动命名",
+        "school_level": "初中",
+        "explanation_zh": "is called 表某种情况叫作什么。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "this scenario is called"
+      },
+      {
+        "point_name": "不定式说明建模目的",
+        "school_level": "初中",
+        "explanation_zh": "To figure out 提出要做分析的原因，主句说可用怎样的方法。",
+        "cue_ids": [
+          "cue_00015",
+          "cue_00016"
+        ],
+        "surface": "To figure out how these gingerbread men will act in their perfect rationality, we can map"
+      },
+      {
+        "point_name": "行列主语加对应关系",
+        "school_level": "初中",
+        "explanation_zh": "rows 和 columns 为复数，分别对应两个人的选择。",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "The rows represent Crispy’s choices, and the columns are Chewy’s"
+      },
+      {
+        "point_name": "no matter what 表不受条件限制",
+        "school_level": "高中",
+        "explanation_zh": "what 指无论作出什么决定，主句结论不变。",
+        "cue_ids": [
+          "cue_00026"
+        ],
+        "surface": "No matter what Crispy decides"
+      },
+      {
+        "point_name": "by 加动名词说明方式",
+        "school_level": "初中",
+        "explanation_zh": "by deviating 说明靠哪种变化尝试增加收益。",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "can gain by deviating from it"
+      },
+      {
+        "point_name": "happen to + 不定式",
+        "school_level": "初中",
+        "explanation_zh": "happened to be watching 表碰巧当时看见。",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "happened to be watching"
+      },
+      {
+        "point_name": "被动结构 be doomed to",
+        "school_level": "高中",
+        "explanation_zh": "be doomed to 表在虚构故事里注定要反复做同一件事。",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "they’re doomed to repeat"
+      },
+      {
+        "point_name": "agree to + 动词原形",
+        "school_level": "初中",
+        "explanation_zh": "agree to spare 表达双方同意的选择。",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "both agree to spare each other"
+      },
+      {
+        "point_name": "enough to get someone to do",
+        "school_level": "高中",
+        "explanation_zh": "enough 后用不定式说明这样的条件是否足以带来同意。",
+        "cue_ids": [
+          "cue_00049",
+          "cue_00050"
+        ],
+        "surface": "enough to get these poor sentient baked goods to agree"
+      },
+      {
+        "point_name": "less than 表程度的比较",
+        "school_level": "初中",
+        "explanation_zh": "less than 比较对未来和现在的在意程度。",
+        "cue_ids": [
+          "cue_00052",
+          "cue_00053"
+        ],
+        "surface": "care about the future less than they care about the present"
+      },
+      {
+        "point_name": "which 补充变量的称呼",
+        "school_level": "高中",
+        "explanation_zh": "逗号后的 which 指上一条的 some number。",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "which we’ll call delta"
+      },
+      {
+        "point_name": "that 从句解释数字含义",
+        "school_level": "高中",
+        "explanation_zh": "means 后接 that，从句说明零代表的情况。",
+        "cue_ids": [
+          "cue_00061"
+        ],
+        "surface": "A delta of 0 means that they don’t care"
+      },
+      {
+        "point_name": "as 给出连续变化条件",
+        "school_level": "高中",
+        "explanation_zh": "as 表 δ 逐渐接近某值，讨论接下来模型会怎样。",
+        "cue_ids": [
+          "cue_00063"
+        ],
+        "surface": "as delta approaches 1"
+      },
+      {
+        "point_name": "where 引导嵌入式疑问",
+        "school_level": "高中",
+        "explanation_zh": "where 后接 that point is 的陈述语序。",
+        "cue_ids": [
+          "cue_00067"
+        ],
+        "surface": "find out where that point is"
+      },
+      {
+        "point_name": "多个动名词并列说明方法",
+        "school_level": "高中",
+        "explanation_zh": "writing、setting 和 solving 共用前一条的 by，表示三步推理。",
+        "cue_ids": [
+          "cue_00068",
+          "cue_00069"
+        ],
+        "surface": "writing the infinite series that represents each strategy, setting them equal to each other, and solving for delta"
+      },
+      {
+        "point_name": "as long as 表条件",
+        "school_level": "高中",
+        "explanation_zh": "as long as 引出合作成为最优选项之一的条件，而不是时间长短。",
+        "cue_ids": [
+          "cue_00070",
+          "cue_00071"
+        ],
+        "surface": "as long as Crispy and Chewy care about tomorrow at least 1/3 as much as today"
+      },
+      {
+        "point_name": "不定式说明何为最优",
+        "school_level": "高中",
+        "explanation_zh": "to spare and cooperate 说明模型认为怎样做更合适。",
+        "cue_ids": [
+          "cue_00072"
+        ],
+        "surface": "it’s optimal for them to spare and cooperate forever"
+      },
+      {
+        "point_name": "but 转折加 not only but",
+        "school_level": "高中",
+        "explanation_zh": "前半承认短期诱因，后半说明在给定条件下长期合作的可能与模型收益。",
+        "cue_ids": [
+          "cue_00078",
+          "cue_00079"
+        ],
+        "surface": "but with the proper incentives, peaceful cooperation is not only possible, but demonstrably and mathematically ideal"
+      }
+    ]
+  }
+}
