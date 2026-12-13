@@ -768,5 +768,467 @@
         "end_char": 19
       }
     ]
+  },
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-film-tmdb9806-ep20/0bf632fa931cf3c5fc7d/course.json",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "later",
+        "cefr": "A1",
+        "ipa": "/ˈleɪ.t̬ɚ/",
+        "pos": "adv.",
+        "meaning_zh": "后来；在一段时间之后",
+        "surface": "LATER",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "cheerleader",
+        "cefr": "B2",
+        "ipa": "/ˈtʃɪrˌliː.dɚ/",
+        "pos": "n.",
+        "meaning_zh": "啦啦队员；带领观众为队伍加油的人",
+        "surface": "cheerleaders",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "track",
+        "cefr": "A2",
+        "ipa": "/træk/",
+        "pos": "n.",
+        "meaning_zh": "跑道；此处 track meet 中指田径项目",
+        "surface": "track",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "meet",
+        "cefr": "B2",
+        "ipa": "/miːt/",
+        "pos": "n.",
+        "meaning_zh": "体育比赛或运动会；这里不是动词「见面」",
+        "surface": "meet",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "different",
+        "cefr": "A1",
+        "ipa": "/ˈdɪf.ɚ.ənt/",
+        "pos": "adj.",
+        "meaning_zh": "不一样的",
+        "surface": "different",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "feel",
+        "cefr": "A1",
+        "ipa": "/fiːl/",
+        "pos": "v.",
+        "meaning_zh": "觉得；此处描述自身感受",
+        "surface": "feel",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "movie",
+        "cefr": "A1",
+        "ipa": "/ˈmuː.vi/",
+        "pos": "n.",
+        "meaning_zh": "电影",
+        "surface": "movies",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "popcorn",
+        "cefr": "A2",
+        "ipa": "/ˈpɑːp.kɔːrn/",
+        "pos": "n.",
+        "meaning_zh": "爆米花",
+        "surface": "popcorn",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "Friday",
+        "cefr": "A1",
+        "ipa": "/ˈfraɪ.deɪ/",
+        "pos": "n.",
+        "meaning_zh": "星期五",
+        "surface": "Friday",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "pace",
+        "cefr": "B1",
+        "ipa": "/peɪs/",
+        "pos": "n.",
+        "meaning_zh": "速度；节奏",
+        "surface": "pace",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "pace",
+        "cefr": "B2",
+        "ipa": "/peɪs/",
+        "pos": "v.",
+        "meaning_zh": "控制速度；掌握节奏",
+        "surface": "Pace",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "close",
+        "cefr": "B1",
+        "ipa": "/kloʊs/",
+        "pos": "adj.",
+        "meaning_zh": "接近的；成绩差距很小的",
+        "surface": "Close",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "second",
+        "cefr": "A1",
+        "ipa": "/ˈsek.ənd/",
+        "pos": "num.",
+        "meaning_zh": "第二；此处表示第二名",
+        "surface": "second",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "proud",
+        "cefr": "A2",
+        "ipa": "/praʊd/",
+        "pos": "adj.",
+        "meaning_zh": "自豪的",
+        "surface": "proud",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "时间段 + later",
+        "school_level": "小学",
+        "explanation_zh": "以前面的叙事时间为参照，表示三个月之后；不等于从今天算起。",
+        "surface": "3 MONTHS LATER",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "track meet",
+        "school_level": "初中",
+        "explanation_zh": "田径运动会；meet 在这里是名词。",
+        "surface": "track meet",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "What is that all about?",
+        "school_level": "初中",
+        "explanation_zh": "问某个安排是怎么回事、有什么用，视语气也可略带质疑。",
+        "surface": "all about",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "人名 + right?",
+        "school_level": "小学",
+        "explanation_zh": "在句尾加 right? 向对方求证，类似「对吧？」。",
+        "surface": "Violet, right?",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "That's me.",
+        "school_level": "小学",
+        "explanation_zh": "对方说出自己的身份时回答「是我」。",
+        "surface": "That's me",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "See you.",
+        "school_level": "小学",
+        "explanation_zh": "熟人道别时使用，语气随意，不一定约定确切见面时间。",
+        "surface": "See you",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "look different",
+        "school_level": "小学",
+        "explanation_zh": "从别人能看到的外表或样子判断，对比下句自己感受到的变化。",
+        "surface": "look different",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "feel different",
+        "school_level": "小学",
+        "explanation_zh": "描述当事人内在的感受，不一定指外貌有变化。",
+        "surface": "feel different",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "Do you think maybe…?",
+        "school_level": "高中",
+        "explanation_zh": "用 maybe 软化邀请或建议，给对方留出回应空间；台词没有把问题说完。",
+        "surface": "Do you think maybe",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "I'll buy…",
+        "school_level": "小学",
+        "explanation_zh": "说话者主动提出自己来买，will 也可表达当场做出的决定。",
+        "surface": "I'll buy the popcorn",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "There you go.",
+        "school_level": "初中",
+        "explanation_zh": "这里表示建议被说出来后顺势接受；递物品时同一句可译「给你」。",
+        "surface": "There you go",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "so…?",
+        "school_level": "初中",
+        "explanation_zh": "用 so 把前面的提议落到一个具体选项上，并求对方确认；此处确认星期五。",
+        "surface": "so Friday",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "Come on!",
+        "school_level": "小学",
+        "explanation_zh": "在比赛中可以对选手喊「加油」；其他语境可能表示催促。",
+        "surface": "Come on",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "pick up the pace",
+        "school_level": "初中",
+        "explanation_zh": "加快当前速度或节奏；也可用在学习或工作进度上。",
+        "surface": "Pick up the pace",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "pull back",
+        "school_level": "高中",
+        "explanation_zh": "这句对跑步者说，是要略收住速度。其他场合才可能表示物理后退。",
+        "surface": "Pull back",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "slow down",
+        "school_level": "小学",
+        "explanation_zh": "减慢速度；不一定停下来。",
+        "surface": "Slow down",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "a little bit",
+        "school_level": "小学",
+        "explanation_zh": "表示稍微；这里要求只放慢一点点。",
+        "surface": "a little bit",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "a close second",
+        "school_level": "初中",
+        "explanation_zh": "获得第二名但与第一名差距很小，不是快到第二名。",
+        "surface": "Close second",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "That's my boy!",
+        "school_level": "拓展",
+        "explanation_zh": "父母夸孩子时常用，意思近似「真棒，这才是我儿子」；不是在主张归属。",
+        "surface": "That's my boy",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "be proud of someone",
+        "school_level": "初中",
+        "explanation_zh": "为某人感到骄傲；of 后引出引以为傲的对象。",
+        "surface": "proud of you",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Do…have to + 动词原形？",
+        "school_level": "初中",
+        "explanation_zh": "have to 表示是否必须，第二个 have 才表示安排啦啦队员。",
+        "surface": "Do we have to have cheerleaders",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "疑问句末尾保留介词",
+        "school_level": "初中",
+        "explanation_zh": "What 被提前到句首，about 仍在句末；自然口语通常这样问。",
+        "surface": "What is that all about?",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "用 right? 求证",
+        "school_level": "小学",
+        "explanation_zh": "在陈述或称呼后加 right? 确认信息，不必重复完整问句。",
+        "surface": "Violet, right?",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "系动词 look 后接形容词",
+        "school_level": "小学",
+        "explanation_zh": "look 表示「看上去」，different 描述外观，不用副词 differently。",
+        "surface": "You look different",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "系动词 feel 后接形容词",
+        "school_level": "小学",
+        "explanation_zh": "feel 描述自己感觉如何，用 different 作表语。",
+        "surface": "I feel different",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "引用前一句词语作谈论对象",
+        "school_level": "拓展",
+        "explanation_zh": "这里 different 是在讨论对方刚用的词，意思是「你觉得『不同』算好吗？」。",
+        "surface": "Is different okay?",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "Would you…? 委婉开头",
+        "school_level": "初中",
+        "explanation_zh": "would 可用于客气地邀请；台词说话者犹豫，只说出开头。",
+        "surface": "Would you",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "will + 动词原形",
+        "school_level": "小学",
+        "explanation_zh": "I'll 是 I will 的缩写，will 后跟 buy 的原形。",
+        "surface": "I'll buy the popcorn",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "肯定祈使句",
+        "school_level": "小学",
+        "explanation_zh": "用 pick 原形开头，不必说主语 you；用于给出即时鼓励或要求。",
+        "surface": "Pick up the pace",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "重复的祈使句",
+        "school_level": "初中",
+        "explanation_zh": "重复同一短指令加强紧迫感，不意味着两种不同的动作。",
+        "surface": "Pull back, pull back",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "祈使句后的程度补语",
+        "school_level": "初中",
+        "explanation_zh": "slow down 说要做什么，just a little bit 限制减速的幅度。",
+        "surface": "Slow down just a little bit",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "省略冠词和主句的名次播报",
+        "school_level": "拓展",
+        "explanation_zh": "即时加油常只喊出名次和差距；完整叙述可用 finished a close second。",
+        "surface": "Close second",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "so 加形容词加强程度",
+        "school_level": "小学",
+        "explanation_zh": "so 修饰 proud 表示非常；不是表示结果的 so…that 结构。",
+        "surface": "I'm so proud of you",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      }
+    ]
   }
 }
