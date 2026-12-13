@@ -1,0 +1,83 @@
+/* G10 only; the same host wallet and campaign progression remain visible. */
+body[data-view=game][data-game=G10] { background:#071e2e }
+[data-view=game][data-game=G10] #app { width:100%; max-width:1240px; margin:auto; padding:4px }
+[data-view=game][data-game=G10] #game-wallet { margin:0; background:none; color:#b7dce4; border:0; padding:1px 5px; box-shadow:none }
+[data-view=game][data-game=G10] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G10] .play-panel { padding:0; background:#0e3546; overflow:hidden }
+[data-view=game][data-game=G10] .gamebar { flex-direction:row; align-items:center; padding:6px 10px; color:#d7f7ef }
+[data-view=game][data-game=G10] .campaign-progress { color:#c6dde4; padding:0 10px 4px; font-size:11px; border:0; background:none }
+[data-view=game][data-game=G10] .stage { min-height:0; padding:9px; border:0; border-radius:0; background:linear-gradient(#134357,#061b2a) }
+[data-view=game][data-game=G10] .arcade-screen { background:none; min-width:0; border:0; box-shadow:none }
+[data-view=game][data-game=G10] #arcade-canvas {
+  background:url(../assets/v2/fishing-reef.webp) center/100% 100% no-repeat,linear-gradient(#b4eaf4,#0c91b6 20%,#0b5074);
+  cursor:crosshair; touch-action:none;
+}
+[data-view=game][data-game=G10] #arcade-cover { padding:8px; background:radial-gradient(ellipse at center,#052438fc,#07253fcd 55%,#07434c25); backdrop-filter:none }
+[data-view=game][data-game=G10] #arcade-cover h2 { color:#fff5c9; margin:0 0 6px }
+[data-view=game][data-game=G10] #arcade-cover h2::before { content:"TIDAL REEF"; color:#9ce2e9; margin-bottom:6px }
+[data-view=game][data-game=G10] #arcade-cover p { max-width:345px; color:#f8ffff; line-height:1.6 }
+[data-view=game][data-game=G10] #mission { margin:0; padding:0; background:none; border:0; min-height:0 }
+[data-view=game][data-game=G10] .reef-goal {
+  width:100%; padding:8px 10px; line-height:1.4; font-size:17px; min-height:44px; white-space:normal;
+  color:#ffe8a6; background:#0a2538; overflow-wrap:anywhere; border-color:#c1b67a;
+}
+.reef-meter { color:#defbf9; font-size:14px; line-height:1.4; min-width:0; flex:none; padding:6px; font-weight:600 }
+.reef-meter output { float:right; font-size:13px; font-variant-numeric:tabular-nums }
+.reef-meter div { position:relative; height:9px; border-radius:8px; background:#294e61; margin-top:7px }
+.reef-meter.reeling div { background:linear-gradient(to right,#ffb171 30%,#77e2c4 30% 72%,#ff9e88 72%) }
+.reef-meter i { display:none; position:absolute; top:-5px; height:19px; width:8px; margin-left:-4px; background:white; border:2px solid #052332; border-radius:6px }
+.reef-meter.reeling i { display:block }
+[data-view=game][data-game=G10] .word-reader { padding:9px; margin:0; min-width:0; overflow:auto; background:#062333; border-color:#256077 }
+[data-view=game][data-game=G10] .word-reader-focus { font-size:14px; font-weight:500; line-height:1.4; color:#e1fcf2 }
+[data-view=game][data-game=G10] .word-reader-list { display:grid; grid-template-columns:minmax(0,1fr) }
+[data-view=game][data-game=G10] .word-reader-chip {
+  min-height:44px; text-align:left; color:#a5f5eb; background:#10384b; border:1px solid #28657a; gap:3px 8px;
+}
+[data-view=game][data-game=G10] .word-reader-chip span { color:#e5f3f0 }
+[data-view=game][data-game=G10] .arcade-dpad { display:none }
+[data-view=game][data-game=G10] .arcade-controls { margin:0; padding:0 }
+[data-view=game][data-game=G10] .arcade-actions { display:grid; width:100%; grid-template-columns:1fr 1fr }
+[data-view=game][data-game=G10] .arcade-actions button {
+  background:linear-gradient(#24526b,#0d354c); border-color:#518c9a; color:#f3f8ed;
+  min-height:44px; white-space:nowrap; touch-action:none; box-shadow:0 2px #011923;
+}
+[data-view=game][data-game=G10] :is(.stage .primary,.arcade-actions [data-key=" "]) {
+  min-height:44px; grid-column:1/3; color:#251e0c; background:linear-gradient(#fff5bb,#f3b351); border-color:#fff2bf; box-shadow:0 2px #84542d;
+}
+[data-view=game][data-game=G10] .arcade-actions [data-key=" "]:active { background:#a1fce6; color:#012938 }
+[data-view=game][data-game=G10] .stage :focus-visible { outline:3px solid #fff8ab; outline-offset:-3px }
+[data-view=game][data-game=G10] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+[data-view=game][data-game=G10] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:25px auto }
+body[data-view=game][data-game=G10]:not(.mobile-game) .stage:has(canvas):not(:has(.result-banner)) {
+  display:grid; grid-template-columns:minmax(0,1fr) clamp(215px,22%,265px);
+  grid-template-rows:auto auto minmax(0,1fr) auto; gap:8px 12px;
+}
+body[data-view=game][data-game=G10]:not(.mobile-game) .arcade-screen { grid-column:1; grid-row:1/5; align-self:center }
+body[data-view=game][data-game=G10]:not(.mobile-game) .word-reader { max-height:40vh }
+body.mobile-canvas[data-game=G10] .stage { padding:3px 3px 6px; gap:4px }
+body.mobile-canvas[data-game=G10] .reef-meter { font-size:12px; padding:2px 5px 4px }
+body.mobile-canvas[data-game=G10] .reef-meter div { margin-top:5px; height:7px }
+body.mobile-canvas[data-game=G10] .reef-meter output { font-size:11px }
+body.mobile-canvas[data-game=G10] .reef-goal { font-size:14px; padding:4px }
+body.mobile-canvas[data-game=G10] .word-reader { padding:3px }
+body.mobile-canvas[data-game=G10] .word-reader-focus { font-size:12px; min-height:0; text-align:center }
+body.mobile-canvas[data-game=G10] .word-reader-list { display:none }
+@media(orientation:portrait) {
+  body.mobile-canvas[data-game=G10] #arcade-canvas { width:100%!important; height:100%!important; max-height:124vw }
+  body.mobile-canvas[data-game=G10] .arcade-actions { grid-template-columns:repeat(3,1fr) }
+  body.mobile-canvas[data-game=G10] .arcade-actions [data-key=" "] { grid-column:auto }
+}
+@media(orientation:portrait) and (min-height:770px){
+  body.mobile-canvas[data-game=G10] .word-reader-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; max-height:117px; overflow:auto; margin-top:4px }
+  body.mobile-canvas[data-game=G10] .word-reader-chip { padding:4px 7px; font-size:12px; line-height:1.2 }
+}
+@media(orientation:landscape){
+  body.mobile-canvas[data-game=G10] .stage:has(.arcade-screen) { grid-template-columns:minmax(0,1fr) 182px; grid-template-rows:auto auto minmax(0,1fr) auto }
+  body.mobile-canvas[data-game=G10] .arcade-screen { grid-row:1/5 }
+  body.mobile-canvas[data-game=G10] .arcade-controls { grid-row:3 }
+  body.mobile-canvas[data-game=G10] .word-reader { grid-row:4 }
+  body.mobile-canvas[data-game=G10] .reef-goal { font-size:12px }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-view=game][data-game=G10] #app * { transition:none!important; animation:none!important }
+}
