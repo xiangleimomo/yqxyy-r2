@@ -928,10 +928,16 @@ window.MovieClassroom = {
     const close=()=>{menu.hidden=true;buttons.forEach(b=>b.setAttribute('aria-expanded','false'));};
     const hosts=embedded?[stage]:[stage.querySelector('.sf-desktop-player-controls'),stage.closest('.sf-full-movie-player')?.querySelector('.sf-lesson-toolbar')].filter(Boolean);
     for(const host of hosts){const button=document.createElement('button');button.type='button';button.className='movie-source-trigger';button.setAttribute('aria-label','播放源');button.setAttribute('aria-haspopup','menu');button.setAttribute('aria-expanded','false');button.title='播放源';button.innerHTML=host.classList.contains('sf-lesson-toolbar')?'<span>▤</span><small>播放源</small>':'▤';button.onclick=toggle;host.append(button);buttons.push(button);}
+    const browser=!/YQXYYAndroid\/|YQXYYTV/i.test(navigator.userAgent||'');
+    let webBar=null;
+    if(browser){
+      webBar=document.createElement('div');webBar.className='web-movie-source-bar';
+      const sourceButton=document.createElement('button');sourceButton.type='button';sourceButton.className='btn secondary';sourceButton.textContent='播放源';sourceButton.setAttribute('aria-haspopup','menu');sourceButton.setAttribute('aria-expanded','false');sourceButton.onclick=toggle;webBar.append(sourceButton);buttons.push(sourceButton);stage.after(webBar);
+    }
     stage.append(menu);menu.querySelector('[aria-label="关闭播放源"]').onclick=close;
     document.addEventListener('pointerdown',event=>{if(!menu.contains(event.target)&&!buttons.some(b=>b.contains(event.target)))close();},{signal:controller.signal});
     document.addEventListener('keydown',event=>{if(event.key==='Escape')close();},{signal:controller.signal});
-    this.disposeSources=()=>controller.abort();
+    this.disposeSources=()=>{controller.abort();webBar?.remove();};
   },
 
   // VidFast-style loading artwork for the first-party HLS player. This is

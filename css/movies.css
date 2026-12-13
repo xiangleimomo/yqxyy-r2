@@ -272,3 +272,5 @@
 /* Opt-in browser controls preserve manufacturer fullscreen/cast integrations. */
 .sf-browser-native-mode .sf-desktop-player-controls,.sf-browser-native-mode .sf-desktop-seek,.sf-browser-native-mode .subtitle-settings-dock{display:none!important}
 .sf-browser-native-mode video{pointer-events:auto}
+
+.web-movie-source-bar{display:flex;align-items:center;gap:8px;padding:8px 0}.web-movie-source-bar button{min-height:36px;padding:6px 14px}

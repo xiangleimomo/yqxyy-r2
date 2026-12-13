@@ -58,6 +58,15 @@ function startEmbeddedMovie(){
  movieContext.ready();refreshEmbedStatus();
  if(movieContext.lessonPack){const b=episodeBounds();if(b&&!embedFullControl())notify("本集 "+time(b[0])+" – "+time(b[1])+"；若线路未开放控制，请在播放器内定位");}
 }
+function setupWebMovieSource(){
+ const bar=$("webMovieSourceBar"),trigger=$("webMovieSource"),current=$("webMovieSourceCurrent");
+ const sources=movieContext?.sources||[];
+ const browser=!/YQXYYAndroid\/|YQXYYTV/i.test(navigator.userAgent||"");
+ bar.hidden=!browser||!movieContext;
+ trigger.disabled=!sources.length;
+ current.textContent=sources.find(x=>x.selected)?.label||(!sources.length?"当前影片暂无备用线路":"选择播放线路");
+ trigger.onclick=()=>embedSourceSheet();
+}
 function embedSourceSheet(){mobileSheet("播放源",body=>{
  const sources=movieContext?.sources||[];
  const modes=[["native","原生播放"],["webview","通用交互"],["direct","网页直链"],["protocol","专用接口"],["embed","网页嵌入"]].filter(([key])=>sources.some(x=>x.mode===key));
@@ -743,6 +752,7 @@ $("studySheetClose").onclick=()=>$("studySheet").close();$("studySheet").addEven
   const target=course;void (async()=>{try{const read=async url=>{if(!url)return [];const u=new URL(url,location.href);if(u.origin!==location.origin)return [];const r=await fetch(u.href,{signal:AbortSignal.timeout(12000)});return r.ok?M.parseText(await r.text()):[]};const en=await read(animationContext.englishUrl);if(course!==target)return;if(en.length)applyImportedCues(en,"en");const both=await read(animationContext.bilingualUrl);if(course!==target)return;const zh=both.map(c=>({...c,text:c.text.split("\n").filter(line=>/[\u3400-\u9fff]/.test(line)).join("\n")})).filter(c=>c.text.trim());if(zh.length)applyImportedCues(zh,"zh");}catch{}finally{animationTracksPending=false;if(course===target&&nativeReady){directSubtitleAttempt=1;requestNativeTracks()}}})();
  }
 }else if(movieStudyMode){
+ setupWebMovieSource();
  if(!movieContext){notify("影片会话已结束，请返回原页面");}
  else{
   const back=document.querySelector(".study-back");back.href="#";back.setAttribute("aria-label","返回原嵌入播放器");back.onclick=e=>{e.preventDefault();nativeClose();movieContext.back();};
