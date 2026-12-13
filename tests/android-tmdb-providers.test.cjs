@@ -116,3 +116,18 @@ test('09 transfers verified player once, while 26 retains the existing handoff p
  assert.match(native,/if\(!eligible\(p\)\)/);
  assert.match(native,/diagnostic\("failed",lastFailure\)/);
 });
+
+test('third-party bridge accepts only selected frame/origin and advertised controls',()=>{
+ const {create}=require('../assets/video-study/embed-player.js');
+ const sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([JSON.parse(m),o])}},other={};
+ const host={addEventListener:(name,fn)=>listeners.set(name,fn),removeEventListener:name=>listeners.delete(name)};
+ let state;const bridge=create(frame,'https://player.example.test/movie/123',x=>state=x,host);
+ const receive=(source,origin,data)=>listeners.get('message')({source,origin,data});
+ const origin='https://player.example.test',event={type:'PLAYER_EVENT',data:{event:'timeupdate',currentTime:12,duration:100}};
+ receive(other,origin,event);assert.equal(bridge.snapshot().clock,false);
+ receive(frame.contentWindow,'https://evil.example.test',event);assert.equal(bridge.snapshot().clock,false);
+ receive(frame.contentWindow,origin,event);assert.equal(state.position,12);assert.equal(state.clock,true);assert.equal(bridge.command('seek',30),false);
+ receive(frame.contentWindow,origin,{context:'player.js',event:'ready',value:{methods:['play','pause','setCurrentTime','addEventListener'],events:['timeupdate']}});
+ assert.equal(bridge.command('seek',30),true);assert.equal(sent.at(-1)[0].method,'setCurrentTime');assert.equal(sent.at(-1)[1],origin);
+ bridge.dispose();assert.equal(listeners.has('message'),false);
+});

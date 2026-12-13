@@ -21,8 +21,8 @@ android {
     minSdk 24
     targetSdk 34
     // v1.8.27: independent bilingual subtitle lookup.
-    versionCode 74
-    versionName '1.8.27'
+    versionCode 75
+    versionName '1.8.28'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
