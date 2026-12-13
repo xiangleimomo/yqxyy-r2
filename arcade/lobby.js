@@ -1,5 +1,6 @@
 /* Lobby and page styling; all games still use their original start functions. */
 function arcadePreview(id) {
+  if (id === "G20") return "assets/v2/ruins-cover.webp";
   if (id === 'G19') return 'assets/v2/catch-cover.webp';
   if (id === 'G18') return 'assets/v2/deep-cover.webp';
   if (id === 'G17') return 'assets/v2/breakout-cover.webp';
