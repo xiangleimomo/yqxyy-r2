@@ -115,7 +115,7 @@ const App = {
       const series=`${item.seriesTitle||''} ${item.seriesTitleZh||''}`.toLowerCase();
       return (main.startsWith(normalized)?0:main.includes(normalized)?1:series.includes(normalized)?2:9)+(item.type==='series'?0:.1);
     };
-    const matches=index.items.filter(item=>!String(item.seriesId||'').startsWith('movie-') && `${item.title||''} ${item.titleZh||''} ${item.seriesTitle||''} ${item.seriesTitleZh||''}`.toLowerCase().includes(normalized)).sort((a,b)=>score(a)-score(b)).slice(0,12);
+    const matches=index.items.filter(item=>!String(item.seriesId||'').startsWith('movie-') && (!this.isGuest()||window.GuestContent?.story(item.seriesId)) && `${item.title||''} ${item.titleZh||''} ${item.seriesTitle||''} ${item.seriesTitleZh||''}`.toLowerCase().includes(normalized)).sort((a,b)=>score(a)-score(b)).slice(0,12);
     const box=document.getElementById('globalSearchSuggestions'), input=document.getElementById('globalSearch');
     if(!box||!input||document.activeElement!==input) return;
     box.innerHTML=matches.length?matches.map(item=>{
@@ -175,9 +175,10 @@ const App = {
       if(page === 'honors') return await window.SFMedals.render(this,a||'works',b||'');
       if(['homework','family','parent','child'].includes(page)) return await window.SFFamily.render(this);
       if((page==='movies'||page==='home')&&!window.MediaShelf?.render){
-        await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='js/media-shelf.js?v=20261212-unified-search-1';script.onload=()=>window.MediaShelf?.render?resolve():reject(new Error('光影课堂模块未正确初始化'));script.onerror=()=>reject(new Error('光影课堂模块下载失败'));document.head.appendChild(script);});
+        await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='js/media-shelf.js?v=20261213-guest-scope';script.onload=()=>window.MediaShelf?.render?resolve():reject(new Error('光影课堂模块未正确初始化'));script.onerror=()=>reject(new Error('光影课堂模块下载失败'));document.head.appendChild(script);});
       }
       if(page === 'movies') return await window.MediaShelf.render(this,'movies',{mode:['animated','kids','documentary','episodes','favorites','recent'].includes(a)?a:'animated',query:this.routeSearchQuery()});
+      if(page === 'movie-hub'&&window.GuestContent?.guest())return window.GuestContent.gate(this);
       if(page === 'movie-hub') return await window.MovieHub.render(this,a==='search'?'':a,a==='search'?decodeURIComponent(b||''):'');
       if(page === 'movie-admin') return await window.MovieLibrary.renderAdmin(this);
       if(page === 'movie-source-admin') return await window.MovieSourceAdmin.render(this);
@@ -191,6 +192,7 @@ const App = {
         if(a === 'search') return await window.BookCommunity.renderSearch(this,decodeURIComponent(b || ''));
         return a === 'local' ? window.BookReader.renderLocalLibrary(this) : await window.BookReader.renderList(this);
       }
+      if(['series','lesson','series-books'].includes(page)&&window.GuestContent?.guest()&&!window.GuestContent.story(a))return window.GuestContent.gate(this);
       if(page === 'series-books') return await window.BookReader.renderSeriesLibrary(this, a);
       if(page === 'reader'||page === 'magazine-reader') return await window.BookReader.renderReader(this, a, b);
       if(page === 'home') return ['favorites','recent'].includes(a) ? window.MediaShelf.render(this,'animation',{mode:a}) : this.renderHome();
@@ -2036,28 +2038,25 @@ addPoints(n=1){
     return String(seriesId||'').startsWith('movie-') || !!this.cache[`data/${seriesId}/series.json`]?.movieId;
   },
   isGuestRestrictedLevel(level, seriesId){
-    // Animation stories are open to guests at every published level.
-    return this.isGuest() && this.isMovieLessonSeries(seriesId) && Number(level)>3;
+    return this.isGuest() && !!seriesId && !(window.GuestContent?.story(seriesId)??false);
   },
   isGuestEpisodeLimit(seriesId, episodeId){
-    // Preserve the existing guest restriction for movie lessons only.
-    return this.isGuest() && this.isMovieLessonSeries(seriesId) && Number(episodeId)>3;
+    return this.isGuest() && !(window.GuestContent?.story(seriesId)??false) && this.isMovieLessonSeries(seriesId);
   },
   canAccessEpisode(seriesId, episodeId){
+    if(this.isGuest()&&!window.GuestContent?.story(seriesId))return false;
     if(seriesId==='movie-harry-potter-1')return !this.isGuestEpisodeLimit(seriesId,episodeId);
     if(this.isAdmin())return true;
     if(window.SFFamily?.canAccessLesson(seriesId,episodeId))return true;
-    // Animation visitors and signed-in learners follow the same quiz rules.
-    // Only movie lessons retain their previous guest preview allowance.
-    if(this.isGuest() && this.isMovieLessonSeries(seriesId) && Number(episodeId)<=3) return true;
+    // Keep existing learning-progress rules, independently of registration access.
     return this.isEpisodeUnlocked(seriesId, episodeId);
   },
   guestEpisodeGate(seriesId, ep, series=null){
     const back=series ? `<a class="btn secondary" href="#/series/${this.escapeHtml(seriesId)}">返回课程列表</a>` : '';
-    return `<div class="empty guest-episode-gate"><h2>🔒 注册后继续学习</h2><p>游客可免费学习本系列前 3 集。注册或登录后，即可继续完成 Quiz，按学习进度解锁后续课程。</p><button class="btn" type="button" data-guest-register>注册 / 登录继续学习</button>${back}</div>`;
+    return `<div class="empty guest-episode-gate"><h2>🔒 注册后继续学习</h2><p>游客仅开放首页推荐故事。注册或登录后，可学习全部已上架系列。</p><button class="btn" type="button" data-guest-register>注册 / 登录继续学习</button>${back}</div>`;
   },
   guestLevelGate(){
-    return `<div class="empty guest-episode-gate"><h2>🔒 注册后解锁更多分级</h2><p>游客可浏览并学习 Level 0–3。注册或登录后，即可查看 Level 4–9 的全部动画故事，并继续按 Quiz 学习进度解锁课程。</p><button class="btn" type="button" data-guest-register>注册 / 登录查看全部内容</button><p><a class="btn secondary" href="#/home">返回动画故事</a></p></div>`;
+    return `<div class="empty guest-episode-gate"><h2>🔒 注册后解锁更多分级</h2><p>游客仅开放首页推荐的四个动画故事系列。注册或登录后，可查看全部已上架系列。</p><button class="btn" type="button" data-guest-register>注册 / 登录查看全部内容</button><p><a class="btn secondary" href="#/home">返回动画故事</a></p></div>`;
   },
   bindGuestEpisodeGate(){
     document.querySelector('[data-guest-register]')?.addEventListener('click',()=>window.SFCloud?.open());

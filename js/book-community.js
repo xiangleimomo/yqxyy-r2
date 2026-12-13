@@ -27,6 +27,9 @@ window.BookCommunity = {
   async renderSearch(app, query) {
     const route=location.hash;
     const result = await this.find(app, query, false, false), e = value => this.e(app, value);
+    if(window.GuestContent?.guest()){
+      const allowed=new Set((await window.BookReader.library(app)).map(x=>x.id));result.books=result.books.filter(x=>allowed.has(x.id));
+    }
     if(location.hash!==route)return;
     document.getElementById('globalSearch').value=query;
     app.el().innerHTML = `${window.BookReader.readingNavigation()}<p class="book-search-result">${e(query)} · ${result.books.length} 本</p>${window.BookReader.bookCards(app, result.books)}${result.books.length?'':`<div class="empty">暂无匹配${window.BookReader.shelfLabel()}。</div>`}`;

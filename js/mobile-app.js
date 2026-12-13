@@ -48,7 +48,7 @@ window.MobileApp = {
     this.homeRun=run;
     const specs=[['stories','动画故事','#/home/all'],['kids','儿童动画','#/movies/kids'],['animated','动画大电影','#/movies/animated'],['documentary','纪录片','#/movies/documentary'],['books','绘本阅读','#/reading'],['magazines','期刊杂志','#/magazines']];
     const recentHTML=seriesRows=>{
-    const list=seriesRows.filter(row=>!String(row.seriesId).startsWith('movie-')&&row.status!=='coming'&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level)));
+    const list=seriesRows.filter(row=>!String(row.seriesId).startsWith('movie-')&&row.status!=='coming'&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level,row.seriesId)));
     const progress=Object.values(app.storage('progress')||{}).filter(row=>list.some(series=>series.seriesId===row.seriesId)).sort((a,b)=>String(b.updatedAt||'').localeCompare(String(a.updatedAt||'')))[0];
     const last=list.find(row=>row.seriesId===progress?.seriesId);
     const recent=last?'<a class="sf-app-continue" href="#/lesson/'+e(last.seriesId)+'/'+Number(progress.episodeId)+'"><img src="'+e(last.cover)+'" alt=""><div><span class="sf-app-eyebrow">继续上次的学习</span><h3>'+e(last.titleZh||last.title)+'</h3><p>上次学到第 '+Number(progress.episodeId)+' 集</p></div><span class="sf-app-play" aria-hidden="true">▶</span></a>':'<div class="sf-app-welcome"><div><span class="sf-app-eyebrow">WELCOME TO YQXYY</span><h1>今天，发现一个新世界</h1><p>看故事 · 读绘本 · 探索知识</p></div><img src="assets/nav-icons/animation-story.png" alt=""></div>';
@@ -62,11 +62,7 @@ window.MobileApp = {
     let states=media?new Map(Object.entries(media.local())):new Map(),seriesRows=null,movieLibrary=null;
     const drawStories=()=>{if(!current()||!seriesRows)return;dashboard.querySelector('[data-home-recent]').innerHTML=recentHTML(seriesRows);if(!media)return;
       const animationById=new Map(seriesRows.map(row=>[row.seriesId,row]));
-      const featuredStories=[
-        ['three-kingdoms','三国演义'],['journey-to-the-west','西游记'],
-        ['little-fox-rocket-girl-fs0065','火箭女孩'],
-        ['little-fox-rocket-girl-s-journey-to-the-west-fs0110','火箭女孩西游记']
-      ].flatMap(([id,title])=>{
+      const featuredStories=window.GuestContent.stories.flatMap(([id,title])=>{
         const row=animationById.get(id);
         return row&&!['coming','draft','locked'].includes(row.status)?[{...media.animation(row),title}]:[];
       });
@@ -84,17 +80,9 @@ window.MobileApp = {
         const card=entry.group.dynamicTv?media.movieSeries(entry.group):media.movieFilm(entry.group,entry.film,movieLibrary.playableById);
         return [{...card,title:title||card.title}];
       });
-      const animatedMovies=featured([
-        ['dragon-1'],['kung-fu-panda-1'],['zootopia-1'],['despicable-me-1']
-      ]);
-      const documentaries=featured([
-        ['tmdb-tv-13579','蓝色星球'],['tmdb-tv-74313','蓝色星球2'],
-        ['tmdb-tv-208929','蓝色星球3'],['tmdb-tv-1044','地球']
-      ]);
-      const curatedKids=['海绵宝宝','SpongeBob','布鲁伊','Bluey','小猪佩奇','Peppa Pig','汪汪队','PAW Patrol'];
-      const kidsGroups=groups.filter(group=>group.dynamicTv&&group.libraryCategory==='kids');
-      const score=group=>{const label=(group.titleZh||'')+' '+(group.title||'');const idx=curatedKids.findIndex(name=>label.toLowerCase().includes(name.toLowerCase()));return idx<0?99:idx;};
-      const featuredKids=[...kidsGroups].sort((a,b)=>score(a)-score(b)).slice(0,4).map(group=>media.movieSeries(group));
+      const animatedMovies=featured(window.GuestContent.animated);
+      const documentaries=featured(window.GuestContent.documentaries);
+      const featuredKids=window.GuestContent.kids(groups).map(group=>media.movieSeries(group));
       const pendingKids=[
         ['海绵宝宝','SpongeBob SquarePants','🧽'],
         ['布鲁伊','Bluey','🐶'],
@@ -110,8 +98,8 @@ window.MobileApp = {
     const storyJob=app.getJSON('data/series-list.json').then(value=>{seriesRows=value;drawStories();}).catch(()=>unavailable('stories'));
     const movieJob=window.MovieClassroom.getLibrary(app).then(value=>{movieLibrary=value;drawMovies();}).catch(()=>unavailable('kids','animated','documentary'));
     const bookJob=window.BookReader.library(app,false,null,false).then(bookRows=>{if(!current())return;
-      const pictureBooks=bookRows.filter(row=>(row.kind||'book')==='book'&&!row.seriesIds?.length).slice(0,4);
-      const magazines=bookRows.filter(row=>row.kind==='magazine').slice(0,4);
+      const pictureBooks=window.GuestContent.bookPicks(bookRows,'book');
+      const magazines=window.GuestContent.bookPicks(bookRows,'magazine');
       slots.books.innerHTML=this.section('绘本阅读','#/reading',pictureBooks.length?window.BookReader.bookCards(app,pictureBooks,'',{compact:true}):'<p class="sf-app-empty">暂无精选绘本</p>');
       slots.magazines.innerHTML=this.section('期刊杂志','#/magazines',magazines.length?window.BookReader.bookCards(app,magazines,'',{compact:true}):'<p class="sf-app-empty">暂无精选期刊</p>');
       window.BookReader.bindBookCards(app,slots.books);window.BookReader.bindBookCards(app,slots.magazines);

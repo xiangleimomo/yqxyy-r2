@@ -75,7 +75,7 @@ window.BookReader = {
     const index=await publicRead;
     if(!index){
       if(window.STORYFOX_SUPABASE)throw Error('公开阅读目录模块未加载');
-      return books; // standalone local fixture only
+      return window.GuestContent?.visibleBooks(books)||books; // standalone local fixture only
     }
     const states=new Map(index.data.shelf.map(s=>[s.id,s]));
     const merged=this.mergeLibrary(books,index.data.rows,states);
@@ -89,7 +89,7 @@ window.BookReader = {
       const ids=new Set((data||[]).map(x=>x.book_id));
       for(const item of merged)if(ids.has(item.id))item.ownerId=uid;
     }
-    return merged;
+    return window.GuestContent?.visibleBooks(merged)||merged;
   },
 
   mergeLibrary(books,rows,states) {
@@ -215,6 +215,7 @@ window.BookReader = {
     if(route!==location.hash||uid!==window.SFCloud?.user?.id)return;
     const item = books.find(book => book.id === id);
     if (!item) {
+      if(window.GuestContent?.guest())return window.GuestContent.gate(app);
       if (/^littlefox-c\d{7}$/.test(id)) {
         const entries = await app.getJSON('data/littlefox-episode-pdfs.json');
         const unavailable = entries.find(row => 'littlefox-' + row.contentId.toLowerCase() === id && row.availability === 'unavailable');

@@ -89,7 +89,7 @@ window.MediaShelf = {
     if(['favorites','recent'].includes(mode)&&!uid){app.el().innerHTML=this.nav(scope,mode)+'<section class="empty"><p>登录后查看个人收藏和观看记录。</p><button class="btn" id="mediaLogin">登录 / 注册</button></section>';app.el().querySelector('#mediaLogin').onclick=()=>window.SFCloud?.open();return;}
     let items,allItems;
     if(scope==='animation'){
-      const list=(await app.getJSON('data/series-list.json')).filter(row=>!String(row.seriesId).startsWith('movie-')&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level)));
+      const list=(await app.getJSON('data/series-list.json')).filter(row=>!String(row.seriesId).startsWith('movie-')&&(!app.isGuest()||!app.isGuestRestrictedLevel(row.level,row.seriesId)));
       items=list.map(row=>this.animation(row));
       // All animation courses only use the R2 series index. Managed movie
       // sources are necessary only for direct-viewing and personal mixed shelves.
@@ -129,6 +129,14 @@ window.MediaShelf = {
           totalEpisodes:Number(course.totalEpisodes||0),disabled:course.status==='coming'
         }));
       }
+      if(window.GuestContent?.guest()){
+        const library={series,playableById};
+        const allowed=row=>row.key.startsWith('film-series-')?series.some(g=>g.id===row.id&&window.GuestContent.movieGroupAllowed(g,library)):window.GuestContent.movieAllowed(row.id,library);
+        items=items.filter(allowed);allItems=allItems.filter(allowed);
+      }
+    }
+    if(scope==='animation'&&window.GuestContent?.guest()){
+      items=items.filter(row=>row.scope==='animation'&&window.GuestContent.story(row.id));allItems=allItems.filter(row=>row.scope==='animation'&&window.GuestContent.story(row.id));
     }
     // Public shelves never wait for personal bookmarks; personal-only tabs still require live data.
     const personalOnly=['favorites','recent'].includes(mode);
@@ -165,6 +173,10 @@ window.MediaShelf = {
       content=filters+levels.filter(value=>level==='all'||String(value)===String(level)).map(value=>{const group=items.filter(row=>levelNumber(row.level)===value);return group.length?`<section class="media-level-group"><h2>Level ${e(value)}</h2>${this.cards(app,group,states)}</section>`:'';}).join('');
     }
     app.el().innerHTML=`${this.nav(scope,mode)}<section class="media-catalog">${query&&!items.length?'<div class="empty">没有找到匹配的影视资源。</div>':content||'<div class="empty">暂无内容。</div>'}${mode==='all'&&!items.length?'<div class="empty">没有找到对应内容。</div>':''}</section>`;
+    if(window.GuestContent?.guest()){
+      const notice=document.createElement('p');notice.className='muted';notice.textContent='游客仅开放首页推荐内容，注册 / 登录后查看全部。';
+      const login=document.createElement('button');login.className='btn secondary';login.textContent='注册 / 登录';login.onclick=()=>window.SFCloud?.open();notice.append(' ',login);app.el().append(notice);
+    }
     this.bindCards(app);
     const shelves=app.el().querySelectorAll('.book-category-shelf');shelves.forEach(shelf=>shelf.addEventListener('toggle',()=>{if(shelf.open)shelves.forEach(other=>{if(other!==shelf)other.open=false;});}));
     app.el().querySelectorAll('[data-media-level]').forEach(button=>button.onclick=()=>this.render(app,scope,{mode,query,level:button.dataset.mediaLevel}));

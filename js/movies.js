@@ -437,9 +437,11 @@ window.MovieClassroom = {
     if (generation !== this.generation) return;
     const group = series.find(item => item.id === id);
     if (!group) { app.el().innerHTML = '<div class="empty">系列不存在。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>'; return; }
+    const library={series,playableById};
+    if(window.GuestContent?.guest()&&!window.GuestContent.movieGroupAllowed(group,library))return window.GuestContent.gate(app);
     if(group.dynamicTv)return this.renderTvSeries(app,group,pageToken,generation);
     const e = value => this.escape(app, value);
-    app.el().innerHTML = window.MediaShelf.nav('movies') + `<div class="breadcrumb"><a href="#/movies">光影课堂</a> › ${e(group.titleZh)}</div><section class="media-catalog"><div class="book-grid">${group.films.map(film => this.movieCard(app, group, film, playableById)).join('')}</div></section>`;
+    app.el().innerHTML = window.MediaShelf.nav('movies') + `<div class="breadcrumb"><a href="#/movies">光影课堂</a> › ${e(group.titleZh)}</div><section class="media-catalog"><div class="book-grid">${group.films.filter(film=>!window.GuestContent?.guest()||window.GuestContent.movieAllowed(film[0],library,group)).map(film => this.movieCard(app, group, film, playableById)).join('')}</div></section>`;
     window.MediaShelf.bindCards(app);
   },
   async renderTvSeries(app,group,pageToken,generation){
@@ -579,6 +581,7 @@ window.MovieClassroom = {
     const pending=this.pendingEpisode?.id===id?this.pendingEpisode:null;
     if(pending)this.pendingEpisode=null;
     const sharedLesson=this.activeMovieLesson(id,resourceId,location.hash);
+    if(window.GuestContent?.guest()&&!sharedLesson&&!window.GuestContent.movieAllowed(resourceId,library,group))return window.GuestContent.gate(app);
     const androidApp=/YQXYYAndroid\//i.test(navigator.userAgent||'');
     const ordinaryAndroid=androidApp&&!sharedLesson;
     const productionSources=androidApp&&sharedLesson?this.androidProductionSources(movie,group):null;
@@ -733,7 +736,7 @@ window.MovieClassroom = {
     const sourceControl = '';
     const directLink = !embedded && this.mediaUrl(sourceUrl) !== sourceUrl ? `<a class="btn secondary" href="${e(sourceUrl)}" target="_blank" rel="noopener noreferrer">直接打开播放</a>` : '';
     const subtitleTrack = movie.subtitleUrl ? `<track kind="subtitles" src="${e(movie.subtitleUrl)}" srclang="${e(movie.subtitleLang || 'en')}" label="${e(movie.subtitleLabel || 'English')}" default>` : '';
-    app.el().innerHTML = `<div class="movie-watch-frame"><video controls playsinline preload="metadata" aria-label="${e(movie.titleZh)}">${subtitleTrack}</video></div><div class="movie-player-status" id="moviePlayerStatus" role="status" aria-live="polite"></div><div class="movie-section-heading"><h2>同系列影片</h2></div><div class="book-grid media-related-grid">${group.films.filter(([filmId]) => filmId !== id).map(film => this.movieCard(app, group, film, playableById)).join('')}</div>`;
+    app.el().innerHTML = `<div class="movie-watch-frame"><video controls playsinline preload="metadata" aria-label="${e(movie.titleZh)}">${subtitleTrack}</video></div><div class="movie-player-status" id="moviePlayerStatus" role="status" aria-live="polite"></div><div class="movie-section-heading"><h2>同系列影片</h2></div><div class="book-grid media-related-grid">${group.films.filter(([filmId]) => filmId !== id&&(!window.GuestContent?.guest()||window.GuestContent.movieAllowed(filmId,library,group))).map(film => this.movieCard(app, group, film, playableById)).join('')}</div>`;
     const player = app.el().querySelector('video');
     const lines=document.createElement('div');lines.className='movie-source-menu';lines.setAttribute('role','menu');lines.setAttribute('aria-label','播放源');lines.hidden=true;
     const heading=document.createElement('div');heading.className='movie-source-heading';heading.innerHTML='<strong>播放源</strong><button type="button" aria-label="关闭播放源">×</button>';lines.append(heading);
