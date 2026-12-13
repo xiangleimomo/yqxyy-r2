@@ -678,5 +678,56 @@
     "en_count": 1936,
     "zh_count": 1936,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb12",
+    "episode_number": 1,
+    "segment_start_ms": 52560,
+    "segment_end_ms": 5606760,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-12",
+    "course_id": "vs-tmdb-movie-12-full-subtitle-source",
+    "task_id": "bea365ea7d1f1bf374c57002f646b7328b939fdf123eabc772743b2d29080f3d",
+    "source_sha256": "bc9639041bfa85e96f3f35e2ebd8b867494593f0012c851a3e5942b40ebc4979",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "bea365ea7d1f1bf374c57002f646b7328b939fdf123eabc772743b2d29080f3d",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-12-full-subtitle-source",
+        "title_zh": "海底总动员",
+        "title_en": "Finding Nemo",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+        "duration_seconds": 5607,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-12"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/pmllzaiy.json",
+          "sha256": "b5ad1dd83d5eac0cc17aab37ab04b77fb843364b2fd5ac9053bad6d33bb1564f",
+          "count": 1575
+        },
+        "zh": {
+          "url": "https://u.pone.rs/zgnlwztb.json",
+          "sha256": "bf3324f217e88610610347d578a6c45066d1e1c3a0d3938d0fdd8c4699a5abd9",
+          "count": 1575
+        }
+      }
+    },
+    "en_count": 1575,
+    "zh_count": 1575,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
