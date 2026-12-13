@@ -623,5 +623,696 @@
   "series_title_en": "TED-Ed",
   "episode_number": 6,
   "grammar_reference_version": 1,
-  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。"
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "enrichment_only": true,
+  "expected_previous_path": "/data/video-study/published/vs-bili-bv1gf4y1y7wc-p6/c7dbc44b6f76cbe2e773/course.json",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "mystery",
+        "cefr": "B1",
+        "ipa": "/ˈmɪstəri/",
+        "pos": "n.",
+        "meaning_zh": "不容易解释的奥秘；此处指词的由来",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Mysteries"
+      },
+      {
+        "lemma": "vernacular",
+        "cefr": "C2",
+        "ipa": "/vərˈnækjələr/",
+        "pos": "n.",
+        "meaning_zh": "人们日常使用的语言，而非特定的正式文体",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "vernacular"
+      },
+      {
+        "lemma": "lady",
+        "cefr": "A2",
+        "ipa": "/ˈleɪdi/",
+        "pos": "n.",
+        "meaning_zh": "女士；历史上也曾用于有地位的女性，现代用法看情境",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Lady"
+      },
+      {
+        "lemma": "woman",
+        "cefr": "A1",
+        "ipa": "/ˈwʊmən/",
+        "pos": "n.",
+        "meaning_zh": "女性、成年女子",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "woman"
+      },
+      {
+        "lemma": "etymologically",
+        "cefr": "C2",
+        "ipa": "/ˌetəməˈlɑːdʒɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "从词的来源和历史演变来看",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "etymologically"
+      },
+      {
+        "lemma": "unrelated",
+        "cefr": "B2",
+        "ipa": "/ˌʌnrɪˈleɪtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "没有关联的；这里指表面看似词源无关",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "unrelated"
+      },
+      {
+        "lemma": "trace",
+        "cefr": "B2",
+        "ipa": "/treɪs/",
+        "pos": "v.",
+        "meaning_zh": "追溯，沿证据回看来源",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "traces"
+      },
+      {
+        "lemma": "root",
+        "cefr": "B2",
+        "ipa": "/ruːt/",
+        "pos": "n.",
+        "meaning_zh": "根源；这里说单词的历史来源",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "roots"
+      },
+      {
+        "lemma": "loaf",
+        "cefr": "B1",
+        "ipa": "/loʊf/",
+        "pos": "n.",
+        "meaning_zh": "一个完整单位的面包，如一条或一块",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "loaf"
+      },
+      {
+        "lemma": "direct",
+        "cefr": "B1",
+        "ipa": "/dəˈrekt/",
+        "pos": "adj.",
+        "meaning_zh": "直接的；这里指清楚的演变先后关系",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "direct"
+      },
+      {
+        "lemma": "ancestor",
+        "cefr": "B2",
+        "ipa": "/ˈænsestər/",
+        "pos": "n.",
+        "meaning_zh": "祖先；词史中比喻前身",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "ancestor"
+      },
+      {
+        "lemma": "modern",
+        "cefr": "A2",
+        "ipa": "/ˈmɑːdərn/",
+        "pos": "adj.",
+        "meaning_zh": "现代的，与古英语相对",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "modern"
+      },
+      {
+        "lemma": "maid",
+        "cefr": "B2",
+        "ipa": "/meɪd/",
+        "pos": "n.",
+        "meaning_zh": "节目用来解释古词的历史称呼，现今职业称呼另看语境",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "maid"
+      },
+      {
+        "lemma": "dairy",
+        "cefr": "B1",
+        "ipa": "/ˈderi/",
+        "pos": "n.",
+        "meaning_zh": "牛奶处理场所或乳品行业；原片在讲这一词的历史联系",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "dairy"
+      },
+      {
+        "lemma": "dairymaid",
+        "cefr": "C2",
+        "ipa": "/ˈderimeɪd/",
+        "pos": "n.",
+        "meaning_zh": "历史上做挤奶、乳品加工等工作的女工",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "dairymaid"
+      },
+      {
+        "lemma": "literally",
+        "cefr": "B2",
+        "ipa": "/ˈlɪtərəli/",
+        "pos": "adv.",
+        "meaning_zh": "照字面理解，和引申义相对",
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "surface": "literally"
+      },
+      {
+        "lemma": "figuratively",
+        "cefr": "C1",
+        "ipa": "/ˈfɪɡjərətɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "用非字面的方式表达，不是逐字解释",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "figuratively"
+      },
+      {
+        "lemma": "kneader",
+        "cefr": "C1",
+        "ipa": "/ˈniːdər/",
+        "pos": "n.",
+        "meaning_zh": "揉捏东西的人；在此指揉面的人",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "kneader"
+      },
+      {
+        "lemma": "century",
+        "cefr": "A2",
+        "ipa": "/ˈsentʃəri/",
+        "pos": "n.",
+        "meaning_zh": "世纪，一百年",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "century"
+      },
+      {
+        "lemma": "mistress",
+        "cefr": "C1",
+        "ipa": "/ˈmɪstrəs/",
+        "pos": "n.",
+        "meaning_zh": "旧语境中的女主人；现代其他含义不适用这句",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "mistress"
+      },
+      {
+        "lemma": "servant",
+        "cefr": "B1",
+        "ipa": "/ˈsɜːrvənt/",
+        "pos": "n.",
+        "meaning_zh": "历史语境中为别人家工作的人",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "servants"
+      },
+      {
+        "lemma": "household",
+        "cefr": "B1",
+        "ipa": "/ˈhaʊshoʊld/",
+        "pos": "n.",
+        "meaning_zh": "一个家庭或同住的成员",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "household"
+      },
+      {
+        "lemma": "compound",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "pos": "n.",
+        "meaning_zh": "由两个或更多词素组成的复合词",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "compound"
+      },
+      {
+        "lemma": "keeper",
+        "cefr": "B1",
+        "ipa": "/ˈkiːpər/",
+        "pos": "n.",
+        "meaning_zh": "看守、保护或照管的人",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "keeper"
+      },
+      {
+        "lemma": "breadwinner",
+        "cefr": "C1",
+        "ipa": "/ˈbredwɪnər/",
+        "pos": "n.",
+        "meaning_zh": "为家庭提供主要收入的人，不是烤面包的人",
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "surface": "breadwinner"
+      },
+      {
+        "lemma": "title",
+        "cefr": "A2",
+        "ipa": "/ˈtaɪtəl/",
+        "pos": "n.",
+        "meaning_zh": "称号或头衔，不是文章标题",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "titles"
+      },
+      {
+        "lemma": "respect",
+        "cefr": "B1",
+        "ipa": "/rɪˈspekt/",
+        "pos": "n.",
+        "meaning_zh": "尊敬，在称呼里表现对对方的敬意",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "respect"
+      },
+      {
+        "lemma": "standing",
+        "cefr": "C1",
+        "ipa": "/ˈstændɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "地位，不是站着",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "standing"
+      },
+      {
+        "lemma": "syncopation",
+        "cefr": "C2",
+        "ipa": "/ˌsɪŋkəˈpeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "此处指词中音节或音段脱落；音乐语境另有切分节奏义",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "syncopation"
+      },
+      {
+        "lemma": "internal",
+        "cefr": "B2",
+        "ipa": "/ɪnˈtɜːrnəl/",
+        "pos": "adj.",
+        "meaning_zh": "内部的；指词中间的语音",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "internal"
+      },
+      {
+        "lemma": "lord",
+        "cefr": "B2",
+        "ipa": "/lɔːrd/",
+        "pos": "n.",
+        "meaning_zh": "历史头衔或尊称；不是任何男性的普通称呼",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "lord"
+      },
+      {
+        "lemma": "respectively",
+        "cefr": "B2",
+        "ipa": "/rɪˈspektɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "分别地，表示按前文的顺序一一对应",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "respectively"
+      },
+      {
+        "lemma": "courtesy",
+        "cefr": "B2",
+        "ipa": "/ˈkɜːrtəsi/",
+        "pos": "n.",
+        "meaning_zh": "礼貌、客气",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "courtesy"
+      },
+      {
+        "lemma": "ladder",
+        "cefr": "A2",
+        "ipa": "/ˈlædər/",
+        "pos": "n.",
+        "meaning_zh": "梯子；和社会地位连用时是层级的比拟",
+        "cue_ids": [
+          "cue_00037"
+        ],
+        "surface": "ladder"
+      },
+      {
+        "lemma": "simply",
+        "cefr": "A2",
+        "ipa": "/ˈsɪmpli/",
+        "pos": "adv.",
+        "meaning_zh": "仅仅、只是在这里这个意义上",
+        "cue_ids": [
+          "cue_00039"
+        ],
+        "surface": "simply"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be tied to",
+        "school_level": "初中",
+        "explanation_zh": "和什么有关；这里不是字面上用绳绑住。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "is tied to"
+      },
+      {
+        "expression": "a number of",
+        "school_level": "初中",
+        "explanation_zh": "一些、若干；后接复数名词。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "a number of words"
+      },
+      {
+        "expression": "at first glance",
+        "school_level": "初中",
+        "explanation_zh": "乍一看，表示还没仔细研究。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "at first glance"
+      },
+      {
+        "expression": "trace one's roots back to",
+        "school_level": "高中",
+        "explanation_zh": "追溯来源；her 是把 lady 这个词拟人化，不是在讲真实人物。",
+        "cue_ids": [
+          "cue_00007",
+          "cue_00008"
+        ],
+        "surface": "traces her roots back to the Old English words"
+      },
+      {
+        "expression": "refer to",
+        "school_level": "初中",
+        "explanation_zh": "指的是、所代表的是；这里用过去时解释旧词。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "referred to"
+      },
+      {
+        "expression": "a loaf of bread",
+        "school_level": "小学",
+        "explanation_zh": "一整个单位的面包，不是单片。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "a loaf of bread"
+      },
+      {
+        "expression": "the direct ancestor of",
+        "school_level": "高中",
+        "explanation_zh": "某个词的直接前身，这里借用家族关系的概念。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "the direct ancestor of"
+      },
+      {
+        "expression": "the root of a word",
+        "school_level": "高中",
+        "explanation_zh": "词的来源或较早形式；演变细节以词典为准。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "the root of our word dairy"
+      },
+      {
+        "expression": "as early as",
+        "school_level": "初中",
+        "explanation_zh": "早在某个时期就有，用来强调这个时间比预想早。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "As early as"
+      },
+      {
+        "expression": "head of the household",
+        "school_level": "初中",
+        "explanation_zh": "一户人家中的主事者；此处说明旧称呼，不表示现在的家庭角色规则。",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "head of the household"
+      },
+      {
+        "expression": "a compound of",
+        "school_level": "高中",
+        "explanation_zh": "由什么合成的词语；原句用古英语形式举例。",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "a compound of"
+      },
+      {
+        "expression": "come to be",
+        "school_level": "高中",
+        "explanation_zh": "随着时间渐渐成为。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "came to be"
+      },
+      {
+        "expression": "title of respect",
+        "school_level": "高中",
+        "explanation_zh": "表示尊敬的称号或头衔，不是文章标题。",
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "surface": "titles of respect"
+      },
+      {
+        "expression": "social standing",
+        "school_level": "高中",
+        "explanation_zh": "社会地位；不是指身体站着。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "social standing"
+      },
+      {
+        "expression": "through a process known as",
+        "school_level": "高中",
+        "explanation_zh": "通过一种叫作某名称的过程。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "Through a process known as"
+      },
+      {
+        "expression": "an expression of courtesy",
+        "school_level": "高中",
+        "explanation_zh": "表示礼貌的一种称呼或表达形式。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "an expression of courtesy"
+      },
+      {
+        "expression": "move down the ladder of social standing",
+        "school_level": "拓展",
+        "explanation_zh": "比喻词的适用范围向较广人群扩展，不是对任何人价值作排序。",
+        "cue_ids": [
+          "cue_00036",
+          "cue_00037"
+        ],
+        "surface": "moved down the ladder of social standing"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be tied to 里的 be 加过去分词",
+        "school_level": "初中",
+        "explanation_zh": "is tied to 从状态上表达与别的词有关，主语 Lady 被拿来比较。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "is tied to a number of words"
+      },
+      {
+        "point_name": "that 从句修饰 words",
+        "school_level": "初中",
+        "explanation_zh": "that 指前面的 words，并在从句中作 seem 的主语。",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006"
+        ],
+        "surface": "that seem at first glance etymologically unrelated"
+      },
+      {
+        "point_name": "一般现在时讲词源",
+        "school_level": "初中",
+        "explanation_zh": "traces 加 s，因为主语是拟人化的 She。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "She traces"
+      },
+      {
+        "point_name": "which 从句并列不同时间",
+        "school_level": "高中",
+        "explanation_zh": "referred 说明过去的词义，is 说明当前可认定的亲缘。",
+        "cue_ids": [
+          "cue_00009",
+          "cue_00010"
+        ],
+        "surface": "which referred to a loaf of bread and is the direct ancestor"
+      },
+      {
+        "point_name": "where 引导定语从句",
+        "school_level": "初中",
+        "explanation_zh": "where 修饰 place，在从句中表达工作地点。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "the place where the dairymaid works"
+      },
+      {
+        "point_name": "become 作系动词",
+        "school_level": "初中",
+        "explanation_zh": "became 是过去式，后面给出演变出来的词形。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "daege became hlafdige"
+      },
+      {
+        "point_name": "序数词定位世纪",
+        "school_level": "小学",
+        "explanation_zh": "the ninth century 表第九世纪，不用数字 nine 作序数。",
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "surface": "the ninth century"
+      },
+      {
+        "point_name": "both … and 并列两个主语",
+        "school_level": "初中",
+        "explanation_zh": "both 和 and 对称连接两个旧词，然后一起接谓语。",
+        "cue_ids": [
+          "cue_00028",
+          "cue_00029",
+          "cue_00030"
+        ],
+        "surface": "Both hlafweard, the breadwinner, and hlafdige, the bread kneader, came to be"
+      },
+      {
+        "point_name": "现在分词补充说明",
+        "school_level": "高中",
+        "explanation_zh": "referring to 补上这些头衔所指的人群。",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "referring to citizens"
+      },
+      {
+        "point_name": "known as 作后置修饰",
+        "school_level": "高中",
+        "explanation_zh": "known as 后说这一过程叫什么，修饰 process。",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "a process known as syncopation"
+      },
+      {
+        "point_name": "不定式补充变化结果",
+        "school_level": "高中",
+        "explanation_zh": "to become 连接语音变化与最终词形，不能机械译成词语有意行动。",
+        "cue_ids": [
+          "cue_00033",
+          "cue_00034"
+        ],
+        "surface": "lost their internal sounds to become"
+      },
+      {
+        "point_name": "respectively 按前后顺序配对",
+        "school_level": "初中",
+        "explanation_zh": "把两个现代词依原来提及的先后顺序配回各自前身。",
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "surface": "lord and lady, respectively"
+      },
+      {
+        "point_name": "though 引导让步",
+        "school_level": "高中",
+        "explanation_zh": "Though 交代称呼虽保持礼貌，但使用范围还有变化。",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "Though still an expression of courtesy"
+      },
+      {
+        "point_name": "现在完成时与 since",
+        "school_level": "初中",
+        "explanation_zh": "has since moved 表示从此前时间点到后来发生的变化。",
+        "cue_ids": [
+          "cue_00036"
+        ],
+        "surface": "has since moved"
+      },
+      {
+        "point_name": "被动加不定式表示用途",
+        "school_level": "初中",
+        "explanation_zh": "is used to mean 表示被用来表达某义，并非 used to do 过去常常。",
+        "cue_ids": [
+          "cue_00038",
+          "cue_00039"
+        ],
+        "surface": "is now often used to mean"
+      }
+    ]
+  }
 }
