@@ -219,5 +219,56 @@
     "en_count": 1994,
     "zh_count": 1994,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb529203",
+    "episode_number": 1,
+    "segment_start_ms": 2654,
+    "segment_end_ms": 5707614,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-529203",
+    "course_id": "vs-tmdb-movie-529203-full-subtitle-source",
+    "task_id": "95ca96ec0b61834e9e6fef0778efcecb0dd799904f81dd1d158021036d9e2a1f",
+    "source_sha256": "0974197209d5579879e5149089f85c2a6c8e794dea56c8b0b7013f4d257d9969",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "95ca96ec0b61834e9e6fef0778efcecb0dd799904f81dd1d158021036d9e2a1f",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-529203-full-subtitle-source",
+        "title_zh": "疯狂原始人2",
+        "title_en": "The Croods: A New Age",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/tbVZ3Sq88dZaCANlUcewQuHQOaE.jpg",
+        "duration_seconds": 5708,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-529203"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/ymrtrxlu.json",
+          "sha256": "aaa1c5b19475d89f467b50d765d2e3ff2980ff528460c59e14e20cbe9529dfdd",
+          "count": 2402
+        },
+        "zh": {
+          "url": "https://u.pone.rs/phiiypyq.json",
+          "sha256": "a28de62f02a0573937d88bcf8800bfe17c578068b572abec3d4ed6c6689d5117",
+          "count": 2402
+        }
+      }
+    },
+    "en_count": 2402,
+    "zh_count": 2402,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
