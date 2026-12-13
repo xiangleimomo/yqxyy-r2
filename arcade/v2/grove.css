@@ -1,0 +1,50 @@
+/* G21 · Dew Grove. Orchard route and course controls. */
+body[data-view=game][data-game=G21] { background:#0b1d23 }
+[data-view=game][data-game=G21] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G21] #game-wallet { margin:0; padding:1px 6px; color:#cfebe5; background:none; border:0; box-shadow:none }
+[data-view=game][data-game=G21] .play-panel { padding:0; overflow:hidden; background:#17373a; border-color:#435e55 }
+[data-view=game][data-game=G21] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G21] .gamebar { padding:6px 10px; flex-direction:row; align-items:center; color:#ffecb8 }
+[data-view=game][data-game=G21] .campaign-progress { padding:0 10px 6px; background:none; border:0; margin:0; font-size:11px; color:#cae4de }
+[data-game=G21][data-view=game] .stage { min-height:0; padding:6px; gap:6px; background:linear-gradient(#0a2c3055,#0f22264d),url(../assets/v2/grove-maze.webp) center/cover }
+[data-game=G21] .arcade-screen { border:0; background:none; box-shadow:none; display:flex; align-items:center; justify-content:center; aspect-ratio:auto }
+[data-game=G21] #arcade-canvas { display:block; width:min(100%,76vh); max-width:100%; height:auto; aspect-ratio:19/15; border-radius:12px; touch-action:none; outline-offset:-2px; box-shadow:0 8px 20px #0a231f99,0 0 0 2px #bbd9887a }
+[data-game=G21][data-view=game] #mission {
+  display:flex; align-items:center; justify-content:space-between; gap:4px; flex:none;
+  border-radius:12px; padding:2px 8px; margin:0; background:#092f30ec; border:1px solid #6da39177; color:#ffeba8; max-height:none; font-size:13px
+}
+[data-game=G21] .dew-meter { flex:none; color:#bafcdf; font-size:12px }
+[data-game=G21][data-view=game] .dew-word {
+  flex:1; min-width:0; font-size:clamp(14px,1.8vw,18px); line-height:1.3; min-height:42px; max-height:64px; padding:3px; white-space:normal;
+  overflow-wrap:anywhere; overflow:auto; background:none; border:0; color:#ffebae; box-shadow:none; text-align:left
+}
+[data-game=G21][data-view=game] .arcade-controls { padding:4px; border-radius:14px; border:1px solid #9ec5935c; background:#0a2a2cdb; margin:0; gap:7px; display:flex; justify-content:space-evenly; align-items:center }
+[data-game=G21] .arcade-controls button { min-height:44px; border-radius:12px; border:1px solid #91ccbd99; background:linear-gradient(#2a6460,#123637); color:#f5fff4; touch-action:none; padding:5px 10px; font-size:14px }
+[data-game=G21] .arcade-dpad button { color:#fff2c6; font-size:20px; font-weight:700; box-shadow:inset 0 1px 0 #ecffbd60,0 3px 0 #0a2225 }
+[data-game=G21] .arcade-controls button:active { background:#b8efd9; color:#143640 }
+[data-game=G21] .arcade-actions { display:flex; flex-wrap:wrap; gap:4px; align-items:center; justify-content:center }
+[data-game=G21] .arcade-cover { background:radial-gradient(#092728fa,#082725c7); color:#fff1c7; border-radius:12px }
+[data-game=G21] .arcade-cover p { color:#e4fff1; max-width:400px }
+[data-game=G21] #arcade-start { background:linear-gradient(#fff3ba,#ebae55); color:#322a14; min-height:44px; border:0 }
+[data-game=G21] .stage:has(.result-banner)>:not(.result-banner) { display:none }
+[data-game=G21] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:16px auto; padding:18px; background:#0d3032f2 }
+body:not(.mobile-game)[data-game=G21] .stage:has(canvas):not(:has(.result-banner)) { display:grid; grid-template-columns:minmax(0,1fr) 174px; align-items:center; grid-template-rows:1fr 1fr; gap:12px; min-height:410px }
+body:not(.mobile-game)[data-game=G21] .arcade-screen { grid-area:1/1/3/2 }
+body:not(.mobile-game)[data-game=G21] #mission { grid-area:1/2; flex-direction:column; align-self:end; padding:12px }
+body:not(.mobile-game)[data-game=G21] .arcade-controls { grid-area:2/2; flex-direction:column; align-self:start; padding:12px }
+body.mobile-canvas[data-game=G21] .arcade-screen { background:none }
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G21] .arcade-actions { display:grid; grid-template-columns:1fr }
+}
+@media(orientation:landscape){
+  body.mobile-canvas[data-game=G21] .stage:has(.arcade-screen){ grid-template-columns:minmax(0,1fr) 195px; grid-template-rows:auto 1fr }
+  body.mobile-canvas[data-game=G21] #mission { flex-direction:column; padding:2px }
+  body.mobile-canvas[data-game=G21] .dew-word { min-height:34px; max-height:45px; line-height:1.2; text-align:center }
+  body.mobile-canvas[data-game=G21] .arcade-controls { gap:4px; padding:3px; max-height:100%; overflow:auto }
+  body.mobile-canvas[data-game=G21] .arcade-controls button { min-width:40px; min-height:40px; padding:3px 6px }
+}
+@media(prefers-reduced-motion:reduce){[data-game=G21] #app * { animation:none!important; transition:none!important }}
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G21] .stage { background-position:left center }
+}
+[data-game=G21] .dew-word::after { content:''; display:block; width:100%; height:3px; border-radius:3px; margin-top:4px; background:linear-gradient(to right,#ffd475 var(--progress,0%),#54847c70 0) }
