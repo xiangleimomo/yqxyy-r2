@@ -784,7 +784,7 @@ window.MovieClassroom = {
         const reopenClassic=(compat=webCompatibility)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,sourceChoice,transportChoice,null,classicWeb,compat?sourceUrl:'').catch(()=>{});};
         window.SFWebEmbedGuard.addControls(stage,frame,()=>reopenClassic(),null,{compatibility:webCompatibility,onCompatibility:enabled=>reopenClassic(enabled)});
       }
-      if(nav){const host=document.createElement('div');host.className='movie-embed-episodes';stage.append(host);for(const [label,target] of [['上一集',nav.prev],['下一集',nav.next]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=!target;b.onclick=()=>this.goEpisode(target?.id);host.append(b);}this.attachEpisodePicker(stage,host,nav,movie);}
+      if(nav)this.attachEpisodeNavigation(stage,nav,movie);
       this.frame=frame;
       const nextEmbeddedSource=()=>{
         if(generation!==this.generation)return;
@@ -1102,6 +1102,19 @@ window.MovieClassroom = {
     const index=rows.findIndex(row=>row.id===movie.id);
     return {rows,index,prev:index>0?rows[index-1]:null,next:index>=0?rows[index+1]||null:null};
   },
+  // Keep all programme navigation OUTSIDE the video rectangle and its controls.
+  attachEpisodeNavigation(stage,nav,movie,player=null,panel=null){
+    if(!nav)return;
+    const anchor=panel||stage;
+    const wrapper=document.createElement('section');wrapper.className='movie-episode-navigation';wrapper.setAttribute('aria-label','剧集导航');
+    const host=document.createElement('div');host.className='movie-episode-actions';host.setAttribute('role','group');host.setAttribute('aria-label','上一集、下一集和选集');
+    wrapper.append(host);anchor.after(wrapper);
+    for(const [label,target] of [['上一集',nav.prev],['下一集',nav.next]]){
+      const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=!target;b.onclick=()=>{if(target)this.goEpisode(target.id,player,panel);};host.append(b);
+    }
+    this.attachEpisodePicker(wrapper,host,nav,movie,player,panel);
+    return wrapper;
+  },
   attachEpisodePicker(stage,host,nav,movie,player,panel){
     if(!nav)return;
     const menu=document.createElement('div');menu.className='movie-episode-picker';menu.hidden=true;
@@ -1117,9 +1130,9 @@ window.MovieClassroom = {
       const b=document.createElement('button');b.type='button';b.textContent='第 '+row.episode_number+' 集';b.setAttribute('aria-current',row.id===movie.id?'true':'false');b.onclick=()=>this.goEpisode(row.id,player,panel);grid.append(b);
     }};
     select.onchange=draw;heading.append(title,select,close);menu.append(heading,grid);stage.append(menu);draw();
-    const trigger=document.createElement('button');trigger.type='button';trigger.className='movie-episode-trigger';trigger.textContent='选集';trigger.setAttribute('aria-label','选集');
-    const hide=()=>{menu.hidden=true;trigger.setAttribute('aria-expanded','false');};
-    close.onclick=hide;trigger.onclick=()=>{menu.hidden=!menu.hidden;trigger.setAttribute('aria-expanded',String(!menu.hidden));stage.classList.add('subtitle-settings-visible');if(!menu.hidden){const active=grid.querySelector('[aria-current=true]');active?.scrollIntoView({block:'nearest'});}};
+    const trigger=document.createElement('button');trigger.type='button';trigger.className='movie-episode-trigger';trigger.textContent='选集';trigger.setAttribute('aria-label','选集');trigger.setAttribute('aria-expanded','false');
+    const hide=()=>{menu.hidden=true;trigger.setAttribute('aria-expanded','false');trigger.focus();};
+    close.onclick=hide;trigger.onclick=()=>{menu.hidden=!menu.hidden;trigger.setAttribute('aria-expanded',String(!menu.hidden));if(!menu.hidden){const active=grid.querySelector('[aria-current=true]');if(active)grid.scrollTop=Math.max(0,active.offsetTop-grid.offsetTop);}};
     host.append(trigger);
   },
   attachMovieControls(app,player,movie,group,nav=null){
@@ -1158,7 +1171,7 @@ window.MovieClassroom = {
     if(!window.SFCaptionFullscreen)button('fullscreen').onclick=()=>panel.requestFullscreen?.().catch(()=>{});
     window.SFDesktopPlayer?.attach({stage,player,showControls:show,hideControlsLater:hideLater,lesson:{seriesId:'full-movie',ep:{episodeId:1}}});
     const controls=stage.querySelector('.sf-desktop-player-controls');
-    if(nav&&controls){this.attachEpisodePicker(stage,controls,nav,movie,player,panel);
+    if(nav){this.attachEpisodeNavigation(stage,nav,movie,player,panel);
       if(nav.next)player.addEventListener('ended',()=>this.goEpisode(nav.next.id,player,panel),{once:true});
     }
     // Full movies use the in-picture controls on touch devices as well.

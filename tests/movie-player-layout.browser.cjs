@@ -97,6 +97,34 @@ const fs=require('fs'),assert=require('assert');
   assert.equal(await page.locator('.sf-desktop-player-controls:visible').count(),1,'fullscreen keeps one control bar');
   await page.locator('.sf-full-movie-player').evaluate(el=>el.classList.remove('subtitle-page-fullscreen'));
  }
+ // Exercise both embedded and native programme navigation, including mobile.
+ await page.evaluate(()=>{
+  const root=document.querySelector('#app');root.innerHTML='<div class="movie-watch-frame"><iframe title="fixture"></iframe></div>';
+  const stage=root.firstElementChild;
+  const rows=[{id:'ep1',season_number:1,episode_number:1},{id:'ep2',season_number:1,episode_number:2},{id:'ep3',season_number:2,episode_number:1}];
+  window.episodeFixture={rows,index:1,prev:rows[0],next:rows[2]};
+  MovieClassroom.attachEpisodeNavigation(stage,window.episodeFixture,{id:'ep2'});
+ });
+ for(const viewport of [{width:390,height:844},{width:844,height:390}]){
+  await page.setViewportSize(viewport);
+  const stage=await page.locator('.movie-watch-frame').boundingBox(),bar=await page.locator('.movie-episode-actions').boundingBox();
+  assert(bar.y>=stage.y+stage.height,'navigation must never cover the iframe or its fullscreen controls');
+  await page.getByRole('button',{name:'选集',exact:true}).click();
+  const menu=await page.locator('.movie-episode-picker').boundingBox();
+  assert(menu.y>=bar.y+bar.height,'episode picker expands below navigation');
+  await page.getByRole('button',{name:'关闭选集'}).click();
+ }
+ await page.evaluate(()=>{
+  const root=document.querySelector('#app');root.innerHTML='<section class="direct-video-panel sf-full-movie-player sf-tv-player"><div class="movie-watch-frame"><video></video></div></section>';
+  const panel=root.firstElementChild,stage=panel.firstElementChild;
+  MovieClassroom.attachEpisodeNavigation(stage,window.episodeFixture,{id:'ep2'},stage.querySelector('video'),panel);
+ });
+ assert.equal(await page.locator('.sf-full-movie-player + .movie-episode-navigation').count(),1);
+ await page.locator('.sf-full-movie-player').evaluate(el=>el.classList.add('subtitle-page-fullscreen'));
+ assert.equal(await page.locator('.movie-episode-navigation').isVisible(),false);
+ await page.locator('.sf-full-movie-player').evaluate(el=>el.classList.remove('subtitle-page-fullscreen'));
+ // Restore the full-film fixture for the existing aspect-ratio assertion.
+ await page.evaluate(()=>MovieClassroom.renderWatch(app,'film'));
  const bounds=await page.locator('video').boundingBox();assert(Math.abs(bounds.width/bounds.height-16/9)<.02);
  const controls=await page.locator('.sf-desktop-player-controls').boundingBox(),caption=await page.locator('.video-caption').boundingBox();
  assert(controls.y>=bounds.y && controls.y+controls.height<=bounds.y+bounds.height+1,'mobile toolbar overlays video');

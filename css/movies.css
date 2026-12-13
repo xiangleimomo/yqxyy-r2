@@ -262,8 +262,21 @@
   .movie-start-poster .movie-start-play{width:56px;height:56px;font-size:26px}
 }
 
-/* Episode navigation stays in the player, including landscape fullscreen. */
-.movie-episode-picker[hidden]{display:none!important}.movie-episode-picker:not([hidden]){position:absolute;z-index:85;right:10px;bottom:52px;width:min(420px,calc(100% - 20px));max-height:75%;overflow:auto;box-sizing:border-box;padding:10px;background:#20252af5;color:white;border:1px solid #ffffff30;border-radius:10px;overscroll-behavior:contain}.movie-episode-heading{display:flex;gap:8px;align-items:center;margin-bottom:8px}.movie-episode-heading select{flex:1;min-width:0;color:#111;background:#fff}.movie-episode-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:6px}.movie-episode-grid button,.movie-episode-heading button,.movie-embed-episodes button{background:#ffffff15;color:white;border:1px solid #ffffff30;border-radius:6px;padding:8px;cursor:pointer}.movie-episode-grid button[aria-current=true]{background:#458b35;color:white}.sf-full-movie-player .sf-desktop-player-controls .movie-episode-trigger{width:auto;min-width:27px;white-space:nowrap;font-size:11px}.movie-embed-episodes{position:absolute;bottom:8px;right:8px;z-index:45;display:flex;gap:5px}.movie-embed-episodes button:disabled{opacity:.4}.sf-full-movie-player.sf-tv-player .sf-desktop-player-controls [data-desktop-act=prev],.sf-full-movie-player.sf-tv-player .sf-desktop-player-controls [data-desktop-act=next]{display:grid!important}
+/* Series navigation occupies its own row, never the playback surface. */
+.movie-episode-navigation{position:static;display:block;width:100%;box-sizing:border-box;margin:10px 0 16px;padding:0;color:inherit}
+.movie-episode-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.movie-episode-actions button{min-height:44px;min-width:0;padding:8px 6px;box-sizing:border-box;border:1px solid #c8d9ea;border-radius:9px;background:#fff;color:#24527b;font-size:14px;font-weight:600;cursor:pointer;touch-action:manipulation}
+.movie-episode-actions button:disabled{opacity:.45;cursor:default}
+.movie-episode-actions .movie-episode-trigger{background:#e7f2ff;border-color:#9fc6eb;color:#1767ac}
+.movie-episode-picker[hidden]{display:none!important}
+.movie-episode-navigation .movie-episode-picker:not([hidden]){position:static;display:block;width:100%;max-height:none;box-sizing:border-box;margin-top:8px;padding:12px;background:#fff;color:#243b52;border:1px solid #c8d9ea;border-radius:10px}
+.movie-episode-heading{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.movie-episode-heading select{flex:1;min-width:0;color:#243b52;background:#fff}
+.movie-episode-grid{position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:6px;max-height:240px;overflow:auto;overscroll-behavior:contain}
+.movie-episode-grid button,.movie-episode-heading button{background:#f2f7fc;color:#24527b;border:1px solid #c8d9ea;border-radius:6px;padding:8px;min-height:40px;cursor:pointer}
+.movie-episode-grid button[aria-current=true]{background:#2878bd;border-color:#2878bd;color:#fff}
+.sf-full-movie-player.subtitle-page-fullscreen + .movie-episode-navigation{display:none!important}
+
 
 .media-progress-note{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:#2872a4;text-decoration:none;overflow-wrap:anywhere}
 
