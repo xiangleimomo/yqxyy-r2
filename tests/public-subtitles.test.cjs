@@ -114,6 +114,13 @@ const fetcher = async (raw) => {
   const before = calls.length;
   await service({ action: "subtitles", query: "冰雪奇缘", year: "2013" });
   assert.equal(calls.length, before, "cached metadata and subtitle list");
+  const both=await service({action:"subtitles",query:"冰雪奇缘",year:"2013",language:"both"});
+  assert.deepEqual(both.list.map(f=>f.language).sort(),["en","zh"]);
+  const chinese=both.list.find(f=>f.language==="zh");
+  const zh=await service({action:"subtitle-download",provider:"stremio",imdbId:chinese.imdbId,fileId:chinese.id,language:"zh"});
+  assert.equal(zh.language,"zh");
+  assert(zh.text.startsWith("WEBVTT"));
+  await assert.rejects(service({action:"subtitle-download",provider:"stremio",imdbId:chinese.imdbId,fileId:chinese.id,language:"en"}));
   const file = a.list[0];
   const d = await service({
     action: "subtitle-download",

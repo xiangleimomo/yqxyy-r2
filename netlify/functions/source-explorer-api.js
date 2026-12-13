@@ -146,7 +146,7 @@ async function subtitles(body) {
   // Series subtitle lookup must be scoped to the exact season and episode.
   // The public Stremio provider supports series episode IDs; the account
   // search endpoint below is title-wide and can return subtitles for other eps.
-  if (body.mediaType === "tv" || body.type === "series")
+  if (body.language === "zh" || body.language === "both" || body.mediaType === "tv" || body.type === "series")
     return publicSubtitles(body);
   if (process.env.OPENSUBTITLES_API_KEY) {
     try {
