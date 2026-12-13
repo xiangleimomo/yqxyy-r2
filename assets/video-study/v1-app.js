@@ -16,7 +16,7 @@ const bridgeMedia=()=>mediaType==="bilibili"||mediaType==="native-direct"||media
 let embedController=null,embedState={clock:false,seek:false,play:false,pause:false},embedStatus=null;
 const thirdParty=()=>mediaType==="third-party";
 const embedFullControl=()=>embedState.clock&&embedState.seek&&embedState.play&&embedState.pause;
-function embedStatusText(){const name=embedState.provider||"第三方播放器";return name+" · "+(embedState.error?"接口提示："+embedState.error:embedFullControl()?"已收到进度，可请求播放控制":embedState.clock?"已收到进度，字幕自动跟随":"等待进度接口；可手动对时或切换线路")+(embedState.clock?" · "+time(mediaTime*1000):"");}
+function embedStatusText(){const name=(embedState.provider||"第三方播放器")+(embedState.nativeBridge?" · WebView控制":"");return name+" · "+(embedState.error?"接口提示："+embedState.error:embedFullControl()?"已收到进度，可请求播放控制":embedState.clock?"已收到进度，字幕自动跟随":"等待进度接口；可手动对时或切换线路")+(embedState.clock?" · "+time(mediaTime*1000):"");}
 function refreshEmbedStatus(){if(embedStatus)embedStatus.textContent=embedStatusText();const b=document.getElementById("studyPlay");if(b&&thirdParty()){b.disabled=!(embedState.play&&embedState.pause);b.title=b.disabled?"请使用画面内播放控件":b.getAttribute("aria-label");}}
 function startEmbeddedMovie(){
  const url=new URL(movieContext.url,location.href);if(url.protocol!=="https:"||url.username||url.password)throw Error("无效第三方播放器地址");

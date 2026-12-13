@@ -206,3 +206,30 @@ test('VidFast experimental controls require identified progress',()=>{
  receive({type:'PLAYER_EVENT',data:{event:'play',tmdbId:14836,mediaType:'movie',currentTime:12,duration:6024}});
  assert.equal(b.command('seek',33),true);assert.deepEqual(sent.at(-1),[{command:'seek',time:33},origin]);b.dispose();
 });
+
+test('FlixCloud native bridge enables only verified active session and retains public fallback',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={navigator:{userAgent:'YQXYYAndroid/1.8.30'},crypto:{getRandomValues:b=>b.fill(7)},addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ const origin='https://flixcloud.cc',b=create(frame,origin+'/e/example',()=>{},host),receive=(data,o=origin,source=frame.contentWindow)=>listeners.get('message')({source,origin:o,data});
+ b.probe();const session=sent.find(([m])=>m.type==='YQX_FLIX_CONTROL_V1')[0].session;
+ const state={type:'YQX_FLIX_STATE_V1',session,available:true,currentTime:18,duration:6024,paused:false,rate:1,seekable:true};
+ receive(state,'https://invalid.example');receive({...state,session:'bad'});receive(state,origin,{});assert.equal(b.snapshot().nativeBridge,false);
+ receive(state);assert.equal(b.snapshot().nativeBridge,true);assert.equal(b.snapshot().position,18);
+ assert.equal(b.command('pause'),true);assert.equal(sent.at(-1)[0].command,'pause');
+ assert.equal(b.command('seek',33),true);assert.equal(sent.at(-1)[0].value,33);
+ receive({...state,available:false});assert.equal(b.snapshot().nativeBridge,false);assert.equal(b.command('seek',33),false);
+ receive({type:'time',currentTime:20,duration:6024});assert.equal(b.snapshot().position,20);b.dispose();
+});
+test('FlixCloud page bridge requires direct trusted parent, user-started video and seekable range',()=>{
+ const {install}=require('../assets/video-study/flixcloud-control.js'),sent=[],listeners=new Map(),docListeners=new Map();
+ let plays=0,pauses=0,rate=1,t=0,paused=true;
+ const video={tagName:'VIDEO',isConnected:true,duration:100,readyState:4,mediaKeys:null,get currentTime(){return t},set currentTime(v){t=v},get paused(){return paused},get playbackRate(){return rate},set playbackRate(v){rate=v},ended:false,seekable:{length:1,start:()=>0,end:()=>90},getBoundingClientRect:()=>({width:640,height:360}),play(){plays++;paused=false;return Promise.resolve()},pause(){pauses++;paused=true}};
+ let videos=[video];
+ const parent={postMessage:(m,o)=>sent.push([m,o])},origin='https://yqxxyy.netlify.app',win={parent,location:{origin:'https://flixcloud.cc',pathname:'/e/example'},document:{addEventListener:(n,f)=>docListeners.set(n,f),removeEventListener:n=>docListeners.delete(n),querySelectorAll:()=>videos},getComputedStyle:()=>({display:'block',visibility:'visible'}),addEventListener:(n,f)=>listeners.set(n,f),removeEventListener:n=>listeners.delete(n),setInterval:()=>1,clearInterval(){}};
+ install(win,origin);const session='a'.repeat(32),send=(command,value,o=origin,source=parent)=>listeners.get('message')({source,origin:o,data:{type:'YQX_FLIX_CONTROL_V1',session,command,value}});
+ send('attach',null,'https://evil.example');send('attach',null,origin,{});assert.equal(sent.length,0);
+ send('attach');assert.equal(sent.at(-1)[0].available,false);send('play');assert.equal(plays,0);
+ paused=false;t=10;docListeners.get('playing')({target:video});send('state');assert.equal(sent.at(-1)[0].available,true);
+ send('pause');assert.equal(pauses,1);send('seek',44);assert.equal(t,44);send('seek',95);assert.equal(t,44);send('setRate',1.5);assert.equal(rate,1.5);
+ videos=[video,{...video}];send('pause');assert.equal(pauses,1);assert.equal(sent.at(-1)[0].available,false);
+ send('detach');assert.equal(sent.at(-1)[1],origin);
+});

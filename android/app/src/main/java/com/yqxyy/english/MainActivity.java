@@ -186,6 +186,7 @@ public class MainActivity extends Activity {
         setContentView(root);
         nativeStudy = new NativeStudyPlayer(this, browser, root);
         nativeStudy.attach();
+        FlixCloudControl.install(this,browser);
         movieHandoff=new MovieNativeHandoff(this,browser);
         nativeStudy.setMovieHandoff(movieHandoff);
 
