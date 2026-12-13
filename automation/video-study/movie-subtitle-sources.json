@@ -372,5 +372,56 @@
     "en_count": 1845,
     "zh_count": 1845,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb14160",
+    "episode_number": 1,
+    "segment_start_ms": 44920,
+    "segment_end_ms": 5732400,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-14160",
+    "course_id": "vs-tmdb-movie-14160-full-subtitle-source",
+    "task_id": "bd93dedd26684acab2d71d19293e1b31e5f06d386a559b81242737d0443006b1",
+    "source_sha256": "bc6c4dc7907e55d7fda2866191430a6a265113c0adcd0e28bc6db9ddc0678773",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "bd93dedd26684acab2d71d19293e1b31e5f06d386a559b81242737d0443006b1",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-14160-full-subtitle-source",
+        "title_zh": "飞屋环游记",
+        "title_en": "Up",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+        "duration_seconds": 5733,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-14160"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/stqjkrek.json",
+          "sha256": "ac3484fdaafa29c85a5323c2acc9655d70d13f43f1185c22c40ffe86c5860236",
+          "count": 1195
+        },
+        "zh": {
+          "url": "https://u.pone.rs/xndwriww.json",
+          "sha256": "9b941618899953c1ec25f1600e91e3cc6e3145d788445e6e7b0d4035a7ef01d4",
+          "count": 1195
+        }
+      }
+    },
+    "en_count": 1195,
+    "zh_count": 1195,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
