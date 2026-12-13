@@ -984,5 +984,56 @@
     "en_count": 2113,
     "zh_count": 819,
     "coverage": "reviewed_original_full_film_english_sdh_and_chinese_dialogue_with_two_reviewed_source_cue_supplements"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb950",
+    "episode_number": 1,
+    "segment_start_ms": 2210,
+    "segment_end_ms": 5433344,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-950",
+    "course_id": "vs-tmdb-movie-950-full-subtitle-source",
+    "task_id": "8f24f05ff3d635ca86a782a8eb46422ec5bffcc1d0f7d1448fc1286096037b4c",
+    "source_sha256": "62eeaba9dd7532689105280842e3bf5074fe48d5962b01fd06bc6840345ae61d",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "8f24f05ff3d635ca86a782a8eb46422ec5bffcc1d0f7d1448fc1286096037b4c",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-950-full-subtitle-source",
+        "title_zh": "冰河世纪2：融冰之灾",
+        "title_en": "Ice Age: The Meltdown",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+        "duration_seconds": 5434,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-950"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/xeliczow.json",
+          "sha256": "825ea134b10c209741ec509056b8b349fa1f85f67c8e5dd98eaa2e1204a9a11e",
+          "count": 1691
+        },
+        "zh": {
+          "url": "https://u.pone.rs/aozkbprt.json",
+          "sha256": "b5cb3124ecca08923267cd38a7421e312869b98c7bc36effcc9dd38080c26493",
+          "count": 704
+        }
+      }
+    },
+    "en_count": 1691,
+    "zh_count": 704,
+    "coverage": "reviewed_original_full_film_english_sdh_and_chinese_dialogue_with_six_reviewed_source_cue_supplements"
   }
 ]
