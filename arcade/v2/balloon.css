@@ -1,0 +1,63 @@
+/* G12 • Festival at dawn. */
+body[data-view=game][data-game=G12] { background:#161638 }
+[data-view=game][data-game=G12] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G12] #game-wallet { padding:1px 6px; margin:0; background:none; border:none; box-shadow:none; color:#cadfd9 }
+[data-view=game][data-game=G12] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G12] .play-panel { padding:0; overflow:hidden; background:#202752; border-color:#405b5f }
+[data-view=game][data-game=G12] .gamebar { padding:6px 10px; align-items:center; flex-direction:row; color:#ffedb9 }
+[data-view=game][data-game=G12] .campaign-progress { margin:0; background:none; border:none; padding:0 10px 6px; font-size:11px; color:#d1deda }
+[data-view=game][data-game=G12] .stage { background:linear-gradient(#354370,#1e2548); padding:10px; border:0; border-radius:0; min-height:0 }
+[data-view=game][data-game=G12] .arcade-screen { position:relative; min-width:0; background:none; border:none; box-shadow:none }
+[data-view=game][data-game=G12] #arcade-canvas {
+  background:url(../assets/v2/balloon-festival.webp) center/cover no-repeat,linear-gradient(#8d7652,#395d60,#1c4449);
+  cursor:pointer; touch-action:none;
+}
+[data-view=game][data-game=G12] .arcade-dpad { display:none }
+[data-view=game][data-game=G12] #arcade-cover { background:radial-gradient(ellipse at center,#152825f2,#16262bc4 60%,#1b150822); backdrop-filter:none; padding:7px; z-index:2 }
+[data-view=game][data-game=G12] #arcade-cover h2 { color:#ffebb3; margin:0 0 6px }
+[data-view=game][data-game=G12] #arcade-cover h2::before { content:"SKY PARADE"; margin-bottom:6px; color:#dbfbec }
+[data-view=game][data-game=G12] #arcade-cover p { color:#fcf8eb; max-width:340px; line-height:1.55 }
+[data-view=game][data-game=G12] #mission { padding:0; margin:0; min-height:0; border:none; background:none }
+[data-view=game][data-game=G12] .balloon-current {
+  width:100%; padding:7px; overflow-wrap:anywhere; min-height:44px; background:#182344; border-color:#dfa96d;
+  color:#ffebbd; font-weight:700; font-size:17px; line-height:1.4;
+}
+[data-view=game][data-game=G12] .word-reader { padding:9px; margin:0; background:#151c39; border:1px solid #55716f; min-width:0; overflow:auto }
+[data-view=game][data-game=G12] .word-reader-focus { color:#f6f2df; font-size:14px; line-height:1.4; font-weight:500 }
+[data-view=game][data-game=G12] .word-reader-list { display:grid; grid-template-columns:minmax(0,1fr) }
+[data-view=game][data-game=G12] .word-reader-chip {
+  color:#bbeadf; background:#253462; min-height:44px; border:1px solid #526f72; gap:4px 10px; text-align:left;
+}
+[data-view=game][data-game=G12] .word-reader-chip span { color:#eee9d9 }
+[data-view=game][data-game=G12] .arcade-controls { padding:0; margin:0 }
+[data-view=game][data-game=G12] .arcade-actions { width:100%; display:grid; grid-template-columns:1fr 1fr }
+[data-view=game][data-game=G12] .arcade-actions button { min-height:44px; color:#fff2ca; background:linear-gradient(#485584,#2d3463); border-color:#628486; box-shadow:0 2px #0a1a1b }
+[data-view=game][data-game=G12] .stage .primary { min-height:44px; color:#332414; background:linear-gradient(#fff3bd,#e6a353); box-shadow:0 2px #824d2b }
+[data-view=game][data-game=G12] .stage :focus-visible { outline:3px solid #ffedb3; outline-offset:-3px }
+[data-view=game][data-game=G12] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+[data-view=game][data-game=G12] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:20px auto; padding:20px }
+body[data-view=game][data-game=G12]:not(.mobile-game) .stage:has(canvas):not(:has(.result-banner)) {
+  display:grid; grid-template-columns:minmax(0,1fr) clamp(200px,22%,265px);
+  grid-template-rows:auto minmax(0,1fr) auto; gap:10px;
+}
+body[data-view=game][data-game=G12]:not(.mobile-game) .arcade-screen { grid-column:1; grid-row:1/4; align-self:center }
+body[data-view=game][data-game=G12]:not(.mobile-game) .word-reader { max-height:42vh }
+body.mobile-canvas[data-game=G12] .stage { padding:4px 3px 6px; gap:4px }
+body.mobile-canvas[data-game=G12] .balloon-current { padding:4px; font-size:14px }
+body.mobile-canvas[data-game=G12] .word-reader { padding:3px }
+body.mobile-canvas[data-game=G12] .word-reader-focus { font-size:12px; min-height:0; text-align:center }
+body.mobile-canvas[data-game=G12] .word-reader-list { display:none }
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G12] #arcade-canvas { width:100%!important; height:100%!important; max-height:120vw }
+}
+@media(orientation:portrait) and (min-height:720px) {
+  body.mobile-canvas[data-game=G12] .word-reader-list { display:flex; flex-wrap:wrap; justify-content:center; gap:4px; margin-top:4px; max-height:98px; overflow:auto }
+  body.mobile-canvas[data-game=G12] .word-reader-chip { line-height:1.2; font-size:12px; padding:5px; gap:3px 6px }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-view=game][data-game=G12] #app * { transition:none!important; animation:none!important }
+}
+[data-view=game][data-game=G12] #mission { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; gap:7px }
+[data-view=game][data-game=G12] #mission b { color:#ffeeac; font-size:16px; font-variant-numeric:tabular-nums; padding-left:5px }
+[data-view=game][data-game=G12] #mission b.urgent { color:#ffb4a4 }
+[data-game=G12] .balloon-current { white-space:normal }
