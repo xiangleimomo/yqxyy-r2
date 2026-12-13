@@ -59,7 +59,6 @@ async function submitSource(payload,token){
 }
 async function readCatalog(){
  const r=await fetch("/data/video-study/catalog-v2.json",{cache:"no-store",signal:AbortSignal.timeout(10000)});
- if(r.status===404)return [];
  if(!r.ok)throw Error("R2课程目录读取失败 HTTP "+r.status);
  const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.courses))throw Error("R2课程目录格式错误");
  return data.courses.filter(x=>/^vs-[a-z0-9_-]{1,97}$/.test(x.id)&&isR2(x.course_path)&&["published","offline"].includes(x.status)).map(x=>({...x,registry:"r2"}));

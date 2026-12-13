@@ -33,5 +33,19 @@ export async function serveData(request, fetchObject = getObject) {
   }
 }
 
-export default request => serveData(request);
+// Local preview only: use the documented public R2 origin for the narrowly
+// scoped public catalog/lesson files. No credentials, private inbox or writes.
+const publicPreviewKey=key=>/^(?:data\/(?:movie-series|movie-playback|movie-hub-catalog|movie-hub-providers|movie-posters)\.json|data\/movies\/[a-zA-Z0-9_-]+\/movies\.json|data\/movie-library\/v2\/(?:index\.json|objects\/[a-f0-9]{64}\.json)|data\/video-study\/(?:catalog-v2\.json|published\/vs-[a-z0-9_-]+\/[a-f0-9]{20}\/(?:course|en|zh)\.json|movie-tracks\/[A-Za-z0-9_-]+\/bundle\.json))$/.test(key);
+export function localPublicPreview(request,enabled){
+  return enabled==="1"&&["localhost","127.0.0.1","[::1]"].includes(new URL(request.url).hostname);
+}
+export default request => {
+  const enabled=globalThis.Netlify?.env?.get("YQX_LOCAL_PUBLIC_READ")??globalThis.process?.env?.YQX_LOCAL_PUBLIC_READ;
+  if(!localPublicPreview(request,enabled))return serveData(request);
+  return serveData(request,(key,options)=>{
+    if(!publicPreviewKey(key))return getObject(key,options);
+    const url=new URL("/"+key.split("/").map(encodeURIComponent).join("/"),"https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev");
+    return fetch(url,{...options,redirect:"error",cache:"no-store"});
+  });
+};
 export const config = { path: '/data/*' };

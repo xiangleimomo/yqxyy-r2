@@ -7,7 +7,7 @@ if (fs.existsSync('.env')) process.loadEnvFile('.env');
 const requiredR2 = ['R2_ENDPOINT', 'R2_BUCKET', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY'];
 const missingR2 = requiredR2.filter(name => !process.env[name]);
 if (missingR2.length) {
-  console.warn('缺少 R2 本地环境变量：' + missingR2.join(', ') + '。静态页面及外部字幕接口仍可测试；R2 课程资源读取/上传不可用。');
+  console.warn('缺少 R2 本地环境变量：' + missingR2.join(', ') + '。本机预览将尝试从公开 R2 只读加载影视及课程目录；管理上传仍不可用。');
 }
 require('./build-static.cjs');
 let timer;
@@ -22,7 +22,7 @@ const watchers = ['assets', 'css', 'js', 'arcade', 'source-lab', 'netlify'].map(
 watchers.push(fs.watch(root, (_, name) => { if (name === 'index.html') rebuild(); }));
 // Keep local CLI state and Deno cache inside the ignored project directory.
 const child = spawn(process.execPath, [path.join(root, 'node_modules/netlify-cli/bin/run.js'), 'dev', '--framework', '#static', '--dir', 'dist', '--port', '8888', '--no-open'], {
-  cwd: root, stdio: 'inherit', env: { ...process.env, APPDATA: path.join(root, '.netlify/cli-profile'), DENO_DIR: path.join(root, '.netlify/deno-cache') }
+  cwd: root, stdio: 'inherit', env: { ...process.env, YQX_LOCAL_PUBLIC_READ: missingR2.length?'1':'0', APPDATA: path.join(root, '.netlify/cli-profile'), DENO_DIR: path.join(root, '.netlify/deno-cache') }
 });
 let probing = false;
 const probe = setInterval(async () => {

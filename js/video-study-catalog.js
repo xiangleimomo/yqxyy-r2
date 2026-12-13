@@ -86,7 +86,7 @@ window.VideoStudyCatalog=(()=>{
     const pack=window.VSCore.validateMovieLesson(await window.VSStorage.readPack(row.course_path),row);if(route!==location.hash)return;remember(row,items);
     const g=groups(items).find(g=>g.episodes.some(x=>x.id===row.id));window.MovieClassroom.movieLesson={route,id,pack,back:g?groupHref(g):"#/video-study"};
     return await window.MovieClassroom.renderWatch(app,id);
-   }catch(e){if(route===location.hash){app.el().textContent="电影分集暂不可用："+(e.message||"读取失败");const a=document.createElement("a");a.href="#/video-study";a.textContent=" 返回视频精学";app.el().append(a)}}
+   }catch(e){if(route===location.hash){app.el().textContent="电影分集暂不可用："+(e.message||"读取失败");const retry=document.createElement("button");retry.className="btn";retry.textContent="重新加载";retry.onclick=()=>{invalidateCatalogue();window.MovieClassroom.invalidateLibrary();void openMovieLesson(app,id,lessonId)};const a=document.createElement("a");a.href="#/video-study";a.textContent=" 返回视频精学";app.el().append(retry,a)}}
   }
  function completion(x){try{const state=JSON.parse(localStorage.getItem("vs-v1-state:"+catalogueScope()+":"+x.id)||"null");const s=state?.items?.lastSummary?.v;return !!(s?.total>0&&s.passed===s.total)}catch{return false}}
  function visited(g){try{return localStorage.getItem("vs-series-last:"+catalogueScope()+":"+g.id)}catch{return null}}

@@ -33,7 +33,7 @@ test('PC full film uses unified subtitle workspace while retaining pre-navigatio
  const movies=read('js/movies.js'),study=read('assets/video-study/v1-app.js');
  assert.match(movies,/!requestNativeHandoff&&!classicWeb&&\(desktopWeb\|\|/);
  assert.match(movies,/secureEmbed:desktopWeb\?/);
- assert.match(movies,/classicPlayback:desktopWeb\?\(\)=>reopen\(true\)/);
+ assert.match(movies,/classicPlayback:desktopWeb&&!sharedLesson\?\(\)=>reopen\(true\)/);
  assert.ok(study.indexOf('movieContext.secureEmbed?.(biliFrame)')<study.indexOf('biliFrame.src=url.href'));
  assert.match(study,/if\(!secured\)\{biliFrame.hidden=true/);
  assert.match(study,/function desktopEmbedControls\(/);
@@ -41,3 +41,5 @@ test('PC full film uses unified subtitle workspace while retaining pre-navigatio
  assert.match(study,/speed.disabled=!embedState.rateControl/);
  assert.match(movies,/!embeddedOnly&&!requestNativeHandoff&&transportChoice/);
 });
+
+test('PC movie lessons use embedded workspace, preserve reviewed pack and route, and never claim WebView handoff',()=>{const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8'),movies=read('js/movies.js'),study=read('assets/video-study/v1-app.js'),catalog=read('js/video-study-catalog.js');assert.match(movies,/browserProductionSources\(movie,group\)/);assert.match(movies,/if\(embedded&&sourceUrl&&!requestNativeHandoff&&!classicWeb/);assert.match(movies,/lessonPack:sharedLesson\?\.pack\|\|null/);assert.match(movies,/desktopWeb\?"protocol":"auto"/);assert.match(study,/if\(movieContext\.embedded\)\{install\(p,false,true\);startEmbeddedMovie\(\);render\(\);\}/);assert.match(study,/!movieContext\?\.lessonPack\)toolbar\.append/);assert.match(catalog,/retry\.textContent="重新加载"/);});
