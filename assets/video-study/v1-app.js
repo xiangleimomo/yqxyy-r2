@@ -51,7 +51,7 @@ function startEmbeddedMovie(){
   if(state.clock&&!state.seekPending){mediaTime=state.position;syncSubtitleTime(mediaTime);}
   if(was!==[state.clock,state.play,state.pause,state.seek,state.rateControl].join("|"))mobileRenderControls();
   refreshEmbedStatus();mobileRefreshControls();
- });
+ },window,{playbackMode:movieContext.playbackMode});
  if(movieContext.desktopWeb)movieContext.addGuardControls?.(biliFrame.closest(".player"),biliFrame,()=>{
   embedController?.dispose();embedController=null;mediaPlaying=false;stopAt=null;loop=false;mobileLoop=false;embedState={clock:false,seek:false,play:false,pause:false,error:"播放器已关闭"};refreshEmbedStatus();
  });
@@ -59,7 +59,12 @@ function startEmbeddedMovie(){
  movieContext.ready();refreshEmbedStatus();
 }
 function embedSourceSheet(){mobileSheet("播放源",body=>{
- for(const x of movieContext.sources||[]){body.append(mobileSheetRow(x.label,[x.selected?"当前线路":"",x.capability?.()||"待检测"].filter(Boolean).join(" · "),()=>{$("studySheet").close();x.select()}));if(x.native)body.append(mobileSheetRow(x.label+" · 原生模式","备用",()=>{$("studySheet").close();x.native()}));}
+ let lastGroup="";
+ for(const x of movieContext.sources||[]){
+  if(x.group&&x.group!==lastGroup){body.append(el("div","muted",x.group));lastGroup=x.group;}
+  body.append(mobileSheetRow(x.label,[x.selected?"当前线路":"",x.capability?.()||"待检测"].filter(Boolean).join(" · "),()=>{$("studySheet").close();x.select()}));
+  if(x.native)body.append(mobileSheetRow(x.label+" · 原生模式","备用",()=>{$("studySheet").close();x.native()}));
+ }
  if(movieContext.classicPlayback)body.append(mobileSheetRow("原播放界面","保留原网页功能",movieContext.classicPlayback));
  if(movieContext.reloadEmbed)body.append(mobileSheetRow("重新加载当前线路","",movieContext.reloadEmbed));
  if(movieContext.prev)body.append(mobileSheetRow("上一集","",movieContext.prev));
@@ -405,7 +410,8 @@ function viewingSettingsSheet(){
   function draw(){
    body.replaceChildren();
    body.append(mobileSheetRow("字幕设置","语言 / 遮挡",mobileCaptionSheet),mobileSheetRow("字幕偏移",offsetLabel(),offsetSheet),mobileSheetRow("字幕字号","",mobileFontSheet),mobileSheetRow("播放倍速",(bridgeMedia()?mediaRate:video.playbackRate)+"×",mobileRateSheet),mobileSheetRow("单句循环",mobileLoop?"开启":"关闭",()=>{mobileToggleLoop();draw()}),mobileSheetRow("字幕自动滚动",mobilePrefs.follow?"开启":"关闭",()=>{mobileToggleFollow();draw()}));
-   if(thirdParty())body.append(mobileSheetRow("播放源",movieContext.meta?.source_label||"",embedSourceSheet),mobileSheetRow("手动字幕对时",time(mediaTime*1000),embedTimeSheet),note(embedStatusText()));
+   if(movieContext?.sources?.length)body.append(mobileSheetRow("播放源",movieContext.meta?.source_label||"",embedSourceSheet));
+   if(thirdParty())body.append(mobileSheetRow("手动字幕对时",time(mediaTime*1000),embedTimeSheet),note(embedStatusText()));
    if(animationContext)body.append(mobileSheetRow("逐词高亮",mobilePrefs.marks?"开启":"关闭",()=>{mobilePrefs.marks=!mobilePrefs.marks;mobileSavePrefs();render();draw()}));
    body.append(mobileSheetRow("字幕检测记录",trackStatus(),subtitleDiagnosticsSheet),mobileSheetRow("导入外挂字幕","SRT / VTT / JSON",()=>open(()=>{$("sources").open=true;$("subtitleFile").click()})));if(movieContext)body.append(mobileSheetRow("查找外挂中英文字幕","手动核对版本",movieSubtitleLookupSheet));
    if(animationContext){
@@ -720,6 +726,7 @@ $("studySheetClose").onclick=()=>$("studySheet").close();$("studySheet").addEven
  else{
   const back=document.querySelector(".study-back");back.href="#";back.setAttribute("aria-label","返回原嵌入播放器");back.onclick=e=>{e.preventDefault();nativeClose();movieContext.back();};
   const draft={schemaVersion:"1.0",status:"draft",course:movieContext.meta,media:{video_url:movieContext.url},sourceTracks:{en:[],zh:[]},subtitles:[],words:[],grammar:[],quiz:[],quiz_fallbacks:[]};
+  if(!movieContext.embedded&&movieContext.sources?.length){const b=button("播放源",embedSourceSheet);b.id="nativeMovieSource";$("title").after(b);}
   if(movieContext.lessonPack){document.documentElement.classList.add("movie-study-lesson");const p=JSON.parse(JSON.stringify(movieContext.lessonPack));p.media={...p.media,video_url:movieContext.url};install(p);back.setAttribute("aria-label","返回分集目录");$("courseUrl").value=""}else{animationTracksPending=!!movieContext.movieResourceId;if(movieContext.embedded){install(draft,false,true);startEmbeddedMovie();render();}else install(draft);$("meta").textContent="光影课堂 · "+trackStatus();$("viewSubtitleStatus").textContent=trackStatus();$("courseUrl").value="";if(animationTracksPending)void loadPublishedMovieSubtitles(course);}
  }
 }else{let url=new URLSearchParams(location.search).get("lesson")||"/data/video-study/three-kingdoms/C0013397.json";$("courseUrl").value=url;if(!embeddedLesson)render();let saved=local.get("vs-v1:imported",null);if(saved&&!new URLSearchParams(location.search).has("lesson")){try{install(saved)}catch{load(url)}}else load(url);}

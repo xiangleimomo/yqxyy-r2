@@ -43,19 +43,22 @@ test('Android HLS first-line failures time out and continue to the next source',
   assert.match(js, /Movie HLS fatal error:/);
 });
 
-test('Production Android movie policy: EmbedBandit then VidRock, 28 movie lines, only documented episode lines, DUB edition isolation',()=>{
+test('Production Android movie policy: EmbedBandit then VidRock, ordered native, WebView and protocol lines; DUB edition isolation',()=>{
  const context={window:{YQXMovieHandoff:{postMessage(){}}},navigator:{userAgent:'Mozilla/5.0 YQXYYAndroid/1.8.6'},URL};
  vm.runInNewContext(js,context);const app=context.window.MovieClassroom;
  const movie={id:'tmdb-movie-671',tmdbId:671,mediaType:'movie'};
  const group={dynamicCategory:'animated'};
  const sources=app.androidProductionSources(movie,group);
- assert.equal(sources.length,28);
+ assert.equal(sources.length,18);
+ assert.deepEqual(Array.from(sources,x=>x.playbackMode),["native","native",...Array(8).fill("webview"),...Array(8).fill("protocol")]);
+ assert.deepEqual(Array.from(sources,x=>x.number),[26,9,26,9,2,3,10,14,15,30,2,3,4,12,15,16,22,37]);
  assert.deepEqual(Array.from(sources.slice(0,2),x=>x.id),['embedbandit','vidrock']);
  assert.equal(sources.filter(x=>x.autoHandoff).length,2);
- assert.equal(new Set(Array.from(sources,x=>x.url)).size,28);
+ assert.equal(new Set(Array.from(sources,x=>x.url)).size,13);
+ assert.equal(new Set(Array.from(sources,x=>x.id)).size,18);
  assert.equal(app.androidProductionSources(movie,{dynamicCategory:'animation'}),null);
  const episodes=app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv',directRuleMetadata:{season_number:2,episode_number:5}},{libraryCategory:'kids',dynamicTv:true});
- assert.equal(episodes.length,23);
+ assert.equal(episodes.length,16);
  assert.deepEqual(Array.from(episodes.slice(0,2),x=>x.id),['embedbandit','vidrock']);
  assert.equal(episodes.filter(x=>x.autoHandoff).length,2);
  const epURL=new URL(episodes[0].url);
@@ -75,7 +78,7 @@ test('Production Android movie policy: EmbedBandit then VidRock, 28 movie lines,
  assert.equal(app.androidProductionSources({id:'tmdb-tv-1399',tmdbId:1399,mediaType:'tv'},{libraryCategory:'documentary',dynamicTv:true}).length,0);
  const dub=app.androidProductionSources({...movie,originalEmbedSources:[{url:'https://flixcloud.cc/example1',label:'Reanime · DUB · HD-1 · EP1'},{url:'https://flixcloud.cc/example2',label:'Reanime · DUB · HD-2 · EP1'}]},group);
  assert.equal(dub.length,2);
- assert.ok(dub[0].label.includes('HD-2'));assert.ok(dub.every(x=>x.englishDub&&x.autoHandoff));
+ assert.ok(dub[0].label.includes('HD-2'));assert.ok(dub.every(x=>x.englishDub&&!x.autoHandoff&&x.playbackMode==="webview"));
  assert.equal(classroom('Mozilla/5.0 Chrome/120').androidProductionSources(movie,group),null);
 });
 
@@ -88,7 +91,7 @@ test('Movie handoff opens the real study UI with ephemeral session and retains i
  assert.match(js,/this\.movieStudyContext=/);
  // Initial handoff failure falls back to embed-only; a reused episode may retry native playback.
  assert.match(js,/const retryNative=!!this\.movieStudyContext\?\.reusedEpisode;/);
- assert.match(js,/this\.renderWatch\(app,id,'provider-'\+providerIndex,retryNative\?'embed':'embed-only'\)/);
+ assert.match(js,/this\.renderWatch\(app,id,'provider-'\+\(retryNative\?providerIndex:fallbackProviderIndex\),retryNative\?'native-handoff':'embed-only'\)/);
  assert.match(native,/m\.acceptWebHandoff/);assert.doesNotMatch(native,/new Dialog|new PlayerView/);
  assert.match(player,/"load_direct" ->/);assert.match(player,/private fun loadDirect/);
  assert.match(player,/setTrackTypeDisabled\(C\.TRACK_TYPE_TEXT,true\)/);
@@ -275,4 +278,26 @@ test('General page bridge refuses encrypted video, changed route and unknown ori
  docListeners.get('encrypted')({target:video});send('pause');assert.equal(video.paused,false);assert.equal(sent.at(-1)[0].available,false);
  win.location.pathname='/embed/movie/999';send('pause');assert.equal(video.paused,false);
  install({...win,location:{origin:'https://vidsrc.mov.evil.example',pathname:route},addEventListener(){throw Error('unknown origin must not attach')}},origin);
+});
+
+test('Explicit WebView and dedicated protocol modes remain separate',()=>{
+ const {create}=require('../assets/video-study/embed-player.js');
+ const origin='https://embed.vidrift.net',route='/embed/movie/14836';
+ for(const mode of ['webview','protocol']){
+  const sent=[],listeners=new Map(),frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={navigator:{userAgent:'YQXYYAndroid/1.8.31'},crypto:{getRandomValues:b=>b.fill(6)},addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+  const b=create(frame,origin+route,()=>{},host,{playbackMode:mode}),receive=data=>listeners.get('message')({source:frame.contentWindow,origin,data});
+  b.probe();
+  const state={type:'vidrift:state',tmdbId:14836,mediaType:'movie',currentTime:23,duration:6024,paused:false,speed:1};
+  receive(state);
+  if(mode==='webview'){
+   assert.equal(b.snapshot().clock,false);
+   const request=sent.find(([m])=>m.type==='YQX_EMBED_CONTROL_V1')[0];
+   receive({type:'YQX_EMBED_STATE_V1',route,session:request.session,available:true,currentTime:18,duration:6024,paused:false,rate:1,seekable:true});
+   assert.equal(b.snapshot().nativeBridge,true);assert.equal(b.command('pause'),true);assert.equal(sent.at(-1)[0].type,'YQX_EMBED_CONTROL_V1');
+  }else{
+   assert.equal(sent.some(([m])=>m.type==='YQX_EMBED_CONTROL_V1'),false);
+   assert.equal(b.snapshot().nativeBridge,false);assert.equal(b.snapshot().position,23);assert.equal(b.command('pause'),true);assert.equal(sent.at(-1)[0].type,'vidrift:pause');
+  }
+  b.dispose();
+ }
 });
