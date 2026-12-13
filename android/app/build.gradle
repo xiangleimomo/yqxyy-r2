@@ -20,9 +20,9 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    // v1.8.31: General WebView playback bridge and observed source capabilities.
-    versionCode 78
-    versionName '1.8.31'
+    // v1.8.32: Curated source modes and simplified player settings.
+    versionCode 79
+    versionName '1.8.32'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
