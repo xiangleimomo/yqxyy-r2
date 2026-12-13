@@ -1035,5 +1035,56 @@
     "en_count": 1691,
     "zh_count": 704,
     "coverage": "reviewed_original_full_film_english_sdh_and_chinese_dialogue_with_six_reviewed_source_cue_supplements"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb116149",
+    "episode_number": 1,
+    "segment_start_ms": 35000,
+    "segment_end_ms": 5256082,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-116149",
+    "course_id": "vs-tmdb-movie-116149-full-subtitle-source",
+    "task_id": "b93d66f86c218c463fcc8a8525965e331c417ab8b8ab8639a3eb469278c32855",
+    "source_sha256": "1d974dcdd1df170d1f7fc2abdd2e79e3398ed2fb2d0b8abeccf4f0cb2e902a5a",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "b93d66f86c218c463fcc8a8525965e331c417ab8b8ab8639a3eb469278c32855",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-116149-full-subtitle-source",
+        "title_zh": "帕丁顿熊",
+        "title_en": "Paddington",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/wpchRGhRhvhtU083PfX2yixXtiw.jpg",
+        "duration_seconds": 5257,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-116149"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/spztfqik.json",
+          "sha256": "fb20ab754eb996f763f6121e867a446ec491856dce87b086e60454807b250b8b",
+          "count": 1207
+        },
+        "zh": {
+          "url": "https://u.pone.rs/nlhiznvj.json",
+          "sha256": "9f74a8c03c14e3ef5f43a6a529f3b0b4ad4db1b43a2df42a9b7a94975ddb49af",
+          "count": 1193
+        }
+      }
+    },
+    "en_count": 1207,
+    "zh_count": 1193,
+    "coverage": "reviewed_original_full_film_independent_chinese_dialogue_with_targeted_translation_repairs"
   }
 ]
