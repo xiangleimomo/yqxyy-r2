@@ -325,3 +325,13 @@
 #webMovieSourceBar:not([hidden]){display:flex;align-items:center;gap:10px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line)}
 #webMovieSource{flex:none;padding:7px 14px;color:var(--purple);border-color:#e5d7ed;font-size:14px}
 #webMovieSourceCurrent{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;color:#666}
+
+/* Keep the guard controls in the player column; never insert a third grid item. */
+@media(min-width:741px){
+ .third-party-watch-mode #app:not(.study-landscape) .workspace>.player{grid-column:1;grid-row:1}
+ .third-party-watch-mode #app:not(.study-landscape) .workspace>.study{grid-column:2;grid-row:1}
+ #studySheet .study-sheet-row{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 10px;margin:3px 0}
+ #studySheet .study-sheet-row .study-sheet-value{font-size:12px;text-align:right;color:#666}
+}
+.third-party-watch-mode .player>.sf-embed-guard-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 10px;font-size:12px;color:#64748b}
+.third-party-watch-mode .player>.sf-embed-guard-bar button{font-size:12px;padding:6px 8px}

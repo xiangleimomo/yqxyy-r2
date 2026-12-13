@@ -494,7 +494,7 @@ window.MovieClassroom = {
       if (current()) { this.cloudRequest = null; button.disabled = false; button.textContent = '云端解析源'; }
     }
   },
-  async renderWatch(app, id, sourceChoice = 'primary', transportChoice = 'auto', cloudSource = null, classicWeb = false) {
+  async renderWatch(app, id, sourceChoice = 'primary', transportChoice = 'auto', cloudSource = null, classicWeb = false, webCompatibilityUrl = '') {
     const generation = this.generation;
     let embeddedOnly=transportChoice==='embed-only';
     let requestNativeHandoff=transportChoice==='native-handoff';
@@ -607,6 +607,9 @@ window.MovieClassroom = {
     const usingBackup = index >= 0 && index < backups.length;
     const selectedChoice = direct ? `direct-${directIndex}` : usingBackup ? (index === 0 ? 'backup' : `backup-${index}`) : 'primary';
     const {url: sourceUrl, embedded} = this.playbackSource(movie, usingBackup ? backups[index] : false);
+    // Compatibility is a transient explicit choice for this exact source URL.
+    // A different source, film or ordinary route navigation starts protected.
+    const webCompatibility=!!(desktopWeb&&embedded&&sourceUrl&&sourceUrl===webCompatibilityUrl);
     // Logical provider/line identity, not short-lived resolved HLS tokens.
     const offsetSource=[sourceChoice,transportChoice,movie.sourceLabel||"",movie.playerMode||""].join("|");
     const sharedLesson=this.movieLesson?.route===location.hash&&[id,resourceId].includes(this.movieLesson.id)?this.movieLesson:null;
@@ -630,13 +633,13 @@ window.MovieClassroom = {
       const resultKey=(url,mode)=>JSON.stringify([resourceId,url,mode||"auto"]);
       const observed=(url,mode)=>results.get(resultKey(url,mode))||"待检测";
       const recordCapability=value=>{if(generation!==this.generation)return;const k=resultKey(sourceUrl,selectedProvider?.playbackMode);results.delete(k);results.set(k,value);while(results.size>120)results.delete(results.keys().next().value);};
-      const reopen=(classic=false)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,sourceChoice,transportChoice,null,classic).catch(()=>{});};
+      const reopen=(classic=false,compat=webCompatibility)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,sourceChoice,transportChoice,null,classic,compat?sourceUrl:'').catch(()=>{});};
       const webGuard=desktopWeb?window.SFWebEmbedGuard:null;
       const context={frame:child,url:sourceUrl,embedded:true,duration:null,position:0,movieResourceId:resourceId,offsetSource,recordCapability,
         playbackMode:production?selectedProvider?.playbackMode:desktopWeb?"protocol":"auto",
         lessonPack:sharedLesson?.pack||null,
-        desktopWeb,secureEmbed:desktopWeb?(frame=>!!webGuard?.secure(frame,sourceUrl,window.location.origin,{strict:webGuard.strictMode()})):null,
-        addGuardControls:desktopWeb?((host,frame,onClose)=>webGuard?.addControls(host,frame,()=>reopen(false),onClose)):null,
+        desktopWeb,secureEmbed:desktopWeb?(frame=>!!webGuard?.secure(frame,sourceUrl,window.location.origin,{strict:webGuard.strictMode(),compatibility:webCompatibility})):null,
+        addGuardControls:desktopWeb?((host,frame,onClose)=>webGuard?.addControls(host,frame,()=>reopen(false),onClose,{inside:true,compatibility:webCompatibility,onCompatibility:enabled=>reopen(false,enabled)})):null,
         classicPlayback:desktopWeb&&!sharedLesson?()=>reopen(true):null,reloadEmbed:()=>reopen(false),
         subtitleLookup:{query:movie.mediaType==='tv'?(movie.directRuleMetadata?.series_title||group.titleEn||group.title||group.titleZh||''):(movie.title||movie.titleZh||''),year:movie.year||'',mediaType:movie.mediaType==='tv'?'tv':'movie',season:Number(movie.directRuleMetadata?.season_number||1),episode:Number(movie.directRuleMetadata?.episode_number||1)},
         meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,source_label:movie.sourceLabel},
@@ -696,7 +699,7 @@ window.MovieClassroom = {
       // Native Android/mobile behavior is deliberately unchanged.
       if (desktopWeb) {
         const guard=window.SFWebEmbedGuard;
-        if(!guard?.secure(frame,sourceUrl,window.location.origin,{strict:guard.strictMode()})){
+        if(!guard?.secure(frame,sourceUrl,window.location.origin,{strict:guard.strictMode(),compatibility:webCompatibility})){
           report('已阻止不安全的第三方播放地址，请选择其他线路。',true);
           const stage=app.el().querySelector('.movie-watch-frame');
           stage.replaceChildren();this.attachSourceMenu(stage,lines,true);return;
@@ -706,7 +709,10 @@ window.MovieClassroom = {
       stage.replaceChildren(frame);
       this.attachSourceMenu(stage,lines,true);
       if(requestNativeHandoff&&!sharedLesson&&fallbackProviderIndex!==providerIndex){const openStudy=document.createElement('button');openStudy.type='button';openStudy.className='btn secondary';openStudy.textContent='使用本线路 WebView 字幕学习';openStudy.onclick=()=>switchProvider(fallbackProviderIndex);stage.after(openStudy);}
-      if(desktopWeb)window.SFWebEmbedGuard.addControls(stage,frame,()=>{this.cleanup();this.renderWatch(app,id,sourceChoice,transportChoice).catch(()=>{});});
+      if(desktopWeb){
+        const reopenClassic=(compat=webCompatibility)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,sourceChoice,transportChoice,null,classicWeb,compat?sourceUrl:'').catch(()=>{});};
+        window.SFWebEmbedGuard.addControls(stage,frame,()=>reopenClassic(),null,{compatibility:webCompatibility,onCompatibility:enabled=>reopenClassic(enabled)});
+      }
       if(nav){const host=document.createElement('div');host.className='movie-embed-episodes';stage.append(host);for(const [label,target] of [['上一集',nav.prev],['下一集',nav.next]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=!target;b.onclick=()=>this.goEpisode(target?.id);host.append(b);}this.attachEpisodePicker(stage,host,nav,movie);}
       this.frame=frame;
       const nextEmbeddedSource=()=>{
