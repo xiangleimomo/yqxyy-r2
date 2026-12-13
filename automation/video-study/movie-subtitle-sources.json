@@ -474,5 +474,56 @@
     "en_count": 1084,
     "zh_count": 1084,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb863",
+    "episode_number": 1,
+    "segment_start_ms": 37160,
+    "segment_end_ms": 5519440,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-863",
+    "course_id": "vs-tmdb-movie-863-full-subtitle-source",
+    "task_id": "a28d13b5e12ac41213c8dd3a59caa079ca428b4cb3ff36e37a93bb5209998a42",
+    "source_sha256": "a84353d8895debea2943860bd3cb540d4c05a5402f9447e7c74a7c40f289f791",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "a28d13b5e12ac41213c8dd3a59caa079ca428b4cb3ff36e37a93bb5209998a42",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-863-full-subtitle-source",
+        "title_zh": "玩具总动员2",
+        "title_en": "Toy Story 2",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+        "duration_seconds": 5520,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-863"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/spqneghe.json",
+          "sha256": "803ce1d338496b5c0274bc081fedb2cf6954c065b07b3d4194f2270a91e6ff8d",
+          "count": 1443
+        },
+        "zh": {
+          "url": "https://u.pone.rs/sytpzdmn.json",
+          "sha256": "9ece1db7a23bbad28dfb17ed67ed0e988ad64d671fb039cbb7b1b1778756b319",
+          "count": 1443
+        }
+      }
+    },
+    "en_count": 1443,
+    "zh_count": 1443,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
