@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d15530b5e2278af00b7d9dde649ab2f1e4ca5dec70a91bb9403ebbe19c8f348a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb516729-ep41",
+      "title_zh": "原来黄金是一片橙树林",
+      "title_en": "The Gold Was an Orange Grove",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/1ffZAucqfvQu36x1C49XfOdjuOG.jpg",
+      "duration_seconds": 5158,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-516729"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/djyxpncl.json",
+        "sha256": "44d49dd65aa5e78ae1c43d7650cbd55197b81351b1fa1e62a8fb4dde59c049f5",
+        "count": 9
+      },
+      "zh": {
+        "url": "https://u.pone.rs/dfinvmmw.json",
+        "sha256": "394d4798755a7bd5009ce5f861adb247aed1e26811279f7a9f407c374b849449",
+        "count": 9
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d15530b5e2278af00b7d9dde649ab2f1e4ca5dec70a91bb9403ebbe19c8f348a",
+  "course_id": "vs-film-tmdb516729-ep41",
+  "source_sha256": "b51164fc99da16d6bb0c7dd313e1aeedabb3623724ae33834b7f20b6befb43af",
+  "title_zh": "原来黄金是一片橙树林",
+  "title_en": "The Gold Was an Orange Grove",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003",
+      "lemma": "thousand",
+      "cefr": "A2",
+      "pos": "num.",
+      "meaning_zh": "千；thousands of 表数量很多，并非确切数字",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "Thousands"
+    },
+    {
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "orange",
+      "cefr": "A1",
+      "pos": "n.",
+      "meaning_zh": "橙子；这里是水果，不是颜色",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Oranges"
+    },
+    {
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004",
+      "lemma": "juicy",
+      "cefr": "B1",
+      "pos": "adj.",
+      "meaning_zh": "多汁的，描述橙子的口感",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "Juicy"
+    },
+    {
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004",
+      "lemma": "one",
+      "cefr": "A2",
+      "pos": "pron.",
+      "meaning_zh": "同类的事物；ones 在这里代替 oranges",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "ones"
+    },
+    {
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "perfect",
+      "cefr": "A2",
+      "pos": "adj.",
+      "meaning_zh": "完美的、好得无可挑剔的",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "perfect"
+    },
+    {
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00006",
+      "lemma": "gold",
+      "cefr": "A2",
+      "pos": "n.",
+      "meaning_zh": "黄金；后文用来比喻橙子的价值",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "gold"
+    },
+    {
+      "id": "w07",
+      "type": "phrase",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00007",
+      "lemma": "look at",
+      "cefr": "A1",
+      "pos": "v.",
+      "meaning_zh": "看着；这里指眼前看到的东西",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "looking at"
+    },
+    {
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00009",
+      "lemma": "grove",
+      "cefr": "C1",
+      "pos": "n.",
+      "meaning_zh": "小片树林；橙树林在这里也可理解为橙园",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "grove"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "pattern": "I think + (that) + 主语 + 谓语",
+      "explanation_zh": "think 后说明判断的内容，that 可以省略。"
+    },
+    {
+      "point_id": "L1-01",
+      "point_name": "人称代词与Be动词",
+      "curriculum_point_id": "L1-01",
+      "curriculum_point_name": "人称代词与Be动词",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "pattern": "主语 + be + 表语",
+      "explanation_zh": "主语 the gold 是单数，be 用 is，后面的 oranges 点明橙子才是这里的宝藏。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把本集词语与中文意思配对。",
+      "explanation_zh": "四个词分别点明水果、口感、黄金和橙子生长的地方。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00004",
+        "cue_00006",
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "orange",
+          "zh": "橙子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "juicy",
+          "zh": "多汁的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "gold",
+          "zh": "黄金"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "grove",
+          "zh": "小片树林"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“Juicy ones, at that!” 强调了什么？",
+      "explanation_zh": "ones 代指 oranges；at that 把「多汁」作为令人惊喜的补充。",
+      "options": [
+        {
+          "id": "A",
+          "text": "橙子还特别多汁"
+        },
+        {
+          "id": "B",
+          "text": "橙子还没成熟"
+        },
+        {
+          "id": "C",
+          "text": "这里一共只有一个橙子"
+        },
+        {
+          "id": "D",
+          "text": "他们不认识这种水果"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "“The gold is oranges.” 这句台词的意思是什么？",
+      "explanation_zh": "gold 在这里是比喻，不是说树上长着金属。",
+      "options": [
+        {
+          "id": "A",
+          "text": "橙子由黄金做成"
+        },
+        {
+          "id": "B",
+          "text": "橙子被看作这里真正珍贵的东西"
+        },
+        {
+          "id": "C",
+          "text": "橙子旁边埋着金币"
+        },
+        {
+          "id": "D",
+          "text": "大家准备拿橙子换金币"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集这个词的意思。",
+      "explanation_zh": "grove 是小片树林，orange grove 是橙树林。",
+      "options": [
+        {
+          "id": "A",
+          "text": "果汁"
+        },
+        {
+          "id": "B",
+          "text": "花盆"
+        },
+        {
+          "id": "C",
+          "text": "小片树林"
+        },
+        {
+          "id": "D",
+          "text": "瓷碗"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grove",
+        "lang": "en-GB"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第1段原声，选出你听到的内容。",
+      "explanation_zh": "先听数量 thousands of，再听水果 oranges。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hundreds of oranges"
+        },
+        {
+          "id": "B",
+          "text": "Thousands of apples"
+        },
+        {
+          "id": "C",
+          "text": "A basket of oranges"
+        },
+        {
+          "id": "D",
+          "text": "Thousands of oranges"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Thousands of oranges.",
+        "answer": "Thousands of oranges",
+        "start_char": 0,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 5132792,
+        "end_ms": 5134875
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第2段原声，选出你听到的内容。",
+      "explanation_zh": "what about the gold 是接着追问「那黄金呢？」。",
+      "options": [
+        {
+          "id": "A",
+          "text": "But what about the gold?"
+        },
+        {
+          "id": "B",
+          "text": "But where are the trees?"
+        },
+        {
+          "id": "C",
+          "text": "And what about the road?"
+        },
+        {
+          "id": "D",
+          "text": "But how about the fruit?"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But what about the gold?",
+        "answer": "But what about the gold?",
+        "start_char": 0,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 5143958,
+        "end_ms": 5146417
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：This orange is so ___ that juice runs down my hand.",
+      "explanation_zh": "汁水流到手上，说明橙子多汁，选 juicy。",
+      "options": [
+        {
+          "id": "A",
+          "text": "tiny"
+        },
+        {
+          "id": "B",
+          "text": "juicy"
+        },
+        {
+          "id": "C",
+          "text": "quiet"
+        },
+        {
+          "id": "D",
+          "text": "round"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：I think ___ ready.",
+      "explanation_zh": "think 后是陈述语序；复数 the oranges 搭配 are。",
+      "options": [
+        {
+          "id": "A",
+          "text": "the oranges is"
+        },
+        {
+          "id": "B",
+          "text": "are the oranges"
+        },
+        {
+          "id": "C",
+          "text": "the oranges are"
+        },
+        {
+          "id": "D",
+          "text": "the oranges be"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：This ___ an orange grove.",
+      "explanation_zh": "this 指眼前的一处地方，be 用 is。",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "am"
+        },
+        {
+          "id": "C",
+          "text": "be"
+        },
+        {
+          "id": "D",
+          "text": "is"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L1-01"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可做备用题。",
+      "explanation_zh": "grove 指小片树林。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "grove",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grove",
+        "lang": "en-GB"
+      },
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "在本集里，grove 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "小片树林"
+        },
+        {
+          "id": "B",
+          "text": "橙汁"
+        },
+        {
+          "id": "C",
+          "text": "金属"
+        },
+        {
+          "id": "D",
+          "text": "沙地"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "grove 指小片树林。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-516729",
+  "series_id": "film-tmdb516729",
+  "series_title_zh": "帕丁顿熊3：秘鲁大冒险",
+  "series_title_en": "Paddington in Peru",
+  "episode_number": 41,
+  "segment_start_ms": 5113625,
+  "segment_end_ms": 5157458,
+  "grammar_reference_version": 1,
+  "reviewNotes": "原片EN1102–1110九条与中文轨一致，完整呈现从猜测到发现橙树林的单一场景。黄金城只是片中传说，黄金指橙子价值的比喻，不作历史事实。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "could",
+        "cefr": "A2",
+        "ipa": "/kʊd/",
+        "pos": "modal v.",
+        "meaning_zh": "会不会、有没有可能；这里是猜测",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Could"
+      },
+      {
+        "lemma": "thousand",
+        "cefr": "A2",
+        "ipa": "/ˈθaʊzənd/",
+        "pos": "num.",
+        "meaning_zh": "千；thousands of 表数量很多，并非确切数字",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Thousands"
+      },
+      {
+        "lemma": "orange",
+        "cefr": "A1",
+        "ipa": "/ˈɒrɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "橙子；这里是水果，不是颜色",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Oranges"
+      },
+      {
+        "lemma": "juicy",
+        "cefr": "B1",
+        "ipa": "/ˈdʒuːsi/",
+        "pos": "adj.",
+        "meaning_zh": "多汁的，描述橙子的口感",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Juicy"
+      },
+      {
+        "lemma": "one",
+        "cefr": "A2",
+        "ipa": "/wʌn/",
+        "pos": "pron.",
+        "meaning_zh": "同类的事物；ones 在这里代替 oranges",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "ones"
+      },
+      {
+        "lemma": "beautiful",
+        "cefr": "A1",
+        "ipa": "/ˈbjuːtɪfəl/",
+        "pos": "adj.",
+        "meaning_zh": "漂亮的",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "beautiful"
+      },
+      {
+        "lemma": "perfect",
+        "cefr": "A2",
+        "ipa": "/ˈpɜːfɪkt/",
+        "pos": "adj.",
+        "meaning_zh": "完美的、好得无可挑剔的",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "perfect"
+      },
+      {
+        "lemma": "gold",
+        "cefr": "A2",
+        "ipa": "/ɡəʊld/",
+        "pos": "n.",
+        "meaning_zh": "黄金；后文用来比喻橙子的价值",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "gold"
+      },
+      {
+        "lemma": "look at",
+        "cefr": "A1",
+        "ipa": "/lʊk æt/",
+        "pos": "v.",
+        "meaning_zh": "看着；这里指眼前看到的东西",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "looking at"
+      },
+      {
+        "lemma": "grove",
+        "cefr": "C1",
+        "ipa": "/ɡrəʊv/",
+        "pos": "n.",
+        "meaning_zh": "小片树林；橙树林在这里也可理解为橙园",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "grove"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "could it be",
+        "school_level": "初中",
+        "explanation_zh": "用问句说出一种尚未确定的可能。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "could it be El Dorado?"
+      },
+      {
+        "expression": "thousands of",
+        "school_level": "初中",
+        "explanation_zh": "成千上万；表示大致数量，后接可数名词复数。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Thousands of oranges."
+      },
+      {
+        "expression": "at that",
+        "school_level": "拓展",
+        "explanation_zh": "补充一个令人惊喜或值得强调的细节，常放在句尾。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "at that!"
+      },
+      {
+        "expression": "every one",
+        "school_level": "初中",
+        "explanation_zh": "强调当中的每一个；这里特指每一颗橙子。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "every one."
+      },
+      {
+        "expression": "what about ...?",
+        "school_level": "小学",
+        "explanation_zh": "提出尚未回应的事情，等于问「那……呢？」。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "what about the gold?"
+      },
+      {
+        "expression": "I think ...",
+        "school_level": "初中",
+        "explanation_zh": "用「我想」给出判断，不说成已确定的事实。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "I think we're looking at it."
+      },
+      {
+        "expression": "an orange grove",
+        "school_level": "高中",
+        "explanation_zh": "一片橙树林；orange 作名词修饰 grove，说的是树种而不是颜色。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "an orange grove"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Could 表推测",
+        "school_level": "初中",
+        "explanation_zh": "Could + 主语 + 动词原形，用来问某种解释是否可能。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "could it be El Dorado?"
+      },
+      {
+        "point_name": "大数复数加 of",
+        "school_level": "初中",
+        "explanation_zh": "thousands of 表概数；具体的 two thousand 不加 s，也不接 of。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Thousands of oranges."
+      },
+      {
+        "point_name": "ones 代替可数名词复数",
+        "school_level": "初中",
+        "explanation_zh": "前面已说过 oranges，所以 juicy ones 不必重复名词。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Juicy ones"
+      },
+      {
+        "point_name": "think 后接省略 that 的宾语从句",
+        "school_level": "初中",
+        "explanation_zh": "think 后的整个 we're looking at it 是判断内容；口语常省略 that。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "I think we're looking at it."
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "小学",
+        "explanation_zh": "we're looking 表说话的当下正在看。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "we're looking at it."
+      },
+      {
+        "point_name": "be 连接主语和表语",
+        "school_level": "小学",
+        "explanation_zh": "is 把主语 gold 和表语 oranges 连起来；台词是在揭示比喻。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "The gold is oranges."
+      }
+    ]
+  }
+}
