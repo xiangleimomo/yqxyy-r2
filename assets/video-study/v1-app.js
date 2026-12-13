@@ -16,16 +16,18 @@ const bridgeMedia=()=>mediaType==="bilibili"||mediaType==="native-direct"||media
 let embedController=null,embedState={clock:false,seek:false,play:false,pause:false},embedStatus=null;
 const thirdParty=()=>mediaType==="third-party";
 const embedFullControl=()=>embedState.clock&&embedState.seek&&embedState.play&&embedState.pause;
-function embedStatusText(){return embedFullControl()?"第三方播放器 · 已开放字幕联动":embedState.clock?"第三方播放器 · 字幕自动跟随，使用画面内播放控件":"第三方播放器 · 等待进度接口；可手动对时或切换线路";}
+function embedStatusText(){const name=embedState.provider||"第三方播放器";return name+" · "+(embedState.error?"接口提示："+embedState.error:embedFullControl()?"已收到进度，可请求播放控制":embedState.clock?"已收到进度，字幕自动跟随":"等待进度接口；可手动对时或切换线路")+(embedState.clock?" · "+time(mediaTime*1000):"");}
 function refreshEmbedStatus(){if(embedStatus)embedStatus.textContent=embedStatusText();const b=document.getElementById("studyPlay");if(b&&thirdParty()){b.disabled=!(embedState.play&&embedState.pause);b.title=b.disabled?"请使用画面内播放控件":b.getAttribute("aria-label");}}
 function startEmbeddedMovie(){
  const url=new URL(movieContext.url,location.href);if(url.protocol!=="https:"||url.username||url.password)throw Error("无效第三方播放器地址");
  nativeClose();mediaType="third-party";mediaTime=0;landscapeDuration=0;mediaPlaying=false;video.hidden=true;biliFrame.hidden=false;biliFrame.title="第三方播放器";biliFrame.referrerPolicy="no-referrer";biliFrame.allow="autoplay; fullscreen; encrypted-media; picture-in-picture";
  document.documentElement.classList.add("third-party-watch-mode");
  embedStatus=el("div","embed-link-status",embedStatusText());$("tabs").after(embedStatus);
+ const sourceTrigger=button("播放源",embedSourceSheet,"embed-source-trigger");sourceTrigger.setAttribute("aria-label","切换播放源");sourceTrigger.title="切换播放源";biliFrame.after(sourceTrigger);
  embedController=window.VSEmbedPlayer.create(biliFrame,url.href,state=>{
   const was=embedState.clock;embedState=state;mediaPlaying=state.playing;mediaRate=state.rate;landscapeDuration=state.duration;
-  if(state.clock){mediaTime=state.position;syncSubtitleTime(mediaTime);}
+  if(state.error){stopAt=null;loop=false;}
+  if(state.clock&&!state.seekPending){mediaTime=state.position;syncSubtitleTime(mediaTime);}
   if(was!==state.clock)mobileRenderControls();
   refreshEmbedStatus();mobileRefreshControls();
  });
@@ -237,7 +239,7 @@ function mobileStep(delta){const n=course?.subtitles?.length||0;if(n)mobilePlayS
 function mobileTogglePlay(){if(thirdParty()&&!(embedState.play&&embedState.pause))return notify("请使用画面内播放控件");if(running||VSAuto.active())return notify("请先结束跟读");if(!course)return;if(mobilePlaying()){pauseMedia();mobileRefreshControls();return}if(mobileLoop){mobilePlaySentence(mobileSelected);return}const segment=episodeBounds();if(segment&&(currentTime()<segment[0]/1000||currentTime()>=segment[1]/1000-.1)){playVideoRange(segment[0],segment[1]);mobileRefreshControls();return}stopAt=null;loop=false;if(bridgeMedia()){if(nativeActive&&!nativeReady)return notify("播放器尚未就绪");biliCommand("play")}else if(video.currentSrc||video.getAttribute("src"))video.play().catch(()=>notify("播放失败，请点击播放器重试"));else notify("请先加载可播放视频");mobileRefreshControls()}
 function mobileToggleLoop(){if(thirdParty()&&!embedFullControl())return notify("当前播放器未开放单句循环控制");if(running||VSAuto.active())return notify("请先结束跟读");mobileLoop=!mobileLoop;if(mobileLoop&&course?.subtitles?.[mobileSelected]){const c=course.subtitles[mobileSelected];if(mobilePlaying()){const [start,end]=shiftedRange(c.start_ms,c.end_ms);if(currentTime()*1000>=start&&currentTime()*1000<end){shadowIndex=mobileSelected;stopAt=end/1000;loop=true}else mobilePlaySentence(mobileSelected)}}else{loop=false;stopAt=null}mobileRenderControls()}
 function mobileFollow(index=mobileSelected){if(running||VSAuto.active())return notify("请先结束跟读");shadowScope="all";shadowIndex=index;showTab("跟读")}
-function mobileRate(value){if(thirdParty())return notify("请使用第三方播放器的倍速设置");if(bridgeMedia()){mediaRate=value;biliCommand("setRate",value)}else video.playbackRate=value}
+function mobileRate(value){if(thirdParty()){if(!embedController?.command("setRate",value))notify("请使用第三方播放器的倍速设置");return}if(bridgeMedia()){mediaRate=value;biliCommand("setRate",value)}else video.playbackRate=value}
 function mobileSheet(title,draw){if(running||VSAuto.active())return notify("请先结束跟读");pauseMedia();const d=$("studySheet"),body=$("studySheetBody");d.classList.remove("word-filter-dialog");$("studySheetTitle").textContent=title;body.replaceChildren();draw(body);if(!d.open)d.showModal();mobileRefreshControls()}
 function mobileSheetRow(label,value,fn){const b=button("",fn,"study-sheet-row");b.append(el("span","",label),el("span","study-sheet-value",value));return b}
 function offsetKey(){return C.subtitleOffsetKey(course,movieContext)}
@@ -258,7 +260,7 @@ function offsetControls(body,redraw){
  body.append(button("恢复默认",()=>{changeSubtitleOffset(0);redraw()}),note("正值延后字幕，负值提前；同一影片同一线路的分集共享偏移，其他课程独立保存。"));
 }
 function offsetSheet(){mobileSheet("字幕偏移",body=>{function draw(){body.replaceChildren();offsetControls(body,draw)}draw()})}
-function subtitleDiagnosticsSheet(){mobileSheet("字幕检测记录",body=>{body.append(note(trackStatus()));if(thirdParty())body.append(note(embedStatusText()),button("手动字幕对时",embedTimeSheet),button("播放源",embedSourceSheet));if(movieContext?.movieResourceId){body.append(note("电影资源ID："+movieContext.movieResourceId),note(movieSubtitleMessage||"尚未读取整片字幕"),button("重新读取已有整片字幕",()=>{$("studySheet").close();void loadPublishedMovieSubtitles(course)}));}for(const x of nativeTextTracks)body.append(note("ExoPlayer: "+[x.language,x.name,x.mime].filter(Boolean).join(" · ")));for(const x of subtitleDiagnostics)body.append(note([x.language,x.name,x.status,x.count].filter(Boolean).join(" · ")));if(!nativeTextTracks.length&&!subtitleDiagnostics.length)body.append(note("尚未取得轨道检测结果"));body.append(note("M3U8 媒体分片本身可能没有独立字幕；内嵌 CC 也不一定能导出完整时间轴。"),button("重新检测字幕",()=>{$("studySheet").close();if(thirdParty()){notify(embedStatusText());return}requestNativeTracks()}),button("导入字幕文件",()=>{$("studySheet").close();$("sources").open=true;$("subtitleFile").click()}));if(movieContext)body.append(button("查找外挂中英文字幕",movieSubtitleLookupSheet));})}
+function subtitleDiagnosticsSheet(){mobileSheet("字幕检测记录",body=>{body.append(note(trackStatus()));if(thirdParty())body.append(note(embedStatusText()),note("有效消息："+(embedState.received||0)+" · 最近："+(embedState.lastEvent||"未收到")+" · 跳转："+(embedState.seek?"可请求":"未确认")),button("重新查询播放器状态",()=>{embedController?.probe();notify("已请求状态，请查看进度回传")}),button("手动字幕对时",embedTimeSheet),button("播放源",embedSourceSheet));if(movieContext?.movieResourceId){body.append(note("电影资源ID："+movieContext.movieResourceId),note(movieSubtitleMessage||"尚未读取整片字幕"),button("重新读取已有整片字幕",()=>{$("studySheet").close();void loadPublishedMovieSubtitles(course)}));}for(const x of nativeTextTracks)body.append(note("ExoPlayer: "+[x.language,x.name,x.mime].filter(Boolean).join(" · ")));for(const x of subtitleDiagnostics)body.append(note([x.language,x.name,x.status,x.count].filter(Boolean).join(" · ")));if(!nativeTextTracks.length&&!subtitleDiagnostics.length)body.append(note("尚未取得轨道检测结果"));body.append(note("M3U8 媒体分片本身可能没有独立字幕；内嵌 CC 也不一定能导出完整时间轴。"),button("重新检测字幕",()=>{$("studySheet").close();if(thirdParty()){embedController?.probe();notify(embedStatusText());return}requestNativeTracks()}),button("导入字幕文件",()=>{$("studySheet").close();$("sources").open=true;$("subtitleFile").click()}));if(movieContext)body.append(button("查找外挂中英文字幕",movieSubtitleLookupSheet));})}
 function movieSubtitleLookupSheet(){
  if(!movieContext)return;
  mobileSheet("查找外挂中英文字幕",body=>{

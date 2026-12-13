@@ -131,3 +131,28 @@ test('third-party bridge accepts only selected frame/origin and advertised contr
  assert.equal(bridge.command('seek',30),true);assert.equal(sent.at(-1)[0].method,'setCurrentTime');assert.equal(sent.at(-1)[1],origin);
  bridge.dispose();assert.equal(listeners.has('message'),false);
 });
+
+test('VidRift uses documented commands and rejects a different title',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map();
+ const frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}};
+ const host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ let state;const origin='https://embed.vidrift.net',b=create(frame,origin+'/embed/movie/10191',s=>state=s,host);
+ const receive=m=>listeners.get('message')({source:frame.contentWindow,origin,data:m});
+ b.probe();assert.equal(sent.at(-1)[0].type,'vidrift:get-state');
+ receive({type:'vidrift:state',tmdbId:10191,mediaType:'movie',currentTime:23,duration:6000,paused:false,speed:1});
+ assert.equal(state.position,23);assert.equal(state.seek,true);
+ assert.equal(b.command('seek',42),true);assert.deepEqual(sent.at(-1)[0],{type:'vidrift:resume',currentTime:42});
+ receive({type:'vidrift:progress',tmdbId:10191,mediaType:'movie',currentTime:24,duration:6000});assert.equal(b.snapshot().seekPending,true);
+ receive({type:'vidrift:state',tmdbId:10191,mediaType:'movie',currentTime:42,duration:6000,paused:false});assert.equal(b.snapshot().seekPending,false);
+ b.command('pause');assert.equal(sent.at(-1)[0].type,'vidrift:pause');
+ b.command('setRate',1.25);assert.deepEqual(sent.at(-1)[0],{type:'vidrift:set',speed:1.25});
+ receive({type:'vidrift:state',tmdbId:999,mediaType:'movie',currentTime:5,duration:100});assert.equal(state.clock,false);assert.equal(state.seek,false);b.dispose();
+});
+test('FlixCloud probes read-only time and does not invent control support',()=>{
+ const {create}=require('../assets/video-study/embed-player.js'),sent=[],listeners=new Map();
+ const frame={contentWindow:{postMessage:(m,o)=>sent.push([m,o])}},host={addEventListener:(n,fn)=>listeners.set(n,fn),removeEventListener:n=>listeners.delete(n)};
+ let state;const origin='https://flixcloud.cc',b=create(frame,origin+'/e/example',s=>state=s,host);
+ b.probe();assert.deepEqual(sent.at(-1),[{command:'getTime'},origin]);
+ listeners.get('message')({source:frame.contentWindow,origin,data:{type:'time',currentTime:18,duration:120}});
+ assert.equal(state.clock,true);assert.equal(state.position,18);assert.equal(b.command('seek',50),false);b.dispose();
+});

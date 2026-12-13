@@ -313,3 +313,5 @@
 #studySheet .study-sheet-row[aria-current="true"] .study-sheet-value{color:var(--purple)}
 
 .third-party-watch-mode .embed-link-status{font-size:12px;padding:8px 12px;background:#f4f7fb;color:#64748b;border-bottom:1px solid #e2e8f0;line-height:1.4}.third-party-watch-mode #studyPlay:disabled{opacity:.42;cursor:default}
+
+.third-party-watch-mode .embed-source-trigger{position:absolute;top:10px;right:10px;z-index:5;padding:8px 12px;border:1px solid rgba(255,255,255,.4);border-radius:9px;background:rgba(20,20,20,.82);color:#fff;font-size:13px;font-weight:600;line-height:1.2;touch-action:manipulation}
