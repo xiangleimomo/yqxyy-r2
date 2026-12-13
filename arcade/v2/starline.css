@@ -1,0 +1,110 @@
+/* G26 · Starline Mine. Floating platforms and course word trail. */
+body[data-view=game][data-game=G26] { background:#081627 }
+[data-view=game][data-game=G26] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G26] #game-wallet { margin:0; padding:1px 6px; color:#cfebe5; background:none; border:0; box-shadow:none }
+[data-view=game][data-game=G26] .play-panel { padding:0; overflow:hidden; background:#132c47; border-color:#537997 }
+[data-view=game][data-game=G26] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G26] .gamebar { padding:6px 10px; flex-direction:row; align-items:center; color:#ffecb8 }
+[data-view=game][data-game=G26] .campaign-progress { padding:0 10px 6px; background:none; border:0; margin:0; font-size:11px; color:#cae4de }
+[data-game=G26][data-view=game] .stage { display:block; min-height:0; padding:0; background:#121631 }
+.starline {
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) minmax(255px,30%); align-items:center; gap:14px; padding:22px;
+  min-height:min(72vh,615px); background:#221940 url(../assets/v2/starline-board.webp) center/cover; isolation:isolate; color:#edf8ff;
+}
+.starline-grid {
+  width:100%; max-width:min(85vh,740px); justify-self:center; align-self:center; display:grid; position:relative; isolation:isolate;
+  grid-template-columns:repeat(9,minmax(0,1fr)); grid-template-rows:repeat(7,minmax(0,1fr)); aspect-ratio:9/7;
+  touch-action:none; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent
+}
+[data-game=G26] .starline button { min-height:40px; min-width:0; padding:4px; line-height:1.2; font-size:14px; white-space:normal; overflow-wrap:anywhere; color:#effaff; border:1px solid #8290c6; border-radius:11px; background:linear-gradient(#3b4372,#222947); touch-action:manipulation; box-shadow:0 2px 3px #060d2599 }
+[data-game=G26] .starline button:focus-visible { outline:2px solid #ffeba9; outline-offset:-2px }
+[data-game=G26] .starline-grid button {
+  min-height:0; width:100%; height:100%; position:relative; padding:0; background:none; border:none; border-radius:5px; box-shadow:none;
+  touch-action:none; transform:none; overflow:visible; isolation:isolate; font-size:clamp(15px,2.3vw,25px); font-weight:900; color:#fff7c6; text-shadow:0 1px 3px #230b2a,0 0 5px #190530
+}
+.starline-grid [data-kind=air] { cursor:default }
+.starline-grid button::before,.starline-grid button::after,.starline-explorer::before,.starline-note::before {
+  content:''; position:absolute; pointer-events:none; background:url(../assets/v2/starline-atlas.webp) 0 0/300% 200% no-repeat; z-index:-1;
+}
+.starline-grid button::before,.starline-grid button::after { display:none }
+.starline-grid :is([data-kind=platform],[data-kind=sample],[data-kind=lift])::before {
+  display:block; width:104%; height:77%; top:62%; left:-2%; background-position:50% 100%
+}
+.starline-grid [data-kind=rail]::before {
+  display:block; top:12%; left:0; width:101%; height:10%; min-height:3px; border-radius:2px;
+  background:linear-gradient(#e7eaff,#98efff 32%,#2562a8 62%,#89c7e4); box-shadow:0 0 7px #71ffffa8
+}
+.starline-grid [data-kind=rail]::after { display:block; top:15%; left:39%; width:22%; height:18%; border:1px solid #ccfcff; background:#497d9b; border-radius:30% }
+.starline-grid [data-kind=ladder]::before { display:block; left:0; top:-3%; width:100%; height:210%; background-position:100% 100% }
+.starline-grid [data-kind=ladder] { z-index:-1 }
+.starline-grid [data-kind=sample]::after { display:block; inset:0; background-position:100% 0 }
+.starline-grid [data-kind=sample].lit::after { filter:saturate(.3); opacity:.36 }
+.starline-grid [data-kind=lift]::after { display:block; inset:-3% -6% 2%; background-position:0 100%; filter:saturate(.4) }
+.starline-grid [data-kind=lift].open::after { filter:drop-shadow(0 0 8px #7bffff) }
+.starline-explorer { position:absolute; width:calc(100% / 9); height:calc(100% / 7); top:0; left:0; z-index:4; pointer-events:none }
+.starline-explorer::before { inset:-6%; filter:drop-shadow(0 1px 4px #ffe8848c) }
+.starline-explorer.west::before { transform:scaleX(-1) }
+.starline-explorer.hanging::before { top:15%; bottom:-26% }
+.starline-explorer.climbing::before { top:-5%; bottom:-6% }
+.starline:not(.kit-lite) .starline-explorer { transition:transform .11s ease-out }
+.starline-console,.starline-cover>div {
+  min-width:0; display:grid; gap:10px; padding:14px; border-radius:17px; border:1px solid #f1b66a87;
+  background:linear-gradient(135deg,#191e41f5,#21214bf5); box-shadow:0 14px 26px #0710218a
+}
+.starline-head,.starline-controls,.starline-bank { display:grid; align-items:stretch; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px }
+.starline-head { grid-template-columns:auto 1fr auto; align-items:center; font-size:14px; line-height:1.25 }
+.starline-clue { text-align:center; font-size:17px; overflow-wrap:anywhere; color:#ffe8a1 }
+.starline-clock { font-variant-numeric:tabular-nums; color:#befbf7 }
+.starline-clock.urgent { color:#ffb39e }
+.starline-note { position:relative; isolation:isolate; min-height:24px; padding:3px 0 3px 26px; line-height:1.25; color:#e8e0ff; font-size:13px; overflow-wrap:anywhere }
+.starline-note::before { width:24px; height:24px; top:0; left:0; background-position:50% 0 }
+[data-game=G26] .starline .starline-word { display:flex; align-items:center; gap:4px; text-align:left; padding:4px; border-color:#53648c; background:#253052 }
+.starline-word b { width:20px; height:20px; flex:none; text-align:center; font-size:14px; line-height:20px; background:#ffdf8d; color:#2a1934; border-radius:50% }
+.starline-word.lit b { font-size:0; background:#98ffe6 }
+.starline-word.lit b::before { content:'✓'; font-size:12px }
+.starline-word.lit strong { color:#a4ffed }
+.starline-controls { grid-template-columns:repeat(4,minmax(0,1fr)) }
+[data-game=G26] .starline-controls [data-step] { touch-action:none; font-size:19px; font-weight:bold; user-select:none }
+[data-game=G26] .starline-controls [data-step]:active { background:#986949; color:#ffecae }
+.starline-controls button:not([data-step]) { grid-column:span 2 }
+.starline-cover:not([hidden]) { position:absolute; inset:0; z-index:6; padding:7px; display:grid; place-items:center; text-align:center; background:#14112a7a; overflow:auto }
+.starline-cover h2,.starline-cover p { margin:0; color:#ffe4aa }
+.starline-cover p { font-size:14px; line-height:1.5; color:#edf7ff }
+.starline-cover small { font-size:11px; letter-spacing:.15em; color:#adf8ef }
+[data-game=G26] #arcade-start { min-height:44px; border:none; background:linear-gradient(#ffe99f,#eeb565); font-weight:bold; color:#291c22 }
+[data-game=G26] .stage:has(.result-banner)>:not(.result-banner) { display:none }
+[data-game=G26] .stage :is(.campaign-checkpoint,.result-banner) { margin:15px auto; padding:17px; text-align:center }
+body.mobile-playing[data-game=G26] .starline { min-height:100% }
+@media(max-width:680px) and (orientation:portrait),(max-width:530px){
+  .starline { grid-template-columns:100%; align-content:space-evenly; gap:10px; padding:6px; background-position:20% center }
+  .starline-grid { aspect-ratio:9/8; max-width:100% }
+  .starline-console { padding:5px; gap:4px }
+}
+@media(max-height:510px) and (min-width:531px){
+  .starline { grid-template-columns:1fr 45%; gap:6px; padding:4px; min-height:0 }
+  .starline-grid { max-width:clamp(205px,calc((100vh - 151px)*1.2857),355px) }
+  .starline-console { padding:5px; gap:4px }
+  .starline-cover>div { padding:7px; gap:6px }
+}
+@media(max-width:680px),(max-height:510px){
+  [data-game=G26] .starline .starline-word { padding:3px; font-size:13px; min-height:36px }
+  .starline-word b { width:18px; height:18px; font-size:12px; line-height:18px }
+  .starline-controls { grid-template-columns:repeat(4,1fr) auto auto; gap:4px }
+  .starline-controls button:not([data-step]) { grid-column:auto }
+}
+@media(max-height:645px) and (orientation:portrait){
+  [data-game=G26][data-view=game] .campaign-progress { font-size:10px; line-height:1.2; padding-bottom:3px }
+  .starline-grid { max-width:clamp(202px,calc((100vh - 351px)*1.2857),345px); aspect-ratio:9/7 }
+  .starline { padding:5px; gap:9px }
+  .starline-console { gap:3px; padding:3px }
+  .starline-note { font-size:12px }
+}
+@media(prefers-reduced-motion:reduce){[data-game=G26] #app * { transition:none!important; animation:none!important }}
+/* The elevated rail meets a ladder above the neighbouring platform line. */
+.starline-grid [data-kind=rail].ladder-top::after {
+  left:0; top:13%; width:100%; height:102%; border:0;
+  background:url(../assets/v2/starline-atlas.webp) 100% 100%/300% 200% no-repeat
+}
+[data-game=G26] .starline-grid button[data-kind=sample] {
+  color:#fff; text-shadow:0 1px 2px #2a1430,0 -1px 2px #2a1430,1px 0 2px #2a1430,-1px 0 2px #2a1430;
+}
