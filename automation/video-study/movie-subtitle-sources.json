@@ -627,5 +627,56 @@
     "en_count": 1929,
     "zh_count": 1929,
     "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb330457",
+    "episode_number": 1,
+    "segment_start_ms": 5240,
+    "segment_end_ms": 6151400,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-330457",
+    "course_id": "vs-tmdb-movie-330457-full-subtitle-source",
+    "task_id": "e6b1fb3c442a776a94e703c6f1f8bb488e8a875bceb1a46ab8b3f217a95de4a7",
+    "source_sha256": "ef142123e5dde8c768d5aef349878b4f52081f4d5f8f422f1ec2ea6c415ae5c4",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "e6b1fb3c442a776a94e703c6f1f8bb488e8a875bceb1a46ab8b3f217a95de4a7",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-330457-full-subtitle-source",
+        "title_zh": "冰雪奇缘2",
+        "title_en": "Frozen II",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
+        "duration_seconds": 6152,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-330457"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/xclohhzi.json",
+          "sha256": "7be99d1e6acf5475d5647a703bfee249f06aa9f152c964fe5ab1c5dad82eba37",
+          "count": 1936
+        },
+        "zh": {
+          "url": "https://u.pone.rs/momsdvrn.json",
+          "sha256": "bfc8fea1b3cda63644e69ef644c0bd0ce4f44457210c69b27049f0d9ecb3cb2e",
+          "count": 1936
+        }
+      }
+    },
+    "en_count": 1936,
+    "zh_count": 1936,
+    "coverage": "reviewed_original_english_with_complete_aligned_chinese_translation"
   }
 ]
