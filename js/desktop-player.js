@@ -1,5 +1,11 @@
 /* Shared desktop cinema controls for movies and animation stories. */
 window.SFDesktopPlayer = {
+  toggleListening(player,button){
+    if(!player||player.tagName!=='VIDEO')return false;
+    const enabled=player.classList.toggle('sf-listening');
+    if(button){button.setAttribute('aria-pressed',String(enabled));button.textContent=enabled?'看视频':'熏听';button.title=enabled?'退出熏听，恢复视频':'熏听：仅听声音';button.setAttribute('aria-label',button.title);}
+    return enabled;
+  },
   enableBrowserPlayback(player,stage) {
     const raw=player.dataset.castUrl||player.dataset.hlsSrc||player.currentSrc||player.src;
     let source;try{source=new URL(raw,location.href);}catch{return false;}
@@ -58,6 +64,9 @@ window.SFDesktopPlayer = {
     bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', '视频播放控制');
     bar.innerHTML = `${button('play','播放','play')}${button('back','后退 10 秒')}${button('forward','前进 10 秒')}<div class="sf-desktop-volume">${button('volume','静音','volume')}<input aria-label="音量" type="range" min="0" max="1" step=".05" value="1"></div><output class="sf-desktop-clock">0:00 / 0:00</output><span class="sf-desktop-control-spacer"></span>${button('prev','上一集')}${button('next','下一集')}<button type="button" data-desktop-act="speed" title="播放速度" aria-label="播放速度">1x</button>${button('quiz','本集测验')}${button('captions','显示或隐藏字幕')}${button('settings','字幕设置')}${button('fullscreen','全屏')}`;
     stage.appendChild(bar);
+    const listen=document.createElement('button');listen.type='button';listen.className='sf-listening-toggle';listen.textContent='熏听';listen.title='熏听：仅听声音';listen.setAttribute('aria-pressed','false');listen.setAttribute('aria-label',listen.title);
+    bar.insertBefore(listen,bar.querySelector('[data-desktop-act="fullscreen"]'));
+    listen.onclick=()=>{this.toggleListening(player,listen);showControls();hideControlsLater();};
     const nativeCast=!!window.YQXYYAndroidApp?.supportsDlna?.();
     const remoteCast=!!player.remote?.prompt||typeof player.webkitShowPlaybackTargetPicker==='function';
     if(nativeCast||remoteCast){
@@ -152,3 +161,11 @@ window.SFDesktopPlayer = {
     refresh();
   }
 };
+
+// Plain, first-party HTML video fallbacks (no third-party iframe manipulation).
+document.addEventListener('click',event=>{
+  const button=event.target.closest?.('[data-sf-listen]');if(!button)return;
+  const host=button.closest('.direct-video-panel,.local-video-panel,.movie-watch-frame');
+  const player=host?.querySelector('video');
+  if(player&&!player.hidden)window.SFDesktopPlayer.toggleListening(player,button);
+});

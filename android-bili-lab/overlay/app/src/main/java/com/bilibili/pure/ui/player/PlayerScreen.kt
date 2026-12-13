@@ -586,6 +586,7 @@ private fun PlayerContent(
         )
     }
     var showBackButton by remember { mutableStateOf(true) }
+    var listening by remember(player) { mutableStateOf(player.trackSelectionParameters.disabledTrackTypes.contains(C.TRACK_TYPE_VIDEO)) }
     var showSpeedToast by remember { mutableStateOf(false) }
     var showBrightnessOverlay by remember { mutableStateOf(false) }
     var showVolumeOverlay by remember { mutableStateOf(false) }
@@ -682,6 +683,8 @@ private fun PlayerContent(
                                 ViewGroup.LayoutParams.MATCH_PARENT
                             )
                             view.player = exoPlayer
+                            view.setKeepContentOnPlayerReset(false)
+                            view.setShutterBackgroundColor(android.graphics.Color.BLACK)
                             view.useController = true
                             view.setShowNextButton(false)
                             view.setShowPreviousButton(false)
@@ -965,6 +968,24 @@ private fun PlayerContent(
                 onRequestSegment = onDanmakuSegmentRequested,
                 modifier = Modifier.fillMaxSize()
             )
+        }
+
+        if (showBackButton && uiState.videoUrl != null) {
+            TextButton(
+                onClick = {
+                    if(player.playbackState == Player.STATE_READY) {
+                        if(!listening && !player.currentTracks.isTypeSelected(C.TRACK_TYPE_AUDIO)) {
+                            android.widget.Toast.makeText(context,"当前没有可用音轨",android.widget.Toast.LENGTH_SHORT).show()
+                        } else {
+                            listening = !listening
+                            player.trackSelectionParameters = player.trackSelectionParameters.buildUpon()
+                                .setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,listening).build()
+                        }
+                    }
+                },
+                modifier = Modifier.align(Alignment.TopEnd).padding(top = if(isFullscreen) 52.dp else 8.dp, end = 8.dp)
+                    .background(Color.Black.copy(alpha = 0.65f), RoundedCornerShape(8.dp))
+            ) { Text(if(listening) "看视频" else "熏听", color = Color.White) }
         }
 
         if (isFullscreen && showBackButton) {

@@ -13,6 +13,7 @@ import android.view.Gravity;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.SurfaceView;
+import androidx.media3.common.C;
 import androidx.media3.common.MediaItem;
 import androidx.media3.common.MimeTypes;
 import androidx.media3.common.Player;
@@ -39,7 +40,9 @@ public final class PlayerActivity extends Activity {
   private boolean usingExo, automaticEngine;
   private String firstEngineFailure="";
   private static final String UA="Mozilla/5.0 (Linux; Android 5.1; M17) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
-  private TextView title,status,play;
+  private TextView title,status,play,listeningButton;
+  private boolean listening;
+  private View listeningMask;
   private LinearLayout controls;
   private FrameLayout root;
   private TvAccount account;
@@ -64,6 +67,7 @@ public final class PlayerActivity extends Activity {
     movie=getIntent().getBooleanExtra("isMovie",false);
     button("上一集",()->skip(-1));button("-10秒",()->seek(-10000));play=button("播放 / 暂停",this::toggle);
     button("+10秒",()->seek(10000));button("下一集",()->skip(1));button("线路",this::chooseLine);
+    listeningButton=button("熏听",this::toggleListening);
     button("字幕",this::searchSubtitles);
     button("返回",this::finish);play.requestFocus();
     try {
@@ -89,6 +93,7 @@ public final class PlayerActivity extends Activity {
   private void fail(String s){status.setText(s);status.setVisibility(View.VISIBLE);android.util.Log.w("YQXYY-TV-Legacy",s);}
   private void releaseVideo(){
     ready=false;
+    if(listeningMask!=null){root.removeView(listeningMask);listeningMask=null;}
     VideoView old=video;video=null;
     if(old!=null){try{old.setOnErrorListener(null);old.setOnCompletionListener(null);old.stopPlayback();}catch(Exception|LinkageError ignored){}root.removeView(old);}
     ExoPlayer oldExo=exo;exo=null;
@@ -155,7 +160,7 @@ public final class PlayerActivity extends Activity {
       if(engineExo){startExo(url,token);}else{
         VideoView v=new VideoView(this);video=v;
         root.addView(v,0,new FrameLayout.LayoutParams(-1,-1,Gravity.CENTER));
-        ensureCaptionView();v.setFocusable(false);v.setKeepScreenOn(true);
+        ensureCaptionView();v.setFocusable(false);v.setKeepScreenOn(true);applyListeningMask();
         v.setOnPreparedListener(mp->{if(token!=generation)return;ready=true;if(resumeMs>0){v.seekTo(resumeMs);resumeMs=0;}v.start();status.setVisibility(View.GONE);});
         v.setOnErrorListener((mp,what,extra)->{
           if(token!=generation)return true;
@@ -177,6 +182,8 @@ public final class PlayerActivity extends Activity {
     ExoPlayer player=new ExoPlayer.Builder(this).build();
     exo=player;
     player.setVideoSurfaceView(surface);
+    player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,listening).build());
+    applyListeningMask();
     player.addListener(new Player.Listener(){
       @Override public void onPlaybackStateChanged(int state){
         if(token!=generation)return;
@@ -222,6 +229,22 @@ public final class PlayerActivity extends Activity {
     }else if(automaticEngine&&failedLine+1<sources.size()){
       ui.post(()->{if(token==generation&&!isFinishing()&&!isDestroyed())startLine(failedLine+1);});
     }else fail((firstEngineFailure.isEmpty()?"":"Media3："+firstEngineFailure+"\n")+(usingExo?"Media3 · ":"系统 · ")+reason+"。可按“线路”切换播放器或网页线路。");
+  }
+  private void toggleListening(){
+    if(!ready||(video==null&&exo==null))return;
+    if(!listening&&exo!=null&&!exo.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)){
+      Toast.makeText(this,"当前没有可用音轨",Toast.LENGTH_SHORT).show();return;
+    }
+    listening=!listening;
+    if(exo!=null)exo.setTrackSelectionParameters(exo.getTrackSelectionParameters().buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,listening).build());
+    applyListeningMask();
+    listeningButton.setText(listening?"看视频":"熏听");
+  }
+  private void applyListeningMask(){
+    // Keep the legacy VideoView surface alive: hiding/detaching it can stop playback.
+    // A black sibling covers picture pixels but stays below captions and controls.
+    if(!listening){if(listeningMask!=null){root.removeView(listeningMask);listeningMask=null;}return;}
+    if(listeningMask==null){listeningMask=new View(this);listeningMask.setBackgroundColor(Color.BLACK);listeningMask.setClickable(false);root.addView(listeningMask,1,new FrameLayout.LayoutParams(-1,-1));}
   }
   private void ensureCaptionView(){
     if(captionView!=null)return;

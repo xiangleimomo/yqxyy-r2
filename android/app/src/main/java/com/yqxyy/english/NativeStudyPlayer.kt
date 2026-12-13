@@ -58,6 +58,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private var floatingZh: TextView? = null
     private var lastCaptionState = ""
     private var nativeSettingsVisible = false
+    private var listening = false
+    private var listeningButton: TextView? = null
     private var lastRequest = 0L
     private var verified = false
     private var mediaAllowed = false
@@ -160,6 +162,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             if(token==generation&&landscapeControlsMode)emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
         })
         p.setTrackSelectionParameters(p.trackSelectionParameters.buildUpon().setPreferredAudioLanguage("en").setTrackTypeDisabled(C.TRACK_TYPE_TEXT,true).build())
+        var readyReported=false
         val directListener=object:Player.Listener{
             override fun onTracksChanged(tracks:androidx.media3.common.Tracks){
                 if(token!=generation)return
@@ -167,7 +170,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 emit(JSONObject().put("event","direct_tracks").put("tracks",rows))
             }
             override fun onPlaybackStateChanged(state:Int){
-                if(token!=generation||state!=Player.STATE_READY)return
+                if(token!=generation||state!=Player.STATE_READY||readyReported)return
                 if(!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
                     p.pause();error("媒体没有可播放的视频轨道");return
                 }
@@ -179,6 +182,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     }
                     if(!english){p.pause();error("无法确认英文音轨，保留原英配线路");return}
                 }
+                readyReported=true
                 emit(JSONObject().put("event","ready").put("duration",p.duration))
             }
             override fun onVideoSizeChanged(size:androidx.media3.common.VideoSize){
@@ -239,9 +243,10 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         v.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener { visibility ->
             if (token==generation && landscapeControlsMode) emit(JSONObject().put("event","controller").put("visible",visibility==View.VISIBLE))
         })
+        var readyReported=false
         p.addListener(object:Player.Listener {
             override fun onPlaybackStateChanged(state:Int) {
-                if(token==generation&&state==Player.STATE_READY)emit(JSONObject().put("event","ready").put("duration",p.duration))
+                if(token==generation&&state==Player.STATE_READY&&!readyReported){readyReported=true;emit(JSONObject().put("event","ready").put("duration",p.duration))}
             }
             override fun onVideoSizeChanged(size:androidx.media3.common.VideoSize){if(token==generation&&size.width>0&&size.height>0)emit(JSONObject().put("event","resolution").put("width",size.width).put("height",size.height))}
             override fun onPlayerError(e:PlaybackException){if(token==generation)error("视频播放失败："+e.errorCodeName)}
@@ -330,6 +335,28 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         }
         val lp=LinearLayout.LayoutParams(dp(40f),dp(40f)).apply{gravity=Gravity.CENTER_VERTICAL}
         controls.addView(cast,controls.indexOfChild(settings),lp)
+        val listen=TextView(activity).apply{
+            text="熏听";contentDescription="熏听：仅播放音频";setTextColor(Color.WHITE)
+            textSize=12f;gravity=Gravity.CENTER;isClickable=true;isFocusable=true
+            setOnClickListener{setListening(!listening)}
+        }
+        listeningButton=listen
+        controls.addView(listen,controls.indexOfChild(settings),LinearLayout.LayoutParams(dp(46f),dp(40f)).apply{gravity=Gravity.CENTER_VERTICAL})
+    }
+    private fun setListening(enabled:Boolean){
+        val p=player?:return
+        if(!trusted()||!mediaAllowed||p.playbackState!=Player.STATE_READY)return
+        if(enabled&&!p.currentTracks.isTypeSelected(C.TRACK_TYPE_AUDIO)){
+            android.widget.Toast.makeText(activity,"当前没有可用音轨",android.widget.Toast.LENGTH_SHORT).show();return
+        }
+        listening=enabled
+        // Keep the same media item, position, audio selection, speed and play/pause state.
+        // TextureView can be made transparent immediately while Media3 switches renderers.
+        view?.setKeepContentOnPlayerReset(false)
+        view?.videoSurfaceView?.alpha=if(enabled)0f else 1f
+        p.setTrackSelectionParameters(p.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,enabled).build())
+        listeningButton?.apply{text=if(enabled)"看视频" else "熏听";contentDescription=if(enabled)"退出熏听，恢复视频" else "熏听：仅播放音频";isSelected=enabled}
+        emit(JSONObject().put("event","listening").put("enabled",enabled))
     }
     private fun openCast(){
         val p=player?:return
@@ -441,6 +468,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 v.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.let{b->b.visibility=View.VISIBLE;b.performClick();b.postDelayed({nativeSettingsVisible=false;if(landscapeControlsMode)b.visibility=View.GONE},1200)}
             }}
             "cast" -> openCast()
+            "listening" -> setListening(d.optBoolean("enabled",false))
             "pause" -> p.pause()
             "play" -> p.play()
             "setRate" -> {val speed=d.optDouble("value",1.0);if(speed.isFinite()&&speed in 0.5..2.0)p.setPlaybackSpeed(speed.toFloat())}
@@ -511,6 +539,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         BilibiliApi.loginCookies="";BilibiliApi.biliJct=""
         activity.getSharedPreferences("bili_prefs",android.content.Context.MODE_PRIVATE).edit().remove("sessdata").remove("bili_jct").remove("dede_userid").apply()
     }
-    fun close(){removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
+    fun close(){listening=false;listeningButton=null;removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;verified=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;aid=0;cid=0;visibleAllowed=true}
     fun destroy(){adminTask?.cancel();adminLoginReply=null;attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
 }

@@ -44,3 +44,7 @@
   :is(.sf-movie-lesson-player,.sf-desktop-story-player) .subtitle-settings-visible .sf-desktop-player-controls,
   :is(.sf-movie-lesson-player,.sf-desktop-story-player) .sf-desktop-player-controls:focus-within{opacity:1;visibility:visible;pointer-events:auto}
 }
+
+/* Listening mode hides the rendered picture, not the video element or its controls. */
+video.sf-listening{object-fit:none!important;object-position:-100000px -100000px!important;background:#000!important;}
+.sf-listening-toggle{white-space:nowrap;font-size:12px!important;width:auto!important;min-width:38px;padding-inline:4px!important;}.sf-listening-toggle[aria-pressed=true]{color:#fff!important;background:#345b74!important;}

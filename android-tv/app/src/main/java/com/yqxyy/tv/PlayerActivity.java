@@ -63,7 +63,8 @@ public final class PlayerActivity extends Activity {
   private PlayerView video;
   private FrameLayout root;
   private LinearLayout controls;
-  private TextView title,warning,playButton,subtitleButton;
+  private TextView title,warning,playButton,subtitleButton,listeningButton;
+  private boolean listening=false;
   private final List<JSONObject> playableSources=new ArrayList<>();
   private final List<MediaItem.SubtitleConfiguration> sidecarCaptions=new ArrayList<>();
   private MediaItem.SubtitleConfiguration downloadedCaption;
@@ -180,6 +181,7 @@ public final class PlayerActivity extends Activity {
     playButton=addControl("Ⅱ 暂停",this::toggle);
     addControl("+10秒",()->seek(10000));
     if(!isMovie){addControl("下一集 ⏭",()->skip(1));addControl("选集",this::chooseEpisode);}
+    listeningButton=addControl("熏听",this::toggleListening);
     subtitleButton=addControl("CC 字幕",this::chooseCaptions);
     addControl("搜索字幕",this::searchExternalCaptions);
     addControl("字号",this::changeCaptionSize);
@@ -201,6 +203,20 @@ public final class PlayerActivity extends Activity {
       if(focus)reveal();
     });
     return b;
+  }
+
+  private void toggleListening(){
+    if(player==null||player.getPlaybackState()!=Player.STATE_READY)return;
+    if(!listening&&!player.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)){
+      Toast.makeText(this,"当前没有可用音轨",Toast.LENGTH_SHORT).show();return;
+    }
+    listening=!listening;
+    video.setKeepContentOnPlayerReset(false);
+    video.setShutterBackgroundColor(Color.BLACK);
+    player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon()
+      .setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,listening).build());
+    listeningButton.setText(listening?"看视频":"熏听");
+    reveal();
   }
 
   private JSONObject currentEpisode(){return playlist.optJSONObject(currentIndex);}
@@ -282,7 +298,7 @@ public final class PlayerActivity extends Activity {
     warning.setVisibility(View.GONE);
     player.setMediaItem(item.build());
     player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon()
-      .setTrackTypeDisabled(C.TRACK_TYPE_TEXT,false).build());
+      .setTrackTypeDisabled(C.TRACK_TYPE_TEXT,false).setTrackTypeDisabled(C.TRACK_TYPE_VIDEO,listening).build());
     player.prepare();player.play();
     reveal();
   }

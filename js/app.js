@@ -602,7 +602,7 @@ async renderLesson(seriesId, episodeId){
   directVideoPanel(d){
     const url=d.ep.video?.directUrl;
     if(!url) return `<div class="empty">本集暂未提供直链视频。</div>`;
-    return `<section class="direct-video-panel"><div class="video-source-head"><div><h2>直链播放</h2><p class="muted">备用播放方式。已启用无来源请求以兼容源站的防盗链规则。</p></div>${d.ep.video?.embedUrl?`<button class="btn secondary small open-bilibili-video" type="button">切换到 B站播放</button>`:''}</div><div class="video-wrap"><video class="direct-video-player" controls playsinline preload="metadata" src="${this.escapeHtml(url)}"></video></div><p class="muted direct-video-help">若播放器仍无法读取，可<a href="${this.escapeHtml(url)}" target="_blank" rel="noreferrer noopener">在新页面播放直链</a>，或切换到 B站播放。</p></section>${this.completeButton(d,'directVideo')}`;
+    return `<section class="direct-video-panel"><div class="video-source-head"><div><h2>直链播放</h2><p class="muted">备用播放方式。已启用无来源请求以兼容源站的防盗链规则。</p></div>${d.ep.video?.embedUrl?`<button class="btn secondary small open-bilibili-video" type="button">切换到 B站播放</button>`:''}<button class="btn secondary small" type="button" data-sf-listen aria-pressed="false">熏听</button></div><div class="video-wrap"><video class="direct-video-player" controls playsinline preload="metadata" src="${this.escapeHtml(url)}"></video></div><p class="muted direct-video-help">若播放器仍无法读取，可<a href="${this.escapeHtml(url)}" target="_blank" rel="noreferrer noopener">在新页面播放直链</a>，或切换到 B站播放。</p></section>${this.completeButton(d,'directVideo')}`;
   },
   hlsVideoPanel(d, completionModule='hlsVideo'){
     const unifiedPlayer = d.seriesId?.startsWith('movie-') || Boolean(window.MobileApp?.active);
@@ -1265,6 +1265,7 @@ async renderLesson(seriesId, episodeId){
       <div class="local-video-actions">
         <label class="btn small local-video-upload">选择并保存视频<input class="local-video-input" type="file" accept="video/*" hidden></label>
         <button class="btn small local-video-play" type="button" disabled>▶ 播放本地视频</button>
+        <button class="btn small secondary" type="button" data-sf-listen aria-pressed="false">熏听</button>
         <button class="btn small secondary local-video-remove" type="button" hidden>删除已保存视频</button>
       </div>
       <p class="local-video-status muted" aria-live="polite">正在读取已保存的视频…</p>
