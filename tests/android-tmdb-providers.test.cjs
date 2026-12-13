@@ -301,3 +301,15 @@ test('Explicit WebView and dedicated protocol modes remain separate',()=>{
   b.dispose();
  }
 });
+
+test('Clean full-film source selector uses three exclusive mode tabs, DUB stays flat and diagnostics stay in settings',()=>{
+ const study=fs.readFileSync(path.join(__dirname,'../assets/video-study/v1-app.js'),'utf8');
+ assert.match(study,/\["native","原生播放"\],\["webview","通用交互"\],\["protocol","专用接口"\]/);
+ assert.match(study,/sources\.filter\(x=>x\.mode===activeMode\)/);
+ assert.match(study,/sources\.find\(x=>x\.selected\)\?\.mode/);
+ assert.match(js,/mode:s\.englishDub\?"dub":s\.playbackMode/);
+ assert.match(js,/localStorage\.setItem\("yqx-movie-playback-mode"/);
+ assert.doesNotMatch(study,/embed-source-trigger|nativeMovieSource|embed-link-status/);
+ assert.match(study,/mobileSheetRow\("播放源",movieContext\.sources\.find/);
+ assert.match(study,/function subtitleDiagnosticsSheet\(\).*embedStatusText\(\)/);
+});

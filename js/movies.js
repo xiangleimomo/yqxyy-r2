@@ -533,7 +533,16 @@ window.MovieClassroom = {
     const embeddedAlternatives=production?productionSources:movie.embeddedSources||[];
     let providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
     if(production){
-      if(providerIndex<0||providerIndex>=embeddedAlternatives.length)providerIndex=0;
+      if(providerIndex<0||providerIndex>=embeddedAlternatives.length){
+        let preferred=-1;
+        if(!embeddedAlternatives[0]?.englishDub){
+          try{const saved=JSON.parse(localStorage.getItem("yqx-movie-playback-mode")||"null");
+            if(saved){preferred=embeddedAlternatives.findIndex(s=>s.playbackMode===saved.mode&&s.number===saved.number);
+              if(preferred<0)preferred=embeddedAlternatives.findIndex(s=>s.playbackMode===saved.mode);}
+          }catch{}
+        }
+        providerIndex=preferred>=0?preferred:0;
+      }
       // The selected row, not a stale transport argument, owns the playback mode.
       const chosen=embeddedAlternatives[providerIndex];
       requestNativeHandoff=chosen.playbackMode==="native";
@@ -575,9 +584,13 @@ window.MovieClassroom = {
     // Logical provider/line identity, not short-lived resolved HLS tokens.
     const offsetSource=[sourceChoice,transportChoice,movie.sourceLabel||"",movie.playerMode||""].join("|");
     const sharedLesson=this.movieLesson?.route===location.hash&&[id,resourceId].includes(this.movieLesson.id)?this.movieLesson:null;
-    const switchProvider=(n)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'provider-'+n,'embed-only').catch(()=>{});};
+    const switchProvider=(n)=>{if(generation!==this.generation)return;const chosen=embeddedAlternatives[n];if(!chosen)return;
+      if(production&&!chosen.englishDub){try{localStorage.setItem("yqx-movie-playback-mode",JSON.stringify({mode:chosen.playbackMode,number:chosen.number}));}catch{}}
+      this.cleanup();this.renderWatch(app,id,'provider-'+n,'embed-only').catch(()=>{});};
     const modeSources=(current,observed=()=> "待检测")=>embeddedAlternatives.map((s,n)=>({
-      label:s.label,selected:n===current,group:s.englishDub?"英配线路":s.playbackMode==="native"?"原生播放器":s.playbackMode==="webview"?"通用WebView控制":"专用通信接口",
+      label:s.englishDub?s.label:s.label.replace(/ · (原生播放器|WebView控制|专用接口)$/,""),
+      selected:n===current,mode:s.englishDub?"dub":s.playbackMode,
+      group:s.englishDub?"英配线路":s.playbackMode==="native"?"原生播放":s.playbackMode==="webview"?"通用交互":"专用接口",
       capability:()=>s.playbackMode==="native"?"原生模式":observed(s.url,s.playbackMode),select:()=>switchProvider(n)
     }));
     // Full-film PC and Android embeds share the subtitle workspace. The PC
@@ -638,7 +651,7 @@ window.MovieClassroom = {
       embedButton.after(cloudButton);
     }
     embedSources.forEach(source=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方备用 ${source.index+1}`;button.setAttribute('aria-pressed',String(embedded&&index===source.index));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,source.index===0?'backup':`backup-${source.index}`,'embed');};lines.append(button);});
-    embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方线路 ${n+1}`;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,`provider-${n}`,'embed');};lines.append(button);});
+    embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方线路 ${n+1}`;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>switchProvider(n);lines.append(button);});
     window.MediaShelf.bindCards(app);
     const report = (message, failed=false) => { if (generation !== this.generation) return; const status = document.getElementById('moviePlayerStatus'); if (status) { status.textContent = message; status.classList.toggle('failed', failed); } };
     if (embedded) {
