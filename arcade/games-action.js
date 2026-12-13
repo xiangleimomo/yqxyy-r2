@@ -9,7 +9,7 @@ function letterVoyage(id,underwater){
  };
  e.draw=()=>{if(underwater){e.rect(0,90,900,510,'#133d58');e.rect(0,85,900,5,'#73d6d0')}else for(let i=0;i<45;i++)e.circle((i*137)%900,(i*83)%600,1.4,'#6589b9');letters.forEach(l=>{e.circle(l.x,l.y,20,l.ch===e.target.en[index]?'#f4c56d':'#7594b5');e.text(l.ch,l.x,l.y+7,23,'#10243b')});hazards.forEach(h=>{e.circle(h.x,h.y,h.r,underwater?'#b58fce':'#747f91');if(underwater)e.text('≋',h.x,h.y+10,35,'#283456')});e.circle(player.x,player.y,19,'#70e5ba');e.text(underwater?'●':'▲',player.x,player.y+7,24,'#11352d');if(underwater){e.rect(260,20,380,14,'#355674',7);e.rect(260,20,3.8*oxygen,14,'#7ee4c0',7);e.text('水面补氧',110,56,17)}};e.state={player,get letters(){return letters},hazards};
 }
-Arcade.register('G16',()=>letterVoyage('G16',false));Arcade.register('G18',()=>letterVoyage('G18',true));
+Arcade.register('G18',()=>letterVoyage('G18',true));
 Arcade.register('G17',()=>{
  const e=Arcade.start('G17','左右移动挡板接球，球碰挡板的位置决定反弹角度。清空砖墙进入下一关，共 3 关。掉落奖励有加宽和减速；漏球扣生命。',[{key:' ',label:'发球'}]);
  let paddle={x:450,w:120},ball={x:450,y:520,vx:150,vy:-280,stuck:true},bricks=[],drops=[];function setup(){bricks=Array.from({length:50},(_,i)=>({x:65+i%10*77,y:70+Math.floor(i/10)*38,w:70,h:30,hp:e.level>1&&i<10?2:1,word:e.pool[i%e.pool.length]}));ball.stuck=true;drops=[];e.mission(`第 ${e.level} 关：清空词汇砖墙 · ${e.pool.slice(0,3).map(w=>w.en+' '+w.zh).join(' / ')}`)}setup();function launch(){if(ball.stuck){ball.stuck=false;ball.vx=150;ball.vy=-280-e.level*20}}e.tap=launch;e.move=p=>paddle.x=Arcade.clamp(p.x,paddle.w/2,900-paddle.w/2);

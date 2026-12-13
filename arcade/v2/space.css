@@ -1,0 +1,12 @@
+/* G16 · shared letter-console layout with an orbital color scheme. */
+[data-view=game][data-game=G16] #arcade-canvas {
+  background:url(../assets/v2/space-nebula.webp) center/cover no-repeat,radial-gradient(#3c316f,#100e28);
+}
+[data-view=game][data-game=G16] #arcade-cover h2::before { content:"ORBITAL POST"; color:#ffe9ac }
+body[data-view=game][data-game=G16] { background:#0f1228 }
+[data-view=game][data-game=G16] .stage { background:linear-gradient(#2a3456,#19182e) }
+[data-view=game][data-game=G16] .play-panel { background:#192440; border-color:#5b5779 }
+[data-view=game][data-game=G16] .word-reader { background:#13192c; border-color:#494e70 }
+[data-view=game][data-game=G16] .word-reader-chip { background:#222a4c; border-color:#53688f }
+[data-view=game][data-game=G16] .flux-preview { color:#231938; background:#ffdda5 }
+[data-view=game][data-game=G16] .arcade-actions button:not(.flux-pull) { background:linear-gradient(#3b4669,#232542) }
