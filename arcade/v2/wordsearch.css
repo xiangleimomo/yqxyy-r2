@@ -1,0 +1,33 @@
+.canopy{--mint:#a9e1c4;--pale:#f4ffef;--gold:#ffe4a3;--tile:clamp(27px,5vw,42px);position:relative;isolation:isolate;overflow:hidden;color:var(--pale);background:#102521;border:1px solid #9edbc05c;border-radius:14px;padding:clamp(10px,2.6vw,26px);min-width:0;box-shadow:0 16px 34px #060c10a0}
+.canopy::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0d282550,#0b2524dc 86%),url('../assets/v2/wordsearch-greenhouse.webp') center / cover no-repeat;pointer-events:none}
+.canopy-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 14px}
+.canopy-head p{margin:0 0 5px;color:var(--mint);font:700 clamp(.67rem,1.8vw,.78rem)/1.3 Georgia,serif;letter-spacing:.14em}
+.canopy h2{margin:0;font-size:clamp(1.35rem,4vw,2.2rem);letter-spacing:.07em;text-shadow:0 2px 7px #071d15}
+.canopy button{border:1px solid #7fbc9a;border-radius:7px;padding:7px 10px;color:var(--pale);background:#102c24;font:inherit;touch-action:manipulation;min-height:41px}
+.canopy button:focus-visible{outline:2px solid #ffe5a6;outline-offset:2px}
+.canopy button#canopy-sound[aria-pressed=false]{opacity:.62}
+.canopy-layout{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(146px,1fr);gap:14px;align-items:start}
+.canopy-play,.canopy-words{min-width:0}
+.canopy-scroll{overflow:auto;max-width:100%;overscroll-behavior-inline:contain;scrollbar-color:#83bca5 #16322a;padding:8px;border-radius:10px;background:#0a231fe3;border:1px solid #79c5a8}
+.canopy .classic-search{width:max-content;max-width:none;margin:0 auto;touch-action:none;display:grid;grid-template-columns:repeat(var(--size),var(--tile));gap:2px;padding:2px;border:0;background:none;box-shadow:none;user-select:none}
+.canopy .classic-search button{width:var(--tile);height:var(--tile);min-height:0;padding:0;display:grid;place-items:center;font-size:clamp(.89rem,2.5vw,1.1rem);line-height:1;font-weight:750;text-transform:uppercase;touch-action:none;background:linear-gradient(145deg,#254a3b,#17362d);border:1px solid #8cbaa75f;border-radius:5px;box-shadow:inset 0 1px 0 #dbffee24}
+.canopy .classic-search button.found{background:#b5e4bf;color:#12362a;border-color:#d7f2c8;box-shadow:0 0 5px #96df9960}
+.canopy .classic-search button.sel{background:linear-gradient(145deg,#ffe6a1,#e4b970);color:#2b2214;border-color:#fff0cb}
+.canopy .classic-search button.origin{outline:2px solid #ffedb1;z-index:1}
+.canopy .classic-search button:focus-visible{z-index:2;outline-offset:1px}
+.canopy-pan:not([hidden]){display:flex;gap:5px;justify-content:space-between;margin-top:6px}
+.canopy-pan button{font-size:.8rem}
+.canopy-words{background:#142f27ed;border:1px solid #7bd3a0;border-radius:10px;padding:9px}
+.canopy h3{font-size:.92rem;margin:0 0 6px;color:#f1e1a8;letter-spacing:.09em}
+.canopy .wordlist{display:grid;grid-template-columns:1fr;gap:5px;margin:0;min-width:0}
+.canopy .wordlist button{min-width:0;text-align:left;line-height:1.2;overflow-wrap:anywhere;background:#0b271f;display:grid;gap:3px;min-height:44px}
+.canopy .wordlist button small{font-size:.74rem;color:#c5ead4}
+.canopy .wordlist button.done{background:#b9e4cb;color:#102f24;border-color:#ccf3d6}
+.canopy .wordlist button.done small{color:#244d39}
+.canopy .wordlist button.done b::after{content:" ✓"}
+.canopy [role=status]{font-size:.82rem;margin:8px 0 0;min-height:1.35em;color:#f5e7b9}
+.canopy #canopy-audio-status:empty{display:none}
+body[data-game="G06"] .campaign-checkpoint{border:1px solid #8ec4a8;border-radius:12px;background:linear-gradient(130deg,#112820ed,#102623e8),url('../assets/v2/wordsearch-greenhouse.webp') center / cover}
+body[data-game="G06"] .result-banner{background:#16382b;border-color:#8bc8a6}
+@media(max-width:700px){.canopy-layout{grid-template-columns:minmax(0,1fr)}.canopy .wordlist{grid-template-columns:repeat(auto-fit,minmax(min(108px,100%),1fr))}}
+@media(prefers-reduced-motion:reduce){.canopy *{scroll-behavior:auto!important}}

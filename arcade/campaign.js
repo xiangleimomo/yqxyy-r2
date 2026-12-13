@@ -46,7 +46,12 @@
  function checkpoint(title,description,label,callback){
   stopRound();beginRound(active.id);round.done=true;
   shell(active.id,games.find(g=>g[0]===active.id)[1],`<div class="campaign-checkpoint"><h2>${esc(title)}</h2><p>${esc(description)}</p><button class="primary" id="campaign-next">${esc(label)}</button></div>`,'最多 3 关。每关分小盘轮换词汇；关内继续免费，重新开始整局消耗 2 积分。');
-  on(document.querySelector('#campaign-next'),'click',callback);
+  const button=document.querySelector('#campaign-next'),cycle=active;
+  on(button,'click',()=>{
+   if(button.disabled||active!==cycle)return;
+   button.disabled=true;
+   callback();
+  });
  }
  function finishLevel(){
   const c=active;
