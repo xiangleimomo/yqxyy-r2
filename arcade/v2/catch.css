@@ -1,0 +1,55 @@
+/* G19 · Lantern Grove. Keep the original catch surface and phone entry. */
+body[data-view=game][data-game=G19] { background:#0b1d23 }
+[data-view=game][data-game=G19] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G19] #game-wallet { margin:0; padding:1px 6px; color:#cfebe5; background:none; border:0; box-shadow:none }
+[data-view=game][data-game=G19] .play-panel { padding:0; overflow:hidden; background:#17373a; border-color:#435e55 }
+[data-view=game][data-game=G19] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G19] .gamebar { padding:6px 10px; flex-direction:row; align-items:center; color:#ffecb8 }
+[data-view=game][data-game=G19] .campaign-progress { padding:0 10px 6px; background:none; border:0; margin:0; font-size:11px; color:#cae4de }
+[data-view=game][data-game=G19] .stage { background:linear-gradient(#245049,#10272b); padding:7px; gap:6px; min-height:0 }
+[data-game=G19] .catch-canvas-wrap { position:relative; min-width:0; border:1px solid #c3a86660; box-shadow:none; background:#0b2327 }
+[data-game=G19] #catch-canvas {
+  background:url(../assets/v2/catch-grove.webp) center/100% 100% no-repeat,#142b31;
+  cursor:ew-resize; user-select:none; touch-action:none;
+}
+[data-game=G19] .catch-overlay { background:radial-gradient(#102b2af5,#091725b8); backdrop-filter:none }
+[data-game=G19] .catch-overlay h2 { color:#ffedb5; margin:0; line-height:1.3 }
+[data-game=G19] .catch-overlay h2::before { display:block; content:'LANTERN GROVE'; letter-spacing:.18em; font-size:11px; color:#98ebd4; margin-bottom:6px }
+[data-game=G19] .catch-overlay p { color:#fff9eb; max-width:360px; line-height:1.55 }
+[data-game=G19] .catch-overlay button.primary { background:linear-gradient(#fff2bc,#e6a550); min-height:44px; color:#352213 }
+[data-view=game][data-game=G19] #catch-target {
+  display:block; flex:none; min-height:44px; width:100%; max-height:none; margin:0; padding:5px;
+  background:#102725; color:#ffe7ad; border:1px solid #bb995b; border-radius:12px;
+  overflow-wrap:anywhere; white-space:normal; line-height:1.24; font-size:clamp(15px,1.7vw,21px);
+}
+[data-game=G19] .grove-note {
+  display:block; font-size:13px; line-height:1.35; text-align:center;
+  color:#e1ffed; padding:3px; margin:0; min-height:24px; flex:none; overflow-wrap:anywhere;
+}
+[data-view=game][data-game=G19] .catch-controls { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:0; gap:5px; width:100% }
+[data-view=game][data-game=G19] .catch-controls button {
+  touch-action:none; min-width:0; min-height:44px; padding:4px; white-space:nowrap;
+  border:1px solid #55807b; color:#e2faf4; background:linear-gradient(#385f58,#1b3937);
+}
+[data-view=game][data-game=G19] .catch-controls button[data-move] { background:linear-gradient(#ffe7a8,#edac52); color:#322515; font-weight:800 }
+[data-view=game][data-game=G19] .catch-controls button.pressed { box-shadow:inset 0 4px 8px #30291877; background:#91f1d4 }
+[data-view=game][data-game=G19] .stage :focus-visible { outline:3px solid #ffe6a7; outline-offset:-3px }
+[data-view=game][data-game=G19] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+[data-view=game][data-game=G19] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:20px auto; padding:20px }
+body[data-game=G19]:not(.mobile-game) .stage:has(canvas):not(:has(.result-banner)) { display:grid; grid-template-columns:minmax(0,1fr) minmax(178px,21%); grid-template-rows:auto 1fr auto; gap:10px }
+body[data-game=G19]:not(.mobile-game) .catch-canvas-wrap { grid-column:1; grid-row:1/4; align-self:center }
+body[data-game=G19]:not(.mobile-game) .catch-controls { grid-template-columns:1fr 1fr }
+body[data-game=G19]:not(.mobile-game) .grove-note { align-self:center; font-size:16px; line-height:1.6 }
+body.mobile-canvas[data-game=G19] .stage { padding:4px 3px 6px; gap:4px }
+@media(orientation:portrait) {
+  body.mobile-canvas[data-game=G19] #catch-canvas { width:100%!important; height:100%!important; max-height:145vw }
+}
+@media(orientation:landscape) {
+  body.mobile-canvas[data-game=G19] .stage:has(.catch-canvas-wrap) { grid-template-columns:minmax(0,1fr) 180px }
+  body.mobile-canvas[data-game=G19] .grove-note { grid-column:2; grid-row:2; align-self:center }
+  body.mobile-canvas[data-game=G19] .stage .catch-controls { grid-template-columns:1fr 1fr }
+  body.mobile-canvas[data-game=G19] #catch-target { font-size:13px }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-game=G19] #app * { transition:none!important; animation:none!important }
+}
