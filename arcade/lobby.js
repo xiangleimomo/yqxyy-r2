@@ -1,5 +1,6 @@
 /* Lobby and page styling; all games still use their original start functions. */
 function arcadePreview(id) {
+  if (id === 'G04') return 'assets/v2/miner-cover.webp';
   if (id === 'G06') return 'assets/v2/wordsearch-cover.webp';
   if (id === 'G02') return 'assets/v2/crossword-cover.webp';
   return id === 'G03' ? 'assets/v2/memory-cover.webp' : `assets/previews/${id}.png`;

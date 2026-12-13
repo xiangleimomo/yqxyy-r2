@@ -1,0 +1,124 @@
+/* Only the lesson's active G04 view; navigation, points and progress remain native. */
+body[data-view=game][data-game=G04] {
+  background:#06161a; color:#fff2cb;
+}
+[data-view=game][data-game=G04] #app {
+  max-width:1240px; width:100%; padding:6px; margin:auto;
+}
+[data-view=game][data-game=G04] #game-wallet {
+  background:none; color:#b2d2d4; padding:0 6px; margin:0 0 3px; border:none; box-shadow:none;
+}
+[data-view=game][data-game=G04] .round-toolbar { margin:0 0 6px }
+[data-view=game][data-game=G04] .play-panel {
+  padding:0; overflow:hidden; background:#12272b; border-color:#4e5753;
+}
+[data-view=game][data-game=G04] .gamebar {
+  flex-direction:row; align-items:center; padding:6px 12px;
+}
+[data-view=game][data-game=G04] .campaign-progress {
+  padding:0 12px 6px; color:#bed7d6; border:none; background:none; font-size:11px;
+}
+[data-view=game][data-game=G04] .stage {
+  background:radial-gradient(ellipse at bottom,#193d3e,#091a1d); padding:8px;
+  border:none; border-radius:0; min-height:0;
+}
+[data-view=game][data-game=G04] .arcade-dpad { display:none }
+[data-view=game][data-game=G04] .arcade-screen {
+  background:#071e22; border:0; box-shadow:none;
+}
+[data-view=game][data-game=G04] #arcade-canvas {
+  background:url(../assets/v2/miner-cavern.webp) center/100% 100% no-repeat,
+    radial-gradient(ellipse at top,#375a55,#0c292e);
+}
+[data-view=game][data-game=G04] #arcade-cover {
+  background:radial-gradient(ellipse at center,#041416f2 12%,#061414ba 60%,#15262833);
+  backdrop-filter:none; color:#fff1bc; padding:8px;
+}
+[data-view=game][data-game=G04] #arcade-cover h2 { color:#ffe3a0; margin:0 0 8px; text-shadow:0 3px 9px #311d10 }
+[data-view=game][data-game=G04] #arcade-cover h2::before { content:"GOLD MINER"; color:#ffdd8d; margin-bottom:6px }
+[data-view=game][data-game=G04] #arcade-cover p { max-width:350px; color:#f7f5e6; line-height:1.55 }
+[data-view=game][data-game=G04] #mission {
+  margin:0; min-height:0; padding:6px; background:none; border:none; text-align:center;
+  color:#ffe0a2; font-size:15px; overflow-wrap:anywhere;
+}
+[data-view=game][data-game=G04] .stage progress {
+  width:100%; height:5px; display:block; accent-color:#eeb86d; flex:none; border:none;
+}
+[data-view=game][data-game=G04] .stage progress::-webkit-progress-bar { background:#38534f }
+[data-view=game][data-game=G04] .stage progress::-webkit-progress-value { background:linear-gradient(90deg,#f4aa48,#fff5a3) }
+[data-view=game][data-game=G04] .word-reader {
+  color:#e5f6ed; background:transparent; border:none; padding:4px; margin:0; min-width:0;
+}
+[data-view=game][data-game=G04] .word-reader-focus {
+  color:#f5e4bf; font-weight:500; font-size:14px; text-align:center; overflow:auto;
+}
+[data-view=game][data-game=G04] .word-reader-chip {
+  background:#143234; border:1px solid #4c726e; text-align:left; min-height:44px;
+  padding:6px 10px; color:#effff4;
+}
+[data-view=game][data-game=G04] .word-reader-chip span { color:#bbd8ce }
+[data-view=game][data-game=G04] .arcade-controls { margin:0; padding:0 }
+[data-view=game][data-game=G04] .arcade-actions button {
+  background:linear-gradient(#34545a,#173a3e); border:1px solid #668682;
+  color:#fbf3d4; box-shadow:inset 0 1px #e2f6e533,0 3px #031214; min-height:44px;
+}
+[data-view=game][data-game=G04] :is(.primary,.arcade-actions [data-key=" "]) {
+  background:linear-gradient(#ffeda5,#eb9d3b); box-shadow:inset 0 2px #fff7c4,0 3px #7b431f;
+  color:#42281d; border:1px solid #ffc363; min-height:44px;
+}
+[data-view=game][data-game=G04] .stage :focus-visible { outline:3px solid #fff5a4; outline-offset:-3px }
+[data-view=game][data-game=G04] .stage .result-banner { text-align:center; margin:8px }
+[data-view=game][data-game=G04] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+@media(min-width:641px) {
+  body[data-view=game][data-game=G04]:not(.mobile-game) .stage:has(#arcade-canvas):not(:has(.result-banner)) {
+    display:grid; grid-template-columns:minmax(0,1fr) clamp(180px,25%,290px);
+    grid-template-rows:auto auto minmax(0,1fr) auto; gap:10px;
+  }
+  body[data-view=game][data-game=G04]:not(.mobile-game) .arcade-screen {
+    grid-column:1; grid-row:1/5; align-self:center;
+  }
+  body[data-view=game][data-game=G04]:not(.mobile-game) .word-reader { max-height:40vh; overflow:auto }
+  body[data-view=game][data-game=G04]:not(.mobile-game) .word-reader-list { flex-direction:column }
+  body[data-view=game][data-game=G04]:not(.mobile-game) .arcade-actions { display:grid; grid-template-columns:1fr 1fr; width:100% }
+}
+body.mobile-canvas[data-game=G04] .stage { padding:4px 4px 8px }
+body.mobile-canvas[data-game=G04] #mission { padding:1px; font-size:13px }
+body.mobile-canvas[data-game=G04] .arcade-screen { min-width:0 }
+body.mobile-canvas[data-game=G04] .word-reader { padding:0 }
+body.mobile-canvas[data-game=G04] .word-reader-focus { font-size:12px }
+body.mobile-canvas[data-game=G04] .arcade-actions { width:100%; flex-wrap:nowrap }
+body.mobile-canvas[data-game=G04] .arcade-actions button { flex:1; padding:3px; white-space:nowrap }
+@media(orientation:portrait) and (min-height:620px) {
+  body.mobile-canvas[data-game=G04] .word-reader-list {
+    display:flex; overflow:auto; flex-wrap:nowrap; margin:4px 0;
+  }
+  body.mobile-canvas[data-game=G04] .word-reader-chip { flex:none; flex-wrap:nowrap; font-size:12px; max-width:100% }
+}
+@media(orientation:landscape) {
+  body.mobile-canvas[data-game=G04] .stage:has(.arcade-screen) {
+    grid-template-columns:minmax(0,1fr) 156px; grid-template-rows:auto auto minmax(0,1fr) auto;
+  }
+  body.mobile-canvas[data-game=G04] .arcade-screen { grid-row:1/5 }
+  body.mobile-canvas[data-game=G04] .arcade-controls { grid-row:3 }
+  body.mobile-canvas[data-game=G04] .arcade-actions { display:grid; grid-template-columns:1fr 1fr }
+  body.mobile-canvas[data-game=G04] .word-reader { grid-row:4 }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-view=game][data-game=G04] #app * { animation:none!important; transition:none!important }
+}
+/* Retain the full 3:2 hit area. Decorative margins are not interactive targets. */
+body.mobile-canvas[data-game=G04] .arcade-screen {
+  background:linear-gradient(#061c20c9,#07181ce8),url(../assets/v2/miner-cavern.webp) center/cover;
+}
+body.mobile-canvas[data-game=G04] #arcade-canvas { box-shadow:0 0 0 1px #c7904f80,0 8px 16px #02131598 }
+@media(orientation:portrait) and (min-height:680px) {
+  body.mobile-canvas[data-game=G04] .word-reader-list {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px;
+    max-height:18dvh; padding:3px;
+  }
+  body.mobile-canvas[data-game=G04] .word-reader-chip {
+    white-space:normal; flex-wrap:wrap; padding:6px 8px; gap:4px 8px;
+  }
+  body.mobile-canvas[data-game=G04] .word-reader-chip strong { font-size:14px; overflow-wrap:anywhere }
+  body.mobile-canvas[data-game=G04] .word-reader-focus { font-size:14px; padding:5px 0 }
+}
