@@ -1,0 +1,86 @@
+/* G15 • Flux Lab. */
+body[data-view=game][data-game=G15] { background:#081d28 }
+[data-view=game][data-game=G15] #app { width:100%; max-width:1200px; margin:auto; padding:4px }
+[data-view=game][data-game=G15] #game-wallet { padding:1px 6px; margin:0; background:none; border:none; box-shadow:none; color:#cadfd9 }
+[data-view=game][data-game=G15] .round-toolbar { margin:3px 0 }
+[data-view=game][data-game=G15] .play-panel { padding:0; overflow:hidden; background:#143449; border-color:#405b5f }
+[data-view=game][data-game=G15] .gamebar { padding:6px 10px; align-items:center; flex-direction:row; color:#ffedb9 }
+[data-view=game][data-game=G15] .campaign-progress { margin:0; background:none; border:none; padding:0 10px 6px; font-size:11px; color:#d1deda }
+[data-view=game][data-game=G15] .stage { background:linear-gradient(#204c5f,#09232e); padding:10px; border:0; border-radius:0; min-height:0 }
+[data-view=game][data-game=G15] .arcade-screen { position:relative; min-width:0; background:none; border:none; box-shadow:none }
+[data-view=game][data-game=G15] #arcade-canvas {
+  background:url(../assets/v2/magnet-lab.webp) center/cover no-repeat,linear-gradient(#8d7652,#395d60,#1c4449);
+  cursor:pointer; touch-action:none;
+}
+[data-view=game][data-game=G15] .arcade-dpad { display:none }
+[data-view=game][data-game=G15] #arcade-cover { background:radial-gradient(ellipse at center,#152825f2,#16262bc4 60%,#1b150822); backdrop-filter:none; padding:7px; z-index:2 }
+[data-view=game][data-game=G15] #arcade-cover h2 { color:#ffebb3; margin:0 0 6px }
+[data-view=game][data-game=G15] #arcade-cover h2::before { content:"FLUX LAB"; margin-bottom:6px; color:#dbfbec }
+[data-view=game][data-game=G15] #arcade-cover p { color:#fcf8eb; max-width:340px; line-height:1.55 }
+[data-view=game][data-game=G15] #mission { padding:0; margin:0; min-height:0; border:none; background:none }
+[data-view=game][data-game=G15] .word-reader { padding:9px; margin:0; background:#0f2836; border:1px solid #55716f; min-width:0; overflow:auto }
+[data-view=game][data-game=G15] .word-reader-focus { color:#f6f2df; font-size:14px; line-height:1.4; font-weight:500 }
+[data-view=game][data-game=G15] .word-reader-list { display:grid; grid-template-columns:minmax(0,1fr) }
+[data-view=game][data-game=G15] .word-reader-chip {
+  color:#bbeadf; background:#144256; min-height:44px; border:1px solid #526f72; gap:4px 10px; text-align:left;
+}
+[data-view=game][data-game=G15] .word-reader-chip span { color:#eee9d9 }
+[data-view=game][data-game=G15] .arcade-controls { padding:0; margin:0 }
+[data-view=game][data-game=G15] .arcade-actions { width:100%; display:grid; grid-template-columns:1fr 1fr }
+[data-view=game][data-game=G15] .arcade-actions button { min-height:44px; padding:6px; white-space:nowrap; color:#fff2ca; background:linear-gradient(#24576d,#163745); border-color:#628486; box-shadow:0 2px #0a1a1b }
+[data-view=game][data-game=G15] .stage .primary { min-height:44px; color:#332414; background:linear-gradient(#fff3bd,#e6a353); box-shadow:0 2px #824d2b }
+[data-view=game][data-game=G15] .stage :focus-visible { outline:3px solid #ffedb3; outline-offset:-3px }
+[data-view=game][data-game=G15] .stage:has(.result-banner) > :not(.result-banner) { display:none }
+[data-view=game][data-game=G15] .stage :is(.campaign-checkpoint,.result-banner) { text-align:center; margin:20px auto; padding:20px }
+body[data-view=game][data-game=G15]:not(.mobile-game) .stage:has(canvas):not(:has(.result-banner)) {
+  display:grid; grid-template-columns:minmax(0,1fr) clamp(200px,22%,265px);
+  grid-template-rows:auto minmax(0,1fr) auto; gap:10px;
+}
+body[data-view=game][data-game=G15]:not(.mobile-game) .arcade-screen { grid-column:1; grid-row:1/4; align-self:center }
+body[data-view=game][data-game=G15]:not(.mobile-game) .word-reader { max-height:42vh }
+body.mobile-canvas[data-game=G15] .stage { padding:4px 3px 6px; gap:4px }
+body.mobile-canvas[data-game=G15] .word-reader { padding:3px }
+body.mobile-canvas[data-game=G15] .word-reader-focus { font-size:12px; min-height:0; text-align:center }
+body.mobile-canvas[data-game=G15] .word-reader-list { display:none }
+@media(orientation:portrait){
+  body.mobile-canvas[data-game=G15] #arcade-canvas { width:100%!important; height:100%!important; max-height:125vw }
+}
+@media(orientation:portrait) and (min-height:720px) {
+  body.mobile-canvas[data-game=G15] .word-reader-list { display:flex; flex-wrap:wrap; justify-content:center; gap:4px; margin-top:4px; max-height:98px; overflow:auto }
+  body.mobile-canvas[data-game=G15] .word-reader-chip { line-height:1.2; font-size:12px; padding:5px; gap:3px 6px }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-view=game][data-game=G15] #app * { transition:none!important; animation:none!important }
+}
+[data-view=game][data-game=G15] #mission {
+  display:grid; gap:4px; grid-template-columns:auto minmax(0,1fr); align-items:center;
+  color:#fff8e2; font-variant-numeric:tabular-nums; max-height:none; min-height:44px;
+}
+[data-game=G15] .flux-preview { display:block; padding:5px; border-radius:9px; background:#93ebdf; color:#112445; font-weight:800; font-size:14px; min-width:84px; text-align:center }
+[data-game=G15] .flux-event { font-size:14px; line-height:1.35; color:#ffeaba; text-align:center }
+[data-view=game][data-game=G15] .arcade-actions { grid-template-columns:repeat(3,1fr) }
+[data-view=game][data-game=G15] .word-reader-focus { max-height:none; line-height:1.25; text-align:center }
+[data-view=game][data-game=G15] .flux-term {
+  background:transparent; color:#fff4cb; border:none; box-shadow:none; font-size:14px;
+  padding:1px; overflow-wrap:anywhere; white-space:normal; min-height:30px; line-height:1.3;
+}
+@media (orientation:landscape){
+  [data-view=game][data-game=G15] #mission { grid-template-columns:1fr }
+  body.mobile-canvas[data-game=G15] .stage:has(.arcade-screen) { grid-template-columns:minmax(0,1fr) 181px }
+  body.mobile-canvas[data-game=G15] .arcade-actions button { padding:2px; font-size:11px }
+  body.mobile-canvas[data-game=G15] .flux-term { font-size:12px }
+}
+[data-view=game][data-game=G15] .flux-event {
+  font:700 clamp(13px,2vw,18px)/1.45 monospace; color:#c3d6d9; overflow-wrap:anywhere;
+}
+[data-view=game][data-game=G15] .flux-event strong { color:#8df7cc }
+[data-view=game][data-game=G15] .arcade-actions .flux-pull {
+  background:linear-gradient(#ffeba7,#ffae53); color:#292118; font-weight:700; touch-action:none; user-select:none;
+}
+[data-view=game][data-game=G15] .arcade-actions .flux-pull.engaged { background:#7cf7df; color:#13323b; box-shadow:inset 0 3px 6px #17423888 }
+[data-game=G15] .flux-event { display:flex; align-items:center; justify-content:center; gap:2px }
+[data-game=G15] .flux-event > * {
+  display:grid; place-items:center; flex:1 1 22px; max-width:22px; min-width:0; height:25px;
+  color:#92fce3; border-bottom:2px solid #73a9ba; background:#0b263575; border-radius:3px;
+}
+[data-game=G15] .flux-event > .current { border-color:#ffdf82; background:#ffecb528 }
