@@ -28,8 +28,8 @@ jobs:
           };
           let browser;
           function officialPlayer(page) {
-            const url = new URL(page.url());
-            return url.protocol === 'https:' && url.hostname === 'www.littlefox.com' && url.pathname === '/en/player_h5/view';
+            const url = URL.parse(page.url());
+            return !!url && url.protocol === 'https:' && /(^|\.)littlefox\.com$/i.test(url.hostname) && /^\/en\/player_h5\/view\/?$/.test(url.pathname);
           }
           try {
             browser = await chromium.launch({ channel: 'chrome', headless: true });
@@ -63,7 +63,18 @@ jobs:
             const waitUntil = Date.now() + 25000;
             let player;
             while (Date.now() < waitUntil && !(player = context.pages().find(officialPlayer))) await new Promise(r=>setTimeout(r,250));
-            if (!player) throw new Error('player_not_open');
+            if (!player) {
+              report.tabs = context.pages().map(p => {
+                const u = URL.parse(p.url());
+                if (!u || u.protocol === 'about:') return 'blank';
+                if (!/(^|\.)littlefox\.com$/i.test(u.hostname)) return 'non_official';
+                if (u.pathname.includes('login')) return 'sign_in';
+                if (u.pathname.includes('player')) return 'other_player';
+                if (u.pathname.includes('contents_list_v2')) return 'catalog';
+                return 'other_official';
+              });
+              throw new Error('player_not_open');
+            }
             report.officialPlayer = true;
             report.stage = 'watch_preview';
             let first = null;
@@ -85,7 +96,7 @@ jobs:
             }
             report.stage = 'finished';
           } catch (error) {
-            report.errorKind = error?.name === 'TimeoutError' ? 'timeout' : 'step_failed';
+            report.errorKind = error?.name === 'TimeoutError' ? 'timeout' : ['player_not_open','catalog_http'].includes(error?.message) ? error.message : 'step_failed';
           } finally {
             await browser?.close();
           }
