@@ -4,9 +4,9 @@ import {textParagraphs,cleanHtml} from './core.mjs';
 export const redMagicPanelProfile='red_magic_official_panels_v1';
 const words=s=>s.normalize('NFKC').toLowerCase().match(/[a-z0-9]+/g)||[];
 export function alignApprovedRedMagicPanels(m,org,trans){
- const ep1=m.episodeNumber===1&&m.fc_id==='C0005405', ep2=m.episodeNumber===2&&m.fc_id==='C0005406', ep3=m.episodeNumber===3&&m.fc_id==='C0005407', ep4=m.episodeNumber===4&&m.fc_id==='C0005408';
- assert(m.translationProfile===redMagicPanelProfile&&m.seriesId==='little-fox-red-magic-fs0059'&&(ep1||ep2||ep3||ep4),'Unexpected Red Magic panel profile');
- const shape=ep1?[2,5,1,4,3,3,2,2,2,3,4,2,3,3,3]:ep2?[3,2,2,4,2,3,2,4,2,3,2,4,4,3,4,2,2]:ep3?[4,3,3,2,3,1,2,2,2,2,3,2,3,2,2]:[3,3,2,2,2,2,3,4,4,4,2,2,2,3,4,2];
+ const ep1=m.episodeNumber===1&&m.fc_id==='C0005405', ep2=m.episodeNumber===2&&m.fc_id==='C0005406', ep3=m.episodeNumber===3&&m.fc_id==='C0005407', ep4=m.episodeNumber===4&&m.fc_id==='C0005408', ep5=m.episodeNumber===5&&m.fc_id==='C0005456';
+ assert(m.translationProfile===redMagicPanelProfile&&m.seriesId==='little-fox-red-magic-fs0059'&&(ep1||ep2||ep3||ep4||ep5),'Unexpected Red Magic panel profile');
+ const shape=ep1?[2,5,1,4,3,3,2,2,2,3,4,2,3,3,3]:ep2?[3,2,2,4,2,3,2,4,2,3,2,4,4,3,4,2,2]:ep3?[4,3,3,2,3,1,2,2,2,2,3,2,3,2,2]:ep4?[3,3,2,2,2,2,3,4,4,4,2,2,2,3,4,2]:[3,3,3,3,3,3,2,4,4,3,3,4,6,2,2,3];
  const cells=[...trans.matchAll(/<div\s+class=["']([ek])["']\s*>((?:\s*<div\s+class=["']talk["']\s*>\s*<span>[\s\S]*?<\/span>\s*<\/div>)+)\s*<\/div>/gi)];
  assert.equal(cells.length,2*shape.length,'Official Red Magic panel count changed');
  const rows=m=>[...m[2].matchAll(/<span>([\s\S]*?)<\/span>/gi)].map(x=>cleanHtml(x[1])).filter(Boolean);
@@ -15,9 +15,19 @@ export function alignApprovedRedMagicPanels(m,org,trans){
   const e=rows(a),z=rows(b);assert(e.length===count&&z.length===(ep3&&i===12?3:ep4&&i===4?2:1)&&z.every(t=>/[\u3400-\u9fff]/u.test(t)),'Official Red Magic panel layout changed');
   return {id:'panel'+(i+1),text:e.join(' '),translation:z.join(' ')};
  });
- const canonical=textParagraphs(org);assert.equal(canonical.length,ep1?38:ep2?44:ep3?30:43,'Official Red Magic Read layout changed');
+ const canonical=textParagraphs(org);assert.equal(canonical.length,ep1?38:ep2?44:ep3?30:ep4?43:48,'Official Red Magic Read layout changed');
  assert.deepEqual(words(result.map(x=>x.text).join(' ')),words(canonical.map(x=>x.text).join(' ')),'Official Red Magic English differs between Read and translation');
  if(ep1||ep4)return result;
+ if(ep5){
+  // In the approved episode only, two official panels share one complete cue.
+  // Fix the Chinese name at an audible exclamation and an unmistakable typo.
+  assert(result[11].text.includes('scratching at the door. Zing!')&&result[11].translation.includes('门口有刮擦声。嗖！'),'Reviewed Zing name anchor changed');
+  assert(result[12].text.includes('not moving')&&result[12].translation.includes('动不聊了'),'Reviewed typo anchor changed');
+  result[11].translation=result[11].translation.replace('门口有刮擦声。嗖！','门口有刮擦声。是辛！');
+  result[12].translation=result[12].translation.replace('动不聊了','动不了了');
+  const ends=[1,2,3,4,5,6,7,8,10,11,12,13,14,15,16];let previous=0;
+  return ends.map(end=>{const g=result.slice(previous,end);previous=end;return {id:'panel'+end,text:g.map(x=>x.text).join(' '),translation:g.map(x=>x.translation).join(' ')};});
+ }
  if(ep3){
   // Episode 3: the lamp sentence spans two official panels. Keep exact
   // English token order; join only those panels before aligning the cues.
