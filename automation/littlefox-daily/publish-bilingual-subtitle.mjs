@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFile,writeFile} from 'node:fs/promises';
 import {bilingualTextParagraphs,ORIGINAL_TEXT,TRANSLATED_TEXT} from './core.mjs';
 import {buildStore} from './publish-subtitle-timeline.mjs';
-import {isReviewedDefaultHls,alignTk11OfficialRows} from './three-kingdoms-subtitle-routing.mjs';
+import {isReviewedDefaultHls,alignTk11OfficialRows,legacyLabelRoute} from './three-kingdoms-subtitle-routing.mjs';
 
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const hashOK=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
@@ -113,4 +113,29 @@ export async function publishReviewedBilingual({id,publish,env=process.env}){
  await writeFile('/tmp/littlefox-v2-publish-report.json',JSON.stringify(report,null,2)+'\n');
  console.log('LF_BILINGUAL_SUBTITLE '+JSON.stringify(report));
  if(report.status==='failed')throw Error(report.error);
+}
+
+export async function applyReviewedBilingualBatch({manifests,store,http=fetch,allowPublish=false}){
+ assert(allowPublish&&Array.isArray(manifests)&&manifests.length>=2&&manifests.length<=8,'Invalid approved bilingual batch');
+ assert(new Set(manifests.map(m=>m.fc_id)).size===manifests.length&&manifests.every(m=>m.seriesId==='three-kingdoms'&&m.routePolicy===legacyLabelRoute&&m.episodeNumber>=1&&m.episodeNumber<=8),'Only distinct reviewed Three Kingdoms episode 1–8 subtitle requests may be batched');
+ const sorted=[...manifests].sort((a,b)=>a.episodeNumber-b.episodeNumber);
+ for(const m of sorted)await applyReviewedBilingual({m,store,http});
+ const items=[];
+ for(const m of sorted){
+  try{items.push(await applyReviewedBilingual({m,store,http,publish:true,allowPublish}));}
+  catch(e){items.push({contentId:m.fc_id,episodeId:m.episodeNumber,status:'failed',error:String(e?.message||'Error').replace(/https?:\/\/\S+/gi,'[redacted URL]').slice(0,400)});break;}
+ }
+ return items;
+}
+export async function publishReviewedBilingualBatch({ids,env=process.env}){
+ const report={mode:'littlefox_bilingual_batch_v1',requestedPublish:true,status:'checking',items:[]};
+ try{
+  assert(Array.isArray(ids)&&ids.every(cidOK),'Invalid content ID list');
+  const manifests=await Promise.all(ids.map(async id=>{const m=JSON.parse(await readFile('automation/littlefox-daily/bilingual-supplements/'+id+'.json','utf8'));assert.equal(m.fc_id,id);return m;}));
+  report.items=await applyReviewedBilingualBatch({manifests,store:await buildStore(env),allowPublish:env.LF_ALLOW_PUBLISH==='1'});
+  report.status=report.items.length===ids.length&&report.items.every(x=>['bilingual_subtitles_published_verified','bilingual_subtitles_already_verified'].includes(x.status))?'bilingual_batch_published_verified':'bilingual_batch_incomplete';
+ }catch(e){report.status='failed';report.error=String(e?.message||'Error').replace(/https?:\/\/\S+/gi,'[redacted URL]').slice(0,400);}
+ await writeFile('/tmp/littlefox-v2-publish-report.json',JSON.stringify(report,null,2)+'\n');
+ console.log('LF_BILINGUAL_SUBTITLE_BATCH '+JSON.stringify(report));
+ if(report.status!=='bilingual_batch_published_verified')throw Error(report.error||'Bilingual batch not fully published');
 }

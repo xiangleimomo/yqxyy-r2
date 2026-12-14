@@ -16,10 +16,16 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
   const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements|subtitle-supplements|bilingual-supplements)\/C\d{7}\.json$/.test(x.path));
   if(touched.length>1){
-    if(touched.length>16||changed.length!==touched.length||!touched.every(x=>x.change==='A'&&/^automation\/littlefox-daily\/subtitle-supplements\/C\d{7}\.json$/.test(x.path)))throw Error('Batch accepts only 2–16 new reviewed subtitle manifests');
-    const ids=touched.map(x=>x.path.match(/(C\d{7})\.json$/)[1]);
-    const {publishReviewedSubtitleBatch}=await import('./publish-subtitle-timeline.mjs');
-    await publishReviewedSubtitleBatch({ids});
+    const oneType=(s)=>touched.every(x=>x.change==='A'&&x.path.startsWith('automation/littlefox-daily/'+s+'/'));
+    if(touched.length>16||changed.length!==touched.length||(!oneType('subtitle-supplements')&&!oneType('bilingual-supplements')))throw Error('Batch accepts only new reviewed manifests of one subtitle type and no other changes');
+    const ids=touched.map(x=>x.path.match(/(C[0-9]{7})[.]json$/)[1]);
+    if(oneType('bilingual-supplements')){
+      const {publishReviewedBilingualBatch}=await import('./publish-bilingual-subtitle.mjs');
+      await publishReviewedBilingualBatch({ids});
+    }else{
+      const {publishReviewedSubtitleBatch}=await import('./publish-subtitle-timeline.mjs');
+      await publishReviewedSubtitleBatch({ids});
+    }
     process.exit(0);
   }
   if(touched.length){
