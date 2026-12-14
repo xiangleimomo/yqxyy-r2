@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b415fb00b74cfc86a26821dddd46daae18c57045e0ca30c7d485cd4efe370edb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb93456-ep09",
+      "title_zh": "要一起去买饼干吗？",
+      "title_en": "Care to Join Me for a Cookie?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+      "duration_seconds": 2637,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-93456"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/yrshhhdj.json",
+        "sha256": "37d688b8c775e592b1187181a1af82df0fe23c6cbf0f1fe5d6d4ffbdbcd4ae8d",
+        "count": 7
+      },
+      "zh": {
+        "url": "https://u.pone.rs/txjjoimr.json",
+        "sha256": "f10fe25e65e657adba876035eef0049b71b1cb99f09e39419b977477ef4a17e6",
+        "count": 7
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b415fb00b74cfc86a26821dddd46daae18c57045e0ca30c7d485cd4efe370edb",
+  "course_id": "vs-film-tmdb93456-ep09",
+  "source_sha256": "d317abe19af7ebcabc78f2cb6564848a08ca8c4c00c33fb70914a9a2d96259a2",
+  "title_zh": "要一起去买饼干吗？",
+  "title_en": "Care to Join Me for a Cookie?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "cool",
+      "cefr": "A1",
+      "pos": "adj.",
+      "meaning_zh": "很酷的、好看的；是夸赞，不是温度低",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "Cool"
+    },
+    {
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "glasses",
+      "cefr": "A1",
+      "pos": "n.",
+      "meaning_zh": "眼镜，通常用复数形式",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "glasses"
+    },
+    {
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "get",
+      "cefr": "A1",
+      "pos": "v.",
+      "meaning_zh": "这里指去买或拿到",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "get"
+    },
+    {
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "cookie",
+      "cefr": "A1",
+      "pos": "n.",
+      "meaning_zh": "饼干",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "cookie"
+    },
+    {
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "care",
+      "cefr": "A2",
+      "pos": "v.",
+      "meaning_zh": "在 Care to...? 中表示愿不愿意，不是照顾",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "Care"
+    },
+    {
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "join",
+      "cefr": "A2",
+      "pos": "v.",
+      "meaning_zh": "与某人一起参加或同行",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "join"
+    },
+    {
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00006",
+      "lemma": "sure",
+      "cefr": "A1",
+      "pos": "interj.",
+      "meaning_zh": "当然、好啊，口语中的肯定回应",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "sure"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "pattern": "care + to + 动词原形",
+      "explanation_zh": "to join 是 care 后的不定式；此处是可接受或拒绝的邀请。"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "pattern": "was going to + 动词原形",
+      "explanation_zh": "把 be going to 的 be 换成过去式，可以说之前的打算。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把本集词语与中文意思配对。",
+      "explanation_zh": "从眼镜的夸赞过渡到一起买饼干的邀请和回应。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "glasses",
+          "zh": "眼镜"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "cookie",
+          "zh": "饼干"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "join",
+          "zh": "一同参加"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "sure",
+          "zh": "好啊"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Care to join me? 在这里是在做什么？",
+      "explanation_zh": "Care to...? 是问对方愿不愿意；没有强迫。",
+      "options": [
+        {
+          "id": "A",
+          "text": "邀请对方一起去"
+        },
+        {
+          "id": "B",
+          "text": "询问对方作业"
+        },
+        {
+          "id": "C",
+          "text": "替对方决定要去哪里"
+        },
+        {
+          "id": "D",
+          "text": "提醒对方关门"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "Cool glasses. 是在表达什么？",
+      "explanation_zh": "cool 这里是表达欣赏。",
+      "options": [
+        {
+          "id": "A",
+          "text": "眼镜摸起来很冷"
+        },
+        {
+          "id": "B",
+          "text": "这副眼镜挺好看"
+        },
+        {
+          "id": "C",
+          "text": "眼镜不见了"
+        },
+        {
+          "id": "D",
+          "text": "这里不许戴眼镜"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集这个词的意思。",
+      "explanation_zh": "cookie 是一块饼干。",
+      "options": [
+        {
+          "id": "A",
+          "text": "眼镜"
+        },
+        {
+          "id": "B",
+          "text": "小票"
+        },
+        {
+          "id": "C",
+          "text": "饼干"
+        },
+        {
+          "id": "D",
+          "text": "冰水"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "cookie",
+        "lang": "en-GB"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第1段原声，选出你听到的内容。",
+      "explanation_zh": "原声是在邀请对方同行。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Want to wait here?"
+        },
+        {
+          "id": "B",
+          "text": "Would you like a drink?"
+        },
+        {
+          "id": "C",
+          "text": "Can you hear me?"
+        },
+        {
+          "id": "D",
+          "text": "Care to join me?"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I was just going to get a cookie.\nCare to join me?",
+        "answer": "Care to join me?",
+        "start_char": 34,
+        "end_char": 50
+      },
+      "clip": {
+        "start_ms": 2628886,
+        "end_ms": 2631899
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第2段原声，选出你听到的内容。",
+      "explanation_zh": "原声是带一点停顿的肯定回应。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uh, sure."
+        },
+        {
+          "id": "B",
+          "text": "No, thanks."
+        },
+        {
+          "id": "C",
+          "text": "Try again."
+        },
+        {
+          "id": "D",
+          "text": "Good morning."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Uh, sure.",
+        "answer": "Uh, sure.",
+        "start_char": 0,
+        "end_char": 9
+      },
+      "clip": {
+        "start_ms": 2632323,
+        "end_ms": 2634091
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：We’re going to the library. Care to ___ us?",
+      "explanation_zh": "join us 表示加入我们、和我们一起去。",
+      "options": [
+        {
+          "id": "A",
+          "text": "cook"
+        },
+        {
+          "id": "B",
+          "text": "join"
+        },
+        {
+          "id": "C",
+          "text": "guess"
+        },
+        {
+          "id": "D",
+          "text": "plan"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Care ___ a game with us?",
+      "explanation_zh": "Care to + 动词原形可以发出邀请。",
+      "options": [
+        {
+          "id": "A",
+          "text": "playing"
+        },
+        {
+          "id": "B",
+          "text": "played"
+        },
+        {
+          "id": "C",
+          "text": "to play"
+        },
+        {
+          "id": "D",
+          "text": "plays"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：I was just going to ___ a book when you called.",
+      "explanation_zh": "going to 后接动词原形。",
+      "options": [
+        {
+          "id": "A",
+          "text": "bought"
+        },
+        {
+          "id": "B",
+          "text": "buying"
+        },
+        {
+          "id": "C",
+          "text": "buys"
+        },
+        {
+          "id": "D",
+          "text": "buy"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可做备用题。",
+      "explanation_zh": "join 在本集指一起参加。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "join",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "join",
+        "lang": "en-GB"
+      },
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "在本集里，join 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一同参加"
+        },
+        {
+          "id": "B",
+          "text": "等待一会儿"
+        },
+        {
+          "id": "C",
+          "text": "为某人道谢"
+        },
+        {
+          "id": "D",
+          "text": "拿走物品"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "join 在本集指一起参加。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-93456",
+  "series_id": "film-tmdb93456",
+  "series_title_zh": "神偷奶爸2",
+  "series_title_en": "Despicable Me 2",
+  "episode_number": 9,
+  "segment_start_ms": 2621758,
+  "segment_end_ms": 2636844,
+  "grammar_reference_version": 1,
+  "reviewNotes": "原片682–688连续7对，2621758–2636844ms。内容为夸眼镜、自我介绍、邀请买饼干、对方回应，可拒绝不强求；动作标注不作听力词。保留角色因紧张第二次报名字，不把后续剧情当学习内容；课件无歌词与危险操作。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "cool",
+        "cefr": "A1",
+        "ipa": "/kuːl/",
+        "pos": "adj.",
+        "meaning_zh": "很酷的、好看的；是夸赞，不是温度低",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Cool"
+      },
+      {
+        "lemma": "glasses",
+        "cefr": "A1",
+        "ipa": "/ˈɡlæsɪz/",
+        "pos": "n.",
+        "meaning_zh": "眼镜，通常用复数形式",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "glasses"
+      },
+      {
+        "lemma": "nervously",
+        "cefr": "B1",
+        "ipa": "/ˈnɜːrvəsli/",
+        "pos": "adv.",
+        "meaning_zh": "紧张地；本句括号里是声音提示，不是说出的台词",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "NERVOUSLY"
+      },
+      {
+        "lemma": "chuckle",
+        "cefr": "B2",
+        "ipa": "/ˈtʃʌkəl/",
+        "pos": "v.",
+        "meaning_zh": "轻声笑；这里在动作标注中",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "CHUCKLES"
+      },
+      {
+        "lemma": "just",
+        "cefr": "A1",
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning_zh": "正要；在此让话听起来随意、不过分郑重",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "just"
+      },
+      {
+        "lemma": "get",
+        "cefr": "A1",
+        "ipa": "/ɡet/",
+        "pos": "v.",
+        "meaning_zh": "这里指去买或拿到",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "get"
+      },
+      {
+        "lemma": "cookie",
+        "cefr": "A1",
+        "ipa": "/ˈkʊki/",
+        "pos": "n.",
+        "meaning_zh": "饼干",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "cookie"
+      },
+      {
+        "lemma": "care",
+        "cefr": "A2",
+        "ipa": "/ker/",
+        "pos": "v.",
+        "meaning_zh": "在 Care to...? 中表示愿不愿意，不是照顾",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Care"
+      },
+      {
+        "lemma": "join",
+        "cefr": "A2",
+        "ipa": "/dʒɔɪn/",
+        "pos": "v.",
+        "meaning_zh": "与某人一起参加或同行",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "join"
+      },
+      {
+        "lemma": "sure",
+        "cefr": "A1",
+        "ipa": "/ʃʊr/",
+        "pos": "interj.",
+        "meaning_zh": "当然、好啊，口语中的肯定回应",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "sure"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "cool glasses",
+        "school_level": "小学",
+        "explanation_zh": "用 cool 夸对方眼镜好看；避免对外貌下评判。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Cool glasses"
+      },
+      {
+        "expression": "I'm + 名字",
+        "school_level": "小学",
+        "explanation_zh": "用简短句自然说出自己叫什么。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "I'm Antonio"
+      },
+      {
+        "expression": "was just going to",
+        "school_level": "初中",
+        "explanation_zh": "说自己在刚才已经准备做的事，常用来引出顺路的邀请。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I was just going to"
+      },
+      {
+        "expression": "get a cookie",
+        "school_level": "小学",
+        "explanation_zh": "去买块饼干或拿块饼干，这里是在商场里。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "get a cookie"
+      },
+      {
+        "expression": "care to join me?",
+        "school_level": "初中",
+        "explanation_zh": "问对方愿不愿意一起；答应或者婉拒都可以。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Care to join me?"
+      },
+      {
+        "expression": "uh, sure",
+        "school_level": "小学",
+        "explanation_zh": "uh 是短停顿，sure 表示接受。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Uh, sure"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "简短的形容词加名词做夸赞",
+        "school_level": "小学",
+        "explanation_zh": "Cool glasses 是口语，可理解为 Your glasses are cool。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Cool glasses"
+      },
+      {
+        "point_name": "I'm 是 I am 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "后面接名字说明自己是谁。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "I'm Antonio"
+      },
+      {
+        "point_name": "was going to 后用动词原形",
+        "school_level": "初中",
+        "explanation_zh": "was going to get 表过去的意图；这里回指发出邀请前刚有的打算。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "was just going to get"
+      },
+      {
+        "point_name": "a 接单数可数名词",
+        "school_level": "小学",
+        "explanation_zh": "a cookie 指一块饼干，不强调某一块已经确定的饼干。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "a cookie"
+      },
+      {
+        "point_name": "care 后用 to + 动词原形",
+        "school_level": "初中",
+        "explanation_zh": "Care to...? 是 Do you care to...? 的简短说法，用于发出邀请。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Care to join me"
+      },
+      {
+        "point_name": "动词后使用人称代词宾格",
+        "school_level": "小学",
+        "explanation_zh": "join 后用 me，而不是 I。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "join me"
+      },
+      {
+        "point_name": "单词 sure 作简短应答",
+        "school_level": "小学",
+        "explanation_zh": "口语可以用 sure 单独表示愿意。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Uh, sure"
+      }
+    ]
+  }
+}
