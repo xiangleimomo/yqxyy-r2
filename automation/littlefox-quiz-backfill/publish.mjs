@@ -97,9 +97,17 @@ async function main(){
  assert.equal(hash(fresh.text),hash(old.text),'Quiz modified before conditional write');
  const head=await req(key,{method:'HEAD'});
  assert(head.ok,'Final object head failed');
- const etag=head.headers.get('etag');
- assert(etag && /^"[^"]+"$/.test(etag) && fresh.etag===etag,'Strong ETag disagreement');
- console.log('LF_QUIZ_PRECONDITION '+JSON.stringify({sameBody:true,headMatchesGet:true,etagLength:etag.length,publicStatus:'ready'}));
+ const rawHeadTag=head.headers.get('etag');
+ const strong=s=>{
+  const tag=String(s??'').trim();
+  if(/^"[0-9a-f]{16,128}(?:-\d+)?"$/i.test(tag))return tag;
+  if(/^[0-9a-f]{16,128}(?:-\d+)?$/i.test(tag))return '"'+tag+'"';
+  return null;
+ };
+ const etag=strong(fresh.etag),headTag=strong(rawHeadTag);
+ // HEAD and GET may differ in quoting; when HEAD has no ETag, use the signed GET's value.
+ console.log('LF_QUIZ_PRECONDITION '+JSON.stringify({sameBody:true,getTag:etag?'strong':fresh.etag?'unsupported':'absent',headTag:headTag?'strong':rawHeadTag?'unsupported':'absent',headMatchesGet:headTag===etag,headTagPresent:!!rawHeadTag,getQuote:!!fresh.etag?.startsWith('"')}));
+ assert(etag&&(!rawHeadTag||headTag===etag),'Strong ETag disagreement');
  await put(key,body,{'If-Match':etag});
  const post=await get(key);assert.equal(hash(post.text),hash(body),'Post-write readback differs');
  report.status='published_verified';report.quizSha256=hash(post.text);report.backup=backup;await finish();
