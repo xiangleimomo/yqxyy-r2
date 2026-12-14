@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a78d708fe10b20ce9bd525674d0cc14a65ef50373835ab61fb01f28c4148623c",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep16",
+      "title_zh": "你到哪儿了？我在等你",
+      "title_en": "Are You on Your Way?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 2569,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/uodkyepv.json",
+        "sha256": "df07ada29a39b3f857f705d1e3569c01b797cfe656764adb0d6f78408420f089",
+        "count": 8
+      },
+      "zh": {
+        "url": "https://u.pone.rs/rylkhhyj.json",
+        "sha256": "165e52e34cdecb2905de5da37a987441f173066efcbdc3c0a84fb9200db6da2f",
+        "count": 8
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a78d708fe10b20ce9bd525674d0cc14a65ef50373835ab61fb01f28c4148623c",
+  "course_id": "vs-film-tmdb1084244-ep16",
+  "source_sha256": "9b2a81cf91732b2881fd421f59ddf1fad4ffcc4fac5a7987fa6f9851ab252738",
+  "title_zh": "你到哪儿了？我在等你",
+  "title_en": "Are You on Your Way?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "come",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "来、过来；指来做客",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "coming"
+    },
+    {
+      "id": "w02",
+      "lemma": "house",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "房子；come to my house 指来我家",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "house"
+    },
+    {
+      "id": "w03",
+      "lemma": "way",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "路；on your way 表已在途中",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "way"
+    },
+    {
+      "id": "w04",
+      "lemma": "text",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "发文字消息",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "texting"
+    },
+    {
+      "id": "w05",
+      "lemma": "now",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "现在；right now 表示正是此刻",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "now"
+    },
+    {
+      "id": "w06",
+      "lemma": "probably",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "大概；是一种推测，不是已经确认",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "probably"
+    },
+    {
+      "id": "w07",
+      "lemma": "oops",
+      "type": "word",
+      "pos": "interj.",
+      "meaning_zh": "哎呀；意识到自己犯了个小错时说",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "oops"
+    },
+    {
+      "id": "w08",
+      "lemma": "forget",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "忘记；forgot 是过去式",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "forgot"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "forgot 是 forget 的过去式。",
+      "pattern": "forget → forgot"
+    },
+    {
+      "point_id": "L1-11",
+      "point_name": "There be句型",
+      "curriculum_point_id": "L1-11",
+      "curriculum_point_name": "There be句型",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "Sally’s 等于 Sally is，后接现在分词表达此刻动作。",
+      "pattern": "subject + is + verb-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对白里的意思。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "house",
+          "zh": "房子；come to my house 指来我家"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "text",
+          "zh": "发文字消息"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "probably",
+          "zh": "大概；是一种推测，不是已经确认"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "forget",
+          "zh": "忘记；forgot 是过去式"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "She’s probably on her way. 说明说话人知道她已经出门了吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "已经确认她在门口"
+        },
+        {
+          "id": "B",
+          "text": "只是推测她在路上"
+        },
+        {
+          "id": "C",
+          "text": "确定她不来了"
+        },
+        {
+          "id": "D",
+          "text": "完全不知道她是谁"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "probably 表示大概；说这句话时还没有确认她的位置。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "Sally’s texting me 在这里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "莎莉在给我写信"
+        },
+        {
+          "id": "B",
+          "text": "莎莉在看课文"
+        },
+        {
+          "id": "C",
+          "text": "莎莉正在给我发消息"
+        },
+        {
+          "id": "D",
+          "text": "我在给莎莉发消息"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "发消息的是 Sally，收消息的是 me。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "哎呀"
+        },
+        {
+          "id": "B",
+          "text": "再见"
+        },
+        {
+          "id": "C",
+          "text": "太晚了"
+        },
+        {
+          "id": "D",
+          "text": "快进来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "oops 常用在突然意识到自己犯错时。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "oops",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "class"
+        },
+        {
+          "id": "B",
+          "text": "park"
+        },
+        {
+          "id": "C",
+          "text": "room"
+        },
+        {
+          "id": "D",
+          "text": "house"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "说的是来她家，而不是去学校或公园。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Yeah, yeah. She's coming.\nShe's coming to my house.",
+        "answer": "house",
+        "start_char": 45,
+        "end_char": 50
+      },
+      "clip": {
+        "start_ms": 2556375,
+        "end_ms": 2559416
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "already"
+        },
+        {
+          "id": "B",
+          "text": "probably"
+        },
+        {
+          "id": "C",
+          "text": "usually"
+        },
+        {
+          "id": "D",
+          "text": "finally"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "probably 表示大概、可能。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "She's probably on her way.",
+        "answer": "probably",
+        "start_char": 6,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 2563333,
+        "end_ms": 2564749
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：Are you ___ your way?（你在路上了吗？）",
+      "options": [
+        {
+          "id": "A",
+          "text": "in"
+        },
+        {
+          "id": "B",
+          "text": "on"
+        },
+        {
+          "id": "C",
+          "text": "by"
+        },
+        {
+          "id": "D",
+          "text": "with"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "be on your way 是询问是否在路上的常用说法。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "补全：Sorry, I ___!（不好意思，我忘了！）",
+      "options": [
+        {
+          "id": "A",
+          "text": "forgetting"
+        },
+        {
+          "id": "B",
+          "text": "forgets"
+        },
+        {
+          "id": "C",
+          "text": "forgot"
+        },
+        {
+          "id": "D",
+          "text": "will forget"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "忘记发生在说话前，用过去式 forgot。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "补全：Sally is ___ me right now.",
+      "options": [
+        {
+          "id": "A",
+          "text": "texts"
+        },
+        {
+          "id": "B",
+          "text": "texting"
+        },
+        {
+          "id": "C",
+          "text": "texted"
+        },
+        {
+          "id": "D",
+          "text": "text"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "is 后用 texting 构成现在进行时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-11"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "probably：大概；是一种推测，不是已经确认。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "probably",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "probably",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 probably 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "大概；是一种推测，不是已经确认"
+        },
+        {
+          "id": "B",
+          "text": "来、过来；指来做客"
+        },
+        {
+          "id": "C",
+          "text": "房子；come to my house 指来我家"
+        },
+        {
+          "id": "D",
+          "text": "路；on your way 表已在途中"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "probably：大概；是一种推测，不是已经确认。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 16,
+  "segment_start_ms": 2552750,
+  "segment_end_ms": 2568999,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；朋友约见场景，与原始轨道逐条匹配，原片素材未改。未实播。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "who",
+        "cefr": "A1",
+        "ipa": "/huː/",
+        "pos": "pron.",
+        "meaning_zh": "谁；这里把 who is 缩写成 Who’s",
+        "surface": "Who's",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "come",
+        "cefr": "A1",
+        "ipa": "/kʌm/",
+        "pos": "v.",
+        "meaning_zh": "来、过来；指来做客",
+        "surface": "coming",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "yeah",
+        "cefr": "A1",
+        "ipa": "/jeə/",
+        "pos": "interj.",
+        "meaning_zh": "是呀、耶；这里表达期待",
+        "surface": "Yeah",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "house",
+        "cefr": "A1",
+        "ipa": "/haʊs/",
+        "pos": "n.",
+        "meaning_zh": "房子；come to my house 指来我家",
+        "surface": "house",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "hi",
+        "cefr": "A1",
+        "ipa": "/haɪ/",
+        "pos": "interj.",
+        "meaning_zh": "嗨；聊天消息里用来打招呼",
+        "surface": "hi",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "way",
+        "cefr": "A1",
+        "ipa": "/weɪ/",
+        "pos": "n.",
+        "meaning_zh": "路；on your way 表已在途中",
+        "surface": "way",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "text",
+        "cefr": "A2",
+        "ipa": "/tekst/",
+        "pos": "v.",
+        "meaning_zh": "发文字消息",
+        "surface": "texting",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "now",
+        "cefr": "A1",
+        "ipa": "/naʊ/",
+        "pos": "adv.",
+        "meaning_zh": "现在；right now 表示正是此刻",
+        "surface": "now",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːbəbli/",
+        "pos": "adv.",
+        "meaning_zh": "大概；是一种推测，不是已经确认",
+        "surface": "probably",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "oops",
+        "cefr": "A2",
+        "ipa": "/uːps/",
+        "pos": "interj.",
+        "meaning_zh": "哎呀；意识到自己犯了个小错时说",
+        "surface": "oops",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记；forgot 是过去式",
+        "surface": "forgot",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "lol",
+        "cefr": "B1",
+        "ipa": "/ˌel oʊ ˈel/",
+        "pos": "abbr.",
+        "meaning_zh": "打字时表达好笑或缓和语气；正式写作一般不用",
+        "surface": "lol",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "who’s coming?",
+        "school_level": "小学",
+        "explanation_zh": "问谁要来；Who's 是 Who is 的缩写。",
+        "surface": "Who's coming?",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "come to my house",
+        "school_level": "小学",
+        "explanation_zh": "来我家；to 表示移动目的地。",
+        "surface": "coming to my house",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "be on your way",
+        "school_level": "初中",
+        "explanation_zh": "正在赶来或已经在路上；可以直接问对方进度。",
+        "surface": "on your way",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "text me",
+        "school_level": "初中",
+        "explanation_zh": "给我发文字消息；me 是收消息的人。",
+        "surface": "texting me",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "right now",
+        "school_level": "小学",
+        "explanation_zh": "此刻、眼下，强调就是现在。",
+        "surface": "right now",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "probably on her way",
+        "school_level": "初中",
+        "explanation_zh": "大概在路上；说话人只是推测。",
+        "surface": "probably on her way",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "I forgot",
+        "school_level": "小学",
+        "explanation_zh": "我忘了；英语口语可省略到底忘了什么，上下文会补足。",
+        "surface": "I forgot!",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在进行时表达预期安排",
+        "school_level": "初中",
+        "explanation_zh": "is coming 在此可以指马上要来的安排，不是说她已经到了。",
+        "surface": "Sally's coming.",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "be 提前构成一般疑问句",
+        "school_level": "小学",
+        "explanation_zh": "are 放在 you 前面，问对方是不是在路上。",
+        "surface": "are you on your way?",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "现在进行时表示此刻动作",
+        "school_level": "小学",
+        "explanation_zh": "Sally's 是 Sally is，texting 表正在发消息。",
+        "surface": "Sally's texting me right now.",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "probably 位置在 be 后",
+        "school_level": "初中",
+        "explanation_zh": "probably 放在缩写的 is 后，表示不确定。",
+        "surface": "She's probably on her way.",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "所有格形容词和名词",
+        "school_level": "小学",
+        "explanation_zh": "her 指她的；换指说话人可用 my way。",
+        "surface": "her way",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "不规则过去式 forgot",
+        "school_level": "初中",
+        "explanation_zh": "forget 的过去式是 forgot，用来说已经发生的忘记。",
+        "surface": "I forgot!",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  }
+}
