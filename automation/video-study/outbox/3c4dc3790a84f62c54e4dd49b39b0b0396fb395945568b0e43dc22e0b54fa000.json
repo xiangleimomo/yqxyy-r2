@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "3c4dc3790a84f62c54e4dd49b39b0b0396fb395945568b0e43dc22e0b54fa000",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb82702-ep10",
+      "title_zh": "我们是和平的声音",
+      "title_en": "The Voice of Peace",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+      "duration_seconds": 5518,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-82702"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ugriureu.json",
+        "sha256": "ce76ed4fbd93fb34e48f616729abb5bb0de6d16e8bb8ffcea4f59e33bbcbef19",
+        "count": 5
+      },
+      "zh": {
+        "url": "https://u.pone.rs/tesfcyte.json",
+        "sha256": "0adad2b821932d47d7ef625bb95af9ed8164ef7cbcde03aca99b6730c7ebc23f",
+        "count": 5
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "3c4dc3790a84f62c54e4dd49b39b0b0396fb395945568b0e43dc22e0b54fa000",
+  "course_id": "vs-film-tmdb82702-ep10",
+  "source_sha256": "3d9bdccccfa3f29d6723eb5ea66b38eefbacbf9892b948a2a2a31dfc4362077a",
+  "title_zh": "我们是和平的声音",
+  "title_en": "The Voice of Peace",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "small",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "小的；这里说人数少",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "small"
+    },
+    {
+      "id": "w02",
+      "lemma": "numbers",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "人数；在这里不是数字符号",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "numbers"
+    },
+    {
+      "id": "w03",
+      "lemma": "bigger",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "更大的；这里指信念的力量",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "bigger"
+    },
+    {
+      "id": "w04",
+      "lemma": "pit",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "使对立，使面对挑战",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "pit"
+    },
+    {
+      "id": "w05",
+      "lemma": "voice",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "声音；这里比喻代表某种立场",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "voice"
+    },
+    {
+      "id": "w06",
+      "lemma": "peace",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "和平",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "peace"
+    },
+    {
+      "id": "w07",
+      "lemma": "bit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一点；短语强调逐步",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "bit"
+    },
+    {
+      "id": "w08",
+      "lemma": "change",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "改变",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "change"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "may 在这里承认一种情况，接下来的 but 转向真正想强调的内容。",
+      "pattern": "may + be"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "bigger than 用比较级，把信念的力量和所面对的挑战相比。",
+      "pattern": "比较级 + than"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "small",
+          "zh": "小的；这里说人数少"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "voice",
+          "zh": "声音；这里比喻代表某种立场"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "peace",
+          "zh": "和平"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "change",
+          "zh": "改变"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "small in numbers 在这里说的是哪一方面？",
+      "options": [
+        {
+          "id": "A",
+          "text": "人数少"
+        },
+        {
+          "id": "B",
+          "text": "房屋小"
+        },
+        {
+          "id": "C",
+          "text": "声音低"
+        },
+        {
+          "id": "D",
+          "text": "年龄小"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "in numbers 限定比较的是人数。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "the voice of peace 是什么含义？",
+      "options": [
+        {
+          "id": "A",
+          "text": "代表和平的声音"
+        },
+        {
+          "id": "B",
+          "text": "更响亮的喊声"
+        },
+        {
+          "id": "C",
+          "text": "广播里放的歌曲"
+        },
+        {
+          "id": "D",
+          "text": "安静到没有声音"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "voice 在这里是比喻，表示发声维护和平。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "节奏"
+        },
+        {
+          "id": "B",
+          "text": "和平"
+        },
+        {
+          "id": "C",
+          "text": "人口"
+        },
+        {
+          "id": "D",
+          "text": "地方"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "peace 是和平，注意不要与同音词 piece 混淆。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "peace",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "members"
+        },
+        {
+          "id": "B",
+          "text": "numbers"
+        },
+        {
+          "id": "C",
+          "text": "neighbors"
+        },
+        {
+          "id": "D",
+          "text": "rumors"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声是 numbers，指人数。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "[Hiccup] We may be small in numbers,",
+        "answer": "numbers",
+        "start_char": 28,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 5503915,
+        "end_ms": 5505958
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "choose"
+        },
+        {
+          "id": "B",
+          "text": "charge"
+        },
+        {
+          "id": "C",
+          "text": "change"
+        },
+        {
+          "id": "D",
+          "text": "chase"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原声说 change this world，改变这个世界。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And, bit by bit,\nwe will change this world.",
+        "answer": "change",
+        "start_char": 25,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 5514258,
+        "end_ms": 5517261
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "We can make progress ___ by ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "bit / bit"
+        },
+        {
+          "id": "B",
+          "text": "bit / piece"
+        },
+        {
+          "id": "C",
+          "text": "piece / bit"
+        },
+        {
+          "id": "D",
+          "text": "one / slow"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "bit by bit 是固定表达，表示一点一点地。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We may ___ small in numbers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "be"
+        },
+        {
+          "id": "B",
+          "text": "are"
+        },
+        {
+          "id": "C",
+          "text": "being"
+        },
+        {
+          "id": "D",
+          "text": "been"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "may 后用 be 的原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Our idea is bigger ___ any one problem.",
+      "options": [
+        {
+          "id": "A",
+          "text": "that"
+        },
+        {
+          "id": "B",
+          "text": "the"
+        },
+        {
+          "id": "C",
+          "text": "than"
+        },
+        {
+          "id": "D",
+          "text": "as"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "比较级 bigger 后用 than 引出对比对象。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "peace：和平。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "peace",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "peace",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 peace 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "和平"
+        },
+        {
+          "id": "B",
+          "text": "小的；这里说人数少"
+        },
+        {
+          "id": "C",
+          "text": "人数；在这里不是数字符号"
+        },
+        {
+          "id": "D",
+          "text": "更大的；这里指信念的力量"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "peace：和平。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-82702",
+  "series_id": "film-tmdb82702",
+  "series_title_zh": "驯龙高手2",
+  "series_title_en": "How to Train Your Dragon 2",
+  "episode_number": 10,
+  "segment_start_ms": 5503915,
+  "segment_end_ms": 5517261,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "small",
+        "surface": "small",
+        "pos": "adj.",
+        "meaning_zh": "小的；这里说人数少",
+        "cefr": "A1",
+        "ipa": "/smɔːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "numbers",
+        "surface": "numbers",
+        "pos": "n.",
+        "meaning_zh": "人数；在这里不是数字符号",
+        "cefr": "A1",
+        "ipa": "/ˈnʌmbərz/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "bigger",
+        "surface": "bigger",
+        "pos": "adj.",
+        "meaning_zh": "更大的；这里指信念的力量",
+        "cefr": "A1",
+        "ipa": "/ˈbɪɡər/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "pit",
+        "surface": "pit",
+        "pos": "v.",
+        "meaning_zh": "使对立，使面对挑战",
+        "cefr": "C1",
+        "ipa": "/pɪt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "voice",
+        "surface": "voice",
+        "pos": "n.",
+        "meaning_zh": "声音；这里比喻代表某种立场",
+        "cefr": "A2",
+        "ipa": "/vɔɪs/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "peace",
+        "surface": "peace",
+        "pos": "n.",
+        "meaning_zh": "和平",
+        "cefr": "A2",
+        "ipa": "/piːs/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "bit",
+        "surface": "bit",
+        "pos": "n.",
+        "meaning_zh": "一点；短语强调逐步",
+        "cefr": "A2",
+        "ipa": "/bɪt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "change",
+        "surface": "change",
+        "pos": "v.",
+        "meaning_zh": "改变",
+        "cefr": "A1",
+        "ipa": "/tʃeɪndʒ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "small in numbers",
+        "surface": "small in numbers",
+        "school_level": "初中",
+        "explanation_zh": "形容群体人数少，不是说个人个子小。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "stand for something",
+        "surface": "stand for something",
+        "school_level": "初中",
+        "explanation_zh": "表示拥护一种理念或代表一种价值。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "pit something against someone",
+        "surface": "pit against us",
+        "school_level": "拓展",
+        "explanation_zh": "把挑战置于我们的对立面，这里是比喻。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "the voice of peace",
+        "surface": "the voice of peace",
+        "school_level": "高中",
+        "explanation_zh": "用‘声音’比喻愿意为和平发声的人。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "bit by bit",
+        "surface": "bit by bit",
+        "school_level": "初中",
+        "explanation_zh": "强调改变逐步积累，并非一下子完成。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "may … but 先承认再转折",
+        "surface": "may be small in numbers, but",
+        "school_level": "高中",
+        "explanation_zh": "先承认人数少，再把重心转到共同信念。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "比较级加 than",
+        "surface": "bigger than anything",
+        "school_level": "初中",
+        "explanation_zh": "than 引出对比对象，说明在某个方面超过它。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "省略关系代词的修饰语",
+        "surface": "anything the world can pit against us",
+        "school_level": "高中",
+        "explanation_zh": "the world can pit against us 修饰 anything，作为宾语的关系代词省略。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "will 表展望和决心",
+        "surface": "we will change",
+        "school_level": "初中",
+        "explanation_zh": "用 will 展望未来，并表达说话者的决心。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      }
+    ]
+  }
+}
