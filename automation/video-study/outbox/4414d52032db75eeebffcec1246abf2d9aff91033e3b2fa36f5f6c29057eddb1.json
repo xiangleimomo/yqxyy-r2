@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "4414d52032db75eeebffcec1246abf2d9aff91033e3b2fa36f5f6c29057eddb1",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep17",
+      "title_zh": "你愿意做我的朋友，对吗？",
+      "title_en": "You’ll Be My Friend, Right?",
+      "category": "影视片段",
+      "cefr_hint": "A1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 2616,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ouqhywtd.json",
+        "sha256": "f102796839d7d8c537c6eb2e3da35d119457b4b2c96cab172b1e9bc0922e8336",
+        "count": 6
+      },
+      "zh": {
+        "url": "https://u.pone.rs/xswckvve.json",
+        "sha256": "764fa84af3894de1379dac83ca3f80c4a4bdda68afa8bddd6030e03d5c0bad0e",
+        "count": 6
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "4414d52032db75eeebffcec1246abf2d9aff91033e3b2fa36f5f6c29057eddb1",
+  "course_id": "vs-film-tmdb1084244-ep17",
+  "source_sha256": "55e922c98271ed14a80051d9d89b9d31c87395229c13a55a177b237ecb1d4111",
+  "title_zh": "你愿意做我的朋友，对吗？",
+  "title_en": "You’ll Be My Friend, Right?",
+  "cefr": "A1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "friend",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "朋友；指可以陪伴自己的人",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "friend"
+    },
+    {
+      "id": "w02",
+      "lemma": "right",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "对吗；句尾寻求对方确认",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "right"
+    },
+    {
+      "id": "w03",
+      "lemma": "always",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "总是、一直；在此是安慰对方的简短答复",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "Always"
+    },
+    {
+      "id": "w04",
+      "lemma": "hair",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "头发；多作不可数名词",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "hair"
+    },
+    {
+      "id": "w05",
+      "lemma": "look",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "看起来；后接形容词描述样子",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "looks"
+    },
+    {
+      "id": "w06",
+      "lemma": "good",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "好看的；用于夸对方的发型",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "good"
+    },
+    {
+      "id": "w07",
+      "lemma": "today",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "今天；修饰说话的当天",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "today"
+    },
+    {
+      "id": "w08",
+      "lemma": "thank",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "感谢；固定说法 Thank you 用来道谢",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "Thank"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-07",
+      "point_name": "形容词",
+      "curriculum_point_id": "L1-07",
+      "curriculum_point_name": "形容词",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "look 后用形容词 good 描写状态。",
+      "pattern": "look + adjective"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "You’ll 是 you will 的缩写，接原形 be。",
+      "pattern": "will + base verb"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对白里的意思。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "friend",
+          "zh": "朋友；指可以陪伴自己的人"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "always",
+          "zh": "总是、一直；在此是安慰对方的简短答复"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "hair",
+          "zh": "头发；多作不可数名词"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "today",
+          "zh": "今天；修饰说话的当天"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "句尾说 right? 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在右边吗"
+        },
+        {
+          "id": "B",
+          "text": "对吗"
+        },
+        {
+          "id": "C",
+          "text": "就是今天"
+        },
+        {
+          "id": "D",
+          "text": "我可以走了"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "句尾的 right? 是核对对方是否认同，而不是说方位。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "吉米用 Always. 回应，想表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "刚刚发生"
+        },
+        {
+          "id": "B",
+          "text": "只这一次"
+        },
+        {
+          "id": "C",
+          "text": "会一直陪伴"
+        },
+        {
+          "id": "D",
+          "text": "他想回家"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Always. 是对“你愿意做我朋友吗”的安慰式回答。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "头发"
+        },
+        {
+          "id": "B",
+          "text": "眼睛"
+        },
+        {
+          "id": "C",
+          "text": "手臂"
+        },
+        {
+          "id": "D",
+          "text": "耳朵"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "hair 指头发，台词里吉米夸它好看。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hair",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "guest"
+        },
+        {
+          "id": "B",
+          "text": "teacher"
+        },
+        {
+          "id": "C",
+          "text": "neighbor"
+        },
+        {
+          "id": "D",
+          "text": "friend"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她向吉米确认对方愿不愿意做朋友。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You'll be my friend, right, Jimmy?",
+        "answer": "friend",
+        "start_char": 13,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 2597000,
+        "end_ms": 2600625
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "always"
+        },
+        {
+          "id": "B",
+          "text": "today"
+        },
+        {
+          "id": "C",
+          "text": "tonight"
+        },
+        {
+          "id": "D",
+          "text": "tomorrow"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "today 表示夸的是今天的发型。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "By the way, your hair looks so good today.",
+        "answer": "today",
+        "start_char": 36,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 2607875,
+        "end_ms": 2612666
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "朋友夸你发型好看。补全：___ you!",
+      "options": [
+        {
+          "id": "A",
+          "text": "See"
+        },
+        {
+          "id": "B",
+          "text": "Call"
+        },
+        {
+          "id": "C",
+          "text": "Thank"
+        },
+        {
+          "id": "D",
+          "text": "Ask"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Thank you 用来表达感谢。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Your hair looks ___ .",
+      "options": [
+        {
+          "id": "A",
+          "text": "nicely"
+        },
+        {
+          "id": "B",
+          "text": "nicest to"
+        },
+        {
+          "id": "C",
+          "text": "a nice"
+        },
+        {
+          "id": "D",
+          "text": "nice"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "look 后用 nice 这个形容词表示“看起来好看”。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "补全：You’ll ___ my friend, right?",
+      "options": [
+        {
+          "id": "A",
+          "text": "be"
+        },
+        {
+          "id": "B",
+          "text": "being"
+        },
+        {
+          "id": "C",
+          "text": "been"
+        },
+        {
+          "id": "D",
+          "text": "is"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "You’ll 展开是 you will，后面接动词原形 be。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "friend：朋友；指可以陪伴自己的人。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "friend",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "friend",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 friend 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "朋友；指可以陪伴自己的人"
+        },
+        {
+          "id": "B",
+          "text": "对吗；句尾寻求对方确认"
+        },
+        {
+          "id": "C",
+          "text": "总是、一直；在此是安慰对方的简短答复"
+        },
+        {
+          "id": "D",
+          "text": "头发；多作不可数名词"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "friend：朋友；指可以陪伴自己的人。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 17,
+  "segment_start_ms": 2588583,
+  "segment_end_ms": 2615333,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；朋友安慰场景，与原始轨道逐条匹配，原片素材未改。未实播。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "friend",
+        "cefr": "A1",
+        "ipa": "/frend/",
+        "pos": "n.",
+        "meaning_zh": "朋友；指可以陪伴自己的人",
+        "surface": "friend",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "right",
+        "cefr": "A1",
+        "ipa": "/raɪt/",
+        "pos": "adv.",
+        "meaning_zh": "对吗；句尾寻求对方确认",
+        "surface": "right",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "always",
+        "cefr": "A1",
+        "ipa": "/ˈɔːlweɪz/",
+        "pos": "adv.",
+        "meaning_zh": "总是、一直；在此是安慰对方的简短答复",
+        "surface": "Always",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "hair",
+        "cefr": "A1",
+        "ipa": "/her/",
+        "pos": "n.",
+        "meaning_zh": "头发；多作不可数名词",
+        "surface": "hair",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "look",
+        "cefr": "A1",
+        "ipa": "/lʊk/",
+        "pos": "v.",
+        "meaning_zh": "看起来；后接形容词描述样子",
+        "surface": "looks",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "so",
+        "cefr": "A1",
+        "ipa": "/soʊ/",
+        "pos": "adv.",
+        "meaning_zh": "这么、很；加强 good 的程度",
+        "surface": "so",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "good",
+        "cefr": "A1",
+        "ipa": "/ɡʊd/",
+        "pos": "adj.",
+        "meaning_zh": "好看的；用于夸对方的发型",
+        "surface": "good",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "today",
+        "cefr": "A1",
+        "ipa": "/təˈdeɪ/",
+        "pos": "adv.",
+        "meaning_zh": "今天；修饰说话的当天",
+        "surface": "today",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "thank",
+        "cefr": "A1",
+        "ipa": "/θæŋk/",
+        "pos": "v.",
+        "meaning_zh": "感谢；固定说法 Thank you 用来道谢",
+        "surface": "Thank",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be my friend",
+        "school_level": "小学",
+        "explanation_zh": "当我的朋友。",
+        "surface": "be my friend",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "you’ll …, right?",
+        "school_level": "初中",
+        "explanation_zh": "先说自己的期待，再加 right?，想得到一个肯定答复。",
+        "surface": "You'll be my friend, right",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "always as a short reply",
+        "school_level": "初中",
+        "explanation_zh": "用一个词答对方，请对方放心。",
+        "surface": "Always.",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "by the way",
+        "school_level": "初中",
+        "explanation_zh": "顺便说一句，引出另一件事。",
+        "surface": "By the way",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "look so good",
+        "school_level": "小学",
+        "explanation_zh": "看起来真好；可自然地夸发型。",
+        "surface": "looks so good",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "thank you",
+        "school_level": "小学",
+        "explanation_zh": "别人安慰或夸奖时可以用来表达感谢。",
+        "surface": "Thank you",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "will 缩写成 you’ll",
+        "school_level": "小学",
+        "explanation_zh": "will 和 you 合成 you'll，后面接原形 be。",
+        "surface": "You'll be my friend",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "right 作句尾确认",
+        "school_level": "初中",
+        "explanation_zh": "前面是陈述语序，最后加 right? 表示征求确认。",
+        "surface": "You'll be my friend, right",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "副词独立作答的省略",
+        "school_level": "初中",
+        "explanation_zh": "在对话里，always 单独说也能把省略的信息补出来：会一直做你的朋友。",
+        "surface": "Always.",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "look 加形容词",
+        "school_level": "初中",
+        "explanation_zh": "look 不表示去看，而表示看起来如何，后接 good。",
+        "surface": "your hair looks so good",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "不可数名词作单数主语",
+        "school_level": "初中",
+        "explanation_zh": "hair 指整体头发时通常不可数，因此谓语加 s。",
+        "surface": "your hair looks",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "so 修饰形容词",
+        "school_level": "小学",
+        "explanation_zh": "so 放在 good 前，表示“这么好”。",
+        "surface": "so good",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      }
+    ]
+  }
+}
