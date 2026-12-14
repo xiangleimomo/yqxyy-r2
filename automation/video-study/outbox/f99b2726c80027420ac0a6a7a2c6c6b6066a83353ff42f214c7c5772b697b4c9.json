@@ -1,0 +1,1485 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f99b2726c80027420ac0a6a7a2c6c6b6066a83353ff42f214c7c5772b697b4c9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p757",
+      "title_zh": "只靠数字线索，能解开秘制酱料谜题吗？",
+      "title_en": "Can You Solve the Secret Sauce Riddle?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 283,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=757",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 757
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/sovbbfet.json",
+        "sha256": "a565f951afd2eae74e6e681ae4e8e5927f6fad5f868d14d04445d2fc1972ce99",
+        "count": 74
+      },
+      "zh": {
+        "url": "https://u.pone.rs/hjuobmng.json",
+        "sha256": "75eb0dc718de5ce41e5705ed3e89f14ae483123559a287e09d24d41bd3905f39",
+        "count": 75
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f99b2726c80027420ac0a6a7a2c6c6b6066a83353ff42f214c7c5772b697b4c9",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p757",
+  "source_sha256": "1d2862f9ec1766890fb6a25e86e4222940a259b39c082da9d2a1596e5c34bf06",
+  "title_zh": "只靠数字线索，能解开秘制酱料谜题吗？",
+  "title_en": "Can You Solve the Secret Sauce Riddle?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "recipe",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "菜谱；这里指酱料配方",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "recipe"
+    },
+    {
+      "id": "w02",
+      "lemma": "square",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "平方数；此处在 perfect square 中，而非几何图形",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00018",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "surface": "square"
+    },
+    {
+      "id": "w03",
+      "lemma": "cube",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "立方数；此处在 perfect cube 中",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00021",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "surface": "cube"
+    },
+    {
+      "id": "w04",
+      "lemma": "digit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "组成数的一个数字",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "digit"
+    },
+    {
+      "id": "w05",
+      "lemma": "backwards",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "反向地；这里从末尾线索往前推",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00036",
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "surface": "backwards"
+    },
+    {
+      "id": "w06",
+      "lemma": "option",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "可供选择的项；候选数字",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "options"
+    },
+    {
+      "id": "w07",
+      "lemma": "constraint",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "限制条件；决定哪些数值能保留",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "constraints"
+    },
+    {
+      "id": "w08",
+      "lemma": "assume",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "把某种情况暂作推理前提",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "assume"
+    },
+    {
+      "id": "w09",
+      "lemma": "eliminate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "从候选中排除",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00054",
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "surface": "eliminate"
+    },
+    {
+      "id": "w10",
+      "lemma": "conclusion",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "由信息推出的判断、结论",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00063",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "surface": "conclusion"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "explanation_zh": "whether or not 引导 tell 的宾语从句。",
+      "pattern": "tell someone + whether (or not) + clause"
+    },
+    {
+      "point_id": "L3-09",
+      "point_name": "比较结构",
+      "curriculum_point_id": "L3-09",
+      "curriculum_point_name": "比较结构",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "less than 是“小于”，不包含边界。",
+      "pattern": "less + than + number"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w07",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "recipe",
+          "zh": "菜谱；这里指酱料配方"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "digit",
+          "zh": "组成数的一个数字"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "constraint",
+          "zh": "限制条件；决定哪些数值能保留"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "conclusion",
+          "zh": "由信息推出的判断、结论"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "perfect square 在这段谜题里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "正方形"
+        },
+        {
+          "id": "B",
+          "text": "完全平方数"
+        },
+        {
+          "id": "C",
+          "text": "第二位数字"
+        },
+        {
+          "id": "D",
+          "text": "任意双数"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这里讨论数的性质，完全平方数是某个整数的平方，不是正方形。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "这里 eliminate 两个候选数是在做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把它们四舍五入"
+        },
+        {
+          "id": "B",
+          "text": "计算两个数的平均值"
+        },
+        {
+          "id": "C",
+          "text": "从候选中排除它们"
+        },
+        {
+          "id": "D",
+          "text": "用新数字替换它们"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原句使用 eliminate…from the list，表示从候选列表删去这两个数。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "组成一个数的某个数字"
+        },
+        {
+          "id": "B",
+          "text": "限定时间"
+        },
+        {
+          "id": "C",
+          "text": "题目的答案"
+        },
+        {
+          "id": "D",
+          "text": "运算结果"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "例如 512 的第二位数字是 1。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "digit",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "forwards"
+        },
+        {
+          "id": "B",
+          "text": "outdoors"
+        },
+        {
+          "id": "C",
+          "text": "downstairs"
+        },
+        {
+          "id": "D",
+          "text": "backwards"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "work backwards 指从已经知道的结果或最后一条线索向前倒推。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00036"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The key here is to work backwards.",
+        "answer": "backwards",
+        "start_char": 24,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 120800,
+        "end_ms": 123100
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "explain"
+        },
+        {
+          "id": "B",
+          "text": "assume"
+        },
+        {
+          "id": "C",
+          "text": "answer"
+        },
+        {
+          "id": "D",
+          "text": "avoid"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "assume 指先把某种可能作为暂时的推理前提。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "So let’s assume the answer to the\nthird question was a truthful YES.",
+        "answer": "assume",
+        "start_char": 9,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 156350,
+        "end_ms": 161300
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "After checking the clues, we have only two ___ left.",
+      "options": [
+        {
+          "id": "A",
+          "text": "digits"
+        },
+        {
+          "id": "B",
+          "text": "cubes"
+        },
+        {
+          "id": "C",
+          "text": "options"
+        },
+        {
+          "id": "D",
+          "text": "recipes"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "题意是在查线索后只剩两个候选，options 最合适。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "tell me whether or not… 中，whether or not 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "什么时候"
+        },
+        {
+          "id": "B",
+          "text": "是不是"
+        },
+        {
+          "id": "C",
+          "text": "为什么"
+        },
+        {
+          "id": "D",
+          "text": "只要"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这一结构引出“第二位数字是不是 1”这个问题。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "less than 500 包含哪一个例子？",
+      "options": [
+        {
+          "id": "A",
+          "text": "500"
+        },
+        {
+          "id": "B",
+          "text": "501"
+        },
+        {
+          "id": "C",
+          "text": "600"
+        },
+        {
+          "id": "D",
+          "text": "499"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "less than 是严格小于，499 符合；500 本身不算。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L3-09"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "constraint：限制条件；决定哪些数值能保留。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "constraint",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "constraint",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 constraint 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "限制条件；决定哪些数值能保留"
+        },
+        {
+          "id": "B",
+          "text": "菜谱；这里指酱料配方"
+        },
+        {
+          "id": "C",
+          "text": "平方数；此处在 perfect square 中，而非几何图形"
+        },
+        {
+          "id": "D",
+          "text": "立方数；此处在 perfect cube 中"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "constraint：限制条件；决定哪些数值能保留。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00006": "派你前来，打算利用当前局势。",
+    "cue_00007": "作为他们的头号间谍，你擅长潜入和掩饰，",
+    "cue_00008": "也懂得开保险箱和从表情中看出对方是否说谎。",
+    "cue_00011": "此刻，你面前一名戴着耳机的审讯者",
+    "cue_00012": "正在对着麦克风说话。",
+    "cue_00025": "这就问完了。",
+    "cue_00037": "我们不知道厨师怎样回答最后一问，",
+    "cue_00038": "也不知道他是否如实回答。",
+    "cue_00042": "因此，我们的目标是找出怎样回答前面几问，",
+    "cue_00043": "才会恰好留下两种可能。",
+    "cue_00044": "在给出的三个限制条件里，",
+    "cue_00045": "如果数字是完全立方数，候选范围缩小得最多。",
+    "cue_00046": "在 13 到 1300 的范围内，只有八个数符合这个条件。",
+    "cue_00047": "所以先假设第三问得到的如实答复是「是」。",
+    "cue_00051": "在题目限定的范围内，只有这两个数既是完全平方数，也是完全立方数。",
+    "cue_00054": "因此可以从候选表中排除这两个完全平方数，",
+    "cue_00065": "首先，厨师说这个数不小于 500，但他在说反话，",
+    "cue_00069": "最后，他如实确认这个数是完全立方数。",
+    "cue_00071": "在题目给定范围内，小于 500 且既是完全平方数又是完全立方数的，只有 64。",
+    "cue_00074": "但有时，做香肠的过程就是这么曲折。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 757,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "chef",
+        "cefr": "A2",
+        "ipa": "/ʃef/",
+        "pos": "n.",
+        "meaning_zh": "厨师；故事里的主厨",
+        "surface": "chefs",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "location",
+        "cefr": "A2",
+        "ipa": "/loʊˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "某物所在的位置",
+        "surface": "location",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "recipe",
+        "cefr": "A2",
+        "ipa": "/ˈresəpi/",
+        "pos": "n.",
+        "meaning_zh": "菜谱；这里指酱料配方",
+        "surface": "recipe",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "party",
+        "cefr": "B1",
+        "ipa": "/ˈpɑːrti/",
+        "pos": "n.",
+        "meaning_zh": "参与某件事的一方，不是派对",
+        "surface": "party",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "advantage",
+        "cefr": "B1",
+        "ipa": "/ədˈvæntɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "有利条件；在 take advantage of 中是利用机会",
+        "surface": "advantage",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "situation",
+        "cefr": "A2",
+        "ipa": "/ˌsɪtʃuˈeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "处境、当前情形",
+        "surface": "situation",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "less",
+        "cefr": "A2",
+        "ipa": "/les/",
+        "pos": "adj.",
+        "meaning_zh": "更少的；less than 指小于",
+        "surface": "less",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "answer",
+        "cefr": "A1",
+        "ipa": "/ˈænsər/",
+        "pos": "n.",
+        "meaning_zh": "问题的答案",
+        "surface": "answer",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "lie",
+        "cefr": "A2",
+        "ipa": "/laɪ/",
+        "pos": "v.",
+        "meaning_zh": "说谎，不是躺下",
+        "surface": "lying",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "square",
+        "cefr": "B1",
+        "ipa": "/skwer/",
+        "pos": "n.",
+        "meaning_zh": "平方数；此处在 perfect square 中，而非几何图形",
+        "surface": "square",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "cube",
+        "cefr": "B2",
+        "ipa": "/kjuːb/",
+        "pos": "n.",
+        "meaning_zh": "立方数；此处在 perfect cube 中",
+        "surface": "cube",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "truthfully",
+        "cefr": "B2",
+        "ipa": "/ˈtruːθfəli/",
+        "pos": "adv.",
+        "meaning_zh": "如实地；回答与真实情况相符",
+        "surface": "truthfully",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "digit",
+        "cefr": "B1",
+        "ipa": "/ˈdɪdʒɪt/",
+        "pos": "n.",
+        "meaning_zh": "组成数的一个数字",
+        "surface": "digit",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "block",
+        "cefr": "B1",
+        "ipa": "/blɑːk/",
+        "pos": "v.",
+        "meaning_zh": "挡住；在此挡住视线",
+        "surface": "blocking",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "view",
+        "cefr": "A2",
+        "ipa": "/vjuː/",
+        "pos": "n.",
+        "meaning_zh": "能看见的范围；视线",
+        "surface": "view",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "announce",
+        "cefr": "B1",
+        "ipa": "/əˈnaʊns/",
+        "pos": "v.",
+        "meaning_zh": "宣布、说出最新消息",
+        "surface": "announcing",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "retrieve",
+        "cefr": "C1",
+        "ipa": "/rɪˈtriːv/",
+        "pos": "v.",
+        "meaning_zh": "取回、找回",
+        "surface": "retrieve",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "right",
+        "cefr": "A1",
+        "ipa": "/raɪt/",
+        "pos": "adj.",
+        "meaning_zh": "正确的",
+        "surface": "right",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "pause",
+        "cefr": "A2",
+        "ipa": "/pɔːz/",
+        "pos": "v.",
+        "meaning_zh": "暂停；按一下暂停再想",
+        "surface": "Pause",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "backwards",
+        "cefr": "B1",
+        "ipa": "/ˈbækwərdz/",
+        "pos": "adv.",
+        "meaning_zh": "反向地；这里从末尾线索往前推",
+        "surface": "backwards",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "option",
+        "cefr": "B1",
+        "ipa": "/ˈɑːpʃən/",
+        "pos": "n.",
+        "meaning_zh": "可供选择的项；候选数字",
+        "surface": "options",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "possibility",
+        "cefr": "B1",
+        "ipa": "/ˌpɑːsəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "有可能成立的情况或数值",
+        "surface": "possibilities",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "constraint",
+        "cefr": "C1",
+        "ipa": "/kənˈstreɪnt/",
+        "pos": "n.",
+        "meaning_zh": "限制条件；决定哪些数值能保留",
+        "surface": "constraints",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "assume",
+        "cefr": "B2",
+        "ipa": "/əˈsuːm/",
+        "pos": "v.",
+        "meaning_zh": "把某种情况暂作推理前提",
+        "surface": "assume",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "truthful",
+        "cefr": "B2",
+        "ipa": "/ˈtruːθfəl/",
+        "pos": "adj.",
+        "meaning_zh": "如实的、符合真实情况的",
+        "surface": "truthful",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "range",
+        "cefr": "B1",
+        "ipa": "/reɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "数值范围",
+        "surface": "range",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "given",
+        "cefr": "B2",
+        "ipa": "/ˈɡɪvən/",
+        "pos": "adj.",
+        "meaning_zh": "已经给出的、实际说出的",
+        "surface": "given",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "eliminate",
+        "cefr": "B2",
+        "ipa": "/ɪˈlɪməneɪt/",
+        "pos": "v.",
+        "meaning_zh": "从候选中排除",
+        "surface": "eliminate",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "divide",
+        "cefr": "A2",
+        "ipa": "/dɪˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "划分；按条件把候选分组",
+        "surface": "divide",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "too",
+        "cefr": "A1",
+        "ipa": "/tuː/",
+        "pos": "adv.",
+        "meaning_zh": "过于；too many 指多到不合用",
+        "surface": "too",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "greater",
+        "cefr": "B1",
+        "ipa": "/ˈɡreɪtər/",
+        "pos": "adj.",
+        "meaning_zh": "更大的；greater than 指大于",
+        "surface": "greater",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "conclusion",
+        "cefr": "B2",
+        "ipa": "/kənˈkluːʒən/",
+        "pos": "n.",
+        "meaning_zh": "由信息推出的判断、结论",
+        "surface": "conclusion",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "reconstruct",
+        "cefr": "C1",
+        "ipa": "/ˌriːkənˈstrʌkt/",
+        "pos": "v.",
+        "meaning_zh": "根据已有线索重新还原",
+        "surface": "reconstruct",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "indeed",
+        "cefr": "B1",
+        "ipa": "/ɪnˈdiːd/",
+        "pos": "adv.",
+        "meaning_zh": "的确；强调某个说法是真实的",
+        "surface": "indeed",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "confirm",
+        "cefr": "B1",
+        "ipa": "/kənˈfɜːrm/",
+        "pos": "v.",
+        "meaning_zh": "证实、确认",
+        "surface": "confirmed",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "both",
+        "cefr": "A1",
+        "ipa": "/boʊθ/",
+        "pos": "det.",
+        "meaning_zh": "两者都；这里要求两种性质同时成立",
+        "surface": "both",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "the location of",
+        "school_level": "初中",
+        "explanation_zh": "接名词，说明要查找的是它的位置。",
+        "surface": "the location of",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "a third party",
+        "school_level": "高中",
+        "explanation_zh": "第三方，指两方之外另有一方参与，不指聚会。",
+        "surface": "a third party",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "take advantage of",
+        "school_level": "高中",
+        "explanation_zh": "利用当前情形来达到目的，有时带贬义。",
+        "surface": "take advantage of the situation",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "less than",
+        "school_level": "初中",
+        "explanation_zh": "小于 500，不包含 500 本身。",
+        "surface": "less than 500",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "fall for it",
+        "school_level": "高中",
+        "explanation_zh": "信以为真、没看穿对方的话；不是字面上跌倒。",
+        "surface": "falls for it",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "follow up by doing",
+        "school_level": "高中",
+        "explanation_zh": "接着做下一件事；这里是紧接着发问。",
+        "surface": "follows up by asking",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "perfect square",
+        "school_level": "高中",
+        "explanation_zh": "某个整数的平方。如 64 等于 8 的平方。",
+        "surface": "perfect square",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "take someone at their word",
+        "school_level": "拓展",
+        "explanation_zh": "没有进一步核验就相信对方说的话。",
+        "surface": "takes him at his word",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "perfect cube",
+        "school_level": "高中",
+        "explanation_zh": "某个整数的立方。如 64 等于 4 的立方。",
+        "surface": "perfect cube",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "whether or not",
+        "school_level": "初中",
+        "explanation_zh": "表示“是不是、是否”，并不预设答案。",
+        "surface": "whether or not",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "the second digit",
+        "school_level": "初中",
+        "explanation_zh": "数从左往右的第二位数字；不是把这个数读两遍。",
+        "surface": "the number’s second digit",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "block someone’s view",
+        "school_level": "初中",
+        "explanation_zh": "挡住某人的视线，使人看不到。",
+        "surface": "blocking your view",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "figure out",
+        "school_level": "初中",
+        "explanation_zh": "通过思考弄清楚；这里是找对候选数字。",
+        "surface": "figure out the right one",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "for yourself",
+        "school_level": "初中",
+        "explanation_zh": "自己动脑弄懂，不是别人直接告诉你。",
+        "surface": "figure it out for yourself",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "work backwards",
+        "school_level": "初中",
+        "explanation_zh": "从结果或末尾线索向前倒推。",
+        "surface": "work backwards",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "by the time",
+        "school_level": "高中",
+        "explanation_zh": "到问最后一问时，之前的线索已经把候选减到两个。",
+        "surface": "by the time the interrogator asks it, he’s narrowed the options down to two numbers",
+        "cue_ids": [
+          "cue_00039",
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "narrow down to",
+        "school_level": "高中",
+        "explanation_zh": "把备选范围缩小到某个数量。",
+        "surface": "narrowed the options down to two numbers",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "lead to",
+        "school_level": "初中",
+        "explanation_zh": "导向某个结果；这里指剩下两个可能。",
+        "surface": "lead to just two possibilities",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "expression": "leave someone with",
+        "school_level": "高中",
+        "explanation_zh": "处理完条件之后只剩某些候选。",
+        "surface": "leaves us with only eight answers",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "in our range",
+        "school_level": "初中",
+        "explanation_zh": "在题目限定的数值范围内。",
+        "surface": "in our range",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "eliminate from",
+        "school_level": "高中",
+        "explanation_zh": "从指定的列表删去两个不可能的候选。",
+        "surface": "eliminate these two squares from",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "expression": "greater than",
+        "school_level": "初中",
+        "explanation_zh": "大于 500，同样不包含 500。",
+        "surface": "greater than 500",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "be based on",
+        "school_level": "高中",
+        "explanation_zh": "某判断是用什么信息作为依据。",
+        "surface": "was based on lies",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "on the other hand",
+        "school_level": "初中",
+        "explanation_zh": "从另一方的角度对照前文。",
+        "surface": "on the other hand",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "be in a position to",
+        "school_level": "拓展",
+        "explanation_zh": "现在掌握了条件，能够进一步做某事。",
+        "surface": "are now in a position to",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "that’s just how the sausage is made",
+        "school_level": "拓展",
+        "explanation_zh": "用做香肠作双关，调侃一个结果背后的过程。",
+        "surface": "that’s just how the sausage is made",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "否定意义词前置倒装",
+        "school_level": "高中",
+        "explanation_zh": "Little 放句首表示几乎不知道，因此助动词 do 在主语 they 之前。",
+        "surface": "Little do they know",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005",
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "比较量 less than",
+        "school_level": "初中",
+        "explanation_zh": "less than 连接比较标准，不将边界值计入。",
+        "surface": "less than 500",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "can’t… but can… 对照",
+        "school_level": "初中",
+        "explanation_zh": "同一人不能听见回答，却能观察到另一条线索。第二个分句省略同一主语。",
+        "surface": "You can’t hear the chef’s answer, but you can see",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "介词 by 接动名词",
+        "school_level": "初中",
+        "explanation_zh": "by 后用 asking 描述他是通过提问来跟进。",
+        "surface": "by asking",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "while 引出对照",
+        "school_level": "高中",
+        "explanation_zh": "while 在此把不同参与者获取的信息放在一起对照。",
+        "surface": "while the interrogator takes him at his word",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "whether or not 引导宾语从句",
+        "school_level": "高中",
+        "explanation_zh": "whether 引导的是“第二位是不是 1”这个问题，从句用陈述语序。",
+        "surface": "whether or not the number’s second digit is a one",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "as 表示两件事同时发生",
+        "school_level": "初中",
+        "explanation_zh": "as 先说明厨师正要答，下一字幕才说视线被挡。",
+        "surface": "as the chef starts to answer",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "现在分词补充伴随信息",
+        "school_level": "高中",
+        "explanation_zh": "announcing 补充说明人物冲出房间时说了什么。",
+        "surface": "announcing that he’s got the answer",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "the key is to 不定式作表语",
+        "school_level": "初中",
+        "explanation_zh": "to work backwards 说明关键在于具体做什么。",
+        "surface": "The key here is to work backwards.",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "by the time 与完成时",
+        "school_level": "高中",
+        "explanation_zh": "到提问时已有结果，用现在完成时说明备选已经缩小。",
+        "surface": "by the time the interrogator asks it, he’s narrowed the options down",
+        "cue_ids": [
+          "cue_00039",
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "one… and one… 分别列举",
+        "school_level": "初中",
+        "explanation_zh": "两个 one 分别代指两个候选数。",
+        "surface": "one where the second digit is 1, and one where it isn’t",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "that 引导限制性定语从句",
+        "school_level": "高中",
+        "explanation_zh": "从句修饰能得出两种可能的答案。",
+        "surface": "answers to the previous questions that lead to just two possibilities",
+        "cue_ids": [
+          "cue_00042",
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "of 加范围后用 the one",
+        "school_level": "高中",
+        "explanation_zh": "先给出三项限制的范围，再用 the one 指其中缩小范围最明显的一项。",
+        "surface": "Of the three constraints offered, the one that narrows our options the most",
+        "cue_ids": [
+          "cue_00044",
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "let’s 表示建议",
+        "school_level": "小学",
+        "explanation_zh": "这里建议先做一个暂时假设，让听众一起推理。",
+        "surface": "let’s assume",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "if 加过去式搭配 would",
+        "school_level": "高中",
+        "explanation_zh": "假设回答为肯定，再推想可能的影响，不是说对方确实这样答。",
+        "surface": "If the chef answered YES to the number being a perfect square, it would narrow",
+        "cue_ids": [
+          "cue_00049",
+          "cue_00050"
+        ]
+      },
+      {
+        "point_name": "both… and… 同时满足",
+        "school_level": "初中",
+        "explanation_zh": "both 和 and 连接两个必须同时满足的数的性质。",
+        "surface": "both a square and a cube",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "neither of 用于两者都不",
+        "school_level": "初中",
+        "explanation_zh": "两个刚列出的数都不符合第二位为 1 这一点。",
+        "surface": "neither of these has",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "must have done 表过去推断",
+        "school_level": "高中",
+        "explanation_zh": "根据前提推断先前给出的答案一定是否定；不是对别人提要求。",
+        "surface": "must’ve been NO",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "leaving 表结果",
+        "school_level": "高中",
+        "explanation_zh": "leaving 说明排除两个数以后剩下六个。",
+        "surface": "leaving only six numbers",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "一般过去时被动",
+        "school_level": "初中",
+        "explanation_zh": "was based on 描述结论以某信息为依据。",
+        "surface": "his conclusion was based on lies",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "meaning 引出解释",
+        "school_level": "高中",
+        "explanation_zh": "后面说明：因为当时说了反话，实际数字小于 500。",
+        "surface": "but lied, meaning it’s actually less than 500",
+        "cue_ids": [
+          "cue_00065",
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "confirm that 引出内容",
+        "school_level": "初中",
+        "explanation_zh": "that 从句承接被确认的内容。",
+        "surface": "confirmed that it was also a cube",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "that’s 指回前面的 number",
+        "school_level": "初中",
+        "explanation_zh": "that’s 是 that is，说明唯一数值须同时是平方数和立方数。",
+        "surface": "the only number under 500 that’s both a square and a cube",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      }
+    ]
+  }
+}
