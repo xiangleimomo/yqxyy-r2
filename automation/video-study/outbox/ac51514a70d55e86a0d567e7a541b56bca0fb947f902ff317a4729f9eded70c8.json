@@ -1,0 +1,1345 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "ac51514a70d55e86a0d567e7a541b56bca0fb947f902ff317a4729f9eded70c8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p357",
+      "title_zh": "房间和门的谜题：用图论找出哪一层",
+      "title_en": "Can You Solve the Control Room Riddle?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 241,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=357",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 357
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kztaxmdl.json",
+        "sha256": "5da4ece1843730c1f14fef88c0f2eb24997dd237534d329e7107de091a0b5716",
+        "count": 81
+      },
+      "zh": {
+        "url": "https://u.pone.rs/actnivkd.json",
+        "sha256": "a1fb2f24ea292358d7adf68fb860cd4f570b4efed10f579216b941d797893071",
+        "count": 82
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "ac51514a70d55e86a0d567e7a541b56bca0fb947f902ff317a4729f9eded70c8",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p357",
+  "source_sha256": "270f642ddeaef91eb9d490e32d66f32560fc3a3b0824cc05f0ade72ec8f8f7fa",
+  "title_zh": "房间和门的谜题：用图论找出哪一层",
+  "title_en": "Can You Solve the Control Room Riddle?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "condition",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "必须成立的要求或限制",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "conditions"
+    },
+    {
+      "id": "w02",
+      "lemma": "exactly",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "恰好；不多不少",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "exactly"
+    },
+    {
+      "id": "w03",
+      "lemma": "connect",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "连接、相通",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "connects"
+    },
+    {
+      "id": "w04",
+      "lemma": "visualize",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "把抽象关系想象成画面或画成图",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "visualize"
+    },
+    {
+      "id": "w05",
+      "lemma": "represent",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "用一个符号或图形表示某物",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "represent"
+    },
+    {
+      "id": "w06",
+      "lemma": "even",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "偶数的；这里不是“甚至”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "even"
+    },
+    {
+      "id": "w07",
+      "lemma": "odd",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "奇数的；这里不是“奇怪的”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00052",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "surface": "odd"
+    },
+    {
+      "id": "w08",
+      "lemma": "node",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "节点；指图中表示对象的点",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00060",
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "surface": "nodes"
+    },
+    {
+      "id": "w09",
+      "lemma": "edge",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "边；这里是图中连接节点的线",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00061",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "surface": "edges"
+    },
+    {
+      "id": "w10",
+      "lemma": "route",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "经过若干相连节点的一条路径",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00065",
+      "cue_ids": [
+        "cue_00065"
+      ],
+      "surface": "route"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "explanation_zh": "整个 which floor 从句接在 figure out 后，内部用陈述语序。",
+      "pattern": "figure out + which clause"
+    },
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "explanation_zh": "are called 为被动结构，说明名称。",
+      "pattern": "be called + name"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w08",
+        "w09",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "condition",
+          "zh": "必须成立的要求或限制"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "node",
+          "zh": "节点；指图中表示对象的点"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "edge",
+          "zh": "边；这里是图中连接节点的线"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "route",
+          "zh": "经过若干相连节点的一条路径"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "even 在这个谜题中是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "平均的"
+        },
+        {
+          "id": "B",
+          "text": "甚至"
+        },
+        {
+          "id": "C",
+          "text": "偶数的"
+        },
+        {
+          "id": "D",
+          "text": "仍然"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "每条连接会为两个房间各贡献一次计数，因此把所有房间的邻居数量相加会得到偶数。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "represent as circles 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "用圆表示对象"
+        },
+        {
+          "id": "B",
+          "text": "把所有房间变成圆形"
+        },
+        {
+          "id": "C",
+          "text": "计算圆的周长"
+        },
+        {
+          "id": "D",
+          "text": "删除圆形节点"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "图只是抽象表示，房间并不真的需要是圆形。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "走廊"
+        },
+        {
+          "id": "B",
+          "text": "节点"
+        },
+        {
+          "id": "C",
+          "text": "完整楼层"
+        },
+        {
+          "id": "D",
+          "text": "连线"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "node 是节点；这个谜题用点表示房间。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "node",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "usually"
+        },
+        {
+          "id": "B",
+          "text": "roughly"
+        },
+        {
+          "id": "C",
+          "text": "nearly"
+        },
+        {
+          "id": "D",
+          "text": "exactly"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "exactly 是恰好；三扇而不是更多或更少。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Each room has exactly three doors\nto other rooms on that floor,",
+        "answer": "exactly",
+        "start_char": 14,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 36050,
+        "end_ms": 40770
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "visualize"
+        },
+        {
+          "id": "B",
+          "text": "calculate"
+        },
+        {
+          "id": "C",
+          "text": "simplify"
+        },
+        {
+          "id": "D",
+          "text": "describe"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这里建议把对象和联系画出来，帮助理解。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "To solve this problem,\nwe need to visualize it.",
+        "answer": "visualize",
+        "start_char": 34,
+        "end_char": 43
+      },
+      "clip": {
+        "start_ms": 65129,
+        "end_ms": 68620
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "The total is 13, which is an ___ number.",
+      "options": [
+        {
+          "id": "A",
+          "text": "even"
+        },
+        {
+          "id": "B",
+          "text": "exact"
+        },
+        {
+          "id": "C",
+          "text": "odd"
+        },
+        {
+          "id": "D",
+          "text": "equal"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "13 不能被 2 整除，是奇数。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Which floor the control room is on 在原句里起什么作用？",
+      "options": [
+        {
+          "id": "A",
+          "text": "作时间状语"
+        },
+        {
+          "id": "B",
+          "text": "作 figure out 的宾语"
+        },
+        {
+          "id": "C",
+          "text": "修饰单词 room"
+        },
+        {
+          "id": "D",
+          "text": "表示原因"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "宾语从句表达要弄清楚的内容；从句用 the control room is 的陈述语序。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "补全：The connecting lines ___ edges.",
+      "options": [
+        {
+          "id": "A",
+          "text": "calling"
+        },
+        {
+          "id": "B",
+          "text": "calls"
+        },
+        {
+          "id": "C",
+          "text": "call"
+        },
+        {
+          "id": "D",
+          "text": "are called"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "主语是 lines 复数，被称为 edges 要用 are called。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "represent：用一个符号或图形表示某物。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "represent",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "represent",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 represent 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用一个符号或图形表示某物"
+        },
+        {
+          "id": "B",
+          "text": "必须成立的要求或限制"
+        },
+        {
+          "id": "C",
+          "text": "恰好；不多不少"
+        },
+        {
+          "id": "D",
+          "text": "连接、相通"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "represent：用一个符号或图形表示某物。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00044": "每扇门对应图中的一条边，",
+    "cue_00045": "让两个房间互为邻居。",
+    "cue_00046": "所以，把每个房间的邻居数量加起来，总和一定是偶数。",
+    "cue_00047": "增加一条连接，两个端点各多一个邻居，合计增加 2。",
+    "cue_00048": "从上往下数第五层，要符合初始条件，",
+    "cue_00049": "四间普通房间必须各有三个邻居，",
+    "cue_00050": "特殊房间则只有一个邻居。",
+    "cue_00051": "邻居数量的总和是 13。",
+    "cue_00052": "13 是奇数，所以这样的连接图不存在。",
+    "cue_00053": "同理，房间总数为奇数的楼层都不可能成立。",
+    "cue_00056": "就能画出一种满足条件的连接方式。",
+    "cue_00060": "在这种图中，代表对象的圆点叫节点，",
+    "cue_00061": "节点之间的连接线叫边。",
+    "cue_00007": "总部像一座巨大的金字塔，顶层只有一间房。",
+    "cue_00011": "它所在的楼层要尽量靠上，而且须满足以下条件：",
+    "cue_00012": "同一层里，每间普通房都有恰好三扇门，分别通向本层其他房间。",
+    "cue_00013": "控制室例外，",
+    "cue_00014": "它只与一间房相通。",
+    "cue_00018": "但你的时间只够查一层，",
+    "cue_00019": "然后警报就会再次启动。",
+    "cue_00026": "先看符合条件的那一层：",
+    "cue_00027": "一定有一间普通房与控制室相连。",
+    "cue_00032": "所以这一层至少需要四间房。",
+    "cue_00034": "用线来表示房间之间的门。",
+    "cue_00037": "所以从顶层往下数的第四层行不通。",
+    "cue_00040": "从上往下数的第五层也行不通。",
+    "cue_00057": "顺便一提，研究这类可视化模型的领域，",
+    "cue_00058": "关注的是不同对象之间的联系，",
+    "cue_00059": "它叫作图论。",
+    "cue_00070": "也可以表示蛋白质之间的相互作用，",
+    "cue_00071": "或不同地点间的疫情传播关系。",
+    "cue_00072": "带着这些图论知识，回到谜题里的金字塔。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 357,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "massive",
+        "cefr": "B1",
+        "ipa": "/ˈmæsɪv/",
+        "pos": "adj.",
+        "meaning_zh": "非常巨大的",
+        "surface": "massive",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "pyramid",
+        "cefr": "B1",
+        "ipa": "/ˈpɪrəmɪd/",
+        "pos": "n.",
+        "meaning_zh": "金字塔；此处是层数逐层增多的虚构建筑",
+        "surface": "pyramid",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "single",
+        "cefr": "A2",
+        "ipa": "/ˈsɪŋɡəl/",
+        "pos": "adj.",
+        "meaning_zh": "仅一个；强调数量是 1",
+        "surface": "single",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "level",
+        "cefr": "A2",
+        "ipa": "/ˈlevəl/",
+        "pos": "n.",
+        "meaning_zh": "这里指建筑的层",
+        "surface": "level",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "hidden",
+        "cefr": "B1",
+        "ipa": "/ˈhɪdən/",
+        "pos": "adj.",
+        "meaning_zh": "藏着的、看不到的",
+        "surface": "hidden",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "satisfy",
+        "cefr": "B2",
+        "ipa": "/ˈsætɪsfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "满足条件",
+        "surface": "satisfy",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "condition",
+        "cefr": "B1",
+        "ipa": "/kənˈdɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "必须成立的要求或限制",
+        "surface": "conditions",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "exactly",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzæktli/",
+        "pos": "adv.",
+        "meaning_zh": "恰好；不多不少",
+        "surface": "exactly",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "except",
+        "cefr": "A2",
+        "ipa": "/ɪkˈsept/",
+        "pos": "prep.",
+        "meaning_zh": "除……以外",
+        "surface": "except",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "connect",
+        "cefr": "A2",
+        "ipa": "/kəˈnekt/",
+        "pos": "v.",
+        "meaning_zh": "连接、相通",
+        "surface": "connects",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "hallway",
+        "cefr": "A2",
+        "ipa": "/ˈhɔːlweɪ/",
+        "pos": "n.",
+        "meaning_zh": "走廊；房间外供通行的过道",
+        "surface": "hallways",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "ignore",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈnɔːr/",
+        "pos": "v.",
+        "meaning_zh": "暂不考虑",
+        "surface": "ignore",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "riddle",
+        "cefr": "B1",
+        "ipa": "/ˈrɪdəl/",
+        "pos": "n.",
+        "meaning_zh": "需要根据线索推想的谜题",
+        "surface": "riddle",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "visualize",
+        "cefr": "B2",
+        "ipa": "/ˈvɪʒuəlaɪz/",
+        "pos": "v.",
+        "meaning_zh": "把抽象关系想象成画面或画成图",
+        "surface": "visualize",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "represent",
+        "cefr": "B1",
+        "ipa": "/ˌreprɪˈzent/",
+        "pos": "v.",
+        "meaning_zh": "用一个符号或图形表示某物",
+        "surface": "represent",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "doorway",
+        "cefr": "B1",
+        "ipa": "/ˈdɔːrweɪ/",
+        "pos": "n.",
+        "meaning_zh": "门口；在抽象图里充当连接",
+        "surface": "doorways",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "connection",
+        "cefr": "A2",
+        "ipa": "/kəˈnekʃən/",
+        "pos": "n.",
+        "meaning_zh": "连接或相邻关系",
+        "surface": "connections",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "possibility",
+        "cefr": "B1",
+        "ipa": "/ˌpɑːsəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "可能成立的情况",
+        "surface": "possibilities",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "even",
+        "cefr": "B1",
+        "ipa": "/ˈiːvən/",
+        "pos": "adj.",
+        "meaning_zh": "偶数的；这里不是“甚至”",
+        "surface": "even",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "fulfill",
+        "cefr": "B2",
+        "ipa": "/fʊlˈfɪl/",
+        "pos": "v.",
+        "meaning_zh": "满足条件或达到要求",
+        "surface": "fulfill",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "total",
+        "cefr": "A2",
+        "ipa": "/ˈtoʊtəl/",
+        "pos": "adj.",
+        "meaning_zh": "合计的、总共的",
+        "surface": "total",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "odd",
+        "cefr": "B1",
+        "ipa": "/ɑːd/",
+        "pos": "adj.",
+        "meaning_zh": "奇数的；这里不是“奇怪的”",
+        "surface": "odd",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "arrangement",
+        "cefr": "B2",
+        "ipa": "/əˈreɪndʒmənt/",
+        "pos": "n.",
+        "meaning_zh": "排列或连接方式",
+        "surface": "arrangement",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "incidentally",
+        "cefr": "C1",
+        "ipa": "/ˌɪnsɪˈdentəli/",
+        "pos": "adv.",
+        "meaning_zh": "顺带一提；用来引出相关的数学领域",
+        "surface": "Incidentally",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "theory",
+        "cefr": "B1",
+        "ipa": "/ˈθiːəri/",
+        "pos": "n.",
+        "meaning_zh": "理论；这里指研究图结构的知识体系",
+        "surface": "theory",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "node",
+        "cefr": "B2",
+        "ipa": "/noʊd/",
+        "pos": "n.",
+        "meaning_zh": "节点；指图中表示对象的点",
+        "surface": "nodes",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "edge",
+        "cefr": "B2",
+        "ipa": "/edʒ/",
+        "pos": "n.",
+        "meaning_zh": "边；这里是图中连接节点的线",
+        "surface": "edges",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "route",
+        "cefr": "B1",
+        "ipa": "/ruːt/",
+        "pos": "n.",
+        "meaning_zh": "经过若干相连节点的一条路径",
+        "surface": "route",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "map",
+        "cefr": "B1",
+        "ipa": "/mæp/",
+        "pos": "v.",
+        "meaning_zh": "用图表示连接关系",
+        "surface": "map",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "network",
+        "cefr": "B1",
+        "ipa": "/ˈnetwɜːrk/",
+        "pos": "n.",
+        "meaning_zh": "由相互连接的对象组成的网络",
+        "surface": "network",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "at the top level",
+        "school_level": "小学",
+        "explanation_zh": "在最上面的一层。",
+        "surface": "at the top level",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "and so on",
+        "school_level": "初中",
+        "explanation_zh": "以此类推，前面列的是例子，不是完整清单。",
+        "surface": "and so on",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "satisfy the conditions",
+        "school_level": "初中",
+        "explanation_zh": "符合接下来列出的全部条件。",
+        "surface": "satisfy the following conditions",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "exactly three",
+        "school_level": "小学",
+        "explanation_zh": "恰好三个，既不是“至少”也不是“最多”。",
+        "surface": "exactly three",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "connect to",
+        "school_level": "初中",
+        "explanation_zh": "与某个对象相连；这里只通向一间。",
+        "surface": "connects to only one",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "a single floor",
+        "school_level": "初中",
+        "explanation_zh": "仅一层，强调数量的限制。",
+        "surface": "a single floor",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "figure out",
+        "school_level": "初中",
+        "explanation_zh": "根据问题给出的信息推出来。",
+        "surface": "figure out which floor",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "for starters",
+        "school_level": "初中",
+        "explanation_zh": "首先，先从最容易确定的一点说起。",
+        "surface": "For starters",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "at least",
+        "school_level": "初中",
+        "explanation_zh": "至少四间，下限包含四。",
+        "surface": "at least four rooms",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "represent as",
+        "school_level": "高中",
+        "explanation_zh": "用圆来表示房间，不是说房间本身是圆的。",
+        "surface": "represent as circles",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "as high as possible",
+        "school_level": "初中",
+        "explanation_zh": "在满足条件的范围内尽量靠上。",
+        "surface": "as high up as possible",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "expression": "correspond to",
+        "school_level": "高中",
+        "explanation_zh": "一扇门与图上的一条边相对应。",
+        "surface": "corresponds to a line",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "an even number of",
+        "school_level": "初中",
+        "explanation_zh": "这里指把各房间的邻接次数相加后，所得总和必为偶数。",
+        "surface": "an even number of neighbors",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "no matter how many",
+        "school_level": "高中",
+        "explanation_zh": "不管连接数量怎样变，每条边都为总数贡献两次。",
+        "surface": "no matter how many connections we make",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "fulfill starting conditions",
+        "school_level": "高中",
+        "explanation_zh": "满足问题开始时列出的限制。",
+        "surface": "fulfill our starting conditions",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "rule out",
+        "school_level": "高中",
+        "explanation_zh": "根据矛盾把符合某特征的候选排除。",
+        "surface": "rules out every floor",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "an arrangement that works",
+        "school_level": "初中",
+        "explanation_zh": "一种真正符合要求的连接排列。",
+        "surface": "an arrangement that works",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "be known as",
+        "school_level": "初中",
+        "explanation_zh": "正式名称叫图论。",
+        "surface": "is known as graph theory",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "if so",
+        "school_level": "初中",
+        "explanation_zh": "如果前面问的情况确实成立。",
+        "surface": "if so",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "communication network",
+        "school_level": "高中",
+        "explanation_zh": "以连接关系来描述各对象如何通信的网络。",
+        "surface": "communication networks",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "最高级加 that 定语从句",
+        "school_level": "初中",
+        "explanation_zh": "that 指 floor，条件限制了楼层；不是直接找最顶一层。",
+        "surface": "the highest floor that can satisfy the following conditions",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "Each 加单数名词和单数谓语",
+        "school_level": "初中",
+        "explanation_zh": "Each room 按每个房间分别说，谓语用 has。",
+        "surface": "Each room has exactly three doors",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "which 引出的补充定语从句",
+        "school_level": "高中",
+        "explanation_zh": "which 指前一行的特殊房间，补充它只连接一间。",
+        "surface": "which connects to only one",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "there are 加复数",
+        "school_level": "小学",
+        "explanation_zh": "后面说明不存在走廊，no 放在 hallways 前。",
+        "surface": "there are no hallways",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "can 加动词原形",
+        "school_level": "小学",
+        "explanation_zh": "can 后面的 ignore 用原形，表示题目允许不把楼梯计入。",
+        "surface": "you can ignore stairs",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "宾语从句的陈述语序",
+        "school_level": "高中",
+        "explanation_zh": "which floor 从句作 figure out 的宾语，主语在 is 前。",
+        "surface": "which floor the control room is on",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "句首不定式表示目的",
+        "school_level": "初中",
+        "explanation_zh": "开头的不定式先说明为什么要把问题画出来。",
+        "surface": "To solve this problem",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "let’s 加动词原形以命名",
+        "school_level": "小学",
+        "explanation_zh": "let’s 提议一起采用一个名称。",
+        "surface": "let's call it room A",
+        "cue_ids": [
+          "cue_00027",
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "must be 表有依据的推断",
+        "school_level": "初中",
+        "explanation_zh": "这个 must 不是命令，而是按照题目条件推得必需的最低数量。",
+        "surface": "there must be at least four rooms",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "once 引导时间或条件从句",
+        "school_level": "高中",
+        "explanation_zh": "一旦作出前面的连接，后面的约束便显现。",
+        "surface": "once we connect rooms B and C, there are no other connections possible",
+        "cue_ids": [
+          "cue_00035",
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "as…as possible 表最大限度",
+        "school_level": "初中",
+        "explanation_zh": "在约束允许时越靠上越好。",
+        "surface": "as high up as possible",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "现在完成时表示核查结果",
+        "school_level": "初中",
+        "explanation_zh": "haven’t missed 问的是到目前为止有没有漏掉可能性。",
+        "surface": "we haven't missed any possibilities",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "Every 加单数",
+        "school_level": "小学",
+        "explanation_zh": "Every door 配单数动词 corresponds。",
+        "surface": "Every door corresponds",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "no matter 引导让步从句",
+        "school_level": "高中",
+        "explanation_zh": "连接数量随便变，每条边仍产生两次计数。",
+        "surface": "there have to be an even number of neighbors no matter how many connections we make",
+        "cue_ids": [
+          "cue_00046",
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "each 放在名词短语后",
+        "school_level": "初中",
+        "explanation_zh": "each 说明四间普通房间各有三个邻居。",
+        "surface": "four rooms with three neighbors each",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "since 表原因",
+        "school_level": "初中",
+        "explanation_zh": "这里不是“自从”，而是“因为”，用奇偶矛盾说明不成立。",
+        "surface": "Since that's an odd number",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "that 从句修饰楼层",
+        "school_level": "初中",
+        "explanation_zh": "that 加谓语，限定房间数为奇数的楼层。",
+        "surface": "every floor that has an odd number of rooms",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "现在分词短语后置修饰",
+        "school_level": "高中",
+        "explanation_zh": "representing the objects 描述这些圆用来表示什么。",
+        "surface": "the circles representing the objects",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "are called 被动式命名",
+        "school_level": "初中",
+        "explanation_zh": "主语是线条，被称为 edges。",
+        "surface": "are called edges",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "if so 省略重复信息",
+        "school_level": "高中",
+        "explanation_zh": "so 替代有路径这一假设，接着才问长度。",
+        "surface": "and if so, how long is it?",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      }
+    ]
+  }
+}
