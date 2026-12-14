@@ -399,9 +399,19 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val viewport=d.optDouble("viewport",0.0)
         val x=d.optDouble("x",0.0);val y=d.optDouble("y",0.0);val w=d.optDouble("w",0.0);val h=d.optDouble("h",0.0)
         if(!d.optBoolean("show")||!mediaAllowed||!visibleAllowed||viewport<=0||listOf(x,y,w,h,viewport).any{!it.isFinite()}||w<=0||h<=0){v.visibility=View.INVISIBLE;return}
+        if(browser.width<=0||browser.height<=0||root.width<=0||root.height<=0){v.visibility=View.INVISIBLE;return}
         val scale=browser.width/viewport
-        val left=(x*scale).roundToInt();val top=(y*scale).roundToInt();val width=(w*scale).roundToInt();val height=(h*scale).roundToInt()
-        if(left< -2||top< -2||width<1||height<1||left+width>root.width+2||top+height>root.height+2){v.visibility=View.INVISIBLE;return}
+        val viewportHeight=d.optDouble("viewportHeight",0.0)
+        // Do not accept stale portrait coordinates while Android is rotating.
+        if(viewportHeight>0&&kotlin.math.abs(viewportHeight*scale-browser.height)>maxOf(dp(8f).toDouble(),browser.height*.08)){v.visibility=View.INVISIBLE;return}
+        val l=(x*scale).roundToInt()+browser.left;val t=(y*scale).roundToInt()+browser.top
+        val r=((x+w)*scale).roundToInt()+browser.left;val b=((y+h)*scale).roundToInt()+browser.top
+        val tolerance=maxOf(2,(2*scale).roundToInt())
+        if(l<browser.left-tolerance||t<browser.top-tolerance||r>browser.right+tolerance||b>browser.bottom+tolerance||r<=l||b<=t){v.visibility=View.INVISIBLE;return}
+        val left=l.coerceAtLeast(maxOf(0,browser.left));val top=t.coerceAtLeast(maxOf(0,browser.top))
+        val right=r.coerceAtMost(minOf(root.width,browser.right));val bottom=b.coerceAtMost(minOf(root.height,browser.bottom))
+        val width=right-left;val height=bottom-top
+        if(width<1||height<1){v.visibility=View.INVISIBLE;return}
         val landscape=d.optBoolean("landscape",false)
         if(landscapeControlsMode!=landscape){
             landscapeControlsMode=landscape

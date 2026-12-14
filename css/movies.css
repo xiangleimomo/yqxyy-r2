@@ -287,3 +287,14 @@
 .sf-browser-native-mode video{pointer-events:auto}
 
 .web-movie-source-bar{display:flex;align-items:center;gap:8px;padding:8px 0}.web-movie-source-bar button{min-height:36px;padding:6px 14px}
+
+/* In normal phone landscape viewing, fit the whole movie rectangle and its
+   bottom controls in the short viewport. Dedicated fullscreen remains unchanged. */
+@media (orientation:landscape) and (max-height:650px){
+ html.sf-android-app #app .movie-watch-frame:not(:fullscreen):not(.subtitle-page-fullscreen),
+ html.sf-android-app #app .direct-video-panel:not(.subtitle-page-fullscreen):not(:fullscreen)>.video-wrap:not(.subtitle-page-fullscreen):not(:fullscreen){
+   max-width:min(100%,calc(177.777dvh - 128px));margin-inline:auto;
+ }
+ html.sf-android-app #app .subtitle-page-fullscreen .movie-watch-frame,
+ html.sf-android-app #app :fullscreen .movie-watch-frame{max-width:none}
+}

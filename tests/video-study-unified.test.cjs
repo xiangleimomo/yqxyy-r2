@@ -52,7 +52,7 @@ test('Mobile subtitles and tools use the existing player and defer dictionary lo
 test('Official VoiceTube subtitle following is scroll sync, not speech practice',()=>{
  const app=read('assets/video-study/v1-app.js');
  assert.match(app,/mobileTool\("follow","字幕跟读",mobileToggleFollow/);
- assert.match(app,/if\(!phoneStudy\(\)\|\|mobilePrefs\.follow\)n\.scrollIntoView/);
+ assert.match(app,/if\(!phoneStudy\(\)\|\|mobilePrefs\.follow\)scrollStudyCard\(n,/);
  assert.match(app,/mobileTool\("marks","单词标示",mobileMarksSheet/);
  assert.match(app,/word\.cefr===mobilePrefs\.markLevel/);
  assert.match(app,/word\.type===mobilePrefs\.markType/);
@@ -242,4 +242,19 @@ test('Native study cast reuses existing DLNA session, current single-file URL an
  assert.match(cast,/if\(!validMedia\(url\)\)\{[\s\S]*?setPositiveButton\("系统投屏"/);
  assert.match(app,/nativeSend\(\{action:"command",command:"cast"\}\)/);
  assert.match(app,/mobileSheetRow\("投屏到电视","",openStudyCast\)/);
+});
+
+test('Android study viewport survives portrait/landscape rotation without document scrolling',()=>{
+ const app=read('assets/video-study/v1-app.js'),outer=read('css/video-study-integration.css'),css=read('assets/video-study/v1.css'),native=read('android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt');
+ assert.match(outer,/html\.sf-android-app #app\.video-study-shell \.video-study-frame\{[^}]*height:100%;min-height:0!important/);
+ assert.match(css,/html\.study-android-embedded #app:not\(\.study-landscape\) \.workspace>\.player\{[^}]*height:100%/);
+ assert.match(css,/html\.study-android-embedded #app:not\(\.study-landscape\) #content\{[^}]*min-height:0;overflow:auto/);
+ assert.match(app,/viewportHeight:topH/);
+ assert.match(native,/viewportHeight\*scale-browser\.height/);
+ assert.match(app,/nativeSend\(\{action:"layout",show:false\}\)/);
+ const fn=app.slice(app.indexOf("function scrollStudyCard("),app.indexOf("function mobileSelect("));
+ let scroll=null;const card={getBoundingClientRect:()=>({top:400,bottom:500})};
+ const content={contains:n=>n===card,clientHeight:200,clientTop:0,scrollTop:100,scrollHeight:1000,getBoundingClientRect:()=>({top:20}),scrollTo:v=>scroll=v};
+ new Function("content",fn+";scrollStudyCard(content.card,'center','smooth')")({...content,card});
+ assert.equal(scroll.top,430);assert.equal(scroll.behavior,"smooth");
 });

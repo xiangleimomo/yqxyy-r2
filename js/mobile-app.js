@@ -21,7 +21,7 @@ window.MobileApp = {
     document.addEventListener('click',event=>{if(this.active&&event.target.closest('[data-mobile-account]'))window.SFCloud?.open();});
     document.addEventListener('sf-access-change',()=>this.refreshIdentity());
     const badge=document.querySelector('#navRewards .nav-points-badge');if(badge)new MutationObserver(()=>this.refreshIdentity()).observe(badge,{childList:true,characterData:true,subtree:true});
-    this.media.addEventListener('change',()=>{this.setMode();if(typeof App!=='undefined')App.render();});
+    this.media.addEventListener('change',()=>{this.setMode();if(typeof App!=='undefined'&&!document.querySelector('#app.video-study-shell .video-study-frame'))App.render();});
     this.setMode();
   },
   setMode() {
