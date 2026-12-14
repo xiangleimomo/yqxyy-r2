@@ -78,7 +78,7 @@ async function main(){
  const base='data/'+m.seriesId+'/',key=base+'quiz.json';
  const req=(k,o)=>aws.fetch(url(k),{...o,redirect:'error',signal:AbortSignal.timeout(25000)});
  const get=async k=>{const r=await req(k);assert(r.ok,'R2 read failed '+k+' HTTP '+r.status);return {text:await r.text(),etag:r.headers.get('etag')}};
- const put=async(k,body,h)=>{const r=await req(k,{method:'PUT',body,headers:{'content-type':'application/json; charset=utf-8',...h}});assert(r.ok,'R2 conditional write failed '+k+' HTTP '+r.status)};
+ const put=async(k,body,h)=>{const r=await req(k,{method:'PUT',body,headers:{'content-type':'application/json; charset=utf-8',...h},aws:{allHeaders:true}});assert(r.ok,'R2 conditional write failed '+k+' HTTP '+r.status)};
  const [old,ep,reads]=await Promise.all([get(key),get(base+'episodes.json'),get(base+'reading-lessons.json')]);
  const raw={};for(const row of m.rows){assert(!raw[row.cid],'Duplicate C-ID');raw[row.cid]=await fetchQuiz(row.cid);if(m.rows.length>1)await new Promise(r=>setTimeout(r,700))}
  const {next,items}=rewrite(JSON.parse(old.text),JSON.parse(ep.text),JSON.parse(reads.text),m,raw);
@@ -93,7 +93,14 @@ async function main(){
  if(h.status===404)await put(backup,old.text,{'if-none-match':'*'});else assert(h.ok,'Backup check HTTP '+h.status);
  assert.equal(hash((await get(backup)).text),hash(old.text),'Backup readback failed');
  const body=JSON.stringify(next,null,2)+'\n';
- await put(key,body,{'if-match':old.etag});
+ const fresh=await get(key);
+ assert.equal(hash(fresh.text),hash(old.text),'Quiz modified before conditional write');
+ const head=await req(key,{method:'HEAD'});
+ assert(head.ok,'Final object head failed');
+ const etag=head.headers.get('etag');
+ assert(etag && /^"[^"]+"$/.test(etag) && fresh.etag===etag,'Strong ETag disagreement');
+ console.log('LF_QUIZ_PRECONDITION '+JSON.stringify({sameBody:true,headMatchesGet:true,etagLength:etag.length,publicStatus:'ready'}));
+ await put(key,body,{'If-Match':etag});
  const post=await get(key);assert.equal(hash(post.text),hash(body),'Post-write readback differs');
  report.status='published_verified';report.quizSha256=hash(post.text);report.backup=backup;await finish();
 }
