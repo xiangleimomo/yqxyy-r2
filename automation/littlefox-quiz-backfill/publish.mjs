@@ -41,7 +41,10 @@ export function rewrite(catalog,episodes,readings,m,raw){
   assert(norm(s.seriesTitle)===norm(row.officialSeries)&&norm(s.title)===norm(row.officialTitle),'Official series or title changed');
   assert(s.episode===String(ep[0].officialEpisodeNumber??id),'Official ordinal mismatch');
   assert(norm(ep[0].title)===norm(s.title)||norm(ep[0].title)==='episode '+s.episode,'Published title differs');
-  assert(digest(s)===row.officialSha256&&read?.sourceId===cid&&Array.isArray(read.paragraphs)&&row.review?.length===s.questions.length,'Source hash or review mismatch');
+  const legacyRead=read?.sourceId==null&&read?.source==='user-provided-transcript'&&
+   read.episodeId===id&&norm(String(read.title).replace(/\s*[—–-]\s*Listen and Read\s*$/i,''))===norm(s.title)&&
+   typeof row.legacyReadSha256==='string'&&digest(read)===row.legacyReadSha256;
+  assert(digest(s)===row.officialSha256&&(read?.sourceId===cid||legacyRead)&&Array.isArray(read.paragraphs)&&row.review?.length===s.questions.length,'Source hash or review mismatch');
   const qs=s.questions.map((q,i)=>{
    const rev=row.review[i];
    assert(plain(rev.explanation_zh,500)&&/[\u3400-\u9fff]/.test(rev.explanation_zh),'Missing Chinese explanation');
