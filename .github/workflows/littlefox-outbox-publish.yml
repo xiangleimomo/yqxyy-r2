@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'automation/littlefox-daily/publish-request.json'
+      - 'automation/littlefox-daily/watch-supplements/three-kingdoms-07-08.json'
       - 'automation/littlefox-daily/outbox/C*.json'
       - 'automation/littlefox-daily/video-supplements/C*.json'
       - 'automation/littlefox-daily/subtitle-supplements/C*.json'
@@ -55,6 +56,8 @@ jobs:
       - name: Check safe no-AI outbox publisher syntax
         run: |
           node --check automation/littlefox-daily/publish-outbox.mjs
+          node --check automation/littlefox-daily/publish-three-kingdoms-watch.mjs
+          node --test automation/littlefox-daily/publish-three-kingdoms-watch.test.mjs
           node --check automation/littlefox-daily/publish-subtitle-timeline.mjs
           node --check automation/littlefox-daily/publish-bilingual-subtitle.mjs
           node --test automation/littlefox-daily/deferred-media.test.mjs automation/littlefox-daily/subtitle-timeline.test.mjs

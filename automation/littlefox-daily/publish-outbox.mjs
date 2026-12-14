@@ -14,6 +14,13 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
   const event=JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
   const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
+  const watchPath='automation/littlefox-daily/watch-supplements/three-kingdoms-07-08.json';
+  if(changed.some(x=>x.path===watchPath)){
+    if(changed.length!==1||changed[0].change!=='A')throw Error('Watch enable requires a single new approved manifest and no other changes');
+    const {runWatchEnable}=await import('./publish-three-kingdoms-watch.mjs');
+    await runWatchEnable();
+    process.exit(0);
+  }
   const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements|subtitle-supplements|bilingual-supplements)\/C\d{7}\.json$/.test(x.path));
   if(touched.length>1){
     const oneType=(s)=>touched.every(x=>x.change==='A'&&x.path.startsWith('automation/littlefox-daily/'+s+'/'));
