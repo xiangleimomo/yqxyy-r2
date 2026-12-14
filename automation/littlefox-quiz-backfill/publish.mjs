@@ -54,7 +54,9 @@ export function rewrite(catalog,episodes,readings,m,raw){
    assert(plain(rev.explanation_zh,500)&&/[\u3400-\u9fff]/.test(rev.explanation_zh),'Missing Chinese explanation');
    assert(Array.isArray(rev.paragraphIds)&&rev.paragraphIds.length>=1&&rev.paragraphIds.length<=4&&new Set(rev.paragraphIds).size===rev.paragraphIds.length,'Invalid Read anchors');
    const lines=rev.paragraphIds.map(id=>{const t=read.paragraphs.filter(p=>p.id===id);assert(t.length===1&&plain(t[0].text,2500),'Missing Read anchor');return t[0].text});
-   return {id:'q'+(i+1),type:'single-choice',category:'reading',...q,explanation:rev.explanation_zh,source:'littlefox-official',evidence:{paragraphIds:rev.paragraphIds,quote:lines.join('\n'),sourceContentId:cid}};
+   const quotes=rev.quoteFragments??lines;
+   assert(Array.isArray(quotes)&&quotes.length===lines.length&&quotes.every((q,k)=>plain(q,2500)&&lines[k].includes(q)),'Evidence excerpt is not verbatim in its paragraph');
+   return {id:'q'+(i+1),type:'single-choice',category:'reading',...q,explanation:rev.explanation_zh,source:'littlefox-official',evidence:{paragraphIds:rev.paragraphIds,quote:quotes.join('\n'),sourceContentId:cid}};
   });
   assert(old?.episodeId===id&&Array.isArray(old.questions)&&old.questions.length>0,'No existing quiz');
   if(old.officialQuiz?.sourceHash===row.officialSha256&&digest(old.questions)===digest(qs)){items.push({episodeId:id,cid,state:'already_verified',questions:qs.length,sha256:digest(old)});continue}
