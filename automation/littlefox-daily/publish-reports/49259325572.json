@@ -1,0 +1,44 @@
+{
+  "contentId": "C0013669",
+  "seriesId": "little-fox-nursery-rhymes-2-srv01027",
+  "episodeNumber": 35,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-14T09:55:25.306Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 34,
+      "latestEpisode": {
+        "episodeId": 34,
+        "title": "Let Us Sing Together",
+        "contentId": "C0000153"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "official_song_read_word_verified",
+      "paragraphs": 34,
+      "episodeId": 35,
+      "video": false,
+      "caption": false,
+      "pdf": false,
+      "quiz": false
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 5
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 5,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "not_applicable"
+    }
+  ]
+}
