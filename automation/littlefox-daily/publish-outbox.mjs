@@ -1,3 +1,4 @@
+import { SONG_MODE, songScope, prepareSongRead } from './song-read.mjs';
 /**
  * Little Fox outbox publisher: GitHub Actions only. NO AI inference/API.
  * Supports dry-run first, guarded opt-in publish, R2 backups and readback.
@@ -34,8 +35,16 @@ if(out.schemaVersion!==1||out.contentId!==id||out.reviewStatus!=='approved'||out
 if(!/^[a-z0-9-]+$/.test(out.seriesId||'')||!Number.isSafeInteger(out.episodeNumber)||out.episodeNumber<1||Number(out.level)<0)throw Error('Invalid series, level or episode');
 if(typeof out.title!=='string'||out.title.length<3)throw Error('Missing verified title');
 const want={textOriginal:ORIGINAL_TEXT(id),caption:'https://cdn.littlefox.com/contents/caption/'+id+'.xml',storybook:'https://res.littlefox.com/en/supplement/load_pdf/'+id};
+const song=out.coursePolicy===SONG_MODE;
+if(song){
+  if(req.forceRepublish||req.repairVideo||req.recoverBackupKey||req.metadataRepair||req.repairPdf||req.repairStorybook||req.pdfOnly||req.moduleRepair||req.applyMetadata||req.quizOnly||req.bookOnly||req.videoOnly||req.repairMetadata)throw Error('Song mode is append-only');
+  // Reject unknown request controls so another maintenance branch cannot run for a song.
+  if((Object.hasOwn(req,'supplementVideo')&&typeof req.supplementVideo!=='boolean')||Object.keys(req).some(k=>!['mode','contentId','publish','supplementVideo'].includes(k)))throw Error('Unexpected song publication request option');
+  songScope(out,id);
+}else{
 for(const [key,url] of Object.entries(want))if(out.officialSourceUrls?.[key]!==url)throw Error('Official URL does not match '+key);
 if(!Object.values(['englishText','storybook','subtitleXml','episodeTitleMatched']).every(k=>out.sourceVerification?.[k]===true))throw Error('Source verification flags missing');
+ }
 const report={contentId:id,seriesId:out.seriesId,episodeNumber:out.episodeNumber,requestedPublish:req.publish,checkedAt:new Date().toISOString(),status:'checking',stages:[]};
 const step=(name,details={})=>report.stages.push({name,...details});
 const get=async(url,opts={})=>{const r=await fetch(url,{...opts,signal:AbortSignal.timeout(25000)});if(!r.ok)throw Error('Official '+new URL(url).hostname+' HTTP '+r.status);return r;};
@@ -163,6 +172,17 @@ try{
     report.status='blocked_sequence_gap';
     step('r2_sequence_gap',{latestR2Episode:latest,nextExpectedEpisode:latest+1,targetEpisode:out.episodeNumber,missingEpisodeNumbers:Array.from({length:out.episodeNumber-latest-1},(_,i)=>latest+i+1)});
   }else{
+    let files, video=null, quizStatus;
+    if(song){
+      const [seriesList,readings,vocabularies,series,historicalRaw]=await Promise.all([
+        mustRead('data/series-list.json'),mustRead(base+'reading-lessons.json'),mustRead(base+'vocabulary.json'),mustRead(base+'series.json'),store.get(base+'historical-episodes.json')
+      ]);
+      const historical=historicalRaw===null?[]:JSON.parse(historicalRaw);
+      if(episodeIndexRaw===null)throw Error('Existing song series episode index missing');
+      const prepared=await prepareSongRead({out,id,episodes,historical,series,seriesList,readings,vocabularies,get});
+      files=prepared.files;
+      step('official_song_read_word_verified',{paragraphs:prepared.paragraphCount,episodeId:prepared.episodeId,video:false,caption:false,pdf:false,quiz:false});
+    }else{
     const [seriesList,readings,vocabularies,quizzes,series]=await Promise.all([
       mustRead('data/series-list.json'), mustRead(base+'reading-lessons.json'),
       mustRead(base+'vocabulary.json'),mustRead(base+'quiz.json'),mustRead(base+'series.json')
@@ -189,7 +209,7 @@ try{
     const deferred=isDeferredCourse(out);
     if(deferred&&(out.coursePolicy!=='official_quiz_deferred_video_v1'||out.publicationAuthorized!==true||out.videoStatus!=='awaiting_user_video'))throw Error('New course requires approved deferred-video policy');
     // No player/HLS resolution. Preserve a previously published video on an explicit legacy republish.
-    const video=req.forceRepublish?existingMatches[0]?.e?.video?.hlsUrl||null:null;
+    video=req.forceRepublish?existingMatches[0]?.e?.video?.hlsUrl||null:null;
     step('official_catalog_verified',{contentId:id,episodeNumber:out.episodeNumber,videoStatus:video?'available':'awaiting_user_video'});
     const [er,cr,pdf]=await Promise.all([get(want.textOriginal),get(want.caption),get(want.storybook,{method:'HEAD'})]);
     const [en,xml]=await Promise.all([er.text(),cr.text()]);
@@ -204,7 +224,7 @@ try{
     const transcript=paragraphs.map(p=>p.text.toLowerCase()).join(' ');
     const vocabulary=out.vocabulary||[];
     if(vocabulary.length<6||vocabulary.length>14||vocabulary.some(v=>!v.word||!v.meaningZh||!v.example||!v.exampleZh||!transcript.includes(v.word.toLowerCase())||!Array.isArray(v.paragraphIds)||!v.paragraphIds.some(pid=>paragraphs.some(p=>p.id===pid&&p.text.toLowerCase().includes(v.word.toLowerCase())))))throw Error('Vocabulary source or shape invalid');
-    let courseQuiz=null,quizStatus;
+    let courseQuiz=null;
     if(deferred){
       ({quiz:courseQuiz,quizStatus}=reviewedOfficialQuiz(out,paragraphs));
     }else{
@@ -224,7 +244,7 @@ try{
     const release={title:out.title,seriesEpisodeNumber:out.episodeNumber,date:out.releaseDate};
     const prepared=prepareUpdate({seriesId:out.seriesId,release,id,video,cues,paragraphs,course:{vocabulary,quiz:courseQuiz},episodes:appendBase,readings,vocabularies,quizzes,series,seriesList,sourceUrls:{text:want.textOriginal,textTranslation:translationUrl,storybook:want.storybook},captionXml:xml,quizStatus});
     if(!prepared)throw Error('Unexpected duplicate after preflight');
-    const files=prepared.files;
+    files=prepared.files;
     // The reader does not discover books from episodes.json. Keep its separate
     // PDF index in lockstep with every new reviewed episode publication.
     if(Number(out.level)>0){
@@ -241,6 +261,7 @@ try{
         files['data/littlefox-episode-pdfs.json']=JSON.stringify([...pdfIndex,row])+'\n';
         step('storybook_catalog_entry_prepared',{contentId:id,episodeNumber:out.episodeNumber,previousRows:pdfIndex.length});
       }
+    }
     }
     step('r2_patch_prepared',{files:Object.keys(files).length});
     if(!req.publish){
@@ -261,11 +282,12 @@ try{
         const received=await store.get(key);
         if(received!==content)throw Error('R2 readback mismatch '+key);
       }
-      report.status=video?'published_verified':'published_without_video_verified';step('r2_written_and_readback',{objects:order.length,videoStatus:video?'available':'awaiting_user_video',quizStatus:quizStatus||'legacy'});
+      report.status=video?'published_verified':'published_without_video_verified';step('r2_written_and_readback',{objects:order.length,videoStatus:video?'available':'awaiting_user_video',quizStatus:song?'not_applicable':quizStatus||'legacy'});
     }
   }
 }catch(e){report.status='blocked';report.error=String(e.message||e).slice(0,500)}
 await fs.writeFile('/tmp/littlefox-v2-publish-report.json',JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report));
 if(report.status==='blocked')process.exitCode=1;
+
 
