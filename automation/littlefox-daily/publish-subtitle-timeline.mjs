@@ -95,3 +95,40 @@ export async function publishReviewedSubtitleRequest({id,publish,env=process.env
   await writeFile(reportFile,JSON.stringify(report,null,2)+'\n');throw new Error(report.error);
  }
 }
+
+/** Batch is bounded and validates its whole reviewed manifest set before its first write. */
+export async function applySubtitleTimelineBatch({manifests,store,http=fetch,publish=false,allowPublish=false}){
+ assert(Array.isArray(manifests)&&manifests.length>=2&&manifests.length<=16,'Invalid subtitle batch size');
+ const ids=new Set(),keys=new Set();
+ for(const m of manifests){
+  contextFrom(m);
+  const target=m.seriesId+'/'+m.episodeNumber;
+  assert(m.captionTextPolicy==='lf_markers_v1'&&m.replaceLegacyMarkers!==true,'Batch requires new marker-clean reviewed subtitle requests');
+  assert(!ids.has(m.fc_id)&&!keys.has(target),'Duplicate C-ID or subtitle target in batch');
+  ids.add(m.fc_id);keys.add(target);
+ }
+ if(publish)assert(allowPublish,'Publishing safeguard disabled');
+ const results=[];
+ for(const m of manifests){
+  try{results.push(await applySubtitleTimeline({m,store,http,publish,allowPublish}));}
+  catch(e){results.push({seriesId:m.seriesId,episodeId:m.episodeNumber,contentId:m.fc_id,status:'failed',error:String(e?.message||'Error').replace(/https?:\/\/\S+/gi,'[redacted URL]').slice(0,400)});}
+ }
+ return results;
+}
+export async function publishReviewedSubtitleBatch({ids,env=process.env}){
+ const report={mode:'subtitle_timeline_batch',requestedPublish:true,checkedAt:new Date().toISOString(),status:'checking',items:[]};
+ try{
+  assert(Array.isArray(ids)&&ids.length>=2&&ids.length<=16&&new Set(ids).size===ids.length&&ids.every(cidOk),'Invalid batch C-IDs');
+  const manifests=await Promise.all(ids.map(async id=>{
+   const m=JSON.parse(await readFile('automation/littlefox-daily/subtitle-supplements/'+id+'.json','utf8'));
+   assert(m.fc_id===id,'Subtitle file identity mismatch');return m;
+  }));
+  const store=await buildStore(env);
+  report.items=await applySubtitleTimelineBatch({manifests,store,publish:true,allowPublish:env.LF_ALLOW_PUBLISH==='1'});
+  const n=report.items.filter(i=>i.status==='failed').length;
+  report.status=n===0?'subtitle_timeline_batch_verified':n===report.items.length?'failed':'subtitle_timeline_batch_partial';
+ }catch(e){report.status='failed';report.error=String(e?.message||'Error').replace(/https?:\/\/\S+/gi,'[redacted URL]').slice(0,400);}
+ await writeFile(reportFile,JSON.stringify(report,null,2)+'\n');
+ console.log('LF_SUBTITLE_TIMELINE_BATCH '+JSON.stringify(report));
+ if(report.status!=='subtitle_timeline_batch_verified')throw Error(report.error||'Some independently recorded subtitle items failed');
+}
