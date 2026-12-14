@@ -14,21 +14,28 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
   const event=JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
   const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
-  const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements)\/C\d{7}\.json$/.test(x.path));
+  const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements|subtitle-supplements)\/C\d{7}\.json$/.test(x.path));
   if(touched.length){
     if(touched.length!==1||changed.some(x=>x.path===checkedPath))throw Error('Only one reviewed content operation per run');
     const t=touched[0],contentId=t.path.match(/(C\d{7})\.json$/)[1];
     if(!['A','M'].includes(t.change))throw Error('Deletion or rename is not a publish request');
     const supplementVideo=t.path.includes('/video-supplements/');
-    req={mode:'reviewed_littlefox_v2',contentId,publish:supplementVideo||t.change==='A',supplementVideo};
+    const subtitleTimeline=t.path.includes('/subtitle-supplements/');
+    req={mode:'reviewed_littlefox_v2',contentId,publish:supplementVideo||t.change==='A',supplementVideo,subtitleTimeline};
   }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
 }else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
-  if(!['course','video_supplement'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
-  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement'};
+  if(!['course','video_supplement','subtitle_timeline'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
+  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement',subtitleTimeline:process.env.LF_REQUEST_MODE==='subtitle_timeline'};
 }
 req=req||JSON.parse(await fs.readFile(checkedPath,'utf8'));
 if(req.mode!=='reviewed_littlefox_v2'||!/^C\d{7}$/.test(req.contentId||'')||typeof req.publish!=='boolean')throw Error('Invalid release request');
 const id=req.contentId;
+if(req.subtitleTimeline===true){
+  if(req.supplementVideo||req.forceRepublish||req.repairVideo||req.repairStorybookIndex)throw Error('Subtitle timing must be a standalone content operation');
+  const {publishReviewedSubtitleRequest}=await import('./publish-subtitle-timeline.mjs');
+  await publishReviewedSubtitleRequest({id,publish:req.publish});
+  process.exit(0);
+}
 const sourceFile='automation/littlefox-daily/outbox/'+id+'.json';
 const out=JSON.parse(await fs.readFile(sourceFile,'utf8'));
 if(out.schemaVersion!==1||out.contentId!==id||out.reviewStatus!=='approved'||out.status!=='ready_for_publish')throw Error('Not an approved V2 outbox');
