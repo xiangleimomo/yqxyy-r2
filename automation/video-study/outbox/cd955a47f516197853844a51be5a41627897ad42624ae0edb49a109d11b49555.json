@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cd955a47f516197853844a51be5a41627897ad42624ae0edb49a109d11b49555",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep27",
+      "title_zh": "再玩一次？先休息一下吧",
+      "title_en": "One More Time? Take a Break",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 3220,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lkywmmba.json",
+        "sha256": "62557dcf741558d06dd500b3aac33a518c35da5114c6eff3a53799686e4b025f",
+        "count": 14
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ksfinlpa.json",
+        "sha256": "9dc425c4e630bcf6123db96c47f6f0d50a3a0108ef8a568320092fa08c85bc08",
+        "count": 14
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cd955a47f516197853844a51be5a41627897ad42624ae0edb49a109d11b49555",
+  "course_id": "vs-film-tmdb1084244-ep27",
+  "source_sha256": "6b21de3f3c2648f379978f694f81630874afc037391b27490271eea71a7d1e95",
+  "title_zh": "再玩一次？先休息一下吧",
+  "title_en": "One More Time? Take a Break",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "break",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "短暂休息，不是“打破”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "break"
+    },
+    {
+      "id": "w02",
+      "lemma": "feel",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "感觉到；这里是感觉不到按钮",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "feel"
+    },
+    {
+      "id": "w03",
+      "lemma": "game",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "游戏；这里角色将游戏和玩耍区别开来",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "game"
+    },
+    {
+      "id": "w04",
+      "lemma": "difference",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "区别、不同之处",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "difference"
+    },
+    {
+      "id": "w05",
+      "lemma": "kid",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "开玩笑；作动词时不是“孩子”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "kidding"
+    },
+    {
+      "id": "w06",
+      "lemma": "month",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "月，用来表示一段时长",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "months"
+    },
+    {
+      "id": "w07",
+      "lemma": "short",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "短的，此处描述时间，不是身高",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "short"
+    },
+    {
+      "id": "w08",
+      "lemma": "miss",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "错过，未能经历",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "missed"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "can’t 表示做不到，feel 保持动词原形。",
+      "pattern": "主语 + can’t + 动词原形"
+    },
+    {
+      "point_id": "L2-13",
+      "point_name": "特殊疑问句",
+      "curriculum_point_id": "L2-13",
+      "curriculum_point_name": "特殊疑问句",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "How long 用于问一段时间多长，下句用月数回答。",
+      "pattern": "How long + were + 主语 + 补足语?"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "explanation_zh": "missed 是 miss 的规则过去式，意思是过去错过了。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对白里的意思。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "break",
+          "zh": "短暂休息，不是“打破”"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "difference",
+          "zh": "区别、不同之处"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "month",
+          "zh": "月，用来表示一段时长"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "short",
+          "zh": "短的，此处描述时间，不是身高"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "I think you need a break. 说话者提议什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "换一套按钮"
+        },
+        {
+          "id": "B",
+          "text": "先休息一下"
+        },
+        {
+          "id": "C",
+          "text": "玩一局新游戏"
+        },
+        {
+          "id": "D",
+          "text": "找个新玩具"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "need a break 是需要休息，不是让对方把东西弄坏，也不是继续。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "You’re kidding, right? 中的 kidding 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "寻找"
+        },
+        {
+          "id": "B",
+          "text": "等待"
+        },
+        {
+          "id": "C",
+          "text": "开玩笑"
+        },
+        {
+          "id": "D",
+          "text": "休息"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "kid 在这里作动词，说话者觉得前一句出乎意料，所以问对方是不是在开玩笑。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按钮"
+        },
+        {
+          "id": "B",
+          "text": "次数"
+        },
+        {
+          "id": "C",
+          "text": "时长"
+        },
+        {
+          "id": "D",
+          "text": "区别"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "对方区分 game 和 play，所以说话者追问两者的区别。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "difference",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "toy"
+        },
+        {
+          "id": "B",
+          "text": "game"
+        },
+        {
+          "id": "C",
+          "text": "break"
+        },
+        {
+          "id": "D",
+          "text": "month"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原声说 need a break，表示该休息一下。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- Again, again, again!\n- I think you need a break.",
+        "answer": "break",
+        "start_char": 44,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 3192958,
+        "end_ms": 3195041
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "much"
+        },
+        {
+          "id": "B",
+          "text": "long"
+        },
+        {
+          "id": "C",
+          "text": "many"
+        },
+        {
+          "id": "D",
+          "text": "soon"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声问 How long，接着有人回答三个月等不同的时长。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "How long were you guys with her?",
+        "answer": "long",
+        "start_char": 4,
+        "end_char": 8
+      },
+      "clip": {
+        "start_ms": 3211583,
+        "end_ms": 3212874
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补齐字幕：Guys, you _____ all the fun!",
+      "options": [
+        {
+          "id": "A",
+          "text": "felt"
+        },
+        {
+          "id": "B",
+          "text": "shared"
+        },
+        {
+          "id": "C",
+          "text": "heard"
+        },
+        {
+          "id": "D",
+          "text": "missed"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "字幕说错过所有乐趣，missed 是过去式。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I can't _____ my buttons. 选出符合字幕及语法的一项。",
+      "options": [
+        {
+          "id": "A",
+          "text": "feels"
+        },
+        {
+          "id": "B",
+          "text": "feeling"
+        },
+        {
+          "id": "C",
+          "text": "feel"
+        },
+        {
+          "id": "D",
+          "text": "felt"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "情态动词后接原形，这里用 feel，不用 -s、-ing 或过去式。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "要问“你们陪她多久了？”，应使用哪个词组开头？",
+      "options": [
+        {
+          "id": "A",
+          "text": "How long"
+        },
+        {
+          "id": "B",
+          "text": "How old"
+        },
+        {
+          "id": "C",
+          "text": "How far"
+        },
+        {
+          "id": "D",
+          "text": "How heavy"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "问一段时间有多长用 How long，本集用月数作答。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "difference：区别、不同之处。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "difference",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "difference",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 difference 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "区别、不同之处"
+        },
+        {
+          "id": "B",
+          "text": "短暂休息，不是“打破”"
+        },
+        {
+          "id": "C",
+          "text": "感觉到；这里是感觉不到按钮"
+        },
+        {
+          "id": "D",
+          "text": "游戏；这里角色将游戏和玩耍区别开来"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "difference：区别、不同之处。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 27,
+  "segment_start_ms": 3192958,
+  "segment_end_ms": 3219166,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "again",
+        "cefr": "A1",
+        "ipa": "/əˈɡen/",
+        "pos": "adv.",
+        "meaning_zh": "再一次；连说几次是热切地想重来",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Again"
+      },
+      {
+        "lemma": "break",
+        "cefr": "A2",
+        "ipa": "/breɪk/",
+        "pos": "n.",
+        "meaning_zh": "短暂休息，不是“打破”",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "break"
+      },
+      {
+        "lemma": "feel",
+        "cefr": "A1",
+        "ipa": "/fiːl/",
+        "pos": "v.",
+        "meaning_zh": "感觉到；这里是感觉不到按钮",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "feel"
+      },
+      {
+        "lemma": "button",
+        "cefr": "A2",
+        "ipa": "/ˈbʌtən/",
+        "pos": "n.",
+        "meaning_zh": "按钮",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "buttons"
+      },
+      {
+        "lemma": "enough",
+        "cefr": "A2",
+        "ipa": "/ɪˈnʌf/",
+        "pos": "det.",
+        "meaning_zh": "足够的；表示可以到此为止了",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "enough"
+      },
+      {
+        "lemma": "play",
+        "cefr": "A1",
+        "ipa": "/pleɪ/",
+        "pos": "n.",
+        "meaning_zh": "玩耍，指玩的活动",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "play"
+      },
+      {
+        "lemma": "game",
+        "cefr": "A1",
+        "ipa": "/ɡeɪm/",
+        "pos": "n.",
+        "meaning_zh": "游戏；这里角色将游戏和玩耍区别开来",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "game"
+      },
+      {
+        "lemma": "difference",
+        "cefr": "A2",
+        "ipa": "/ˈdɪfərəns/",
+        "pos": "n.",
+        "meaning_zh": "区别、不同之处",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "difference"
+      },
+      {
+        "lemma": "real",
+        "cefr": "A1",
+        "ipa": "/ˈriːəl/",
+        "pos": "adj.",
+        "meaning_zh": "真正的；这里表达角色自己的看法",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "real"
+      },
+      {
+        "lemma": "kid",
+        "cefr": "B1",
+        "ipa": "/kɪd/",
+        "pos": "v.",
+        "meaning_zh": "开玩笑；作动词时不是“孩子”",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "kidding"
+      },
+      {
+        "lemma": "toy",
+        "cefr": "A1",
+        "ipa": "/tɔɪ/",
+        "pos": "n.",
+        "meaning_zh": "玩具",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "toy"
+      },
+      {
+        "lemma": "month",
+        "cefr": "A1",
+        "ipa": "/mʌnθ/",
+        "pos": "n.",
+        "meaning_zh": "月，用来表示一段时长",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "months"
+      },
+      {
+        "lemma": "short",
+        "cefr": "A1",
+        "ipa": "/ʃɔːrt/",
+        "pos": "adj.",
+        "meaning_zh": "短的，此处描述时间，不是身高",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "short"
+      },
+      {
+        "lemma": "miss",
+        "cefr": "A2",
+        "ipa": "/mɪs/",
+        "pos": "v.",
+        "meaning_zh": "错过，未能经历",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "missed"
+      },
+      {
+        "lemma": "fun",
+        "cefr": "A1",
+        "ipa": "/fʌn/",
+        "pos": "n.",
+        "meaning_zh": "乐趣；all the fun 表示原本能享受到的那些乐趣",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "fun"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "need a break",
+        "school_level": "小学",
+        "explanation_zh": "需要休息一下；break 在这里是短暂的休息。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "need a break"
+      },
+      {
+        "expression": "Just one more time!",
+        "school_level": "小学",
+        "explanation_zh": "就再来一次！one more 是“再一个”，这里指再一回。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Just one more time!"
+      },
+      {
+        "expression": "Come on!",
+        "school_level": "小学",
+        "explanation_zh": "拜托！在这里是央求再玩一局，不是催促对方走过来。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Come on!"
+      },
+      {
+        "expression": "That's enough play for now.",
+        "school_level": "小学",
+        "explanation_zh": "先玩到这儿。enough 表示已经够了，for now 把决定限定在当下。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "That's enough play for now."
+      },
+      {
+        "expression": "What's the difference?",
+        "school_level": "小学",
+        "explanation_zh": "有什么区别？此处追问对方为什么把游戏和玩耍分开。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "What's the difference?"
+      },
+      {
+        "expression": "You know,",
+        "school_level": "初中",
+        "explanation_zh": "你知道的。这里是口语引入解释，不一定是在问对方是否知道事实。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "You know,"
+      },
+      {
+        "expression": "You're kidding, right?",
+        "school_level": "初中",
+        "explanation_zh": "你是在开玩笑吧？用 right? 邀请对方确认，也可以表现惊讶。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "You're kidding, right?"
+      },
+      {
+        "expression": "play with a toy",
+        "school_level": "小学",
+        "explanation_zh": "玩玩具。with 后接拿来玩的东西。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "play with a toy"
+      },
+      {
+        "expression": "How long were you guys with her?",
+        "school_level": "初中",
+        "explanation_zh": "你们陪她多久了？How long 问时长，可用几个月回答。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "How long were you guys with her?"
+      },
+      {
+        "expression": "missed all the fun",
+        "school_level": "小学",
+        "explanation_zh": "把好玩的事都错过了。missed 是过去式，说的是已经错过的经历。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "missed all the fun"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "think 后省略 that",
+        "school_level": "初中",
+        "explanation_zh": "I think 和 you need a break 中间可加 that，也常在口语中省略。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "I think you need a break."
+      },
+      {
+        "point_name": "can’t + 动词原形",
+        "school_level": "小学",
+        "explanation_zh": "can’t 表示做不到，后接 feel 原形。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "can't feel"
+      },
+      {
+        "point_name": "one more + 单数可数名词",
+        "school_level": "小学",
+        "explanation_zh": "one more time 等于再来一次，time 在这里表示次数。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "one more time"
+      },
+      {
+        "point_name": "名词 game 与 -ing 表述活动",
+        "school_level": "初中",
+        "explanation_zh": "a game 给活动归类；playing 表示“玩”这个动作，两句表达的是角色自己的区分。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "That's not playing."
+      },
+      {
+        "point_name": "right? 作句尾确认问语",
+        "school_level": "初中",
+        "explanation_zh": "先用陈述句表达判断，再在句尾补 right? 确认。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "You're kidding, right?"
+      },
+      {
+        "point_name": "have never seen 表示过去至今没见过",
+        "school_level": "初中",
+        "explanation_zh": "you’ve 是 you have；never 放在助动词 have 与过去分词 seen 之间。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "You've never seen"
+      },
+      {
+        "point_name": "see + 人 + 动词原形",
+        "school_level": "初中",
+        "explanation_zh": "seen 后的 Blaze 是被看到的人，play 表示看到的动作；这里不用 to play。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "seen Blaze play"
+      },
+      {
+        "point_name": "How long + 一般过去时提问",
+        "school_level": "初中",
+        "explanation_zh": "How long 问时长，were 放主语前；是问过去相处多久，不是问日期。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "How long were you guys with her?"
+      },
+      {
+        "point_name": "too + 形容词表示超过合适程度",
+        "school_level": "小学",
+        "explanation_zh": "Too long? 省略了前文说的时长，意为“时间太长了？”",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "Too long?"
+      },
+      {
+        "point_name": "规则动词 -ed 表过去",
+        "school_level": "小学",
+        "explanation_zh": "miss 加 -ed 变成 missed，表示过去错过。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "missed all the fun"
+      }
+    ]
+  }
+}
