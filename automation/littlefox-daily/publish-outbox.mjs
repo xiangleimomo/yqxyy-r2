@@ -41,7 +41,20 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
         if(!reviewedMarkerCleanup)throw Error('Marker cleanup must preserve the already-reviewed playback timing and prior hash');
       }
     }
-    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,subtitleTimeline,bilingualSubtitle};
+    let reviewedBilingualRetry=false;
+    if(bilingualSubtitle&&t.change==='M'){
+      const next=JSON.parse(await fs.readFile(t.path,'utf8'));
+      if(next.retryOfRunId!==undefined){
+        if(!/^\d{8,16}$/.test(next.retryOfRunId))throw Error('Invalid failed bilingual run ID');
+        const previous=JSON.parse(execFileSync('git',['show',event.before+':'+t.path],{encoding:'utf8'}));
+        const report=JSON.parse(await fs.readFile('automation/littlefox-daily/publish-reports/'+next.retryOfRunId+'.json','utf8'));
+        const {retryOfRunId,...stable}=next;
+        reviewedBilingualRetry=previous.retryOfRunId===undefined&&JSON.stringify(stable)===JSON.stringify(previous)&&
+          report.contentId===contentId&&report.status==='failed'&&report.requestedPublish===true&&report.error==='No safe conditional index write available';
+        if(!reviewedBilingualRetry)throw Error('Only the identical bilingual request may retry a guarded conditional-binding failure');
+      }
+    }
+    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedBilingualRetry||reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,subtitleTimeline,bilingualSubtitle};
   }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
 }else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
   if(!['course','video_supplement','subtitle_timeline','bilingual_subtitle'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
