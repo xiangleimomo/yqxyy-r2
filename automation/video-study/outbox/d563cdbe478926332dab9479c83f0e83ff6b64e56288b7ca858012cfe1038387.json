@@ -1,0 +1,730 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d563cdbe478926332dab9479c83f0e83ff6b64e56288b7ca858012cfe1038387",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084242-ep10",
+      "title_zh": "发现消失的街区",
+      "title_en": "Finding the Lost Neighbourhood",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "duration_seconds": 3281,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084242"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/exbfhzrm.json",
+        "sha256": "4fb15334280f6327c00cdaf7c8fbd15148427af102bb485872a0384c4b26bedb",
+        "count": 5
+      },
+      "zh": {
+        "url": "https://u.pone.rs/huyjxpfm.json",
+        "sha256": "d9de559501613a2ab2f077d0e207e3d087f17baf405040add51069a2ee0bad79",
+        "count": 5
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d563cdbe478926332dab9479c83f0e83ff6b64e56288b7ca858012cfe1038387",
+  "course_id": "vs-film-tmdb1084242-ep10",
+  "source_sha256": "ff65bbc58331310cd36af311a53548b2f9c0c8a5eb6322510f4fde75bde6ab62",
+  "title_zh": "发现消失的街区",
+  "title_en": "Finding the Lost Neighbourhood",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "whole",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "整个的；完整的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "whole"
+    },
+    {
+      "id": "w02",
+      "lemma": "reptile",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "爬行动物；此处作名词修饰语",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "reptile"
+    },
+    {
+      "id": "w03",
+      "lemma": "neighbourhood",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "社区；居住街区（英式拼写）",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "neighbourhood"
+    },
+    {
+      "id": "w04",
+      "lemma": "home",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "在家；回到属于自己的地方",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "home"
+    },
+    {
+      "id": "w05",
+      "lemma": "just",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "就这么；直接地，此处强调态度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "just"
+    },
+    {
+      "id": "w06",
+      "lemma": "erase",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "抹去；角色用来形容社区消失，并非字面橡皮擦除",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "erased"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "用 was 说明过去曾有一处街区，而不是现在才出现。",
+      "pattern": "there + was + singular noun"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "whole",
+          "zh": "整个的；完整的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "reptile",
+          "zh": "爬行动物；此处作名词修饰语"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "neighbourhood",
+          "zh": "社区；居住街区（英式拼写）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "erase",
+          "zh": "抹去；角色用来形容社区消失，并非字面橡皮擦除"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "whole 在 a whole reptile neighbourhood 里表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "附近的"
+        },
+        {
+          "id": "B",
+          "text": "整个的"
+        },
+        {
+          "id": "C",
+          "text": "普通的"
+        },
+        {
+          "id": "D",
+          "text": "熟悉的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "whole 强调整个街区，而非只剩孤立的一个住所。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "角色用 erased it 在形容什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "给它改名"
+        },
+        {
+          "id": "B",
+          "text": "在旁边做记号"
+        },
+        {
+          "id": "C",
+          "text": "把它从原来的地方彻底抹去"
+        },
+        {
+          "id": "D",
+          "text": "画一张新的地图"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这里 erase 是比喻，it 指原有社区。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "家庭"
+        },
+        {
+          "id": "B",
+          "text": "山谷"
+        },
+        {
+          "id": "C",
+          "text": "街道名"
+        },
+        {
+          "id": "D",
+          "text": "街区"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "neighbourhood 指人居住的街区或社区。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "neighbourhood",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "whole"
+        },
+        {
+          "id": "B",
+          "text": "small"
+        },
+        {
+          "id": "C",
+          "text": "new"
+        },
+        {
+          "id": "D",
+          "text": "quiet"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "a whole 强调范围是整个。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "a whole reptile neighbourhood.",
+        "answer": "whole",
+        "start_char": 2,
+        "end_char": 7
+      },
+      "clip": {
+        "start_ms": 3261057,
+        "end_ms": 3269057
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "close"
+        },
+        {
+          "id": "B",
+          "text": "back"
+        },
+        {
+          "id": "C",
+          "text": "home"
+        },
+        {
+          "id": "D",
+          "text": "safe"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "home 表示他们已经回到了属于自己的地方。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "They're home.",
+        "answer": "home",
+        "start_char": 8,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 3271777,
+        "end_ms": 3272777
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Families in this ___ live near one another.（街区）",
+      "options": [
+        {
+          "id": "A",
+          "text": "library"
+        },
+        {
+          "id": "B",
+          "text": "neighbourhood"
+        },
+        {
+          "id": "C",
+          "text": "room"
+        },
+        {
+          "id": "D",
+          "text": "school"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "neighbourhood 指相邻居民生活的街区。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "介绍过去曾有一座公园，哪句正确？",
+      "options": [
+        {
+          "id": "A",
+          "text": "There be a park."
+        },
+        {
+          "id": "B",
+          "text": "There are a park."
+        },
+        {
+          "id": "C",
+          "text": "There were a park."
+        },
+        {
+          "id": "D",
+          "text": "There was a park."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "a park 是单数，过去存在用 There was。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "哪项是对白中表示过去动作的形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "erased"
+        },
+        {
+          "id": "B",
+          "text": "erasing"
+        },
+        {
+          "id": "C",
+          "text": "will erase"
+        },
+        {
+          "id": "D",
+          "text": "has to erase"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "erased 是 erase 的一般过去式；整句讲角色认为过去已发生的事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "neighbourhood：社区；居住街区（英式拼写）。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "neighbourhood",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "neighbourhood",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 neighbourhood 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "社区；居住街区（英式拼写）"
+        },
+        {
+          "id": "B",
+          "text": "整个的；完整的"
+        },
+        {
+          "id": "C",
+          "text": "爬行动物；此处作名词修饰语"
+        },
+        {
+          "id": "D",
+          "text": "在家；回到属于自己的地方"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "neighbourhood：社区；居住街区（英式拼写）。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084242",
+  "series_id": "film-tmdb1084242",
+  "series_title_zh": "疯狂动物城2",
+  "series_title_en": "Zootopia 2",
+  "episode_number": 10,
+  "segment_start_ms": 3236597,
+  "segment_end_ms": 3280277,
+  "grammar_reference_version": 1,
+  "reviewNotes": "仅收录本集适合精学的对白，逐句校对、保留绝对轴；部分不适合模仿的桥段未选入课程字幕，原片素材未改。未实播。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "whole",
+        "cefr": "A2",
+        "ipa": "/hoʊl/",
+        "pos": "adj.",
+        "meaning_zh": "整个的；完整的",
+        "surface": "whole",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "reptile",
+        "cefr": "B1",
+        "ipa": "/ˈreptaɪl/",
+        "pos": "n.",
+        "meaning_zh": "爬行动物；此处作名词修饰语",
+        "surface": "reptile",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "neighbourhood",
+        "cefr": "A2",
+        "ipa": "/ˈneɪbərhʊd/",
+        "pos": "n.",
+        "meaning_zh": "社区；居住街区（英式拼写）",
+        "surface": "neighbourhood",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "home",
+        "cefr": "A1",
+        "ipa": "/hoʊm/",
+        "pos": "adv.",
+        "meaning_zh": "在家；回到属于自己的地方",
+        "surface": "home",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "just",
+        "cefr": "A2",
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning_zh": "就这么；直接地，此处强调态度",
+        "surface": "just",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "erase",
+        "cefr": "B1",
+        "ipa": "/ɪˈreɪs/",
+        "pos": "v.",
+        "meaning_zh": "抹去；角色用来形容社区消失，并非字面橡皮擦除",
+        "surface": "erased",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "there was",
+        "school_level": "小学",
+        "explanation_zh": "介绍过去存在的一个地方，原对白跨越长镜头停顿才说完。",
+        "surface": "There was",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "a whole neighbourhood",
+        "school_level": "初中",
+        "explanation_zh": "强调曾经有一整个街区，不只是单独一户。",
+        "surface": "a whole reptile neighbourhood",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "reptile neighbourhood",
+        "school_level": "初中",
+        "explanation_zh": "爬行动物居住的社区；reptile 说明居民类别。",
+        "surface": "reptile neighbourhood",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "be home",
+        "school_level": "小学",
+        "explanation_zh": "表示回到家或已经在家；本片中文字幕用“这是他们的家”传递相同的归属感。",
+        "surface": "They're home",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "erase a neighbourhood",
+        "school_level": "高中",
+        "explanation_zh": "角色以“抹去”比喻街区被彻底抹掉，不讨论怎样做到。",
+        "surface": "erased it",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "this is what they do",
+        "school_level": "高中",
+        "explanation_zh": "角色在表达对某群角色习惯做法的看法，不是关于现实群体的规律。",
+        "surface": "This is what they do",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "过去存在句 There was",
+        "school_level": "初中",
+        "explanation_zh": "was 对应后面的单数名词短语 a whole reptile neighbourhood。",
+        "surface": "There was",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "whole 放在冠词后",
+        "school_level": "初中",
+        "explanation_zh": "a 在前，whole 强调整个，reptile 说明居民，neighbourhood 是中心词。",
+        "surface": "a whole reptile neighbourhood",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "they’re 是 they are 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "they are 可缩成 they're；不要与物主限定词 their 混淆。",
+        "surface": "They're home",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "home 作地点副词",
+        "school_level": "初中",
+        "explanation_zh": "此处 home 指已经身处归属的地点，无须加 at。",
+        "surface": "They're home",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "过去时及 it 指代",
+        "school_level": "初中",
+        "explanation_zh": "erased 描述角色所说的过去事件，it 指之前看到的街区。",
+        "surface": "erased it",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "what 从句作表语",
+        "school_level": "高中",
+        "explanation_zh": "what they do 整体相当于“他们所做的事”，内部是陈述语序 they do。",
+        "surface": "what they do",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      }
+    ]
+  }
+}
