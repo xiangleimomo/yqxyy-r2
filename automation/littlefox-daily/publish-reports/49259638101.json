@@ -1,0 +1,44 @@
+{
+  "contentId": "C0013672",
+  "seriesId": "little-fox-christmas-songs-srv01038",
+  "episodeNumber": 21,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-14T09:57:16.685Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 20,
+      "latestEpisode": {
+        "episodeId": 20,
+        "title": "Joy to the World 1",
+        "contentId": "C0000317"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "official_song_read_word_verified",
+      "paragraphs": 8,
+      "episodeId": 21,
+      "video": false,
+      "caption": false,
+      "pdf": false,
+      "quiz": false
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 5
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 5,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "not_applicable"
+    }
+  ]
+}
