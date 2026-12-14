@@ -3,106 +3,137 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - '.github/workflows/littlefox-preview-probe.yml'
-permissions:
-  contents: read
+    paths: ['.github/workflows/littlefox-preview-probe.yml']
+permissions: {}
 jobs:
-  probe:
+  official-preview:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Install temporary browser
+      - name: Observe official preview and return preview-only M3U8
         shell: bash
         run: |
-          mkdir -p "$RUNNER_TEMP/lf-preview"
-          cd "$RUNNER_TEMP/lf-preview"
-          npm install --no-audit --no-fund playwright
-          npx playwright install --with-deps chromium
-      - name: Observe normal official preview playback
-        shell: bash
-        run: |
-          cd "$RUNNER_TEMP/lf-preview"
-          node <<'NODE'
-          const { chromium } = require('playwright');
-          const fs = require('node:fs');
-          (async () => {
-            const browser = await chromium.launch({headless:true});
+          set -eu
+          dir="$(mktemp -d)"
+          cd "$dir"
+          npm install --no-audit --no-fund --no-save playwright@1.56.1
+          cat > smoke.mjs <<'NODE'
+          import { chromium } from 'playwright';
+          const report = {
+            contentId: 'C0013600', episode: 16, officialPlayer: false,
+            targetTitleSeen: false, previewLabel: false, videoAdvanced: false,
+            hlsResponses: 0, hlsSuccesses: 0, lastHlsStatus: null, stage: 'launch', previewUrls: [], manifestScopes: []
+          };
+          let browser;
+          const pending = [];
+          const candidates = [];
+          let previewSeconds = null;
+          function officialPlayer(page) {
+            const url = URL.parse(page.url());
+            return !!url && url.protocol === 'https:' && /(^|\.)littlefox\.com$/i.test(url.hostname) && /^\/en\/player_h5\/view\/?$/.test(url.pathname);
+          }
+          try {
+            browser = await chromium.launch({ channel: 'chrome', headless: true });
             const context = await browser.newContext();
-            const report = {contentId:'C0013600', title:"The Bear's Roar", status:'not_observed', previewUrls:[], unscopedManifestCount:0, notes:[]};
-            const seen = new Set();
-            context.on('request', r => {
+            context.on('response', response => {
               try {
-                const u = new URL(r.url());
-                if (!['cdn.littlefox.com','cdn.littlefox.co.kr'].includes(u.hostname) || u.protocol!=='https:' || !/\.m3u8$/i.test(u.pathname) || seen.has(u.href)) return;
-                seen.add(u.href);
-                // Only an explicitly preview-named, non-secret address may be returned.
-                // A general video manifest may be the full subscription resource;
-                // don't expose it or fetch it outside the official player.
-                if (/(?:^|[\/_.-])(?:preview|sample|trailer|trial|teaser)(?:[\/_.-]|$)/i.test(u.pathname) && !u.search && !u.username && !u.password) {
-                  report.previewUrls.push(u.href);
-                } else {
-                  report.unscopedManifestCount++;
+                const media = new URL(response.url());
+                const page = response.frame().page();
+                if (media.protocol !== 'https:' || !/(^|\.)littlefox\.com$/i.test(media.hostname) || !officialPlayer(page)) return;
+                const mime = response.headers()['content-type'] ?? '';
+                if (!/\.m3u8$/i.test(media.pathname) && !/(application|audio)\/(vnd\.apple\.mpegurl|x-mpegurl)/i.test(mime)) return;
+                report.hlsResponses++;
+                report.lastHlsStatus = response.status();
+                if (response.ok()) {
+                  report.hlsSuccesses++;
+                  // Inspect only the manifest already returned to normal official playback.
+                  // Never request child playlists, segments, or a subscription-only resource.
+                  const task = (async () => {
+                    try {
+                      const body = await response.text();
+                      const durations = [...body.matchAll(/^#EXTINF:([\d.]+)/gm)].map(m=>Number(m[1]));
+                      const total = durations.reduce((a,b)=>a+b,0);
+                      const bounded = body.trimStart().startsWith('#EXTM3U') &&
+                        /^#EXT-X-ENDLIST\s*$/m.test(body) &&
+                        !/^#EXT-X-(?:STREAM-INF|I-FRAME-STREAM-INF|MEDIA|KEY|SESSION-KEY):/m.test(body) &&
+                        durations.length>0 && durations.every(n=>Number.isFinite(n)&&n>0);
+                      const safeAddress = !media.search && !media.hash && !media.username && !media.password;
+                      candidates.push({url:safeAddress&&bounded?media.href:null, duration:bounded?total:null, bounded});
+                    } catch {report.manifestScopes.push({status:'unreadable'});}
+                  })();
+                  pending.push(task);
                 }
               } catch {}
             });
-            try {
-              const page = await context.newPage();
-              await page.goto('https://www.littlefox.com/en/readers/contents_list_v2/FS0183',{waitUntil:'domcontentloaded',timeout:40000});
-              const rows = page.locator('dd[data-fcid="C0013600"]');
-              let row = null;
-              for (let i=0;i<await rows.count();i++) {
-                if (await rows.nth(i).isVisible()) {row=rows.nth(i);break;}
-              }
-              if (!row) {
-                report.notes.push('Episode not visible in official catalog.');
-              } else {
-                const controls = row.locator('button, a, [role="button"]');
-                let clicked = false;
-                for (let i=0;i<await controls.count();i++) {
-                  const c=controls.nth(i);
-                  if (!(await c.isVisible())) continue;
-                  const label=[await c.getAttribute('aria-label'),await c.getAttribute('title'),await c.innerText()].filter(Boolean).join(' ');
-                  if (/\b(?:preview|sample|play|watch)\b/i.test(label)) {
-                    await c.click({timeout:8000}); clicked=true; break;
-                  }
-                }
-                if (!clicked) {
-                  const title=row.getByText("The Bear's Roar",{exact:true});
-                  if (await title.count() && await title.first().isVisible()) {
-                    await title.first().click({timeout:8000}); clicked=true;
-                  }
-                }
-                if (!clicked) report.notes.push('No visible official playback control identified.');
-                else {
-                  await page.waitForTimeout(3500);
-                  for (const p of context.pages()) {
-                    const preview=p.getByRole('button',{name:/^(?:play preview|watch preview|preview|try a sample|free sample)$/i});
-                    if (await preview.count() && await preview.first().isVisible()) {
-                      await preview.first().click({timeout:8000});break;
-                    }
-                  }
-                  await page.waitForTimeout(12000);
-                }
-              }
-            } catch(e) {
-              report.notes.push('Browser interaction failed: '+String(e.name||'Error'));
-            } finally {
-              await browser.close();
-              report.status=report.previewUrls.length?'preview_url_observed':report.unscopedManifestCount?'manifest_observed_scope_unknown':'not_observed';
-              fs.writeFileSync('preview-result.json',JSON.stringify(report,null,2));
-              console.log(JSON.stringify(report));
+            const catalog = await context.newPage();
+            report.stage = 'official_catalog';
+            const html = await catalog.goto('https://www.littlefox.com/en/readers/contents_list_v2/FS0183', {waitUntil:'domcontentloaded',timeout:30000});
+            report.catalogHttp = html?.status() ?? null;
+            if (!html?.ok()) throw new Error('catalog_http');
+            const row = catalog.locator('[data-fcid="C0013600"][data-idx="16"][data-opendate="20261214"]').filter({hasText:/The Bear.s Roar/i});
+            await row.waitFor({state:'visible',timeout:18000});
+            report.targetTitleSeen = true;
+            report.stage = 'click_episode';
+            await row.getByText(/The Bear.s Roar/i).first().click({timeout:15000});
+            report.stage = 'official_play_button';
+            const play = catalog.getByText('Play',{exact:true}).filter({visible:true});
+            if (!context.pages().some(officialPlayer)) await play.first().click({timeout:15000});
+            report.stage = 'official_player';
+            const waitUntil = Date.now() + 25000;
+            let player;
+            while (Date.now() < waitUntil && !(player = context.pages().find(officialPlayer))) await new Promise(r=>setTimeout(r,250));
+            if (!player) {
+              report.tabs = context.pages().map(p => {
+                const u = URL.parse(p.url());
+                if (!u || u.protocol === 'about:') return 'blank';
+                if (!/(^|\.)littlefox\.com$/i.test(u.hostname)) return 'non_official';
+                if (u.pathname.includes('login')) return 'sign_in';
+                if (u.pathname.includes('player')) return 'other_player';
+                if (u.pathname.includes('contents_list_v2')) return 'catalog';
+                return 'other_official';
+              });
+              throw new Error('player_not_open');
             }
-          })().catch(e=>{console.error(e.name);process.exitCode=1;});
+            report.officialPlayer = true;
+            report.stage = 'watch_preview';
+            let first = null;
+            const bound = Date.now()+75000;
+            while (Date.now()<bound && officialPlayer(player)) {
+              const s = await player.evaluate(() => {
+                const v = Array.from(document.querySelectorAll('video')).find(e=>e.readyState>=2 && !e.paused && e.getClientRects().length>0);
+                const m=(document.body?.innerText||'').match(/\bPreview\b[\s.…:–-]*(\d+)\s*second/i);
+                return {preview:!!m, seconds:m?Number(m[1]):null, time:v?.currentTime ?? null};
+              }).catch(()=>({preview:false,time:null}));
+              if (s.preview) {
+                report.previewLabel = true;
+                previewSeconds = s.seconds;
+                if (s.time !== null) {
+                  first ??= s.time;
+                  if (s.time - first >= 0.7) report.videoAdvanced = true;
+                }
+                if (report.videoAdvanced) break;
+              } else if (report.previewLabel) break;
+              await new Promise(r=>setTimeout(r,300));
+            }
+            await Promise.allSettled(pending);
+            report.previewSeconds=previewSeconds;
+            for(const c of candidates){
+              const allowed=report.previewLabel&&report.videoAdvanced&&Number.isFinite(previewSeconds)&&previewSeconds>0&&c.bounded&&c.duration<=previewSeconds+0.25&&!!c.url;
+              report.manifestScopes.push({status:allowed?'preview_only':'scope_not_confirmed',duration:c.duration});
+              if(allowed&&!report.previewUrls.includes(c.url)) report.previewUrls.push(c.url);
+            }
+            report.stage = 'finished';
+          } catch (error) {
+            report.errorKind = error?.name === 'TimeoutError' ? 'timeout' : ['player_not_open','catalog_http'].includes(error?.message) ? error.message : 'step_failed';
+          } finally {
+            await browser?.close();
+          }
+          report.result=report.previewLabel && report.videoAdvanced && report.hlsSuccesses > 0 ? 'official_preview_hls_observed' : 'not_verified';
+          report.urlStatus=report.previewUrls.length?'preview_url_returned':'no_confirmed_preview_only_url';
+          console.log('LF_PREVIEW_RESULT '+JSON.stringify(report));
+          if (report.result !== 'official_preview_hls_observed') process.exitCode=1;
           NODE
-      - name: Upload diagnostic result
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: littlefox-preview-result
-          path: ${{ runner.temp }}/lf-preview/preview-result.json
-          if-no-files-found: warn
-          retention-days: 1
+          node smoke.mjs
