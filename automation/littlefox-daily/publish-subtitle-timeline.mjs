@@ -68,7 +68,7 @@ export async function applySubtitleTimeline({m,store,http=fetch,publish=false,al
  assert((await store.get(base+'episodes.json'))?.text===episodeIndex.text,'Episode index changed during readback');
  return {...output,status:'subtitle_timeline_published_verified',backup};
 }
-async function buildStore(env){
+export async function buildStore(env){
  for(const k of ['R2_ENDPOINT','R2_BUCKET','R2_ACCESS_KEY_ID','R2_SECRET_ACCESS_KEY'])assert(env[k],'R2 credentials not configured');
  const {AwsClient}=await import('aws4fetch');
  const client=new AwsClient({accessKeyId:env.R2_ACCESS_KEY_ID,secretAccessKey:env.R2_SECRET_ACCESS_KEY,service:'s3',region:'auto'});
@@ -80,7 +80,7 @@ async function buildStore(env){
   assert(r.ok,'R2 '+method+' failed: '+r.status);
   return {text:method==='GET'?await r.text():null,etag:r.headers.get('etag'),lastModified:r.headers.get('last-modified')};
  }
- return {get:k=>call(k,'GET'),head:k=>call(k,'HEAD'),put:(k,b,h)=>call(k,'PUT',b,{'Content-Type':'text/vtt; charset=utf-8',...h})};
+ return {get:k=>call(k,'GET'),head:k=>call(k,'HEAD'),put:(k,b,h,type='text/vtt; charset=utf-8')=>call(k,'PUT',b,{'Content-Type':type,...h})};
 }
 export async function publishReviewedSubtitleRequest({id,publish,env=process.env}){
  const report={contentId:id,requestedPublish:publish,status:'checking',checkedAt:new Date().toISOString()};
@@ -132,3 +132,4 @@ export async function publishReviewedSubtitleBatch({ids,env=process.env}){
  console.log('LF_SUBTITLE_TIMELINE_BATCH '+JSON.stringify(report));
  if(report.status!=='subtitle_timeline_batch_verified')throw Error(report.error||'Some independently recorded subtitle items failed');
 }
+
