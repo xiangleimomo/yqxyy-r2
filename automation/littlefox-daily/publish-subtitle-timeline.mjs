@@ -17,6 +17,7 @@ function contextFrom(m){
  assert(m.playbackReview?.method==='actual_platform_audio_three_points'&&m.playbackReview?.samples?.length===3&&
   m.playbackReview.samples.every((s,i)=>s.position===['start','middle','end'][i]&&s.result==='matched'&&
    Number.isFinite(s.videoSeconds)&&s.videoSeconds>=0&&(i===0||s.videoSeconds>m.playbackReview.samples[i-1].videoSeconds)),'Missing three actual playback checks');
+ assert(m.captionTextPolicy===undefined||m.captionTextPolicy==='lf_markers_v1','Unsupported caption text policy');
  const trim=m.cut_start==='0'?null:m.trimApproval;
  assert(trim===null?(m.officialAssetSha256===m.activeAssetSha256):
   trim?.kind==='exact_authorized_trim'&&trim.fc_id===m.fc_id&&trim.sourceAssetSha256===m.officialAssetSha256&&
@@ -41,7 +42,7 @@ export async function applySubtitleTimeline({m,store,http=fetch,publish=false,al
  assert(raw.ok,'Official Caption XML unavailable');const xml=await raw.text();assert(sha(xml)===m.xmlSha256,'Official XML changed');
  assert(/<StartMilliseconds>\s*\d+\s*<\/StartMilliseconds>/i.test(xml),'Output must derive from a millisecond XML track');
  const work=deriveTimedTrack({rawXml:xml,context:ctx,parseOfficialXML:x=>parseCaptions(x).map(c=>({startMs:Math.round(c.start*1000),endMs:Math.round(c.end*1000),text:c.text}))});
- const vtt=serializeTimedVtt(work.cues);assert(sha(vtt)===m.targetVttSha256,'Candidate does not match reviewed VTT');
+ const vtt=serializeTimedVtt(work.cues,{legacyMarkers:m.captionTextPolicy===undefined});assert(sha(vtt)===m.targetVttSha256,'Candidate does not match reviewed VTT');
  const before=await store.get(key);assert(before,'Current VTT missing');
  const output={seriesId:m.seriesId,episodeId:m.episodeNumber,contentId:m.fc_id,key,subtitleSha256:m.targetVttSha256,originalXmlSha256:m.xmlSha256,offsetSeconds:work.record.offsetSeconds,cueCount:work.cues.length};
  if(sha(before.text)===m.targetVttSha256)return {...output,status:'subtitle_already_aligned_verified'};
