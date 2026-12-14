@@ -1,0 +1,813 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a2f609652676b48c6d27cb8b87f3f2f5029cd1eca1b4d63a754e60c10929ab87",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb82702-ep06",
+      "title_zh": "我们能重新开始吗？",
+      "title_en": "Can We Start Over?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+      "duration_seconds": 2750,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-82702"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lnmukiyj.json",
+        "sha256": "c8b91f19926133fd91ae1c95387b23d9265a64a1ef07baeab36946366e489f9d",
+        "count": 8
+      },
+      "zh": {
+        "url": "https://u.pone.rs/iafewwgb.json",
+        "sha256": "fe8789850987b57ae77c8ae9b4bb207907734a0b501204303629352b29bc62d7",
+        "count": 8
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a2f609652676b48c6d27cb8b87f3f2f5029cd1eca1b4d63a754e60c10929ab87",
+  "course_id": "vs-film-tmdb82702-ep06",
+  "source_sha256": "0e9586ee055ad8aa3e6c834b48d656cddeec5ad0e49f97dedefc4a4c44052359",
+  "title_zh": "我们能重新开始吗？",
+  "title_en": "Can We Start Over?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "incredible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "太厉害了；令人惊叹的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "Incredible"
+    },
+    {
+      "id": "w02",
+      "lemma": "yourself",
+      "type": "word",
+      "pos": "pron.",
+      "meaning_zh": "你自己；回赞对方",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "yourself"
+    },
+    {
+      "id": "w03",
+      "lemma": "time",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "时间；在这里指这些年",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "time"
+    },
+    {
+      "id": "w04",
+      "lemma": "sorry",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "抱歉的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "sorry"
+    },
+    {
+      "id": "w05",
+      "lemma": "start",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "开始",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "start"
+    },
+    {
+      "id": "w06",
+      "lemma": "another",
+      "type": "word",
+      "pos": "det.",
+      "meaning_zh": "再一个，另外一个",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "another"
+    },
+    {
+      "id": "w07",
+      "lemma": "chance",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "机会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "chance"
+    },
+    {
+      "id": "w08",
+      "lemma": "teach",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "教",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "teach"
+    },
+    {
+      "id": "w09",
+      "lemma": "learn",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "学到",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "learned"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-14",
+      "point_name": "情态动词拓展",
+      "curriculum_point_id": "L2-14",
+      "curriculum_point_name": "情态动词拓展",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "问 Can we …? 是提议一起做某事。",
+      "pattern": "Can we + 动词原形？"
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "have learned 表示过去到现在学到的东西。",
+      "pattern": "have + 过去分词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "incredible",
+          "zh": "太厉害了；令人惊叹的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "sorry",
+          "zh": "抱歉的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "chance",
+          "zh": "机会"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "teach",
+          "zh": "教"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Not bad yourself 在对话中是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "你也不差"
+        },
+        {
+          "id": "B",
+          "text": "只有我表现好"
+        },
+        {
+          "id": "C",
+          "text": "你刚才做错了"
+        },
+        {
+          "id": "D",
+          "text": "你得自己做"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这句是回赞对方，意思是‘你也挺棒’。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "沃尔卡向小嗝嗝请求什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "等另一个人回来"
+        },
+        {
+          "id": "B",
+          "text": "再给她一次机会"
+        },
+        {
+          "id": "C",
+          "text": "教她一个单词"
+        },
+        {
+          "id": "D",
+          "text": "让她先离开"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "another chance 是另一次机会。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "兴奋的"
+        },
+        {
+          "id": "B",
+          "text": "抱歉的"
+        },
+        {
+          "id": "C",
+          "text": "吃惊的"
+        },
+        {
+          "id": "D",
+          "text": "无聊的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "I'm sorry 是在道歉。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sorry",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Invisible"
+        },
+        {
+          "id": "B",
+          "text": "Impossible"
+        },
+        {
+          "id": "C",
+          "text": "Incredible"
+        },
+        {
+          "id": "D",
+          "text": "Independent"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原声是 Incredible，表达惊叹。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Incredible.",
+        "answer": "Incredible",
+        "start_char": 0,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 2708330,
+        "end_ms": 2709790
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "choice"
+        },
+        {
+          "id": "B",
+          "text": "change"
+        },
+        {
+          "id": "C",
+          "text": "cheers"
+        },
+        {
+          "id": "D",
+          "text": "chance"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声说 another chance，再给一次机会。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Will you give me another chance?",
+        "answer": "chance",
+        "start_char": 25,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 2740320,
+        "end_ms": 2741947
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "She can ___ him what she has learned.",
+      "options": [
+        {
+          "id": "A",
+          "text": "teach"
+        },
+        {
+          "id": "B",
+          "text": "learn"
+        },
+        {
+          "id": "C",
+          "text": "teachings"
+        },
+        {
+          "id": "D",
+          "text": "taught"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "can 后接动词原形；teach him 是教他。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Can we ___ over?",
+      "options": [
+        {
+          "id": "A",
+          "text": "start"
+        },
+        {
+          "id": "B",
+          "text": "started"
+        },
+        {
+          "id": "C",
+          "text": "starting"
+        },
+        {
+          "id": "D",
+          "text": "starts"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "can 后接原形 start。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "This is what I have ___ over the years.",
+      "options": [
+        {
+          "id": "A",
+          "text": "learn"
+        },
+        {
+          "id": "B",
+          "text": "learning"
+        },
+        {
+          "id": "C",
+          "text": "learned"
+        },
+        {
+          "id": "D",
+          "text": "learns"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "have 后接过去分词 learned。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "chance：机会。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "chance",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "chance",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 chance 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "机会"
+        },
+        {
+          "id": "B",
+          "text": "太厉害了；令人惊叹的"
+        },
+        {
+          "id": "C",
+          "text": "你自己；回赞对方"
+        },
+        {
+          "id": "D",
+          "text": "时间；在这里指这些年"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "chance：机会。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-82702",
+  "series_id": "film-tmdb82702",
+  "series_title_zh": "驯龙高手2",
+  "series_title_en": "How to Train Your Dragon 2",
+  "episode_number": 6,
+  "segment_start_ms": 2708330,
+  "segment_end_ms": 2749830,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "incredible",
+        "surface": "Incredible",
+        "pos": "adj.",
+        "meaning_zh": "太厉害了；令人惊叹的",
+        "cefr": "B1",
+        "ipa": "/ɪnˈkredəbəl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "yourself",
+        "surface": "yourself",
+        "pos": "pron.",
+        "meaning_zh": "你自己；回赞对方",
+        "cefr": "A2",
+        "ipa": "/jərˈself/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "time",
+        "surface": "time",
+        "pos": "n.",
+        "meaning_zh": "时间；在这里指这些年",
+        "cefr": "A1",
+        "ipa": "/taɪm/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "sorry",
+        "surface": "sorry",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "start",
+        "surface": "start",
+        "pos": "v.",
+        "meaning_zh": "开始",
+        "cefr": "A1",
+        "ipa": "/stɑːrt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "another",
+        "surface": "another",
+        "pos": "det.",
+        "meaning_zh": "再一个，另外一个",
+        "cefr": "A1",
+        "ipa": "/əˈnʌðər/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "chance",
+        "surface": "chance",
+        "pos": "n.",
+        "meaning_zh": "机会",
+        "cefr": "A2",
+        "ipa": "/tʃæns/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "teach",
+        "surface": "teach",
+        "pos": "v.",
+        "meaning_zh": "教",
+        "cefr": "A1",
+        "ipa": "/tiːtʃ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "learn",
+        "surface": "learned",
+        "pos": "v.",
+        "meaning_zh": "学到",
+        "cefr": "A1",
+        "ipa": "/lɜːrn/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "not bad yourself",
+        "surface": "not bad yourself",
+        "school_level": "初中",
+        "explanation_zh": "回赞对方，口语常省略 You were。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "all this time",
+        "surface": "All this time",
+        "school_level": "初中",
+        "explanation_zh": "表示从之前到现在的这整段时间。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "take after someone",
+        "surface": "took after me",
+        "school_level": "初中",
+        "explanation_zh": "表示外貌、性格或特点像某位家人。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "I'm so sorry",
+        "surface": "I'm so sorry",
+        "school_level": "小学",
+        "explanation_zh": "so 加强道歉的诚意。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "start over",
+        "surface": "start over",
+        "school_level": "初中",
+        "explanation_zh": "从头来过，也可形容关系重新开始。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "give someone another chance",
+        "surface": "give me another chance",
+        "school_level": "初中",
+        "explanation_zh": "再给某人一次机会。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "these past 20 years",
+        "surface": "these past 20 years",
+        "school_level": "初中",
+        "explanation_zh": "指从二十年前到现在的时间段。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "不规则过去式 took",
+        "surface": "took after me",
+        "school_level": "初中",
+        "explanation_zh": "take 的过去式是 took，这里回望儿子过去的表现。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "Can we 提议",
+        "surface": "Can we start over",
+        "school_level": "初中",
+        "explanation_zh": "以 Can we 开头提出双方共同做的事情。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "Will you 用于请求",
+        "surface": "Will you give me another chance",
+        "school_level": "初中",
+        "explanation_zh": "在这里是请求对方，并不是单纯预测未来。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "that 定语从句",
+        "surface": "all that I have learned",
+        "school_level": "高中",
+        "explanation_zh": "that I have learned 修饰 all，指学到的全部内容。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "surface": "I have learned",
+        "school_level": "初中",
+        "explanation_zh": "把过去所学与现在能够教给对方的东西联系起来。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  }
+}
