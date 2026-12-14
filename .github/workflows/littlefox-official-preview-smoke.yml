@@ -21,10 +21,15 @@ jobs:
           npm install --no-audit --no-fund --no-save playwright@1.56.1
           cat > smoke.mjs <<'NODE'
           import { chromium } from 'playwright';
+          const now = () => Date.now();
+          let clickedAt = null;
+          // Keep request listeners on the context: the official player opens a separate tab.
+          // Do not log, replay, or export media URLs from this preview test.
           const report = {
             contentId: 'C0013600', episode: 16, officialPlayer: false,
             targetTitleSeen: false, previewLabel: false, videoAdvanced: false,
-            hlsResponses: 0, hlsSuccesses: 0, lastHlsStatus: null, stage: 'launch'
+            hlsRequests: 0, hlsResponses: 0, hlsSuccesses: 0, lastHlsStatus: null,
+            clickToPopupMs: null, clickToHlsRequestMs: null, clickToHlsResponseMs: null, stage: 'launch'
           };
           let browser;
           function officialPlayer(page) {
@@ -34,6 +39,15 @@ jobs:
           try {
             browser = await chromium.launch({ channel: 'chrome', headless: true });
             const context = await browser.newContext();
+            context.on('request', request => {
+              try {
+                const media = URL.parse(request.url());
+                if (clickedAt === null || !media || media.origin !== 'https://cdn.littlefox.com' || !/\.m3u8$/i.test(media.pathname)) return;
+                if (!officialPlayer(request.frame().page())) return;
+                report.hlsRequests++;
+                report.clickToHlsRequestMs ??= now() - clickedAt;
+              } catch {}
+            });
             context.on('response', response => {
               try {
                 const media = new URL(response.url());
@@ -42,6 +56,7 @@ jobs:
                 const mime = response.headers()['content-type'] ?? '';
                 if (!/\.m3u8$/i.test(media.pathname) && !/(application|audio)\/(vnd\.apple\.mpegurl|x-mpegurl)/i.test(mime)) return;
                 report.hlsResponses++;
+                if (clickedAt !== null) report.clickToHlsResponseMs ??= now() - clickedAt;
                 report.lastHlsStatus = response.status();
                 if (response.ok()) report.hlsSuccesses++;
               } catch {}
@@ -51,18 +66,22 @@ jobs:
             const html = await catalog.goto('https://www.littlefox.com/en/readers/contents_list_v2/FS0183', {waitUntil:'domcontentloaded',timeout:30000});
             report.catalogHttp = html?.status() ?? null;
             if (!html?.ok()) throw new Error('catalog_http');
-            const row = catalog.locator('[data-fcid="C0013600"][data-idx="16"][data-opendate="20261214"]').filter({hasText:/The Bear.s Roar/i});
+            const row = catalog.locator('dd[data-fcid="C0013600"][data-idx="16"][data-opendate="20261214"]');
             await row.waitFor({state:'visible',timeout:18000});
+            if (!/The Bear.s Roar/i.test(await row.locator('.txt strong').innerText())) throw new Error('wrong_episode');
             report.targetTitleSeen = true;
-            report.stage = 'click_episode';
-            await row.getByText(/The Bear.s Roar/i).first().click({timeout:15000});
-            report.stage = 'official_play_button';
-            const play = catalog.getByText('Play',{exact:true}).filter({visible:true});
-            if (!context.pages().some(officialPlayer)) await play.first().click({timeout:15000});
+            report.stage = 'click_official_episode_play';
+            await row.locator('.picture').hover({timeout:12000});
+            clickedAt = now();
+            const [popup] = await Promise.all([
+              catalog.waitForEvent('popup',{timeout:25000}),
+              row.locator('.btn_play').click({timeout:15000})
+            ]);
+            report.clickToPopupMs = now() - clickedAt;
             report.stage = 'official_player';
-            const waitUntil = Date.now() + 25000;
+            const waitUntil = now() + 25000;
             let player;
-            while (Date.now() < waitUntil && !(player = context.pages().find(officialPlayer))) await new Promise(r=>setTimeout(r,250));
+            while (now() < waitUntil && !(player = officialPlayer(popup) ? popup : null)) await new Promise(r=>setTimeout(r,250));
             if (!player) {
               report.tabs = context.pages().map(p => {
                 const u = URL.parse(p.url());
@@ -96,7 +115,7 @@ jobs:
             }
             report.stage = 'finished';
           } catch (error) {
-            report.errorKind = error?.name === 'TimeoutError' ? 'timeout' : ['player_not_open','catalog_http'].includes(error?.message) ? error.message : 'step_failed';
+            report.errorKind = error?.name === 'TimeoutError' ? 'timeout' : ['player_not_open','catalog_http','wrong_episode'].includes(error?.message) ? error.message : 'step_failed';
           } finally {
             await browser?.close();
           }
