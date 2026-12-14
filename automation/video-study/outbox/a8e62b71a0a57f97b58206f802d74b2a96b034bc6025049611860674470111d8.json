@@ -1,0 +1,813 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a8e62b71a0a57f97b58206f802d74b2a96b034bc6025049611860674470111d8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb82702-ep05",
+      "title_zh": "我都不知道说什么了",
+      "title_en": "I Don't Have the Words",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+      "duration_seconds": 2135,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-82702"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/paonetxd.json",
+        "sha256": "88520685cc9cc3d48f681042290e2df94b92c59bd3a9f3ff498649d7b4f5425a",
+        "count": 15
+      },
+      "zh": {
+        "url": "https://u.pone.rs/dlsfrtuj.json",
+        "sha256": "3ab684aece6613e5f064d0fab9708b73d98976d85cab0fd9665b810007318be7",
+        "count": 15
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a8e62b71a0a57f97b58206f802d74b2a96b034bc6025049611860674470111d8",
+  "course_id": "vs-film-tmdb82702-ep05",
+  "source_sha256": "7a1b0a3fe79f3fd78141ce37034c9a34e185ac6dc50ac680d757cf62e22988e5",
+  "title_zh": "我都不知道说什么了",
+  "title_en": "I Don't Have the Words",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "rescue",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "营救，帮助脱离困境",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "rescuing"
+    },
+    {
+      "id": "w02",
+      "lemma": "unbelievable",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "难以置信的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "Unbelievable"
+    },
+    {
+      "id": "w03",
+      "lemma": "upset",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "心烦或生气的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "upset"
+    },
+    {
+      "id": "w04",
+      "lemma": "frank",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "坦率的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "frank"
+    },
+    {
+      "id": "w05",
+      "lemma": "feral",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "野性的；此处是儿子的夸张说法",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "feral"
+    },
+    {
+      "id": "w06",
+      "lemma": "boring",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "无聊的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "boring"
+    },
+    {
+      "id": "w07",
+      "lemma": "suppose",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "想来、觉得",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "suppose"
+    },
+    {
+      "id": "w08",
+      "lemma": "specific",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "具体的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "specific"
+    },
+    {
+      "id": "w09",
+      "lemma": "words",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "用来表达想法的话",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00015",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "surface": "words"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L5-03",
+      "point_name": "现在完成进行时",
+      "curriculum_point_id": "L5-03",
+      "curriculum_point_name": "现在完成进行时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "have been rescuing 强调一段时间以来持续或反复做的事。",
+      "pattern": "have + been + 动词-ing"
+    },
+    {
+      "point_id": "L2-11",
+      "point_name": "副词",
+      "curriculum_point_id": "L2-11",
+      "curriculum_point_name": "副词",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "at least 引出可肯定的一点，让话的语气缓和。",
+      "pattern": "at least + clause"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "rescue",
+          "zh": "营救，帮助脱离困境"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "upset",
+          "zh": "心烦或生气的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "boring",
+          "zh": "无聊的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "specific",
+          "zh": "具体的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "小嗝嗝说 Unbelievable 时是什么感受？",
+      "options": [
+        {
+          "id": "A",
+          "text": "觉得难以置信"
+        },
+        {
+          "id": "B",
+          "text": "不知道路怎么走"
+        },
+        {
+          "id": "C",
+          "text": "希望马上离开"
+        },
+        {
+          "id": "D",
+          "text": "抱怨母亲太无聊"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "unbelievable 表示眼前发生的事太出乎意料，让他一时难以相信。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "to be frank 在这里意味着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "我要说实话"
+        },
+        {
+          "id": "B",
+          "text": "我突然想起来"
+        },
+        {
+          "id": "C",
+          "text": "换个话题吧"
+        },
+        {
+          "id": "D",
+          "text": "让我听清楚"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "to be frank 是在坦率说出感受之前的提示。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "很得意的"
+        },
+        {
+          "id": "B",
+          "text": "生气或心烦的"
+        },
+        {
+          "id": "C",
+          "text": "受到欢迎的"
+        },
+        {
+          "id": "D",
+          "text": "感觉无聊的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "upset 指不开心、心烦或生气。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "upset",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "receiving"
+        },
+        {
+          "id": "B",
+          "text": "refusing"
+        },
+        {
+          "id": "C",
+          "text": "rescuing"
+        },
+        {
+          "id": "D",
+          "text": "returning"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原声用 rescuing，意思是营救。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You've been rescuing them.",
+        "answer": "rescuing",
+        "start_char": 12,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 2096177,
+        "end_ms": 2098012
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "boiling"
+        },
+        {
+          "id": "B",
+          "text": "pouring"
+        },
+        {
+          "id": "C",
+          "text": "barking"
+        },
+        {
+          "id": "D",
+          "text": "boring"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声是 boring，沃尔卡自嘲至少自己不无聊。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "At least I'm not boring, right?",
+        "answer": "boring",
+        "start_char": 17,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 2119867,
+        "end_ms": 2123454
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I ___ there was one thing he liked about it.",
+      "options": [
+        {
+          "id": "A",
+          "text": "support"
+        },
+        {
+          "id": "B",
+          "text": "suppose"
+        },
+        {
+          "id": "C",
+          "text": "surprise"
+        },
+        {
+          "id": "D",
+          "text": "suggested"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "I suppose 表示‘我想’或‘我觉得’。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "You've been ___ them for years.",
+      "options": [
+        {
+          "id": "A",
+          "text": "rescue"
+        },
+        {
+          "id": "B",
+          "text": "rescued"
+        },
+        {
+          "id": "C",
+          "text": "rescuing"
+        },
+        {
+          "id": "D",
+          "text": "rescues"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "have been 后接动词-ing 表持续动作。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L5-03"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Which phrase means ‘one good thing is’ here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "at first"
+        },
+        {
+          "id": "B",
+          "text": "for now"
+        },
+        {
+          "id": "C",
+          "text": "at least"
+        },
+        {
+          "id": "D",
+          "text": "right away"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "at least 是从复杂的局面里先肯定一点。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L2-11"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "unbelievable：难以置信的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "unbelievable",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "unbelievable",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 unbelievable 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "难以置信的"
+        },
+        {
+          "id": "B",
+          "text": "营救，帮助脱离困境"
+        },
+        {
+          "id": "C",
+          "text": "心烦或生气的"
+        },
+        {
+          "id": "D",
+          "text": "坦率的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "unbelievable：难以置信的。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-82702",
+  "series_id": "film-tmdb82702",
+  "series_title_zh": "驯龙高手2",
+  "series_title_en": "How to Train Your Dragon 2",
+  "episode_number": 5,
+  "segment_start_ms": 2089962,
+  "segment_end_ms": 2134507,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "rescue",
+        "surface": "rescuing",
+        "pos": "v.",
+        "meaning_zh": "营救，帮助脱离困境",
+        "cefr": "B1",
+        "ipa": "/ˈreskjuː/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "unbelievable",
+        "surface": "Unbelievable",
+        "pos": "adj.",
+        "meaning_zh": "难以置信的",
+        "cefr": "B1",
+        "ipa": "/ˌʌnbɪˈliːvəbəl/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "upset",
+        "surface": "upset",
+        "pos": "adj.",
+        "meaning_zh": "心烦或生气的",
+        "cefr": "A2",
+        "ipa": "/ʌpˈset/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "frank",
+        "surface": "frank",
+        "pos": "adj.",
+        "meaning_zh": "坦率的",
+        "cefr": "B2",
+        "ipa": "/fræŋk/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "feral",
+        "surface": "feral",
+        "pos": "adj.",
+        "meaning_zh": "野性的；此处是儿子的夸张说法",
+        "cefr": "C1",
+        "ipa": "/ˈferəl/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "boring",
+        "surface": "boring",
+        "pos": "adj.",
+        "meaning_zh": "无聊的",
+        "cefr": "A1",
+        "ipa": "/ˈbɔːrɪŋ/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "suppose",
+        "surface": "suppose",
+        "pos": "v.",
+        "meaning_zh": "想来、觉得",
+        "cefr": "B1",
+        "ipa": "/səˈpoʊz/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "specific",
+        "surface": "specific",
+        "pos": "adj.",
+        "meaning_zh": "具体的",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "words",
+        "surface": "words",
+        "pos": "n.",
+        "meaning_zh": "用来表达想法的话",
+        "cefr": "A1",
+        "ipa": "/wɜːrdz/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "a bit much",
+        "surface": "a bit much",
+        "school_level": "初中",
+        "explanation_zh": "有点超出一下子能应付的程度。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "get your head around something",
+        "surface": "get my head around",
+        "school_level": "高中",
+        "explanation_zh": "把出人意料或复杂的事情想明白、消化掉。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "to be frank",
+        "surface": "to be frank",
+        "school_level": "初中",
+        "explanation_zh": "说实话；先提示对方接下来要坦率说。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "not every day",
+        "surface": "not every day",
+        "school_level": "初中",
+        "explanation_zh": "表示这种事很少见，不是说每天都发生。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "at least",
+        "surface": "At least",
+        "school_level": "初中",
+        "explanation_zh": "在复杂情况里指出一点还不错的地方。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "I suppose",
+        "surface": "I suppose",
+        "school_level": "初中",
+        "explanation_zh": "不强硬地下结论，表示‘想来是’。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "not have the words",
+        "surface": "I don't have the words",
+        "school_level": "初中",
+        "explanation_zh": "复杂的感受难以用话表达，并不是不知道单词。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在完成时与持续时间",
+        "surface": "you've been for 20 years",
+        "school_level": "初中",
+        "explanation_zh": "have been 配合 for + 一段时间，指过去到现在一直在某地。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "现在完成进行时",
+        "surface": "You've been rescuing",
+        "school_level": "高中",
+        "explanation_zh": "强调救助活动在一段时期内持续或反复发生。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "带否定的确认问句",
+        "surface": "You're not upset",
+        "school_level": "初中",
+        "explanation_zh": "保留陈述语序，靠问句语调表示惊讶并向对方确认。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "不定式作句子评注",
+        "surface": "to be frank",
+        "school_level": "高中",
+        "explanation_zh": "修饰整个说法而非某个动词，说明说话者坦率表态。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "句尾 right? 请求认同",
+        "surface": "boring, right",
+        "school_level": "初中",
+        "explanation_zh": "口语中常用 right? 请对方同意或确认。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
