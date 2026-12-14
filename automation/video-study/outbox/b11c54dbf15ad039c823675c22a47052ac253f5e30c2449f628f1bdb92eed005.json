@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b11c54dbf15ad039c823675c22a47052ac253f5e30c2449f628f1bdb92eed005",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb93456-ep13",
+      "title_zh": "婚礼致辞：一句“打扰一下”，一句“敬你们”",
+      "title_en": "Excuse Me! Giving a Wedding Toast",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+      "duration_seconds": 5373,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-93456"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ygzizknb.json",
+        "sha256": "ef11253c424328f3f29020997a777afbe74e7ff32aa5f57ad4a630796e469bd4",
+        "count": 14
+      },
+      "zh": {
+        "url": "https://u.pone.rs/rzherxum.json",
+        "sha256": "3358a9fd69d739296449b821163a66b1fedf298604280a9cbed90259a541f3b3",
+        "count": 14
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b11c54dbf15ad039c823675c22a47052ac253f5e30c2449f628f1bdb92eed005",
+  "course_id": "vs-film-tmdb93456-ep13",
+  "source_sha256": "34a3c6543c9392aaea25d99f993605c06e99b0cfac788cbf4f7e151d5778823c",
+  "title_zh": "婚礼致辞：一句“打扰一下”，一句“敬你们”",
+  "title_en": "Excuse Me! Giving a Wedding Toast",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "excuse",
+      "cefr": "A2",
+      "pos": "v.",
+      "meaning_zh": "原指原谅；Excuse me 是礼貌地说「打扰一下」",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Excuse"
+    },
+    {
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003",
+      "lemma": "hi",
+      "cefr": "A1",
+      "pos": "interj.",
+      "meaning_zh": "嗨、你好，随意的招呼",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "hi"
+    },
+    {
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "everybody",
+      "cefr": "A1",
+      "pos": "pron.",
+      "meaning_zh": "每个人，向在场的人打招呼时相当于「大家」",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "everybody"
+    },
+    {
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "like",
+      "cefr": "A1",
+      "pos": "v.",
+      "meaning_zh": "would like 在这里委婉表示「想」",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "like"
+    },
+    {
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "toast",
+      "cefr": "A2",
+      "pos": "n.",
+      "meaning_zh": "可指烤面包，也可指庆祝时的祝词；两种意思造成笑点",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "toast"
+    },
+    {
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00011",
+      "lemma": "new",
+      "cefr": "A1",
+      "pos": "adj.",
+      "meaning_zh": "新的；这里表示家庭关系发生变化",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "new"
+    },
+    {
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00011",
+      "lemma": "mom",
+      "cefr": "A1",
+      "pos": "n.",
+      "meaning_zh": "妈妈；美式口语",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "mom"
+    },
+    {
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00014",
+      "lemma": "bride",
+      "cefr": "B1",
+      "pos": "n.",
+      "meaning_zh": "新娘",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "bride"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "pattern": "would like + to + 动词原形",
+      "explanation_zh": "用 would like 来委婉表达意愿。"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "pattern": "动词原形 + 宾语",
+      "explanation_zh": "固定用语 Excuse me 可用来礼貌引起听众注意。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把本集词语与中文意思配对。",
+      "explanation_zh": "场合能帮助选择词义：toast 在厨房和婚礼可能不一样。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w01",
+        "w03",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00005",
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "excuse",
+          "zh": "原谅、打扰用语"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "everybody",
+          "zh": "大家"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "toast",
+          "zh": "烤面包或祝词"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "bride",
+          "zh": "新娘"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "婚礼致辞开头的 Excuse me 用来做什么？",
+      "explanation_zh": "Excuse me 常用于礼貌地引起注意。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客气地请大家注意"
+        },
+        {
+          "id": "B",
+          "text": "告诉大家表演结束"
+        },
+        {
+          "id": "C",
+          "text": "问另一个人住哪里"
+        },
+        {
+          "id": "D",
+          "text": "宣布食物卖完了"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "为什么 make some toast 在婚礼这一刻好笑？",
+      "explanation_zh": "some toast 在 make some toast 里指烤面包；give a toast 才是致祝词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "toast 是新娘的名字"
+        },
+        {
+          "id": "B",
+          "text": "她想致辞，却说成了烤面包"
+        },
+        {
+          "id": "C",
+          "text": "这场婚礼只许说名字"
+        },
+        {
+          "id": "D",
+          "text": "她真的在念面包配方"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集这个词的意思。",
+      "explanation_zh": "bride 指新娘。",
+      "options": [
+        {
+          "id": "A",
+          "text": "同学"
+        },
+        {
+          "id": "B",
+          "text": "听众"
+        },
+        {
+          "id": "C",
+          "text": "新娘"
+        },
+        {
+          "id": "D",
+          "text": "主持人"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bride",
+        "lang": "en-GB"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第1段原声，选出你听到的内容。",
+      "explanation_zh": "原声先说 Excuse me，礼貌地让大家注意。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Follow me."
+        },
+        {
+          "id": "B",
+          "text": "Thank you."
+        },
+        {
+          "id": "C",
+          "text": "I’m sorry."
+        },
+        {
+          "id": "D",
+          "text": "Excuse me."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Excuse me.",
+        "answer": "Excuse me.",
+        "start_char": 0,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 5325151,
+        "end_ms": 5326252
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第2段原声，选出你听到的内容。",
+      "explanation_zh": "原声短祝词以 To 开头。",
+      "options": [
+        {
+          "id": "A",
+          "text": "To the bride and Gru!"
+        },
+        {
+          "id": "B",
+          "text": "Thanks, my friends!"
+        },
+        {
+          "id": "C",
+          "text": "Please welcome Lucy!"
+        },
+        {
+          "id": "D",
+          "text": "Good morning, everyone!"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "To the bride and Gru!",
+        "answer": "To the bride and Gru!",
+        "start_char": 0,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 5369984,
+        "end_ms": 5372118
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：At the party, I'd like to give a ___ to our friend.",
+      "explanation_zh": "give a toast 在这个庆祝场景是致祝词，不是做饭。",
+      "options": [
+        {
+          "id": "A",
+          "text": "bread"
+        },
+        {
+          "id": "B",
+          "text": "toast"
+        },
+        {
+          "id": "C",
+          "text": "bride"
+        },
+        {
+          "id": "D",
+          "text": "everybody"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：I'd like ___ say a few words.",
+      "explanation_zh": "I'd like to 后接动词原形。",
+      "options": [
+        {
+          "id": "A",
+          "text": "for"
+        },
+        {
+          "id": "B",
+          "text": "at"
+        },
+        {
+          "id": "C",
+          "text": "to"
+        },
+        {
+          "id": "D",
+          "text": "and"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Which is a polite imperative used to get attention?",
+      "explanation_zh": "动词 Excuse 开头，请大家先等一下听自己说。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Did you hear me?"
+        },
+        {
+          "id": "B",
+          "text": "The room was quiet."
+        },
+        {
+          "id": "C",
+          "text": "Somebody calls my name."
+        },
+        {
+          "id": "D",
+          "text": "Excuse me."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可做备用题。",
+      "explanation_zh": "toast 既可指烤面包，也可指祝词。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "toast",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "toast",
+        "lang": "en-GB"
+      },
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "在本集里，toast 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "烤面包或祝词"
+        },
+        {
+          "id": "B",
+          "text": "麦克风"
+        },
+        {
+          "id": "C",
+          "text": "派对来宾"
+        },
+        {
+          "id": "D",
+          "text": "欢迎信"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "toast 既可指烤面包，也可指祝词。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-93456",
+  "series_id": "film-tmdb93456",
+  "series_title_zh": "神偷奶爸2",
+  "series_title_en": "Despicable Me 2",
+  "episode_number": 13,
+  "segment_start_ms": 5322705,
+  "segment_end_ms": 5372118,
+  "grammar_reference_version": 1,
+  "reviewNotes": "同一婚礼短致辞原1315–1328，14对5322705–5372118ms；保留不带乐音/唱词标记的儿童朗诵作剧情背景，教学不引用、解释或出题朗诵部分，明确原台词 make some toast 和练习用 give a toast 的区别。止于众人短祝词，不纳入1329开始的真实歌曲、婚礼前粗俗台词或之前危险事件。以礼貌问候、祝词与词义双关作系列收尾。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "interj.",
+        "meaning_zh": "好了；这里是说话人准备开口时的过渡",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Okay"
+      },
+      {
+        "lemma": "excuse",
+        "cefr": "A2",
+        "ipa": "/ɪkˈskjuːz/",
+        "pos": "v.",
+        "meaning_zh": "原指原谅；Excuse me 是礼貌地说「打扰一下」",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Excuse"
+      },
+      {
+        "lemma": "hi",
+        "cefr": "A1",
+        "ipa": "/haɪ/",
+        "pos": "interj.",
+        "meaning_zh": "嗨、你好，随意的招呼",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "hi"
+      },
+      {
+        "lemma": "throat",
+        "cefr": "A2",
+        "ipa": "/θroʊt/",
+        "pos": "n.",
+        "meaning_zh": "喉咙；括号是清嗓子的声音提示，不是说出来的词",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "THROAT"
+      },
+      {
+        "lemma": "everybody",
+        "cefr": "A1",
+        "ipa": "/ˈevribɑːdi/",
+        "pos": "pron.",
+        "meaning_zh": "每个人，向在场的人打招呼时相当于「大家」",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "everybody"
+      },
+      {
+        "lemma": "like",
+        "cefr": "A1",
+        "ipa": "/laɪk/",
+        "pos": "v.",
+        "meaning_zh": "would like 在这里委婉表示「想」",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "like"
+      },
+      {
+        "lemma": "make",
+        "cefr": "A1",
+        "ipa": "/meɪk/",
+        "pos": "v.",
+        "meaning_zh": "这里字面上是制作；make some toast 是「烤点面包」",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "make"
+      },
+      {
+        "lemma": "toast",
+        "cefr": "A2",
+        "ipa": "/toʊst/",
+        "pos": "n.",
+        "meaning_zh": "可指烤面包，也可指庆祝时的祝词；两种意思造成笑点",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "toast"
+      },
+      {
+        "lemma": "new",
+        "cefr": "A1",
+        "ipa": "/nuː/",
+        "pos": "adj.",
+        "meaning_zh": "新的；这里表示家庭关系发生变化",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "new"
+      },
+      {
+        "lemma": "mom",
+        "cefr": "A1",
+        "ipa": "/mɑːm/",
+        "pos": "n.",
+        "meaning_zh": "妈妈；美式口语",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "mom"
+      },
+      {
+        "lemma": "bride",
+        "cefr": "B1",
+        "ipa": "/braɪd/",
+        "pos": "n.",
+        "meaning_zh": "新娘",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "bride"
+      },
+      {
+        "lemma": "to",
+        "cefr": "A1",
+        "ipa": "/tuː/",
+        "pos": "prep.",
+        "meaning_zh": "祝酒时 To 引出受祝福的人或事",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "To"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "excuse me",
+        "school_level": "小学",
+        "explanation_zh": "客气地引起注意，相当于「打扰一下」。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Excuse me."
+      },
+      {
+        "expression": "hi, everybody",
+        "school_level": "小学",
+        "explanation_zh": "向一群人打招呼。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "hi, everybody"
+      },
+      {
+        "expression": "I'd like to",
+        "school_level": "初中",
+        "explanation_zh": "比 I want to 更委婉地说「我想」。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I'd like to"
+      },
+      {
+        "expression": "make some toast",
+        "school_level": "初中",
+        "explanation_zh": "通常是「烤些面包」；片中在婚礼上误用。想说致辞，可以说 give a toast，这是练习表达，不是原片台词。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "make some toast"
+      },
+      {
+        "expression": "to the bride",
+        "school_level": "初中",
+        "explanation_zh": "祝酒时用 To + 人或事来表达祝福。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "To the bride"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "固定礼貌用语的动词原形",
+        "school_level": "小学",
+        "explanation_zh": "Excuse me 看起来以动词原形开头，在这里是礼貌地请求听众注意。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Excuse me"
+      },
+      {
+        "point_name": "I'd 是 I would 的缩写",
+        "school_level": "初中",
+        "explanation_zh": "I'd like to 用于客气地说明接下来想做什么。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I'd like to"
+      },
+      {
+        "point_name": "would like to + 动词原形",
+        "school_level": "初中",
+        "explanation_zh": "to 后面接 make 等原形，说明想做的事。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "I'd like to make"
+      },
+      {
+        "point_name": "some + 不可数食物名词",
+        "school_level": "小学",
+        "explanation_zh": "toast 指烤面包时通常不可数，可以说 some toast。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "some toast"
+      },
+      {
+        "point_name": "to + 名词短语表达祝愿",
+        "school_level": "初中",
+        "explanation_zh": "To the bride and Gru! 在婚礼敬辞中是独立的简短祝词。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "To the bride and Gru"
+      },
+      {
+        "point_name": "and 连接两方",
+        "school_level": "小学",
+        "explanation_zh": "and 把同一祝词中的两位对象连起来。",
+        "cue_ids": [
+          "cue_00014"
+        ],
+        "surface": "the bride and Gru"
+      }
+    ]
+  }
+}
