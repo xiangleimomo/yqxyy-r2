@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c4b5aa585ee0f13a8011c09ef5f348be46b40d443f56f24060993b906671eb20",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb93456-ep03",
+      "title_zh": "你真的觉得好吃吗？",
+      "title_en": "Do You Really Like the Flavor?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+      "duration_seconds": 1203,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-93456"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/jjtflaky.json",
+        "sha256": "96ceb406832518cfb07f33377fc45db8cf6824dec8c64b2786f27edac557ed5c",
+        "count": 5
+      },
+      "zh": {
+        "url": "https://u.pone.rs/mmcbwxub.json",
+        "sha256": "b52c12db40b46166a3c0885da0c2df3a1175d3b9bc3ab6e69a6e1cf1e2d7ef99",
+        "count": 5
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "c4b5aa585ee0f13a8011c09ef5f348be46b40d443f56f24060993b906671eb20",
+  "course_id": "vs-film-tmdb93456-ep03",
+  "source_sha256": "ec68d75e496552d0e9d3ff2e78864e0f6cd592c876c942db277054b4e9d17b27",
+  "title_zh": "你真的觉得好吃吗？",
+  "title_en": "Do You Really Like the Flavor?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "taste",
+      "cefr": "A2",
+      "pos": "v.",
+      "meaning_zh": "尝起来；后面接形容词说明味道",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "tastes"
+    },
+    {
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "good",
+      "cefr": "A1",
+      "pos": "adj.",
+      "meaning_zh": "好的；在这里指好吃",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "good"
+    },
+    {
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "love",
+      "cefr": "A1",
+      "pos": "v.",
+      "meaning_zh": "很喜欢，比 like 语气更强",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "love"
+    },
+    {
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "flavor",
+      "cefr": "B1",
+      "pos": "n.",
+      "meaning_zh": "味道；英式拼写是 flavour",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "flavor"
+    },
+    {
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003",
+      "lemma": "horrible",
+      "cefr": "B1",
+      "pos": "adj.",
+      "meaning_zh": "很糟糕的；这里指难吃",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "horrible"
+    },
+    {
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "make",
+      "cefr": "A1",
+      "pos": "v.",
+      "meaning_zh": "这里和 progress 搭配，表示取得进展",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "making"
+    },
+    {
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "great",
+      "cefr": "A1",
+      "pos": "adj.",
+      "meaning_zh": "很好的；这里强调进展很大",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "great"
+    },
+    {
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "progress",
+      "cefr": "A2",
+      "pos": "n.",
+      "meaning_zh": "进展、进步；这里是不可数名词",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "progress"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "pattern": "be + 动词-ing",
+      "explanation_zh": "这一结构可以表示这段时间正在发展中的情况。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把本集词语与中文意思配对。",
+      "explanation_zh": "注意区分动词 taste 和表示味道的名词 flavor。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w01",
+        "w04",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002",
+        "cue_00003",
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "taste",
+          "zh": "尝起来"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "flavor",
+          "zh": "味道"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "horrible",
+          "zh": "很糟糕的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "progress",
+          "zh": "进展"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "That tastes good! 在评价什么？",
+      "explanation_zh": "taste 在这里引出食物的味道。",
+      "options": [
+        {
+          "id": "A",
+          "text": "味道"
+        },
+        {
+          "id": "B",
+          "text": "颜色"
+        },
+        {
+          "id": "C",
+          "text": "形状"
+        },
+        {
+          "id": "D",
+          "text": "价钱"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "说话人用 horrible 给出了怎样的评价？",
+      "explanation_zh": "horrible 表示很糟糕，情境中指难吃。",
+      "options": [
+        {
+          "id": "A",
+          "text": "还不错"
+        },
+        {
+          "id": "B",
+          "text": "很糟糕"
+        },
+        {
+          "id": "C",
+          "text": "很普通"
+        },
+        {
+          "id": "D",
+          "text": "非常新鲜"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集这个词的意思。",
+      "explanation_zh": "这里的 flavor 是食物的味道。",
+      "options": [
+        {
+          "id": "A",
+          "text": "形状"
+        },
+        {
+          "id": "B",
+          "text": "进度"
+        },
+        {
+          "id": "C",
+          "text": "味道"
+        },
+        {
+          "id": "D",
+          "text": "声音"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "flavor",
+        "lang": "en-GB"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第1段原声，选出你听到的内容。",
+      "explanation_zh": "原声说的是 tastes good。",
+      "options": [
+        {
+          "id": "A",
+          "text": "looks good"
+        },
+        {
+          "id": "B",
+          "text": "smells nice"
+        },
+        {
+          "id": "C",
+          "text": "sounds great"
+        },
+        {
+          "id": "D",
+          "text": "tastes good"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That tastes good!",
+        "answer": "tastes good",
+        "start_char": 5,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 1193344,
+        "end_ms": 1194778
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第2段原声，选出你听到的内容。",
+      "explanation_zh": "原声说的是取得很大进展。",
+      "options": [
+        {
+          "id": "A",
+          "text": "great progress"
+        },
+        {
+          "id": "B",
+          "text": "great practice"
+        },
+        {
+          "id": "C",
+          "text": "good plans"
+        },
+        {
+          "id": "D",
+          "text": "big changes"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh, we're making great progress!",
+        "answer": "great progress",
+        "start_char": 17,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 1200414,
+        "end_ms": 1202540
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：The ice cream has a strong vanilla ___.",
+      "explanation_zh": "vanilla flavor 指香草味。",
+      "options": [
+        {
+          "id": "A",
+          "text": "place"
+        },
+        {
+          "id": "B",
+          "text": "flavor"
+        },
+        {
+          "id": "C",
+          "text": "color"
+        },
+        {
+          "id": "D",
+          "text": "sound"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：We are ___ better at giving feedback.",
+      "explanation_zh": "are 后接 getting，表示正在变得更擅长。",
+      "options": [
+        {
+          "id": "A",
+          "text": "get"
+        },
+        {
+          "id": "B",
+          "text": "gets"
+        },
+        {
+          "id": "C",
+          "text": "getting"
+        },
+        {
+          "id": "D",
+          "text": "got"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Which describes a change happening over time?",
+      "explanation_zh": "are improving 表示正在进步。",
+      "options": [
+        {
+          "id": "A",
+          "text": "We did it yesterday."
+        },
+        {
+          "id": "B",
+          "text": "We finished last year."
+        },
+        {
+          "id": "C",
+          "text": "We will start tomorrow."
+        },
+        {
+          "id": "D",
+          "text": "We are improving."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可做备用题。",
+      "explanation_zh": "flavor 在本集表示味道。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "flavor",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "flavor",
+        "lang": "en-GB"
+      },
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "在本集里，flavor 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "味道"
+        },
+        {
+          "id": "B",
+          "text": "想法"
+        },
+        {
+          "id": "C",
+          "text": "颜色"
+        },
+        {
+          "id": "D",
+          "text": "天气"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "flavor 在本集表示味道。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-93456",
+  "series_id": "film-tmdb93456",
+  "series_title_zh": "神偷奶爸2",
+  "series_title_en": "Despicable Me 2",
+  "episode_number": 3,
+  "segment_start_ms": 1193344,
+  "segment_end_ms": 1202540,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用电影已发布整片绝对轴的284–288五对双语。聚焦口味与询问评价，表情与台词反差作为理解背景，不把不实夸奖设为示范。未纳入之前配方和不适反应，括号动作不是对白。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "taste",
+        "cefr": "A2",
+        "ipa": "/teɪst/",
+        "pos": "v.",
+        "meaning_zh": "尝起来；后面接形容词说明味道",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "tastes"
+      },
+      {
+        "lemma": "good",
+        "cefr": "A1",
+        "ipa": "/ɡʊd/",
+        "pos": "adj.",
+        "meaning_zh": "好的；在这里指好吃",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "good"
+      },
+      {
+        "lemma": "love",
+        "cefr": "A1",
+        "ipa": "/lʌv/",
+        "pos": "v.",
+        "meaning_zh": "很喜欢，比 like 语气更强",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "love"
+      },
+      {
+        "lemma": "flavor",
+        "cefr": "B1",
+        "ipa": "/ˈfleɪvər/",
+        "pos": "n.",
+        "meaning_zh": "味道；英式拼写是 flavour",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "flavor"
+      },
+      {
+        "lemma": "shudder",
+        "cefr": "C1",
+        "ipa": "/ˈʃʌdər/",
+        "pos": "v.",
+        "meaning_zh": "打寒战；括号里是字幕的动作提示，不是台词",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "SHUDDERS"
+      },
+      {
+        "lemma": "horrible",
+        "cefr": "B1",
+        "ipa": "/ˈhɔːrəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "很糟糕的；这里指难吃",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "horrible"
+      },
+      {
+        "lemma": "make",
+        "cefr": "A1",
+        "ipa": "/meɪk/",
+        "pos": "v.",
+        "meaning_zh": "这里和 progress 搭配，表示取得进展",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "making"
+      },
+      {
+        "lemma": "great",
+        "cefr": "A1",
+        "ipa": "/ɡreɪt/",
+        "pos": "adj.",
+        "meaning_zh": "很好的；这里强调进展很大",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "great"
+      },
+      {
+        "lemma": "progress",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːɡres/",
+        "pos": "n.",
+        "meaning_zh": "进展、进步；这里是不可数名词",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "progress"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "taste good",
+        "school_level": "小学",
+        "explanation_zh": "说食物味道好，第三人称单数用 tastes。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "tastes good"
+      },
+      {
+        "expression": "love the flavor of",
+        "school_level": "初中",
+        "explanation_zh": "说明很喜欢某样东西的味道，语气比 like 更强。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "love the flavor of that"
+      },
+      {
+        "expression": "isn't it?",
+        "school_level": "初中",
+        "explanation_zh": "说完自己的判断，再用简短问句请对方确认。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "isn't it"
+      },
+      {
+        "expression": "make great progress",
+        "school_level": "初中",
+        "explanation_zh": "表示取得很大进展；常用 make，不能直译成 do progress。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "making great progress"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "感官系动词 taste 后接形容词",
+        "school_level": "初中",
+        "explanation_zh": "good 说明尝起来是什么样，不是说明品尝的动作做得好。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "tastes good"
+      },
+      {
+        "point_name": "一般现在时第三人称单数",
+        "school_level": "初中",
+        "explanation_zh": "that 指一个食物或样品，后面的 taste 加 s。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "That tastes good"
+      },
+      {
+        "point_name": "the flavor of + 名词或代词",
+        "school_level": "初中",
+        "explanation_zh": "of 后指出是谁或什么东西的味道；这里 that 指刚尝到的东西。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "the flavor of that"
+      },
+      {
+        "point_name": "肯定陈述加否定附加问句",
+        "school_level": "初中",
+        "explanation_zh": "前面是 It is，后面用 isn't it 请对方确认。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "It's horrible, isn't it"
+      },
+      {
+        "point_name": "现在进行时描述正在发展的情况",
+        "school_level": "初中",
+        "explanation_zh": "we're making 表示此时或这段时间正在取得进展，不一定只指说话那一秒。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "we're making great progress"
+      },
+      {
+        "point_name": "不可数名词 progress",
+        "school_level": "初中",
+        "explanation_zh": "说进展一般不加 a，也不在 progress 后加 s。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "great progress"
+      }
+    ]
+  }
+}
