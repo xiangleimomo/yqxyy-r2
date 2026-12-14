@@ -10,6 +10,7 @@ import {
   readPlayer, isEpisodeMatch, verifyPlaylist,
   parseCaptions, textParagraphs, ORIGINAL_TEXT
 } from './core.mjs';
+import {TARGETED_SERIES,isNeroHint,verifyNeroPublicPlayback,verifyNeroOfficialCatalog} from './targeted-hint-access.mjs';
 
 const hintPath=String(process.env.LF_HINT_FILE||'');
 if(!/^automation\/littlefox-daily\/cid-hints\/C\d{7}\.json$/.test(hintPath))
@@ -40,13 +41,14 @@ const get=async(url,init={})=>{
 };
 try{
   const hint=JSON.parse(await fs.readFile(hintPath,'utf8'));
-  if(hint.contentId!==id||hint.seriesId!=='three-kingdoms'||
-     hint.officialSeriesId!=='FS0182'||!Number.isSafeInteger(hint.episodeNumber)||
+  if(hint.contentId!==id||!Object.hasOwn(TARGETED_SERIES,hint.seriesId)||
+     hint.officialSeriesId!==TARGETED_SERIES[hint.seriesId]||!Number.isSafeInteger(hint.episodeNumber)||
      hint.episodeNumber<1||typeof hint.title!=='string'||hint.title.length<3||
      hint.publicationAuthorized!==false||
      (hint.videoUrl&&!/^https:\/\/cdn\.littlefox\.com\/contents_\d+\/hls\/\d+\/[^\s]+\/stream\.m3u8(?:\?.*)?$/.test(hint.videoUrl)))
     throw Error('Unexpected episode or untrusted hint payload; do not publish');
   report.sourceReleaseDate=hint.releaseDate;
+  if(isNeroHint(hint)&&hint.videoUrl)throw Error('Nero C-ID hints must not include a media URL; verify official identity and access first');
   const release={
     seriesId:hint.seriesId,
     title:hint.title,
@@ -59,14 +61,26 @@ try{
   // silently deriving a C-ID from the preceding episode.
   let official=null, catalogError=null;
   try {
-    official=await resolveOfficialSeriesEpisode(release,fetch);
+    official=isNeroHint(hint)?await verifyNeroOfficialCatalog(hint,get):await resolveOfficialSeriesEpisode(release,fetch);
     if(official.seriesEpisodeNumber!==hint.episodeNumber)
-      throw Error('Official FS0182 catalog episode number does not match hint');
+      throw Error('Official series catalog episode number does not match hint');
     if(official.contentId!==id)
-      throw Error('Official FS0182 catalog C-ID mismatch; catalog ID differs from user supplied ID');
+      throw Error('Official series catalog C-ID mismatch; catalog ID differs from user supplied ID');
   } catch(e) {
-    if(!String(e.message||e).includes('Title not found in official series catalog')) throw e;
+    if(isNeroHint(hint)||!String(e.message||e).includes('Title not found in official series catalog')) throw e;
     catalogError=String(e.message||e);
+  }
+  if(isNeroHint(hint)){
+    const access=await verifyNeroPublicPlayback(hint,get);
+    if(!isEpisodeMatch(access.title,hint.title))throw Error('Official Nero title does not match submitted title');
+    if(!access.publicPlayback){
+      report.blockStage='playback_authorization';
+      report.items.push({seriesId:hint.seriesId,officialSeriesId:hint.officialSeriesId,
+        episodeNumber:hint.episodeNumber,contentId:id,title:hint.title,releaseDate:hint.releaseDate,
+        contentIdVerified:true,officialCatalogStatus:'matched',status:'blocked',
+        videoStatus:'requires_authorized_source',sourceArtifact:false});
+      throw Error('Official Nero listing is not marked free. An authorized playback source is required; player and playlist were not requested.');
+    }
   }
   const independentlyVerifiedPlayer=await readPlayer(id,fetch);
   if(!isEpisodeMatch(independentlyVerifiedPlayer.item.cont_title,hint.title))
