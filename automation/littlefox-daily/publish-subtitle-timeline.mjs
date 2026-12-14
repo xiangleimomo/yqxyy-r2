@@ -13,18 +13,27 @@ function contextFrom(m){
   m.publicationAuthorized===true&&m.clientTiming==='vtt_video_time_without_automatic_offset'&&cidOk(m.fc_id)&&
   /^[a-z0-9][a-z0-9-]{0,99}$/.test(m.seriesId??'')&&Number.isSafeInteger(m.episodeNumber)&&m.episodeNumber>=1&&
   m.episodeNumber<=99999,'Invalid reviewed subtitle request');
+ const direct=m.timingPolicy==='official_episode_offset_v1';
+ assert(m.timingPolicy===undefined||direct,'Unsupported subtitle timing policy');
+ assert(m.captionTextPolicy===undefined||m.captionTextPolicy==='lf_markers_v1','Unsupported caption text policy');
+ if(direct){
+  const source=m.officialTiming;
+  assert(m.authorizationPolicy==='owner_approved_official_offset_20261214'&&m.captionTextPolicy==='lf_markers_v1'&&m.cut_start==='0'&&m.trimApproval==null,'Direct offset must have owner authorization and the full-video formula');
+  assert(source?.source==='official_contents_info'&&source.fc_id===m.fc_id&&['title_time','play_time','play_subtime'].every(k=>typeof source[k]==='string'&&source[k]===m[k]),'Official per-episode timing is required');
+  assert([m.activeAssetSha256,m.previousVttSha256,m.targetVttSha256,m.xmlSha256].every(hashOk),'Missing source, baseline or target hash');
+ }else{
  assert(idFields.slice(1,3).every(k=>hashOk(m[k]))&&hashOk(m.previousVttSha256)&&hashOk(m.targetVttSha256)&&hashOk(m.xmlSha256),'Missing exact SHA256 pins');
  assert(m.playbackReview?.method==='actual_platform_audio_three_points'&&m.playbackReview?.samples?.length===3&&
   m.playbackReview.samples.every((s,i)=>s.position===['start','middle','end'][i]&&s.result==='matched'&&
    Number.isFinite(s.videoSeconds)&&s.videoSeconds>=0&&(i===0||s.videoSeconds>m.playbackReview.samples[i-1].videoSeconds)),'Missing three actual playback checks');
- assert(m.captionTextPolicy===undefined||m.captionTextPolicy==='lf_markers_v1','Unsupported caption text policy');
  const trim=m.cut_start==='0'?null:m.trimApproval;
  assert(trim===null?(m.officialAssetSha256===m.activeAssetSha256):
   trim?.kind==='exact_authorized_trim'&&trim.fc_id===m.fc_id&&trim.sourceAssetSha256===m.officialAssetSha256&&
   trim.targetAssetSha256===m.activeAssetSha256&&trim.cut_start===m.cut_start&&trim.reviewStatus==='verified'&&m.officialAssetSha256!==m.activeAssetSha256,
   'Unmatched or undocumented playback asset');
+ }
  assert(!Object.keys(m).some(k=>/url|token|password|secret/i.test(k)),'Do not put URLs or credentials in review manifests');
- return Object.fromEntries(idFields.map(k=>[k,m[k]]));
+ return {...Object.fromEntries(idFields.map(k=>[k,m[k]])),timingPolicy:direct?'official_episode_offset_v1':'verified_playback_asset'};
 }
 export async function applySubtitleTimeline({m,store,http=fetch,publish=false,allowPublish=false,now=new Date()}){
  const ctx=contextFrom(m), base='data/'+m.seriesId+'/', file=String(m.episodeNumber).padStart(3,'0')+'.vtt', key=base+'subtitles/'+file;
@@ -35,6 +44,7 @@ export async function applySubtitleTimeline({m,store,http=fetch,publish=false,al
  assert(hits.length===1&&Number(hits[0].episodeId)===m.episodeNumber&&(hits[0].sourceContentId||hits[0].storyBook?.contentId)===m.fc_id&&
   (!hits[0].sourceContentId||!hits[0].storyBook?.contentId||hits[0].sourceContentId===hits[0].storyBook.contentId),'Episode identity conflict');
  const episode=hits[0];
+ if(ctx.timingPolicy==='official_episode_offset_v1')assert(!episode.subtitleTracks?.englishChinese&&!episode.subtitleTracks?.chinese,'Existing bilingual tracks require a coordinated timeline update');
  assert(episode.modules?.watch===true&&episode.video?.source==='hls'&&typeof episode.video.hlsUrl==='string'&&
   sha(new URL(episode.video.hlsUrl).href)===m.activeAssetSha256&&!episode.video.subtitleUrl,'Target is not the reviewed HLS/VTT pair');
  // Official native Caption XML is public. Only its known host and exact C-ID may be fetched.
@@ -44,7 +54,7 @@ export async function applySubtitleTimeline({m,store,http=fetch,publish=false,al
  const work=deriveTimedTrack({rawXml:xml,context:ctx,parseOfficialXML:x=>parseCaptions(x).map(c=>({startMs:Math.round(c.start*1000),endMs:Math.round(c.end*1000),text:c.text}))});
  const vtt=serializeTimedVtt(work.cues,{legacyMarkers:m.captionTextPolicy===undefined});assert(sha(vtt)===m.targetVttSha256,'Candidate does not match reviewed VTT');
  const before=await store.get(key);assert(before,'Current VTT missing');
- const output={seriesId:m.seriesId,episodeId:m.episodeNumber,contentId:m.fc_id,key,subtitleSha256:m.targetVttSha256,originalXmlSha256:m.xmlSha256,offsetSeconds:work.record.offsetSeconds,cueCount:work.cues.length};
+ const output={seriesId:m.seriesId,episodeId:m.episodeNumber,contentId:m.fc_id,key,subtitleSha256:m.targetVttSha256,originalXmlSha256:m.xmlSha256,offsetSeconds:work.record.offsetSeconds,cueCount:work.cues.length,timingPolicy:ctx.timingPolicy};
  if(sha(before.text)===m.targetVttSha256)return {...output,status:'subtitle_already_aligned_verified'};
  assert(sha(before.text)===m.previousVttSha256,'Existing VTT changed outside the review');
  if(!publish)return {...output,status:'subtitle_timeline_dry_run_passed'};
@@ -132,4 +142,5 @@ export async function publishReviewedSubtitleBatch({ids,env=process.env}){
  console.log('LF_SUBTITLE_TIMELINE_BATCH '+JSON.stringify(report));
  if(report.status!=='subtitle_timeline_batch_verified')throw Error(report.error||'Some independently recorded subtitle items failed');
 }
+
 
