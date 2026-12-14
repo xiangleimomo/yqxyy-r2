@@ -7,6 +7,9 @@ const readSources=new Set([...allowed].filter(x=>!['custom-learning-material','u
 const cidRE=/^C\d{7}$/,slugRE=/^[a-z0-9][a-z0-9-]+$/;
 const norm=s=>String(s).normalize('NFKC').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim().toLowerCase();
 const plain=(s,n)=>typeof s==='string'&&s.trim().length>0&&s.length<=n&&!/[<>\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(s);
+// Keep the visible original question/choice text; discard only complete
+// official italics runs. Every other tag still fails the plain-text check.
+const visible=s=>typeof s==='string'?s.replace(/<i>([^<>]+)<\/i>/gi,'$1'):s;
 const canonical=o=>Array.isArray(o)?o.map(canonical):o&&typeof o==='object'?Object.fromEntries(Object.keys(o).sort().map(k=>[k,canonical(o[k])])):o;
 const hash=s=>createHash('sha256').update(s).digest('hex');
 export const digest=o=>hash(JSON.stringify(canonical(o)));
@@ -16,12 +19,12 @@ export function official(raw,cid){
  const a=raw.question;
  assert(Array.isArray(a)&&a.length>=1&&a.length<=20&&Number(raw.num_question)===a.length&&Number(raw.quiz_cnt)===a.length,'Wrong question count');
  const questions=a.map((q,i)=>{
-  const ex=q.example;
-  assert(Number(q.no)===i+1&&plain(q.text,1200)&&Array.isArray(ex)&&ex.length>=2&&ex.length<=6&&Number(q.num_example)===ex.length&&Number(raw.exam_cnt)===ex.length,'Invalid question/options');
-  assert(new Set(ex.map(o=>norm(o.text))).size===ex.length,'Duplicate choice');
-  const options=ex.map((o,j)=>{assert(Number(o.no)===j+1&&plain(o.text,1200),'Invalid options order/text');return {key:'ABCDEF'[j],text:o.text}});
+  const ex=q.example, question=visible(q.text);
+  assert(Number(q.no)===i+1&&plain(question,1200)&&Array.isArray(ex)&&ex.length>=2&&ex.length<=6&&Number(q.num_example)===ex.length&&Number(raw.exam_cnt)===ex.length,'Invalid question/options');
+  assert(new Set(ex.map(o=>norm(visible(o.text)))).size===ex.length,'Duplicate choice');
+  const options=ex.map((o,j)=>{const text=visible(o.text);assert(Number(o.no)===j+1&&plain(text,1200),'Invalid options order/text');return {key:'ABCDEF'[j],text}});
   const n=Number(q.correct_no);assert(Number.isInteger(n)&&n>0&&n<=ex.length,'Invalid answer');
-  return {question:q.text,options,answer:'ABCDEF'[n-1]};
+  return {question,options,answer:'ABCDEF'[n-1]};
  });
  assert(new Set(questions.map(q=>norm(q.question))).size===questions.length,'Duplicate question');
  return {cid,quizId:String(raw.quiz_id),seriesTitle:raw.fc_name,title:raw.fc_title,episode:String(raw.fc_srv_sub_seq??''),...(plain(raw.fc_sub_name,250)?{subseries:raw.fc_sub_name}:{}),questions};
