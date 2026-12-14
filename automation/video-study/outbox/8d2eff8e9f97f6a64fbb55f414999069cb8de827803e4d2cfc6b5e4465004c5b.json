@@ -1,0 +1,1602 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "8d2eff8e9f97f6a64fbb55f414999069cb8de827803e4d2cfc6b5e4465004c5b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p836",
+      "title_zh": "为什么三位数乘1001会重复两遍？",
+      "title_en": "Why Does Multiplying a Three-Digit Number by 1001 Repeat Its Digits?",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 328,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=836",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 836
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/agzhmnbd.json",
+        "sha256": "8a5de7cea4ee896c558c4ee68c84b0a8433ce36cef759d40390111e49b139d00",
+        "count": 77
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yebsjzaz.json",
+        "sha256": "009cb4a86ee0942c3c29dffd11fd4f3215f73fb6cfbee98963d0e3ccd279b4fb",
+        "count": 78
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "8d2eff8e9f97f6a64fbb55f414999069cb8de827803e4d2cfc6b5e4465004c5b",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p836",
+  "source_sha256": "cec0a489da66e620309dbe5a8bc8c8f127f6a46a2ad8542c2279b3c926f91d6b",
+  "title_zh": "为什么三位数乘1001会重复两遍？",
+  "title_en": "Why Does Multiplying a Three-Digit Number by 1001 Repeat Its Digits?",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "symbol",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "符号",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "symbols"
+    },
+    {
+      "id": "w02",
+      "lemma": "digit",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "数字中的一个数位符号，如 3 本身",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "digits"
+    },
+    {
+      "id": "w03",
+      "lemma": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "反复出现的形式或规律",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00039",
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "surface": "patterns"
+    },
+    {
+      "id": "w04",
+      "lemma": "divisible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "可以整除的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00044",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "surface": "divisible"
+    },
+    {
+      "id": "w05",
+      "lemma": "multiple",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "倍数",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00049",
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "surface": "multiple"
+    },
+    {
+      "id": "w06",
+      "lemma": "prime",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "质数的，能被1和自身整除且大于1",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "prime"
+    },
+    {
+      "id": "w07",
+      "lemma": "multiply",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "乘，相乘",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "multiplying"
+    },
+    {
+      "id": "w08",
+      "lemma": "equal",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "相等的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00064",
+      "cue_ids": [
+        "cue_00064"
+      ],
+      "surface": "equal"
+    },
+    {
+      "id": "w09",
+      "lemma": "sum",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "两数相加所得的和",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00066",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "surface": "sum"
+    },
+    {
+      "id": "w10",
+      "lemma": "product",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "乘法的积，不是商品",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00069",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "surface": "product"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "explanation_zh": "must 说明要满足的数学条件。",
+      "pattern": "must + 动词原形"
+    },
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "explanation_zh": "that 从句表示联系不同数字的规律。",
+      "pattern": "名词 + that + 定语从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w05",
+        "w09",
+        "w10"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "digit",
+          "zh": "数字中的一个数位符号，如 3 本身"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "multiple",
+          "zh": "倍数"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "sum",
+          "zh": "两数相加所得的和"
+        },
+        {
+          "id": "p4",
+          "word_id": "w10",
+          "en": "product",
+          "zh": "乘法的积，不是商品"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "7、11、13 的最小公倍数是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "1001"
+        },
+        {
+          "id": "B",
+          "text": "1000"
+        },
+        {
+          "id": "C",
+          "text": "77"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "三个数是互不相同的质数，因此最小公倍数是三者的积1001。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "divisible by 7 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "乘以7后正好等于1"
+        },
+        {
+          "id": "B",
+          "text": "被7除后余数是0"
+        },
+        {
+          "id": "C",
+          "text": "数中一定有数字7"
+        },
+        {
+          "id": "D",
+          "text": "正好比7大一倍"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "divisible by 指可以被某数整除。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "和"
+        },
+        {
+          "id": "B",
+          "text": "余数"
+        },
+        {
+          "id": "C",
+          "text": "积"
+        },
+        {
+          "id": "D",
+          "text": "差"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "product 是乘法算出的积。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "product",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "largest single digit"
+        },
+        {
+          "id": "B",
+          "text": "smallest odd number"
+        },
+        {
+          "id": "C",
+          "text": "first repeated symbol"
+        },
+        {
+          "id": "D",
+          "text": "common multiple"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声用 least common multiple 称呼最小公倍数。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "will give us their least\ncommon multiple: 1001.",
+        "answer": "common multiple",
+        "start_char": 25,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 184050,
+        "end_ms": 188550
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "peculiar pattern"
+        },
+        {
+          "id": "B",
+          "text": "large rectangle"
+        },
+        {
+          "id": "C",
+          "text": "asymmetric design"
+        },
+        {
+          "id": "D",
+          "text": "new calculation"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原话说 peculiar pattern，指一种奇特的规律。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It’s a peculiar pattern.",
+        "answer": "peculiar pattern",
+        "start_char": 7,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 213600,
+        "end_ms": 215410
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：The ___ of 300 and 42 is 342.",
+      "options": [
+        {
+          "id": "A",
+          "text": "product"
+        },
+        {
+          "id": "B",
+          "text": "sum"
+        },
+        {
+          "id": "C",
+          "text": "digit"
+        },
+        {
+          "id": "D",
+          "text": "pattern"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "两个数加起来得到和，用 sum。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：The number must ___ divisible by both 3 and 5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "is"
+        },
+        {
+          "id": "B",
+          "text": "being"
+        },
+        {
+          "id": "C",
+          "text": "be"
+        },
+        {
+          "id": "D",
+          "text": "been"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "must 后用动词原形 be。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Find a rule ___ explains both examples.",
+      "options": [
+        {
+          "id": "A",
+          "text": "when"
+        },
+        {
+          "id": "B",
+          "text": "because"
+        },
+        {
+          "id": "C",
+          "text": "where"
+        },
+        {
+          "id": "D",
+          "text": "that"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "that 引导定语从句，说明是什么规律。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "pattern：反复出现的形式或规律。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "pattern",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "pattern",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 pattern 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "反复出现的形式或规律"
+        },
+        {
+          "id": "B",
+          "text": "符号"
+        },
+        {
+          "id": "C",
+          "text": "数字中的一个数位符号，如 3 本身"
+        },
+        {
+          "id": "D",
+          "text": "可以整除的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "pattern：反复出现的形式或规律。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00001": "这是一个以虚构海上城市为背景的数学谜题，",
+    "cue_00002": "故事用海怪索取珍珠来引出等分规则，",
+    "cue_00003": "地点是虚构的浮城阿特兰塔尔提卡。",
+    "cue_00004": "故事中的你原本不信传说，",
+    "cue_00005": "直到出现了七名虚构的海怪领主。",
+    "cue_00006": "于是故事提出了分配珍珠的问题。",
+    "cue_00007": "每名领主下面有十名角色，",
+    "cue_00008": "而每名角色再带十二名伙伴。",
+    "cue_00009": "这里的角色层级只用来引出分组人数。",
+    "cue_00010": "先回想传说所给的分组规则。",
+    "cue_00011": "在故事里，居民要把一箱珍珠按规定分配，",
+    "cue_00012": "重点是每次都能分成相等的整份。",
+    "cue_00013": "珍珠必须能被\n所有利维坦神兽均分。",
+    "cue_00014": "而每条神兽将它所得的\n分为十一等份，自留一份，",
+    "cue_00015": "其余的分给十只北海巨怪。",
+    "cue_00016": "每只北海巨怪又将\n它的所得分为十三等份，",
+    "cue_00017": "自留一份，\n其余的分给十二只蟹卒。",
+    "cue_00018": "不能把同一层的份数分得不一样，也不能有余数。",
+    "cue_00019": "若有余数，这组数量就不合题意。",
+    "cue_00020": "接着看用于解题的箱子和符号。",
+    "cue_00021": "你赶紧跑去藏宝阁，\n找到了五只大宝箱，",
+    "cue_00022": "每个箱子里装有特定数额的珍珠，",
+    "cue_00023": "这正是祖先们为今天准备的。",
+    "cue_00024": "每个藏宝箱的铭牌上都刻着数字，\n代表所装的珍珠数量。",
+    "cue_00025": "但不巧的是，祖先的数字\n是一千年前的古文字，",
+    "cue_00026": "如今时过境迁，",
+    "cue_00027": "而你不认得这些古老的数字。",
+    "cue_00028": "箱子里的珍珠成百上千，\n根本没有再次清点的时间。",
+    "cue_00029": "其中只有一箱的数量符合题设。",
+    "cue_00030": "其余的选项至少有一层不能整除。",
+    "cue_00031": "你要如何选择呢？",
+    "cue_00032": "[ 若要自己找到答案，就暂停一下视频 ]",
+    "cue_00033": "[ 答案 3 秒后揭晓 ]",
+    "cue_00034": "[ 答案 2 秒后揭晓 ]",
+    "cue_00035": "[ 答案 1 秒后揭晓 ]",
+    "cue_00036": "单凭这些条件，无法把整套虚构数字符号逐一解译出来。",
+    "cue_00037": "但还是有一线希望，",
+    "cue_00038": "因为那些符号包含着另一类信息：",
+    "cue_00039": "规律。",
+    "cue_00040": "如果我们能找到\n相对应阿拉伯数字的规律，",
+    "cue_00041": "就能选出正确的箱子。",
+    "cue_00042": "我们先来总结一下已知的信息。",
+    "cue_00043": "满足这三层分配规则的珍珠总数，",
+    "cue_00044": "必须同时被7、11和13整除。",
+    "cue_00045": "与其随机地试不同的数字，",
+    "cue_00046": "不如来研究一下\n这些数字的特性，",
+    "cue_00047": "并找到它们共有的模式。",
+    "cue_00048": "能被 7、11、和 13 整除，",
+    "cue_00049": "说明这个数字必须\n同时是 7、11、和 13 的倍数，",
+    "cue_00050": "7、11、13是三个互不相同的质数，相乘即可得到",
+    "cue_00051": "它们的最小公倍数：7×11×13=1001。",
+    "cue_00052": "这个信息非常重要，",
+    "cue_00053": "于是符合条件的珍珠总数",
+    "cue_00054": "一定是1001的倍数。",
+    "cue_00055": "让我们来试一试\n用它乘以一个三位数，",
+    "cue_00056": "看看能得到怎样的结果。",
+    "cue_00057": "用 861 乘以 1001，\n我们得到了 861861，",
+    "cue_00058": "我们找到了所有数组\n共有的规律。",
+    "cue_00059": "它们都有一个特定模式。",
+    "cue_00060": "为什么用任意一个三位数乘以 1001，",
+    "cue_00061": "得到的结果从左到右读就是该三位数",
+    "cue_00062": "重复了两次？",
+    "cue_00063": "分解这个乘式就能找到答案。",
+    "cue_00064": "1001 乘以未知数 X 等于\n1000 X + X 。",
+    "cue_00065": "例如，725 乘 1000 是 725000 ，\n725 乘 1 是 725，",
+    "cue_00066": "所以，725 乘 1001 就是\n两个数字总和：725725。",
+    "cue_00067": "我们可以把 725\n换成任意一个三位数。",
+    "cue_00068": "随机选择一个三位数，",
+    "cue_00069": "乘积等于这个三位数乘1000后，再加原来的三位数一次。",
+    "cue_00070": "因此，即使你看不懂\n宝箱上的古数字，",
+    "cue_00071": "六位数中首尾三位相同，就可写成1001乘这个三位数。",
+    "cue_00072": "许多问题是同一个道理。\n面对抽象而神秘的表象时，",
+    "cue_00073": "套入一个具体的例子，\n能帮助我们洞察事物背后的规律。",
+    "cue_00074": "故事里，选到符合整除条件的一箱，谜题就解决了。",
+    "cue_00075": "故事用「一千年后再回来」收尾。",
+    "cue_00076": "本题可迁移的办法是把复杂条件拆开，",
+    "cue_00077": "用例子找到规律，再用算式检验。"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 836,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定数学与非威胁的源字幕。原 EN 绝对轴保留，原 ZH 对照后校订课堂说明。虚构场景不讲威胁和服从，只讲等分、三个不同质数的最小公倍数、把乘1001拆成乘1000再加回。程序穷举100至999核三位数格式，未声称验证画面箱子顺序。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "split",
+        "cefr": "A2",
+        "ipa": "/splɪt/",
+        "pos": "v.",
+        "meaning_zh": "分开、分成几份",
+        "surface": "split",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "equally",
+        "cefr": "B1",
+        "ipa": "/ˈiːkwəli/",
+        "pos": "adv.",
+        "meaning_zh": "等量地",
+        "surface": "equally",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "divide",
+        "cefr": "A2",
+        "ipa": "/dɪˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "分配，或作除法",
+        "surface": "divide",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "share",
+        "cefr": "A2",
+        "ipa": "/ʃer/",
+        "pos": "n.",
+        "meaning_zh": "分得的一部分",
+        "surface": "share",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "pile",
+        "cefr": "A2",
+        "ipa": "/paɪl/",
+        "pos": "n.",
+        "meaning_zh": "一堆",
+        "surface": "piles",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "distribute",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrɪbjuːt/",
+        "pos": "v.",
+        "meaning_zh": "分发、分配",
+        "surface": "distributing",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "unequal",
+        "cefr": "B1",
+        "ipa": "/ʌnˈiːkwəl/",
+        "pos": "adj.",
+        "meaning_zh": "不相等的",
+        "surface": "unequal",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "leftover",
+        "cefr": "B1",
+        "ipa": "/ˈleftˌoʊvər/",
+        "pos": "adj.",
+        "meaning_zh": "剩下的，在本课指除后余下的",
+        "surface": "leftover",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "chest",
+        "cefr": "A2",
+        "ipa": "/tʃest/",
+        "pos": "n.",
+        "meaning_zh": "大箱子，不是身体的胸部",
+        "surface": "chests",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "precisely",
+        "cefr": "B2",
+        "ipa": "/prɪˈsaɪsli/",
+        "pos": "adv.",
+        "meaning_zh": "精确地",
+        "surface": "precisely",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "purpose",
+        "cefr": "B1",
+        "ipa": "/ˈpɜːrpəs/",
+        "pos": "n.",
+        "meaning_zh": "目的、用途",
+        "surface": "purpose",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "bear",
+        "cefr": "B2",
+        "ipa": "/ber/",
+        "pos": "v.",
+        "meaning_zh": "带有、标有",
+        "surface": "bears",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "symbol",
+        "cefr": "A2",
+        "ipa": "/ˈsɪmbəl/",
+        "pos": "n.",
+        "meaning_zh": "符号",
+        "surface": "symbols",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "digit",
+        "cefr": "B1",
+        "ipa": "/ˈdɪdʒɪt/",
+        "pos": "n.",
+        "meaning_zh": "数字中的一个数位符号，如 3 本身",
+        "surface": "digits",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "recount",
+        "cefr": "B2",
+        "ipa": "/ˌriːˈkaʊnt/",
+        "pos": "v.",
+        "meaning_zh": "重新数一遍",
+        "surface": "recount",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "decode",
+        "cefr": "B2",
+        "ipa": "/ˌdiːˈkoʊd/",
+        "pos": "v.",
+        "meaning_zh": "解读原来不认识的符号",
+        "surface": "decode",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "numeral",
+        "cefr": "B2",
+        "ipa": "/ˈnuːmərəl/",
+        "pos": "n.",
+        "meaning_zh": "表示数值的符号或写法",
+        "surface": "numeral",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "pattern",
+        "cefr": "A2",
+        "ipa": "/ˈpætərn/",
+        "pos": "n.",
+        "meaning_zh": "反复出现的形式或规律",
+        "surface": "patterns",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "matching",
+        "cefr": "B1",
+        "ipa": "/ˈmætʃɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "能对应上的",
+        "surface": "matching",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "pick",
+        "cefr": "A1",
+        "ipa": "/pɪk/",
+        "pos": "v.",
+        "meaning_zh": "选出",
+        "surface": "pick",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "quantity",
+        "cefr": "B1",
+        "ipa": "/ˈkwɑːntəti/",
+        "pos": "n.",
+        "meaning_zh": "数量",
+        "surface": "quantity",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "divisible",
+        "cefr": "B2",
+        "ipa": "/dɪˈvɪzəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可以整除的",
+        "surface": "divisible",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "random",
+        "cefr": "B1",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "随机的，未按规律选择的",
+        "surface": "random",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "examine",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈzæmɪn/",
+        "pos": "v.",
+        "meaning_zh": "仔细查看",
+        "surface": "examine",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "property",
+        "cefr": "B2",
+        "ipa": "/ˈprɑːpərti/",
+        "pos": "n.",
+        "meaning_zh": "性质，不是财产",
+        "surface": "property",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "unite",
+        "cefr": "B2",
+        "ipa": "/juˈnaɪt/",
+        "pos": "v.",
+        "meaning_zh": "把不同事物联系起来",
+        "surface": "unite",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "multiple",
+        "cefr": "B2",
+        "ipa": "/ˈmʌltɪpəl/",
+        "pos": "n.",
+        "meaning_zh": "倍数",
+        "surface": "multiple",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "prime",
+        "cefr": "B2",
+        "ipa": "/praɪm/",
+        "pos": "adj.",
+        "meaning_zh": "质数的，能被1和自身整除且大于1",
+        "surface": "prime",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "multiply",
+        "cefr": "B1",
+        "ipa": "/ˈmʌltɪplaɪ/",
+        "pos": "v.",
+        "meaning_zh": "乘，相乘",
+        "surface": "multiplying",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "least",
+        "cefr": "A2",
+        "ipa": "/liːst/",
+        "pos": "adj.",
+        "meaning_zh": "最小的",
+        "surface": "least",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "common",
+        "cefr": "A2",
+        "ipa": "/ˈkɑːmən/",
+        "pos": "adj.",
+        "meaning_zh": "共同的",
+        "surface": "common",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "viable",
+        "cefr": "C1",
+        "ipa": "/ˈvaɪəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可行的，满足要求的",
+        "surface": "viable",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "similar",
+        "cefr": "A2",
+        "ipa": "/ˈsɪmələr/",
+        "pos": "adj.",
+        "meaning_zh": "相似的",
+        "surface": "similar",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "peculiar",
+        "cefr": "B2",
+        "ipa": "/pɪˈkjuːliər/",
+        "pos": "adj.",
+        "meaning_zh": "奇特的",
+        "surface": "peculiar",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "copy",
+        "cefr": "A2",
+        "ipa": "/ˈkɑːpi/",
+        "pos": "n.",
+        "meaning_zh": "相同的一份；本课指重复的数字组",
+        "surface": "copies",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "multiplication",
+        "cefr": "B1",
+        "ipa": "/ˌmʌltəplɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "乘法",
+        "surface": "multiplication",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "equal",
+        "cefr": "A2",
+        "ipa": "/ˈiːkwəl/",
+        "pos": "adj.",
+        "meaning_zh": "相等的",
+        "surface": "equal",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "sum",
+        "cefr": "B1",
+        "ipa": "/sʌm/",
+        "pos": "n.",
+        "meaning_zh": "两数相加所得的和",
+        "surface": "sum",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "product",
+        "cefr": "B1",
+        "ipa": "/ˈprɑːdʌkt/",
+        "pos": "n.",
+        "meaning_zh": "乘法的积，不是商品",
+        "surface": "product",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "represent",
+        "cefr": "B1",
+        "ipa": "/ˌreprɪˈzent/",
+        "pos": "v.",
+        "meaning_zh": "表示，代表",
+        "surface": "represents",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "concrete",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːŋkriːt/",
+        "pos": "adj.",
+        "meaning_zh": "具体的，不是抽象的",
+        "surface": "concrete",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "intuition",
+        "cefr": "C1",
+        "ipa": "/ˌɪntuˈɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "从观察或经验形成的直觉",
+        "surface": "intuition",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "abstract",
+        "cefr": "B2",
+        "ipa": "/ˈæbstrækt/",
+        "pos": "adj.",
+        "meaning_zh": "抽象的，不易直接观察的",
+        "surface": "abstract",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "split equally between",
+        "school_level": "初中",
+        "explanation_zh": "在几组之间等分。",
+        "surface": "split equally between",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "divide into equal piles",
+        "school_level": "初中",
+        "explanation_zh": "分成若干等量的堆，整除时没有剩余。",
+        "surface": "divide its share into 11 equal piles",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "a precisely counted number",
+        "school_level": "高中",
+        "explanation_zh": "一个经过精确计数的数量。",
+        "surface": "a precisely counted number",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "use symbols to write digits",
+        "school_level": "初中",
+        "explanation_zh": "用一套可书写的符号记录数位。",
+        "surface": "used to write digits",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "how to read",
+        "school_level": "小学",
+        "explanation_zh": "怎样读，这是一个要解决的小问题。",
+        "surface": "how to read the ancient numbers",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "there isn't enough information",
+        "school_level": "初中",
+        "explanation_zh": "信息不足，不能把每个古代符号都解出来。",
+        "surface": "There isn’t enough information",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "find a matching pattern",
+        "school_level": "初中",
+        "explanation_zh": "找出彼此能够对应的重复形式。",
+        "surface": "find a matching pattern",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "take stock of",
+        "school_level": "高中",
+        "explanation_zh": "先把已经掌握的条件梳理一遍。",
+        "surface": "take stock of what we know",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "be divisible by",
+        "school_level": "高中",
+        "explanation_zh": "可以被某数整除，余数为零。",
+        "surface": "divisible by 7, 11, and 13",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "at random",
+        "school_level": "初中",
+        "explanation_zh": "随机地；解题时不一定要一个个乱猜。",
+        "surface": "at random",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "have this property",
+        "school_level": "初中",
+        "explanation_zh": "具有前面说的数学性质。",
+        "surface": "have this property",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "be a multiple of",
+        "school_level": "高中",
+        "explanation_zh": "是某数的倍数，例如12是3的倍数。",
+        "surface": "a multiple of 7, 11, and 13",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "multiply them together",
+        "school_level": "初中",
+        "explanation_zh": "把这些数相乘。",
+        "surface": "multiplying them together",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "least common multiple",
+        "school_level": "高中",
+        "explanation_zh": "所有正的公倍数中最小的一个。",
+        "surface": "least common multiple",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "a useful starting place",
+        "school_level": "初中",
+        "explanation_zh": "有帮助的起点，此处是最小公倍数。",
+        "surface": "a useful starting place",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "multiply by a number",
+        "school_level": "初中",
+        "explanation_zh": "把一个数乘以另一个数。",
+        "surface": "multiplying it by a three digit number",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "get a feel for",
+        "school_level": "高中",
+        "explanation_zh": "通过试例子先建立直观感受。",
+        "surface": "get a feel for what we might get",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "end up giving",
+        "school_level": "初中",
+        "explanation_zh": "最终得到的结果是。",
+        "surface": "end up giving you two copies",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "one after the other",
+        "school_level": "初中",
+        "explanation_zh": "一个紧跟一个，这里是两组相同的三位数字。",
+        "surface": "one after the other",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "break down the problem",
+        "school_level": "初中",
+        "explanation_zh": "把复杂问题拆成更容易理解的部分。",
+        "surface": "Breaking down the multiplication problem",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "be equal to",
+        "school_level": "小学",
+        "explanation_zh": "等于，用来把两种写法联系起来。",
+        "surface": "is equal to",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "the sum of",
+        "school_level": "初中",
+        "explanation_zh": "两个或多个数相加所得的和。",
+        "surface": "the sum of those two numbers",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "give you an intuition",
+        "school_level": "高中",
+        "explanation_zh": "在试过具体例子后帮助你形成直观理解。",
+        "surface": "give you an intuition",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "at first",
+        "school_level": "小学",
+        "explanation_zh": "一开始，初看。",
+        "surface": "at first",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "would be 加过去分词",
+        "school_level": "高中",
+        "explanation_zh": "表示在题设条件下将被怎样分开。",
+        "surface": "would be split equally",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "would 加动词原形叙述题设",
+        "school_level": "初中",
+        "explanation_zh": "divide 用原形，描述题目规则而非现实制度。",
+        "surface": "would then divide its share",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "each 加现在分词补充内容",
+        "school_level": "高中",
+        "explanation_zh": "each containing 补充说明各箱分别装着什么。",
+        "surface": "each containing a precisely counted number",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "how many 引出间接问句",
+        "school_level": "初中",
+        "explanation_zh": "how many pearls it contains 保留陈述语序，说明数量。",
+        "surface": "how many pearls it contains",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "省略宾语关系词的定语从句",
+        "school_level": "高中",
+        "explanation_zh": "they used to write digits 修饰前面的 symbols，used 在此是实义动词「使用」。",
+        "surface": "the symbols they used to write digits",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "there is not enough 加不可数名词",
+        "school_level": "初中",
+        "explanation_zh": "information 是不可数名词，用 isn't。",
+        "surface": "There isn’t enough information",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "if 引出可检验条件",
+        "school_level": "初中",
+        "explanation_zh": "如果能找出模式，才有下一条的选择办法。",
+        "surface": "If we can find a matching pattern",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "can still 加原形",
+        "school_level": "小学",
+        "explanation_zh": "仍然能做某事，pick 用原形。",
+        "surface": "we can still pick",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "what 名词性从句作介词宾语",
+        "school_level": "高中",
+        "explanation_zh": "what we know 表示已知内容，整体作 of 的宾语。",
+        "surface": "of what we know",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "must be 表数学上的必要性",
+        "school_level": "初中",
+        "explanation_zh": "数值要满足整除约束，而非给人的命令。",
+        "surface": "must be divisible",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "rather than + doing",
+        "school_level": "高中",
+        "explanation_zh": "表示选择先分析规律，而不是随机试数。",
+        "surface": "Rather than trying out numbers",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "ones 代替复数 numbers",
+        "school_level": "初中",
+        "explanation_zh": "ones 指具备某性质的那些数，避免重复名词。",
+        "surface": "ones that have this property",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "that 定语从句修饰 patterns",
+        "school_level": "高中",
+        "explanation_zh": "that unite them 说明找的是把各例子联系起来的规律。",
+        "surface": "patterns that unite them",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "高中",
+        "explanation_zh": "Being divisible by…整体作下一条 means 的主语。",
+        "surface": "Being divisible by 7, 11, and 13",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "must be + 名词短语",
+        "school_level": "初中",
+        "explanation_zh": "表示这是题目条件所迫的结论，后面用 a multiple。",
+        "surface": "must be a multiple",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "so 连接条件与结果",
+        "school_level": "初中",
+        "explanation_zh": "它们是不同的质数，因此其积就是最小公倍数，说明见下一条。",
+        "surface": "all prime, so multiplying them together",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "point_name": "Let's 加原形引出共同探索",
+        "school_level": "小学",
+        "explanation_zh": "let’s 后用 try 原形。",
+        "surface": "Let’s try multiplying",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "just to 说明小目标",
+        "school_level": "初中",
+        "explanation_zh": "不定式引出做这一步的目的：先看看可能出现什么。",
+        "surface": "just to get a feel",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "end up 加动名词",
+        "school_level": "初中",
+        "explanation_zh": "用 giving 来说最终产生的结果。",
+        "surface": "end up giving",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "过去分词说明排列方式",
+        "school_level": "高中",
+        "explanation_zh": "written 指两组数字被写成什么样。",
+        "surface": "written one after the other",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "any 加单数名词表任意",
+        "school_level": "初中",
+        "explanation_zh": "any number x 指任意被代入的数。",
+        "surface": "any number x",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "point_name": "there’s nothing special about",
+        "school_level": "初中",
+        "explanation_zh": "说明选725只是为了举例，换别的三位数也能成立。",
+        "surface": "there’s nothing special about",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "even though 引出真实让步条件",
+        "school_level": "初中",
+        "explanation_zh": "虽然不会读符号，仍可以根据重复形式判断。",
+        "surface": "Even though you don’t know",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "may 加动词原形",
+        "school_level": "初中",
+        "explanation_zh": "may look 说明初看可能抽象，尝试后未必如此。",
+        "surface": "may at first look abstract and mysterious",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ]
+  }
+}
