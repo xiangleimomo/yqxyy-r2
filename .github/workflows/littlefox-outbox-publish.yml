@@ -7,11 +7,12 @@ on:
       - 'automation/littlefox-daily/publish-request.json'
       - 'automation/littlefox-daily/outbox/C*.json'
       - 'automation/littlefox-daily/video-supplements/C*.json'
+      - 'automation/littlefox-daily/subtitle-supplements/C*.json'
   workflow_dispatch:
     inputs:
       operation:
         type: choice
-        options: [course, video_supplement, legacy_request]
+        options: [course, video_supplement, subtitle_timeline, legacy_request]
         default: course
       content_id:
         description: 'Exact C-ID (required except legacy_request)'
@@ -53,7 +54,8 @@ jobs:
       - name: Check safe no-AI outbox publisher syntax
         run: |
           node --check automation/littlefox-daily/publish-outbox.mjs
-          node --test automation/littlefox-daily/deferred-media.test.mjs
+          node --check automation/littlefox-daily/publish-subtitle-timeline.mjs
+          node --test automation/littlefox-daily/deferred-media.test.mjs automation/littlefox-daily/subtitle-timeline.test.mjs
       - name: Verify official sources and publish only on explicit request
         id: publish
         continue-on-error: true
@@ -76,7 +78,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add automation/littlefox-daily/publish-reports/
             if ! git diff --cached --quiet; then
-              git commit -m 'data(littlefox): reviewed-outbox R2 report'
+              git commit -m 'data(littlefox): reviewed-outbox R2 report [skip netlify]'
               git push origin HEAD:main
             fi
           fi
