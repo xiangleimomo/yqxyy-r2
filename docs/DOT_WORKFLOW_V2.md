@@ -111,3 +111,5 @@ Dot 是 Little Fox 工作日增量的唯一任务负责人，负责发现更新�
 源代码参考：[官方字幕时间换算](https://res.littlefox.com/static/player_h5/js/VideoSubtitlePlayer.js)、[官方 Skip 与播放参数](https://res.littlefox.com/static/player_h5/js/player_h5.js)。
 
 **历史重新处理与替换。** 用户确认所有已有 Little Fox 播放字幕（含人工对轴版本）都从同集官方原始 XML 重新计算，不沿用旧偏移，也不因曾人工处理而从队列排除。《三国演义》第16集试发已由用户确认正确（2026-12-14）。后续扩展到所有 Little Fox 已有播放字幕，由 Dot 逐集核对版本、片头和视频裁剪，实播质检后直接分批替换，不再等用户逐集验收。缺原始素材、无可用播放源或视频版本尚未核对的单独登记，其他剧集继续推进。发布只替换站内使用的 VTT，原 XML 不动，旧 VTT 按哈希备份，其它课程资源与学习记录不动。审核清单位于 `automation/littlefox-daily/subtitle-supplements/Cxxxxxxx.json`，沿用同一 Little Fox Reviewed Outbox Actions 的 `subtitle_timeline` 模式；手动触发默认 dry-run，只有新增且明确审核通过的清单才自动正式发布。发布器校验三个实播点、现行视频指纹、原始 XML/线上旧稿/候选 VTT 三个哈希、条件写入及读回。已手动调过旧版延迟的个人设备，试播时把字幕延迟重置为 `0.0s`，以免个人补偿和新版字幕重复叠加。
+
+**字幕文本及中文轨。** 播放用 VTT 去除官方格式残码 `[n@`、`[n3@`、`[i@…@i]` 等，保留正文、标点与有效字幕提示，官方原始 XML 不改动。历史替换清单使用 `captionTextPolicy: "lf_markers_v1"`。中文字幕以完成校准的英文字幕分句和毫秒时间为唯一主轴，先核对同集对照译文与英文原稿，按英文每条拆分或合并中文、复核人物和上下文；不按译文行号硬套、不用中文反改英文。原英文轨独立保留；网站双语沿用已有 `subtitleTracks.englishChinese` 约定，轨道读回与客户端验收后才标记上线。
