@@ -1,0 +1,930 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1e1548267db46287bfb6132ea2815b074c05c898c062af53a9ff8dee7ed69e3d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep26",
+      "title_zh": "我会错过游戏吗？",
+      "title_en": "Will I Miss the Game?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 3162,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/umsagyxp.json",
+        "sha256": "cdfe32b42545701ab18432436ff9832a95a01f91c4af343e219475f93a914745",
+        "count": 12
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eghqsmli.json",
+        "sha256": "57068e80a9c679d62f5fe6ede4f4dc22220f61086a9b9bd7660dbb15216753f5",
+        "count": 12
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1e1548267db46287bfb6132ea2815b074c05c898c062af53a9ff8dee7ed69e3d",
+  "course_id": "vs-film-tmdb1084244-ep26",
+  "source_sha256": "936eeafeb9bdbd47c7adc8742a55640398c194428d95c98ee532022f96873162",
+  "title_zh": "我会错过游戏吗？",
+  "title_en": "Will I Miss the Game?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "work",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "正常运行；这里不是去上班",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "working"
+    },
+    {
+      "id": "w02",
+      "lemma": "miss",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "错过，这里指赶不上游戏",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "missing"
+    },
+    {
+      "id": "w03",
+      "lemma": "play",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "玩；it 指前一句提到的游戏",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "play"
+    },
+    {
+      "id": "w04",
+      "lemma": "morning",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "早晨",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "morning"
+    },
+    {
+      "id": "w05",
+      "lemma": "okay",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "没事，情况还好",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "okay"
+    },
+    {
+      "id": "w06",
+      "lemma": "wait",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "等待",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "wait"
+    },
+    {
+      "id": "w07",
+      "lemma": "charge",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "充电；在这里指设备获得电量",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "charge"
+    },
+    {
+      "id": "w08",
+      "lemma": "game",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "游戏，在这里指邦妮担心错过的那一局",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "game"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "Lily’s 是 Lily is，not working 表示眼下没法运行。",
+      "pattern": "主语 + be + not + 动词-ing"
+    },
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "play 和 every morning 描述每天的习惯，不是正在玩。",
+      "pattern": "主语 + 动词 + every morning"
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "can’t 后面跟 miss 原形。",
+      "pattern": "主语 + can’t + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对白里的意思。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "work",
+          "zh": "正常运行；这里不是去上班"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "play",
+          "zh": "玩；it 指前一句提到的游戏"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "morning",
+          "zh": "早晨"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "wait",
+          "zh": "等待"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Lily’s not working! 这里的 working 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在工作岗位上班"
+        },
+        {
+          "id": "B",
+          "text": "设备正常运行"
+        },
+        {
+          "id": "C",
+          "text": "轮到莉莉玩"
+        },
+        {
+          "id": "D",
+          "text": "在给游戏取名"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Lily 是邦妮称呼的设备；她说 not working，意思是设备现在用不了。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "邦妮为什么说 miss the game？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她想念游戏设计师"
+        },
+        {
+          "id": "B",
+          "text": "她不记得游戏名字"
+        },
+        {
+          "id": "C",
+          "text": "她怕赶不上那一局"
+        },
+        {
+          "id": "D",
+          "text": "她想取消游戏"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "邦妮想参加朋友们玩的游戏，担心设备还没准备好会赶不上。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给设备充电"
+        },
+        {
+          "id": "B",
+          "text": "跟朋友打招呼"
+        },
+        {
+          "id": "C",
+          "text": "玩一局游戏"
+        },
+        {
+          "id": "D",
+          "text": "等到明天"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "爸爸说等它充上电即可，所以 charge 在这里是充电，不是收费。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "charge",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "night"
+        },
+        {
+          "id": "B",
+          "text": "morning"
+        },
+        {
+          "id": "C",
+          "text": "weekend"
+        },
+        {
+          "id": "D",
+          "text": "afternoon"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声是 every morning：她们每天早上都会玩。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Kara, Chelsea and Heidi\nplay it every morning.",
+        "answer": "morning",
+        "start_char": 38,
+        "end_char": 45
+      },
+      "clip": {
+        "start_ms": 3150625,
+        "end_ms": 3152957
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "play"
+        },
+        {
+          "id": "B",
+          "text": "go"
+        },
+        {
+          "id": "C",
+          "text": "wait"
+        },
+        {
+          "id": "D",
+          "text": "stop"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "爸爸说 We just need to wait，表示眼下只需要等一等。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We just need to wait for it to charge.",
+        "answer": "wait",
+        "start_char": 16,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 3156250,
+        "end_ms": 3157624
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全邦妮的话：I can't _____ it, Dad!",
+      "options": [
+        {
+          "id": "A",
+          "text": "charge"
+        },
+        {
+          "id": "B",
+          "text": "play"
+        },
+        {
+          "id": "C",
+          "text": "work"
+        },
+        {
+          "id": "D",
+          "text": "miss"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "邦妮说的是“我不能错过”，而不是“不能玩这个游戏”。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "在 Lily’s not working! 中，Lily’s 可展开成什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lily has"
+        },
+        {
+          "id": "B",
+          "text": "Lily is"
+        },
+        {
+          "id": "C",
+          "text": "Lily was"
+        },
+        {
+          "id": "D",
+          "text": "Lily does"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "is 和 working 构成现在进行时，not 表否定。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "为什么三个人“每天早上玩”在字幕里用 play？",
+      "options": [
+        {
+          "id": "A",
+          "text": "发生在昨天，用了过去式"
+        },
+        {
+          "id": "B",
+          "text": "三个人正在玩，省略助动词"
+        },
+        {
+          "id": "C",
+          "text": "这是习惯，用一般现在时"
+        },
+        {
+          "id": "D",
+          "text": "说话人在要求她们玩"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "every morning 指每天重复发生的事，主语是三个人，用 play。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "game：游戏，在这里指邦妮担心错过的那一局。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "game",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "game",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 game 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "游戏，在这里指邦妮担心错过的那一局"
+        },
+        {
+          "id": "B",
+          "text": "正常运行；这里不是去上班"
+        },
+        {
+          "id": "C",
+          "text": "错过，这里指赶不上游戏"
+        },
+        {
+          "id": "D",
+          "text": "玩；it 指前一句提到的游戏"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "game：游戏，在这里指邦妮担心错过的那一局。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 26,
+  "segment_start_ms": 3136500,
+  "segment_end_ms": 3161957,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "yawn",
+        "cefr": "A2",
+        "ipa": "/jɔːn/",
+        "pos": "v.",
+        "meaning_zh": "打哈欠",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "yawns"
+      },
+      {
+        "lemma": "sigh",
+        "cefr": "B1",
+        "ipa": "/saɪ/",
+        "pos": "v.",
+        "meaning_zh": "叹气；此处是声音提示",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "sighs"
+      },
+      {
+        "lemma": "work",
+        "cefr": "A1",
+        "ipa": "/wɝːk/",
+        "pos": "v.",
+        "meaning_zh": "正常运行；这里不是去上班",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "working"
+      },
+      {
+        "lemma": "miss",
+        "cefr": "A2",
+        "ipa": "/mɪs/",
+        "pos": "v.",
+        "meaning_zh": "错过，这里指赶不上游戏",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "missing"
+      },
+      {
+        "lemma": "play",
+        "cefr": "A1",
+        "ipa": "/pleɪ/",
+        "pos": "v.",
+        "meaning_zh": "玩；it 指前一句提到的游戏",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "play"
+      },
+      {
+        "lemma": "every",
+        "cefr": "A1",
+        "ipa": "/ˈevri/",
+        "pos": "det.",
+        "meaning_zh": "每个，每一次；用于表示频率",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "every"
+      },
+      {
+        "lemma": "morning",
+        "cefr": "A1",
+        "ipa": "/ˈmɔːrnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "早晨",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "morning"
+      },
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "adj.",
+        "meaning_zh": "没事，情况还好",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "okay"
+      },
+      {
+        "lemma": "plug",
+        "cefr": "B1",
+        "ipa": "/plʌɡ/",
+        "pos": "v.",
+        "meaning_zh": "插上电源；本处描述已发生的事",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "plugged"
+      },
+      {
+        "lemma": "need",
+        "cefr": "A1",
+        "ipa": "/niːd/",
+        "pos": "v.",
+        "meaning_zh": "需要",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "need"
+      },
+      {
+        "lemma": "wait",
+        "cefr": "A1",
+        "ipa": "/weɪt/",
+        "pos": "v.",
+        "meaning_zh": "等待",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "wait"
+      },
+      {
+        "lemma": "charge",
+        "cefr": "B1",
+        "ipa": "/tʃɑːrdʒ/",
+        "pos": "v.",
+        "meaning_zh": "充电；在这里指设备获得电量",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "charge"
+      },
+      {
+        "lemma": "game",
+        "cefr": "A1",
+        "ipa": "/ɡeɪm/",
+        "pos": "n.",
+        "meaning_zh": "游戏，在这里指邦妮担心错过的那一局",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "game"
+      },
+      {
+        "lemma": "sweetie",
+        "cefr": "B1",
+        "ipa": "/ˈswiːti/",
+        "pos": "n.",
+        "meaning_zh": "宝贝，是这里父亲对孩子的称呼",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "Sweetie"
+      },
+      {
+        "lemma": "nothing",
+        "cefr": "A2",
+        "ipa": "/ˈnʌθɪŋ/",
+        "pos": "pron.",
+        "meaning_zh": "没有任何东西或任何事；此处指没什么可做的",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "nothing"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "What is it?",
+        "school_level": "小学",
+        "explanation_zh": "怎么了？这是在回应邦妮叫爸爸，询问发生了什么，而不是指某样东西的名字。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "What is it?"
+      },
+      {
+        "expression": "Lily's not working!",
+        "school_level": "小学",
+        "explanation_zh": "莉莉不能用了！not working 说的是设备目前不能正常使用。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Lily's not working!"
+      },
+      {
+        "expression": "I'm missing Turtle Tag!",
+        "school_level": "初中",
+        "explanation_zh": "我赶不上《乌龟抓人》了！miss 在这里说没能赶上，不是“想念”。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "I'm missing Turtle Tag!"
+      },
+      {
+        "expression": "every morning",
+        "school_level": "小学",
+        "explanation_zh": "每天早上。every 后接单数名词 morning 表示习惯发生的时间。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "every morning"
+      },
+      {
+        "expression": "I can't miss it",
+        "school_level": "小学",
+        "explanation_zh": "我可不能错过。it 指前面提到的游戏。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "I can't miss it"
+      },
+      {
+        "expression": "It's okay.",
+        "school_level": "小学",
+        "explanation_zh": "没事。父亲用这句话安慰邦妮，而不是在回应别人道歉。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "It's okay."
+      },
+      {
+        "expression": "plugged it back in",
+        "school_level": "初中",
+        "explanation_zh": "把电源插回去了。back 表示恢复到原来的连接状态。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "plugged it back in"
+      },
+      {
+        "expression": "wait for it to charge",
+        "school_level": "初中",
+        "explanation_zh": "等它充上电。wait for + 对象 + to do 表示等某人或某物做某事。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "wait for it to charge"
+      },
+      {
+        "expression": "miss the game",
+        "school_level": "小学",
+        "explanation_zh": "错过这场游戏。miss 后直接接没赶上的活动。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "miss the game"
+      },
+      {
+        "expression": "for now",
+        "school_level": "初中",
+        "explanation_zh": "目前，暂时。限定没别的办法只针对眼下。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "for now"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "'s + not + -ing 表示现状",
+        "school_level": "初中",
+        "explanation_zh": "Lily's 是 Lily is；not working 说明眼下不能正常运行。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "Lily's not working!"
+      },
+      {
+        "point_name": "一般现在时表达经常发生的事",
+        "school_level": "小学",
+        "explanation_zh": "主语是三个人，动词用 play；every morning 说明是一种日常习惯。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "play it every morning."
+      },
+      {
+        "point_name": "情态动词 can’t 后跟原形",
+        "school_level": "小学",
+        "explanation_zh": "can 加 not 构成否定缩写 can’t，后面用原形 miss。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "I can't miss it"
+      },
+      {
+        "point_name": "过去式说明刚才完成的动作",
+        "school_level": "初中",
+        "explanation_zh": "plugged 是 plug 的过去式，爸爸说明这个动作已经完成。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "plugged it back in."
+      },
+      {
+        "point_name": "need to 后跟动词原形",
+        "school_level": "小学",
+        "explanation_zh": "need to wait 表示“需要等”；just 在此表示“只要”。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "just need to wait"
+      },
+      {
+        "point_name": "for + 对象 + to do 表示正在等的事",
+        "school_level": "初中",
+        "explanation_zh": "it 是 charge 的动作主体，wait for it to charge 不是“等着自己去充电”。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "wait for it to charge"
+      },
+      {
+        "point_name": "gonna 是 going to 的口语形式",
+        "school_level": "初中",
+        "explanation_zh": "gonna 不用于正式书面语；邦妮用它预测自己会错过这场游戏。",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "I'm gonna miss the game!"
+      },
+      {
+        "point_name": "there is nothing + 从句",
+        "school_level": "初中",
+        "explanation_zh": "we can do 修饰 nothing，意思是没有别的事可做。",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "nothing\nwe can do for now."
+      }
+    ]
+  }
+}
