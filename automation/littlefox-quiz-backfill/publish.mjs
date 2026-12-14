@@ -77,7 +77,7 @@ async function main(){
  const url=k=>endpoint.href.replace(/\/+$/,'')+'/'+encodeURIComponent(env.R2_BUCKET)+'/'+k.split('/').map(encodeURIComponent).join('/');
  const base='data/'+m.seriesId+'/',key=base+'quiz.json';
  const req=(k,o)=>aws.fetch(url(k),{...o,redirect:'error',signal:AbortSignal.timeout(25000)});
- const get=async k=>{const r=await req(k);assert(r.ok,'R2 read failed '+k+' HTTP '+r.status);return {text:await r.text(),etag:r.headers.get('etag')}};
+ const get=async k=>{const r=await req(k);assert(r.ok,'R2 read failed '+k+' HTTP '+r.status);return {text:await r.text(),etag:r.headers.get('etag'),modified:r.headers.get('last-modified')}};
  const put=async(k,body,h)=>{const r=await req(k,{method:'PUT',body,headers:{'content-type':'application/json; charset=utf-8',...h},aws:{allHeaders:true}});assert(r.ok,'R2 conditional write failed '+k+' HTTP '+r.status)};
  const [old,ep,reads]=await Promise.all([get(key),get(base+'episodes.json'),get(base+'reading-lessons.json')]);
  const raw={};for(const row of m.rows){assert(!raw[row.cid],'Duplicate C-ID');raw[row.cid]=await fetchQuiz(row.cid);if(m.rows.length>1)await new Promise(r=>setTimeout(r,700))}
@@ -100,15 +100,24 @@ async function main(){
  const rawHeadTag=head.headers.get('etag');
  const strong=s=>{
   const tag=String(s??'').trim();
-  if(/^"[0-9a-f]{16,128}(?:-\d+)?"$/i.test(tag))return tag;
-  if(/^[0-9a-f]{16,128}(?:-\d+)?$/i.test(tag))return '"'+tag+'"';
+  if (/^W\//i.test(tag)) return null;
+  if (/^"[!#-~]{1,192}"$/.test(tag)&&!tag.includes(','))return tag;
+  if (/^[A-Za-z0-9._:-]{1,192}$/.test(tag))return '"'+tag+'"';
   return null;
  };
  const etag=strong(fresh.etag),headTag=strong(rawHeadTag);
- // HEAD and GET may differ in quoting; when HEAD has no ETag, use the signed GET's value.
- console.log('LF_QUIZ_PRECONDITION '+JSON.stringify({sameBody:true,getTag:etag?'strong':fresh.etag?'unsupported':'absent',headTag:headTag?'strong':rawHeadTag?'unsupported':'absent',headMatchesGet:headTag===etag,headTagPresent:!!rawHeadTag,getQuote:!!fresh.etag?.startsWith('"')}));
- assert(etag&&(!rawHeadTag||headTag===etag),'Strong ETag disagreement');
- await put(key,body,{'If-Match':etag});
+ const last=head.headers.get('last-modified'), stamp=Date.parse(last??'');
+ const dateConsistent=Boolean(last&&last===fresh.modified&&last===old.modified&&Number.isFinite(stamp)&&Date.now()-stamp>=5000);
+ let condition;
+ if(etag&&(!rawHeadTag||headTag===etag)) condition={'If-Match':etag};
+ else if(dateConsistent) {
+  // Standard atomic R2 date condition. Requiring a generation at least 5s old
+  // prevents an intervening write after these reads from sharing its second.
+  condition={'If-Unmodified-Since':last};
+ }
+ console.log('LF_QUIZ_PRECONDITION '+JSON.stringify({sameBody:true,getTag:etag?'strong':/^W\//i.test(fresh.etag??'')?'weak':fresh.etag?'unsupported':'absent',headMatchesGet:headTag===etag,dateConsistent,condition:condition?Object.keys(condition)[0]:'none'}));
+ assert(condition,'No safe R2 precondition: neither a matching strong ETag nor matching older Last-Modified');
+ await put(key,body,condition);
  const post=await get(key);assert.equal(hash(post.text),hash(body),'Post-write readback differs');
  report.status='published_verified';report.quizSha256=hash(post.text);report.backup=backup;await finish();
 }
