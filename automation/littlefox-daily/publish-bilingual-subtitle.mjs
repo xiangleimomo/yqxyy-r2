@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFile,writeFile} from 'node:fs/promises';
 import {bilingualTextParagraphs,ORIGINAL_TEXT,TRANSLATED_TEXT} from './core.mjs';
 import {buildStore} from './publish-subtitle-timeline.mjs';
+import {isReviewedDefaultHls,alignTk11OfficialRows} from './three-kingdoms-subtitle-routing.mjs';
 
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const hashOK=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
@@ -63,11 +64,11 @@ export async function applyReviewedBilingual({m,store,http=fetch,publish=false,a
  const hits=episodes.filter(e=>e.episodeId===m.episodeNumber||e.sourceContentId===m.fc_id||e.storyBook?.contentId===m.fc_id);
  assert(hits.length===1&&hits[0].episodeId===m.episodeNumber&&(hits[0].sourceContentId||hits[0].storyBook?.contentId)===m.fc_id&&
   (!hits[0].sourceContentId||!hits[0].storyBook?.contentId||hits[0].sourceContentId===hits[0].storyBook.contentId)&&
-  hits[0].modules?.watch===true&&hits[0].video?.source==='hls'&&!hits[0].video?.subtitleUrl,'Unexpected playback/caption route');
+  isReviewedDefaultHls(m,hits[0],true),'Unexpected playback/caption route');
  const ep=hits[0], oldTracks=ep.subtitleTracks||{};
  assert((!oldTracks.english||oldTracks.english===enUrl)&&(!oldTracks.englishChinese||oldTracks.englishChinese===biUrl)&&(!oldTracks.chinese||oldTracks.chinese===zhUrl),'Existing track mapping differs');
  const [org,trans]=await Promise.all([getOfficialText(http,ORIGINAL_TEXT(m.fc_id)),getOfficialText(http,TRANSLATED_TEXT(m.fc_id))]);
- const rows=bilingualTextParagraphs(org,trans);
+ const rows=m.translationProfile===undefined?bilingualTextParagraphs(org,trans):alignTk11OfficialRows(m,org,trans);
  assert.equal(sha(JSON.stringify(rows)),m.translationRowsSha256,'Official bilingual text changed');
  const out=buildBilingualVtts(en.text,rows,m.cuts);
  assert.equal(sha(out.zh),m.chineseSha256,'Reviewed Chinese VTT changed');

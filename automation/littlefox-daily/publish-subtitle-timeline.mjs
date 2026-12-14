@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile,writeFile} from 'node:fs/promises';
 import {parseCaptions} from './core.mjs';
+import {isReviewedDefaultHls} from './three-kingdoms-subtitle-routing.mjs';
 import {deriveTimedTrack,serializeTimedVtt} from './subtitle-timeline.mjs';
 const sha=s=>createHash('sha256').update(s).digest('hex');
 const hashOk=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);
@@ -45,8 +46,8 @@ export async function applySubtitleTimeline({m,store,http=fetch,publish=false,al
   (!hits[0].sourceContentId||!hits[0].storyBook?.contentId||hits[0].sourceContentId===hits[0].storyBook.contentId),'Episode identity conflict');
  const episode=hits[0];
  if(ctx.timingPolicy==='official_episode_offset_v1')assert(!episode.subtitleTracks?.englishChinese&&!episode.subtitleTracks?.chinese,'Existing bilingual tracks require a coordinated timeline update');
- assert(episode.modules?.watch===true&&episode.video?.source==='hls'&&typeof episode.video.hlsUrl==='string'&&
-  sha(new URL(episode.video.hlsUrl).href)===m.activeAssetSha256&&!episode.video.subtitleUrl,'Target is not the reviewed HLS/VTT pair');
+ assert(isReviewedDefaultHls(m,episode,ctx.timingPolicy==='official_episode_offset_v1')&&
+  sha(new URL(episode.video.hlsUrl).href)===m.activeAssetSha256,'Target is not the reviewed HLS/VTT pair');
  // Official native Caption XML is public. Only its known host and exact C-ID may be fetched.
  const raw=await http('https://cdn.littlefox.com/contents/caption/'+m.fc_id+'.xml',{redirect:'error',signal:AbortSignal.timeout(18000)});
  assert(raw.ok,'Official Caption XML unavailable');const xml=await raw.text();assert(sha(xml)===m.xmlSha256,'Official XML changed');

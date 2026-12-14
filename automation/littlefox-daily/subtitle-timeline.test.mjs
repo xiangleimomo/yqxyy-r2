@@ -42,3 +42,18 @@ assert.equal(normalizeLittleFoxVttText('A[n@B[n3@C â€” [doors open]'), 'A B C â€
 const r={startMs:15083,endMs:16860,text:noisy};
 assert.ok(serializeTimedVtt([r]).includes('00:00:15.083 --> 00:00:16.860\n'+clean));
 assert.ok(serializeTimedVtt([r],{legacyMarkers:true}).includes(noisy));
+
+import {isReviewedDefaultHls,legacyLabelRoute} from './three-kingdoms-subtitle-routing.mjs';
+{
+ const m={seriesId:'three-kingdoms',episodeNumber:1,fc_id:'C0013397',routePolicy:legacyLabelRoute};
+ const en={modules:{watch:true},video:{source:'bilibili',hlsUrl:'https://example.test/valid.m3u8'}};
+ const hidden={modules:{watch:false},video:{source:'direct-mp4',hlsUrl:'https://example.test/valid.m3u8'}};
+ assert(isReviewedDefaultHls(m,en,true));
+ assert(!isReviewedDefaultHls(m,en,false));
+ assert(!isReviewedDefaultHls({...m,seriesId:'other-series'},en,true));
+ assert(!isReviewedDefaultHls({...m,fc_id:'C0013398'},en,true));
+ assert(!isReviewedDefaultHls(m,{...en,video:{...en.video,subtitleUrl:'/custom.vtt'}},true));
+ assert(!isReviewedDefaultHls(m,{...en,video:{...en.video,hlsUrl:'https://example.test/embed'}},true));
+ assert(isReviewedDefaultHls({...m,episodeNumber:7,fc_id:'C0013403'},hidden,true));
+ assert(!isReviewedDefaultHls({...m,episodeNumber:7,fc_id:'C0013403'},{...hidden,modules:{watch:true}},true));
+}
