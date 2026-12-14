@@ -24,7 +24,7 @@ export function official(raw,cid){
   return {question:q.text,options,answer:'ABCDEF'[n-1]};
  });
  assert(new Set(questions.map(q=>norm(q.question))).size===questions.length,'Duplicate question');
- return {cid,quizId:String(raw.quiz_id),seriesTitle:raw.fc_name,title:raw.fc_title,episode:String(raw.fc_srv_sub_seq??''),questions};
+ return {cid,quizId:String(raw.quiz_id),seriesTitle:raw.fc_name,title:raw.fc_title,episode:String(raw.fc_srv_sub_seq??''),...(plain(raw.fc_sub_name,250)?{subseries:raw.fc_sub_name}:{}),questions};
 }
 function checkManifest(m){
  assert(m?.schemaVersion===1&&m.authorization==='Sentinel_1dfa4226b5348191991fd96bed5c8f27'&&m.reviewStatus==='approved','Unreviewed batch');
@@ -39,7 +39,11 @@ export function rewrite(catalog,episodes,readings,m,raw){
   assert(Number.isSafeInteger(id)&&id>0&&cidRE.test(cid)&&ep.length===1&&episodes.filter(e=>e.sourceContentId===cid).length===1,'Ambiguous live identity');
   const old=catalog[id],read=readings[id],s=official(raw[cid],cid);
   assert(norm(s.seriesTitle)===norm(row.officialSeries)&&norm(s.title)===norm(row.officialTitle),'Official series or title changed');
-  assert(s.episode===String(ep[0].officialEpisodeNumber??id),'Official ordinal mismatch');
+  if(s.subseries){
+   assert(plain(row.officialSubseries,250)&&norm(row.officialSubseries)===norm(s.subseries)&&
+    /^\d+$/.test(s.episode)&&Number(s.episode)>0&&String(row.officialPartNumber)===s.episode,
+    'Official subseries and part number mismatch');
+  }else assert(s.episode===String(ep[0].officialEpisodeNumber??id),'Official ordinal mismatch');
   assert(norm(ep[0].title)===norm(s.title)||norm(ep[0].title)==='episode '+s.episode,'Published title differs');
   const legacyRead=read?.sourceId==null&&read?.source==='user-provided-transcript'&&
    read.episodeId===id&&norm(String(read.title).replace(/\s*[—–-]\s*Listen and Read\s*$/i,''))===norm(s.title)&&
