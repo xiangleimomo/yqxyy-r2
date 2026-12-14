@@ -98,3 +98,14 @@ Dot 是 Little Fox 工作日增量的唯一任务负责人，负责发现更新�
 采集器复用 R2 连续 C-ID 并核对官方目录标题和集数，不打开播放器、不解析 HLS。无视频的新课件正式发布状态 published_without_video_verified，video.hlsUrl=null、sourceUrls.video=null、modules.watch=false、videoStatus=awaiting_user_video，其他已审核模块正常上架。已有待视频课程算入连续集数。
 
 用户提供有权公开分发的 M3U8 后，Dot 新建或修改 automation/littlefox-daily/video-supplements/Cxxxxxxx.json（见该目录 README），触发同一发布 Action；仅更新对应集的 episodes.json 视频字段及 Watch，备份与读回，状态 video_supplemented_verified。重复请求幂等，替换不同已有地址须明确 replaceExisting:true。禁止把凭据、签名 token、私有链接写入公开 GitHub/R2；此类链接须走受保护授权播放入口。发布器不会自行请求或解析 HLS，终端播放另行验收。手动 workflow_dispatch 默认 dry-run，可选 course 或 video_supplement、C-ID 和 publish；旧 repairVideo 自动解析路径不再使用。不得触发 Netlify/APK。
+
+## 11. Little Fox 字幕时间轴与视频后补验收（2026-12-14）
+
+本节只适用于 Little Fox；不改变电影、B 站或 Quiz 发布。与旧流程中直接把官方 XML 时间用于完整视频的做法冲突时，以本节为准。
+
+1. 逐集读取同一官方播放器 `contents_info` 的 `fc_id`、`video_url`、`title_time`、`play_time` 和 `play_subtime`；后三项以秒计。以 C-ID 核对官方原 XML、课程和平台实际播放版本。只在受控工作环境比较 URL，公开记录只写指纹，严禁向 GitHub/R2 写签名或原始私有 URL。统计相同路径但查询参数不一致只作线索，不直接算同一版本。
+2. 原始 XML 始终保留原字节及 SHA256。对于播放用 SRT/VTT，从该原始文件重新计算：`输出毫秒 = XML 毫秒 + (title_time - cut_start) × 1000`。完整视频 `cut_start=0`；准确裁掉整段片头时输出等于原始 XML；其它裁剪用已核实的实际裁剪值。只在最后输出四舍五入。播放器 Skip 是寻址，不是裁剪。片尾与正文时长不是偏移参数，不拉伸、不做逐字高亮。
+3. 每次核对实际被客户端消费的字幕路径、版本指纹和已对齐记录；已经正确对齐不重算、不叠加。若客户端直接消费原 XML 并另有片头换算，不再给它套已偏移文件。不同线路、来源相同但裁剪或查询条件不明，以及人工重排过的时间轴，分别验收，不覆盖。
+4. 非视频首发可保存正文零点的字幕供读课，清楚区分与完整视频的播放轴，不阻塞 Read、Word、Storybook 或 Quiz。视频后补前先核准播放版字幕，实测开头、中段、结尾各一处，记录片头、裁剪、偏移、原 XML 摘要、输出摘要、播放资产指纹和三处读回验收。不以相同视频路径或数值预检代替三点实播；未验收不宣称已对齐。没有字幕的合规歌曲不凭空生成时间轴。
+5. 预检工具：`node automation/littlefox-daily/subtitle-timeline.mjs <私有请求文件>`；测试：`node automation/littlefox-daily/subtitle-timeline.test.mjs`。输入字段见工具注释。工具仅从原始 XML 生成本地 VTT 候选与脱敏回执，不写 GitHub 或 R2；正式修改须由现有授权 GitHub Actions 路径执行、备份后读回，不能把视频后补的仅视频写入当成字幕发布。如缺合规字幕单项发布方式，先保留候选与验收记录，不用全课强制重发替代。
+源代码参考：[官方字幕时间换算](https://res.littlefox.com/static/player_h5/js/VideoSubtitlePlayer.js)、[官方 Skip 与播放参数](https://res.littlefox.com/static/player_h5/js/player_h5.js)。
