@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e31906684b30b346a06adcc2ee784818a8ce3e661fb37bf0e37e44fc40d02b44",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p240",
+      "title_zh": "从一张投影到一层切面：读懂 X 射线和 CT",
+      "title_en": "From a Projection to a Slice: Understanding X-Rays and CT",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 283,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=240",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 240
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lsuiksym.json",
+        "sha256": "dcb56879f33414347890ef2ae1de6ebff9bd68fa8abe130858f38ff4193aa929",
+        "count": 73
+      },
+      "zh": {
+        "url": "https://u.pone.rs/evmfqpvz.json",
+        "sha256": "f7153eb9377c9446ee1ca3fd2953770311a1ad1079729c23cca148e163ad3c66",
+        "count": 74
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e31906684b30b346a06adcc2ee784818a8ce3e661fb37bf0e37e44fc40d02b44",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p240",
+  "source_sha256": "e0bc7c9f38e0a56c411dac945591661a3dc8fa0c6f5bc9073a5dc3c0dfb576fd",
+  "title_zh": "从一张投影到一层切面：读懂 X 射线和 CT",
+  "title_en": "From a Projection to a Slice: Understanding X-Rays and CT",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "physicist",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "物理学家",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "physicist"
+    },
+    {
+      "id": "w02",
+      "lemma": "screen",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "屏幕；这里指能显出发光现象的屏",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "screen"
+    },
+    {
+      "id": "w03",
+      "lemma": "glow",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "发光",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "glowing"
+    },
+    {
+      "id": "w04",
+      "lemma": "invisible",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "肉眼不可见的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "invisible"
+    },
+    {
+      "id": "w05",
+      "lemma": "discovery",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "发现",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "discovery"
+    },
+    {
+      "id": "w06",
+      "lemma": "image",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "图像",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "images"
+    },
+    {
+      "id": "w07",
+      "lemma": "absorb",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "吸收",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00029",
+      "cue_ids": [
+        "cue_00029"
+      ],
+      "surface": "absorbed"
+    },
+    {
+      "id": "w08",
+      "lemma": "tissue",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "生物组织",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00039",
+      "cue_ids": [
+        "cue_00039"
+      ],
+      "surface": "tissue"
+    },
+    {
+      "id": "w09",
+      "lemma": "angle",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "角度",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "angles"
+    },
+    {
+      "id": "w10",
+      "lemma": "cross section",
+      "type": "phrase",
+      "pos": "n.",
+      "meaning_zh": "截面图、切面",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00066",
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "surface": "cross sections"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "explanation_zh": "which 引出对 X 射线所属类别的补充说明。",
+      "pattern": "名词 + which + 从句"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "what those rays were 整体是「不知道」的内容。",
+      "pattern": "动词或短语 + what + 陈述语序"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w02",
+        "w05",
+        "w09",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "screen",
+          "zh": "屏幕；这里指能显出发光现象的屏"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "discovery",
+          "zh": "发现"
+        },
+        {
+          "id": "p3",
+          "word_id": "w09",
+          "en": "angle",
+          "zh": "角度"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "image",
+          "zh": "图像"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "用书页叠印的比喻是为了说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "单幅投影把沿路径的信息叠在一起"
+        },
+        {
+          "id": "B",
+          "text": "机器需要印出整本书"
+        },
+        {
+          "id": "C",
+          "text": "一幅图已经包含每个结构的精确深度"
+        },
+        {
+          "id": "D",
+          "text": "所有材料呈相同颜色"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "反映路径上的累积信息，不等于能分别读出每个深度。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "在本课中 cross sections 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不同医院的名单"
+        },
+        {
+          "id": "B",
+          "text": "不同层面的切面图"
+        },
+        {
+          "id": "C",
+          "text": "一串温度记录"
+        },
+        {
+          "id": "D",
+          "text": "许多张纸的尺寸"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "切面帮助表示不同深度的结构。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "声音"
+        },
+        {
+          "id": "B",
+          "text": "颜色"
+        },
+        {
+          "id": "C",
+          "text": "图像"
+        },
+        {
+          "id": "D",
+          "text": "封面"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "image 在这里指重建的图像。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "image",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "towards many screens"
+        },
+        {
+          "id": "B",
+          "text": "on a single sheet"
+        },
+        {
+          "id": "C",
+          "text": "from a single picture"
+        },
+        {
+          "id": "D",
+          "text": "from many angles"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声说从多个角度取得图像。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "you would have to take X-ray views\nfrom many angles around the body",
+        "answer": "from many angles",
+        "start_char": 35,
+        "end_char": 51
+      },
+      "clip": {
+        "start_ms": 178680,
+        "end_ms": 182870
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "processed into cross sections"
+        },
+        {
+          "id": "B",
+          "text": "printed on many pages"
+        },
+        {
+          "id": "C",
+          "text": "used to make a signal"
+        },
+        {
+          "id": "D",
+          "text": "measured from a distance"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原声说数据能够被处理成切面。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00066"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Spiral CT scans produce data\nthat can be processed into cross sections",
+        "answer": "processed into cross sections",
+        "start_char": 41,
+        "end_char": 70
+      },
+      "clip": {
+        "start_ms": 233610,
+        "end_ms": 238060
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：Look at the sculpture from another ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "tissue"
+        },
+        {
+          "id": "B",
+          "text": "angle"
+        },
+        {
+          "id": "C",
+          "text": "discovery"
+        },
+        {
+          "id": "D",
+          "text": "screen"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "从另一个角度看用 from another angle。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：We compared the images, ___ showed the object from different angles.",
+      "options": [
+        {
+          "id": "A",
+          "text": "where"
+        },
+        {
+          "id": "B",
+          "text": "who"
+        },
+        {
+          "id": "C",
+          "text": "which"
+        },
+        {
+          "id": "D",
+          "text": "when"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "which 引出补充说明，先行词 images 指物。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Which keeps statement order after “I don’t know”?",
+      "options": [
+        {
+          "id": "A",
+          "text": "what is the name"
+        },
+        {
+          "id": "B",
+          "text": "who are they"
+        },
+        {
+          "id": "C",
+          "text": "where did it go"
+        },
+        {
+          "id": "D",
+          "text": "what those rays were"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "间接疑问 what 后保留主语 those rays 在 were 前。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "angle：角度。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "angle",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "angle",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 angle 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "角度"
+        },
+        {
+          "id": "B",
+          "text": "物理学家"
+        },
+        {
+          "id": "C",
+          "text": "屏幕；这里指能显出发光现象的屏"
+        },
+        {
+          "id": "D",
+          "text": "发光"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "angle：角度。"
+    }
+  ],
+  "zh_by_cue": {
+    "cue_00003": "玻璃装置中的电子束与发光现象有关；这里是在介绍历史背景。",
+    "cue_00008": "换句话说，肉眼看不见的射线穿过了纸板。",
+    "cue_00009": "伦琴当时不了解这类射线，便称它们为 X 射线。",
+    "cue_00010": "这一发现使他获得了1901年诺贝尔物理学奖。",
+    "cue_00011": "这段视频接着简要说明现象。",
+    "cue_00012": "原片描述历史装置中能量的转换，",
+    "cue_00013": "其中涉及电子与材料的相互作用。",
+    "cue_00014": "相互作用有时能释放能量，",
+    "cue_00015": "也可使材料中的电子状态发生变化，",
+    "cue_00016": "随后的变化也可能放出能量。",
+    "cue_00017": "其中可以有一部分以 X 射线放出。",
+    "cue_00018": "X 射线是一类电磁辐射。",
+    "cue_00019": "它们的光子能量通常高于可见光；与伽马射线的能量范围并非完全分开。",
+    "cue_00020": "部分 X 射线可以穿过许多材料，",
+    "cue_00021": "像穿过半透明物体一样；不同材料留下的信号不同。",
+    "cue_00022": "这种区别可以用来形成医学图像。",
+    "cue_00023": "例如可见骨骼的形状；但成像并非毫无风险。",
+    "cue_00024": "【科普澄清】X 射线是电离辐射，",
+    "cue_00025": "暴露相关风险取决于检查及个体情况，",
+    "cue_00026": "不能把可能的影响归结为特定器官一定发生突变。",
+    "cue_00027": "患者是否需要特定防护由专业人员按当地规范决定，不能把原片的铅围裙说成所有检查的通则。",
+    "cue_00028": "X 射线经过物质时能发生相互作用。",
+    "cue_00029": "有时它的光子会被吸收，能量转移到物质中。",
+    "cue_00030": "有时能量只有部分转移，",
+    "cue_00031": "散射后的光子还会沿改变的方向传播。",
+    "cue_00032": "各类相互作用的相对概率",
+    "cue_00033": "取决于光子能量、材料的成分等因素。",
+    "cue_00034": "物质的密度",
+    "cue_00035": "和所含元素也是影响信号衰减的因素，",
+    "cue_00036": "不能只按电子数推断所有情况。",
+    "cue_00037": "骨含较多钙等矿物，且一般比周围软组织更致密，",
+    "cue_00038": "因此通常会使更多射线信号衰减。",
+    "cue_00039": "另一方面，软组织的成分和密度不同，",
+    "cue_00040": "其中较常见的元素有",
+    "cue_00041": "碳、氢、氧等。",
+    "cue_00042": "肺含有空气，通常比骨让更多射线信号通过。",
+    "cue_00043": "在传统胶片上，较多射线到达的位置一般更暗；数字图像的显示也取决于处理与设置。",
+    "cue_00044": "不过，单幅图像只能在一定范围内呈现结构。",
+    "cue_00046": "一路上，不同深度的组织都可能影响通过的信号。",
+    "cue_00047": "单幅投影把沿路径所经结构的信息叠在一起。",
+    "cue_00048": "比方说，把一本书的许多页叠印在一张纸上。",
+    "cue_00049": "如果想把重叠处的层次分开，",
+    "cue_00050": "可以利用从多个角度取得的投影，",
+    "cue_00051": "再由计算重建内部的图像。",
+    "cue_00052": "这就是一种常见成像思路。",
+    "cue_00053": "这种技术叫作 CT，即计算机断层成像。",
+    "cue_00054": "断层成像的相关发明获得了1979年诺贝尔生理学或医学奖。",
+    "cue_00055": "可以用下列方式理解单幅投影的局限。",
+    "cue_00056": "一幅投影属于二维图像。",
+    "cue_00057": "它可能显示某处与周围不同，",
+    "cue_00058": "但通常不能单凭这一幅确定该结构深度。",
+    "cue_00059": "从多角度取得相应的信息，",
+    "cue_00060": "有助于在重建后辨别内部位置和形状，但不是诊断保证。",
+    "cue_00061": "CT 系统会从多个角度取得穿过物体后的信号，",
+    "cue_00062": "由探测器记录。",
+    "cue_00063": "记录的位置与观察角度改变，",
+    "cue_00064": "可以获得不同位置的图像资料。",
+    "cue_00065": "影片提到的螺旋扫描是历史发展中的一种成像方式；这里只讨论图像怎样表达切面。",
+    "cue_00066": "计算程序据投影数据重建各个切面的图像。",
+    "cue_00067": "切面有助于专业人员观察不同深度的结构，",
+    "cue_00068": "并结合其他资料判断，不是任何病变都一定看得见。",
+    "cue_00069": "CT 也用于考古研究，帮助观察",
+    "cue_00070": "某些千年前人体遗存的内部结构。",
+    "cue_00071": "伦琴的偶然发现后来发展为重要的成像技术。",
+    "cue_00072": "影片列举的是制作时的扫描次数估算，不是现在的统计。",
+    "cue_00073": "这些图像可以帮助专业人员了解问题，但不等于在治疗疾病。",
+    "cue_00001": "1895年，有一位叫威廉.伦琴的物理学家",
+    "cue_00002": "用 一个阴极管做实验，",
+    "cue_00004": "他用纸板把阴极管包起来",
+    "cue_00005": "来阻止荧光消散，",
+    "cue_00006": "这时奇特的事情发生了。",
+    "cue_00007": "阴极管外面的一个屏幕发光了",
+    "cue_00045": "当X光穿过人体的时候"
+  },
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 240,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权73英74中含署名、73对保留英语与原绝对轴。NIBIB、FDA、AAPM、诺贝尔基金会核对；按定性吸收散射与投影截面教学，明确不把成像当无辐射风险、铅防护一律应用或诊断保证，不教制设备、参数、实验操作及临床决策。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "physicist",
+        "cefr": "B2",
+        "ipa": "/ˈfɪzɪsɪst/",
+        "pos": "n.",
+        "meaning_zh": "物理学家",
+        "surface": "physicist",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "experiment",
+        "cefr": "A2",
+        "ipa": "/ɪkˈsperəmənt/",
+        "pos": "n.",
+        "meaning_zh": "实验；这里仅指历史事件",
+        "surface": "experiments",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "beam",
+        "cefr": "B2",
+        "ipa": "/biːm/",
+        "pos": "n.",
+        "meaning_zh": "一束光或粒子；这里是历史描述的术语",
+        "surface": "beam",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "escape",
+        "cefr": "A2",
+        "ipa": "/ɪˈskeɪp/",
+        "pos": "v.",
+        "meaning_zh": "逸出、从遮挡中透出去",
+        "surface": "escaping",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "peculiar",
+        "cefr": "B2",
+        "ipa": "/pɪˈkjuːliər/",
+        "pos": "adj.",
+        "meaning_zh": "不同寻常的",
+        "surface": "peculiar",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "screen",
+        "cefr": "A2",
+        "ipa": "/skriːn/",
+        "pos": "n.",
+        "meaning_zh": "屏幕；这里指能显出发光现象的屏",
+        "surface": "screen",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "glow",
+        "cefr": "B1",
+        "ipa": "/ɡloʊ/",
+        "pos": "v.",
+        "meaning_zh": "发光",
+        "surface": "glowing",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "invisible",
+        "cefr": "B1",
+        "ipa": "/ɪnˈvɪzəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "肉眼不可见的",
+        "surface": "invisible",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "ray",
+        "cefr": "B1",
+        "ipa": "/reɪ/",
+        "pos": "n.",
+        "meaning_zh": "射线",
+        "surface": "rays",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "call",
+        "cefr": "A1",
+        "ipa": "/kɔːl/",
+        "pos": "v.",
+        "meaning_zh": "叫作、命名",
+        "surface": "called",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "discovery",
+        "cefr": "A2",
+        "ipa": "/dɪˈskʌvəri/",
+        "pos": "n.",
+        "meaning_zh": "发现",
+        "surface": "discovery",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "eventually",
+        "cefr": "B1",
+        "ipa": "/ɪˈventʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "最终、后来",
+        "surface": "eventually",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "emit",
+        "cefr": "B2",
+        "ipa": "/ɪˈmɪt/",
+        "pos": "v.",
+        "meaning_zh": "发出、放出；本课不涉及生成装置或条件",
+        "surface": "emitted",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "electromagnetic",
+        "cefr": "C1",
+        "ipa": "/ɪˌlektroʊmæɡˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "电磁的",
+        "surface": "electromagnetic",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "radiation",
+        "cefr": "B2",
+        "ipa": "/ˌreɪdiˈeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "辐射",
+        "surface": "radiation",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "visible",
+        "cefr": "B1",
+        "ipa": "/ˈvɪzəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "看得见的",
+        "surface": "visible",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "matter",
+        "cefr": "B1",
+        "ipa": "/ˈmætər/",
+        "pos": "n.",
+        "meaning_zh": "物质",
+        "surface": "matter",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "semi-transparent",
+        "cefr": "B2",
+        "ipa": "/ˌsemi trænsˈpærənt/",
+        "pos": "adj.",
+        "meaning_zh": "半透明的；原文用于比喻部分射线可穿过",
+        "surface": "semi-transparent",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "application",
+        "cefr": "B1",
+        "ipa": "/ˌæplɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "应用、用途",
+        "surface": "applications",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "image",
+        "cefr": "A2",
+        "ipa": "/ˈɪmɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "图像",
+        "surface": "images",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "interact",
+        "cefr": "B2",
+        "ipa": "/ˌɪntərˈækt/",
+        "pos": "v.",
+        "meaning_zh": "相互作用",
+        "surface": "interact",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "transfer",
+        "cefr": "B1",
+        "ipa": "/trænsˈfɜːr/",
+        "pos": "v.",
+        "meaning_zh": "转移",
+        "surface": "transfers",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "absorb",
+        "cefr": "B1",
+        "ipa": "/əbˈzɔːrb/",
+        "pos": "v.",
+        "meaning_zh": "吸收",
+        "surface": "absorbed",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "scatter",
+        "cefr": "B2",
+        "ipa": "/ˈskætər/",
+        "pos": "v.",
+        "meaning_zh": "散射、分散",
+        "surface": "scattered",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "frequency",
+        "cefr": "B2",
+        "ipa": "/ˈfriːkwənsi/",
+        "pos": "n.",
+        "meaning_zh": "这里指某类结果发生的频率",
+        "surface": "frequency",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "outcome",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtkʌm/",
+        "pos": "n.",
+        "meaning_zh": "结果",
+        "surface": "outcomes",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "dense",
+        "cefr": "B2",
+        "ipa": "/dens/",
+        "pos": "adj.",
+        "meaning_zh": "致密的、密度高的",
+        "surface": "dense",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "element",
+        "cefr": "B1",
+        "ipa": "/ˈelɪmənt/",
+        "pos": "n.",
+        "meaning_zh": "元素",
+        "surface": "elements",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "calcium",
+        "cefr": "B2",
+        "ipa": "/ˈkælsiəm/",
+        "pos": "n.",
+        "meaning_zh": "钙",
+        "surface": "calcium",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "tissue",
+        "cefr": "B2",
+        "ipa": "/ˈtɪʃuː/",
+        "pos": "n.",
+        "meaning_zh": "生物组织",
+        "surface": "tissue",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "penetrate",
+        "cefr": "B2",
+        "ipa": "/ˈpenətreɪt/",
+        "pos": "v.",
+        "meaning_zh": "穿过、穿透",
+        "surface": "penetrate",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "film",
+        "cefr": "B1",
+        "ipa": "/fɪlm/",
+        "pos": "n.",
+        "meaning_zh": "胶片；今天也可用数字探测器",
+        "surface": "film",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "reflect",
+        "cefr": "B1",
+        "ipa": "/rɪˈflekt/",
+        "pos": "v.",
+        "meaning_zh": "反映",
+        "surface": "reflects",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "sum",
+        "cefr": "B1",
+        "ipa": "/sʌm/",
+        "pos": "n.",
+        "meaning_zh": "总和",
+        "surface": "sum",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "angle",
+        "cefr": "A2",
+        "ipa": "/ˈæŋɡəl/",
+        "pos": "n.",
+        "meaning_zh": "角度",
+        "surface": "angles",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "construct",
+        "cefr": "B2",
+        "ipa": "/kənˈstrʌkt/",
+        "pos": "v.",
+        "meaning_zh": "构建；这里是计算重建图像",
+        "surface": "construct",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "internal",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtɜːrnəl/",
+        "pos": "adj.",
+        "meaning_zh": "内部的",
+        "surface": "internal",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "tomography",
+        "cefr": "C2",
+        "ipa": "/təˈmɑːɡrəfi/",
+        "pos": "n.",
+        "meaning_zh": "断层成像",
+        "surface": "Tomography",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "beneath",
+        "cefr": "B1",
+        "ipa": "/bɪˈniːθ/",
+        "pos": "prep.",
+        "meaning_zh": "在……下方",
+        "surface": "beneath",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "detector",
+        "cefr": "B2",
+        "ipa": "/dɪˈtektər/",
+        "pos": "n.",
+        "meaning_zh": "探测器",
+        "surface": "detectors",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "cross section",
+        "cefr": "B2",
+        "ipa": "/ˈkrɔːs ˌsekʃən/",
+        "pos": "n.",
+        "meaning_zh": "截面图、切面",
+        "surface": "cross sections",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "anatomical",
+        "cefr": "C1",
+        "ipa": "/ˌænəˈtɑːmɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "与身体结构有关的",
+        "surface": "anatomical",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "mummy",
+        "cefr": "B1",
+        "ipa": "/ˈmʌmi/",
+        "pos": "n.",
+        "meaning_zh": "古代保存的人体遗存，木乃伊",
+        "surface": "mummies",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "marvel",
+        "cefr": "C1",
+        "ipa": "/ˈmɑːrvəl/",
+        "pos": "n.",
+        "meaning_zh": "令人惊奇的事物或成果",
+        "surface": "marvel",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "something peculiar happened",
+        "school_level": "初中",
+        "explanation_zh": "发生了一件不同寻常的事。",
+        "surface": "something peculiar happened",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "in other words",
+        "school_level": "初中",
+        "explanation_zh": "换句话说，提示换种说法解释。",
+        "surface": "In other words",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "pass through",
+        "school_level": "小学",
+        "explanation_zh": "通过、穿过某物。",
+        "surface": "passed through the cardboard",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "have no idea",
+        "school_level": "初中",
+        "explanation_zh": "不知道、没有头绪。",
+        "surface": "had no idea",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "in the form of",
+        "school_level": "高中",
+        "explanation_zh": "以某种形式。",
+        "surface": "in the form of X-rays",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "as if",
+        "school_level": "初中",
+        "explanation_zh": "好像；用来打比方，不是严格地说。",
+        "surface": "as if they are semi-transparent",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "interact with",
+        "school_level": "高中",
+        "explanation_zh": "与……相互作用。",
+        "surface": "interact with matter",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "transfer energy to",
+        "school_level": "高中",
+        "explanation_zh": "把能量传给某物。",
+        "surface": "transfers all of its energy to the matter",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "the rest",
+        "school_level": "小学",
+        "explanation_zh": "其余部分。",
+        "surface": "the rest is scattered",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "be likely to",
+        "school_level": "初中",
+        "explanation_zh": "可能会……，不是必然。",
+        "surface": "are likely to hit",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "on the other hand",
+        "school_level": "初中",
+        "explanation_zh": "引出对照的另一面。",
+        "surface": "on the other hand",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "up to a point",
+        "school_level": "高中",
+        "explanation_zh": "在一定限度内。",
+        "surface": "up to a point",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "the sum of",
+        "school_level": "初中",
+        "explanation_zh": "某些事物加起来的总和。",
+        "surface": "the sum of all those interactions",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "on a single sheet of paper",
+        "school_level": "小学",
+        "explanation_zh": "在一张纸上；用作投影信息重叠的比喻。",
+        "surface": "on a single sheet of paper",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "from many angles",
+        "school_level": "初中",
+        "explanation_zh": "从多个角度。",
+        "surface": "from many angles",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "construct an internal image",
+        "school_level": "高中",
+        "explanation_zh": "构建内部结构的图像。",
+        "surface": "construct an internal image",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "beneath the surface",
+        "school_level": "初中",
+        "explanation_zh": "在表面之下。",
+        "surface": "beneath the surface",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "be processed into",
+        "school_level": "高中",
+        "explanation_zh": "经过处理形成新的资料或图像。",
+        "surface": "processed into cross sections",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "anatomical features",
+        "school_level": "拓展",
+        "explanation_zh": "可见的身体结构特征，不用于自行解读检查结果。",
+        "surface": "anatomical features",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "expression": "begin as",
+        "school_level": "初中",
+        "explanation_zh": "起初是一种情形，后来有新的发展。",
+        "surface": "began as Roentgen's happy accident",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "具体年份放在句首",
+        "school_level": "小学",
+        "explanation_zh": "In 1895 提供发生的年份。",
+        "surface": "In 1895",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "in which 引出定语从句",
+        "school_level": "高中",
+        "explanation_zh": "说明前面提到的玻璃容器内发生什么，仅作历史叙述。",
+        "surface": "in which a beam of electrons",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "something 后置形容词",
+        "school_level": "初中",
+        "explanation_zh": "peculiar 放在不定代词后面。",
+        "surface": "something peculiar",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "过去完成时回顾先发生的动作",
+        "school_level": "初中",
+        "explanation_zh": "had passed 说明屏幕被看到发光之前发生的情形。",
+        "surface": "invisible rays had passed through",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "what 引出间接疑问",
+        "school_level": "初中",
+        "explanation_zh": "从句保留陈述句语序 those rays were。",
+        "surface": "what those rays were",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "call + 宾语 + 名称",
+        "school_level": "初中",
+        "explanation_zh": "说明给这些射线起的名字。",
+        "surface": "he called them X-rays",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "双宾语结构",
+        "school_level": "初中",
+        "explanation_zh": "him 表获得者，a Nobel Prize 表所得的奖。",
+        "surface": "won him a Nobel Prize",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "which 引出补充说明",
+        "school_level": "高中",
+        "explanation_zh": "从句补充解释 X 射线所属的辐射类型。",
+        "surface": "which is a type of electromagnetic radiation",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "as if 引出比喻",
+        "school_level": "高中",
+        "explanation_zh": "在可见光下不是透明的材料也可能允许部分 X 射线通过；不是说万物都透明。",
+        "surface": "as if they are semi-transparent",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "get + 过去分词被动",
+        "school_level": "初中",
+        "explanation_zh": "这里表示能量被物质吸收。",
+        "surface": "gets absorbed",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "only 限定数量",
+        "school_level": "初中",
+        "explanation_zh": "some of its energy 前的 only 表并非全部。",
+        "surface": "only transfers some of its energy",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "be + 过去分词表过程",
+        "school_level": "初中",
+        "explanation_zh": "is scattered 表发生散射。",
+        "surface": "the rest is scattered",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "if 引出条件",
+        "school_level": "初中",
+        "explanation_zh": "材料较致密只是影响因素之一。",
+        "surface": "if a material is dense",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "not as ... 作比较",
+        "school_level": "初中",
+        "explanation_zh": "isn't as dense 与前面说的骨骼比较密度。",
+        "surface": "isn't as dense",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "more of + 名词短语",
+        "school_level": "初中",
+        "explanation_zh": "表示更大一部分，而不是固定数量。",
+        "surface": "more of the X-rays",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "when 引出情形",
+        "school_level": "初中",
+        "explanation_zh": "说射线经过物体时发生的事。",
+        "surface": "When X-rays travel through the body",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "what 从句作主语",
+        "school_level": "高中",
+        "explanation_zh": "整个 What is recorded on the film 作主语。",
+        "surface": "What is recorded on the film",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "like 加动名词作类比",
+        "school_level": "初中",
+        "explanation_zh": "像把许多页叠印在同一张纸上。",
+        "surface": "like trying to print",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "use + 宾语 + to do",
+        "school_level": "初中",
+        "explanation_zh": "to construct 引出所用资料的目的。",
+        "surface": "use them to construct",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "called 作后置说明",
+        "school_level": "初中",
+        "explanation_zh": "说明这一类成像技术叫什么。",
+        "surface": "a procedure called a CT",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "if 条件从句搭配结果",
+        "school_level": "初中",
+        "explanation_zh": "前句设条件，后句给可能得到的结果，不是诊断保证。",
+        "surface": "if you take X-rays from multiple angles",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "can be + 过去分词",
+        "school_level": "初中",
+        "explanation_zh": "可被处理；描述数据能经历的步骤。",
+        "surface": "can be processed into cross sections",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      }
+    ]
+  }
+}
