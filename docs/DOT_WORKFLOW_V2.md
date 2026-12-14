@@ -115,3 +115,6 @@ Dot 是 Little Fox 工作日增量的唯一任务负责人，负责发现更新�
 **字幕文本及中文轨。** 播放用 VTT 去除官方格式残码 `[n@`、`[n3@`、`[i@…@i]` 等，保留正文、标点与有效字幕提示，官方原始 XML 不改动。历史替换清单使用 `captionTextPolicy: "lf_markers_v1"`。中文字幕以完成校准的英文字幕分句和毫秒时间为唯一主轴，先核对同集对照译文与英文原稿，按英文每条拆分或合并中文、复核人物和上下文；不按译文行号硬套、不用中文反改英文。原英文轨独立保留；网站双语沿用已有 `subtitleTracks.englishChinese` 约定，轨道读回与客户端验收后才标记上线。
 
 双语补充沿用 `littlefox-outbox-publish.yml`。`automation/littlefox-daily/bilingual-supplements/Cxxxxxxx.json` 只登记同集译文切分位置与已审核的原英轨、官方双语段落、中文轨和双语轨摘要，不提交整段原始素材。Actions 在重新校验逐段英文和时间轴后，先以版本路径写读 `zh.vtt` 与 `en-zh.vtt`；备份原课程索引，条件更新该集 `subtitleTracks`，其余字段和默认英文轨不变。网站和 R2 读回一致后认定上线，不另向用户发字幕附件。仅英文历史批次可将 2–16 个已审核的新增 `subtitle-supplements` 清单放同一提交，逐集出具官方证据和读回状态；混合操作都拒绝。
+
+### 11.1 已有 Little Fox 英文字幕直接替换（2026-12-14 更新）
+业主确认：无需把视频版本比对或逐集实播抽查作为上线前置条件。普通课程默认 VTT 按同集官方原 XML 与 `contents_info` 片头时长直接重算；不访问视频或试播资源、不在原 VTT 上二次叠加偏移。用 `timingPolicy: "official_episode_offset_v1"`、`authorizationPolicy: "owner_approved_official_offset_20261214"` 和逐集 `officialTiming`（同 C-ID 的 title_time/play_time/play_subtime）登记。默认完整播放轴使用 `cut_start: "0"`；已有明确裁剪记录不改成完整轴，沿用其对应偏移。旧审核清单保持原校验，不强制重发。视频哈希仅固定当前站内播放配置、阻止并发改写，不需要与官方视频指纹相同。保留集号/原 XML/旧稿/候选哈希、残码清理、条件写、备份和 R2 读回；不改课程、视频、原始字幕或其它资源。已有双语轨不得只动英文导致脱轴；两轨须配套重算，经同一时间轴核验。缺官方字幕/片头参数或不是默认 VTT 路径的单列。发布回执不得称作“实播通过”。
