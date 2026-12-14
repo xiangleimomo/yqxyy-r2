@@ -14,7 +14,7 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
   const event=JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
   const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
-  const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements|subtitle-supplements)\/C\d{7}\.json$/.test(x.path));
+  const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements|subtitle-supplements|bilingual-supplements)\/C\d{7}\.json$/.test(x.path));
   if(touched.length>1){
     if(touched.length>16||changed.length!==touched.length||!touched.every(x=>x.change==='A'&&/^automation\/littlefox-daily\/subtitle-supplements\/C\d{7}\.json$/.test(x.path)))throw Error('Batch accepts only 2–16 new reviewed subtitle manifests');
     const ids=touched.map(x=>x.path.match(/(C\d{7})\.json$/)[1]);
@@ -28,6 +28,7 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
     if(!['A','M'].includes(t.change))throw Error('Deletion or rename is not a publish request');
     const supplementVideo=t.path.includes('/video-supplements/');
     const subtitleTimeline=t.path.includes('/subtitle-supplements/');
+    const bilingualSubtitle=t.path.includes('/bilingual-supplements/');
     let reviewedMarkerCleanup=false;
     if(subtitleTimeline&&t.change==='M'){
       const next=JSON.parse(await fs.readFile(t.path,'utf8'));
@@ -40,15 +41,21 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
         if(!reviewedMarkerCleanup)throw Error('Marker cleanup must preserve the already-reviewed playback timing and prior hash');
       }
     }
-    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,subtitleTimeline};
+    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,subtitleTimeline,bilingualSubtitle};
   }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
 }else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
-  if(!['course','video_supplement','subtitle_timeline'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
-  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement',subtitleTimeline:process.env.LF_REQUEST_MODE==='subtitle_timeline'};
+  if(!['course','video_supplement','subtitle_timeline','bilingual_subtitle'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
+  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement',subtitleTimeline:process.env.LF_REQUEST_MODE==='subtitle_timeline',bilingualSubtitle:process.env.LF_REQUEST_MODE==='bilingual_subtitle'};
 }
 req=req||JSON.parse(await fs.readFile(checkedPath,'utf8'));
 if(req.mode!=='reviewed_littlefox_v2'||!/^C\d{7}$/.test(req.contentId||'')||typeof req.publish!=='boolean')throw Error('Invalid release request');
 const id=req.contentId;
+if(req.bilingualSubtitle===true){
+  if(req.supplementVideo||req.subtitleTimeline||req.forceRepublish||req.repairVideo||req.repairStorybookIndex)throw Error('Bilingual subtitles must be a standalone content operation');
+  const {publishReviewedBilingual}=await import('./publish-bilingual-subtitle.mjs');
+  await publishReviewedBilingual({id,publish:req.publish});
+  process.exit(0);
+}
 if(req.subtitleTimeline===true){
   if(req.supplementVideo||req.forceRepublish||req.repairVideo||req.repairStorybookIndex)throw Error('Subtitle timing must be a standalone content operation');
   const {publishReviewedSubtitleRequest}=await import('./publish-subtitle-timeline.mjs');
