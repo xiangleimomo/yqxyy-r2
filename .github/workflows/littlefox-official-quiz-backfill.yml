@@ -1,0 +1,40 @@
+name: Little Fox reviewed official Quiz backfill
+on:
+  push:
+    branches: [maintenance/littlefox-official-quiz-backfill]
+    paths: ['automation/littlefox-quiz-backfill/reviewed.json']
+permissions:
+  contents: read
+concurrency:
+  group: littlefox-reviewed-outbox-r2
+  cancel-in-progress: false
+jobs:
+  reviewed-quiz-only:
+    if: github.ref == 'refs/heads/maintenance/littlefox-official-quiz-backfill'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --omit=dev --ignore-scripts
+      - run: node --check automation/littlefox-quiz-backfill/publish.mjs
+      - name: Publish reviewed official Quiz only, with R2 backup and readback
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          LF_QUIZ_BACKFILL_WRITE: '1'
+        run: node automation/littlefox-quiz-backfill/publish.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-official-quiz-backfill-${{ github.run_id }}
+          path: /tmp/littlefox-official-quiz-backfill.json
+          retention-days: 14
+          if-no-files-found: warn
