@@ -1,0 +1,108 @@
+name: Little Fox official preview probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/littlefox-preview-probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install temporary browser
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/lf-preview"
+          cd "$RUNNER_TEMP/lf-preview"
+          npm install --no-audit --no-fund playwright
+          npx playwright install --with-deps chromium
+      - name: Observe normal official preview playback
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/lf-preview"
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const fs = require('node:fs');
+          (async () => {
+            const browser = await chromium.launch({headless:true});
+            const context = await browser.newContext();
+            const report = {contentId:'C0013600', title:"The Bear's Roar", status:'not_observed', previewUrls:[], unscopedManifestCount:0, notes:[]};
+            const seen = new Set();
+            context.on('request', r => {
+              try {
+                const u = new URL(r.url());
+                if (!['cdn.littlefox.com','cdn.littlefox.co.kr'].includes(u.hostname) || u.protocol!=='https:' || !/\.m3u8$/i.test(u.pathname) || seen.has(u.href)) return;
+                seen.add(u.href);
+                // Only an explicitly preview-named, non-secret address may be returned.
+                // A general video manifest may be the full subscription resource;
+                // don't expose it or fetch it outside the official player.
+                if (/(?:^|[\/_.-])(?:preview|sample|trailer|trial|teaser)(?:[\/_.-]|$)/i.test(u.pathname) && !u.search && !u.username && !u.password) {
+                  report.previewUrls.push(u.href);
+                } else {
+                  report.unscopedManifestCount++;
+                }
+              } catch {}
+            });
+            try {
+              const page = await context.newPage();
+              await page.goto('https://www.littlefox.com/en/readers/contents_list_v2/FS0183',{waitUntil:'domcontentloaded',timeout:40000});
+              const rows = page.locator('dd[data-fcid="C0013600"]');
+              let row = null;
+              for (let i=0;i<await rows.count();i++) {
+                if (await rows.nth(i).isVisible()) {row=rows.nth(i);break;}
+              }
+              if (!row) {
+                report.notes.push('Episode not visible in official catalog.');
+              } else {
+                const controls = row.locator('button, a, [role="button"]');
+                let clicked = false;
+                for (let i=0;i<await controls.count();i++) {
+                  const c=controls.nth(i);
+                  if (!(await c.isVisible())) continue;
+                  const label=[await c.getAttribute('aria-label'),await c.getAttribute('title'),await c.innerText()].filter(Boolean).join(' ');
+                  if (/\b(?:preview|sample|play|watch)\b/i.test(label)) {
+                    await c.click({timeout:8000}); clicked=true; break;
+                  }
+                }
+                if (!clicked) {
+                  const title=row.getByText("The Bear's Roar",{exact:true});
+                  if (await title.count() && await title.first().isVisible()) {
+                    await title.first().click({timeout:8000}); clicked=true;
+                  }
+                }
+                if (!clicked) report.notes.push('No visible official playback control identified.');
+                else {
+                  await page.waitForTimeout(3500);
+                  for (const p of context.pages()) {
+                    const preview=p.getByRole('button',{name:/^(?:play preview|watch preview|preview|try a sample|free sample)$/i});
+                    if (await preview.count() && await preview.first().isVisible()) {
+                      await preview.first().click({timeout:8000});break;
+                    }
+                  }
+                  await page.waitForTimeout(12000);
+                }
+              }
+            } catch(e) {
+              report.notes.push('Browser interaction failed: '+String(e.name||'Error'));
+            } finally {
+              await browser.close();
+              report.status=report.previewUrls.length?'preview_url_observed':report.unscopedManifestCount?'manifest_observed_scope_unknown':'not_observed';
+              fs.writeFileSync('preview-result.json',JSON.stringify(report,null,2));
+              console.log(JSON.stringify(report));
+            }
+          })().catch(e=>{console.error(e.name);process.exitCode=1;});
+          NODE
+      - name: Upload diagnostic result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: littlefox-preview-result
+          path: ${{ runner.temp }}/lf-preview/preview-result.json
+          if-no-files-found: warn
+          retention-days: 1
