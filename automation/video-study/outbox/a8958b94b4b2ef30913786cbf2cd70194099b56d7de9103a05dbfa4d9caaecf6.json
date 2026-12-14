@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a8958b94b4b2ef30913786cbf2cd70194099b56d7de9103a05dbfa4d9caaecf6",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep25",
+      "title_zh": "轮到我了！这么快就要睡觉？",
+      "title_en": "My Turn! Is It Bedtime Already?",
+      "category": "影视片段",
+      "cefr_hint": "A1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 3039,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cfjnaqzz.json",
+        "sha256": "4f8348f2a0614d5cb2a27ed7a4090a8701e0227d924a886f5c87a2164c073519",
+        "count": 8
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqnthdzy.json",
+        "sha256": "db430fcb319ffe5b9e89f0fdfa31d33f16b2eedf01c2a2729f27f77c1a1f34bc",
+        "count": 8
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a8958b94b4b2ef30913786cbf2cd70194099b56d7de9103a05dbfa4d9caaecf6",
+  "course_id": "vs-film-tmdb1084244-ep25",
+  "source_sha256": "6a8b0bf5261c3b2cbfd19d48f939ddbd8f289991f3be55468c39ec773c617318",
+  "title_zh": "轮到我了！这么快就要睡觉？",
+  "title_en": "My Turn! Is It Bedtime Already?",
+  "cefr": "A1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "come",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "来；come on 这里表示“快来、快点”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "Come"
+    },
+    {
+      "id": "w02",
+      "lemma": "turn",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "轮到某个人的机会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "turn"
+    },
+    {
+      "id": "w03",
+      "lemma": "time",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "时刻；这里指做某件事的时候到了",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "Time"
+    },
+    {
+      "id": "w04",
+      "lemma": "stop",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "停止正在做的事",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "stop"
+    },
+    {
+      "id": "w05",
+      "lemma": "play",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "玩耍；此处指玩新玩具",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "playing"
+    },
+    {
+      "id": "w06",
+      "lemma": "new",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "新的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "new"
+    },
+    {
+      "id": "w07",
+      "lemma": "toy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "玩具",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "toy"
+    },
+    {
+      "id": "w08",
+      "lemma": "bedtime",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "该上床睡觉的时间",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "bedtime"
+    },
+    {
+      "id": "w09",
+      "lemma": "already",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "已经；此处单独成句，表示惊讶“这么快？”",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "Already"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-05",
+      "point_name": "所有关系",
+      "curriculum_point_id": "L1-05",
+      "curriculum_point_name": "所有关系",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "my 在名词前，说明轮到说话的人。",
+      "pattern": "my / your + turn"
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "stop playing 表示停止玩这件事。",
+      "pattern": "stop + 动词-ing"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "Do 提出疑问；上下文明白时 have to 后不重复前面提到的动作。",
+      "pattern": "Do + 主语 + have to?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对白里的意思。",
+      "word_ids": [
+        "w02",
+        "w08",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "turn",
+          "zh": "轮到某个人的机会"
+        },
+        {
+          "id": "p2",
+          "word_id": "w08",
+          "en": "bedtime",
+          "zh": "该上床睡觉的时间"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "stop",
+          "zh": "停止正在做的事"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "toy",
+          "zh": "玩具"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "在 It’s my turn. 中，turn 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "转弯的位置"
+        },
+        {
+          "id": "B",
+          "text": "轮到某人的机会"
+        },
+        {
+          "id": "C",
+          "text": "玩具的新零件"
+        },
+        {
+          "id": "D",
+          "text": "睡觉的时间"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "my turn 意为我的回合；孩子在说轮到自己玩了。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "孩子说 Already?，最接近哪个意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "还有多久？"
+        },
+        {
+          "id": "B",
+          "text": "你刚说什么？"
+        },
+        {
+          "id": "C",
+          "text": "这么快？"
+        },
+        {
+          "id": "D",
+          "text": "又轮到我了吗？"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "妈妈刚说到了睡觉时间，孩子单独说 Already? 表示没想到时间这么快。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "吃饭时间"
+        },
+        {
+          "id": "B",
+          "text": "睡觉时间"
+        },
+        {
+          "id": "C",
+          "text": "玩耍时间"
+        },
+        {
+          "id": "D",
+          "text": "上学时间"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "妈妈说该睡觉了，所以 bedtime 不是玩耍的时间。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bedtime",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "start"
+        },
+        {
+          "id": "B",
+          "text": "keep"
+        },
+        {
+          "id": "C",
+          "text": "stop"
+        },
+        {
+          "id": "D",
+          "text": "come"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "字幕是 Time to stop playing，妈妈要求孩子停止玩。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Time to stop playing with your new toy.",
+        "answer": "stop",
+        "start_char": 8,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 3030625,
+        "end_ms": 3032874
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "lunchtime"
+        },
+        {
+          "id": "B",
+          "text": "playtime"
+        },
+        {
+          "id": "C",
+          "text": "bedtime"
+        },
+        {
+          "id": "D",
+          "text": "dinnertime"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原声说 It’s bedtime，表示该上床睡觉。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "- It's bedtime.\n- [children groan]",
+        "answer": "bedtime",
+        "start_char": 7,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 3032875,
+        "end_ms": 3034791
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全字幕：_____ to stop playing with your new toy.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turn"
+        },
+        {
+          "id": "B",
+          "text": "Time"
+        },
+        {
+          "id": "C",
+          "text": "Already"
+        },
+        {
+          "id": "D",
+          "text": "Okay"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Time to + 动词原形，用来提醒现在该做什么。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "回忆原声：孩子说 It’s _____ turn.",
+      "options": [
+        {
+          "id": "A",
+          "text": "they"
+        },
+        {
+          "id": "B",
+          "text": "we"
+        },
+        {
+          "id": "C",
+          "text": "he"
+        },
+        {
+          "id": "D",
+          "text": "my"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "my 放在 turn 前表示“我的”，其他三个是主格人称代词。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-05"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "选出字幕里询问“我们非得这么做吗”的句子。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do we have to?"
+        },
+        {
+          "id": "B",
+          "text": "It’s my turn."
+        },
+        {
+          "id": "C",
+          "text": "Are you ready?"
+        },
+        {
+          "id": "D",
+          "text": "It’s bedtime."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Do we have to? 是在问是否必须照做，随后妈妈回答 Yeah。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "bedtime：该上床睡觉的时间。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "bedtime",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bedtime",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 bedtime 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "该上床睡觉的时间"
+        },
+        {
+          "id": "B",
+          "text": "来；come on 这里表示“快来、快点”"
+        },
+        {
+          "id": "C",
+          "text": "轮到某个人的机会"
+        },
+        {
+          "id": "D",
+          "text": "时刻；这里指做某件事的时候到了"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "bedtime：该上床睡觉的时间。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 25,
+  "segment_start_ms": 3024375,
+  "segment_end_ms": 3038791,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "come",
+        "cefr": "A1",
+        "ipa": "/kʌm/",
+        "pos": "v.",
+        "meaning_zh": "来；come on 这里表示“快来、快点”",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Come"
+      },
+      {
+        "lemma": "turn",
+        "cefr": "A2",
+        "ipa": "/tɝːn/",
+        "pos": "n.",
+        "meaning_zh": "轮到某个人的机会",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "turn"
+      },
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "interj.",
+        "meaning_zh": "好了；妈妈用它让两个孩子注意听",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Okay"
+      },
+      {
+        "lemma": "time",
+        "cefr": "A1",
+        "ipa": "/taɪm/",
+        "pos": "n.",
+        "meaning_zh": "时刻；这里指做某件事的时候到了",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Time"
+      },
+      {
+        "lemma": "stop",
+        "cefr": "A1",
+        "ipa": "/stɑːp/",
+        "pos": "v.",
+        "meaning_zh": "停止正在做的事",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "stop"
+      },
+      {
+        "lemma": "play",
+        "cefr": "A1",
+        "ipa": "/pleɪ/",
+        "pos": "v.",
+        "meaning_zh": "玩耍；此处指玩新玩具",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "playing"
+      },
+      {
+        "lemma": "new",
+        "cefr": "A1",
+        "ipa": "/nuː/",
+        "pos": "adj.",
+        "meaning_zh": "新的",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "new"
+      },
+      {
+        "lemma": "toy",
+        "cefr": "A1",
+        "ipa": "/tɔɪ/",
+        "pos": "n.",
+        "meaning_zh": "玩具",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "toy"
+      },
+      {
+        "lemma": "bedtime",
+        "cefr": "A2",
+        "ipa": "/ˈbedtaɪm/",
+        "pos": "n.",
+        "meaning_zh": "该上床睡觉的时间",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "bedtime"
+      },
+      {
+        "lemma": "groan",
+        "cefr": "B2",
+        "ipa": "/ɡroʊn/",
+        "pos": "v.",
+        "meaning_zh": "发出低声的哼声；字幕中表示孩子不情愿",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "groan"
+      },
+      {
+        "lemma": "already",
+        "cefr": "A2",
+        "ipa": "/ɔːlˈredi/",
+        "pos": "adv.",
+        "meaning_zh": "已经；此处单独成句，表示惊讶“这么快？”",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Already"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "Come on!",
+        "school_level": "小学",
+        "explanation_zh": "快点！这里是招呼另一人赶快，并不一定要求对方朝说话者走来。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Come on!"
+      },
+      {
+        "expression": "It's my turn.",
+        "school_level": "小学",
+        "explanation_zh": "轮到我了。用 my / your / her turn 表示分别轮到谁。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "It's my turn."
+      },
+      {
+        "expression": "Okay, you two.",
+        "school_level": "小学",
+        "explanation_zh": "好了，你们两个。you two 是妈妈对两个孩子的称呼。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Okay, you two."
+      },
+      {
+        "expression": "Time to stop playing",
+        "school_level": "初中",
+        "explanation_zh": "该停止玩了。Time to + 动词原形提示下一件该做的事。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Time to stop playing"
+      },
+      {
+        "expression": "playing with your new toy",
+        "school_level": "小学",
+        "explanation_zh": "在玩你们的新玩具。play with 后面接玩的物品。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "playing with your new toy"
+      },
+      {
+        "expression": "It's bedtime.",
+        "school_level": "小学",
+        "explanation_zh": "该睡觉了。在这个场景里是父母提醒孩子去睡觉。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "It's bedtime."
+      },
+      {
+        "expression": "Already?",
+        "school_level": "初中",
+        "explanation_zh": "这么快？单独用来表示对上文提出的时点意外。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Already?"
+      },
+      {
+        "expression": "Do we have to?",
+        "school_level": "初中",
+        "explanation_zh": "我们非得这么做吗？所指的事情在前面讲过，不必再说一遍。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Do we have to?"
+      },
+      {
+        "expression": "Yeah, come on.",
+        "school_level": "小学",
+        "explanation_zh": "对，快来。先用 Yeah 回答孩子，再催促他们。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Yeah, come on."
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "It is + 某人的 turn",
+        "school_level": "小学",
+        "explanation_zh": "It’s 是 It is 的缩写，my 说明轮到说话的人。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "It's my turn."
+      },
+      {
+        "point_name": "口语省略 It is",
+        "school_level": "初中",
+        "explanation_zh": "Time to stop playing 是 It is time to stop playing 的简短说法。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Time to stop playing"
+      },
+      {
+        "point_name": "stop doing 表示停止正在做的动作",
+        "school_level": "初中",
+        "explanation_zh": "stop 后的 playing 指应该停下来的动作，不是说停下来要开始玩。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "stop playing"
+      },
+      {
+        "point_name": "your 放在形容词 new 之前",
+        "school_level": "小学",
+        "explanation_zh": "your 表所属，new 描述玩具是新的，toy 是名词中心。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "your new toy"
+      },
+      {
+        "point_name": "用 Do 提问是否必须",
+        "school_level": "初中",
+        "explanation_zh": "Do + we + have to? 询问是否必须去睡觉；to 后省略的是对话里已明说的动作。",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Do we have to?"
+      },
+      {
+        "point_name": "祈使句省略听话人",
+        "school_level": "小学",
+        "explanation_zh": "come 开头是对孩子说的简短催促，主语 you 不用说出来。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "come on."
+      }
+    ]
+  }
+}
