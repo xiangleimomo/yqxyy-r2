@@ -4,24 +4,26 @@
  */
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
-import {makeR2,readPlayer,isEpisodeMatch,verifyPlaylist,parseCaptions,textParagraphs,ORIGINAL_TEXT,checkQuiz,prepareUpdate} from './core.mjs';
+import {makeR2,resolveOfficialSeriesEpisode,parseCaptions,textParagraphs,ORIGINAL_TEXT,checkQuiz,prepareUpdate} from './core.mjs';
+import {isDeferredCourse,reviewedOfficialQuiz,publishVideoSupplement} from './deferred-media.mjs';
 
 const checkedPath='automation/littlefox-daily/publish-request.json';
 let req;
 if(process.env.GITHUB_EVENT_NAME==='push'){
-  // When ChatGPT creates one approved outbox, publish automatically.
-  // Existing outbox edits are NOT considered a new publication request.
-  const changed=execFileSync('git',['diff-tree','--no-commit-id','--name-status','-r','HEAD'],{encoding:'utf8'})
-    .trim().split('\n').filter(Boolean).map(line=>{
-      const [change,path]=line.split('\t');return {change,path};
-    });
-  const touched=changed.filter(x=>/^automation\/littlefox-daily\/outbox\/C\d{7}\.json$/.test(x.path));
+  const event=JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
+  const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
+    .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
+  const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements)\/C\d{7}\.json$/.test(x.path));
   if(touched.length){
-    if(touched.length!==1)throw Error('Only one C-ID outbox may change per run');
-    if(touched[0].change==='A')req={mode:'reviewed_littlefox_v2',contentId:touched[0].path.match(/(C\d{7})\.json$/)[1],publish:true};
-    else if(touched[0].change==='M')req={mode:'reviewed_littlefox_v2',contentId:touched[0].path.match(/(C\d{7})\.json$/)[1],publish:false};
-    else throw Error('Outbox deletions are never publish requests');
-  }
+    if(touched.length!==1||changed.some(x=>x.path===checkedPath))throw Error('Only one reviewed content operation per run');
+    const t=touched[0],contentId=t.path.match(/(C\d{7})\.json$/)[1];
+    if(!['A','M'].includes(t.change))throw Error('Deletion or rename is not a publish request');
+    const supplementVideo=t.path.includes('/video-supplements/');
+    req={mode:'reviewed_littlefox_v2',contentId,publish:supplementVideo||t.change==='A',supplementVideo};
+  }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
+}else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
+  if(!['course','video_supplement'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
+  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement'};
 }
 req=req||JSON.parse(await fs.readFile(checkedPath,'utf8'));
 if(req.mode!=='reviewed_littlefox_v2'||!/^C\d{7}$/.test(req.contentId||'')||typeof req.publish!=='boolean')throw Error('Invalid release request');
@@ -101,7 +103,13 @@ try{
   if(!Array.isArray(episodes))throw Error('Invalid R2 episode index');
   const existingMatches=episodes.map((e,i)=>({e,i})).filter(({e})=>Number(e.episodeId)===out.episodeNumber||e.sourceContentId===id||e.storyBook?.contentId===id);
   step('r2_real_state_checked',{episodeIndexExists:episodeIndexRaw!==null,existingEpisodes:episodes.length,latestEpisode:episodes.reduce((best,e)=>Number(e.episodeId)>Number(best?.episodeId||0)?{episodeId:Number(e.episodeId),title:e.title||null,contentId:e.sourceContentId||e.storyBook?.contentId||null}:best,null),targetExists:existingMatches.length>0,matchingEntries:existingMatches.map(({e})=>({episodeId:Number(e.episodeId),title:e.title||null,contentId:e.sourceContentId||e.storyBook?.contentId||null}))});
-  if(req.repairStorybookIndex===true){
+  if(req.supplementVideo===true){
+    if(req.forceRepublish||req.repairVideo||req.repairStorybookIndex)throw Error('Video supplement must be a separate operation');
+    const supplement=JSON.parse(await fs.readFile('automation/littlefox-daily/video-supplements/'+id+'.json','utf8'));
+    const result=await publishVideoSupplement({store,target:base+'episodes.json',originalRaw:episodeIndexRaw,supplement,out,publish:req.publish,allowPublish:process.env.LF_ALLOW_PUBLISH==='1'});
+    report.status=result.status;
+    step('user_authorized_video_only',{changedObjects:result.changedObjects,backup:result.backup||null});
+  }else if(req.repairStorybookIndex===true){
     if(req.publish!==true||req.forceRepublish===true||req.repairVideo===true)
       throw Error('Storybook index repair requires explicit publish true and no other repair mode');
     if(existingMatches.length!==1||Number(existingMatches[0].e.episodeId)!==out.episodeNumber||
@@ -144,43 +152,12 @@ try{
       report.status='storybook_index_repaired_verified';
       step('storybook_index_written_and_readback',{contentId:id,episodeNumber:out.episodeNumber,previousRows:index.length,currentRows:verified.length,changedObjects:1});
     }
-  }else if(req.repairVideo===true&&existingMatches.length>0&&!req.forceRepublish){
-    // Explicitly requested video-only repair for an existing lesson. Never
-    // rewrite learning materials, quiz, subtitles, or series/global indexes.
-    if(req.publish!==true)throw Error('Video repair requires explicit publish:true');
-    const matches=existingMatches;
-    if(matches.length!==1||Number(matches[0].e.episodeId)!==out.episodeNumber||
-       (matches[0].e.sourceContentId||matches[0].e.storyBook?.contentId)!==id)
-      throw Error('Existing episode and C ID do not match uniquely; refusing video repair');
-    const {e:current,i:idx}=matches[0];
-    const player=await readPlayer(id,fetch);
-    if(!isEpisodeMatch(player.item.cont_title,out.title))throw Error('Official player title mismatch during video repair');
-    const video=await verifyPlaylist(player.video,fetch);
-    step('official_video_verified',{host:new URL(video).hostname,contentId:id});
-    if(process.env.LF_ALLOW_PUBLISH!=='1')throw Error('Video repair publish safeguard disabled');
-    const repaired={...current,sourceType:'hls',video:{...(current.video||{}),source:'hls',hlsUrl:video},
-      sourceUrls:{...(current.sourceUrls||{}),video}};
-    const modified=episodes.map((e,i)=>i===idx?repaired:e);
-    const target=base+'episodes.json';
-    const previous=await store.get(target);
-    if(previous===null)throw Error('Original R2 episode index unavailable');
-    const backup='data/__littlefox-sync/backups/video-repair-'+id+'-'+
-      new Date().toISOString().replace(/[:.]/g,'-')+'/'+target.slice(5);
-    await store.put(backup,previous);
-    step('r2_episodes_backup_written',{key:backup});
-    const next=JSON.stringify(modified,null,2)+'\n';
-    await store.put(target,next);
-    const got=await store.get(target);
-    if(got!==next)throw Error('R2 video repair readback mismatch');
-    const verified=JSON.parse(got);
-    if(verified.length!==episodes.length||
-       verified.some((x,i)=>i!==idx&&JSON.stringify(x)!==JSON.stringify(episodes[i]))||
-       verified[idx].video?.hlsUrl!==video||verified[idx].sourceUrls?.video!==video)
-      throw Error('R2 video repair changed unexpected episode fields');
-    report.status='video_repaired_verified';
-    step('r2_video_only_written_and_verified',{episodeNumber:out.episodeNumber,videoUrl:video,changedEpisodeCount:1,untouchedEpisodeCount:episodes.length-1});
+  }else if(req.repairVideo===true){
+    throw Error('Automatic video repair retired; submit an authorized video-supplements request');
   }else if(existingMatches.length&&!req.forceRepublish){
-    report.status='already_published';step('duplicate_existing', {reason:'R2 already holds target episode or C ID'});
+    if(existingMatches.length!==1||Number(existingMatches[0].e.episodeId)!==out.episodeNumber||(existingMatches[0].e.sourceContentId||existingMatches[0].e.storyBook?.contentId)!==id)throw Error('Existing episode/C-ID conflict');
+    report.status=existingMatches[0].e.video?.hlsUrl?'already_published':'already_published_video_pending';
+    step('duplicate_existing',{reason:'R2 holds matching episode and C ID'});
   }else if(!req.forceRepublish&&out.episodeNumber>Math.max(0,...episodes.map(e=>Number(e.episodeId)||0))+1){
     const latest=Math.max(0,...episodes.map(e=>Number(e.episodeId)||0));
     report.status='blocked_sequence_gap';
@@ -207,10 +184,13 @@ try{
       throw Error('R2 episode sequence has gaps; cannot safely republish');
     step('target_mode',{mode:req.forceRepublish?'full_republish':'new_publish',previousEntry:existingMatches.length>0});
     step('r2_current_index_checked',{existingEpisodes:episodes.length});
-    const player=await readPlayer(id,fetch);
-    if(!isEpisodeMatch(player.item.cont_title,out.title))throw Error('Official player title mismatch '+player.item.cont_title);
-    const video=await verifyPlaylist(player.video,fetch);
-    step('official_video_verified',{host:new URL(video).hostname});
+    const official=await resolveOfficialSeriesEpisode({seriesId:out.seriesId,title:out.title},fetch);
+    if(official.contentId!==id||official.seriesEpisodeNumber!==out.episodeNumber)throw Error('Official catalog identity mismatch');
+    const deferred=isDeferredCourse(out);
+    if(deferred&&(out.coursePolicy!=='official_quiz_deferred_video_v1'||out.publicationAuthorized!==true||out.videoStatus!=='awaiting_user_video'))throw Error('New course requires approved deferred-video policy');
+    // No player/HLS resolution. Preserve a previously published video on an explicit legacy republish.
+    const video=req.forceRepublish?existingMatches[0]?.e?.video?.hlsUrl||null:null;
+    step('official_catalog_verified',{contentId:id,episodeNumber:out.episodeNumber,videoStatus:video?'available':'awaiting_user_video'});
     const [er,cr,pdf]=await Promise.all([get(want.textOriginal),get(want.caption),get(want.storybook,{method:'HEAD'})]);
     const [en,xml]=await Promise.all([er.text(),cr.text()]);
     const paragraphs=textParagraphs(en);
@@ -221,20 +201,25 @@ try{
     const transcript=paragraphs.map(p=>p.text.toLowerCase()).join(' ');
     const vocabulary=out.vocabulary||[];
     if(vocabulary.length<6||vocabulary.length>14||vocabulary.some(v=>!v.word||!v.meaningZh||!v.example||!v.exampleZh||!transcript.includes(v.word.toLowerCase())||!Array.isArray(v.paragraphIds)||!v.paragraphIds.some(pid=>paragraphs.some(p=>p.id===pid&&p.text.toLowerCase().includes(v.word.toLowerCase())))))throw Error('Vocabulary source or shape invalid');
-    const questions=out.quiz?.questions?.map(q=>{
-      const pid=q.evidence?.paragraphIds?.[0];
-      const p=paragraphs.find(x=>x.id===pid);
-      if(!p||q.evidence?.sourceContentId!==id)throw Error('Quiz evidence paragraph mismatch');
-      return {...q,evidence:{...q.evidence,quote:p.text}};
-    });
-    if(Number(out.level)>=3){
-      const errors=checkQuiz({questions},paragraphs,id);
-      if(errors.length)throw Error('Quiz validator: '+errors.join('; '));
-    }else if(out.quiz)throw Error('Low-level new course must not add Quiz automatically');
+    let courseQuiz=null,quizStatus;
+    if(deferred){
+      ({quiz:courseQuiz,quizStatus}=reviewedOfficialQuiz(out,paragraphs));
+    }else{
+      const questions=out.quiz?.questions?.map(q=>{
+        const p=paragraphs.find(x=>x.id===q.evidence?.paragraphIds?.[0]);
+        if(!p||q.evidence?.sourceContentId!==id)throw Error('Quiz evidence paragraph mismatch');
+        return {...q,evidence:{...q.evidence,quote:p.text}};
+      });
+      if(Number(out.level)>=3){
+        const errors=checkQuiz({questions},paragraphs,id);
+        if(errors.length)throw Error('Legacy Quiz validator: '+errors.join('; '));
+        courseQuiz={questions};
+      }else if(out.quiz)throw Error('Low-level legacy course must not add Quiz automatically');
+    }
     if(!Array.isArray(out.sections)||out.sections.length<2||out.sections.some(s=>!Array.isArray(s.paragraphIds)||!s.paragraphIds.every(pid=>paragraphs.some(p=>p.id===pid))))throw Error('Invalid V2 story sections');
-    step('v2_curriculum_and_quiz_checked',{words:vocabulary.length,questions:questions?.length||0,sections:out.sections.length});
+    step('v2_curriculum_and_quiz_checked',{words:vocabulary.length,questions:courseQuiz?.questions?.length||0,quizStatus:quizStatus||'legacy',sections:out.sections.length});
     const release={title:out.title,seriesEpisodeNumber:out.episodeNumber,date:out.releaseDate};
-    const prepared=prepareUpdate({seriesId:out.seriesId,release,id,video,cues,paragraphs,course:{vocabulary,quiz:Number(out.level)>=3?{questions}:null},episodes:appendBase,readings,vocabularies,quizzes,series,seriesList,sourceUrls:{text:want.textOriginal,storybook:want.storybook},captionXml:xml});
+    const prepared=prepareUpdate({seriesId:out.seriesId,release,id,video,cues,paragraphs,course:{vocabulary,quiz:courseQuiz},episodes:appendBase,readings,vocabularies,quizzes,series,seriesList,sourceUrls:{text:want.textOriginal,storybook:want.storybook},captionXml:xml,quizStatus});
     if(!prepared)throw Error('Unexpected duplicate after preflight');
     const files=prepared.files;
     // The reader does not discover books from episodes.json. Keep its separate
@@ -273,7 +258,7 @@ try{
         const received=await store.get(key);
         if(received!==content)throw Error('R2 readback mismatch '+key);
       }
-      report.status='published_verified';step('r2_written_and_readback',{objects:order.length});
+      report.status=video?'published_verified':'published_without_video_verified';step('r2_written_and_readback',{objects:order.length,videoStatus:video?'available':'awaiting_user_video',quizStatus:quizStatus||'legacy'});
     }
   }
 }catch(e){report.status='blocked';report.error=String(e.message||e).slice(0,500)}

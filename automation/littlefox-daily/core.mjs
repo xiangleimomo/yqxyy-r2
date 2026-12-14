@@ -463,20 +463,21 @@ export async function aiCourse({id,title,paragraphs,level,http,env}){
   }
   return result;
 }
-export function prepareUpdate({seriesId,release,id,video,cues,paragraphs,course,episodes,readings,vocabularies,quizzes,series,seriesList,sourceUrls={},captionXml=""}){
+export function prepareUpdate({seriesId,release,id,video,cues,paragraphs,course,episodes,readings,vocabularies,quizzes,series,seriesList,sourceUrls={},captionXml="",quizStatus}){
   if(episodes.some(e=>e.sourceContentId===id||e.storyBook?.contentId===id))return null;
   const episodeId=Math.max(0,...episodes.map(e=>Number(e.episodeId)||0))+1;
   if(release.seriesEpisodeNumber!==episodeId)throw Error(`Episode sequence mismatch: official ${release.seriesEpisodeNumber}, site expects ${episodeId}`);
   const suffix=String(episodeId).padStart(3,'0');const hasQuiz=Boolean(course?.quiz);
   const bookUrl=sourceUrls.storybook||BOOK(id);
-  const ep={episodeId,title:release.title,titleZh:'',releaseDate:release.date,status:'published',sourceType:'hls',video:{source:'hls',hlsUrl:video},modules:{watch:true,read:true,words:true,vocabulary:true,phrases:false,grammar:false,quiz:hasQuiz,review:false},unlockRequiresQuiz:false,sourceContentId:id,sourceUrls:{video,storybook:bookUrl,text:sourceUrls.text||null,textTranslation:sourceUrls.textTranslation||null,caption:CAPTION(id)},storyBook:{contentId:id,bookId:`littlefox-${id.toLowerCase()}`,pdfUrl:bookUrl,availability:'pdf'}};
+  const ep={episodeId,title:release.title,titleZh:'',releaseDate:release.date,status:'published',sourceType:'hls',video:{source:'hls',hlsUrl:video||null},videoStatus:video?'available':'awaiting_user_video',modules:{watch:Boolean(video),read:true,words:true,vocabulary:true,phrases:false,grammar:false,quiz:hasQuiz,review:false},unlockRequiresQuiz:false,sourceContentId:id,sourceUrls:{video:video||null,storybook:bookUrl,text:sourceUrls.text||null,textTranslation:sourceUrls.textTranslation||null,caption:CAPTION(id)},storyBook:{contentId:id,bookId:`littlefox-${id.toLowerCase()}`,pdfUrl:bookUrl,availability:'pdf'}};
+  if(quizStatus)ep.quizStatus=quizStatus;
   const files={};const base=`data/${seriesId}/`;
   files[base+`subtitles/${suffix}.vtt`]=asVtt(cues);
   if(captionXml)files[base+`subtitles/${suffix}.xml`]=captionXml;
   files[base+'episodes.json']=JSON.stringify([...episodes,ep],null,2)+'\n';
   files[base+'reading-lessons.json']=JSON.stringify({...readings,[episodeId]:{episodeId,title:release.title,source:'official-text',sourceId:id,paragraphs}},null,2)+'\n';
   files[base+'vocabulary.json']=JSON.stringify({...vocabularies,[episodeId]:course.vocabulary.map(x=>({...x,source:'generated-and-evidence-checked-from-official-text'}))},null,2)+'\n';
-  if(hasQuiz)files[base+'quiz.json']=JSON.stringify({...quizzes,[episodeId]:{episodeId,title:release.title+' Quiz',styleReference:'yqxyy-v2-story-comprehension',questions:course.quiz.questions.map((q,i)=>({id:`q${i+1}`,type:'single-choice',category:'reading',...q,source:'editorial-official-read'}))}},null,2)+'\n';
+  if(hasQuiz)files[base+'quiz.json']=JSON.stringify({...quizzes,[episodeId]:{episodeId,title:release.title+' Quiz',styleReference:course.quiz.source==='official-quiz'?'littlefox-official-quiz':'yqxyy-v2-story-comprehension',...(course.quiz.source==='official-quiz'?{source:'official-quiz',sourceContentId:id}:{}),questions:course.quiz.questions.map((q,i)=>({id:`q${i+1}`,type:'single-choice',category:'reading',...q,source:course.quiz.source==='official-quiz'?'official-quiz':'editorial-official-read'}))}},null,2)+'\n';
   files[base+'series.json']=JSON.stringify({...series,totalEpisodes:Math.max(series.totalEpisodes||0,episodeId)},null,2)+'\n';
   const index=seriesList.map(s=>s.seriesId===seriesId?{...s,readyEpisodes:Math.max(Number(s.readyEpisodes)||0,episodeId)}:s);
   files['data/series-list.json']=JSON.stringify(index,null,2)+'\n';

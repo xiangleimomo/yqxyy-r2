@@ -31,3 +31,6 @@ Validation: `node --test automation/littlefox-daily/core.test.mjs` in a normal N
 ## Official catalog C-ID discovery (2026-11-13)
 
 The scheduled GitHub collector reads the official monthly calendar, then matches the exact episode title in the official full-series catalog `contents_list_v2/FSxxxx`. That catalog entry supplies both the absolute series episode position and its `data-fcid` C-ID. The collector uses this official C-ID directly, then verifies the official player title, M3U8, English Text, Storybook and caption XML before handing off the source artifact. It does not discard the catalog C-ID or depend on third-party search results. If the exact catalog title is missing or ambiguous, the episode remains blocked; no C-ID is guessed. ChatGPT receives only the verified source artifact and handles the teaching materials; GitHub then handles R2 publishing.
+
+## 2026-12-14 工作日增量
+以 [V2 第10–10.2节](../../docs/DOT_WORKFLOW_V2.md) 为准。Dot 制作官方 Quiz 和非视频模块，Actions 独立发布；授权视频走 `video-supplements/Cxxxxxxx.json`。旧视频前置和自行出题不再适用于新增课程。

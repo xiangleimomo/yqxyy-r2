@@ -90,3 +90,11 @@ R2 公开基址：https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/
 
 ### 10.1 单一负责人模式
 Dot 是 Little Fox 工作日增量的唯一任务负责人，负责发现更新、获取授权素材、制作、审核、提交、跟踪 GitHub Actions 及 R2 读回验收。GPT 或其他工具只是 Dot 可自行使用的辅助能力，不设独立人工交接或等待 GPT 确认的节点。现有定时采集器作为可复用的技术辅助及缓存，不另设人工交接；当素材包缺失、延迟或仅因缺视频未交接时，Dot 应在授权范围内继续独立处理非视频素材或使用现有兼容采集工具，不能将等待定时采集视为任务完成。保留既有采集任务，直至替代链路测试通过，避免遗漏更新。GitHub Actions 是唯一正式 R2 发布器，负责确定性校验、备份、上传、读回，不承担 AI 出题或自动解析视频。用户仅负责提供授权 M3U8；非视频模块独立上架，视频后补。Dot 按实际状态闭环汇报，遇旧代码不兼容时记录具体故障，保留已完成成果，不绕过生产校验。其他课程标准和权限不变。
+
+### 10.2 新增课件及独立视频补充协议
+
+现有 outbox schemaVersion:1 增加 coursePolicy:"official_quiz_deferred_video_v1"、publicationAuthorized:true（真实授权）、videoStatus:"awaiting_user_video"。官方 Quiz 已核验时写 quizStatus:"available"、sourceVerification.officialQuiz:true、quiz:{source:"official-quiz",sourceContentId:"当前C-ID",questions:[...]}；保留官方题、选项、顺序、答案，沿用 question/options[{key,text}]/answer/explanation/evidence。具体中文解析与本集真实段落证据保持；无对应段落时仅使用 evidence:{sourceContentId:"当前C-ID",source:"official-quiz"}，不得编造原文。格式校验不等于官方来源复核；Dot 须逐题审核原始授权素材。缺 Quiz 时 quiz:null、quizStatus:"awaiting_official_quiz"（适用课程）或 "not_applicable"（原本无 Quiz）。历史编辑型 Quiz 仍执行旧校验。
+
+采集器复用 R2 连续 C-ID 并核对官方目录标题和集数，不打开播放器、不解析 HLS。无视频的新课件正式发布状态 published_without_video_verified，video.hlsUrl=null、sourceUrls.video=null、modules.watch=false、videoStatus=awaiting_user_video，其他已审核模块正常上架。已有待视频课程算入连续集数。
+
+用户提供有权公开分发的 M3U8 后，Dot 新建或修改 automation/littlefox-daily/video-supplements/Cxxxxxxx.json（见该目录 README），触发同一发布 Action；仅更新对应集的 episodes.json 视频字段及 Watch，备份与读回，状态 video_supplemented_verified。重复请求幂等，替换不同已有地址须明确 replaceExisting:true。禁止把凭据、签名 token、私有链接写入公开 GitHub/R2；此类链接须走受保护授权播放入口。发布器不会自行请求或解析 HLS，终端播放另行验收。手动 workflow_dispatch 默认 dry-run，可选 course 或 video_supplement、C-ID 和 publish；旧 repairVideo 自动解析路径不再使用。不得触发 Netlify/APK。

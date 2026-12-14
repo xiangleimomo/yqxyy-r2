@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {chinaDate,makeR2,scheduleReleases,nextIdFromEpisodes,readPlayer,isEpisodeMatch,verifyPlaylist,parseCaptions,textParagraphs,textPageShape,ORIGINAL_TEXT} from './core.mjs';
+import {chinaDate,makeR2,scheduleReleases,nextIdFromEpisodes,resolveOfficialSeriesEpisode,parseCaptions,textParagraphs,textPageShape,ORIGINAL_TEXT} from './core.mjs';
 const d=chinaDate(),out=`automation/littlefox-daily/inbox/${d.date}.json`;
 const privateOut='/tmp/littlefox-source-'+d.date+'.json';
 const result={schemaVersion:2,date:d.date,status:'checking',workflowRunId:process.env.GITHUB_RUN_ID||null,privateArtifactName:'littlefox-source-'+(process.env.GITHUB_RUN_ID||'local'),items:[],errors:[]};
@@ -19,46 +19,24 @@ try{
   const item={seriesId:calendarRelease.seriesId,calendarEpisodeNumber:calendarRelease.calendarEpisodeNumber,calendarKeyword:calendarRelease.calendarKeyword,title:calendarRelease.title,level:calendarRelease.level,status:'checking'};
   result.items.push(item);
   try{
-   // Sequential mode: use the live R2 episode index as the sole numbering anchor.
-   // No Bing search or official catalog lookup is performed for C-ID discovery.
+   // Confirm the official public catalog identity and existing R2 anchor.
+   // No player or HLS access is necessary for non-video materials.
    const old=await store.get(`data/${calendarRelease.seriesId}/episodes.json`);if(!old)throw Error('R2 episode index missing');
    const episodes=JSON.parse(old);
+   const official=await resolveOfficialSeriesEpisode(calendarRelease,fetch);
+   const release={...calendarRelease,seriesEpisodeNumber:official.seriesEpisodeNumber};
+   const id=official.contentId;
+   item.episodeNumber=release.seriesEpisodeNumber;item.contentId=id;
+   if(!/^C\d{7}$/.test(id||''))throw Error('Official catalog C-ID missing');
+   const existing=episodes.filter(e=>Number(e.episodeId)===release.seriesEpisodeNumber||e.sourceContentId===id||e.storyBook?.contentId===id);
+   if(existing.length){
+     if(existing.length!==1||Number(existing[0].episodeId)!==release.seriesEpisodeNumber||(existing[0].sourceContentId||existing[0].storyBook?.contentId)!==id)throw Error('R2 episode/C-ID conflict');
+     item.status='already_published';item.videoStatus=existing[0].video?.hlsUrl?'available':'awaiting_user_video';continue;
+   }
    const maxEpisode=Math.max(0,...episodes.map(e=>Number(e.episodeId)||0));
-   const release={...calendarRelease,seriesEpisodeNumber:maxEpisode+1};
-   item.episodeNumber=release.seriesEpisodeNumber;
-   if(release.seriesEpisodeNumber>maxEpisode+1){
-    item.publicationBlockedBySequenceGap=true;
-    item.r2LatestEpisodeNumber=maxEpisode;
-    item.missingEpisodeNumbers=Array.from({length:release.seriesEpisodeNumber-maxEpisode-1},(_,i)=>maxEpisode+i+1);
-   }
-   // Derive the candidate from the latest verified episode in this series.
-   // Missing anchors block safely; no search, guess, or cross-series fallback.
-   const id=nextIdFromEpisodes(episodes,release.seriesEpisodeNumber);
-   if(!/^C\d{7}$/.test(String(id||'')))throw Error('No verified previous R2 C-ID anchor; sequential C-ID cannot be derived');
-   item.contentId=id;
-   const existing=episodes.find(e=>Number(e.episodeId)===release.seriesEpisodeNumber);
-   if(existing){
-    const existingId=existing.sourceContentId||existing.storyBook?.contentId;
-    if(existingId===id&&existing.video?.hlsUrl){item.status='already_published';continue;}
-    throw Error(`R2 episode number conflict at ${release.seriesEpisodeNumber}: existing C ID ${existingId||'missing'}, sequential candidate C ID ${id}`);
-   }
-   // Video may be published later than the official Text and C ID.
-   // Distinguish a confirmed C ID from release readiness.
-   let metadata=null, pendingVideoReason=null;
-   try {
-     metadata=await readPlayer(id,fetch,false);
-     if(!isEpisodeMatch(metadata.item.cont_title,release.title))throw Error('Official title mismatch');
-   } catch(e) {
-     if(String(e.message||e)==='Official title mismatch')throw e;
-     // The sequential candidate is checked against official English Text below,
-     // even when player/video metadata has not yet been released.
-     pendingVideoReason='Player metadata not yet available: '+String(e.message||e).slice(0,180);
-   }
-   item.contentIdVerified=true;
-   try {
-     const player=await readPlayer(id,fetch);
-     item.video=await verifyPlaylist(player.video,fetch);
-   } catch(e) { pendingVideoReason=String(e.message||e).slice(0,250); }
+   if(release.seriesEpisodeNumber!==maxEpisode+1)throw Error('R2 sequence gap; do not skip episodes');
+   if(nextIdFromEpisodes(episodes,release.seriesEpisodeNumber)!==id)throw Error('Official catalog C-ID differs from R2 sequential anchor');
+   item.contentIdVerified=true;item.videoStatus='awaiting_user_video';
    item.storybook=`https://res.littlefox.com/en/supplement/load_pdf/${id}`;
    const pdf=await fetch(item.storybook,{method:'HEAD',signal:AbortSignal.timeout(20000)});
    if(!pdf.ok&&pdf.status!==405)throw Error('Storybook HTTP '+pdf.status);
@@ -73,11 +51,10 @@ try{
    if(paragraphs.length<3)throw Error('Official English Text paragraphs unavailable; orgShape='+textPageShape(orgHtml));
    // Only verified English is required. No translated text is fetched or aligned.
    item.paragraphCount=paragraphs.length;
-   if(pendingVideoReason){item.status='awaiting_video';item.videoStatus='not_yet_available';item.videoError=pendingVideoReason;continue;}
-   item.videoStatus='verified';item.status='ready_for_chatgpt';
+   item.status='ready_for_chatgpt';
    // Full source paragraphs are ONLY in the ephemeral GitHub Actions artifact,
    // NEVER added to the public repository or printed into workflow logs.
-   sources.items.push({seriesId:release.seriesId,episodeNumber:release.seriesEpisodeNumber,calendarEpisodeNumber:release.calendarEpisodeNumber,calendarKeyword:release.calendarKeyword,publicationBlockedBySequenceGap:item.publicationBlockedBySequenceGap||false,r2LatestEpisodeNumber:item.r2LatestEpisodeNumber??null,missingEpisodeNumbers:item.missingEpisodeNumbers||[],contentId:id,title:release.title,level:release.level,releaseDate:d.date,officialSourceUrls:{textOriginal:item.textOriginal,caption:item.caption,storybook:item.storybook},paragraphs,captionCues:cues,verification:{playerTitle:metadata?.item?.cont_title||null,captionCueCount:cues.length,paragraphCount:paragraphs.length,textLanguage:'en',storybookHeadStatus:pdf.status},status:'ready_for_chatgpt'});
+   sources.items.push({seriesId:release.seriesId,episodeNumber:release.seriesEpisodeNumber,calendarEpisodeNumber:release.calendarEpisodeNumber,calendarKeyword:release.calendarKeyword,publicationBlockedBySequenceGap:item.publicationBlockedBySequenceGap||false,r2LatestEpisodeNumber:item.r2LatestEpisodeNumber??null,missingEpisodeNumbers:item.missingEpisodeNumbers||[],contentId:id,title:release.title,level:release.level,releaseDate:d.date,officialSourceUrls:{textOriginal:item.textOriginal,caption:item.caption,storybook:item.storybook},paragraphs,captionCues:cues,verification:{officialCatalogMatched:true,officialTitle:release.title,captionCueCount:cues.length,paragraphCount:paragraphs.length,textLanguage:'en',storybookHeadStatus:pdf.status},videoStatus:'awaiting_user_video',status:'ready_for_chatgpt'});
    item.sourceArtifact=true;
   }catch(e){item.status='blocked';item.error=String(e.message||e).slice(0,1200);}
  }

@@ -6,7 +6,20 @@ on:
     paths:
       - 'automation/littlefox-daily/publish-request.json'
       - 'automation/littlefox-daily/outbox/C*.json'
+      - 'automation/littlefox-daily/video-supplements/C*.json'
   workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        options: [course, video_supplement, legacy_request]
+        default: course
+      content_id:
+        description: 'Exact C-ID (required except legacy_request)'
+        type: string
+      publish:
+        description: 'Write to R2 (unchecked is dry-run)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -25,17 +38,22 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       LF_ALLOW_PUBLISH: '1'
+      LF_REQUEST_MODE: ${{ inputs.operation || '' }}
+      LF_CONTENT_ID: ${{ inputs.content_id || '' }}
+      LF_REQUEST_PUBLISH: ${{ inputs.publish || false }}
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2  # Needed to distinguish newly added outbox JSON from edits
+          fetch-depth: 0  # Compare full push
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
       - run: npm ci --omit=dev
       - name: Check safe no-AI outbox publisher syntax
-        run: node --check automation/littlefox-daily/publish-outbox.mjs
+        run: |
+          node --check automation/littlefox-daily/publish-outbox.mjs
+          node --test automation/littlefox-daily/deferred-media.test.mjs
       - name: Verify official sources and publish only on explicit request
         id: publish
         continue-on-error: true

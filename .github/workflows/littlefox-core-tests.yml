@@ -24,6 +24,8 @@ jobs:
         run: |
           node --check automation/littlefox-daily/core.mjs
           node --check automation/littlefox-daily/collect-handoff.mjs
+          node --check automation/littlefox-daily/publish-outbox.mjs
+          node --check automation/littlefox-daily/deferred-media.mjs
           node --check automation/littlefox-backfill/audit.mjs
           node --check automation/littlefox-backfill/collect.mjs
           node --check automation/littlefox-backfill/publish-internal.mjs
@@ -32,4 +34,4 @@ jobs:
       - name: Compile static website for new historical episode interface
         run: npm run build
       - name: Run Little Fox core regression tests
-        run: node --test automation/littlefox-daily/core.test.mjs
+        run: node --test automation/littlefox-daily/core.test.mjs automation/littlefox-daily/deferred-media.test.mjs
