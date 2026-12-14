@@ -1,3 +1,4 @@
+import {normalizeLittleFoxVttText} from './subtitle-timeline.mjs';
 import {uploadAuthorizedPdfToPone} from './pone.mjs';
 /**
  * Little Fox daily *incremental* course pipeline.
@@ -423,7 +424,7 @@ export function parseCaptions(xml){
   return cues;
 }
 function vttTime(n){let ms=Math.round(n*1000);const h=Math.floor(ms/3600000);ms%=3600000;const m=Math.floor(ms/60000);ms%=60000;const s=Math.floor(ms/1000);return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}.${String(ms%1000).padStart(3,'0')}`;}
-export function asVtt(cues){return 'WEBVTT\n\n'+cues.map((x,i)=>`${i+1}\n${vttTime(x.start)} --> ${vttTime(x.end)}\n${x.text}\n`).join('\n');}
+export function asVtt(cues){return 'WEBVTT\n\n'+cues.map((x,i)=>`${i+1}\n${vttTime(x.start)} --> ${vttTime(x.end)}\n${normalizeLittleFoxVttText(x.text)}\n`).join('\n');}
 export function checkQuiz(quiz,paragraphs,id){
   const errors=[];if(!quiz||!Array.isArray(quiz.questions)||quiz.questions.length!==5)return ['Requires exactly 5 questions'];
   const answerKeys=[];const seen=new Set();
