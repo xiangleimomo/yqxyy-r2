@@ -109,3 +109,5 @@ Dot 是 Little Fox 工作日增量的唯一任务负责人，负责发现更新�
 4. 非视频首发可保存正文零点的字幕供读课，清楚区分与完整视频的播放轴，不阻塞 Read、Word、Storybook 或 Quiz。视频后补前先核准播放版字幕，实测开头、中段、结尾各一处，记录片头、裁剪、偏移、原 XML 摘要、输出摘要、播放资产指纹和三处读回验收。不以相同视频路径或数值预检代替三点实播；未验收不宣称已对齐。没有字幕的合规歌曲不凭空生成时间轴。
 5. 预检工具：`node automation/littlefox-daily/subtitle-timeline.mjs <私有请求文件>`；测试：`node automation/littlefox-daily/subtitle-timeline.test.mjs`。输入字段见工具注释。工具仅从原始 XML 生成本地 VTT 候选与脱敏回执，不写 GitHub 或 R2；正式修改须由现有授权 GitHub Actions 路径执行、备份后读回，不能把视频后补的仅视频写入当成字幕发布。如缺合规字幕单项发布方式，先保留候选与验收记录，不用全课强制重发替代。
 源代码参考：[官方字幕时间换算](https://res.littlefox.com/static/player_h5/js/VideoSubtitlePlayer.js)、[官方 Skip 与播放参数](https://res.littlefox.com/static/player_h5/js/player_h5.js)。
+
+**历史重新处理与替换。** 用户确认所有已有 Little Fox 播放字幕（含人工对轴版本）都从同集官方原始 XML 重新计算，不沿用旧偏移，也不因曾人工处理而从队列排除。先处理《三国演义》，第16集作为首个试发样本；其余系列暂不批量上线，等确认该系列的结果。发布只替换站内使用的 VTT，原 XML 不动，旧 VTT 按哈希备份，其它课程资源与学习记录不动。审核清单位于 `automation/littlefox-daily/subtitle-supplements/Cxxxxxxx.json`，沿用同一 Little Fox Reviewed Outbox Actions 的 `subtitle_timeline` 模式；手动触发默认 dry-run，只有新增且明确审核通过的清单才自动正式发布。发布器校验三个实播点、现行视频指纹、原始 XML/线上旧稿/候选 VTT 三个哈希、条件写入及读回。已手动调过旧版延迟的个人设备，试播时把字幕延迟重置为 `0.0s`，以免个人补偿和新版字幕重复叠加。
