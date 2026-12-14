@@ -1,0 +1,96 @@
+name: Little Fox official preview smoke
+on:
+  push:
+    branches: ['test/littlefox-official-preview-c0013600']
+    paths: ['.github/workflows/littlefox-official-preview-smoke.yml']
+permissions: {}
+jobs:
+  official-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check official preview and report HLS status only
+        shell: bash
+        run: |
+          set -eu
+          dir="$(mktemp -d)"
+          cd "$dir"
+          npm install --no-audit --no-fund --no-save playwright@1.56.1
+          cat > smoke.mjs <<'NODE'
+          import { chromium } from 'playwright';
+          const report = {
+            contentId: 'C0013600', episode: 16, officialPlayer: false,
+            targetTitleSeen: false, previewLabel: false, videoAdvanced: false,
+            hlsResponses: 0, hlsSuccesses: 0, lastHlsStatus: null, stage: 'launch'
+          };
+          let browser;
+          function officialPlayer(page) {
+            const url = new URL(page.url());
+            return url.protocol === 'https:' && url.hostname === 'www.littlefox.com' && url.pathname === '/en/player_h5/view';
+          }
+          try {
+            browser = await chromium.launch({ channel: 'chrome', headless: true });
+            const context = await browser.newContext();
+            context.on('response', response => {
+              try {
+                const media = new URL(response.url());
+                const page = response.frame().page();
+                if (media.protocol !== 'https:' || !/(^|\.)littlefox\.com$/i.test(media.hostname) || !officialPlayer(page)) return;
+                const mime = response.headers()['content-type'] ?? '';
+                if (!/\.m3u8$/i.test(media.pathname) && !/(application|audio)\/(vnd\.apple\.mpegurl|x-mpegurl)/i.test(mime)) return;
+                report.hlsResponses++;
+                report.lastHlsStatus = response.status();
+                if (response.ok()) report.hlsSuccesses++;
+              } catch {}
+            });
+            const catalog = await context.newPage();
+            report.stage = 'official_catalog';
+            const html = await catalog.goto('https://www.littlefox.com/en/readers/contents_list_v2/FS0183', {waitUntil:'domcontentloaded',timeout:30000});
+            report.catalogHttp = html?.status() ?? null;
+            if (!html?.ok()) throw new Error('catalog_http');
+            const row = catalog.locator('[data-fcid="C0013600"][data-idx="16"][data-opendate="20261214"]').filter({hasText:/The Bear.s Roar/i});
+            await row.waitFor({state:'visible',timeout:18000});
+            report.targetTitleSeen = true;
+            report.stage = 'click_episode';
+            await row.getByText(/The Bear.s Roar/i).first().click({timeout:15000});
+            report.stage = 'official_play_button';
+            const play = catalog.getByText('Play',{exact:true}).filter({visible:true});
+            if (!context.pages().some(officialPlayer)) await play.first().click({timeout:15000});
+            report.stage = 'official_player';
+            const waitUntil = Date.now() + 25000;
+            let player;
+            while (Date.now() < waitUntil && !(player = context.pages().find(officialPlayer))) await new Promise(r=>setTimeout(r,250));
+            if (!player) throw new Error('player_not_open');
+            report.officialPlayer = true;
+            report.stage = 'watch_preview';
+            let first = null;
+            const bound = Date.now()+75000;
+            while (Date.now()<bound && officialPlayer(player)) {
+              const s = await player.evaluate(() => {
+                const v = Array.from(document.querySelectorAll('video')).find(e=>e.readyState>=2 && !e.paused && e.getClientRects().length>0);
+                return {preview:/\bPreview\b[\s.…:–-]*\d+\s*second/i.test(document.body?.innerText || ''), time:v?.currentTime ?? null};
+              }).catch(()=>({preview:false,time:null}));
+              if (s.preview) {
+                report.previewLabel = true;
+                if (s.time !== null) {
+                  first ??= s.time;
+                  if (s.time - first >= 0.7) report.videoAdvanced = true;
+                }
+                if (report.videoAdvanced) break;
+              } else if (report.previewLabel) break;
+              await new Promise(r=>setTimeout(r,300));
+            }
+            report.stage = 'finished';
+          } catch (error) {
+            report.errorKind = error?.name === 'TimeoutError' ? 'timeout' : 'step_failed';
+          } finally {
+            await browser?.close();
+          }
+          report.result=report.previewLabel && report.videoAdvanced && report.hlsSuccesses > 0 ? 'official_preview_hls_observed' : 'not_verified';
+          console.log('LF_PREVIEW_RESULT '+JSON.stringify(report));
+          if (report.result !== 'official_preview_hls_observed') process.exitCode=1;
+          NODE
+          node smoke.mjs
