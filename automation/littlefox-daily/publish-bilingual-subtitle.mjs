@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFile,writeFile} from 'node:fs/promises';
 import {bilingualTextParagraphs,ORIGINAL_TEXT,TRANSLATED_TEXT} from './core.mjs';
 import {buildStore} from './publish-subtitle-timeline.mjs';
-import {isReviewedDefaultHls,alignTk11OfficialRows,legacyLabelRoute} from './three-kingdoms-subtitle-routing.mjs';
+import {isReviewedDefaultHls,alignReviewedTkOfficialRows,legacyLabelRoute} from './three-kingdoms-subtitle-routing.mjs';
 
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const hashOK=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
@@ -68,7 +68,7 @@ export async function applyReviewedBilingual({m,store,http=fetch,publish=false,a
  const ep=hits[0], oldTracks=ep.subtitleTracks||{};
  assert((!oldTracks.english||oldTracks.english===enUrl)&&(!oldTracks.englishChinese||oldTracks.englishChinese===biUrl)&&(!oldTracks.chinese||oldTracks.chinese===zhUrl),'Existing track mapping differs');
  const [org,trans]=await Promise.all([getOfficialText(http,ORIGINAL_TEXT(m.fc_id)),getOfficialText(http,TRANSLATED_TEXT(m.fc_id))]);
- const rows=m.translationProfile===undefined?bilingualTextParagraphs(org,trans):alignTk11OfficialRows(m,org,trans);
+ const rows=m.translationProfile===undefined?bilingualTextParagraphs(org,trans):alignReviewedTkOfficialRows(m,org,trans);
  assert.equal(sha(JSON.stringify(rows)),m.translationRowsSha256,'Official bilingual text changed');
  const out=buildBilingualVtts(en.text,rows,m.cuts);
  assert.equal(sha(out.zh),m.chineseSha256,'Reviewed Chinese VTT changed');
