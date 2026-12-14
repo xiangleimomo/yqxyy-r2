@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d54ccd1372c937d2589f2b401bf69ec6f87cc6bafad380322142dbf3a5013b57",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb93456-ep08",
+      "title_zh": "见到新朋友，怎么相互介绍？",
+      "title_en": "Meet My Family: Making Introductions",
+      "category": "影视片段",
+      "cefr_hint": "A1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+      "duration_seconds": 2515,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-93456"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lkgcmvlk.json",
+        "sha256": "14b3232ba0220192551120bd8819b35ecf5385849a47403c335f4de896b2226a",
+        "count": 5
+      },
+      "zh": {
+        "url": "https://u.pone.rs/piauitks.json",
+        "sha256": "96bdb8c8a60465b816cd94601ade86feadae171b365181487a837fe467a2e7b8",
+        "count": 5
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d54ccd1372c937d2589f2b401bf69ec6f87cc6bafad380322142dbf3a5013b57",
+  "course_id": "vs-film-tmdb93456-ep08",
+  "source_sha256": "6c5fd70fe6e50135b5ef91820bfa4eef9b279314db2714d819542c9b907f0d6a",
+  "title_zh": "见到新朋友，怎么相互介绍？",
+  "title_en": "Meet My Family: Making Introductions",
+  "cefr": "A1",
+  "words": [
+    {
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001",
+      "lemma": "hey",
+      "cefr": "A1",
+      "pos": "interj.",
+      "meaning_zh": "嘿；吸引熟人的注意，语气随情境而变",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "Hey"
+    },
+    {
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "who",
+      "cefr": "A1",
+      "pos": "pron.",
+      "meaning_zh": "谁；Who's 是 Who is 的缩写",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "Who's"
+    },
+    {
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002",
+      "lemma": "this",
+      "cefr": "A1",
+      "pos": "pron.",
+      "meaning_zh": "这位、这个；这里指在场的一人",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "this"
+    },
+    {
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003",
+      "lemma": "these",
+      "cefr": "A1",
+      "pos": "pron.",
+      "meaning_zh": "这些、这几位；用来介绍不止一人",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "these"
+    },
+    {
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003",
+      "lemma": "my",
+      "cefr": "A1",
+      "pos": "det.",
+      "meaning_zh": "我的",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "my"
+    },
+    {
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003",
+      "lemma": "girl",
+      "cefr": "A1",
+      "pos": "n.",
+      "meaning_zh": "女孩；my girls 在这里说我家的几个孩子",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "girls"
+    },
+    {
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "hello",
+      "cefr": "A1",
+      "pos": "interj.",
+      "meaning_zh": "你好，用来打招呼",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "Hello"
+    },
+    {
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005",
+      "lemma": "hi",
+      "cefr": "A1",
+      "pos": "interj.",
+      "meaning_zh": "嗨、你好，比 hello 更随意",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "Hi"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "pattern": "Who + is + this?",
+      "explanation_zh": "询问面前一位人的身份。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把本集词语与中文意思配对。",
+      "explanation_zh": "区别问人、指一个人、指几个人和打招呼。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "who",
+          "zh": "谁"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "this",
+          "zh": "这位"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "these",
+          "zh": "这几位"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "hi",
+          "zh": "嗨"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "There you are. 在这里大意是什么？",
+      "explanation_zh": "说话人终于看到对方，there 用来引起注意。",
+      "options": [
+        {
+          "id": "A",
+          "text": "你在这儿啊"
+        },
+        {
+          "id": "B",
+          "text": "你什么时候走"
+        },
+        {
+          "id": "C",
+          "text": "你要去哪里"
+        },
+        {
+          "id": "D",
+          "text": "你还好吗"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "these are my girls 中，these 在说谁？",
+      "explanation_zh": "these 和 are 配合指不止一个人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "刚才错过的车"
+        },
+        {
+          "id": "B",
+          "text": "接着要介绍的几个孩子"
+        },
+        {
+          "id": "C",
+          "text": "说话人自己"
+        },
+        {
+          "id": "D",
+          "text": "即将上场的节目"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集这个词的意思。",
+      "explanation_zh": "Hi 是常见的随意问候。",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家回头见"
+        },
+        {
+          "id": "B",
+          "text": "这边请"
+        },
+        {
+          "id": "C",
+          "text": "嗨，你好"
+        },
+        {
+          "id": "D",
+          "text": "多谢帮忙"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hi",
+        "lang": "en-GB"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第1段原声，选出你听到的内容。",
+      "explanation_zh": "原声是在询问面前这位是谁。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Where's Lucy?"
+        },
+        {
+          "id": "B",
+          "text": "Who's there?"
+        },
+        {
+          "id": "C",
+          "text": "Is this yours?"
+        },
+        {
+          "id": "D",
+          "text": "Who's this?"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh. Who's this?",
+        "answer": "Who's this?",
+        "start_char": 4,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 2504623,
+        "end_ms": 2505768
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第2段原声，选出你听到的内容。",
+      "explanation_zh": "原声用 these are 介绍几位家人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "these are my girls,"
+        },
+        {
+          "id": "B",
+          "text": "here are my friends,"
+        },
+        {
+          "id": "C",
+          "text": "this is my sister,"
+        },
+        {
+          "id": "D",
+          "text": "those are my books,"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Lucy, these are my girls,\nMargo, Edith and Agnes.",
+        "answer": "these are my girls,",
+        "start_char": 6,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 2506041,
+        "end_ms": 2509637
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：___ are my classmates, Mei and Lin.",
+      "explanation_zh": "介绍两位同学用 These are。",
+      "options": [
+        {
+          "id": "A",
+          "text": "This"
+        },
+        {
+          "id": "B",
+          "text": "These"
+        },
+        {
+          "id": "C",
+          "text": "She"
+        },
+        {
+          "id": "D",
+          "text": "He"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Which question asks for a person’s identity?",
+      "explanation_zh": "Who is this? 用来问这位是谁。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Where is the bag?"
+        },
+        {
+          "id": "B",
+          "text": "How old is the book?"
+        },
+        {
+          "id": "C",
+          "text": "Who is this?"
+        },
+        {
+          "id": "D",
+          "text": "What time is it?"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：What is the full form of Who's this?",
+      "explanation_zh": "Who's 在这里是 Who is 的缩写。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Who was this?"
+        },
+        {
+          "id": "B",
+          "text": "Whose is this?"
+        },
+        {
+          "id": "C",
+          "text": "Who has this?"
+        },
+        {
+          "id": "D",
+          "text": "Who is this?"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可做备用题。",
+      "explanation_zh": "hello 用来问候。",
+      "options": [],
+      "correct_option_ids": [],
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "hello",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hello",
+        "lang": "en-GB"
+      },
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "在本集里，hello 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "你好"
+        },
+        {
+          "id": "B",
+          "text": "晚安"
+        },
+        {
+          "id": "C",
+          "text": "这几位"
+        },
+        {
+          "id": "D",
+          "text": "谢谢"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "hello 用来问候。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-93456",
+  "series_id": "film-tmdb93456",
+  "series_title_zh": "神偷奶爸2",
+  "series_title_en": "Despicable Me 2",
+  "episode_number": 8,
+  "segment_start_ms": 2502293,
+  "segment_end_ms": 2514680,
+  "grammar_reference_version": 1,
+  "reviewNotes": "原651–655共5对，2502293–2514680ms。一个连续场景内相互介绍Lucy和三个孩子，教单复数、身份提问与问候。避开前面侦查及下一条私人关系提问，不用原片外剧情。不提供加长虚构的原句。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "hey",
+        "cefr": "A1",
+        "ipa": "/heɪ/",
+        "pos": "interj.",
+        "meaning_zh": "嘿；吸引熟人的注意，语气随情境而变",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Hey"
+      },
+      {
+        "lemma": "there",
+        "cefr": "A1",
+        "ipa": "/ðer/",
+        "pos": "adv.",
+        "meaning_zh": "那里；固定短语 There you are 指终于看到对方",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "There"
+      },
+      {
+        "lemma": "who",
+        "cefr": "A1",
+        "ipa": "/huː/",
+        "pos": "pron.",
+        "meaning_zh": "谁；Who's 是 Who is 的缩写",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Who's"
+      },
+      {
+        "lemma": "this",
+        "cefr": "A1",
+        "ipa": "/ðɪs/",
+        "pos": "pron.",
+        "meaning_zh": "这位、这个；这里指在场的一人",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "this"
+      },
+      {
+        "lemma": "these",
+        "cefr": "A1",
+        "ipa": "/ðiːz/",
+        "pos": "pron.",
+        "meaning_zh": "这些、这几位；用来介绍不止一人",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "these"
+      },
+      {
+        "lemma": "my",
+        "cefr": "A1",
+        "ipa": "/maɪ/",
+        "pos": "det.",
+        "meaning_zh": "我的",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "my"
+      },
+      {
+        "lemma": "girl",
+        "cefr": "A1",
+        "ipa": "/ɡɜːrl/",
+        "pos": "n.",
+        "meaning_zh": "女孩；my girls 在这里说我家的几个孩子",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "girls"
+      },
+      {
+        "lemma": "and",
+        "cefr": "A1",
+        "ipa": "/ænd/",
+        "pos": "conj.",
+        "meaning_zh": "和，用在名单中最后一项之前",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "and"
+      },
+      {
+        "lemma": "hello",
+        "cefr": "A1",
+        "ipa": "/həˈloʊ/",
+        "pos": "interj.",
+        "meaning_zh": "你好，用来打招呼",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Hello"
+      },
+      {
+        "lemma": "hi",
+        "cefr": "A1",
+        "ipa": "/haɪ/",
+        "pos": "interj.",
+        "meaning_zh": "嗨、你好，比 hello 更随意",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Hi"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "there you are",
+        "school_level": "小学",
+        "explanation_zh": "终于看到熟人时可说「你在这儿啊」，不是向别人介绍。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "There you are"
+      },
+      {
+        "expression": "who's this?",
+        "school_level": "小学",
+        "explanation_zh": "问面前这位是谁，语气可随情形放轻。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Who's this?"
+      },
+      {
+        "expression": "these are my girls",
+        "school_level": "小学",
+        "explanation_zh": "介绍家里的几位孩子；these 对应不止一位。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "these are my girls"
+      },
+      {
+        "expression": "name-only introductions",
+        "school_level": "初中",
+        "explanation_zh": "熟人间可用名字简短介绍彼此，完整说法可用 This is；这里用 Lucy 作示范。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Girls, Lucy. Lucy, girls."
+      },
+      {
+        "expression": "hello and hi",
+        "school_level": "小学",
+        "explanation_zh": "两者都是打招呼，hi 语气通常更随意。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Hello"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "There you are 的词序",
+        "school_level": "初中",
+        "explanation_zh": "there 放在前面引起注意，代词 you 在 are 前面。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "There you are"
+      },
+      {
+        "point_name": "Who's 是 Who is 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "用于问对方是谁；这里不是问物品所有者的 whose。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Who's this"
+      },
+      {
+        "point_name": "this 指一位在场的人",
+        "school_level": "小学",
+        "explanation_zh": "提问时和 is 配合。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "Who's this"
+      },
+      {
+        "point_name": "these 加 are 指多人",
+        "school_level": "小学",
+        "explanation_zh": "these 用于复数，动词用 are。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "these are my girls"
+      },
+      {
+        "point_name": "my + 名词表示关系",
+        "school_level": "小学",
+        "explanation_zh": "my girls 指说话人家里的孩子。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "my girls"
+      },
+      {
+        "point_name": "人名列举用 and 连接最后一项",
+        "school_level": "小学",
+        "explanation_zh": "前面可用逗号分开，最后一名前用 and。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "Margo, Edith and Agnes"
+      },
+      {
+        "point_name": "口语可省略介绍中的主谓",
+        "school_level": "初中",
+        "explanation_zh": "有共同情境时可以只说名字，完整说法是 Girls, this is Lucy.。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "Girls, Lucy"
+      }
+    ]
+  }
+}
