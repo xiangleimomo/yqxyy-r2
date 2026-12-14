@@ -21,7 +21,19 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
     if(!['A','M'].includes(t.change))throw Error('Deletion or rename is not a publish request');
     const supplementVideo=t.path.includes('/video-supplements/');
     const subtitleTimeline=t.path.includes('/subtitle-supplements/');
-    req={mode:'reviewed_littlefox_v2',contentId,publish:supplementVideo||t.change==='A',supplementVideo,subtitleTimeline};
+    let reviewedMarkerCleanup=false;
+    if(subtitleTimeline&&t.change==='M'){
+      const next=JSON.parse(await fs.readFile(t.path,'utf8'));
+      if(next.replaceLegacyMarkers===true){
+        const previous=JSON.parse(execFileSync('git',['show',event.before+':'+t.path],{encoding:'utf8'}));
+        const stable=['schemaVersion','mode','seriesId','episodeNumber','fc_id','title_time','play_time','play_subtime','cut_start','activeAssetSha256','officialAssetSha256','xmlSha256','clientTiming','playbackReview'];
+        reviewedMarkerCleanup=previous.captionTextPolicy===undefined&&next.captionTextPolicy==='lf_markers_v1'&&
+          next.previousVttSha256===previous.targetVttSha256&&next.targetVttSha256!==previous.targetVttSha256&&
+          stable.every(k=>JSON.stringify(previous[k])===JSON.stringify(next[k]));
+        if(!reviewedMarkerCleanup)throw Error('Marker cleanup must preserve the already-reviewed playback timing and prior hash');
+      }
+    }
+    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,subtitleTimeline};
   }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
 }else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
   if(!['course','video_supplement','subtitle_timeline'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
