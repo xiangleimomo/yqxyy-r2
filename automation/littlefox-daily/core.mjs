@@ -197,6 +197,25 @@ export function textPageShape(html){
 export function bilingualTextParagraphs(originalHtml, translatedHtml){
   const originals=textParagraphs(originalHtml);
   if(originals.length<4)throw Error('Official /org Text paragraphs could not be identified');
+  // Little Fox CN supplement can split the same sentence across visual
+  // blocks in the English toggle. Validate all English anchors, in order,
+  // and require one official Chinese row per canonical Read paragraph.
+  const grouped=[...String(translatedHtml).matchAll(/<div\s+class=["']([ek])["']\s*>((?:\s*<div\s+class=["']talk["']\s*>\s*<span>[\s\S]*?<\/span>\s*<\/div>)+)\s*<\/div>/gi)];
+  if(grouped.length){
+    if(grouped.length%2||grouped.some((m,i)=>m[1].toLowerCase()!==(i%2?'k':'e')))throw Error('Official bilingual panels are not paired');
+    const flatten=k=>grouped.filter(m=>m[1].toLowerCase()===k)
+      .flatMap(m=>[...m[2].matchAll(/<span>([\s\S]*?)<\/span>/gi)].map(x=>cleanHtml(x[1])).filter(Boolean));
+    const es=flatten('e'), zs=flatten('k');let j=0;
+    if(zs.length!==originals.length||!zs.every(z=>/[\u3400-\u9fff]/u.test(z)))throw Error('Official translated rows do not match original Read');
+    const aligned=originals.map((p,i)=>{
+      let e=es[j++]||'';
+      if(normalize(e)!==normalize(p.text)&&j<es.length)e+=' '+es[j++];
+      if(!normalize(p.text)||normalize(e)!==normalize(p.text))throw Error('Official English anchor mismatch '+p.id);
+      return {...p,translation:zs[i]};
+    });
+    if(j!==es.length)throw Error('Extra official English translation anchors');
+    return aligned;
+  }
   const enInTrans=officialTalkBlocks(translatedHtml,'original_cont_box');
   const zhInTrans=officialTalkBlocks(translatedHtml,'original_cont_box2');
   if(enInTrans.length===originals.length&&zhInTrans.length===originals.length){
@@ -240,10 +259,12 @@ export function bilingualTextParagraphs(originalHtml, translatedHtml){
 export function officialCatalogEntries(html) {
   const result=[];const seen=new Set();
   for(const tag of String(html).match(/<[^>]+>/g)||[]){
-    const id=tag.match(/\bdata-fcid\s*=\s*["'](C\d{7})["']/i)?.[1];
-    const title=tag.match(/\bdata-contname\s*=\s*["']([^"']+)["']/i)?.[1];
-    if(!id||!title||seen.has(id))continue;
-    result.push({id,title:cleanHtml(title),seriesEpisodeNumber:result.length+1});seen.add(id);
+    const id=tag.match(/\bdata-fcid\s*=\s*(?:"(C\d{7})"|'(C\d{7})')/i);
+    const name=tag.match(/\bdata-contname\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
+    const contentId=id?.[1]??id?.[2];
+    const title=cleanHtml(name?.[1]??name?.[2]??'');
+    if(!contentId||!title||seen.has(contentId))continue;
+    result.push({id:contentId,title,seriesEpisodeNumber:result.length+1});seen.add(contentId);
   }
   return result;
 }

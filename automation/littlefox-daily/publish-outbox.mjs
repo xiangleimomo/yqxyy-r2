@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
-import {makeR2,resolveOfficialSeriesEpisode,parseCaptions,textParagraphs,ORIGINAL_TEXT,checkQuiz,prepareUpdate} from './core.mjs';
+import {makeR2,resolveOfficialSeriesEpisode,parseCaptions,textParagraphs,bilingualTextParagraphs,ORIGINAL_TEXT,TRANSLATED_TEXT,checkQuiz,prepareUpdate} from './core.mjs';
 import {isDeferredCourse,reviewedOfficialQuiz,publishVideoSupplement} from './deferred-media.mjs';
 
 const checkedPath='automation/littlefox-daily/publish-request.json';
@@ -193,7 +193,10 @@ try{
     step('official_catalog_verified',{contentId:id,episodeNumber:out.episodeNumber,videoStatus:video?'available':'awaiting_user_video'});
     const [er,cr,pdf]=await Promise.all([get(want.textOriginal),get(want.caption),get(want.storybook,{method:'HEAD'})]);
     const [en,xml]=await Promise.all([er.text(),cr.text()]);
-    const paragraphs=textParagraphs(en);
+    const translationUrl=out.officialSourceUrls?.textTranslation;
+    if(translationUrl&&(translationUrl!==TRANSLATED_TEXT(id)||out.sourceVerification?.officialChineseText!==true))
+      throw Error('Invalid or unreviewed official translated Read URL');
+    const paragraphs=translationUrl?bilingualTextParagraphs(en,await (await get(translationUrl)).text()):textParagraphs(en);
     const cues=parseCaptions(xml);
     if(paragraphs.length<3||cues.length<3)throw Error('Official source lacks sufficient paragraphs or captions');
     if(out.captionMetadata.cueCount!==cues.length)throw Error('XML cue count drifted');
@@ -219,7 +222,7 @@ try{
     if(!Array.isArray(out.sections)||out.sections.length<2||out.sections.some(s=>!Array.isArray(s.paragraphIds)||!s.paragraphIds.every(pid=>paragraphs.some(p=>p.id===pid))))throw Error('Invalid V2 story sections');
     step('v2_curriculum_and_quiz_checked',{words:vocabulary.length,questions:courseQuiz?.questions?.length||0,quizStatus:quizStatus||'legacy',sections:out.sections.length});
     const release={title:out.title,seriesEpisodeNumber:out.episodeNumber,date:out.releaseDate};
-    const prepared=prepareUpdate({seriesId:out.seriesId,release,id,video,cues,paragraphs,course:{vocabulary,quiz:courseQuiz},episodes:appendBase,readings,vocabularies,quizzes,series,seriesList,sourceUrls:{text:want.textOriginal,storybook:want.storybook},captionXml:xml,quizStatus});
+    const prepared=prepareUpdate({seriesId:out.seriesId,release,id,video,cues,paragraphs,course:{vocabulary,quiz:courseQuiz},episodes:appendBase,readings,vocabularies,quizzes,series,seriesList,sourceUrls:{text:want.textOriginal,textTranslation:translationUrl,storybook:want.storybook},captionXml:xml,quizStatus});
     if(!prepared)throw Error('Unexpected duplicate after preflight');
     const files=prepared.files;
     // The reader does not discover books from episodes.json. Keep its separate
@@ -265,3 +268,4 @@ try{
 await fs.writeFile('/tmp/littlefox-v2-publish-report.json',JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report));
 if(report.status==='blocked')process.exitCode=1;
+
