@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cd4e4c4077abece37dd1dbf9ae50c58731e90249e0915f24505db379fc1c901b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084242-ep13",
+      "title_zh": "钟楼照亮了哪条线索？",
+      "title_en": "The Clock Tower as a Clue",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "duration_seconds": 3935,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084242"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/dwowtaaq.json",
+        "sha256": "e438b62d12e54aff4edd4ae0b8756dcc675bf9b9ec65d780edcac33a5300fd2f",
+        "count": 6
+      },
+      "zh": {
+        "url": "https://u.pone.rs/vxyefejw.json",
+        "sha256": "82b2d2256c329a442d9bb7cdbf5eda1dfd5a153bbe7627bf72c6ccc0c46e3b8a",
+        "count": 6
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cd4e4c4077abece37dd1dbf9ae50c58731e90249e0915f24505db379fc1c901b",
+  "course_id": "vs-film-tmdb1084242-ep13",
+  "source_sha256": "a388f3a995d428758b9515158f977d78f3e3a39bf096f488f3121866934d997f",
+  "title_zh": "钟楼照亮了哪条线索？",
+  "title_en": "The Clock Tower as a Clue",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "tower",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "塔楼；在故事里是钟楼",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "tower"
+    },
+    {
+      "id": "w02",
+      "lemma": "neighborhood",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "社区；当地居民生活的区域",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "neighborhood"
+    },
+    {
+      "id": "w03",
+      "lemma": "reptile",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "爬行动物；原对白用单数所有格指社区",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "reptile's"
+    },
+    {
+      "id": "w04",
+      "lemma": "beacon",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "指示方向的信号灯；这里用作比喻",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "beacon"
+    },
+    {
+      "id": "w05",
+      "lemma": "fully",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "完全地",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "fully"
+    },
+    {
+      "id": "w06",
+      "lemma": "bury",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "埋、盖住；这里指被雪覆盖",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "buried"
+    },
+    {
+      "id": "w07",
+      "lemma": "maybe",
+      "type": "word",
+      "pos": "adv.",
+      "meaning_zh": "也许；表示不确定",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "maybe"
+    },
+    {
+      "id": "w08",
+      "lemma": "follow",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "跟随；这里指朝地标指引的方向走",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00006",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "surface": "Follow"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "用 had 说明过去社区里有一座钟楼。",
+      "pattern": "subject + had + noun"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "if 提出条件：钟楼若没有被完全埋住，就可能看见它。",
+      "pattern": "if + condition, subject + could + verb"
+    },
+    {
+      "point_id": "L1-14",
+      "point_name": "祈使句",
+      "curriculum_point_id": "L1-14",
+      "curriculum_point_name": "祈使句",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "用动词原形 Follow 开头，建议沿地标找到她家。",
+      "pattern": "base verb + object"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对话里的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "tower",
+          "zh": "塔楼；在故事里是钟楼"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "neighborhood",
+          "zh": "社区；当地居民生活的区域"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "reptile",
+          "zh": "爬行动物；原对白用单数所有格指社区"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "beacon",
+          "zh": "指示方向的信号灯；这里用作比喻"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "a beacon 在比喻中是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "居民的记事本"
+        },
+        {
+          "id": "B",
+          "text": "指示方向的信号灯"
+        },
+        {
+          "id": "C",
+          "text": "雪地脚印"
+        },
+        {
+          "id": "D",
+          "text": "一座地下室"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "beacon 是指示方向的信号灯。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "fully buried 强调被埋到什么程度？",
+      "options": [
+        {
+          "id": "A",
+          "text": "暂时被埋"
+        },
+        {
+          "id": "B",
+          "text": "只埋一点"
+        },
+        {
+          "id": "C",
+          "text": "完全埋住"
+        },
+        {
+          "id": "D",
+          "text": "埋在水里"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "fully 意为完全地，此处限定掩埋程度。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "塔楼"
+        },
+        {
+          "id": "B",
+          "text": "小路"
+        },
+        {
+          "id": "C",
+          "text": "灯光"
+        },
+        {
+          "id": "D",
+          "text": "社区"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "neighborhood 指社区。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "neighborhood",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "reptile"
+        },
+        {
+          "id": "B",
+          "text": "repair"
+        },
+        {
+          "id": "C",
+          "text": "repeat"
+        },
+        {
+          "id": "D",
+          "text": "reply"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原声中是 reptile，意为爬行动物。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The reptile's neighborhood had a clock\ntower.",
+        "answer": "reptile",
+        "start_char": 4,
+        "end_char": 11
+      },
+      "clip": {
+        "start_ms": 3925417,
+        "end_ms": 3927677
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "borrowed"
+        },
+        {
+          "id": "B",
+          "text": "buried"
+        },
+        {
+          "id": "C",
+          "text": "burned"
+        },
+        {
+          "id": "D",
+          "text": "branded"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声是 buried，表示被埋或盖住。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "If it wasn't fully buried, maybe we could\nsee it.",
+        "answer": "buried",
+        "start_char": 19,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 3929637,
+        "end_ms": 3932917
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "改写练习：To get to the town square, ___ the sign.",
+      "options": [
+        {
+          "id": "A",
+          "text": "bury"
+        },
+        {
+          "id": "B",
+          "text": "maybe"
+        },
+        {
+          "id": "C",
+          "text": "fully"
+        },
+        {
+          "id": "D",
+          "text": "follow"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "要去广场就跟着标志走，使用动词 follow。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "If it wasn’t fully buried 中，if 那部分表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "已经看见了的结果"
+        },
+        {
+          "id": "B",
+          "text": "某个角色的名字"
+        },
+        {
+          "id": "C",
+          "text": "可能看见钟楼的条件"
+        },
+        {
+          "id": "D",
+          "text": "建筑材料"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "if 引出条件：钟楼没有被完全埋住。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "哪一项与原句 Follow it to her home 同属祈使句？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Follow the signs to the square."
+        },
+        {
+          "id": "B",
+          "text": "The signs are near the square."
+        },
+        {
+          "id": "C",
+          "text": "Where is the square?"
+        },
+        {
+          "id": "D",
+          "text": "They followed the sign."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Follow 开头的这句直接提出行动建议，是祈使句。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L1-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "tower：塔楼；在故事里是钟楼。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "tower",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "tower",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 tower 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "塔楼；在故事里是钟楼"
+        },
+        {
+          "id": "B",
+          "text": "社区；当地居民生活的区域"
+        },
+        {
+          "id": "C",
+          "text": "爬行动物；原对白用单数所有格指社区"
+        },
+        {
+          "id": "D",
+          "text": "指示方向的信号灯；这里用作比喻"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "tower：塔楼；在故事里是钟楼。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084242",
+  "series_id": "film-tmdb1084242",
+  "series_title_zh": "疯狂动物城2",
+  "series_title_en": "Zootopia 2",
+  "episode_number": 13,
+  "segment_start_ms": 3922797,
+  "segment_end_ms": 3934597,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权原轨1186至1191，原文双语和绝对时间不变；本课只讲地标和条件表达，避开原轨疑误及后续操作桥段；短场景保留，不插无关字幕，未验证视频播放。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "lemma": "tower",
+        "surface": "tower",
+        "cefr": "A2",
+        "ipa": "/ˈtaʊər/",
+        "pos": "n.",
+        "meaning_zh": "塔楼；在故事里是钟楼"
+      },
+      {
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "lemma": "neighborhood",
+        "surface": "neighborhood",
+        "cefr": "A2",
+        "ipa": "/ˈneɪbərhʊd/",
+        "pos": "n.",
+        "meaning_zh": "社区；当地居民生活的区域"
+      },
+      {
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "lemma": "reptile",
+        "surface": "reptile's",
+        "cefr": "B2",
+        "ipa": "/ˈreptaɪl/",
+        "pos": "n.",
+        "meaning_zh": "爬行动物；原对白用单数所有格指社区"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "lemma": "beacon",
+        "surface": "beacon",
+        "cefr": "C1",
+        "ipa": "/ˈbiːkən/",
+        "pos": "n.",
+        "meaning_zh": "指示方向的信号灯；这里用作比喻"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "lemma": "fully",
+        "surface": "fully",
+        "cefr": "B1",
+        "ipa": "/ˈfʊli/",
+        "pos": "adv.",
+        "meaning_zh": "完全地"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "lemma": "bury",
+        "surface": "buried",
+        "cefr": "B1",
+        "ipa": "/ˈberi/",
+        "pos": "v.",
+        "meaning_zh": "埋、盖住；这里指被雪覆盖"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "lemma": "maybe",
+        "surface": "maybe",
+        "cefr": "A1",
+        "ipa": "/ˈmeɪbi/",
+        "pos": "adv.",
+        "meaning_zh": "也许；表示不确定"
+      },
+      {
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "lemma": "follow",
+        "surface": "Follow",
+        "cefr": "A1",
+        "ipa": "/ˈfɑːloʊ/",
+        "pos": "v.",
+        "meaning_zh": "跟随；这里指朝地标指引的方向走"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "expression": "clock tower",
+        "surface": "Clock tower",
+        "school_level": "小学",
+        "explanation_zh": "有钟的塔楼，作显眼的地标。"
+      },
+      {
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "expression": "a neighborhood had",
+        "surface": "neighborhood had",
+        "school_level": "初中",
+        "explanation_zh": "这里 had 表示某处以前有某个地标。"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "expression": "light up",
+        "surface": "lights up",
+        "school_level": "初中",
+        "explanation_zh": "亮起来；主语 it 指钟楼。"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "expression": "like a beacon",
+        "surface": "like a beacon",
+        "school_level": "高中",
+        "explanation_zh": "像指路的灯，是对钟楼亮起来的比喻。"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "expression": "fully buried",
+        "surface": "fully buried",
+        "school_level": "高中",
+        "explanation_zh": "完全埋住；fully 修饰 buried。"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "expression": "maybe we could",
+        "surface": "maybe we could",
+        "school_level": "初中",
+        "explanation_zh": "提出一种可能性，不能理解成一定会发生。"
+      },
+      {
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "expression": "follow A to B",
+        "surface": "Follow it to her home",
+        "school_level": "初中",
+        "explanation_zh": "以 A 为方向线索去 B；这里的 it 指钟楼，不是跟着一个人。"
+      }
+    ],
+    "grammar": [
+      {
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ],
+        "point_name": "对话中的短语回答",
+        "surface": "Clock tower. Her neighborhood.",
+        "school_level": "初中",
+        "explanation_zh": "用短语而不是完整句提示关键线索，下一句再说清它们的关系。"
+      },
+      {
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "point_name": "形容词性物主代词",
+        "surface": "Her neighborhood",
+        "school_level": "小学",
+        "explanation_zh": "her 放在名词前，表示她所住的社区。"
+      },
+      {
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "point_name": "过去式 had 表过去存在",
+        "surface": "had a clock tower",
+        "school_level": "初中",
+        "explanation_zh": "描述社区以前有钟楼；并不表示现在一定看得见。"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "point_name": "一般现在时描述特性",
+        "surface": "It lights up",
+        "school_level": "初中",
+        "explanation_zh": "一般现在时描述钟楼亮起来时的特性。"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "point_name": "like 加名词表达类比",
+        "surface": "like a beacon",
+        "school_level": "初中",
+        "explanation_zh": "like 在这里表示“像”，后接名词，并非“喜欢”。"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "point_name": "if 过去式与 could 表设想",
+        "surface": "If it wasn't fully buried, maybe we could see it",
+        "school_level": "高中",
+        "explanation_zh": "先设想钟楼没有完全被掩埋，再提出也许看得见的结果。"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "point_name": "wasn't 加过去分词",
+        "surface": "wasn't fully buried",
+        "school_level": "初中",
+        "explanation_zh": "表示没有完全被埋；fully 修饰被掩埋的程度。"
+      },
+      {
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "point_name": "动词原形开头的祈使句",
+        "surface": "Follow it to her home",
+        "school_level": "小学",
+        "explanation_zh": "以 Follow 开头，省去听话方 you，这里是提出行动建议。"
+      }
+    ]
+  }
+}
