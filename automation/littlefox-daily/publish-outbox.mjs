@@ -15,6 +15,13 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
   const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
   const touched=changed.filter(x=>/^automation\/littlefox-daily\/(outbox|video-supplements|subtitle-supplements)\/C\d{7}\.json$/.test(x.path));
+  if(touched.length>1){
+    if(touched.length>16||changed.length!==touched.length||!touched.every(x=>x.change==='A'&&/^automation\/littlefox-daily\/subtitle-supplements\/C\d{7}\.json$/.test(x.path)))throw Error('Batch accepts only 2–16 new reviewed subtitle manifests');
+    const ids=touched.map(x=>x.path.match(/(C\d{7})\.json$/)[1]);
+    const {publishReviewedSubtitleBatch}=await import('./publish-subtitle-timeline.mjs');
+    await publishReviewedSubtitleBatch({ids});
+    process.exit(0);
+  }
   if(touched.length){
     if(touched.length!==1||changed.some(x=>x.path===checkedPath))throw Error('Only one reviewed content operation per run');
     const t=touched[0],contentId=t.path.match(/(C\d{7})\.json$/)[1];
