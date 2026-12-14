@@ -98,9 +98,16 @@ function cueTime(ms) {
  const h=Math.floor(ms/3600000),m=Math.floor(ms/60000)%60,s=Math.floor(ms/1000)%60;
  return [h,m,s].map(n=>String(n).padStart(2,'0')).join(':')+'.'+String(ms%1000).padStart(3,'0');
 }
-export function serializeTimedVtt(rows) {
+export function normalizeLittleFoxVttText(text) {
+ // Little Fox's player interprets these as layout and styling, not dialogue.
+ return String(text)
+  .replace(/\s*\[n3?@\s*/gi,' ')
+  .replace(/\[(?:i|g|s|e)@|@(?:i|g|s|e)\]/gi,'')
+  .trim();
+}
+export function serializeTimedVtt(rows, {legacyMarkers=false}={}) {
  return 'WEBVTT\n\n'+rows.map((r,i)=>
-  String(i+1)+'\n'+cueTime(r.startMs)+' --> '+cueTime(r.endMs)+'\n'+r.text).join('\n\n')+'\n';
+  String(i+1)+'\n'+cueTime(r.startMs)+' --> '+cueTime(r.endMs)+'\n'+(legacyMarkers?r.text:normalizeLittleFoxVttText(r.text))).join('\n\n')+'\n';
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  assert(process.argv.length===3,'Usage: node subtitle-timeline.mjs request.json');
