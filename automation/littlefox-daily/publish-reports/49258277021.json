@@ -1,0 +1,74 @@
+{
+  "contentId": "C0013552",
+  "seriesId": "little-fox-daisy-dolittle-fs0175",
+  "episodeNumber": 40,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-14T09:49:46.042Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 39,
+      "latestEpisode": {
+        "episodeId": 39,
+        "title": "Searching the Meadow",
+        "contentId": "C0013551"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "target_mode",
+      "mode": "new_publish",
+      "previousEntry": false
+    },
+    {
+      "name": "r2_current_index_checked",
+      "existingEpisodes": 39
+    },
+    {
+      "name": "official_catalog_verified",
+      "contentId": "C0013552",
+      "episodeNumber": 40,
+      "videoStatus": "awaiting_user_video"
+    },
+    {
+      "name": "official_text_xml_pdf_verified",
+      "paragraphs": 29,
+      "cues": 53,
+      "storybookStatus": 200
+    },
+    {
+      "name": "v2_curriculum_and_quiz_checked",
+      "words": 12,
+      "questions": 5,
+      "quizStatus": "available",
+      "sections": 4
+    },
+    {
+      "name": "official_storybook_pdf_header_verified",
+      "status": 206,
+      "verification": "pdf-header-v2"
+    },
+    {
+      "name": "storybook_catalog_entry_prepared",
+      "contentId": "C0013552",
+      "episodeNumber": 40,
+      "previousRows": 6227
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 9
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 9,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "available"
+    }
+  ]
+}
