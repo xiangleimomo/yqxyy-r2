@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "mode": "littlefox_subtitle_timeline_v1",
+  "reviewStatus": "approved",
+  "publicationAuthorized": true,
+  "seriesId": "three-kingdoms",
+  "episodeNumber": 18,
+  "fc_id": "C0013414",
+  "title_time": "12.083333",
+  "play_time": "295.42",
+  "play_subtime": "0",
+  "cut_start": "0",
+  "officialAssetSha256": "8159b340790cc04afd7e99352a1cf32fc9ab5399395026e507365bf3037d06aa",
+  "activeAssetSha256": "8159b340790cc04afd7e99352a1cf32fc9ab5399395026e507365bf3037d06aa",
+  "clientTiming": "vtt_video_time_without_automatic_offset",
+  "xmlSha256": "68bc163666b2a55aaabaa4acc6c494a4733dbcc0021465b1315cc8c26d3b66e0",
+  "previousVttSha256": "14a0aa643335488bea65114542ca5d55fc84f05a3aa76a1853f43698567edbfa",
+  "targetVttSha256": "ff3fe7c23a8b569b01418ba9bbea9f662492c8bb8bdc06f33c172b27aa511350",
+  "captionTextPolicy": "lf_markers_v1",
+  "playbackReview": {
+    "method": "actual_platform_audio_three_points",
+    "samples": [
+      {
+        "position": "start",
+        "result": "matched",
+        "videoSeconds": 30.694,
+        "wordMatches": 9,
+        "expectedWords": 11
+      },
+      {
+        "position": "middle",
+        "result": "matched",
+        "videoSeconds": 139.306,
+        "wordMatches": 8,
+        "expectedWords": 12
+      },
+      {
+        "position": "end",
+        "result": "matched",
+        "videoSeconds": 284.718,
+        "wordMatches": 11,
+        "expectedWords": 13
+      }
+    ]
+  }
+}
