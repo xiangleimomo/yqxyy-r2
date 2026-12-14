@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e0ec8ea51f6ecb9ab3b5afb1aa36f602cc2b16a0ec1048a01c5f508a796b9a03",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep33",
+      "title_zh": "你好，这是你的玩具吗？",
+      "title_en": "Hi. Are These Your Toys?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 3830,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mveduphl.json",
+        "sha256": "c35d61862c0167c8e29cea39a201ed8a3436d562eb54cdaf849d41889b29527b",
+        "count": 15
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ibuhfido.json",
+        "sha256": "d33f8b1f19c8dc851d5be8bc0c7dd819664ac09e46cd25e0dfbc101f5432a49d",
+        "count": 15
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e0ec8ea51f6ecb9ab3b5afb1aa36f602cc2b16a0ec1048a01c5f508a796b9a03",
+  "course_id": "vs-film-tmdb1084244-ep33",
+  "source_sha256": "2e351b916bbce0051df4d19f72699affd649b387a15af5714d86e95e14aec3d9",
+  "title_zh": "你好，这是你的玩具吗？",
+  "title_en": "Hi. Are These Your Toys?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "help",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "帮忙；Can I help you? 可用于主动询问来意",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "help"
+    },
+    {
+      "id": "w02",
+      "lemma": "bother",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "打扰，给别人添麻烦",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "bother"
+    },
+    {
+      "id": "w03",
+      "lemma": "message",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "消息、留言",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "message"
+    },
+    {
+      "id": "w04",
+      "lemma": "find",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "找到；found 在这里是过去分词",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "found"
+    },
+    {
+      "id": "w05",
+      "lemma": "toy",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "玩具",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "toys"
+    },
+    {
+      "id": "w06",
+      "lemma": "bring",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "带来，拿到说话者所在处",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "bring"
+    },
+    {
+      "id": "w07",
+      "lemma": "rag doll",
+      "type": "phrase",
+      "pos": "n.",
+      "meaning_zh": "布娃娃",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "rag dolls"
+    },
+    {
+      "id": "w08",
+      "lemma": "owner",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "物品的主人，拥有它的人",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "owner's"
+    },
+    {
+      "id": "w09",
+      "lemma": "cue",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "提示信号；这里是该出场的时机",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "cue"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "Can I help you? 用情态动词 can 主动问对方有什么事。",
+      "pattern": "Can + 主语 + 动词原形?"
+    },
+    {
+      "point_id": "L1-04",
+      "point_name": "指示代词",
+      "curriculum_point_id": "L1-04",
+      "curriculum_point_name": "指示代词",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "these 指眼前的复数事物；问句用 Are these...?。",
+      "pattern": "Are these + 复数名词?"
+    },
+    {
+      "point_id": "L1-05",
+      "point_name": "所有关系",
+      "curriculum_point_id": "L1-05",
+      "curriculum_point_name": "所有关系",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "daughter’s 在名词前表示所有关系：女儿的玩具。",
+      "pattern": "名词 + ’s + 名词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对白里的意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "bother",
+          "zh": "打扰，给别人添麻烦"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "message",
+          "zh": "消息、留言"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "rag doll",
+          "zh": "布娃娃"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "owner",
+          "zh": "物品的主人，拥有它的人"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "她说 sorry to bother you，是为了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "礼貌地为打扰对方道歉"
+        },
+        {
+          "id": "B",
+          "text": "埋怨对方声音太大"
+        },
+        {
+          "id": "C",
+          "text": "说自己找错了地方"
+        },
+        {
+          "id": "D",
+          "text": "说明她已经拿走了玩具"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她刚上门，对方还没听到来意，所以先表示打扰不好意思。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "That's our cue. 用在这一刻是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们在寻找新的线索"
+        },
+        {
+          "id": "B",
+          "text": "现在没事可做了"
+        },
+        {
+          "id": "C",
+          "text": "轮到他们出场了"
+        },
+        {
+          "id": "D",
+          "text": "他们忘记说名字了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "上一句说玩具主人来了并让布蕾兹拿玩具下来，因此角色把它理解为自己该出场的信号。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "拿物品来的人"
+        },
+        {
+          "id": "B",
+          "text": "物品的主人"
+        },
+        {
+          "id": "C",
+          "text": "刚认识的朋友"
+        },
+        {
+          "id": "D",
+          "text": "负责帮忙的邻居"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Their owner 指这两个布娃娃的主人，不是代为保管的人。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "owner",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "toy"
+        },
+        {
+          "id": "B",
+          "text": "story"
+        },
+        {
+          "id": "C",
+          "text": "game"
+        },
+        {
+          "id": "D",
+          "text": "message"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声说 got this message，说明来意和收到的一条消息有关。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "but we got this message\nfrom your daughter.",
+        "answer": "message",
+        "start_char": 16,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 3794917,
+        "end_ms": 3796999
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "keep"
+        },
+        {
+          "id": "B",
+          "text": "bring"
+        },
+        {
+          "id": "C",
+          "text": "leave"
+        },
+        {
+          "id": "D",
+          "text": "call"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Can you bring down ... 指请把玩具拿下来，原声用 bring。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Can you bring down\nthose two rag dolls you found?",
+        "answer": "bring",
+        "start_char": 8,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 3804333,
+        "end_ms": 3806791
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "按字幕补全：Are these your _____?",
+      "options": [
+        {
+          "id": "A",
+          "text": "names"
+        },
+        {
+          "id": "B",
+          "text": "friends"
+        },
+        {
+          "id": "C",
+          "text": "toys"
+        },
+        {
+          "id": "D",
+          "text": "messages"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "布蕾兹拿着两个玩具问是不是邦妮的，因此选 toys。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "主人开门询问是否需要帮助，哪句话符合字幕？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "id": "B",
+          "text": "Can I helps you?"
+        },
+        {
+          "id": "C",
+          "text": "Can I helped you?"
+        },
+        {
+          "id": "D",
+          "text": "Can I helping you?"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "can 后用动词原形 help。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "问眼前两个玩具是不是对方的，应该选哪句？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is this your toys?"
+        },
+        {
+          "id": "B",
+          "text": "Is these your toys?"
+        },
+        {
+          "id": "C",
+          "text": "Are this your toys?"
+        },
+        {
+          "id": "D",
+          "text": "Are these your toys?"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "两件物品用 these，和复数形式 are 搭配。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L1-04"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "message：消息、留言。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "message",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "message",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 message 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "消息、留言"
+        },
+        {
+          "id": "B",
+          "text": "帮忙；Can I help you? 可用于主动询问来意"
+        },
+        {
+          "id": "C",
+          "text": "打扰，给别人添麻烦"
+        },
+        {
+          "id": "D",
+          "text": "找到；found 在这里是过去分词"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "message：消息、留言。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 33,
+  "segment_start_ms": 3790875,
+  "segment_end_ms": 3829375,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "hello",
+        "cefr": "A1",
+        "ipa": "/həˈloʊ/",
+        "pos": "interj.",
+        "meaning_zh": "你好；开门招呼客人的问候语",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Hello"
+      },
+      {
+        "lemma": "help",
+        "cefr": "A1",
+        "ipa": "/help/",
+        "pos": "v.",
+        "meaning_zh": "帮忙；Can I help you? 可用于主动询问来意",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "help"
+      },
+      {
+        "lemma": "sorry",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的；可用于礼貌开场",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "sorry"
+      },
+      {
+        "lemma": "bother",
+        "cefr": "B1",
+        "ipa": "/ˈbɑːðər/",
+        "pos": "v.",
+        "meaning_zh": "打扰，给别人添麻烦",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "bother"
+      },
+      {
+        "lemma": "message",
+        "cefr": "A1",
+        "ipa": "/ˈmesɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "消息、留言",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "message"
+      },
+      {
+        "lemma": "daughter",
+        "cefr": "A1",
+        "ipa": "/ˈdɔːtər/",
+        "pos": "n.",
+        "meaning_zh": "女儿",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "daughter"
+      },
+      {
+        "lemma": "seem",
+        "cefr": "A2",
+        "ipa": "/siːm/",
+        "pos": "v.",
+        "meaning_zh": "似乎，好像；表示还不完全确定",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "seems"
+      },
+      {
+        "lemma": "find",
+        "cefr": "A1",
+        "ipa": "/faɪnd/",
+        "pos": "v.",
+        "meaning_zh": "找到；found 在这里是过去分词",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "found"
+      },
+      {
+        "lemma": "toy",
+        "cefr": "A1",
+        "ipa": "/tɔɪ/",
+        "pos": "n.",
+        "meaning_zh": "玩具",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "toys"
+      },
+      {
+        "lemma": "get",
+        "cefr": "A1",
+        "ipa": "/ɡet/",
+        "pos": "v.",
+        "meaning_zh": "取来；在这个语境中不是“得到”或“买”",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "get"
+      },
+      {
+        "lemma": "honey",
+        "cefr": "A2",
+        "ipa": "/ˈhʌni/",
+        "pos": "n.",
+        "meaning_zh": "宝贝；家长对孩子的亲昵称呼，不指食物蜂蜜",
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "surface": "Honey"
+      },
+      {
+        "lemma": "bring",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "pos": "v.",
+        "meaning_zh": "带来，拿到说话者所在处",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "bring"
+      },
+      {
+        "lemma": "rag doll",
+        "cefr": "B1",
+        "ipa": "/ˈræɡ dɑːl/",
+        "pos": "n.",
+        "meaning_zh": "布娃娃",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "rag dolls"
+      },
+      {
+        "lemma": "owner",
+        "cefr": "A2",
+        "ipa": "/ˈoʊnər/",
+        "pos": "n.",
+        "meaning_zh": "物品的主人，拥有它的人",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "owner's"
+      },
+      {
+        "lemma": "cue",
+        "cefr": "B2",
+        "ipa": "/kjuː/",
+        "pos": "n.",
+        "meaning_zh": "提示信号；这里是该出场的时机",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "cue"
+      },
+      {
+        "lemma": "these",
+        "cefr": "A1",
+        "ipa": "/ðiːz/",
+        "pos": "pron.",
+        "meaning_zh": "这些；此处指眼前的两件玩具",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "these"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "Can I help you?",
+        "school_level": "小学",
+        "explanation_zh": "有什么事吗？这是主人开门后有礼貌地询问来意。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Can I help you?"
+      },
+      {
+        "expression": "I'm so sorry to bother you",
+        "school_level": "初中",
+        "explanation_zh": "实在不好意思打扰您。so 加强语气；适合在打扰别人时作礼貌开场。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "I'm so sorry to bother you"
+      },
+      {
+        "expression": "got this message",
+        "school_level": "小学",
+        "explanation_zh": "收到这条消息。get 在此为“收到”，got 是过去式。",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "got this message"
+      },
+      {
+        "expression": "seems to have found",
+        "school_level": "高中",
+        "explanation_zh": "好像已经找到了。seems 说的是现在的判断，to have found 指更早的“找到”。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "seems to have found"
+      },
+      {
+        "expression": "Are they in there?",
+        "school_level": "小学",
+        "explanation_zh": "它们在屋里吗？they 指玩具，there 指对方家里面。",
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "surface": "Are they in there?"
+      },
+      {
+        "expression": "have her get 'em",
+        "school_level": "初中",
+        "explanation_zh": "让她拿过来。have + 人 + 动词原形，’em 是 them 的随意口语形式。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "have her get 'em"
+      },
+      {
+        "expression": "Can you bring down",
+        "school_level": "小学",
+        "explanation_zh": "能拿下来吗？Can you... 在这里是请求，不是单纯询问能力。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "Can you bring down"
+      },
+      {
+        "expression": "Their owner's here.",
+        "school_level": "初中",
+        "explanation_zh": "它们的主人来了。their 指这两件玩具；owner’s 在这里缩写的是 owner is。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Their owner's here."
+      },
+      {
+        "expression": "That's our cue.",
+        "school_level": "初中",
+        "explanation_zh": "这就是我们该出场的信号。日常也可用来表示“到我们行动的时候了”。",
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "surface": "That's our cue."
+      },
+      {
+        "expression": "This is Bonnie.",
+        "school_level": "小学",
+        "explanation_zh": "这位是邦妮。面对面介绍某人时可用 This is + 名字。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "This is Bonnie."
+      },
+      {
+        "expression": "Are these your toys?",
+        "school_level": "小学",
+        "explanation_zh": "这些是你的玩具吗？这些是眼前的多件物品，所以用 these 和 are。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Are these your toys?"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Can I + 动词原形主动询问",
+        "school_level": "小学",
+        "explanation_zh": "can 放在 I 前，help 保持原形；这句话是在主动表示愿意帮忙。",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "Can I help you?"
+      },
+      {
+        "point_name": "sorry to do 表示为眼下行为致歉",
+        "school_level": "初中",
+        "explanation_zh": "to bother you 说明道歉的原因；so 起加强语气作用。",
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "surface": "I'm so sorry to bother you"
+      },
+      {
+        "point_name": "seem to have done 表示此前似乎已发生",
+        "school_level": "高中",
+        "explanation_zh": "seems 是现在的判断，have found 对应较早完成的事；不能换成未来含义。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "seems to have found"
+      },
+      {
+        "point_name": "名词的 's 表示所有关系",
+        "school_level": "小学",
+        "explanation_zh": "my daughter’s toys 中 daughter’s 表示“我女儿的”，不同于把 is 缩写在名词后面。",
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "surface": "my daughter's toys."
+      },
+      {
+        "point_name": "have + 人 + 动词原形",
+        "school_level": "初中",
+        "explanation_zh": "have 后是宾格 her，再用 get，不用 to get；这里表示让她把东西拿来。",
+        "cue_ids": [
+          "cue_00006"
+        ],
+        "surface": "have her get 'em"
+      },
+      {
+        "point_name": "省略 that 的定语从句",
+        "school_level": "初中",
+        "explanation_zh": "those two rag dolls you found 里的 you found 修饰布娃娃；关系词 that 作宾语时可省。",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "those two rag dolls you found?"
+      },
+      {
+        "point_name": "'s + here 中 's 是 is",
+        "school_level": "初中",
+        "explanation_zh": "owner’s here 是 owner is here，不是所有格；their 已表明是谁的主人。",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Their owner's here."
+      },
+      {
+        "point_name": "指示代词 this 用于介绍人物",
+        "school_level": "小学",
+        "explanation_zh": "This is + 名字，是面对面介绍对方身边的人。",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "This is Bonnie."
+      },
+      {
+        "point_name": "Are these + 复数名词？",
+        "school_level": "小学",
+        "explanation_zh": "these 指多件事物，be 用 are，并把 are 放在问句最前面。",
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "surface": "Are these your toys?"
+      }
+    ]
+  }
+}
