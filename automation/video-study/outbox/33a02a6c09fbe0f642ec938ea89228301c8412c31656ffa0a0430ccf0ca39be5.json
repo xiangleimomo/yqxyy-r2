@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "33a02a6c09fbe0f642ec938ea89228301c8412c31656ffa0a0430ccf0ca39be5",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084242-ep04",
+      "title_zh": "舞会初遇：道歉、道谢和自我介绍",
+      "title_en": "First Encounters at the Gala",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "duration_seconds": 1450,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084242"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/gkzwnkcc.json",
+        "sha256": "75b65e2cc3aabc61e348d31ab13e08bc4dfa07d378c3f2047e337bbacb38c386",
+        "count": 17
+      },
+      "zh": {
+        "url": "https://u.pone.rs/giifcvfa.json",
+        "sha256": "4c1e9dbf97790f6ee30bd3b9fe65af3eda9310af2cea05fae8d510410d1f382a",
+        "count": 17
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "33a02a6c09fbe0f642ec938ea89228301c8412c31656ffa0a0430ccf0ca39be5",
+  "course_id": "vs-film-tmdb1084242-ep04",
+  "source_sha256": "0ad9c0dc029c59a8ddb790f9e8bccaffebf405e667489287e0328eb38f08b4f7",
+  "title_zh": "舞会初遇：道歉、道谢和自我介绍",
+  "title_en": "First Encounters at the Gala",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "sorry",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "抱歉的；这里是即时道歉",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "sorry"
+    },
+    {
+      "id": "w02",
+      "lemma": "belong",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "属于；与 to 连用",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "belongs"
+    },
+    {
+      "id": "w03",
+      "lemma": "apologize",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "道歉；比直接说 sorry 略正式",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00005",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "surface": "apologize"
+    },
+    {
+      "id": "w04",
+      "lemma": "hero",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "英雄；这里夸帮忙的人是救星",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "hero"
+    },
+    {
+      "id": "w05",
+      "lemma": "prepared",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "准备好了的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "prepared"
+    },
+    {
+      "id": "w06",
+      "lemma": "scenario",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "可能出现的情形",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "scenario"
+    },
+    {
+      "id": "w07",
+      "lemma": "weird",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "奇怪的；这里带调侃",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "weird"
+    },
+    {
+      "id": "w08",
+      "lemma": "party",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "聚会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "party"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-01",
+      "point_name": "人称代词与Be动词",
+      "curriculum_point_id": "L1-01",
+      "curriculum_point_name": "人称代词与Be动词",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "I'm 是 I am 的缩写，用来介绍自己的名字。",
+      "pattern": "I am + 名字"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "like 后可以接 to 加动词原形。",
+      "pattern": "like + to do"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对话里的意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "belong",
+          "zh": "属于；与 to 连用"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "apologize",
+          "zh": "道歉；比直接说 sorry 略正式"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "hero",
+          "zh": "英雄；这里夸帮忙的人是救星"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "party",
+          "zh": "聚会"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "这里的 “you’re my hero” 想表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不知道对方的名字"
+        },
+        {
+          "id": "B",
+          "text": "请对方先离开"
+        },
+        {
+          "id": "C",
+          "text": "夸对方及时帮了忙"
+        },
+        {
+          "id": "D",
+          "text": "请对方讲英雄故事"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "hero 是一句轻松的夸赞，表达获帮助后的感激。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "be prepared for any possible scenario 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "为可能出现的情况做好准备"
+        },
+        {
+          "id": "B",
+          "text": "刚刚决定是否参加舞会"
+        },
+        {
+          "id": "C",
+          "text": "对所有情况都感到奇怪"
+        },
+        {
+          "id": "D",
+          "text": "对每件事都要道歉"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "prepared for 后接可能遇到的事情。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "辨认"
+        },
+        {
+          "id": "B",
+          "text": "道歉"
+        },
+        {
+          "id": "C",
+          "text": "庆祝"
+        },
+        {
+          "id": "D",
+          "text": "等候"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "apologize 表示道歉。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "apologize",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "belongs to me."
+        },
+        {
+          "id": "B",
+          "text": "is new to you."
+        },
+        {
+          "id": "C",
+          "text": "looks like mine."
+        },
+        {
+          "id": "D",
+          "text": "belongs to you."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "原声说 belongs to you，表示东西是对方的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That belongs to you.",
+        "answer": "belongs to you.",
+        "start_char": 5,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 1424782,
+        "end_ms": 1426037
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "I'm Judy Hopps."
+        },
+        {
+          "id": "B",
+          "text": "She's Judy Hopps."
+        },
+        {
+          "id": "C",
+          "text": "I'm here to help."
+        },
+        {
+          "id": "D",
+          "text": "Are you Judy Hopps?"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原声用 I’m 加姓名介绍自己。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm Judy Hopps.",
+        "answer": "I'm Judy Hopps.",
+        "start_char": 0,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 1448257,
+        "end_ms": 1449237
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "练习句：I brought a map so I could be ___ for the trip.",
+      "options": [
+        {
+          "id": "A",
+          "text": "weird"
+        },
+        {
+          "id": "B",
+          "text": "sorry"
+        },
+        {
+          "id": "C",
+          "text": "prepared"
+        },
+        {
+          "id": "D",
+          "text": "hero"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "be prepared for 表为旅行做好准备。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "练习句：Hi, I ___ Maya. Nice to meet you.",
+      "options": [
+        {
+          "id": "A",
+          "text": "is"
+        },
+        {
+          "id": "B",
+          "text": "am"
+        },
+        {
+          "id": "C",
+          "text": "are"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "I 和 am 搭配，用于介绍姓名。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L1-01"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "练习句：I like ___ ready before the guests arrive.",
+      "options": [
+        {
+          "id": "A",
+          "text": "be"
+        },
+        {
+          "id": "B",
+          "text": "been"
+        },
+        {
+          "id": "C",
+          "text": "was"
+        },
+        {
+          "id": "D",
+          "text": "to be"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "like to be ready 表喜欢做好准备。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "apologize：道歉；比直接说 sorry 略正式。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "apologize",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "apologize",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 apologize 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "道歉；比直接说 sorry 略正式"
+        },
+        {
+          "id": "B",
+          "text": "抱歉的；这里是即时道歉"
+        },
+        {
+          "id": "C",
+          "text": "属于；与 to 连用"
+        },
+        {
+          "id": "D",
+          "text": "英雄；这里夸帮忙的人是救星"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "apologize：道歉；比直接说 sorry 略正式。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084242",
+  "series_id": "film-tmdb1084242",
+  "series_title_zh": "疯狂动物城2",
+  "series_title_en": "Zootopia 2",
+  "episode_number": 4,
+  "segment_start_ms": 1419717,
+  "segment_end_ms": 1449237,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用已发布原片和整片双语绝对时间轴；源463–479共17对。舞会里道歉、感谢和自我介绍；不含此前歌曲或警务。保持原英及原双语，不查片源，课程未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "sorry",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的；这里是即时道歉",
+        "surface": "sorry",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "just",
+        "cefr": "A1",
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning_zh": "只是、一下；这里让语气更自然",
+        "surface": "just",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "nope",
+        "cefr": "A2",
+        "ipa": "/noʊp/",
+        "pos": "interj.",
+        "meaning_zh": "口语中的不、没有",
+        "surface": "nope",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "belong",
+        "cefr": "A2",
+        "ipa": "/bɪˈlɔːŋ/",
+        "pos": "v.",
+        "meaning_zh": "属于；与 to 连用",
+        "surface": "belongs",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "apologize",
+        "cefr": "B1",
+        "ipa": "/əˈpɑːlədʒaɪz/",
+        "pos": "v.",
+        "meaning_zh": "道歉；比直接说 sorry 略正式",
+        "surface": "apologize",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "gosh",
+        "cefr": "B1",
+        "ipa": "/ɡɑːʃ/",
+        "pos": "interj.",
+        "meaning_zh": "天哪，表示吃惊或窘迫",
+        "surface": "gosh",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "hate",
+        "cefr": "A2",
+        "ipa": "/heɪt/",
+        "pos": "v.",
+        "meaning_zh": "讨厌；这里是角色自己紧张时的夸张",
+        "surface": "hates",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "hero",
+        "cefr": "A2",
+        "ipa": "/ˈhɪroʊ/",
+        "pos": "n.",
+        "meaning_zh": "英雄；这里夸帮忙的人是救星",
+        "surface": "hero",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "prepared",
+        "cefr": "A2",
+        "ipa": "/prɪˈperd/",
+        "pos": "adj.",
+        "meaning_zh": "准备好了的",
+        "surface": "prepared",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "possible",
+        "cefr": "A1",
+        "ipa": "/ˈpɑːsəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可能的",
+        "surface": "possible",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "scenario",
+        "cefr": "C1",
+        "ipa": "/səˈnærioʊ/",
+        "pos": "n.",
+        "meaning_zh": "可能出现的情形",
+        "surface": "scenario",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "weird",
+        "cefr": "B1",
+        "ipa": "/wɪrd/",
+        "pos": "adj.",
+        "meaning_zh": "奇怪的；这里带调侃",
+        "surface": "weird",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "party",
+        "cefr": "A1",
+        "ipa": "/ˈpɑːrti/",
+        "pos": "n.",
+        "meaning_zh": "聚会",
+        "surface": "party",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "mop",
+        "cefr": "B1",
+        "ipa": "/mɑːp/",
+        "pos": "v.",
+        "meaning_zh": "擦掉液体",
+        "surface": "mopped",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "spill",
+        "cefr": "B1",
+        "ipa": "/spɪl/",
+        "pos": "n.",
+        "meaning_zh": "洒出的液体",
+        "surface": "spill",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "guy",
+        "cefr": "A2",
+        "ipa": "/ɡaɪ/",
+        "pos": "n.",
+        "meaning_zh": "口语中指一个人，这里是那位来宾",
+        "surface": "guy's",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "tail",
+        "cefr": "A1",
+        "ipa": "/teɪl/",
+        "pos": "n.",
+        "meaning_zh": "尾巴",
+        "surface": "tail",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "hi",
+        "cefr": "A1",
+        "ipa": "/haɪ/",
+        "pos": "interj.",
+        "meaning_zh": "非正式问候",
+        "surface": "Hi",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "oh no, sorry",
+        "school_level": "小学",
+        "explanation_zh": "碰到小意外立即道歉，sorry 可以单独成句。",
+        "surface": "Oh no, sorry",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "let me just",
+        "school_level": "初中",
+        "explanation_zh": "口语中表示自己想稍微做点什么，原句打断在动作前。",
+        "surface": "let me just",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "belong to",
+        "school_level": "初中",
+        "explanation_zh": "说物品属于某人。",
+        "surface": "belongs to you",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "I apologize",
+        "school_level": "初中",
+        "explanation_zh": "直接说我道歉，语气比 sorry 正式一点。",
+        "surface": "I apologize",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "oh gosh",
+        "school_level": "初中",
+        "explanation_zh": "表示惊讶或窘迫，不必照字面翻译。",
+        "surface": "Oh gosh",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "you're my hero",
+        "school_level": "初中",
+        "explanation_zh": "可以夸张地感谢及时帮忙的人。",
+        "surface": "you're my hero",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "be prepared for",
+        "school_level": "初中",
+        "explanation_zh": "为可能发生的事情提前做好准备。",
+        "surface": "be prepared for any",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "at a party",
+        "school_level": "小学",
+        "explanation_zh": "表示在聚会这个场合。",
+        "surface": "at a party",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "mop a spill",
+        "school_level": "高中",
+        "explanation_zh": "擦掉洒出来的液体；是情景描述。",
+        "surface": "mopped a spill",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "I'm 加名字",
+        "school_level": "小学",
+        "explanation_zh": "介绍自己时可以直接说 I'm 加姓名。",
+        "surface": "I'm Judy Hopps",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "let 加宾格和动词原形",
+        "school_level": "初中",
+        "explanation_zh": "let me 后本可接一个动作，原声说到 just 时停住。",
+        "surface": "let me just",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "第三人称单数的 -s",
+        "school_level": "小学",
+        "explanation_zh": "That 为单数，belong 变成 belongs。",
+        "surface": "That belongs",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "一般现在时直接完成道歉",
+        "school_level": "初中",
+        "explanation_zh": "这句话说出口就是道歉，不用将来时。",
+        "surface": "I apologize",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "主格 he 与宾格 me",
+        "school_level": "小学",
+        "explanation_zh": "he 做主语，me 是动词的对象。",
+        "surface": "he hates me",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "you're 是 you are 的缩写",
+        "school_level": "小学",
+        "explanation_zh": "后接名词短语 my hero。",
+        "surface": "you're my hero",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "like 加 to 不定式",
+        "school_level": "初中",
+        "explanation_zh": "like to be prepared 表示习惯于提前准备。",
+        "surface": "like to be prepared",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "which 承接上句的整件事",
+        "school_level": "高中",
+        "explanation_zh": "这里是口语接续，评论上句内容并带玩笑语气。",
+        "surface": "Which is not a weird thing",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "a thing to say 的不定式",
+        "school_level": "初中",
+        "explanation_zh": "to say 说明 thing 是一种说法。",
+        "surface": "thing to say",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "一般过去时交代刚发生的事",
+        "school_level": "初中",
+        "explanation_zh": "mopped 描述已经做过的动作。",
+        "surface": "I just mopped",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "I'm 作自我介绍",
+        "school_level": "小学",
+        "explanation_zh": "I am 的缩写后面接自己的姓名。",
+        "surface": "I'm Judy Hopps",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
