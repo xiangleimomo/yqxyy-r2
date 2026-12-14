@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e247dab231ae46af2ece5df7275dcc672d53aceffa666a06ec52dd0f7fa6ff2d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1084244-ep05",
+      "title_zh": "周末能去朋友家过夜吗？",
+      "title_en": "Can I Go to the Sleepover?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "duration_seconds": 875,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1084244"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/uhavvezu.json",
+        "sha256": "fb608f01f3898bceedaac8c7ac8ce8aa6f54189bf68ed52a2c2e7f25ab373760",
+        "count": 11
+      },
+      "zh": {
+        "url": "https://u.pone.rs/sbmzpbch.json",
+        "sha256": "1281a7878e2dcfadcbcd3a314c87ea7103ff7cbda4f4477c55777c16f213f14f",
+        "count": 11
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e247dab231ae46af2ece5df7275dcc672d53aceffa666a06ec52dd0f7fa6ff2d",
+  "course_id": "vs-film-tmdb1084244-ep05",
+  "source_sha256": "ae733d55cc2b0f43b72d36c699ef5e1d166f9612653e95cce945e7a05fe8cc09",
+  "title_zh": "周末能去朋友家过夜吗？",
+  "title_en": "Can I Go to the Sleepover?",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "wrong",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "有问题的",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "wrong"
+    },
+    {
+      "id": "w02",
+      "lemma": "invite",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "邀请",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "invited"
+    },
+    {
+      "id": "w03",
+      "lemma": "sleepover",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "去朋友家过夜的聚会",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "sleepover"
+    },
+    {
+      "id": "w04",
+      "lemma": "weekend",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "周末",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00004",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "surface": "weekend"
+    },
+    {
+      "id": "w05",
+      "lemma": "all right",
+      "type": "phrase",
+      "pos": "phrase",
+      "meaning_zh": "好吧",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "all right"
+    },
+    {
+      "id": "w06",
+      "lemma": "talk to",
+      "type": "phrase",
+      "pos": "v.",
+      "meaning_zh": "和……谈一谈",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "talk to"
+    },
+    {
+      "id": "w07",
+      "lemma": "parents",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "家长；父母",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "parents"
+    },
+    {
+      "id": "w08",
+      "lemma": "guess",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "我想；我觉得",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00009",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "surface": "guess"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "Can I go? 向家长询问是否可以去，这里的 can 表许可。",
+      "pattern": "Can I + 动词原形？"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "as long as 引出答应的条件，家长先与对方家长沟通。",
+      "pattern": "As long as + 条件从句，主句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段对话里的意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "invite",
+          "zh": "邀请"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "sleepover",
+          "zh": "去朋友家过夜的聚会"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "weekend",
+          "zh": "周末"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "parents",
+          "zh": "家长；父母"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "sleepover 在这场对话里是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "朋友家过夜的聚会"
+        },
+        {
+          "id": "B",
+          "text": "早晨的舞蹈课"
+        },
+        {
+          "id": "C",
+          "text": "大家一起吃早餐"
+        },
+        {
+          "id": "D",
+          "text": "放学后在学校排队"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "sleepover 是晚上住在朋友家之类的聚会；本段是家长先决定是否同意。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "I guess it’s okay 的语气是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "肯定要求马上出门"
+        },
+        {
+          "id": "B",
+          "text": "不知道怎么回家"
+        },
+        {
+          "id": "C",
+          "text": "有条件地认为可以"
+        },
+        {
+          "id": "D",
+          "text": "拒绝进一步沟通"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "I guess 表示较委婉的看法，前句同时说明了同意的条件。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "午休"
+        },
+        {
+          "id": "B",
+          "text": "周末"
+        },
+        {
+          "id": "C",
+          "text": "假期的最后一天"
+        },
+        {
+          "id": "D",
+          "text": "学校的上午"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "this weekend 是这个周末。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "weekend",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "next week"
+        },
+        {
+          "id": "B",
+          "text": "this evening"
+        },
+        {
+          "id": "C",
+          "text": "last weekend"
+        },
+        {
+          "id": "D",
+          "text": "this weekend"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "听清 this weekend，邀请说的是这个周末。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "invited me to a sleepover this weekend.",
+        "answer": "this weekend",
+        "start_char": 26,
+        "end_char": 38
+      },
+      "clip": {
+        "start_ms": 858375,
+        "end_ms": 859957
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "talk to"
+        },
+        {
+          "id": "B",
+          "text": "wait for"
+        },
+        {
+          "id": "C",
+          "text": "look at"
+        },
+        {
+          "id": "D",
+          "text": "call back"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "talk to Chelsea’s parents 说要先与对方家长沟通。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "As long as we talk to Chelsea's parents,",
+        "answer": "talk to",
+        "start_char": 14,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 866042,
+        "end_ms": 868999
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "They ______ me to a party yesterday.",
+      "options": [
+        {
+          "id": "A",
+          "text": "invite"
+        },
+        {
+          "id": "B",
+          "text": "invited"
+        },
+        {
+          "id": "C",
+          "text": "invites"
+        },
+        {
+          "id": "D",
+          "text": "inviting"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "yesterday 指明这是过去的事，动词 invite 要用过去式 invited。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Bonnie 问 Can I go? 在做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "说明她不会走路"
+        },
+        {
+          "id": "B",
+          "text": "问舞蹈班几点开始"
+        },
+        {
+          "id": "C",
+          "text": "请求家长允许"
+        },
+        {
+          "id": "D",
+          "text": "告诉家长活动已取消"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Can I…? 是请求许可的常见问法。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "As long as we talk to Chelsea’s parents… 中的 as long as 表什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "时间早晚"
+        },
+        {
+          "id": "B",
+          "text": "正在等的时长"
+        },
+        {
+          "id": "C",
+          "text": "地点"
+        },
+        {
+          "id": "D",
+          "text": "同意所需的条件"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这里表示“只要”，并没有询问需要谈多久。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "sleepover：去朋友家过夜的聚会。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "sleepover",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sleepover",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 sleepover 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "去朋友家过夜的聚会"
+        },
+        {
+          "id": "B",
+          "text": "有问题的"
+        },
+        {
+          "id": "C",
+          "text": "邀请"
+        },
+        {
+          "id": "D",
+          "text": "周末"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "sleepover：去朋友家过夜的聚会。"
+    }
+  ],
+  "zh_by_cue": {},
+  "movie_resource_id": "tmdb-movie-1084244",
+  "series_id": "film-tmdb1084244",
+  "series_title_zh": "玩具总动员5",
+  "series_title_en": "Toy Story 5",
+  "episode_number": 5,
+  "segment_start_ms": 854875,
+  "segment_end_ms": 874458,
+  "grammar_reference_version": 1,
+  "reviewNotes": "使用用户授权双语字幕，经逐句核对、保留原片绝对时间，V3知识点、测验据字幕，未实播。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "wrong",
+        "cefr": "A1",
+        "ipa": "/rɔːŋ/",
+        "pos": "adjective",
+        "meaning_zh": "不对劲的；出了问题的",
+        "surface": "wrong",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "class",
+        "cefr": "A1",
+        "ipa": "/klæs/",
+        "pos": "noun",
+        "meaning_zh": "班；课程",
+        "surface": "class",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "invite",
+        "cefr": "A2",
+        "ipa": "/ɪnˈvaɪt/",
+        "pos": "verb",
+        "meaning_zh": "邀请",
+        "surface": "invited",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "sleepover",
+        "cefr": "B1",
+        "ipa": "/ˈsliːpˌoʊ.vɚ/",
+        "pos": "noun",
+        "meaning_zh": "在朋友家过夜的聚会",
+        "surface": "sleepover",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "weekend",
+        "cefr": "A1",
+        "ipa": "/ˈwiːk.end/",
+        "pos": "noun",
+        "meaning_zh": "周末",
+        "surface": "weekend",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "please",
+        "cefr": "A1",
+        "ipa": "/pliːz/",
+        "pos": "adverb",
+        "meaning_zh": "请；单独说可表示恳求",
+        "surface": "Please",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "parent",
+        "cefr": "A1",
+        "ipa": "/ˈper.ənt/",
+        "pos": "noun",
+        "meaning_zh": "父母；家长",
+        "surface": "parents",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "guess",
+        "cefr": "A2",
+        "ipa": "/ɡes/",
+        "pos": "verb",
+        "meaning_zh": "我想；我觉得",
+        "surface": "guess",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "okay",
+        "cefr": "A1",
+        "ipa": "/oʊˈkeɪ/",
+        "pos": "adjective",
+        "meaning_zh": "可以的；没问题的",
+        "surface": "okay",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "everybody",
+        "cefr": "A1",
+        "ipa": "/ˈev.riˌbɑː.di/",
+        "pos": "pronoun",
+        "meaning_zh": "每个人；在场的大家",
+        "surface": "everybody",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "what’s wrong?",
+        "school_level": "小学",
+        "explanation_zh": "问发生什么不对劲的事，常是听见对方突然叫自己后的关切回应。",
+        "surface": "What's wrong",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "from dance class",
+        "school_level": "小学",
+        "explanation_zh": "从共同参加的舞蹈班认识；这里是介绍这个朋友是谁。",
+        "surface": "from dance class",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "invite someone to an event",
+        "school_level": "初中",
+        "explanation_zh": "invite 后接被邀请的人，再用 to 引出邀请参加的活动。",
+        "surface": "invited me to a sleepover",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "this weekend",
+        "school_level": "小学",
+        "explanation_zh": "表示这个周末，前面通常不加 on。",
+        "surface": "this weekend",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "Can I go?",
+        "school_level": "小学",
+        "explanation_zh": "向家长询问是否允许自己去。片中重复体现兴奋，不是礼貌请求时必做的动作。",
+        "surface": "Can I go",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "all right",
+        "school_level": "小学",
+        "explanation_zh": "在这个回应中表示好吧，具体同意的条件紧接在下一句。",
+        "surface": "all right",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "as long as",
+        "school_level": "初中",
+        "explanation_zh": "表示只要……；引出的不是时间长度，而是条件。",
+        "surface": "As long as",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "talk to someone",
+        "school_level": "小学",
+        "explanation_zh": "表示和某人说话或商量，to 后接沟通对象。",
+        "surface": "talk to Chelsea's parents",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "I guess it’s okay",
+        "school_level": "初中",
+        "explanation_zh": "比 It’s okay 更委婉；在这个场景里同意是有条件的。",
+        "surface": "I guess it's okay",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "let’s eat",
+        "school_level": "小学",
+        "explanation_zh": "邀请在场各位一起吃饭，let’s 后跟动词原形。",
+        "surface": "Let's eat",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "一般过去时陈述发生的事",
+        "school_level": "小学",
+        "explanation_zh": "invited 是规则过去式，说明邀请已经在此前发生。",
+        "surface": "invited me to a sleepover",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "邀请的对象和活动",
+        "school_level": "初中",
+        "explanation_zh": "me 表示被邀请的人，to a sleepover 表示活动。",
+        "surface": "invited me to a sleepover",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "can 请求许可",
+        "school_level": "小学",
+        "explanation_zh": "Can 放句首构成询问，I 后面的 go 用原形。",
+        "surface": "Can I go",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "as long as 的条件从句",
+        "school_level": "初中",
+        "explanation_zh": "前一条是条件，后一条才是同意的结果，两个相邻字幕要连读。",
+        "surface": "As long as we talk to Chelsea's parents, I guess it's okay",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "名词所有格",
+        "school_level": "小学",
+        "explanation_zh": "Chelsea's 表示切尔西的，修饰后面的 parents。",
+        "surface": "Chelsea's parents",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "I guess 后省略 that",
+        "school_level": "初中",
+        "explanation_zh": "口语里 I guess 后面可以直接说判断的内容 it's okay。",
+        "surface": "I guess it's okay",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "Let’s 提议一起做事",
+        "school_level": "小学",
+        "explanation_zh": "父亲用 Let's eat 提议大家一起来吃饭。",
+        "surface": "Let's eat",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
