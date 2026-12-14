@@ -4,9 +4,9 @@ import {textParagraphs,cleanHtml} from './core.mjs';
 export const redMagicPanelProfile='red_magic_official_panels_v1';
 const words=s=>s.normalize('NFKC').toLowerCase().match(/[a-z0-9]+/g)||[];
 export function alignApprovedRedMagicPanels(m,org,trans){
- const ep1=m.episodeNumber===1&&m.fc_id==='C0005405', ep2=m.episodeNumber===2&&m.fc_id==='C0005406', ep3=m.episodeNumber===3&&m.fc_id==='C0005407', ep4=m.episodeNumber===4&&m.fc_id==='C0005408', ep5=m.episodeNumber===5&&m.fc_id==='C0005456', ep6=m.episodeNumber===6&&m.fc_id==='C0005458', ep7=m.episodeNumber===7&&m.fc_id==='C0005457', ep8=m.episodeNumber===8&&m.fc_id==='C0005460', ep9=m.episodeNumber===9&&m.fc_id==='C0005479', ep10=m.episodeNumber===10&&m.fc_id==='C0005480', ep11=m.episodeNumber===11&&m.fc_id==='C0005481', ep12=m.episodeNumber===12&&m.fc_id==='C0005482', ep13=m.episodeNumber===13&&m.fc_id==='C0005483', ep14=m.episodeNumber===14&&m.fc_id==='C0005493', ep15=m.episodeNumber===15&&m.fc_id==='C0005494', ep16=m.episodeNumber===16&&m.fc_id==='C0005495', ep17=m.episodeNumber===17&&m.fc_id==='C0005496';
- assert(m.translationProfile===redMagicPanelProfile&&m.seriesId==='little-fox-red-magic-fs0059'&&(ep1||ep2||ep3||ep4||ep5||ep6||ep7||ep8||ep9||ep10||ep11||ep12||ep13||ep14||ep15||ep16||ep17),'Unexpected Red Magic panel profile');
- const shape=ep1?[2,5,1,4,3,3,2,2,2,3,4,2,3,3,3]:ep2?[3,2,2,4,2,3,2,4,2,3,2,4,4,3,4,2,2]:ep3?[4,3,3,2,3,1,2,2,2,2,3,2,3,2,2]:ep4?[3,3,2,2,2,2,3,4,4,4,2,2,2,3,4,2]:ep5?[3,3,3,3,3,3,2,4,4,3,3,4,6,2,2,3]:ep6?[2,4,3,4,3,4,3,2,3,3,3,3,2,2,2]:ep7?[3,3,4,4,3,2,2,4,2,2,2,3,3,2,3,4]:ep8?[2,3,2,3,3,3,2,4,4,4,2,4,4,4,4]:ep9?[5,4,5,4,5,5,4,5,4,5,3,3,4,3,3,4]:ep10?[3,1,2,2,3,2,2,3,3,3,3,2,2,3]:ep11?[3,4,2,2,4,3,2,2,4,3,4,4,4,3,3]:ep12?[2,3,3,4,3,4,4,3,3,4,4,4,3,5,3]:ep13?[3,3,3,3,3,3,3,4,4,2,2,2,2,2,2,3]:ep14?[4,2,3,3,3,5,4,4,3,3,4,3,2,2,3,4]:ep15?[3,3,3,3,3,4,3,3,3,2,3,2,2,2,2]:ep16?[2,3,4,3,3,4,3,2,2,3,3,3,3,4,3]:[4,3,3,3,4,1,2,5,4,4,3,4,4,4,4,4];
+ const ep1=m.episodeNumber===1&&m.fc_id==='C0005405', ep2=m.episodeNumber===2&&m.fc_id==='C0005406', ep3=m.episodeNumber===3&&m.fc_id==='C0005407', ep4=m.episodeNumber===4&&m.fc_id==='C0005408', ep5=m.episodeNumber===5&&m.fc_id==='C0005456', ep6=m.episodeNumber===6&&m.fc_id==='C0005458', ep7=m.episodeNumber===7&&m.fc_id==='C0005457', ep8=m.episodeNumber===8&&m.fc_id==='C0005460', ep9=m.episodeNumber===9&&m.fc_id==='C0005479', ep10=m.episodeNumber===10&&m.fc_id==='C0005480', ep11=m.episodeNumber===11&&m.fc_id==='C0005481', ep12=m.episodeNumber===12&&m.fc_id==='C0005482', ep13=m.episodeNumber===13&&m.fc_id==='C0005483', ep14=m.episodeNumber===14&&m.fc_id==='C0005493', ep15=m.episodeNumber===15&&m.fc_id==='C0005494', ep16=m.episodeNumber===16&&m.fc_id==='C0005495', ep17=m.episodeNumber===17&&m.fc_id==='C0005496', ep18=m.episodeNumber===18&&m.fc_id==='C0005514';
+ assert(m.translationProfile===redMagicPanelProfile&&m.seriesId==='little-fox-red-magic-fs0059'&&(ep1||ep2||ep3||ep4||ep5||ep6||ep7||ep8||ep9||ep10||ep11||ep12||ep13||ep14||ep15||ep16||ep17||ep18),'Unexpected Red Magic panel profile');
+ const shape=ep1?[2,5,1,4,3,3,2,2,2,3,4,2,3,3,3]:ep2?[3,2,2,4,2,3,2,4,2,3,2,4,4,3,4,2,2]:ep3?[4,3,3,2,3,1,2,2,2,2,3,2,3,2,2]:ep4?[3,3,2,2,2,2,3,4,4,4,2,2,2,3,4,2]:ep5?[3,3,3,3,3,3,2,4,4,3,3,4,6,2,2,3]:ep6?[2,4,3,4,3,4,3,2,3,3,3,3,2,2,2]:ep7?[3,3,4,4,3,2,2,4,2,2,2,3,3,2,3,4]:ep8?[2,3,2,3,3,3,2,4,4,4,2,4,4,4,4]:ep9?[5,4,5,4,5,5,4,5,4,5,3,3,4,3,3,4]:ep10?[3,1,2,2,3,2,2,3,3,3,3,2,2,3]:ep11?[3,4,2,2,4,3,2,2,4,3,4,4,4,3,3]:ep12?[2,3,3,4,3,4,4,3,3,4,4,4,3,5,3]:ep13?[3,3,3,3,3,3,3,4,4,2,2,2,2,2,2,3]:ep14?[4,2,3,3,3,5,4,4,3,3,4,3,2,2,3,4]:ep15?[3,3,3,3,3,4,3,3,3,2,3,2,2,2,2]:ep16?[2,3,4,3,3,4,3,2,2,3,3,3,3,4,3]:ep17?[4,3,3,3,4,1,2,5,4,4,3,4,4,4,4,4]:[2,3,3,2,4,3,2,4,4,4,4,2,2,2,3];
  const cells=[...trans.matchAll(/<div\s+class=["']([ek])["']\s*>((?:\s*<div\s+class=["']talk["']\s*>\s*<span>[\s\S]*?<\/span>\s*<\/div>)+)\s*<\/div>/gi)];
  assert.equal(cells.length,2*shape.length,'Official Red Magic panel count changed');
  const rows=m=>[...m[2].matchAll(/<span>([\s\S]*?)<\/span>/gi)].map(x=>cleanHtml(x[1])).filter(Boolean);
@@ -15,7 +15,7 @@ export function alignApprovedRedMagicPanels(m,org,trans){
   const e=rows(a),z=rows(b);assert(e.length===count&&z.length===(ep3&&i===12?3:(ep4&&i===4)||(ep13&&i===7)?2:1)&&z.every(t=>/[\u3400-\u9fff]/u.test(t)),'Official Red Magic panel layout changed');
   return {id:'panel'+(i+1),text:e.join(' '),translation:z.join(' ')};
  });
- const canonical=textParagraphs(org);assert.equal(canonical.length,ep1?38:ep2?44:ep3?30:ep4?43:ep5?48:ep6?37:ep7?43:ep8?47:ep9?65:ep10?30:ep11?44:ep12?46:ep13?39:ep14?46:ep17?52:39,'Official Red Magic Read layout changed');
+ const canonical=textParagraphs(org);assert.equal(canonical.length,ep1?38:ep2?44:ep3?30:ep4?43:ep5?48:ep6?37:ep7?43:ep8?47:ep9?65:ep10?30:ep11?44:ep12?46:ep13?39:ep14?46:ep17?52:ep18?42:39,'Official Red Magic Read layout changed');
  assert.deepEqual(words(result.map(x=>x.text).join(' ')),words(canonical.map(x=>x.text).join(' ')),'Official Red Magic English differs between Read and translation');
  if(ep15){
   // The official translation's single garbled name wrongly interrupts "when Boz is safe".
@@ -23,7 +23,7 @@ export function alignApprovedRedMagicPanels(m,org,trans){
   assert(row.text.includes('when Boz is safe')&&row.translation.split(typo).length===2,'Episode 15 translation correction anchor changed');
   return result.map((x,i)=>i===13?{...x,translation:x.translation.replace(typo,'等博兹安全后')}:x);
  }
- if(ep1||ep4||ep8||ep10||ep11||ep13)return result;
+ if(ep1||ep4||ep8||ep10||ep11||ep13||ep18)return result;
  if(ep14){
   const ends=[1,3,4,5,6,7,8,9,10,11,12,13,14,15,16];let previous=0;
   return ends.map(end=>{const g=result.slice(previous,end);previous=end;return {id:'panel'+end,text:g.map(x=>x.text).join(' '),translation:g.map(x=>x.translation).join(' ')};});
