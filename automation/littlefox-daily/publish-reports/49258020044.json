@@ -1,0 +1,44 @@
+{
+  "contentId": "C0013668",
+  "seriesId": "little-fox-nursery-rhymes-3-srv01028",
+  "episodeNumber": 33,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-14T09:48:14.534Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 32,
+      "latestEpisode": {
+        "episodeId": 32,
+        "title": "The More We Get Together",
+        "contentId": "C0000163"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "official_song_read_word_verified",
+      "paragraphs": 4,
+      "episodeId": 33,
+      "video": false,
+      "caption": false,
+      "pdf": false,
+      "quiz": false
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 5
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 5,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "not_applicable"
+    }
+  ]
+}
