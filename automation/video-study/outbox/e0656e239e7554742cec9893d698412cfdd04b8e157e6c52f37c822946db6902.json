@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e0656e239e7554742cec9893d698412cfdd04b8e157e6c52f37c822946db6902",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb404368-ep11",
+      "title_zh": "真正的朋友不会拦住对方追梦",
+      "title_en": "Friends Don’t Hold Each Other Back",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/iVCrhBcpDaHGvv7CLYbK6PuXZo1.jpg",
+      "duration_seconds": 6747,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-404368"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/tzqgrhkd.json",
+        "sha256": "5d492f441d8e4d81a66e1d8256daad140d970610f68cd16bbb5185abf304fec6",
+        "count": 2459
+      },
+      "zh": {
+        "url": "https://u.pone.rs/firccflp.json",
+        "sha256": "cde9e3e4e65f6f59ac8dcfcbf3a3e20f060edf8a1d5c9d7bda966ff12dd341bc",
+        "count": 2459
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e0656e239e7554742cec9893d698412cfdd04b8e157e6c52f37c822946db6902",
+  "course_id": "vs-film-tmdb404368-ep11",
+  "source_sha256": "6261d88a993e7305e34acaed2d252c2c57131d7c56e8af8393c825fdea8597f0",
+  "title_zh": "真正的朋友不会拦住对方追梦",
+  "title_en": "Friends Don’t Hold Each Other Back",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "dream",
+      "surface": "dreams",
+      "pos": "n.",
+      "meaning_zh": "梦想",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "friendship",
+      "surface": "friendship",
+      "pos": "n.",
+      "meaning_zh": "友谊",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "own",
+      "surface": "own",
+      "pos": "v.",
+      "meaning_zh": "拥有；把……视作自己的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hurt",
+      "surface": "hurt",
+      "pos": "v.",
+      "meaning_zh": "使难过；受伤",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "okay",
+      "surface": "okay",
+      "pos": "adj.",
+      "meaning_zh": "没事的；会好起来的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "always",
+      "surface": "Always",
+      "pos": "adv.",
+      "meaning_zh": "一直；总是",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "trust",
+      "surface": "trust",
+      "pos": "v.",
+      "meaning_zh": "信任",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "It's not right to hold … 中 to hold 部分说明不合适的行为。",
+      "pattern": "It is + 形容词 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按朋友希望、关系、感受和态度四类词义配对。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "dream",
+          "zh": "梦想"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "friendship",
+          "zh": "友谊"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "hurt",
+          "zh": "使难过；受伤"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "trust",
+          "zh": "信任"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "拉尔夫认为，朋友不应阻止对方做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "追求自己的梦想"
+        },
+        {
+          "id": "B",
+          "text": "陪自己聊天"
+        },
+        {
+          "id": "C",
+          "text": "偶尔回家"
+        },
+        {
+          "id": "D",
+          "text": "提出不同的问题"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 It's not right to hold a friend back from her dreams。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "他说即使云妮洛普去了别处，两人的关系会怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从此不再相见"
+        },
+        {
+          "id": "B",
+          "text": "她仍是他们的朋友"
+        },
+        {
+          "id": "C",
+          "text": "只有留在同一个地方才是朋友"
+        },
+        {
+          "id": "D",
+          "text": "她必须忘掉过去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "No matter where … 后说 she'll always be their friend。",
+      "word_ids": [
+        "w06",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "考察"
+        },
+        {
+          "id": "B",
+          "text": "跟随"
+        },
+        {
+          "id": "C",
+          "text": "信任"
+        },
+        {
+          "id": "D",
+          "text": "阻止"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "trust 是相信某人可以自主选择、仍值得信任。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "trust",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "games"
+        },
+        {
+          "id": "B",
+          "text": "plans"
+        },
+        {
+          "id": "C",
+          "text": "friends"
+        },
+        {
+          "id": "D",
+          "text": "dreams"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "her dreams 是她自己的梦想。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It's not right to hold a\nfriend back from her dreams!",
+        "answer": "dreams",
+        "start_char": 46,
+        "end_char": 52
+      },
+      "clip": {
+        "start_ms": 5350560,
+        "end_ms": 5352920
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "go"
+        },
+        {
+          "id": "B",
+          "text": "come"
+        },
+        {
+          "id": "C",
+          "text": "stay"
+        },
+        {
+          "id": "D",
+          "text": "wait"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "let her go 表让她按自己的选择离开。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You need to let her go!",
+        "answer": "go",
+        "start_char": 20,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 5358080,
+        "end_ms": 5359920
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Who am I kidding? 之后，拉尔夫如何修正对痛苦程度的说法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "说其实一点也不难受"
+        },
+        {
+          "id": "B",
+          "text": "承认不只是有一点难受，而是会很难受"
+        },
+        {
+          "id": "C",
+          "text": "说对方没理解他的英语"
+        },
+        {
+          "id": "D",
+          "text": "取消原来的决定"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "先说 a little bit，再承认 It's gonna hurt a lot。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "No matter where 让听者知道哪件事不变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "住在哪里"
+        },
+        {
+          "id": "B",
+          "text": "何时见面"
+        },
+        {
+          "id": "C",
+          "text": "彼此仍是朋友"
+        },
+        {
+          "id": "D",
+          "text": "是否会玩同一个游戏"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这个结构先让地点不重要，结论是她一直是朋友。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "最后拉尔夫归纳，好朋友之间更应该做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让朋友只陪自己"
+        },
+        {
+          "id": "B",
+          "text": "替别人决定未来"
+        },
+        {
+          "id": "C",
+          "text": "不准朋友表达不同愿望"
+        },
+        {
+          "id": "D",
+          "text": "相信彼此，尊重各自的选择"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "we just gotta trust her 是这段给出的答案。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019",
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "友谊。friend 和 ship 两段连起来。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "friendship",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "friendship",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "描述朋友间关系的名词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "text": "friendship"
+        },
+        {
+          "id": "B",
+          "text": "leadership"
+        },
+        {
+          "id": "C",
+          "text": "membership"
+        },
+        {
+          "id": "D",
+          "text": "hardship"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "友谊。friend 和 ship 两段连起来。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-404368",
+  "series_id": "film-tmdb404368",
+  "series_title_zh": "无敌破坏王2：大闹互联网",
+  "series_title_en": "Ralph Breaks the Internet",
+  "episode_number": 11,
+  "segment_start_ms": 5347480,
+  "segment_end_ms": 5407600,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。在最终危机里，拉尔夫承认自己不能控制朋友的人生，决定放手并相信友谊能经得起距离。选段只呈现解决冲突的语言与态度，不纳入前后的追逐过程。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "want",
+        "surface": "want",
+        "pos": "v.",
+        "meaning_zh": "想要",
+        "cefr": "A1",
+        "ipa": "/wɒnt/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "right",
+        "surface": "right",
+        "pos": "adj.",
+        "meaning_zh": "正确的；恰当的",
+        "cefr": "A1",
+        "ipa": "/raɪt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "hold",
+        "surface": "hold",
+        "pos": "v.",
+        "meaning_zh": "阻拦；在 hold back 搭配中使用",
+        "cefr": "A2",
+        "ipa": "/həʊld/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "dream",
+        "surface": "dreams",
+        "pos": "n.",
+        "meaning_zh": "梦想",
+        "cefr": "A1",
+        "ipa": "/driːm/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "own",
+        "surface": "own",
+        "pos": "v.",
+        "meaning_zh": "拥有；把……视作自己的",
+        "cefr": "A2",
+        "ipa": "/əʊn/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "friendship",
+        "surface": "friendship",
+        "pos": "n.",
+        "meaning_zh": "友谊",
+        "cefr": "A2",
+        "ipa": "/ˈfrendʃɪp/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "sigh",
+        "surface": "SIGHING",
+        "pos": "v.",
+        "meaning_zh": "叹气",
+        "cefr": "B2",
+        "ipa": "/saɪ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "hurt",
+        "surface": "hurt",
+        "pos": "v.",
+        "meaning_zh": "使难过；受伤",
+        "cefr": "A2",
+        "ipa": "/hɜːt/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "kid",
+        "surface": "kidding",
+        "pos": "v.",
+        "meaning_zh": "开玩笑；骗自己",
+        "cefr": "B1",
+        "ipa": "/kɪd/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "okay",
+        "surface": "okay",
+        "pos": "adj.",
+        "meaning_zh": "没事的；会好起来的",
+        "cefr": "A1",
+        "ipa": "/əʊˈkeɪ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "always",
+        "surface": "Always",
+        "pos": "adv.",
+        "meaning_zh": "一直；总是",
+        "cefr": "A1",
+        "ipa": "/ˈɔːlweɪz/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "trust",
+        "surface": "trust",
+        "pos": "v.",
+        "meaning_zh": "信任",
+        "cefr": "A2",
+        "ipa": "/trʌst/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "hold someone back from",
+        "surface": "hold a friend back from her dreams",
+        "school_level": "高中",
+        "explanation_zh": "阻碍某人追求目标；在这里是阻止朋友选择自己想要的生活。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "let someone go",
+        "surface": "let her go",
+        "school_level": "初中",
+        "explanation_zh": "让对方离开；本段还有不再控制对方的意思。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "a little bit",
+        "surface": "a little bit",
+        "school_level": "小学",
+        "explanation_zh": "一点点。接下来角色自己改口说实际上会很难受。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "who am I kidding",
+        "surface": "who am I kidding",
+        "school_level": "拓展",
+        "explanation_zh": "表示我在骗谁呢，通常是承认自己刚才把情况说得太轻了。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "be okay",
+        "surface": "be okay",
+        "school_level": "小学",
+        "explanation_zh": "没事的；会好起来的。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "no matter where",
+        "surface": "No matter where she goes",
+        "school_level": "高中",
+        "explanation_zh": "表示不论去哪儿，后面的结论不变。",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017",
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "gotta trust",
+        "surface": "gotta trust her",
+        "school_level": "初中",
+        "explanation_zh": "gotta 是 have got to 的口语说法，表示应该或需要。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "it 作形式主语",
+        "surface": "It's not right to hold",
+        "school_level": "初中",
+        "explanation_zh": "it 占主语位置；不定式说明不合适的具体行为。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "what 引导表语从句",
+        "surface": "that's not what I want",
+        "school_level": "高中",
+        "explanation_zh": "what I want 作表语，指说话人真正想要的内容。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "no matter where 引导让步",
+        "surface": "No matter where she goes",
+        "school_level": "高中",
+        "explanation_zh": "不受地点影响，接下来仍会是朋友。",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017",
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "that's what＋主语＋谓语",
+        "surface": "that's what best friends do",
+        "school_level": "初中",
+        "explanation_zh": "what 从句用来说明好朋友会做到的事。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ]
+  }
+}
