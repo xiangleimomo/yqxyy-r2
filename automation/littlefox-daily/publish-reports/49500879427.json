@@ -1,0 +1,44 @@
+{
+  "contentId": "C0013673",
+  "seriesId": "little-fox-nursery-rhymes-3-srv01028",
+  "episodeNumber": 34,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-15T08:47:44.712Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 33,
+      "latestEpisode": {
+        "episodeId": 33,
+        "title": "Baa, Baa, Black Sheep 2",
+        "contentId": "C0013668"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "official_song_read_word_verified",
+      "paragraphs": 20,
+      "episodeId": 34,
+      "video": false,
+      "caption": false,
+      "pdf": false,
+      "quiz": false
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 5
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 5,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "not_applicable"
+    }
+  ]
+}
