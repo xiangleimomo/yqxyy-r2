@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a53a1afdc2c06646f96fb7808aad7a9e5b3dd6953bcfc6c5adb4ac73f8861a65",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb9502-ep04",
+      "title_zh": "神龙秘笈不是伸手就能拿到的",
+      "title_en": "The Secret of the Dragon Scroll",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "duration_seconds": 5136,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-9502"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xdpwqxpi.json",
+        "sha256": "003a2b14c54e31964aa382c24958a3992c2b110fd578eba36f46380cf23766ce",
+        "count": 1185
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ioudspki.json",
+        "sha256": "e99f2f70f80657d5d272c227cfc4bc29814d3076c159d0d02eaf375200a306ff",
+        "count": 1185
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a53a1afdc2c06646f96fb7808aad7a9e5b3dd6953bcfc6c5adb4ac73f8861a65",
+  "course_id": "vs-film-tmdb9502-ep04",
+  "source_sha256": "0aa9042818a43565151dce3104788780ef771dad845ce4b2ff0a6cbb1f132d48",
+  "title_zh": "神龙秘笈不是伸手就能拿到的",
+  "title_en": "The Secret of the Dragon Scroll",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "secret",
+      "surface": "secret",
+      "pos": "n.",
+      "meaning_zh": "秘密",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "scroll",
+      "surface": "Scroll",
+      "pos": "n.",
+      "meaning_zh": "卷轴",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ladder",
+      "surface": "ladder",
+      "pos": "n.",
+      "meaning_zh": "梯子",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "trampoline",
+      "surface": "trampoline",
+      "pos": "n.",
+      "meaning_zh": "蹦床",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "power",
+      "surface": "power",
+      "pos": "n.",
+      "meaning_zh": "力量；能力",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "master",
+      "surface": "master",
+      "pos": "v.",
+      "meaning_zh": "熟练掌握",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "level",
+      "surface": "level",
+      "pos": "n.",
+      "meaning_zh": "水平；等级",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "highest 是 high 的最高级，前面通常有 the。",
+      "pattern": "the + 形容词最高级 + 名词"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "问某事如何运作时用 How does this work?。",
+      "pattern": "How + does + 主语 + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分故事中的卷轴、工具和水平。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "scroll",
+          "zh": "卷轴"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "ladder",
+          "zh": "梯子"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "trampoline",
+          "zh": "蹦床"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "level",
+          "zh": "水平；等级"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "师父说阿宝先得了解什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "神龙秘笈的秘密"
+        },
+        {
+          "id": "B",
+          "text": "餐馆的新菜谱"
+        },
+        {
+          "id": "C",
+          "text": "师父最爱的食物"
+        },
+        {
+          "id": "D",
+          "text": "山上的天气"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他提到 learn the secret of the Dragon Scroll。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阿宝提出了哪两种东西让自己够得更高？",
+      "options": [
+        {
+          "id": "A",
+          "text": "椅子和桌子"
+        },
+        {
+          "id": "B",
+          "text": "梯子和蹦床"
+        },
+        {
+          "id": "C",
+          "text": "绳子和包"
+        },
+        {
+          "id": "D",
+          "text": "楼梯和单车"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说 Do you have a ladder, or a trampoline…?。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "配料"
+        },
+        {
+          "id": "B",
+          "text": "楼梯"
+        },
+        {
+          "id": "C",
+          "text": "水平；等级"
+        },
+        {
+          "id": "D",
+          "text": "动物"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "level 在本句指需要达到的水平。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "level",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stone"
+        },
+        {
+          "id": "B",
+          "text": "Screen"
+        },
+        {
+          "id": "C",
+          "text": "Song"
+        },
+        {
+          "id": "D",
+          "text": "Scroll"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这里说的是神龙秘笈的卷轴。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "...you have learned the secret\nof the Dragon Scroll.",
+        "answer": "Scroll",
+        "start_char": 45,
+        "end_char": 51
+      },
+      "clip": {
+        "start_ms": 1273576,
+        "end_ms": 1276536
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "master"
+        },
+        {
+          "id": "B",
+          "text": "forget"
+        },
+        {
+          "id": "C",
+          "text": "borrow"
+        },
+        {
+          "id": "D",
+          "text": "hide"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这里 master 是动词，指熟练掌握。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "One must first master\nthe highest level of kung fu.",
+        "answer": "master",
+        "start_char": 15,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 1291551,
+        "end_ms": 1294684
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "师父问 You think it's that easy? 时，实际态度是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "打算马上把卷轴给阿宝"
+        },
+        {
+          "id": "B",
+          "text": "认为事情并没有这么简单"
+        },
+        {
+          "id": "C",
+          "text": "承认自己不知道答案"
+        },
+        {
+          "id": "D",
+          "text": "觉得阿宝已经掌握秘密"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这是带反问意味的提问，说事情没那么容易。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "How does this work? 中 work 更接近哪个意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "上班"
+        },
+        {
+          "id": "B",
+          "text": "走动"
+        },
+        {
+          "id": "C",
+          "text": "运作"
+        },
+        {
+          "id": "D",
+          "text": "打扫"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "阿宝要弄明白接下来该怎么进行。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "the highest level 强调的是哪一种水平？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般的"
+        },
+        {
+          "id": "B",
+          "text": "最低的"
+        },
+        {
+          "id": "C",
+          "text": "刚入门的"
+        },
+        {
+          "id": "D",
+          "text": "最高的"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "highest 是 high 的最高级。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "熟练掌握。在 One must first master … 中作动词。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "master",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "master",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词既可指大师，也可作动词表示熟练掌握？",
+      "options": [
+        {
+          "id": "A",
+          "text": "master"
+        },
+        {
+          "id": "B",
+          "text": "matter"
+        },
+        {
+          "id": "C",
+          "text": "member"
+        },
+        {
+          "id": "D",
+          "text": "mirror"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "熟练掌握。在 One must first master … 中作动词。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-9502",
+  "series_id": "film-tmdb9502",
+  "series_title_zh": "功夫熊猫",
+  "series_title_en": "Kung Fu Panda",
+  "episode_number": 4,
+  "segment_start_ms": 1271400,
+  "segment_end_ms": 1294684,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。师父解释神龙大侠需要理解秘笈，阿宝以为要设法够到卷轴。选段止于师父说明学习要求，不选后续外貌挖苦或招式演示。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "never",
+        "surface": "never",
+        "pos": "adv.",
+        "meaning_zh": "从不；绝不会",
+        "cefr": "A1",
+        "ipa": "/ˈnevə/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "until",
+        "surface": "until",
+        "pos": "conj.",
+        "meaning_zh": "直到……才",
+        "cefr": "A2",
+        "ipa": "/ənˈtɪl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "learn",
+        "surface": "learned",
+        "pos": "v.",
+        "meaning_zh": "获知；学会",
+        "cefr": "A1",
+        "ipa": "/lɜːn/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "secret",
+        "surface": "secret",
+        "pos": "n.",
+        "meaning_zh": "秘密",
+        "cefr": "A2",
+        "ipa": "/ˈsiːkrət/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "scroll",
+        "surface": "Scroll",
+        "pos": "n.",
+        "meaning_zh": "卷轴",
+        "cefr": "B2",
+        "ipa": "/skrəʊl/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "work",
+        "surface": "work",
+        "pos": "v.",
+        "meaning_zh": "运作；奏效",
+        "cefr": "A1",
+        "ipa": "/wɜːk/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "ladder",
+        "surface": "ladder",
+        "pos": "n.",
+        "meaning_zh": "梯子",
+        "cefr": "A2",
+        "ipa": "/ˈlædə/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "trampoline",
+        "surface": "trampoline",
+        "pos": "n.",
+        "meaning_zh": "蹦床",
+        "cefr": "B2",
+        "ipa": "/ˈtræmpəliːn/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "chuckle",
+        "surface": "chuckles",
+        "pos": "v.",
+        "meaning_zh": "轻声笑",
+        "cefr": "B2",
+        "ipa": "/ˈtʃʌkəl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "hand",
+        "surface": "hand",
+        "pos": "v.",
+        "meaning_zh": "递给；交给",
+        "cefr": "A2",
+        "ipa": "/hænd/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "limitless",
+        "surface": "limitless",
+        "pos": "adj.",
+        "meaning_zh": "无穷的",
+        "cefr": "C1",
+        "ipa": "/ˈlɪmɪtləs/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "power",
+        "surface": "power",
+        "pos": "n.",
+        "meaning_zh": "力量；能力",
+        "cefr": "A2",
+        "ipa": "/ˈpaʊə/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "master",
+        "surface": "master",
+        "pos": "v.",
+        "meaning_zh": "熟练掌握",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːstə/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "level",
+        "surface": "level",
+        "pos": "n.",
+        "meaning_zh": "水平；等级",
+        "cefr": "A2",
+        "ipa": "/ˈlevəl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "the secret of",
+        "surface": "the secret of the Dragon Scroll",
+        "school_level": "初中",
+        "explanation_zh": "指某件事物内部藏的秘密，of 后说明是什么东西的秘密。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "how does this work",
+        "surface": "how does this work",
+        "school_level": "初中",
+        "explanation_zh": "询问某事如何运作或该怎么进行，不是问谁在上班。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "that easy",
+        "surface": "that easy",
+        "school_level": "初中",
+        "explanation_zh": "that 修饰 easy，表示‘那么简单’。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "hand someone the secret",
+        "surface": "hand you the secret",
+        "school_level": "初中",
+        "explanation_zh": "hand 在这里作动词，结构为 hand＋某人＋某物。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "the highest level of",
+        "surface": "the highest level of kung fu",
+        "school_level": "初中",
+        "explanation_zh": "highest 是 high 的最高级，说明最高水平。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "until从句",
+        "surface": "You will never be the Dragon Warrior until",
+        "school_level": "高中",
+        "explanation_zh": "until 指明必要条件；until 从句用 have learned 表示到那时已经学会。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "一般现在时的特殊疑问句",
+        "surface": "how does this work",
+        "school_level": "小学",
+        "explanation_zh": "does 帮助提问，主语 this 后用 work 原形。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "gonna 表计划",
+        "surface": "I'm just gonna hand you the secret",
+        "school_level": "初中",
+        "explanation_zh": "gonna 是 going to 的口语形式，这里是假设的‘打算直接递给你’。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "one 泛指任何人",
+        "surface": "One must first master",
+        "school_level": "高中",
+        "explanation_zh": "one 不是数字‘一’，而是泛指达到该目标的人。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "形容词的最高级",
+        "surface": "the highest level",
+        "school_level": "初中",
+        "explanation_zh": "用 the highest 指一系列水平中的最高一层。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ]
+  }
+}
