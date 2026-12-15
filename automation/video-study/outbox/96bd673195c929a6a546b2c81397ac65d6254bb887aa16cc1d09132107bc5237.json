@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "96bd673195c929a6a546b2c81397ac65d6254bb887aa16cc1d09132107bc5237",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb412117-ep04",
+      "title_zh": "听说要坐车旅行，两只狗高兴坏了",
+      "title_en": "We’re Going on a Trip!",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+      "duration_seconds": 5155,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-412117"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ezlqvmmj.json",
+        "sha256": "cf7259aed167c040da4f5ab63eb1152b85cf48bf2a025c52614ae4e54d22cc4b",
+        "count": 1643
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uivzrnsg.json",
+        "sha256": "877ec18d0611681bb7329123953564b829c5369562c61e8d03715587101fe375",
+        "count": 1643
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "96bd673195c929a6a546b2c81397ac65d6254bb887aa16cc1d09132107bc5237",
+  "course_id": "vs-film-tmdb412117-ep04",
+  "source_sha256": "858737afa9b23850ed7ad54b38b7f729f25ff8022d44e14ba05c32394fd98ef6",
+  "title_zh": "听说要坐车旅行，两只狗高兴坏了",
+  "title_en": "We’re Going on a Trip!",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "cone",
+      "surface": "cone",
+      "pos": "n.",
+      "meaning_zh": "锥形物；兽医给宠物戴的保护头套",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hear",
+      "surface": "heard",
+      "pos": "v.",
+      "meaning_zh": "听见；过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "trip",
+      "surface": "trip",
+      "pos": "n.",
+      "meaning_zh": "旅游；出行",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "car",
+      "surface": "car",
+      "pos": "n.",
+      "meaning_zh": "汽车",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "funny",
+      "surface": "funny",
+      "pos": "adj.",
+      "meaning_zh": "有意思的；出人意料的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fit",
+      "surface": "fitted",
+      "pos": "v.",
+      "meaning_zh": "给……配戴或试戴合适的东西",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "specific",
+      "surface": "specific",
+      "pos": "adj.",
+      "meaning_zh": "特定的；这里指只有你才有的经历",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "incredible",
+      "surface": "incredible",
+      "pos": "adj.",
+      "meaning_zh": "难以置信的；令人兴奋的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "we're going on a trip 表已经说好的出行安排。",
+      "pattern": "主语 + be + 动词-ing"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "I'll be right back 作出很快回来的承诺。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对旅行、汽车、护理头套和难以置信。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w01",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "trip",
+          "zh": "旅游；出行"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "car",
+          "zh": "汽车"
+        },
+        {
+          "id": "p3",
+          "word_id": "w01",
+          "en": "cone",
+          "zh": "锥形物；兽医给宠物戴的保护头套"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "incredible",
+          "zh": "难以置信的；令人兴奋的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "杜老大听到了什么家里的新消息？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们要去旅行"
+        },
+        {
+          "id": "B",
+          "text": "家里不上学了"
+        },
+        {
+          "id": "C",
+          "text": "凯蒂要买新玩具"
+        },
+        {
+          "id": "D",
+          "text": "查克想开一家商店"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他听见 Chuck 对 Liam 说 they're going on a trip。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯听到出游后最先确认了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "能不能带小蜜蜂"
+        },
+        {
+          "id": "B",
+          "text": "是不是要乘车"
+        },
+        {
+          "id": "C",
+          "text": "是否今天不出门"
+        },
+        {
+          "id": "D",
+          "text": "新头套是谁买的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它问 We're going in the car?。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "旅行"
+        },
+        {
+          "id": "B",
+          "text": "汽车"
+        },
+        {
+          "id": "C",
+          "text": "保护头套"
+        },
+        {
+          "id": "D",
+          "text": "座位"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "cone 此处是宠物戴的保护头套。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "cone",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "walk"
+        },
+        {
+          "id": "B",
+          "text": "train"
+        },
+        {
+          "id": "C",
+          "text": "picnic"
+        },
+        {
+          "id": "D",
+          "text": "trip"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "出行的消息是 going on a trip。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Listen, I heard Chuck tell Liam\nthat we're going on a trip!",
+        "answer": "trip",
+        "start_char": 54,
+        "end_char": 58
+      },
+      "clip": {
+        "start_ms": 861903,
+        "end_ms": 865782
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "incredible"
+        },
+        {
+          "id": "B",
+          "text": "ordinary"
+        },
+        {
+          "id": "C",
+          "text": "familiar"
+        },
+        {
+          "id": "D",
+          "text": "specific"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克斯觉得能出门棒极了。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Yeah!\n(MUFFLED) This is incredible!",
+        "answer": "incredible",
+        "start_char": 24,
+        "end_char": 34
+      },
+      "clip": {
+        "start_ms": 881131,
+        "end_ms": 883133
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "one minute ... and the next 强调什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "配头套必须用一分钟"
+        },
+        {
+          "id": "B",
+          "text": "事情前后变化特别快"
+        },
+        {
+          "id": "C",
+          "text": "旅行要等一小时"
+        },
+        {
+          "id": "D",
+          "text": "两只狗没听清楚计划"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它刚戴头套，接着就有机会坐车，这是前后反差。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I'll be right back 表示什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "这次不回来"
+        },
+        {
+          "id": "B",
+          "text": "等到下星期才回来"
+        },
+        {
+          "id": "C",
+          "text": "一会儿就回来"
+        },
+        {
+          "id": "D",
+          "text": "它现在已经回来了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "right 加强 very soon 的含义。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "you get to go in a car 的 get to 在说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不得不坐车"
+        },
+        {
+          "id": "B",
+          "text": "已经把汽车买下来"
+        },
+        {
+          "id": "C",
+          "text": "记得把钥匙拿上"
+        },
+        {
+          "id": "D",
+          "text": "有机会做一件想做的事"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这里是因能够坐车而开心，而不是被迫搭车。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "难以置信的、很棒的。重音在第二音节。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "incredible",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "incredible",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个字表示事情令人难以置信？",
+      "options": [
+        {
+          "id": "A",
+          "text": "incredible"
+        },
+        {
+          "id": "B",
+          "text": "incorrect"
+        },
+        {
+          "id": "C",
+          "text": "independent"
+        },
+        {
+          "id": "D",
+          "text": "inconvenient"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "难以置信的、很棒的。重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-412117",
+  "series_id": "film-tmdb412117",
+  "series_title_zh": "爱宠大机密2",
+  "series_title_en": "The Secret Life of Pets 2",
+  "episode_number": 4,
+  "segment_start_ms": 860694,
+  "segment_end_ms": 886970,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。杜老大听见家里要出门旅行，把消息告诉刚戴上护理头套的麦克斯。两只狗一听能坐车就十分开心。选段停在麦克斯先离开准备东西，不预先练习下一集的托付。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "cone",
+        "surface": "cone",
+        "pos": "n.",
+        "meaning_zh": "锥形物；兽医给宠物戴的保护头套",
+        "cefr": "B2",
+        "ipa": "/kəʊn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "hear",
+        "surface": "heard",
+        "pos": "v.",
+        "meaning_zh": "听见；过去式",
+        "cefr": "A1",
+        "ipa": "/hɪə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "trip",
+        "surface": "trip",
+        "pos": "n.",
+        "meaning_zh": "旅游；出行",
+        "cefr": "A1",
+        "ipa": "/trɪp/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "really",
+        "surface": "Really",
+        "pos": "adv.",
+        "meaning_zh": "真的吗；单独使用可表示惊喜",
+        "cefr": "A1",
+        "ipa": "/ˈrɪəli/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "car",
+        "surface": "car",
+        "pos": "n.",
+        "meaning_zh": "汽车",
+        "cefr": "A1",
+        "ipa": "/kɑː/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "funny",
+        "surface": "funny",
+        "pos": "adj.",
+        "meaning_zh": "有意思的；出人意料的",
+        "cefr": "A1",
+        "ipa": "/ˈfʌni/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "fit",
+        "surface": "fitted",
+        "pos": "v.",
+        "meaning_zh": "给……配戴或试戴合适的东西",
+        "cefr": "B1",
+        "ipa": "/fɪt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "specific",
+        "surface": "specific",
+        "pos": "adj.",
+        "meaning_zh": "特定的；这里指只有你才有的经历",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "totally",
+        "surface": "totally",
+        "pos": "adv.",
+        "meaning_zh": "完全；口语表示实在太赞同了",
+        "cefr": "B1",
+        "ipa": "/ˈtəʊtəli/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "incredible",
+        "surface": "incredible",
+        "pos": "adj.",
+        "meaning_zh": "难以置信的；令人兴奋的",
+        "cefr": "B1",
+        "ipa": "/ɪnˈkredəbəl/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "go on a trip",
+        "surface": "going on a trip",
+        "school_level": "小学",
+        "explanation_zh": "出去旅行或作较短的出行。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "go in the car",
+        "surface": "going in the car",
+        "school_level": "小学",
+        "explanation_zh": "坐汽车出行。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "one minute … and the next",
+        "surface": "One minute you're getting fitted for a cone, and the next, you get to go in a car",
+        "school_level": "初中",
+        "explanation_zh": "形容前后变化很快，不一定精确只有一分钟。",
+        "cue_ids": [
+          "cue_00007",
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "get to do something",
+        "surface": "you get to go in a car",
+        "school_level": "初中",
+        "explanation_zh": "有机会做自己期待的事。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "be right back",
+        "surface": "I'll be right back",
+        "school_level": "小学",
+        "explanation_zh": "我很快就回来，right 强调不会离开太久。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "hear + 人 + 动词原形",
+        "surface": "I heard Chuck tell Liam",
+        "school_level": "初中",
+        "explanation_zh": "heard 为过去式，tell 用原形，说明听到某人说了什么。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "现在进行时表示出游计划",
+        "surface": "we're going on a trip",
+        "school_level": "初中",
+        "explanation_zh": "we're going 可以表示已安排的出行，不仅是此刻正在出门。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "getting fitted 表接受配戴",
+        "surface": "you're getting fitted for a cone",
+        "school_level": "高中",
+        "explanation_zh": "get fitted 是‘别人帮你配戴合适的头套’，不是自己给别人戴。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "I'll + 动词原形",
+        "surface": "I'll be right back",
+        "school_level": "小学",
+        "explanation_zh": "will 指短时间后会回来。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
