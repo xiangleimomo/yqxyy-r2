@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "5f345a7c63564313b7d0c383c4b2ddbd90805a17189c9f63f877ac5ce5575fa8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb20352-ep09",
+      "title_zh": "开演之前，她们还在等一个人",
+      "title_en": "Still Waiting at the Dance Recital",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+      "duration_seconds": 5215,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-20352"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/waaaidtf.json",
+        "sha256": "bdae5b2bc7b1a9b1e546d476abd1bc59e67b47a1d77fe63ebc548d5eae8e01d9",
+        "count": 930
+      },
+      "zh": {
+        "url": "https://u.pone.rs/bwqboflw.json",
+        "sha256": "4918b03ff0367c8b53834aee6bd6f690a880584c47a5e62699f14c31057bdf00",
+        "count": 930
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "5f345a7c63564313b7d0c383c4b2ddbd90805a17189c9f63f877ac5ce5575fa8",
+  "course_id": "vs-film-tmdb20352-ep09",
+  "source_sha256": "76d1aaa9b3d217eb40b96bc14f71162a67d777626d761af21d50408c29d8c6ea",
+  "title_zh": "开演之前，她们还在等一个人",
+  "title_en": "Still Waiting at the Dance Recital",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "still",
+      "surface": "still",
+      "pos": "adv.",
+      "meaning_zh": "仍然；还",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "promise",
+      "surface": "promised",
+      "pos": "v.",
+      "meaning_zh": "答应；承诺",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "start",
+      "surface": "start",
+      "pos": "v.",
+      "meaning_zh": "开始",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "yet",
+      "surface": "yet",
+      "pos": "adv.",
+      "meaning_zh": "还；尚未，常放在否定句末",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "expect",
+      "surface": "expecting",
+      "pos": "v.",
+      "meaning_zh": "等候；预期某人会到场",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wait",
+      "surface": "wait",
+      "pos": "v.",
+      "meaning_zh": "等；等候",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "minute",
+      "surface": "minutes",
+      "pos": "n.",
+      "meaning_zh": "分钟",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "Can we…? 用于请求许可。",
+      "pattern": "Can we + 动词原形…?"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "He's not coming 表示说话人判断预期的到场不会发生。",
+      "pattern": "主语 + am/is/are + not + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "分辨承诺、开始、等候和时间单位。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "promise",
+          "zh": "答应；承诺"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "start",
+          "zh": "开始"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "wait",
+          "zh": "等；等候"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "minute",
+          "zh": "分钟"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "女孩们为什么不想马上开始演出？",
+      "options": [
+        {
+          "id": "A",
+          "text": "还有一个她们在等的人没来"
+        },
+        {
+          "id": "B",
+          "text": "忘记带跳舞的鞋"
+        },
+        {
+          "id": "C",
+          "text": "舞台道具没有准备好"
+        },
+        {
+          "id": "D",
+          "text": "她们要换一个节目"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "孩子说 We're still expecting someone。",
+      "word_ids": [
+        "w03",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "有个女孩为什么仍然希望格鲁会来？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他已经买了新座位"
+        },
+        {
+          "id": "B",
+          "text": "他拉钩答应过"
+        },
+        {
+          "id": "C",
+          "text": "她刚看见他走进剧场"
+        },
+        {
+          "id": "D",
+          "text": "老师说他就在门口"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她提到 he pinkie promised。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "出发"
+        },
+        {
+          "id": "B",
+          "text": "换位置"
+        },
+        {
+          "id": "C",
+          "text": "等待"
+        },
+        {
+          "id": "D",
+          "text": "练习"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "wait a few more minutes 就是再等几分钟。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "wait",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "finished"
+        },
+        {
+          "id": "B",
+          "text": "standing"
+        },
+        {
+          "id": "C",
+          "text": "looking"
+        },
+        {
+          "id": "D",
+          "text": "expecting"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "孩子表示有人还未到，她们正在等待。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "No, we can't start yet!\nWe're still expecting someone.",
+        "answer": "expecting",
+        "start_char": 36,
+        "end_char": 45
+      },
+      "clip": {
+        "start_ms": 4262240,
+        "end_ms": 4264880
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "minutes"
+        },
+        {
+          "id": "B",
+          "text": "weeks"
+        },
+        {
+          "id": "C",
+          "text": "days"
+        },
+        {
+          "id": "D",
+          "text": "hours"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她们问能不能再等几分钟。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Can we just wait\na few more minutes?",
+        "answer": "minutes",
+        "start_char": 28,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 4265000,
+        "end_ms": 4267280
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "听到孩子的请求后，对方怎么回答？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定不能等"
+        },
+        {
+          "id": "B",
+          "text": "可以，但只多等几分钟"
+        },
+        {
+          "id": "C",
+          "text": "等到晚上再开始"
+        },
+        {
+          "id": "D",
+          "text": "可以换一个演出地点"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 All right，但又重复只等几分钟。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We can't start yet 这里的 yet 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "早就已经"
+        },
+        {
+          "id": "B",
+          "text": "再次开始"
+        },
+        {
+          "id": "C",
+          "text": "现在还不能"
+        },
+        {
+          "id": "D",
+          "text": "很快但不一定"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "否定句末的 yet 表示到现在尚未发生。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "片段结束时说 He's not coming 的女孩表现出了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "想让他从后台上台"
+        },
+        {
+          "id": "B",
+          "text": "确信他已经入场"
+        },
+        {
+          "id": "C",
+          "text": "忘了他作过承诺"
+        },
+        {
+          "id": "D",
+          "text": "失望，不觉得他会来了"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "女孩从‘还没到’进一步判断‘不会来了’。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00003",
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "期待，等候。重音在第二音节。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "expect",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "expect",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示仍在等一个人出现？",
+      "options": [
+        {
+          "id": "A",
+          "text": "expect"
+        },
+        {
+          "id": "B",
+          "text": "except"
+        },
+        {
+          "id": "C",
+          "text": "explain"
+        },
+        {
+          "id": "D",
+          "text": "exchange"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "期待，等候。重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-20352",
+  "series_id": "film-tmdb20352",
+  "series_title_zh": "神偷奶爸",
+  "series_title_en": "Despicable Me",
+  "episode_number": 9,
+  "segment_start_ms": 4253960,
+  "segment_end_ms": 4275360,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。演出快开始，女孩们发现格鲁还没来。一个女孩想起他的拉钩承诺，几个人想再等一会儿，但又担心他不会来。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "still",
+        "surface": "still",
+        "pos": "adv.",
+        "meaning_zh": "仍然；还",
+        "cefr": "A2",
+        "ipa": "/stɪl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "come",
+        "surface": "come",
+        "pos": "v.",
+        "meaning_zh": "前来；到场",
+        "cefr": "A1",
+        "ipa": "/kʌm/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "promise",
+        "surface": "promised",
+        "pos": "v.",
+        "meaning_zh": "答应；承诺",
+        "cefr": "A2",
+        "ipa": "/ˈprɒmɪs/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "place",
+        "surface": "places",
+        "pos": "n.",
+        "meaning_zh": "位置；舞台口令指各就各位",
+        "cefr": "A1",
+        "ipa": "/pleɪs/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "start",
+        "surface": "start",
+        "pos": "v.",
+        "meaning_zh": "开始",
+        "cefr": "A1",
+        "ipa": "/stɑːt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "yet",
+        "surface": "yet",
+        "pos": "adv.",
+        "meaning_zh": "还；尚未，常放在否定句末",
+        "cefr": "A2",
+        "ipa": "/jet/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "expect",
+        "surface": "expecting",
+        "pos": "v.",
+        "meaning_zh": "等候；预期某人会到场",
+        "cefr": "B1",
+        "ipa": "/ɪkˈspekt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "someone",
+        "surface": "someone",
+        "pos": "pron.",
+        "meaning_zh": "某人；某个人",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmwʌn/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "wait",
+        "surface": "wait",
+        "pos": "v.",
+        "meaning_zh": "等；等候",
+        "cefr": "A1",
+        "ipa": "/weɪt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "minute",
+        "surface": "minutes",
+        "pos": "n.",
+        "meaning_zh": "分钟",
+        "cefr": "A1",
+        "ipa": "/ˈmɪnɪt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "give someone up",
+        "surface": "He gave us up",
+        "school_level": "高中",
+        "explanation_zh": "这里不是‘认输’，而是孩子以为格鲁不再要她们了。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "pinkie promise",
+        "surface": "he pinkie promised",
+        "school_level": "初中",
+        "explanation_zh": "指通过拉钩作出承诺。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "a few more minutes",
+        "surface": "a few more minutes",
+        "school_level": "小学",
+        "explanation_zh": "在本来等待的时间上再加几分钟。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "just a few more minutes",
+        "surface": "just a few more minutes",
+        "school_level": "小学",
+        "explanation_zh": "just 在这里强调只再等几分钟，不会继续拖延。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "would 表示推测或不解",
+        "surface": "Why would he come",
+        "school_level": "初中",
+        "explanation_zh": "不是问‘几点来’，而是孩子因为失望，问他有何理由来。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "yet 放在否定句末",
+        "surface": "we can't start yet",
+        "school_level": "小学",
+        "explanation_zh": "yet 指到目前还不能开始，之后可以。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "Can we 提出请求",
+        "surface": "Can we just wait a few more minutes",
+        "school_level": "小学",
+        "explanation_zh": "表示请求获准再等一会儿。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在进行时谈预期的到场",
+        "surface": "He's not coming",
+        "school_level": "初中",
+        "explanation_zh": "不是指此刻行走的动作，而是在判断别人不会出席。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  }
+}
