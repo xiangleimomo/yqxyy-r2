@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "bd4483c3bc9cf724556df36f2d3c3c66f8e2fad74007867451cf8701f1588bc6",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb260513-ep03",
+      "title_zh": "晚餐桌上，一家人讨论什么是公平",
+      "title_en": "A Dinner-Table Debate About Fair Rules",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
+      "duration_seconds": 6943,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-260513"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/twvkodjk.json",
+        "sha256": "88d6af6a3bbf2aecca1d5b3dc020578f46e9da61a9a42e62c3778677b49c65ca",
+        "count": 2316
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmqndmeo.json",
+        "sha256": "0bebd369e3cfab7fda9f02299d8f577ad715417c7281d39590cbbdb60e2ee6b3",
+        "count": 2316
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "bd4483c3bc9cf724556df36f2d3c3c66f8e2fad74007867451cf8701f1588bc6",
+  "course_id": "vs-film-tmdb260513-ep03",
+  "source_sha256": "51d040d87694b7f3128941e86e088bce98e2c80fe6446a95e1e5b71991f3ea53",
+  "title_zh": "晚餐桌上，一家人讨论什么是公平",
+  "title_en": "A Dinner-Table Debate About Fair Rules",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "dinner",
+      "surface": "dinner",
+      "pos": "n.",
+      "meaning_zh": "晚餐",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wrong",
+      "surface": "wrong",
+      "pos": "adj.",
+      "meaning_zh": "错误的；不对的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "illegal",
+      "surface": "illegal",
+      "pos": "adj.",
+      "meaning_zh": "不合法的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fair",
+      "surface": "fair",
+      "pos": "adj.",
+      "meaning_zh": "公平的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "law",
+      "surface": "law",
+      "pos": "n.",
+      "meaning_zh": "法律；这里指故事中的规则",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "respect",
+      "surface": "respect",
+      "pos": "v.",
+      "meaning_zh": "尊重；遵守",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "unjust",
+      "surface": "unjust",
+      "pos": "adj.",
+      "meaning_zh": "不公正的",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "chaos",
+      "surface": "chaos",
+      "pos": "n.",
+      "meaning_zh": "混乱",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "Did we do something wrong 用 Did 问过去发生的事。",
+      "pattern": "Did + 主语 + 动词原形"
+    },
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "should be fair 说的是对公平的要求。",
+      "pattern": "should + be + 形容词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分不对、公平、尊重及混乱。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "wrong",
+          "zh": "错误的；不对的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "fair",
+          "zh": "公平的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "respect",
+          "zh": "尊重；遵守"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "chaos",
+          "zh": "混乱"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "孩子插话问了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "我们做错了吗？"
+        },
+        {
+          "id": "B",
+          "text": "晚饭在哪里买的？"
+        },
+        {
+          "id": "C",
+          "text": "谁发明了超能力？"
+        },
+        {
+          "id": "D",
+          "text": "明天谁做作业？"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "问题是 Did we do something wrong?。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "两位家长在这段话里争论的焦点是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "晚餐应该买多少"
+        },
+        {
+          "id": "B",
+          "text": "故事中的现行规则与公平之间的冲突"
+        },
+        {
+          "id": "C",
+          "text": "小倩应见哪位同学"
+        },
+        {
+          "id": "D",
+          "text": "谁能更快吃完晚餐"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "一人强调现行法律，一人追问它是否公平。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "复杂的"
+        },
+        {
+          "id": "B",
+          "text": "违法的"
+        },
+        {
+          "id": "C",
+          "text": "公平的"
+        },
+        {
+          "id": "D",
+          "text": "吵闹的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "fair 在此意为公正、公平。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fair",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "lunch"
+        },
+        {
+          "id": "B",
+          "text": "time"
+        },
+        {
+          "id": "C",
+          "text": "dessert"
+        },
+        {
+          "id": "D",
+          "text": "dinner"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "角色想趁晚餐还热先吃饭。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The dinner, while it's hot?",
+        "answer": "dinner",
+        "start_char": 4,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 751240,
+        "end_ms": 753880
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "chaos"
+        },
+        {
+          "id": "B",
+          "text": "silence"
+        },
+        {
+          "id": "C",
+          "text": "tomorrow"
+        },
+        {
+          "id": "D",
+          "text": "happiness"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这位角色担心否则会产生混乱。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Otherwise, it's chaos!",
+        "answer": "chaos",
+        "start_char": 16,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 772440,
+        "end_ms": 773560
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Whether it's fair or not 最贴切的翻译是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为它肯定公平"
+        },
+        {
+          "id": "B",
+          "text": "不管它公平不公平"
+        },
+        {
+          "id": "C",
+          "text": "只有它公平才行"
+        },
+        {
+          "id": "D",
+          "text": "它过去非常公平"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "whether … or not 把公平和不公平两种可能都包括了。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The law should be fair 里的 should 表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "过去已经发生的事实"
+        },
+        {
+          "id": "B",
+          "text": "礼貌请求再来一份菜"
+        },
+        {
+          "id": "C",
+          "text": "对规则公平性的要求或看法"
+        },
+        {
+          "id": "D",
+          "text": "角色忘了规则的名字"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "should 说的是角色认为规则应当怎样。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Otherwise, it's chaos! 里的 otherwise 在起什么作用？",
+      "options": [
+        {
+          "id": "A",
+          "text": "补充晚餐的名称"
+        },
+        {
+          "id": "B",
+          "text": "重复上一句的定义"
+        },
+        {
+          "id": "C",
+          "text": "改变故事发生的时间"
+        },
+        {
+          "id": "D",
+          "text": "说明如果不按前面说的做，可能出现混乱"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "otherwise 相当于‘不然的话’，接着谈另一种情况下的结果。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "尊重、遵守；重读第二音节。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "respect",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "respect",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "什么词表示尊重他人或遵守规则？",
+      "options": [
+        {
+          "id": "A",
+          "text": "respect"
+        },
+        {
+          "id": "B",
+          "text": "repeat"
+        },
+        {
+          "id": "C",
+          "text": "replace"
+        },
+        {
+          "id": "D",
+          "text": "reset"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "尊重、遵守；重读第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-260513",
+  "series_id": "film-tmdb260513",
+  "series_title_zh": "超人总动员2",
+  "series_title_en": "Incredibles 2",
+  "episode_number": 3,
+  "segment_start_ms": 749680,
+  "segment_end_ms": 775600,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。一家人试图吃晚饭，孩子问他们做错了什么，父母对影片中禁止超级英雄的规则有不同看法。选段仅解读影片中的不同观点与表达，提炼公平、遵守规则和礼貌谈分歧，不作现实法律判断。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "dinner",
+        "surface": "dinner",
+        "pos": "n.",
+        "meaning_zh": "晚餐",
+        "cefr": "A1",
+        "ipa": "/ˈdɪnə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "hot",
+        "surface": "hot",
+        "pos": "adj.",
+        "meaning_zh": "热的",
+        "cefr": "A1",
+        "ipa": "/hɒt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "wrong",
+        "surface": "wrong",
+        "pos": "adj.",
+        "meaning_zh": "错误的；不对的",
+        "cefr": "A1",
+        "ipa": "/rɒŋ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "superhero",
+        "surface": "Superheroes",
+        "pos": "n.",
+        "meaning_zh": "超级英雄",
+        "cefr": "B1",
+        "ipa": "/ˈsuːpəhɪərəʊ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "illegal",
+        "surface": "illegal",
+        "pos": "adj.",
+        "meaning_zh": "不合法的",
+        "cefr": "B1",
+        "ipa": "/ɪˈliːɡəl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "fair",
+        "surface": "fair",
+        "pos": "adj.",
+        "meaning_zh": "公平的",
+        "cefr": "A2",
+        "ipa": "/feə/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "law",
+        "surface": "law",
+        "pos": "n.",
+        "meaning_zh": "法律；这里指故事中的规则",
+        "cefr": "A2",
+        "ipa": "/lɔː/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "respect",
+        "surface": "respect",
+        "pos": "v.",
+        "meaning_zh": "尊重；遵守",
+        "cefr": "B1",
+        "ipa": "/rɪˈspekt/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "disrespectful",
+        "surface": "disrespectful",
+        "pos": "adj.",
+        "meaning_zh": "不尊重他人的",
+        "cefr": "B2",
+        "ipa": "/ˌdɪsrɪˈspektfəl/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "unjust",
+        "surface": "unjust",
+        "pos": "adj.",
+        "meaning_zh": "不公正的",
+        "cefr": "C1",
+        "ipa": "/ˌʌnˈdʒʌst/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "otherwise",
+        "surface": "Otherwise",
+        "pos": "adv.",
+        "meaning_zh": "否则；不然",
+        "cefr": "B1",
+        "ipa": "/ˈʌðəwaɪz/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "chaos",
+        "surface": "chaos",
+        "pos": "n.",
+        "meaning_zh": "混乱",
+        "cefr": "B2",
+        "ipa": "/ˈkeɪɒs/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "while it's hot",
+        "surface": "while it's hot",
+        "school_level": "小学",
+        "explanation_zh": "趁食物还热的时候。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "do something wrong",
+        "surface": "do something wrong",
+        "school_level": "小学",
+        "explanation_zh": "做错了某件事。wrong 放在 something 后。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "whether it is … or not",
+        "surface": "Whether it's fair or not",
+        "school_level": "高中",
+        "explanation_zh": "不管它是否公平；把两种可能都包括进来。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "respect the law",
+        "surface": "respect the law",
+        "school_level": "初中",
+        "explanation_zh": "尊重法律；具体指遵守故事中的规则。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "even when",
+        "surface": "Even when the law is disrespectful",
+        "school_level": "高中",
+        "explanation_zh": "即使是在……的情况下，提出对方说法可能面临的例外或困难。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "exactly what we have",
+        "surface": "exactly what we have",
+        "school_level": "初中",
+        "explanation_zh": "正是我们目前遇到的问题；what we have 在这里指混乱。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Can we just + 原形作缓和请求",
+        "surface": "Can we just eat",
+        "school_level": "小学",
+        "explanation_zh": "说话者想暂时暂停争论、先吃饭。just 有‘就先……’的语气。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "Did + 主语 + 动词原形",
+        "surface": "Did we do something wrong",
+        "school_level": "小学",
+        "explanation_zh": "Did 负责交代过去，后面的 do 不用变成 did。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "not … anything 表全部否定",
+        "surface": "didn't do anything wrong",
+        "school_level": "初中",
+        "explanation_zh": "not 与 anything 搭配，表示没有做错任何事。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "should + 形容词前的 be",
+        "surface": "The law should be fair",
+        "school_level": "初中",
+        "explanation_zh": "should 表示说话者认为该怎样；形容词 fair 前需要 be。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "if + 一般现在时表条件",
+        "surface": "If laws are unjust, there are laws to change them",
+        "school_level": "初中",
+        "explanation_zh": "前半说假设条件，后半说角色提出的处理方向。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
