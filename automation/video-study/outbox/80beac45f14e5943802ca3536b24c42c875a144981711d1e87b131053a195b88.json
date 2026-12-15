@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "80beac45f14e5943802ca3536b24c42c875a144981711d1e87b131053a195b88",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb519182-ep01",
+      "title_zh": "格鲁回家：小狗的第一课",
+      "title_en": "Back Home: Lucky’s First Lesson",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+      "duration_seconds": 5531,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-519182"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ptpgjphl.json",
+        "sha256": "e24506aea63ed385d96220c5d1cf79a914eea5e2c3b121ed68978751a3933b53",
+        "count": 1330
+      },
+      "zh": {
+        "url": "https://u.pone.rs/agqzhope.json",
+        "sha256": "e8105acaa0037e60e7025f453056703e69c63e07fc08164895ab79838c64ed74",
+        "count": 1330
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "80beac45f14e5943802ca3536b24c42c875a144981711d1e87b131053a195b88",
+  "course_id": "vs-film-tmdb519182-ep01",
+  "source_sha256": "85d31268ddfa1ebbe915da48f9098c4cbe01f2b404559862281cad54138b39b2",
+  "title_zh": "格鲁回家：小狗的第一课",
+  "title_en": "Back Home: Lucky’s First Lesson",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "teach",
+      "surface": "taught",
+      "pos": "v.",
+      "meaning_zh": "教；过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lesson",
+      "surface": "lesson",
+      "pos": "n.",
+      "meaning_zh": "一节课；这里指一次训练",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "practice",
+      "surface": "practice",
+      "pos": "v.",
+      "meaning_zh": "练习",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "outside",
+      "surface": "outside",
+      "pos": "adv.",
+      "meaning_zh": "在外面；到外面",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "husband",
+      "surface": "husband",
+      "pos": "n.",
+      "meaning_zh": "丈夫",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "remember",
+      "surface": "remember",
+      "pos": "v.",
+      "meaning_zh": "记得",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "milk",
+      "surface": "milk",
+      "pos": "n.",
+      "meaning_zh": "奶；未加限定通常是牛奶",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "regular",
+      "surface": "regular",
+      "pos": "adj.",
+      "meaning_zh": "普通的；常规的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "taught 是 teach 的过去式，表示教小狗的动作已经发生。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "Did you remember to…? 用来问对方之前有没有记得办某件事。",
+      "pattern": "Did + 主语 + 动词原形…?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分课堂、地点、家庭称呼和日常食物。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "lesson",
+          "zh": "一节课；这里指一次训练"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "outside",
+          "zh": "在外面；到外面"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "husband",
+          "zh": "丈夫"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "milk",
+          "zh": "奶；未加限定通常是牛奶"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "女孩一开始想给格鲁看什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她刚教小狗做的事"
+        },
+        {
+          "id": "B",
+          "text": "一张新的舞蹈票"
+        },
+        {
+          "id": "C",
+          "text": "新买的玩具"
+        },
+        {
+          "id": "D",
+          "text": "她做给爸爸的蛋糕"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 Look what I taught Lucky，随后让小狗坐下。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "为什么小狗没做好也不算奇怪？",
+      "options": [
+        {
+          "id": "A",
+          "text": "它刚吃完饭"
+        },
+        {
+          "id": "B",
+          "text": "它才上第一堂课"
+        },
+        {
+          "id": "C",
+          "text": "它是别人的小狗"
+        },
+        {
+          "id": "D",
+          "text": "屋里的人太少"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 Well, it is only his first lesson。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "家里"
+        },
+        {
+          "id": "B",
+          "text": "身后"
+        },
+        {
+          "id": "C",
+          "text": "在外面"
+        },
+        {
+          "id": "D",
+          "text": "昨天"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "practice outside 表示到屋外练。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "outside",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "draw"
+        },
+        {
+          "id": "B",
+          "text": "jump"
+        },
+        {
+          "id": "C",
+          "text": "run"
+        },
+        {
+          "id": "D",
+          "text": "sit"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "女孩正在教小狗坐下。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Lucky, sit.",
+        "answer": "sit",
+        "start_char": 7,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 528339,
+        "end_ms": 530942
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "regular"
+        },
+        {
+          "id": "B",
+          "text": "cold"
+        },
+        {
+          "id": "C",
+          "text": "sweet"
+        },
+        {
+          "id": "D",
+          "text": "warm"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "露西问普通牛奶在哪里。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "What about regular milk?",
+        "answer": "regular",
+        "start_char": 11,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 559270,
+        "end_ms": 561339
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "露西本来希望格鲁记得做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "给小狗上课"
+        },
+        {
+          "id": "B",
+          "text": "买牛奶"
+        },
+        {
+          "id": "C",
+          "text": "给学校打电话"
+        },
+        {
+          "id": "D",
+          "text": "把门关好"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "remember to get the milk 是说要记得买或取牛奶。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "from now on 指向什么时间？",
+      "options": [
+        {
+          "id": "A",
+          "text": "昨天以前"
+        },
+        {
+          "id": "B",
+          "text": "刚才那一次"
+        },
+        {
+          "id": "C",
+          "text": "从现在往后"
+        },
+        {
+          "id": "D",
+          "text": "等下个月再说"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这一短语说明以后改到外面练。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "格鲁列出好几种奶后，露西又问了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "火麻籽奶在哪儿"
+        },
+        {
+          "id": "B",
+          "text": "有没有酸奶"
+        },
+        {
+          "id": "C",
+          "text": "谁想喝山羊奶"
+        },
+        {
+          "id": "D",
+          "text": "有没有普通牛奶"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她说 What about regular milk?。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "练习。重音在前；这是动词的美式拼写。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "practice",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "practice",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个英文词表示练习？",
+      "options": [
+        {
+          "id": "A",
+          "text": "practice"
+        },
+        {
+          "id": "B",
+          "text": "price"
+        },
+        {
+          "id": "C",
+          "text": "place"
+        },
+        {
+          "id": "D",
+          "text": "promise"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "练习。重音在前；这是动词的美式拼写。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-519182",
+  "series_id": "film-tmdb519182",
+  "series_title_zh": "神偷奶爸4",
+  "series_title_en": "Despicable Me 4",
+  "episode_number": 1,
+  "segment_start_ms": 518997,
+  "segment_end_ms": 563708,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。主角回家，女儿给他看小狗第一堂训练课，妻子问他买牛奶没有。先介绍家庭日常；学校旧友冲突只作全片故事背景，不纳入这一集练习。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "happy",
+        "surface": "happy",
+        "pos": "adj.",
+        "meaning_zh": "开心的",
+        "cefr": "A1",
+        "ipa": "/ˈhæpi/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "teach",
+        "surface": "taught",
+        "pos": "v.",
+        "meaning_zh": "教；过去式",
+        "cefr": "A1",
+        "ipa": "/tiːtʃ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "sit",
+        "surface": "sit",
+        "pos": "v.",
+        "meaning_zh": "坐下",
+        "cefr": "A1",
+        "ipa": "/sɪt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "lesson",
+        "surface": "lesson",
+        "pos": "n.",
+        "meaning_zh": "一节课；这里指一次训练",
+        "cefr": "A1",
+        "ipa": "/ˈlesən/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "practice",
+        "surface": "practice",
+        "pos": "v.",
+        "meaning_zh": "练习",
+        "cefr": "A2",
+        "ipa": "/ˈpræktɪs/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "outside",
+        "surface": "outside",
+        "pos": "adv.",
+        "meaning_zh": "在外面；到外面",
+        "cefr": "A1",
+        "ipa": "/ˌaʊtˈsaɪd/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "favorite",
+        "surface": "favorite",
+        "pos": "adj.",
+        "meaning_zh": "最喜爱的（美式拼写）",
+        "cefr": "A1",
+        "ipa": "/ˈfeɪvərɪt/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "husband",
+        "surface": "husband",
+        "pos": "n.",
+        "meaning_zh": "丈夫",
+        "cefr": "A1",
+        "ipa": "/ˈhʌzbənd/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "remember",
+        "surface": "remember",
+        "pos": "v.",
+        "meaning_zh": "记得",
+        "cefr": "A1",
+        "ipa": "/rɪˈmembə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "milk",
+        "surface": "milk",
+        "pos": "n.",
+        "meaning_zh": "奶；未加限定通常是牛奶",
+        "cefr": "A1",
+        "ipa": "/mɪlk/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "kind",
+        "surface": "kinds",
+        "pos": "n.",
+        "meaning_zh": "种类",
+        "cefr": "A1",
+        "ipa": "/kaɪnd/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "almond",
+        "surface": "almond",
+        "pos": "n.",
+        "meaning_zh": "杏仁；almond milk 是杏仁奶",
+        "cefr": "B2",
+        "ipa": "/ˈɑːmənd/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "soy",
+        "surface": "soy",
+        "pos": "n.",
+        "meaning_zh": "大豆；soy milk 是豆奶",
+        "cefr": "B1",
+        "ipa": "/sɔɪ/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "hemp",
+        "surface": "hemp",
+        "pos": "n.",
+        "meaning_zh": "大麻属植物；饮品名称此处指用籽制的火麻籽奶",
+        "cefr": "C1",
+        "ipa": "/hemp/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "oat",
+        "surface": "oat",
+        "pos": "n.",
+        "meaning_zh": "燕麦",
+        "cefr": "B1",
+        "ipa": "/əʊt/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "goat",
+        "surface": "goat",
+        "pos": "n.",
+        "meaning_zh": "山羊；goat milk 指羊奶",
+        "cefr": "A2",
+        "ipa": "/ɡəʊt/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "regular",
+        "surface": "regular",
+        "pos": "adj.",
+        "meaning_zh": "普通的；常规的",
+        "cefr": "A2",
+        "ipa": "/ˈreɡjələ/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "anymore",
+        "surface": "anymore",
+        "pos": "adv.",
+        "meaning_zh": "再；美式拼写，常放在否定句末",
+        "cefr": "A2",
+        "ipa": "/ˌeniˈmɔː/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "what's up",
+        "surface": "what's up",
+        "school_level": "初中",
+        "explanation_zh": "口语打招呼，意思是最近怎么样。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "what's shaking",
+        "surface": "What's shaking in the Gru house",
+        "school_level": "拓展",
+        "explanation_zh": "俏皮的口语问候，问近来有什么新鲜事，不是真有东西在摇动。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "from now on",
+        "surface": "from now on",
+        "school_level": "初中",
+        "explanation_zh": "从现在起；表一个新的持续安排。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "remember to",
+        "surface": "remember to get the milk",
+        "school_level": "初中",
+        "explanation_zh": "指记得去做一件原本该做的事。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "a few kinds",
+        "surface": "a few kinds",
+        "school_level": "小学",
+        "explanation_zh": "有几种；a few 表示不止一个但数目不多。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "half-and-half",
+        "surface": "half-and-half",
+        "school_level": "拓展",
+        "explanation_zh": "美式食品和饮品用语，指奶加淡奶油的混合品。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "not … anymore",
+        "surface": "don't make that anymore",
+        "school_level": "初中",
+        "explanation_zh": "表示原来做，现在不再做；此处格鲁用来开玩笑。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what 引导嵌入的疑问内容",
+        "surface": "what I taught Lucky",
+        "school_level": "初中",
+        "explanation_zh": "表示‘我教了幸运什么’，taught 放在主语 I 后面。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "只有的限定副词",
+        "surface": "it is only his first lesson",
+        "school_level": "小学",
+        "explanation_zh": "only 表示毕竟才第一次，给小狗做不好找了个解释。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "did 用于过去时问句",
+        "surface": "Did you remember to get the milk",
+        "school_level": "小学",
+        "explanation_zh": "did 已表过去，remember 用原形。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "what about 引出追问",
+        "surface": "What about regular milk",
+        "school_level": "小学",
+        "explanation_zh": "列完其他东西后，追问刚才没提到的普通牛奶。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      }
+    ]
+  }
+}
