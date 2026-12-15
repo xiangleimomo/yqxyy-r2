@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "61edd9a00a045c282872f354fd928b9d9966b9d573d8878f55307d5d1996bb2c",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb20352-ep03",
+      "title_zh": "姑娘们，来认识格鲁先生",
+      "title_en": "Meet Mr. Gru",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+      "duration_seconds": 5215,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-20352"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/waaaidtf.json",
+        "sha256": "bdae5b2bc7b1a9b1e546d476abd1bc59e67b47a1d77fe63ebc548d5eae8e01d9",
+        "count": 930
+      },
+      "zh": {
+        "url": "https://u.pone.rs/bwqboflw.json",
+        "sha256": "4918b03ff0367c8b53834aee6bd6f690a880584c47a5e62699f14c31057bdf00",
+        "count": 930
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "61edd9a00a045c282872f354fd928b9d9966b9d573d8878f55307d5d1996bb2c",
+  "course_id": "vs-film-tmdb20352-ep03",
+  "source_sha256": "abc53edbf30f4e49fc1bc9f53935ab368848cbb07a53222ef630767afa9faa65",
+  "title_zh": "姑娘们，来认识格鲁先生",
+  "title_en": "Meet Mr. Gru",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "meet",
+      "surface": "meet",
+      "pos": "v.",
+      "meaning_zh": "认识；初次见面",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "adopt",
+      "surface": "adopt",
+      "pos": "v.",
+      "meaning_zh": "领养",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "dentist",
+      "surface": "dentist",
+      "pos": "n.",
+      "meaning_zh": "牙医（片中介绍如此）",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "leg",
+      "surface": "leg",
+      "pos": "n.",
+      "meaning_zh": "腿",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "enough",
+      "surface": "enough",
+      "pos": "adj.",
+      "meaning_zh": "足够的；到此为止的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "release",
+      "surface": "release",
+      "pos": "v.",
+      "meaning_zh": "放开",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "grip",
+      "surface": "grip",
+      "pos": "n.",
+      "meaning_zh": "紧握；抓住的力量",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "He is going to adopt you 表示接下来已安排的事。",
+      "pattern": "主语 + be going to + 动词原形"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "want you to meet 结构中的 to meet 补充希望对方做的事。",
+      "pattern": "want + 人 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "分辨新家庭介绍和艾格尼丝见面时的动作相关词。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "meet",
+          "zh": "认识；初次见面"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "adopt",
+          "zh": "领养"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "dentist",
+          "zh": "牙医（片中介绍如此）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "leg",
+          "zh": "腿"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "哈蒂小姐说格鲁接下来要做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "领养三个女孩"
+        },
+        {
+          "id": "B",
+          "text": "给大家读一本书"
+        },
+        {
+          "id": "C",
+          "text": "让三个女孩继续卖饼干"
+        },
+        {
+          "id": "D",
+          "text": "去看跳舞演出"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 He's going to adopt you。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "谁先介绍自己，接着介绍两个姐妹？",
+      "options": [
+        {
+          "id": "A",
+          "text": "艾格尼丝"
+        },
+        {
+          "id": "B",
+          "text": "玛戈"
+        },
+        {
+          "id": "C",
+          "text": "伊迪丝"
+        },
+        {
+          "id": "D",
+          "text": "格鲁"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "说话的人先说 I'm Margo，再介绍 Edith 和 Agnes。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "饼干"
+        },
+        {
+          "id": "B",
+          "text": "课程"
+        },
+        {
+          "id": "C",
+          "text": "牙医"
+        },
+        {
+          "id": "D",
+          "text": "录音"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "dentist 指牙医；这里是哈蒂小姐介绍的职业。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "dentist",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "time"
+        },
+        {
+          "id": "B",
+          "text": "fine"
+        },
+        {
+          "id": "C",
+          "text": "good"
+        },
+        {
+          "id": "D",
+          "text": "enough"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "That is enough 表示到此就可以了。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Okay, that is enough, little girl.",
+        "answer": "enough",
+        "start_char": 14,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 1670800,
+        "end_ms": 1673760
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "leg"
+        },
+        {
+          "id": "B",
+          "text": "hand"
+        },
+        {
+          "id": "C",
+          "text": "bag"
+        },
+        {
+          "id": "D",
+          "text": "coat"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "艾格尼丝紧紧抱住格鲁的腿。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I got your leg, I got your leg!",
+        "answer": "leg",
+        "start_char": 11,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 1668840,
+        "end_ms": 1670720
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I want you to meet Mr Gru 是在做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "问格鲁什么时候有空"
+        },
+        {
+          "id": "B",
+          "text": "给孩子们介绍格鲁"
+        },
+        {
+          "id": "C",
+          "text": "请格鲁先回房间"
+        },
+        {
+          "id": "D",
+          "text": "对孩子们说再见"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这是一种常见的介绍句型，意思是来认识格鲁先生。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Higher 这一句表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "现在已经太高"
+        },
+        {
+          "id": "B",
+          "text": "请再小声一点"
+        },
+        {
+          "id": "C",
+          "text": "再高一点"
+        },
+        {
+          "id": "D",
+          "text": "应该先站远一点"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "high 的比较级 higher 升高的是程度。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "最后格鲁请孩子松开的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "门把手"
+        },
+        {
+          "id": "B",
+          "text": "一只书包"
+        },
+        {
+          "id": "C",
+          "text": "手中的饼干"
+        },
+        {
+          "id": "D",
+          "text": "对自己腿的紧握"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他先说 let go of my leg，后说 release your grip。",
+      "word_ids": [
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "认识；初次见面。读长音 /iː/。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "meet",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "meet",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "Nice to ___ you 里的‘认识’用哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "meet"
+        },
+        {
+          "id": "B",
+          "text": "met"
+        },
+        {
+          "id": "C",
+          "text": "make"
+        },
+        {
+          "id": "D",
+          "text": "miss"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "认识；初次见面。读长音 /iː/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-20352",
+  "series_id": "film-tmdb20352",
+  "series_title_zh": "神偷奶爸",
+  "series_title_en": "Despicable Me",
+  "episode_number": 3,
+  "segment_start_ms": 1635600,
+  "segment_end_ms": 1678360,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。哈蒂小姐把格鲁介绍给三个女孩，并告诉她们将被领养。玛戈介绍姐妹，艾格尼丝高兴得扑上去抱住格鲁的腿。选段只讲初见与介绍。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "girl",
+        "surface": "girls",
+        "pos": "n.",
+        "meaning_zh": "女孩（复数 girls）",
+        "cefr": "A1",
+        "ipa": "/ɡɜːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "meet",
+        "surface": "meet",
+        "pos": "v.",
+        "meaning_zh": "认识；初次见面",
+        "cefr": "A1",
+        "ipa": "/miːt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "adopt",
+        "surface": "adopt",
+        "pos": "v.",
+        "meaning_zh": "领养",
+        "cefr": "B2",
+        "ipa": "/əˈdɒpt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "dentist",
+        "surface": "dentist",
+        "pos": "n.",
+        "meaning_zh": "牙医（片中介绍如此）",
+        "cefr": "A2",
+        "ipa": "/ˈdentɪst/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "leg",
+        "surface": "leg",
+        "pos": "n.",
+        "meaning_zh": "腿",
+        "cefr": "A1",
+        "ipa": "/leɡ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "enough",
+        "surface": "enough",
+        "pos": "adj.",
+        "meaning_zh": "足够的；到此为止的",
+        "cefr": "A1",
+        "ipa": "/ɪˈnʌf/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "little",
+        "surface": "little",
+        "pos": "adj.",
+        "meaning_zh": "小的；年幼的",
+        "cefr": "A1",
+        "ipa": "/ˈlɪtəl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "high",
+        "surface": "Higher",
+        "pos": "adv.",
+        "meaning_zh": "高地；higher 表更高",
+        "cefr": "A1",
+        "ipa": "/haɪ/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "release",
+        "surface": "release",
+        "pos": "v.",
+        "meaning_zh": "放开",
+        "cefr": "B1",
+        "ipa": "/rɪˈliːs/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "grip",
+        "surface": "grip",
+        "pos": "n.",
+        "meaning_zh": "紧握；抓住的力量",
+        "cefr": "B2",
+        "ipa": "/ɡrɪp/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "I want you to meet",
+        "surface": "I want you to meet",
+        "school_level": "小学",
+        "explanation_zh": "常用于向听者介绍新认识的人；want 后先接 you 再接 to meet。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "be going to adopt",
+        "surface": "He's going to adopt you",
+        "school_level": "初中",
+        "explanation_zh": "表示已安排或计划领养，不是说领养过早已结束。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "this is",
+        "surface": "This is Edith",
+        "school_level": "小学",
+        "explanation_zh": "当对方就在身边时，可以用 This is＋姓名作介绍。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "that is enough",
+        "surface": "that is enough",
+        "school_level": "小学",
+        "explanation_zh": "表示到这里就可以了，不要接着做。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "let go of",
+        "surface": "Let go of my leg",
+        "school_level": "初中",
+        "explanation_zh": "松开、不要抓住某个东西；这里说的是腿。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "release your grip",
+        "surface": "release your grip",
+        "school_level": "高中",
+        "explanation_zh": "把手松开，不再紧握。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "want＋人＋to do",
+        "surface": "I want you to meet",
+        "school_level": "初中",
+        "explanation_zh": "want you to meet 表示希望你们来认识某人。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "be going to 表计划",
+        "surface": "He's going to adopt you",
+        "school_level": "初中",
+        "explanation_zh": "He’s 是 he is，going to 后接动词原形。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "介绍他人时的指示代词",
+        "surface": "This is Edith",
+        "school_level": "小学",
+        "explanation_zh": "对新认识的人介绍身边的人用 This is。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "比较级简短呼喊",
+        "surface": "Higher",
+        "school_level": "小学",
+        "explanation_zh": "higher 是 high 的比较级；此处独立表示要求更高一点。",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
