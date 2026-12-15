@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "7c7ed9e1903813a7a8140d58584ac9808fbb1c5db6308e2187cd68727f13eaaa",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb20352-ep02",
+      "title_zh": "三个姐妹希望有一个家",
+      "title_en": "The Girls Hope to Be Adopted",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+      "duration_seconds": 5215,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-20352"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/waaaidtf.json",
+        "sha256": "bdae5b2bc7b1a9b1e546d476abd1bc59e67b47a1d77fe63ebc548d5eae8e01d9",
+        "count": 930
+      },
+      "zh": {
+        "url": "https://u.pone.rs/bwqboflw.json",
+        "sha256": "4918b03ff0367c8b53834aee6bd6f690a880584c47a5e62699f14c31057bdf00",
+        "count": 930
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "7c7ed9e1903813a7a8140d58584ac9808fbb1c5db6308e2187cd68727f13eaaa",
+  "course_id": "vs-film-tmdb20352-ep02",
+  "source_sha256": "71d74af09c8fe4bcb339a829e81b6b8c5bc9aebcef484bfa926f034389b0f6d0",
+  "title_zh": "三个姐妹希望有一个家",
+  "title_en": "The Girls Hope to Be Adopted",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "bless",
+      "surface": "bless",
+      "pos": "v.",
+      "meaning_zh": "保佑；祝福",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sleep",
+      "surface": "sleeping",
+      "pos": "v.",
+      "meaning_zh": "睡觉",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bug",
+      "surface": "bugs",
+      "pos": "n.",
+      "meaning_zh": "小虫子",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ear",
+      "surface": "ears",
+      "pos": "n.",
+      "meaning_zh": "耳朵",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "adopt",
+      "surface": "adopt",
+      "pos": "v.",
+      "meaning_zh": "领养",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "nice",
+      "surface": "nice",
+      "pos": "adj.",
+      "meaning_zh": "友善的；好的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "pet",
+      "surface": "pet",
+      "pos": "n.",
+      "meaning_zh": "宠物",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "unicorn",
+      "surface": "unicorn",
+      "pos": "n.",
+      "meaning_zh": "独角兽（幻想中的动物）",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "we're sleeping 表示我们正在睡觉。",
+      "pattern": "主语 + am/is/are + 动词-ing"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "someone will adopt us soon 表达对近期未来的希望。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "听辨这段睡前愿望里的小虫、身体部位和想象中的宠物。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "bug",
+          "zh": "小虫子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "ear",
+          "zh": "耳朵"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "pet",
+          "zh": "宠物"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "unicorn",
+          "zh": "独角兽（幻想中的动物）"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "三个孩子希望很快发生什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有人领养她们"
+        },
+        {
+          "id": "B",
+          "text": "开一家新的饼干店"
+        },
+        {
+          "id": "C",
+          "text": "买一台新游戏机"
+        },
+        {
+          "id": "D",
+          "text": "去看当天的演出"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她们说 someone will adopt us soon。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "她们希望未来的家人怎样对待人？",
+      "options": [
+        {
+          "id": "A",
+          "text": "非常忙碌"
+        },
+        {
+          "id": "B",
+          "text": "友善"
+        },
+        {
+          "id": "C",
+          "text": "不许养宠物"
+        },
+        {
+          "id": "D",
+          "text": "总是沉默"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "对白里说 mommy and daddy will be nice。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "守门"
+        },
+        {
+          "id": "B",
+          "text": "祝福"
+        },
+        {
+          "id": "C",
+          "text": "领养"
+        },
+        {
+          "id": "D",
+          "text": "睡觉"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "adopt 在这里指领养孩子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "adopt",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "plants"
+        },
+        {
+          "id": "B",
+          "text": "coins"
+        },
+        {
+          "id": "C",
+          "text": "books"
+        },
+        {
+          "id": "D",
+          "text": "bugs"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她想象睡着时别有小虫爬进耳朵。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "no bugs will crawl into our ears",
+        "answer": "bugs",
+        "start_char": 3,
+        "end_char": 7
+      },
+      "clip": {
+        "start_ms": 1284280,
+        "end_ms": 1286200
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "unicorn"
+        },
+        {
+          "id": "B",
+          "text": "horse"
+        },
+        {
+          "id": "C",
+          "text": "kitten"
+        },
+        {
+          "id": "D",
+          "text": "bird"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "艾格尼丝想要的是一只幻想中的独角兽。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and have a pet unicorn.",
+        "answer": "unicorn",
+        "start_char": 15,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 1297520,
+        "end_ms": 1299360
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "a good night's sleep 是哪种愿望？",
+      "options": [
+        {
+          "id": "A",
+          "text": "想听一首歌"
+        },
+        {
+          "id": "B",
+          "text": "希望能睡一个好觉"
+        },
+        {
+          "id": "C",
+          "text": "想晚一点再睡"
+        },
+        {
+          "id": "D",
+          "text": "准备出门"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "good night's sleep 表示一夜好觉。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "while we're sleeping 说的是哪一个时间段？",
+      "options": [
+        {
+          "id": "A",
+          "text": "白天卖东西时"
+        },
+        {
+          "id": "B",
+          "text": "开始吃饭之前"
+        },
+        {
+          "id": "C",
+          "text": "正在睡觉的时候"
+        },
+        {
+          "id": "D",
+          "text": "已经醒来以后"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "we're sleeping 是现在进行时，while 指在这一持续过程之中。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Thanks for that image 在这里带什么语气？",
+      "options": [
+        {
+          "id": "A",
+          "text": "正式道谢"
+        },
+        {
+          "id": "B",
+          "text": "求别人画一幅画像"
+        },
+        {
+          "id": "C",
+          "text": "为看到实物高兴"
+        },
+        {
+          "id": "D",
+          "text": "调侃姐妹说的画面太令人不舒服"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她刚听完对小虫的夸张想象，thanks 是带反讽的。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "独角兽。注意开头读 /juː/。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "unicorn",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "unicorn",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "童话里一角的马状动物叫什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "unicorn"
+        },
+        {
+          "id": "B",
+          "text": "uniform"
+        },
+        {
+          "id": "C",
+          "text": "universe"
+        },
+        {
+          "id": "D",
+          "text": "umbrella"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "独角兽。注意开头读 /juː/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-20352",
+  "series_id": "film-tmdb20352",
+  "series_title_zh": "神偷奶爸",
+  "series_title_en": "Despicable Me",
+  "episode_number": 2,
+  "segment_start_ms": 1278360,
+  "segment_end_ms": 1302680,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。三个女孩睡前许愿，希望有人领养她们、遇到友善的家人。她们也用夸张的想象谈到怕虫子和想要独角兽，不把幻想当成事实。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "bless",
+        "surface": "bless",
+        "pos": "v.",
+        "meaning_zh": "保佑；祝福",
+        "cefr": "B1",
+        "ipa": "/bles/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "night",
+        "surface": "night's",
+        "pos": "n.",
+        "meaning_zh": "夜晚；night's sleep 指一夜的睡眠",
+        "cefr": "A1",
+        "ipa": "/naɪt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "sleep",
+        "surface": "sleeping",
+        "pos": "v.",
+        "meaning_zh": "睡觉",
+        "cefr": "A1",
+        "ipa": "/sliːp/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "bug",
+        "surface": "bugs",
+        "pos": "n.",
+        "meaning_zh": "小虫子",
+        "cefr": "A2",
+        "ipa": "/bʌɡ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "crawl",
+        "surface": "crawl",
+        "pos": "v.",
+        "meaning_zh": "爬行",
+        "cefr": "A2",
+        "ipa": "/krɔːl/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "ear",
+        "surface": "ears",
+        "pos": "n.",
+        "meaning_zh": "耳朵",
+        "cefr": "A1",
+        "ipa": "/ɪə/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "egg",
+        "surface": "eggs",
+        "pos": "n.",
+        "meaning_zh": "卵；蛋",
+        "cefr": "A1",
+        "ipa": "/eɡ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "image",
+        "surface": "image",
+        "pos": "n.",
+        "meaning_zh": "形象；脑海里的画面",
+        "cefr": "B1",
+        "ipa": "/ˈɪmɪdʒ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "adopt",
+        "surface": "adopt",
+        "pos": "v.",
+        "meaning_zh": "领养",
+        "cefr": "B2",
+        "ipa": "/əˈdɒpt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "mommy",
+        "surface": "mommy",
+        "pos": "n.",
+        "meaning_zh": "妈妈（孩子用语，美式）",
+        "cefr": "A1",
+        "ipa": "/ˈmɒmi/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "daddy",
+        "surface": "daddy",
+        "pos": "n.",
+        "meaning_zh": "爸爸（孩子用语）",
+        "cefr": "A1",
+        "ipa": "/ˈdædi/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "nice",
+        "surface": "nice",
+        "pos": "adj.",
+        "meaning_zh": "友善的；好的",
+        "cefr": "A1",
+        "ipa": "/naɪs/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "pet",
+        "surface": "pet",
+        "pos": "n.",
+        "meaning_zh": "宠物",
+        "cefr": "A1",
+        "ipa": "/pet/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "unicorn",
+        "surface": "unicorn",
+        "pos": "n.",
+        "meaning_zh": "独角兽（幻想中的动物）",
+        "cefr": "B1",
+        "ipa": "/ˈjuːnɪkɔːn/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "watch over",
+        "surface": "watch over us",
+        "school_level": "初中",
+        "explanation_zh": "看护、守护某人，不只是从远处望。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "a good night's sleep",
+        "surface": "a good night's sleep",
+        "school_level": "小学",
+        "explanation_zh": "一夜好觉；night's 说明是一晚的睡眠。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "while we're sleeping",
+        "surface": "while we're sleeping",
+        "school_level": "初中",
+        "explanation_zh": "表示在我们睡觉这段时间里的情况。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "lay eggs",
+        "surface": "lay eggs",
+        "school_level": "小学",
+        "explanation_zh": "产卵；这里是角色的夸张想象。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "thanks for",
+        "surface": "Thanks for that image",
+        "school_level": "小学",
+        "explanation_zh": "感谢某个东西或事；这里是反话，因为脑中的画面并不令人开心。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "adopt someone",
+        "surface": "adopt us soon",
+        "school_level": "初中",
+        "explanation_zh": "表示领养某人，us 是被领养的孩子们。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "please 加祈使句",
+        "surface": "please watch over us",
+        "school_level": "小学",
+        "explanation_zh": "please 让请求更礼貌，watch 用动词原形。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "while 和进行时",
+        "surface": "while we're sleeping",
+        "school_level": "初中",
+        "explanation_zh": "while 引出一段持续中的时间；we're sleeping 是现在进行时。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "will 描述希望的将来",
+        "surface": "someone will adopt us soon",
+        "school_level": "小学",
+        "explanation_zh": "will 表将来，soon 表希望不久以后。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "and 并列两个愿望",
+        "surface": "will be nice and have a pet unicorn",
+        "school_level": "小学",
+        "explanation_zh": "同一个主语搭配 will be 和 have，列出孩子希望的新家庭特征。",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      }
+    ]
+  }
+}
