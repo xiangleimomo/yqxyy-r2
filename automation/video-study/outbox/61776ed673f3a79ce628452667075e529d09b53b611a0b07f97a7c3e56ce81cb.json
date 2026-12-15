@@ -1,0 +1,804 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "61776ed673f3a79ce628452667075e529d09b53b611a0b07f97a7c3e56ce81cb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1327819-ep07",
+      "title_zh": "动物们为什么挤在一个池塘里？",
+      "title_en": "Why Are So Many Animals Sharing One Pond?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "duration_seconds": 6191,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1327819"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qxvuebjm.json",
+        "sha256": "cf2eb9fc33e7ad21251b0eaefec1029f59215f0915861e6811440998d201d5bf",
+        "count": 1612
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqntwaxm.json",
+        "sha256": "754c93114e43d0a23f1ccb7afc0650b08c8047f3ac9a12ccd7179329b3bfd905",
+        "count": 1612
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "61776ed673f3a79ce628452667075e529d09b53b611a0b07f97a7c3e56ce81cb",
+  "course_id": "vs-film-tmdb1327819-ep07",
+  "source_sha256": "ac986a47ddfda8758f3cdb9ee9db3e4130c7390bdb83de634cb5a5b66fe2c97a",
+  "title_zh": "动物们为什么挤在一个池塘里？",
+  "title_en": "Why Are So Many Animals Sharing One Pond?",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "lose",
+      "surface": "lose",
+      "pos": "v.",
+      "meaning_zh": "失去",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "home",
+      "surface": "homes",
+      "pos": "n.",
+      "meaning_zh": "家；动物生活的家园",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "king",
+      "surface": "king",
+      "pos": "n.",
+      "meaning_zh": "国王；这里指乔治",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "invite",
+      "surface": "invites",
+      "pos": "v.",
+      "meaning_zh": "邀请",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "crowded",
+      "surface": "crowded",
+      "pos": "adj.",
+      "meaning_zh": "拥挤的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "miss",
+      "surface": "miss",
+      "pos": "v.",
+      "meaning_zh": "想念",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "alive",
+      "surface": "alive",
+      "pos": "adj.",
+      "meaning_zh": "活着的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "invites them to come live here 中不定式交代被邀请做的事。",
+      "pattern": "invite + 宾语 + to + 动词原形"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "built 指乔治已经建造了这个地方。",
+      "pattern": "主语 + 动词过去式"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对家园、邀请、拥挤与活着。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "home",
+          "zh": "家；动物生活的家园"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "invite",
+          "zh": "邀请"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "crowded",
+          "zh": "拥挤的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "alive",
+          "zh": "活着的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "哪些动物会受到乔治的邀请来这里住？",
+      "options": [
+        {
+          "id": "A",
+          "text": "失去了原来家园的动物"
+        },
+        {
+          "id": "B",
+          "text": "比赛赢了的动物"
+        },
+        {
+          "id": "C",
+          "text": "只能住在树林里的动物"
+        },
+        {
+          "id": "D",
+          "text": "不想告诉别人名字的动物"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "Whenever animals lose their homes，乔治都会邀请它们来这里。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "共同住在池塘里，有一项实际问题是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有任何居民"
+        },
+        {
+          "id": "B",
+          "text": "地方比较拥挤"
+        },
+        {
+          "id": "C",
+          "text": "只有一只动物很难交朋友"
+        },
+        {
+          "id": "D",
+          "text": "没人愿意在外面散步"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "动物直接说 it's crowded。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "过去"
+        },
+        {
+          "id": "B",
+          "text": "活着"
+        },
+        {
+          "id": "C",
+          "text": "邀请"
+        },
+        {
+          "id": "D",
+          "text": "想念"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "乔治用邀请让伙伴来池塘。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "invite",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "jobs"
+        },
+        {
+          "id": "B",
+          "text": "teams"
+        },
+        {
+          "id": "C",
+          "text": "names"
+        },
+        {
+          "id": "D",
+          "text": "homes"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "动物们在失去家园之后被接纳。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Whenever animals lose their homes,",
+        "answer": "homes",
+        "start_char": 28,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 1858583,
+        "end_ms": 1860332
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "alive"
+        },
+        {
+          "id": "B",
+          "text": "ready"
+        },
+        {
+          "id": "C",
+          "text": "busy"
+        },
+        {
+          "id": "D",
+          "text": "empty"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "即便拥挤，它们仍然活着。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But we're still alive.",
+        "answer": "alive",
+        "start_char": 16,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 1871750,
+        "end_ms": 1873041
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "That's why he built this crazy place 的 why 指向什么原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他准备举办一场比赛"
+        },
+        {
+          "id": "B",
+          "text": "他需要一个接纳失去家园的动物的地方"
+        },
+        {
+          "id": "C",
+          "text": "他不喜欢有朋友打招呼"
+        },
+        {
+          "id": "D",
+          "text": "他刚搬进一栋楼"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "前面说乔治邀请失去家园的动物来这里住，that's why 引出决定。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "we really miss our homes 让人知道这些动物还有什么感受？",
+      "options": [
+        {
+          "id": "A",
+          "text": "它们想去更热闹的地方"
+        },
+        {
+          "id": "B",
+          "text": "它们不认识乔治"
+        },
+        {
+          "id": "C",
+          "text": "它们想念过去的家"
+        },
+        {
+          "id": "D",
+          "text": "它们什么都不在意"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "miss 在这里表示思念过去的家。",
+      "word_ids": [
+        "w06",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "But we're still alive 里 still 强调什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家现在全都搬走了"
+        },
+        {
+          "id": "B",
+          "text": "这里从来没有住过动物"
+        },
+        {
+          "id": "C",
+          "text": "它们并没有想念之前的家"
+        },
+        {
+          "id": "D",
+          "text": "即便有难处，仍然活着"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "套用上下文，前面谈拥挤和想家，后一句说明现在至少活着。",
+      "word_ids": [
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006",
+        "cue_00007",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "拥挤的。crowd 里元音 /aʊ/。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "crowded",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crowded",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词形容很多人挤在一个不大的地方？",
+      "options": [
+        {
+          "id": "A",
+          "text": "crowded"
+        },
+        {
+          "id": "B",
+          "text": "clouded"
+        },
+        {
+          "id": "C",
+          "text": "grounded"
+        },
+        {
+          "id": "D",
+          "text": "rounded"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "拥挤的。crowd 里元音 /aʊ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1327819",
+  "series_id": "film-tmdb1327819",
+  "series_title_zh": "河狸变身计划",
+  "series_title_en": "Hoppers",
+  "episode_number": 7,
+  "segment_start_ms": 1856250,
+  "segment_end_ms": 1873041,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。动物伙伴解释，当别的动物失去家园，乔治会邀请它们住进池塘，逐渐把这里变成临时的共同住处。可池塘很挤，伙伴们仍然想家。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "deal",
+        "surface": "deal",
+        "pos": "n.",
+        "meaning_zh": "事情的情况；here's the deal 表让我来讲讲情况",
+        "cefr": "B1",
+        "ipa": "/diːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "whenever",
+        "surface": "Whenever",
+        "pos": "conj.",
+        "meaning_zh": "每当",
+        "cefr": "B1",
+        "ipa": "/wenˈevə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lose",
+        "pos": "v.",
+        "meaning_zh": "失去",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "home",
+        "surface": "homes",
+        "pos": "n.",
+        "meaning_zh": "家；动物生活的家园",
+        "cefr": "A1",
+        "ipa": "/həʊm/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "king",
+        "surface": "king",
+        "pos": "n.",
+        "meaning_zh": "国王；这里指乔治",
+        "cefr": "A1",
+        "ipa": "/kɪŋ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "invite",
+        "surface": "invites",
+        "pos": "v.",
+        "meaning_zh": "邀请",
+        "cefr": "A2",
+        "ipa": "/ɪnˈvaɪt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "build",
+        "surface": "built",
+        "pos": "v.",
+        "meaning_zh": "建造；built 是过去式",
+        "cefr": "A1",
+        "ipa": "/bɪld/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "crowded",
+        "surface": "crowded",
+        "pos": "adj.",
+        "meaning_zh": "拥挤的",
+        "cefr": "A2",
+        "ipa": "/ˈkraʊdɪd/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "unsustainable",
+        "surface": "unsustainable",
+        "pos": "adj.",
+        "meaning_zh": "难以持续的；这样下去撑不住",
+        "cefr": "C1",
+        "ipa": "/ˌʌnsəˈsteɪnəbəl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "miss",
+        "surface": "miss",
+        "pos": "v.",
+        "meaning_zh": "想念",
+        "cefr": "A1",
+        "ipa": "/mɪs/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "alive",
+        "surface": "alive",
+        "pos": "adj.",
+        "meaning_zh": "活着的",
+        "cefr": "A2",
+        "ipa": "/əˈlaɪv/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "here's the deal",
+        "surface": "here's the deal",
+        "school_level": "初中",
+        "explanation_zh": "情况是这样的，用来引出解释。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "lose their homes",
+        "surface": "lose their homes",
+        "school_level": "小学",
+        "explanation_zh": "失去它们各自的家。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "come live here",
+        "surface": "come live here",
+        "school_level": "小学",
+        "explanation_zh": "过来住。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "that's why",
+        "surface": "That's why he built this crazy place",
+        "school_level": "初中",
+        "explanation_zh": "前面是原因，that's why 引出结果或决定。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "miss our homes",
+        "surface": "miss our homes",
+        "school_level": "小学",
+        "explanation_zh": "想念原来的家。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "still alive",
+        "surface": "still alive",
+        "school_level": "小学",
+        "explanation_zh": "仍然活着；仍然保有生命。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "whenever 表反复情况",
+        "surface": "Whenever animals lose their homes, the king invites them to come live here",
+        "school_level": "初中",
+        "explanation_zh": "每当某事发生，就作出相同的回应。",
+        "cue_ids": [
+          "cue_00002",
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "invite + 人 + to 含邀请行动",
+        "surface": "the king invites them to come live here",
+        "school_level": "初中",
+        "explanation_zh": "them 指失去家园的动物，to come 表邀请来做的事。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "That's why 后接原因造成的结果",
+        "surface": "That's why he built this crazy place",
+        "school_level": "初中",
+        "explanation_zh": "源于欢迎失去家园的动物，所以建造共同住处。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "but 和 still 作转折",
+        "surface": "But we're still alive",
+        "school_level": "小学",
+        "explanation_zh": "尽管有困难，它们仍然活着。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ]
+  }
+}
