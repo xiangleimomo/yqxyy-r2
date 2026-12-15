@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "92241ddbb8da7adc344912016e49988f9433394521feb63b7a5c9bb4ed1f2923",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb49444-ep08",
+      "title_zh": "故事的开头不能决定你是谁",
+      "title_en": "Who You Choose to Be",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+      "duration_seconds": 4880,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-49444"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/azphjqvn.json",
+        "sha256": "a45617a10f01430fce96643a7c66722b0657171e34b7c5e6c0311309c19866da",
+        "count": 1290
+      },
+      "zh": {
+        "url": "https://u.pone.rs/alghffnr.json",
+        "sha256": "c3fab23477aa240f92fadd7076f810f556e9a9ff630510cc9da706af0ccd1e40",
+        "count": 1290
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "92241ddbb8da7adc344912016e49988f9433394521feb63b7a5c9bb4ed1f2923",
+  "course_id": "vs-film-tmdb49444-ep08",
+  "source_sha256": "16e4a334a537098be0a9ac94f72ada44386a43a607938ed5066594bf8ee62d89",
+  "title_zh": "故事的开头不能决定你是谁",
+  "title_en": "Who You Choose to Be",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "story",
+      "surface": "story",
+      "pos": "n.",
+      "meaning_zh": "故事；个人经历",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "happy",
+      "surface": "happy",
+      "pos": "adj.",
+      "meaning_zh": "快乐的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "beginning",
+      "surface": "beginning",
+      "pos": "n.",
+      "meaning_zh": "开头；起点",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "rest",
+      "surface": "rest",
+      "pos": "n.",
+      "meaning_zh": "其余部分",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "choose",
+      "surface": "choose",
+      "pos": "v.",
+      "meaning_zh": "选择",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "need",
+      "surface": "need",
+      "pos": "v.",
+      "meaning_zh": "需要",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hat",
+      "surface": "hat",
+      "pos": "n.",
+      "meaning_zh": "帽子",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "may not have 表示可能没有；may 不变形，后面用 have 原形。",
+      "pattern": "主语 + may not + 动词原形"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "choose 后用 to be 说明选择成为怎样的人。",
+      "pattern": "choose + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按关于‘开头与未来’的简短对话选词。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "beginning",
+          "zh": "开头；起点"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "rest",
+          "zh": "其余部分"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "choose",
+          "zh": "选择"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "hat",
+          "zh": "帽子"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "预言师认为一个人过去的不幸能决定什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不能决定那个人是谁"
+        },
+        {
+          "id": "B",
+          "text": "一定决定他未来的职业"
+        },
+        {
+          "id": "C",
+          "text": "决定他以后戴什么帽子"
+        },
+        {
+          "id": "D",
+          "text": "决定他什么时候想起往事"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说开头可能不快乐，但 that doesn't make you who you are。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阿宝最后怎样回答 ‘Who are you?’？",
+      "options": [
+        {
+          "id": "A",
+          "text": "我是一位老师"
+        },
+        {
+          "id": "B",
+          "text": "我是阿宝"
+        },
+        {
+          "id": "C",
+          "text": "我是谁不重要"
+        },
+        {
+          "id": "D",
+          "text": "我是你的朋友"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他回答 I am Po。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "开端"
+        },
+        {
+          "id": "B",
+          "text": "故事"
+        },
+        {
+          "id": "C",
+          "text": "其余部分"
+        },
+        {
+          "id": "D",
+          "text": "帽子"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "the rest 在这里表示其余部分。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "rest",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "ending"
+        },
+        {
+          "id": "B",
+          "text": "sound"
+        },
+        {
+          "id": "C",
+          "text": "chance"
+        },
+        {
+          "id": "D",
+          "text": "beginning"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "a happy beginning 指一个快乐的开头。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Your story may not have\nsuch a happy beginning",
+        "answer": "beginning",
+        "start_char": 37,
+        "end_char": 46
+      },
+      "clip": {
+        "start_ms": 3845754,
+        "end_ms": 3849889
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "choose"
+        },
+        {
+          "id": "B",
+          "text": "begin"
+        },
+        {
+          "id": "C",
+          "text": "learn"
+        },
+        {
+          "id": "D",
+          "text": "plan"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "choose to be 表示选择成为怎样的人。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Who you choose to be.",
+        "answer": "choose",
+        "start_char": 8,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 3856722,
+        "end_ms": 3858855
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "may not have 在开场对白中表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "禁止阿宝有美好的过去"
+        },
+        {
+          "id": "B",
+          "text": "可能没有"
+        },
+        {
+          "id": "C",
+          "text": "已经确定拥有"
+        },
+        {
+          "id": "D",
+          "text": "一定会失去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "may 表可能，不是命令。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "the rest of your story 在这里比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "故事的标题"
+        },
+        {
+          "id": "B",
+          "text": "同一段回忆再讲一次"
+        },
+        {
+          "id": "C",
+          "text": "人生接下来由自己选择的部分"
+        },
+        {
+          "id": "D",
+          "text": "一个已经改变不了的日期"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这里的 rest 指接下来的部分，与过去的开头形成对照。",
+      "word_ids": [
+        "w01",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝在确认自己是谁之后，又说需要什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一张地图"
+        },
+        {
+          "id": "B",
+          "text": "一本故事书"
+        },
+        {
+          "id": "C",
+          "text": "一袋食物"
+        },
+        {
+          "id": "D",
+          "text": "一顶帽子"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他接着说 I'm gonna need a hat。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "选择。读到词尾时保持 /z/。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "choose",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "choose",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘选择成为怎样的人’用哪个动词表示‘选择’？",
+      "options": [
+        {
+          "id": "A",
+          "text": "choose"
+        },
+        {
+          "id": "B",
+          "text": "chase"
+        },
+        {
+          "id": "C",
+          "text": "close"
+        },
+        {
+          "id": "D",
+          "text": "change"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "选择。读到词尾时保持 /z/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-49444",
+  "series_id": "film-tmdb49444",
+  "series_title_zh": "功夫熊猫2",
+  "series_title_en": "Kung Fu Panda 2",
+  "episode_number": 8,
+  "segment_start_ms": 3845754,
+  "segment_end_ms": 3907773,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。童年回忆结束后，预言师提醒阿宝：故事的开端不能决定身份，接下来怎么选择更重要。选段只收录这段对话及阿宝的回答，不含之前的剧情回忆。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "story",
+        "surface": "story",
+        "pos": "n.",
+        "meaning_zh": "故事；个人经历",
+        "cefr": "A1",
+        "ipa": "/ˈstɔːri/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "happy",
+        "surface": "happy",
+        "pos": "adj.",
+        "meaning_zh": "快乐的",
+        "cefr": "A1",
+        "ipa": "/ˈhæpi/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "beginning",
+        "surface": "beginning",
+        "pos": "n.",
+        "meaning_zh": "开头；起点",
+        "cefr": "A2",
+        "ipa": "/bɪˈɡɪnɪŋ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "make",
+        "surface": "make",
+        "pos": "v.",
+        "meaning_zh": "使成为；在这里可解释为决定",
+        "cefr": "A1",
+        "ipa": "/meɪk/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "rest",
+        "surface": "rest",
+        "pos": "n.",
+        "meaning_zh": "其余部分",
+        "cefr": "A2",
+        "ipa": "/rest/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "choose",
+        "surface": "choose",
+        "pos": "v.",
+        "meaning_zh": "选择",
+        "cefr": "A1",
+        "ipa": "/tʃuːz/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "need",
+        "surface": "need",
+        "pos": "v.",
+        "meaning_zh": "需要",
+        "cefr": "A1",
+        "ipa": "/niːd/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "hat",
+        "surface": "hat",
+        "pos": "n.",
+        "meaning_zh": "帽子",
+        "cefr": "A1",
+        "ipa": "/hæt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "such a happy beginning",
+        "surface": "such a happy beginning",
+        "school_level": "初中",
+        "explanation_zh": "such 修饰整个名词短语，表示‘这样快乐的开头’。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "who you are",
+        "surface": "who you are",
+        "school_level": "初中",
+        "explanation_zh": "在这里指一个人的身份以及怎样的人，而不只是问姓名。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "the rest of",
+        "surface": "the rest of your story",
+        "school_level": "初中",
+        "explanation_zh": "表示某事余下的部分，这里指接下来的人生。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "choose to be",
+        "surface": "choose to be",
+        "school_level": "初中",
+        "explanation_zh": "表示选择要成为某种人，to be 是 choose 的不定式宾语。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "be gonna need",
+        "surface": "I'm gonna need a hat",
+        "school_level": "初中",
+        "explanation_zh": "gonna 是 going to 的口语形式，表示接下来需要某物。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "may not 表不确定",
+        "surface": "may not have",
+        "school_level": "初中",
+        "explanation_zh": "表示某种情况可能没有发生；这里不是不允许。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "but 表转折",
+        "surface": "but that doesn't",
+        "school_level": "小学",
+        "explanation_zh": "前面承认开头可能不幸福，后面说这一点不决定身份。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "直接疑问和间接疑问语序",
+        "surface": "who are you",
+        "school_level": "初中",
+        "explanation_zh": "直接问句用 who are you，放进另一个句子里时可用 who you are。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "choose＋to do",
+        "surface": "choose to be",
+        "school_level": "初中",
+        "explanation_zh": "choose 后接 to be 表有意识地作出选择。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      }
+    ]
+  }
+}
