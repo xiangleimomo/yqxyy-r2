@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "7b5ee8bacfa845d9b10db647aa7068b98938048829a9cd8837ebb1f7883472b8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1297842-ep06",
+      "title_zh": "球队提出邀请：威尔终于可以签约了",
+      "title_en": "The Thorns Make Will an Offer",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "duration_seconds": 5980,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1297842"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgkwekiq.json",
+        "sha256": "d45db34c3c7ea47dac50dd1849ad429f64d513cfa568f4d24d8766a74291eea8",
+        "count": 2383
+      },
+      "zh": {
+        "url": "https://u.pone.rs/gpcmrshi.json",
+        "sha256": "ece58d1b95265759470f067be700cc602acb36889e36e0b663ee0b55e1a55d22",
+        "count": 2383
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "7b5ee8bacfa845d9b10db647aa7068b98938048829a9cd8837ebb1f7883472b8",
+  "course_id": "vs-film-tmdb1297842-ep06",
+  "source_sha256": "49a3d744f4038fa97cb574b738bc6674714267ed31f19e1aecf1ff8d16c099f2",
+  "title_zh": "球队提出邀请：威尔终于可以签约了",
+  "title_en": "The Thorns Make Will an Offer",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "awful",
+      "surface": "awful",
+      "pos": "adj.",
+      "meaning_zh": "非常糟糕的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "offer",
+      "surface": "offer",
+      "pos": "n.",
+      "meaning_zh": "邀约；这里指成为职业球员的邀请",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "player",
+      "surface": "player",
+      "pos": "n.",
+      "meaning_zh": "球员",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "join",
+      "surface": "join",
+      "pos": "v.",
+      "meaning_zh": "加入",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "season",
+      "surface": "season",
+      "pos": "n.",
+      "meaning_zh": "赛季",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "finally",
+      "surface": "finally",
+      "pos": "adv.",
+      "meaning_zh": "终于",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sign",
+      "surface": "sign",
+      "pos": "v.",
+      "meaning_zh": "签字；签约",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "officially",
+      "surface": "officially",
+      "pos": "adv.",
+      "meaning_zh": "正式地",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "I'd like to make you an offer 中 to make 说明想做的事。",
+      "pattern": "would like + to + 动词原形"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "Is it finally happening? 表示终于发生了吗。",
+      "pattern": "Is + 主语 + 动词-ing…?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对邀请、球员、赛季和签字。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "offer",
+          "zh": "邀约；这里指成为职业球员的邀请"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "player",
+          "zh": "球员"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "season",
+          "zh": "赛季"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "sign",
+          "zh": "签字；签约"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "球队来找威尔，是为了提出什么机会？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让他当第六名球员"
+        },
+        {
+          "id": "B",
+          "text": "请他给广告牌拍照"
+        },
+        {
+          "id": "C",
+          "text": "安排他做解说员"
+        },
+        {
+          "id": "D",
+          "text": "派他去给别队送餐"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "球队老板说需要 a sixth player 加入荆棘队。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "威尔加入的是赛季哪个阶段？",
+      "options": [
+        {
+          "id": "A",
+          "text": "比赛结束后"
+        },
+        {
+          "id": "B",
+          "text": "后半个赛季"
+        },
+        {
+          "id": "C",
+          "text": "上半个赛季"
+        },
+        {
+          "id": "D",
+          "text": "开幕赛前的训练营"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "for the back half of the season 即赛季后半程。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "碰巧"
+        },
+        {
+          "id": "B",
+          "text": "从前"
+        },
+        {
+          "id": "C",
+          "text": "正式地"
+        },
+        {
+          "id": "D",
+          "text": "不够"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "完成签约后就正式是荆棘队成员。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "officially",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "first"
+        },
+        {
+          "id": "B",
+          "text": "fifth"
+        },
+        {
+          "id": "C",
+          "text": "best"
+        },
+        {
+          "id": "D",
+          "text": "sixth"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "对方需要第六名球员。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We need a sixth player",
+        "answer": "sixth",
+        "start_char": 10,
+        "end_char": 15
+      },
+      "clip": {
+        "start_ms": 1413579,
+        "end_ms": 1414997
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sign"
+        },
+        {
+          "id": "B",
+          "text": "read"
+        },
+        {
+          "id": "C",
+          "text": "look"
+        },
+        {
+          "id": "D",
+          "text": "stand"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "老板表示要签名字，才能成为正式队员。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I just need you to sign here,\nsome initials here,",
+        "answer": "sign",
+        "start_char": 19,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 1422088,
+        "end_ms": 1424632
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Is it finally happening? 说明了威尔什么感觉？",
+      "options": [
+        {
+          "id": "A",
+          "text": "毫不在意"
+        },
+        {
+          "id": "B",
+          "text": "等了很久，惊讶事情真的有进展"
+        },
+        {
+          "id": "C",
+          "text": "已经决定不加入"
+        },
+        {
+          "id": "D",
+          "text": "刚知道足球是什么"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "威尔等这个机会上场很久，听到邀请时难以置信。",
+      "word_ids": [
+        "w06",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00014",
+        "cue_00015"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "She signed off on this? 问杰特有没有做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "帮他送餐"
+        },
+        {
+          "id": "B",
+          "text": "替他写名字"
+        },
+        {
+          "id": "C",
+          "text": "同意这项决定"
+        },
+        {
+          "id": "D",
+          "text": "赢下一场比赛"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "sign off on 表批准或同意。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I'd like to make you an offer 的语气是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "命令威尔马上离开"
+        },
+        {
+          "id": "B",
+          "text": "不愿提出任何机会"
+        },
+        {
+          "id": "C",
+          "text": "怀疑威尔是不是认识自己"
+        },
+        {
+          "id": "D",
+          "text": "礼貌而正式地提出一个机会"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "I'd like to… 让后面的邀请显得比较有礼。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "赛季，也可指季节；重音在首音节。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "season",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "season",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词指一系列比赛组成的赛季？",
+      "options": [
+        {
+          "id": "A",
+          "text": "season"
+        },
+        {
+          "id": "B",
+          "text": "reason"
+        },
+        {
+          "id": "C",
+          "text": "session"
+        },
+        {
+          "id": "D",
+          "text": "seaside"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "赛季，也可指季节；重音在首音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1297842",
+  "series_id": "film-tmdb1297842",
+  "series_title_zh": "奇迹梦之队",
+  "series_title_en": "GOAT",
+  "episode_number": 6,
+  "segment_start_ms": 1386010,
+  "segment_end_ms": 1431764,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。球队老板坦承战绩不佳，却认为自己和威尔同是小个子，更能理解被忽视的潜力。她邀请他成为赛季后半程第六名球员。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "notice",
+        "surface": "noticed",
+        "pos": "v.",
+        "meaning_zh": "注意；留意",
+        "cefr": "A2",
+        "ipa": "/ˈnəʊtɪs/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "awful",
+        "surface": "awful",
+        "pos": "adj.",
+        "meaning_zh": "非常糟糕的",
+        "cefr": "A2",
+        "ipa": "/ˈɔːfəl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "league",
+        "surface": "league's",
+        "pos": "n.",
+        "meaning_zh": "联赛；这里是所有格",
+        "cefr": "B1",
+        "ipa": "/liːɡ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "path",
+        "surface": "path",
+        "pos": "n.",
+        "meaning_zh": "路径；这里比喻夺杯的机会",
+        "cefr": "A2",
+        "ipa": "/pɑːθ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "exactly",
+        "surface": "exactly",
+        "pos": "adv.",
+        "meaning_zh": "恰好；正是",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzæktli/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "join",
+        "surface": "join",
+        "pos": "v.",
+        "meaning_zh": "加入",
+        "cefr": "A1",
+        "ipa": "/dʒɔɪn/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "offer",
+        "surface": "offer",
+        "pos": "n.",
+        "meaning_zh": "邀约；这里指成为职业球员的邀请",
+        "cefr": "B1",
+        "ipa": "/ˈɒfə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "player",
+        "surface": "player",
+        "pos": "n.",
+        "meaning_zh": "球员",
+        "cefr": "A1",
+        "ipa": "/ˈpleɪə/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "season",
+        "surface": "season",
+        "pos": "n.",
+        "meaning_zh": "赛季",
+        "cefr": "A2",
+        "ipa": "/ˈsiːzən/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "finally",
+        "surface": "finally",
+        "pos": "adv.",
+        "meaning_zh": "终于",
+        "cefr": "A2",
+        "ipa": "/ˈfaɪnəli/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "sign",
+        "surface": "sign",
+        "pos": "v.",
+        "meaning_zh": "签字；签约",
+        "cefr": "A2",
+        "ipa": "/saɪn/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "initial",
+        "surface": "initials",
+        "pos": "n.",
+        "meaning_zh": "姓名的首字母",
+        "cefr": "B2",
+        "ipa": "/ɪˈnɪʃəl/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "officially",
+        "surface": "officially",
+        "pos": "adv.",
+        "meaning_zh": "正式地",
+        "cefr": "B1",
+        "ipa": "/əˈfɪʃəli/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "small to small",
+        "surface": "Small to small",
+        "school_level": "拓展",
+        "explanation_zh": "片中特有的说法，意为同是小个子，站在一样处境说句实话。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "make someone an offer",
+        "surface": "make you an offer",
+        "school_level": "初中",
+        "explanation_zh": "给某人正式的邀请或提议。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "join the team",
+        "surface": "join the Thorns",
+        "school_level": "小学",
+        "explanation_zh": "加入球队；这里特指荆棘队。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "the back half",
+        "surface": "the back half of the season",
+        "school_level": "初中",
+        "explanation_zh": "整个赛季的后半段。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "sign off on something",
+        "surface": "signed off on this",
+        "school_level": "高中",
+        "explanation_zh": "对某个决定作出批准或认可。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "in many ways",
+        "surface": "In many ways",
+        "school_level": "初中",
+        "explanation_zh": "在不少方面；从多个角度讲。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在完成时谈到目前",
+        "surface": "maybe you haven't noticed",
+        "school_level": "初中",
+        "explanation_zh": "到现在为止可能没注意到的情况。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "what 引导名词性从句",
+        "surface": "what Jett and this team needs right now",
+        "school_level": "高中",
+        "explanation_zh": "what 从句意思是‘杰特和队伍目前需要的人或东西’。字幕这里的口语 needs 不照搬为正式主谓一致示范。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "I'd like 表礼貌提出",
+        "surface": "I'd like to make you an offer",
+        "school_level": "初中",
+        "explanation_zh": "I'd like 比 I want 委婉；用于礼貌提出正式机会。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "to join 说明新队员要做什么",
+        "surface": "a sixth player to join the Thorns",
+        "school_level": "初中",
+        "explanation_zh": "不定式说明球队想让第六名球员加入。",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ]
+      }
+    ]
+  }
+}
