@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "95e83241ec0ef05be6d86263d52a83ecc1aa2ff8552d2822ea768fb23025aff9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb400155-ep02",
+      "title_zh": "我们该休息一下了",
+      "title_en": "We Should Really Take a Break",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/lzE5BwGQea1nek7TPXUuC5AZ6rq.jpg",
+      "duration_seconds": 5478,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-400155"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mbyvuhlu.json",
+        "sha256": "1d5ae03c35f84be22e932df4c2cb62dde591d5d8fd34cf2ff5783a72e09ac8c8",
+        "count": 1295
+      },
+      "zh": {
+        "url": "https://u.pone.rs/jdxozlhr.json",
+        "sha256": "4a6d14a1f9108365cad057892eca9143bd52ffe7d1c654c6bc0398e07b7b597f",
+        "count": 1295
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "95e83241ec0ef05be6d86263d52a83ecc1aa2ff8552d2822ea768fb23025aff9",
+  "course_id": "vs-film-tmdb400155-ep02",
+  "source_sha256": "466a30b8269129b478205fb65ff00bb3a6e8d481927687e45271b96bec3aaf11",
+  "title_zh": "我们该休息一下了",
+  "title_en": "We Should Really Take a Break",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "hide",
+      "surface": "hide",
+      "pos": "v.",
+      "meaning_zh": "隐瞒；藏起来不让人发现",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stressed",
+      "surface": "stressed",
+      "pos": "adj.",
+      "meaning_zh": "焦虑的；承受压力的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hard",
+      "surface": "hard",
+      "pos": "adv.",
+      "meaning_zh": "努力地；高强度地",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hotel",
+      "surface": "hotel",
+      "pos": "n.",
+      "meaning_zh": "旅馆；酒店",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "busy",
+      "surface": "busy",
+      "pos": "adj.",
+      "meaning_zh": "忙碌的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "seem",
+      "surface": "seems",
+      "pos": "v.",
+      "meaning_zh": "似乎；好像",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "less",
+      "surface": "less",
+      "pos": "adv.",
+      "meaning_zh": "较少地；频率低了",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "break",
+      "surface": "break",
+      "pos": "n.",
+      "meaning_zh": "休息；间歇",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "what it is 作 know 的宾语，保持陈述语序。",
+      "pattern": "know + what + 主语 + 谓语"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "we’re seeing 用现在进行时描述最近一段时间的趋势。",
+      "pattern": "主语 + be + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "stressed 侧重心理压力，busy 侧重事情多。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "hide",
+          "zh": "隐瞒；藏起来不让人发现"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "stressed",
+          "zh": "焦虑的；承受压力的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "busy",
+          "zh": "忙碌的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "break",
+          "zh": "休息；间歇"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅菲丝以为父亲为什么有压力？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他工作得太辛苦"
+        },
+        {
+          "id": "B",
+          "text": "他忘了女儿的生日"
+        },
+        {
+          "id": "C",
+          "text": "他怕自己不会开船"
+        },
+        {
+          "id": "D",
+          "text": "他没有找到新的酒店"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这是女儿在台词里的猜测：You’re stressed out from working too hard。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "梅菲丝说两人一起工作更多之后，反而怎么样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "碰面的次数更多了"
+        },
+        {
+          "id": "B",
+          "text": "见面的次数更少了"
+        },
+        {
+          "id": "C",
+          "text": "不再一起工作了"
+        },
+        {
+          "id": "D",
+          "text": "换到不同城市住了"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 working together more 和 seeing each other less，形成反差。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "闲着的"
+        },
+        {
+          "id": "B",
+          "text": "好奇的"
+        },
+        {
+          "id": "C",
+          "text": "承受压力的"
+        },
+        {
+          "id": "D",
+          "text": "很时髦的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "stressed 表示处在压力中。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "stressed",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "head"
+        },
+        {
+          "id": "B",
+          "text": "heard"
+        },
+        {
+          "id": "C",
+          "text": "heart"
+        },
+        {
+          "id": "D",
+          "text": "hard"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她把压力归因于父亲工作得太辛苦。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You're stressed out from working too hard.",
+        "answer": "hard",
+        "start_char": 37,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 688105,
+        "end_ms": 690691
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "break"
+        },
+        {
+          "id": "B",
+          "text": "brake"
+        },
+        {
+          "id": "C",
+          "text": "bread"
+        },
+        {
+          "id": "D",
+          "text": "breath"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "take a break 表示休息一下。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We should really take a break, starting right now.",
+        "answer": "break",
+        "start_char": 24,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 713005,
+        "end_ms": 716092
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：We should really ___ a break.",
+      "options": [
+        {
+          "id": "A",
+          "text": "make"
+        },
+        {
+          "id": "B",
+          "text": "take"
+        },
+        {
+          "id": "C",
+          "text": "carry"
+        },
+        {
+          "id": "D",
+          "text": "tell"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "英语里说 take a break。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I know what it is. 中，哪一部分是 know 的内容？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I"
+        },
+        {
+          "id": "B",
+          "text": "know"
+        },
+        {
+          "id": "C",
+          "text": "what it is"
+        },
+        {
+          "id": "D",
+          "text": "is"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "what it is 整体作 know 的宾语。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "We’re seeing each other less. 中，现在进行时表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "双方永远不会再见"
+        },
+        {
+          "id": "B",
+          "text": "他们确实已经分开住"
+        },
+        {
+          "id": "C",
+          "text": "现在正逐秒数见面次数"
+        },
+        {
+          "id": "D",
+          "text": "最近见面的频率变少"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "we’re seeing 用进行时表示这段时间的趋势。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "break：休息；间歇。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "break",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "break",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "take a break 的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "休息一下"
+        },
+        {
+          "id": "B",
+          "text": "把某物打碎"
+        },
+        {
+          "id": "C",
+          "text": "今天早起"
+        },
+        {
+          "id": "D",
+          "text": "分开工作"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "break：休息；间歇。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-400155",
+  "series_id": "film-tmdb400155",
+  "series_title_zh": "精灵旅社3：疯狂假期",
+  "series_title_en": "Hotel Transylvania 3: Summer Vacation",
+  "episode_number": 2,
+  "segment_start_ms": 677803,
+  "segment_end_ms": 716092,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。现在线的家庭冲突：梅菲丝以为父亲因工作太累而有事瞒着她，两人谈到见面时间减少，认同该休息。练习把她的猜测与角色真正隐瞒之事分开。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "hide",
+        "surface": "hide",
+        "pos": "v.",
+        "meaning_zh": "隐瞒；藏起来不让人发现",
+        "cefr": "A2",
+        "ipa": "/haɪd/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "know",
+        "surface": "know",
+        "pos": "v.",
+        "meaning_zh": "知道；了解",
+        "cefr": "A1",
+        "ipa": "/noʊ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "stressed",
+        "surface": "stressed",
+        "pos": "adj.",
+        "meaning_zh": "焦虑的；承受压力的",
+        "cefr": "B1",
+        "ipa": "/strest/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "hard",
+        "surface": "hard",
+        "pos": "adv.",
+        "meaning_zh": "努力地；高强度地",
+        "cefr": "A1",
+        "ipa": "/hɑːrd/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "hotel",
+        "surface": "hotel",
+        "pos": "n.",
+        "meaning_zh": "旅馆；酒店",
+        "cefr": "A1",
+        "ipa": "/hoʊˈtel/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "everything",
+        "surface": "everything",
+        "pos": "pron.",
+        "meaning_zh": "每一件事；一切",
+        "cefr": "A1",
+        "ipa": "/ˈev.ri.θɪŋ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "pretty",
+        "surface": "pretty",
+        "pos": "adv.",
+        "meaning_zh": "相当；颇为",
+        "cefr": "A2",
+        "ipa": "/ˈprɪt̬.i/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "busy",
+        "surface": "busy",
+        "pos": "adj.",
+        "meaning_zh": "忙碌的",
+        "cefr": "A1",
+        "ipa": "/ˈbɪz.i/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "seem",
+        "surface": "seems",
+        "pos": "v.",
+        "meaning_zh": "似乎；好像",
+        "cefr": "A2",
+        "ipa": "/siːm/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "less",
+        "surface": "less",
+        "pos": "adv.",
+        "meaning_zh": "较少地；频率低了",
+        "cefr": "A2",
+        "ipa": "/les/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "absolutely",
+        "surface": "absolutely",
+        "pos": "adv.",
+        "meaning_zh": "完全；十分确定地",
+        "cefr": "B1",
+        "ipa": "/ˌæb.səˈluːt.li/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "break",
+        "surface": "break",
+        "pos": "n.",
+        "meaning_zh": "休息；间歇",
+        "cefr": "A2",
+        "ipa": "/breɪk/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "hide it from me",
+        "surface": "hide it from me",
+        "school_level": "初中",
+        "explanation_zh": "对我隐瞒，不让我发现。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "stressed out",
+        "surface": "stressed out",
+        "school_level": "初中",
+        "explanation_zh": "口语中强调压力很大，out 不是表示地点。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "you got me",
+        "surface": "You got me",
+        "school_level": "高中",
+        "explanation_zh": "此处干脆承认被说中；不是说对方真的抓住了他。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "get to everything",
+        "surface": "get to everything",
+        "school_level": "初中",
+        "explanation_zh": "有时间把每件事都处理到。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "see each other less",
+        "surface": "seeing each other less",
+        "school_level": "初中",
+        "explanation_zh": "见面的频率比以前少了。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "take a break",
+        "surface": "take a break",
+        "school_level": "小学",
+        "explanation_zh": "暂停正在忙的事，休息一下。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "starting right now",
+        "surface": "starting right now",
+        "school_level": "初中",
+        "explanation_zh": "从现在立刻开始。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "stop 后的动名词",
+        "surface": "Stop trying to hide it from me",
+        "school_level": "初中",
+        "explanation_zh": "stop trying 表示不要继续试图隐瞒，不同于 stop to try 暂停别的事再去尝试。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "间接疑问句陈述语序",
+        "surface": "I know what it is",
+        "school_level": "初中",
+        "explanation_zh": "what it is 作 know 的宾语；不写 what is it。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "from 后接动名词",
+        "surface": "from working too hard",
+        "school_level": "初中",
+        "explanation_zh": "from 引出压力来源，working 用动名词。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "now that 引出已经成立的背景",
+        "surface": "now that we're working together more",
+        "school_level": "高中",
+        "explanation_zh": "now that 说明当前情况，用来引出与它相联系的结果。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "现在进行时表示近期趋势",
+        "surface": "we're seeing each other less",
+        "school_level": "初中",
+        "explanation_zh": "用现在进行时表示最近一段时间两人的见面频率变少。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "should 给出建议",
+        "surface": "We should really take a break",
+        "school_level": "小学",
+        "explanation_zh": "should 后用 take 原形，提出适当休息的建议。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ]
+  }
+}
