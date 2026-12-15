@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c0a7f9eab14c347d6d9a1980fd610fc3b2d43faa826c13ad7ceb9fbeb51caab2",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb412117-ep07",
+      "title_zh": "啾啾说出实话：小蜜蜂弄丢了",
+      "title_en": "Gidget Admits She Lost Busy Bee",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+      "duration_seconds": 5155,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-412117"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ezlqvmmj.json",
+        "sha256": "cf7259aed167c040da4f5ab63eb1152b85cf48bf2a025c52614ae4e54d22cc4b",
+        "count": 1643
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uivzrnsg.json",
+        "sha256": "877ec18d0611681bb7329123953564b829c5369562c61e8d03715587101fe375",
+        "count": 1643
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "c0a7f9eab14c347d6d9a1980fd610fc3b2d43faa826c13ad7ceb9fbeb51caab2",
+  "course_id": "vs-film-tmdb412117-ep07",
+  "source_sha256": "d12078a36c40e7c3307d45610411f133d07442c435c0b7f37a11a91cdd30dc28",
+  "title_zh": "啾啾说出实话：小蜜蜂弄丢了",
+  "title_en": "Gidget Admits She Lost Busy Bee",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "trust",
+      "surface": "trusted",
+      "pos": "v.",
+      "meaning_zh": "信任",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "listen",
+      "surface": "listen",
+      "pos": "v.",
+      "meaning_zh": "听；认真听",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stop",
+      "surface": "stop",
+      "pos": "v.",
+      "meaning_zh": "停止",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "finish",
+      "surface": "finished",
+      "pos": "v.",
+      "meaning_zh": "完成；Are you finished? 中表示停下或结束",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "important",
+      "surface": "important",
+      "pos": "adj.",
+      "meaning_zh": "重要的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lose",
+      "surface": "lost",
+      "pos": "v.",
+      "meaning_zh": "弄丢；lost 是过去式",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "back",
+      "surface": "back",
+      "pos": "adv.",
+      "meaning_zh": "回；get back 在这里指取回来",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "teach",
+      "surface": "teach",
+      "pos": "v.",
+      "meaning_zh": "教",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00001",
+        "cue_00009"
+      ],
+      "explanation_zh": "trusted 和 lost 描述先被托付，后已弄丢的两件事。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "need you to teach me 表示希望对方提供具体帮助。",
+      "pattern": "need + 宾语 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "认出这次求助中信任、听、弄丢和教四个动作。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "trust",
+          "zh": "信任"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "listen",
+          "zh": "听；认真听"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "lose",
+          "zh": "弄丢；lost 是过去式"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "teach",
+          "zh": "教"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "为什么啾啾觉得自己有责任？",
+      "options": [
+        {
+          "id": "A",
+          "text": "麦克斯信任她，把玩具托付给她"
+        },
+        {
+          "id": "B",
+          "text": "玩具本来是她自己买的"
+        },
+        {
+          "id": "C",
+          "text": "克洛伊想扔掉那个玩具"
+        },
+        {
+          "id": "D",
+          "text": "她正在写作业"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 Max trusted me to look after his Busy Bee。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "啾啾最终向克洛伊坦白了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自己想要一只猫"
+        },
+        {
+          "id": "B",
+          "text": "已经把小蜜蜂弄丢了"
+        },
+        {
+          "id": "C",
+          "text": "想跟大家去旅行"
+        },
+        {
+          "id": "D",
+          "text": "已经找回了玩具"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她直接说 I lost Busy Bee。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "丢失"
+        },
+        {
+          "id": "B",
+          "text": "寻找"
+        },
+        {
+          "id": "C",
+          "text": "教"
+        },
+        {
+          "id": "D",
+          "text": "害怕"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "啾啾希望克洛伊教她。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "teach",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "heard"
+        },
+        {
+          "id": "B",
+          "text": "saw"
+        },
+        {
+          "id": "C",
+          "text": "met"
+        },
+        {
+          "id": "D",
+          "text": "trusted"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "麦克斯是出于信任才托付玩具。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It's just, Max trusted me\nto look after his Busy Bee, and then...",
+        "answer": "trusted",
+        "start_char": 15,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 1666999,
+        "end_ms": 1670211
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "lost"
+        },
+        {
+          "id": "B",
+          "text": "kept"
+        },
+        {
+          "id": "C",
+          "text": "found"
+        },
+        {
+          "id": "D",
+          "text": "broke"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说出了玩具已被弄丢的事实。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "This is important!\nI lost Busy Bee.",
+        "answer": "lost",
+        "start_char": 21,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 1684141,
+        "end_ms": 1687478
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "get it back 里的 it 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "麦克斯的项圈"
+        },
+        {
+          "id": "B",
+          "text": "小蜜蜂玩具"
+        },
+        {
+          "id": "C",
+          "text": "猫的玩具"
+        },
+        {
+          "id": "D",
+          "text": "一个新朋友"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "上句刚说弄丢了小蜜蜂，所以想找回它。",
+      "word_ids": [
+        "w07",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "啾啾说 I need you to teach me 是在做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "表示已经解决"
+        },
+        {
+          "id": "B",
+          "text": "让对方不要帮忙"
+        },
+        {
+          "id": "C",
+          "text": "向对方求助"
+        },
+        {
+          "id": "D",
+          "text": "请别人替自己去道别"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "need you to… 表示这件事需要对方参与。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "would you listen 的说话目的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让克洛伊替她保管别的东西"
+        },
+        {
+          "id": "B",
+          "text": "询问明天做什么"
+        },
+        {
+          "id": "C",
+          "text": "请麦克斯先离开"
+        },
+        {
+          "id": "D",
+          "text": "希望克洛伊先听她说完"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她想让克洛伊认真听自己说明情况。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00005",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "信任；注意元音 /ʌ/。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "trust",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "trust",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词说的是相信别人会把事办好？",
+      "options": [
+        {
+          "id": "A",
+          "text": "trust"
+        },
+        {
+          "id": "B",
+          "text": "trick"
+        },
+        {
+          "id": "C",
+          "text": "trade"
+        },
+        {
+          "id": "D",
+          "text": "track"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "信任；注意元音 /ʌ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-412117",
+  "series_id": "film-tmdb412117",
+  "series_title_zh": "爱宠大机密2",
+  "series_title_en": "The Secret Life of Pets 2",
+  "episode_number": 7,
+  "segment_start_ms": 1666999,
+  "segment_end_ms": 1696445,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。啾啾向克洛伊承认自己把朋友托付的玩具弄丢了，希望得到帮助。保留说出问题和提出求助的连续对白，不含之后找回玩具的行动。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "trust",
+        "surface": "trusted",
+        "pos": "v.",
+        "meaning_zh": "信任",
+        "cefr": "A2",
+        "ipa": "/trʌst/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "look",
+        "surface": "look",
+        "pos": "v.",
+        "meaning_zh": "看；look after 作为整体表示照看",
+        "cefr": "A1",
+        "ipa": "/lʊk/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "listen",
+        "surface": "listen",
+        "pos": "v.",
+        "meaning_zh": "听；认真听",
+        "cefr": "A1",
+        "ipa": "/ˈlɪsən/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "stop",
+        "surface": "stop",
+        "pos": "v.",
+        "meaning_zh": "停止",
+        "cefr": "A1",
+        "ipa": "/stɒp/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "finish",
+        "surface": "finished",
+        "pos": "v.",
+        "meaning_zh": "完成；Are you finished? 中表示停下或结束",
+        "cefr": "A1",
+        "ipa": "/ˈfɪnɪʃ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "important",
+        "surface": "important",
+        "pos": "adj.",
+        "meaning_zh": "重要的",
+        "cefr": "A1",
+        "ipa": "/ɪmˈpɔːtənt/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lost",
+        "pos": "v.",
+        "meaning_zh": "弄丢；lost 是过去式",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "back",
+        "surface": "back",
+        "pos": "adv.",
+        "meaning_zh": "回；get back 在这里指取回来",
+        "cefr": "A1",
+        "ipa": "/bæk/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "teach",
+        "surface": "teach",
+        "pos": "v.",
+        "meaning_zh": "教",
+        "cefr": "A1",
+        "ipa": "/tiːtʃ/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "way",
+        "surface": "way",
+        "pos": "n.",
+        "meaning_zh": "方式；这里指小猫的行为方式",
+        "cefr": "A1",
+        "ipa": "/weɪ/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "look after",
+        "surface": "look after his Busy Bee",
+        "school_level": "初中",
+        "explanation_zh": "照看某人或某物。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "would you listen",
+        "surface": "would you listen",
+        "school_level": "初中",
+        "explanation_zh": "你能听我说完吗？用 would 提出请求。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "are you finished",
+        "surface": "Are you finished",
+        "school_level": "小学",
+        "explanation_zh": "你结束了吗；此处问是否可以开始讲正事。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "get it back",
+        "surface": "get it back",
+        "school_level": "小学",
+        "explanation_zh": "把丢掉的东西找回或拿回。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "the way of the cat",
+        "surface": "the way of the cat",
+        "school_level": "拓展",
+        "explanation_zh": "幽默地说‘像猫一样的行为方式’，不是正式学科。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "trust 加宾语与不定式",
+        "surface": "Max trusted me to look after his Busy Bee",
+        "school_level": "初中",
+        "explanation_zh": "信任某人做某事，me 指得到信任的那个角色。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "would 表请求倾听",
+        "surface": "would you listen",
+        "school_level": "初中",
+        "explanation_zh": "would you 加动词原形是请求，不需要补 to。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "lost 表过去已发生",
+        "surface": "I lost Busy Bee",
+        "school_level": "小学",
+        "explanation_zh": "lost 是 lose 的过去式，说明已经弄丢。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "need + 人 + 不定式",
+        "surface": "I need you to teach me",
+        "school_level": "初中",
+        "explanation_zh": "表示我需要你来做这件事，teach 前加 to。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
