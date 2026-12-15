@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "0ab2fe68cd2b87c3c2cf273c6c645ed756f2ab76458183c30ac8935d7723c441",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1011985-ep08",
+      "title_zh": "小真道歉：之前是我错了",
+      "title_en": "Zhen Admits She Was Wrong",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "duration_seconds": 5275,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1011985"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xwqepcmb.json",
+        "sha256": "b45d9f1965544c9ca87f697f79cdef5be717293b2c78797447c3fe7237b3dcb6",
+        "count": 1361
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cjtdfkvn.json",
+        "sha256": "fbb04acd67ab3aafa04ff19a9d1d6b341d31c8a861013ea2d92a7c6e89e2abae",
+        "count": 1361
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "0ab2fe68cd2b87c3c2cf273c6c645ed756f2ab76458183c30ac8935d7723c441",
+  "course_id": "vs-film-tmdb1011985-ep08",
+  "source_sha256": "624fb351980a2dd152343b83ba642bdb19f436a02490c22ee3c9c1ceaf181257",
+  "title_zh": "小真道歉：之前是我错了",
+  "title_en": "Zhen Admits She Was Wrong",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "reasonable",
+      "surface": "reasonable",
+      "pos": "adj.",
+      "meaning_zh": "讲道理的；理智的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "staff",
+      "surface": "staff",
+      "pos": "n.",
+      "meaning_zh": "手杖；这里指智慧之杖",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "life",
+      "surface": "life",
+      "pos": "n.",
+      "meaning_zh": "生命",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "alive",
+      "surface": "alive",
+      "pos": "adj.",
+      "meaning_zh": "还活着的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mistake",
+      "surface": "mistake",
+      "pos": "n.",
+      "meaning_zh": "错误",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "trust",
+      "surface": "Trusting",
+      "pos": "v.",
+      "meaning_zh": "信任",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "truth",
+      "surface": "truth",
+      "pos": "n.",
+      "meaning_zh": "实情；真话",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wrong",
+      "surface": "wrong",
+      "pos": "adj.",
+      "meaning_zh": "错误的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "Did … tell you …? 用 did 提问已发生的动作，tell 用原形。",
+      "pattern": "Did + 主语 + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分手杖、受伤后的状态、错误和真相。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "staff",
+          "zh": "手杖；这里指智慧之杖"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "alive",
+          "zh": "还活着的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "mistake",
+          "zh": "错误"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "truth",
+          "zh": "实情；真话"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "面对阿宝，小真首先承认了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自己犯了一个错"
+        },
+        {
+          "id": "B",
+          "text": "自己忘了他的名字"
+        },
+        {
+          "id": "C",
+          "text": "自己找到一位新老师"
+        },
+        {
+          "id": "D",
+          "text": "自己没有看见那根杖"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她直说 I made a mistake，之后又说自己错了。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阿宝说自己的错误是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "迟到"
+        },
+        {
+          "id": "B",
+          "text": "相信了小真"
+        },
+        {
+          "id": "C",
+          "text": "忘记写信"
+        },
+        {
+          "id": "D",
+          "text": "没认出那条路"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "So did I. Trusting you 明确指出他认为自己也信错了人。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让人害怕的"
+        },
+        {
+          "id": "B",
+          "text": "看不见的"
+        },
+        {
+          "id": "C",
+          "text": "讲道理的"
+        },
+        {
+          "id": "D",
+          "text": "快乐的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "reasonable 在片中是劝对方保持理智。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "reasonable",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "safe"
+        },
+        {
+          "id": "B",
+          "text": "right"
+        },
+        {
+          "id": "C",
+          "text": "free"
+        },
+        {
+          "id": "D",
+          "text": "alive"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "阿宝感叹对方还活着。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You're alive!",
+        "answer": "alive",
+        "start_char": 7,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 3879755,
+        "end_ms": 3880881
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "truth"
+        },
+        {
+          "id": "B",
+          "text": "past"
+        },
+        {
+          "id": "C",
+          "text": "plan"
+        },
+        {
+          "id": "D",
+          "text": "end"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "It's the truth 表示这是实情。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It's the truth.",
+        "answer": "truth",
+        "start_char": 9,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 3896897,
+        "end_ms": 3898190
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I'm leaving, for good 的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "我要暂时出去办事"
+        },
+        {
+          "id": "B",
+          "text": "我会永久离开，不再回来"
+        },
+        {
+          "id": "C",
+          "text": "我要先帮助别人再决定"
+        },
+        {
+          "id": "D",
+          "text": "我会为了做一件好事离开一小会儿"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "for good 是永久，不是谈目的。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "阿宝用 Did your master tell you …? 表达什么疑虑？",
+      "options": [
+        {
+          "id": "A",
+          "text": "怀疑真相是不是刚刚写下来"
+        },
+        {
+          "id": "B",
+          "text": "怀疑师父找不到道具"
+        },
+        {
+          "id": "C",
+          "text": "怀疑这次道歉也是别人教她说的"
+        },
+        {
+          "id": "D",
+          "text": "怀疑小真此前见过自己"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "他还不敢马上信任小真的话，怀疑是受师父指使。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "开头有人说 No staff is worth your life，想提醒什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "手杖必须永远带在身边"
+        },
+        {
+          "id": "B",
+          "text": "任何东西都不能送人"
+        },
+        {
+          "id": "C",
+          "text": "道具只在屋里有用"
+        },
+        {
+          "id": "D",
+          "text": "不能为了物品拿生命冒险"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "否定 worth your life 是把生命放在任何物品之前。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "错误。注意第二音节重读。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "mistake",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "mistake",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘犯错’是 make a ___，应该填哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "mistake"
+        },
+        {
+          "id": "B",
+          "text": "mystery"
+        },
+        {
+          "id": "C",
+          "text": "message"
+        },
+        {
+          "id": "D",
+          "text": "master"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "错误。注意第二音节重读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1011985",
+  "series_id": "film-tmdb1011985",
+  "series_title_zh": "功夫熊猫4",
+  "series_title_en": "Kung Fu Panda 4",
+  "episode_number": 8,
+  "segment_start_ms": 3849266,
+  "segment_end_ms": 3900275,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝要为自己交出智慧之杖的错误负责。小真回来道歉，承认自己此前错了，并说不会再跟随魅影妖后。选段停在谈话，不纳入随后的行动。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "reasonable",
+        "surface": "reasonable",
+        "pos": "adj.",
+        "meaning_zh": "讲道理的；理智的",
+        "cefr": "B1",
+        "ipa": "/ˈriːzənəbəl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "anywhere",
+        "surface": "anywhere",
+        "pos": "adv.",
+        "meaning_zh": "任何地方",
+        "cefr": "A2",
+        "ipa": "/ˈeniweə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "staff",
+        "surface": "staff",
+        "pos": "n.",
+        "meaning_zh": "手杖；这里指智慧之杖",
+        "cefr": "B1",
+        "ipa": "/stɑːf/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "worth",
+        "surface": "worth",
+        "pos": "adj.",
+        "meaning_zh": "值得付出……的",
+        "cefr": "B1",
+        "ipa": "/wɜːθ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "life",
+        "surface": "life",
+        "pos": "n.",
+        "meaning_zh": "生命",
+        "cefr": "A1",
+        "ipa": "/laɪf/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "hurt",
+        "surface": "hurt",
+        "pos": "adj.",
+        "meaning_zh": "受伤的",
+        "cefr": "A2",
+        "ipa": "/hɜːt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "alive",
+        "surface": "alive",
+        "pos": "adj.",
+        "meaning_zh": "还活着的",
+        "cefr": "A2",
+        "ipa": "/əˈlaɪv/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "mistake",
+        "surface": "mistake",
+        "pos": "n.",
+        "meaning_zh": "错误",
+        "cefr": "A1",
+        "ipa": "/mɪˈsteɪk/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "trust",
+        "surface": "Trusting",
+        "pos": "v.",
+        "meaning_zh": "信任",
+        "cefr": "A2",
+        "ipa": "/trʌst/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "sorry",
+        "surface": "sorry",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的",
+        "cefr": "A1",
+        "ipa": "/ˈsɒri/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "master",
+        "surface": "master",
+        "pos": "n.",
+        "meaning_zh": "师父；大师",
+        "cefr": "B1",
+        "ipa": "/ˈmɑːstə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "truth",
+        "surface": "truth",
+        "pos": "n.",
+        "meaning_zh": "实情；真话",
+        "cefr": "B1",
+        "ipa": "/truːθ/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "wrong",
+        "surface": "wrong",
+        "pos": "adj.",
+        "meaning_zh": "错误的",
+        "cefr": "A1",
+        "ipa": "/rɒŋ/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get something back",
+        "surface": "get my staff back",
+        "school_level": "小学",
+        "explanation_zh": "取回曾经属于自己的东西。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "be worth one's life",
+        "surface": "worth your life",
+        "school_level": "高中",
+        "explanation_zh": "值得为此冒生命危险。否定表达是在提醒生命更重要。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "as long as",
+        "surface": "As long as",
+        "school_level": "初中",
+        "explanation_zh": "表示只要某条件成立，后面的事情就会成立。",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "because of",
+        "surface": "because of me",
+        "school_level": "小学",
+        "explanation_zh": "因某人或某事，of 后接名词或代词。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "make a mistake",
+        "surface": "made a mistake",
+        "school_level": "小学",
+        "explanation_zh": "犯错；过去式是 made a mistake。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "so did I",
+        "surface": "So did I",
+        "school_level": "初中",
+        "explanation_zh": "表示过去自己也做了同样的事；这里指也犯过错。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "for good",
+        "surface": "for good",
+        "school_level": "高中",
+        "explanation_zh": "表示永久地、以后不再返回，不是‘为了做善事’。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "until 表终点",
+        "surface": "I'm not going anywhere until",
+        "school_level": "初中",
+        "explanation_zh": "否定主句加 until 表示在取回之前不会离开。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "as long as 引导条件从句",
+        "surface": "As long as I'm still",
+        "school_level": "初中",
+        "explanation_zh": "表示只要条件成立；本句条件是还担任神龙大侠。",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "so＋助动词＋主语",
+        "surface": "So did I",
+        "school_level": "初中",
+        "explanation_zh": "did 接续对方的过去动作，I 是同样做了该动作的人。",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "did 提问过去",
+        "surface": "Did your master tell you",
+        "school_level": "小学",
+        "explanation_zh": "did 已标记过去，所以 tell 用原形。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
