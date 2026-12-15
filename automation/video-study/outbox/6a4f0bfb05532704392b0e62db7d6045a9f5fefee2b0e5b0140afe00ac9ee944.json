@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "6a4f0bfb05532704392b0e62db7d6045a9f5fefee2b0e5b0140afe00ac9ee944",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb412117-ep01",
+      "title_zh": "麦克斯直说：我还不习惯小孩",
+      "title_en": "Max Admits He’s Not Used to Kids",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+      "duration_seconds": 5155,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-412117"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ezlqvmmj.json",
+        "sha256": "cf7259aed167c040da4f5ab63eb1152b85cf48bf2a025c52614ae4e54d22cc4b",
+        "count": 1643
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uivzrnsg.json",
+        "sha256": "877ec18d0611681bb7329123953564b829c5369562c61e8d03715587101fe375",
+        "count": 1643
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "6a4f0bfb05532704392b0e62db7d6045a9f5fefee2b0e5b0140afe00ac9ee944",
+  "course_id": "vs-film-tmdb412117-ep01",
+  "source_sha256": "97d6298e381e49e27e27a85b982d376a5823ce4ae142219343d1556aa2cc2352",
+  "title_zh": "麦克斯直说：我还不习惯小孩",
+  "title_en": "Max Admits He’s Not Used to Kids",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "kid",
+      "surface": "kids",
+      "pos": "n.",
+      "meaning_zh": "孩子（口语）",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "probably",
+      "surface": "probably",
+      "pos": "adv.",
+      "meaning_zh": "大概；很可能",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "admit",
+      "surface": "admit",
+      "pos": "v.",
+      "meaning_zh": "承认",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "grateful",
+      "surface": "grateful",
+      "pos": "adj.",
+      "meaning_zh": "感激的；觉得庆幸的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "believe",
+      "surface": "believe",
+      "pos": "v.",
+      "meaning_zh": "相信",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fun",
+      "surface": "fun",
+      "pos": "n.",
+      "meaning_zh": "乐趣；有趣的事情",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "human",
+      "surface": "humans",
+      "pos": "n.",
+      "meaning_zh": "人类（从狗的视角称呼人）",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "change",
+      "surface": "changes",
+      "pos": "v.",
+      "meaning_zh": "改变",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "Everybody 按单数处理，所以 loves 加 -s。",
+      "pattern": "Everybody + 第三人称单数谓语"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "explanation_zh": "Can you believe that? 既有问句结构，也可在口语里表达难以相信。",
+      "pattern": "Can + 主语 + 动词原形…?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "对应孩子、庆幸、乐趣和改变。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "kid",
+          "zh": "孩子（口语）"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "grateful",
+          "zh": "感激的；觉得庆幸的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "fun",
+          "zh": "乐趣；有趣的事情"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "change",
+          "zh": "改变"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯一开始承认什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "它不太喜欢和小孩相处"
+        },
+        {
+          "id": "B",
+          "text": "它已经忘了自己名字"
+        },
+        {
+          "id": "C",
+          "text": "它要去找新家"
+        },
+        {
+          "id": "D",
+          "text": "它小时候最爱玩球"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它先说 I gotta admit，随后说 I don't，承接对孩子的喜好。",
+      "word_ids": [
+        "w01",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00005",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "旁边的狗觉得养个孩子怎么样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有任何变化"
+        },
+        {
+          "id": "B",
+          "text": "看上去挺有趣"
+        },
+        {
+          "id": "C",
+          "text": "一定要买新狗粮"
+        },
+        {
+          "id": "D",
+          "text": "应该等很久再说"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "对方说 Having a kid looks like fun。",
+      "word_ids": [
+        "w01",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "着急的"
+        },
+        {
+          "id": "B",
+          "text": "生气的"
+        },
+        {
+          "id": "C",
+          "text": "庆幸的"
+        },
+        {
+          "id": "D",
+          "text": "困倦的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "麦克斯觉得庆幸小孩没有都扑到它身上。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grateful",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "walk"
+        },
+        {
+          "id": "B",
+          "text": "watch"
+        },
+        {
+          "id": "C",
+          "text": "explain"
+        },
+        {
+          "id": "D",
+          "text": "admit"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "麦克斯引出自己的真实感受：我得承认……。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "MAX: I gotta admit...",
+        "answer": "admit",
+        "start_char": 13,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 78871,
+        "end_ms": 79872
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "changes"
+        },
+        {
+          "id": "B",
+          "text": "starts"
+        },
+        {
+          "id": "C",
+          "text": "keeps"
+        },
+        {
+          "id": "D",
+          "text": "misses"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "说话人认为家里来了小孩会让生活改变。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It changes you.",
+        "answer": "changes",
+        "start_char": 3,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 107399,
+        "end_ms": 108526
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "a billion times 是在准确统计次数吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，正好十次"
+        },
+        {
+          "id": "B",
+          "text": "不是，它夸张地说见过很多次"
+        },
+        {
+          "id": "C",
+          "text": "是，正好一百次"
+        },
+        {
+          "id": "D",
+          "text": "不是，它一次都没见过"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "口语里 a billion times 可以随意夸张，传达见过许多次的意思。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Everybody loves them 中为什么用 loves？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为这是问句"
+        },
+        {
+          "id": "B",
+          "text": "因为 them 是复数"
+        },
+        {
+          "id": "C",
+          "text": "因为 Everybody 语法上按单数用"
+        },
+        {
+          "id": "D",
+          "text": "因为 love 不能带孩子作宾语"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "谓语跟主语 Everybody 一致，不由 them 决定。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "对话末尾说 It changes you，暗示接下来会发生什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "大家希望改自己的名字"
+        },
+        {
+          "id": "B",
+          "text": "所有角色都会离开公园"
+        },
+        {
+          "id": "C",
+          "text": "只有小狗今天没回家"
+        },
+        {
+          "id": "D",
+          "text": "家里有了孩子，生活可能有变化"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "前一句说人类一把孩子带回家，生活就不一样了。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016",
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "承认；第二个音节重读。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "admit",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "admit",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示承认一件事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "admit"
+        },
+        {
+          "id": "B",
+          "text": "admire"
+        },
+        {
+          "id": "C",
+          "text": "avoid"
+        },
+        {
+          "id": "D",
+          "text": "agree"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "承认；第二个音节重读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-412117",
+  "series_id": "film-tmdb412117",
+  "series_title_zh": "爱宠大机密2",
+  "series_title_en": "The Secret Life of Pets 2",
+  "episode_number": 1,
+  "segment_start_ms": 71989,
+  "segment_end_ms": 108526,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。麦克斯在开头介绍自己，直说和孩子相处让它有点紧张，另一只狗觉得照顾孩子好玩。叙事用它主观的夸张开玩笑，不把偏见写成对孩子的事实。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "kid",
+        "surface": "kids",
+        "pos": "n.",
+        "meaning_zh": "孩子（口语）",
+        "cefr": "A1",
+        "ipa": "/kɪd/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "everybody",
+        "surface": "Everybody",
+        "pos": "pron.",
+        "meaning_zh": "每个人；大家",
+        "cefr": "A1",
+        "ipa": "/ˈevribɒdi/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "surface": "probably",
+        "pos": "adv.",
+        "meaning_zh": "大概；很可能",
+        "cefr": "A2",
+        "ipa": "/ˈprɒbəbli/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "admit",
+        "surface": "admit",
+        "pos": "v.",
+        "meaning_zh": "承认",
+        "cefr": "B1",
+        "ipa": "/ədˈmɪt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "little",
+        "surface": "little",
+        "pos": "adj.",
+        "meaning_zh": "小的；年幼的",
+        "cefr": "A1",
+        "ipa": "/ˈlɪtəl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "grateful",
+        "surface": "grateful",
+        "pos": "adj.",
+        "meaning_zh": "感激的；觉得庆幸的",
+        "cefr": "B1",
+        "ipa": "/ˈɡreɪtfəl/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "pile",
+        "surface": "piled",
+        "pos": "v.",
+        "meaning_zh": "堆叠；piled on 此处夸张地说孩子一个个扑过来",
+        "cefr": "B2",
+        "ipa": "/paɪl/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "horde",
+        "surface": "horde",
+        "pos": "n.",
+        "meaning_zh": "乌泱泱的一大群（常有夸张感）",
+        "cefr": "C1",
+        "ipa": "/hɔːd/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "believe",
+        "surface": "believe",
+        "pos": "v.",
+        "meaning_zh": "相信",
+        "cefr": "A2",
+        "ipa": "/bɪˈliːv/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "fun",
+        "surface": "fun",
+        "pos": "n.",
+        "meaning_zh": "乐趣；有趣的事情",
+        "cefr": "A1",
+        "ipa": "/fʌn/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "humans",
+        "pos": "n.",
+        "meaning_zh": "人类（从狗的视角称呼人）",
+        "cefr": "A2",
+        "ipa": "/ˈhjuːmən/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "same",
+        "surface": "same",
+        "pos": "adj.",
+        "meaning_zh": "相同的",
+        "cefr": "A1",
+        "ipa": "/seɪm/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "billion",
+        "surface": "billion",
+        "pos": "num.",
+        "meaning_zh": "十亿；a billion times 此处是夸张‘很多次’",
+        "cefr": "A2",
+        "ipa": "/ˈbɪljən/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "change",
+        "surface": "changes",
+        "pos": "v.",
+        "meaning_zh": "改变",
+        "cefr": "A2",
+        "ipa": "/tʃeɪndʒ/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "gotta admit",
+        "surface": "I gotta admit",
+        "school_level": "初中",
+        "explanation_zh": "口语里表示我得承认，正式说法可以用 I have to admit。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "by the way",
+        "surface": "by the way",
+        "school_level": "初中",
+        "explanation_zh": "顺便说一声；用来插入额外信息。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "right there",
+        "surface": "right there",
+        "school_level": "小学",
+        "explanation_zh": "就在那里；right 作为副词强调这个位置。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "a horde of",
+        "surface": "a horde of children",
+        "school_level": "拓展",
+        "explanation_zh": "一大群，常用来夸张或略带负面色彩地描写拥挤人群，不适用于所有场合。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "look like fun",
+        "surface": "looks like fun",
+        "school_level": "初中",
+        "explanation_zh": "看起来会很有趣。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "once … bring home",
+        "surface": "once the humans bring a kid home",
+        "school_level": "初中",
+        "explanation_zh": "这里 once 表一旦，bring someone home 表把某人带回家。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "a billion times",
+        "surface": "a billion times",
+        "school_level": "初中",
+        "explanation_zh": "字面十亿次，实际是夸张，指见过很多次。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "everyone 按单数搭配",
+        "surface": "Everybody loves them",
+        "school_level": "小学",
+        "explanation_zh": "Everybody 说的是大家，语法上是单数，所以用 loves。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "do not 替代已提到的动作",
+        "surface": "I don't",
+        "school_level": "初中",
+        "explanation_zh": "省略 like kids 一类已经谈过的话，不必把完整意思再说一遍。",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006",
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "动词-ing 作主语",
+        "surface": "Having a kid looks like fun",
+        "school_level": "初中",
+        "explanation_zh": "Having a kid 整体当一件事，谓语 looks 用单数。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "once 引导时间及条件",
+        "surface": "once the humans bring a kid home, your life ain't the same",
+        "school_level": "初中",
+        "explanation_zh": "一旦发生把孩子带回家的事，生活就有所不同。",
+        "cue_ids": [
+          "cue_00015",
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "ain't 的口语用法",
+        "surface": "It ain't fun",
+        "school_level": "拓展",
+        "explanation_zh": "片中随口说 ain't，正式英语用 isn't；这里没有为说话人的判断背书。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ]
+  }
+}
