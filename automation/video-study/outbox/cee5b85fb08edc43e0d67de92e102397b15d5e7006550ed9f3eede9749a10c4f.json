@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cee5b85fb08edc43e0d67de92e102397b15d5e7006550ed9f3eede9749a10c4f",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb159824-ep01",
+      "title_zh": "只要你开心",
+      "title_en": "As Long as You’re Happy",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+      "duration_seconds": 4825,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-159824"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cdweikch.json",
+        "sha256": "02b025e026bb355bff4e6614f7f4bf87ae9df81b9b237369d2d2f96e546d9ea5",
+        "count": 1100
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmghxzkb.json",
+        "sha256": "3d338fb1ae28f3b58689706d904429d54708df4f74395784113ba3e5bccb9333",
+        "count": 1100
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cee5b85fb08edc43e0d67de92e102397b15d5e7006550ed9f3eede9749a10c4f",
+  "course_id": "vs-film-tmdb159824-ep01",
+  "source_sha256": "115e15d8c8a5486b122a9c63826f66508c60c070fd061ffb219efa85e4e9db33",
+  "title_zh": "只要你开心",
+  "title_en": "As Long as You’re Happy",
+  "cefr": "B1",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "except",
+      "surface": "Except",
+      "pos": "conjunction",
+      "meaning_zh": "只是；提出唯一的保留或例外",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w02",
+      "lemma": "gramps",
+      "surface": "gramps",
+      "pos": "n.",
+      "meaning_zh": "爷爷；外公的口语称呼",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w03",
+      "lemma": "cool",
+      "surface": "cool",
+      "pos": "adj.",
+      "meaning_zh": "可以接受的；不介意的（口语）",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w04",
+      "lemma": "old-school",
+      "surface": "old-school",
+      "pos": "adj.",
+      "meaning_zh": "守旧的；偏爱旧做法的",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w05",
+      "lemma": "enlightened",
+      "surface": "enlightened",
+      "pos": "adj.",
+      "meaning_zh": "开明的；能接受不同观点的",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w06",
+      "lemma": "hip",
+      "surface": "hip",
+      "pos": "adj.",
+      "meaning_zh": "时髦的；跟得上潮流（口语）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w07",
+      "lemma": "monster",
+      "surface": "monster",
+      "pos": "n.",
+      "meaning_zh": "怪物；本片的虚构族群",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w08",
+      "lemma": "unicorn",
+      "surface": "unicorn",
+      "pos": "n.",
+      "meaning_zh": "独角兽",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "you wanted 修饰 everything，作 wanted 宾语的 that 可以省略。",
+      "pattern": "先行词 + (that) + 主语 + 谓语"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "不如……那么开明。这里 enlightened 用原级，不用比较级。",
+      "pattern": "not as + 形容词原级 + as + 比较对象"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把婚礼对话中的词和本集中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "old-school 形容守旧，enlightened 则形容开明。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "gramps",
+          "zh": "爷爷；外公的口语称呼"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "old-school",
+          "zh": "守旧的；偏爱旧做法的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "enlightened",
+          "zh": "开明的；能接受不同观点的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "unicorn",
+          "zh": "独角兽"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅菲丝问婚礼上少了谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "弗拉德外公"
+        },
+        {
+          "id": "B",
+          "text": "乔尼的同学"
+        },
+        {
+          "id": "C",
+          "text": "婚礼主持人"
+        },
+        {
+          "id": "D",
+          "text": "德古拉的哥哥"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她问 where’s Grandpa Vlad? 注意 grandpa 要结合家族关系译为外公。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "德古拉最在乎什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "乔尼成为怪物"
+        },
+        {
+          "id": "B",
+          "text": "女儿开心"
+        },
+        {
+          "id": "C",
+          "text": "婚礼来更多人"
+        },
+        {
+          "id": "D",
+          "text": "外公说他们应结婚"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "as long as you’re happy 表示唯一看重的条件是女儿开心。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词的发音，选择它在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "开明的"
+        },
+        {
+          "id": "B",
+          "text": "时髦的"
+        },
+        {
+          "id": "C",
+          "text": "守旧的"
+        },
+        {
+          "id": "D",
+          "text": "特别兴奋的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "old-school 在这里说外公观念守旧。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "old-school",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段，选出听到的人名。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mavis"
+        },
+        {
+          "id": "B",
+          "text": "Drac"
+        },
+        {
+          "id": "C",
+          "text": "Johnny"
+        },
+        {
+          "id": "D",
+          "text": "Vlad"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅菲丝问弗拉德外公在哪。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Except where's Grandpa Vlad?",
+        "answer": "Vlad",
+        "start_char": 23,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 285493,
+        "end_ms": 287453
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段，选出德古拉列举的生物。",
+      "options": [
+        {
+          "id": "A",
+          "text": "unicorn"
+        },
+        {
+          "id": "B",
+          "text": "dinosaur"
+        },
+        {
+          "id": "C",
+          "text": "werewolf"
+        },
+        {
+          "id": "D",
+          "text": "vampire"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "德古拉列举 human、monster 和 unicorn，说明他不在乎是哪一类。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Human, monster, unicorn, as long as you're happy.",
+        "answer": "unicorn",
+        "start_char": 16,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 302260,
+        "end_ms": 306889
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：I’m happy as ___ as you’re happy. 表达“只要你开心”。",
+      "options": [
+        {
+          "id": "A",
+          "text": "soon"
+        },
+        {
+          "id": "B",
+          "text": "long"
+        },
+        {
+          "id": "C",
+          "text": "far"
+        },
+        {
+          "id": "D",
+          "text": "much"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "as long as 引出条件“只要……”。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "everything you wanted 中，you wanted 修饰什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "little"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "everything"
+        },
+        {
+          "id": "D",
+          "text": "it"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这是定语从句，说明“一切”指哪些东西。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "He’s not as enlightened as your hip Daddy. 的比较结果是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "两个人一样开明"
+        },
+        {
+          "id": "B",
+          "text": "父亲比外公更守旧"
+        },
+        {
+          "id": "C",
+          "text": "没有在比较两个人"
+        },
+        {
+          "id": "D",
+          "text": "外公没有父亲那么开明"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "not as + 形容词原级 + as 表示“不如……那么……”。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "unicorn：独角兽。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "unicorn",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "unicorn",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "unicorn 是哪种生物？",
+      "options": [
+        {
+          "id": "A",
+          "text": "独角兽"
+        },
+        {
+          "id": "B",
+          "text": "狼人"
+        },
+        {
+          "id": "C",
+          "text": "怪物总称"
+        },
+        {
+          "id": "D",
+          "text": "吸血鬼"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "unicorn 是神话中的独角兽。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-159824",
+  "series_id": "film-tmdb159824",
+  "series_title_zh": "精灵旅社2",
+  "series_title_en": "Hotel Transylvania 2",
+  "episode_number": 1,
+  "segment_start_ms": 279862,
+  "segment_end_ms": 309183,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。婚礼序幕中选取德古拉问女儿是否如愿、解释外公未到场，并表示不介意人类与怪物结婚的完整连续对话；尾端止于女儿道谢，不包含随后歌舞；保留原片绝对时间。V3 双语知识锚点核验，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "everything",
+        "surface": "everything",
+        "pos": "pron.",
+        "meaning_zh": "一切；所有想要的东西",
+        "cefr": "A1",
+        "ipa": "/ˈev.ri.θɪŋ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "except",
+        "surface": "Except",
+        "pos": "conjunction",
+        "meaning_zh": "只是；提出唯一的保留或例外",
+        "cefr": "A2",
+        "ipa": "/ɪkˈsept/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "grandpa",
+        "surface": "Grandpa",
+        "pos": "n.",
+        "meaning_zh": "爷爷；外公（随家族关系翻译）",
+        "cefr": "A1",
+        "ipa": "/ˈɡræn.pɑː/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "gramps",
+        "surface": "gramps",
+        "pos": "n.",
+        "meaning_zh": "爷爷；外公的口语称呼",
+        "cefr": "B2",
+        "ipa": "/ɡræmps/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "cool",
+        "surface": "cool",
+        "pos": "adj.",
+        "meaning_zh": "可以接受的；不介意的（口语）",
+        "cefr": "B1",
+        "ipa": "/kuːl/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "old-school",
+        "surface": "old-school",
+        "pos": "adj.",
+        "meaning_zh": "守旧的；偏爱旧做法的",
+        "cefr": "B2",
+        "ipa": "/ˈoʊld ˌskuːl/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "meet",
+        "surface": "meet",
+        "pos": "v.",
+        "meaning_zh": "见面；认识",
+        "cefr": "A1",
+        "ipa": "/miːt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "enlightened",
+        "surface": "enlightened",
+        "pos": "adj.",
+        "meaning_zh": "开明的；能接受不同观点的",
+        "cefr": "C1",
+        "ipa": "/ɪnˈlaɪ.tənd/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "hip",
+        "surface": "hip",
+        "pos": "adj.",
+        "meaning_zh": "时髦的；跟得上潮流（口语）",
+        "cefr": "B2",
+        "ipa": "/hɪp/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "Human",
+        "pos": "n.",
+        "meaning_zh": "人类；人",
+        "cefr": "A2",
+        "ipa": "/ˈhjuː.mən/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "monster",
+        "surface": "monster",
+        "pos": "n.",
+        "meaning_zh": "怪物；本片的虚构族群",
+        "cefr": "A2",
+        "ipa": "/ˈmɑːn.stɚ/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "unicorn",
+        "surface": "unicorn",
+        "pos": "n.",
+        "meaning_zh": "独角兽",
+        "cefr": "B1",
+        "ipa": "/ˈjuː.nə.kɔːrn/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "everything you wanted",
+        "surface": "everything you wanted",
+        "school_level": "初中",
+        "explanation_zh": "“你想要的一切”；婚礼现场也可自然理解为“一切都如你所愿”。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "be cool with",
+        "surface": "been cool with this",
+        "school_level": "初中",
+        "explanation_zh": "表示愿意接受或不介意，不是说感到凉快。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "How do we know?",
+        "surface": "How do we know",
+        "school_level": "小学",
+        "explanation_zh": "对别人作出的判断表示怀疑：我们怎么知道呢？",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "not as … as …",
+        "surface": "not as enlightened as",
+        "school_level": "初中",
+        "explanation_zh": "表示没有另一个人那么开明；两个 as 之间是形容词原级。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "be okay with",
+        "surface": "okay with him not being a monster",
+        "school_level": "初中",
+        "explanation_zh": "不介意某种情况；with 后面接一个 -ing 结构，说明不介意的具体内容。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "as long as",
+        "surface": "as long as you're happy",
+        "school_level": "初中",
+        "explanation_zh": "这里表示“只要”，引出唯一看重的条件，不是在比较长度。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "省略关系代词的定语从句",
+        "surface": "everything you wanted",
+        "school_level": "初中",
+        "explanation_zh": "you wanted 修饰 everything，作 wanted 宾语的 that 可以省略。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "过去反事实判断：would have + 过去分词",
+        "surface": "would not have been cool with this",
+        "school_level": "高中",
+        "explanation_zh": "外公实际上没有到场，父亲推测如果他来了，大概也接受不了。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "省略结果的 if 条件句",
+        "surface": "If he could just meet Johnny",
+        "school_level": "初中",
+        "explanation_zh": "梅菲丝刚提出“要是外公能见见乔尼”，后半句未说完就被父亲接话。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "not as … as 的同级比较",
+        "surface": "not as enlightened as your hip Daddy",
+        "school_level": "初中",
+        "explanation_zh": "不如……那么开明。这里 enlightened 用原级，不用比较级。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "介词后的 -ing 结构",
+        "surface": "with him not being a monster",
+        "school_level": "高中",
+        "explanation_zh": "him not being a monster 整体表示“他不是怪物”这件事，作 with 的宾语。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "as long as 引出条件",
+        "surface": "as long as you're happy",
+        "school_level": "初中",
+        "explanation_zh": "只要你开心就行；前面的人、怪物、独角兽列出几种不同情况。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
