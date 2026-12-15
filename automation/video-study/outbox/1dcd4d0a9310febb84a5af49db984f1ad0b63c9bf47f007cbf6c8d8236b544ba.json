@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1dcd4d0a9310febb84a5af49db984f1ad0b63c9bf47f007cbf6c8d8236b544ba",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb9502-ep03",
+      "title_zh": "大师指的是我吗？",
+      "title_en": "Master, Are You Pointing at Me?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "duration_seconds": 5136,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-9502"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xdpwqxpi.json",
+        "sha256": "003a2b14c54e31964aa382c24958a3992c2b110fd578eba36f46380cf23766ce",
+        "count": 1185
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ioudspki.json",
+        "sha256": "e99f2f70f80657d5d272c227cfc4bc29814d3076c159d0d02eaf375200a306ff",
+        "count": 1185
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1dcd4d0a9310febb84a5af49db984f1ad0b63c9bf47f007cbf6c8d8236b544ba",
+  "course_id": "vs-film-tmdb9502-ep03",
+  "source_sha256": "4a2e4b83b77e53a79677e36187d4f7440867ecf839d43a61beddd73044b52602",
+  "title_zh": "大师指的是我吗？",
+  "title_en": "Master, Are You Pointing at Me?",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "point",
+      "surface": "pointing",
+      "pos": "v.",
+      "meaning_zh": "指向",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "warrior",
+      "surface": "Warrior",
+      "pos": "n.",
+      "meaning_zh": "勇士",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "interesting",
+      "surface": "interesting",
+      "pos": "adj.",
+      "meaning_zh": "有趣的；耐人寻味的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "master",
+      "surface": "Master",
+      "pos": "n.",
+      "meaning_zh": "大师；师父（尊称）",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "universe",
+      "surface": "universe",
+      "pos": "n.",
+      "meaning_zh": "宇宙；天地",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bring",
+      "surface": "brought",
+      "pos": "v.",
+      "meaning_zh": "带来",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "who the Dragon Warrior was 作 see 的宾语，从句使用陈述语序。",
+      "pattern": "see + who + 主语 + 谓语"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "are you pointing 是问眼前动作是否正在发生。",
+      "pattern": "Am/Is/Are + 主语 + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按阿宝与乌龟大师见面的语境配对。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "point",
+          "zh": "指向"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "interesting",
+          "zh": "有趣的；耐人寻味的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "master",
+          "zh": "大师；师父（尊称）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "universe",
+          "zh": "宇宙；天地"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝解释自己原本为什么到场？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只想看看谁是神龙大侠"
+        },
+        {
+          "id": "B",
+          "text": "想给大师送饭"
+        },
+        {
+          "id": "C",
+          "text": "来找父亲"
+        },
+        {
+          "id": "D",
+          "text": "打算在这里练习表演"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "I just wanted to see ... 中的 just 表示他原本只是来看的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "在大师指向自己时，阿宝最初怎样回应？",
+      "options": [
+        {
+          "id": "A",
+          "text": "马上表示欢迎"
+        },
+        {
+          "id": "B",
+          "text": "不敢相信，确认大师是不是指自己"
+        },
+        {
+          "id": "C",
+          "text": "请别人来演出"
+        },
+        {
+          "id": "D",
+          "text": "立刻介绍自己的父亲"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他问 Are you pointing at me?，随后又说 Me?。",
+      "word_ids": [
+        "w01",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "武术"
+        },
+        {
+          "id": "B",
+          "text": "面条"
+        },
+        {
+          "id": "C",
+          "text": "宇宙；天地"
+        },
+        {
+          "id": "D",
+          "text": "地图"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "universe 在大师的话里指天地、宇宙。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "universe",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "waiting"
+        },
+        {
+          "id": "B",
+          "text": "walking"
+        },
+        {
+          "id": "C",
+          "text": "looking"
+        },
+        {
+          "id": "D",
+          "text": "pointing"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "阿宝是在确认大师是不是指着自己。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Master, are you\npointing at me?",
+        "answer": "pointing",
+        "start_char": 16,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 914174,
+        "end_ms": 917351
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "brought"
+        },
+        {
+          "id": "B",
+          "text": "taught"
+        },
+        {
+          "id": "C",
+          "text": "sent"
+        },
+        {
+          "id": "D",
+          "text": "shown"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "brought 是 bring 的过去分词。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The universe has brought us\nthe Dragon Warrior!",
+        "answer": "brought",
+        "start_char": 17,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 923835,
+        "end_ms": 929493
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "How interesting 用来表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "请求大家安静"
+        },
+        {
+          "id": "B",
+          "text": "觉得这事有意思"
+        },
+        {
+          "id": "C",
+          "text": "承认记错姓名"
+        },
+        {
+          "id": "D",
+          "text": "问事情发生的地点"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "How＋形容词这里是简短感叹，不是提问。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "间接问句 who the Dragon Warrior was 跟在哪个动作后面？",
+      "options": [
+        {
+          "id": "A",
+          "text": "point"
+        },
+        {
+          "id": "B",
+          "text": "bring"
+        },
+        {
+          "id": "C",
+          "text": "see"
+        },
+        {
+          "id": "D",
+          "text": "go"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "see 在这里是弄清楚、看一看谁是神龙大侠。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "大师宣布的是哪一件事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "选拔要推迟"
+        },
+        {
+          "id": "B",
+          "text": "餐馆今天开门"
+        },
+        {
+          "id": "C",
+          "text": "所有人都通过了"
+        },
+        {
+          "id": "D",
+          "text": "神龙大侠已经出现"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "大师说天地已把神龙大侠带到了众人面前，周围的人都很惊讶。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "大师、师父。这里用来称呼乌龟大师。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "master",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "master",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "阿宝称呼大师时用了哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "master"
+        },
+        {
+          "id": "B",
+          "text": "manager"
+        },
+        {
+          "id": "C",
+          "text": "guest"
+        },
+        {
+          "id": "D",
+          "text": "neighbor"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "大师、师父。这里用来称呼乌龟大师。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-9502",
+  "series_id": "film-tmdb9502",
+  "series_title_zh": "功夫熊猫",
+  "series_title_en": "Kung Fu Panda",
+  "episode_number": 3,
+  "segment_start_ms": 894371,
+  "segment_end_ms": 932932,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝意外出现在选拔现场，本来只想看看人选，却被乌龟大师当众选为神龙大侠。选段停在众人惊讶回应，不用之后的外貌评价。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "groan",
+        "surface": "groans",
+        "pos": "v.",
+        "meaning_zh": "呻吟",
+        "cefr": "B2",
+        "ipa": "/ɡrəʊn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "point",
+        "surface": "pointing",
+        "pos": "v.",
+        "meaning_zh": "指向",
+        "cefr": "A2",
+        "ipa": "/pɔɪnt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "sorry",
+        "surface": "Sorry",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的",
+        "cefr": "A1",
+        "ipa": "/ˈsɒri/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "just",
+        "surface": "just",
+        "pos": "adv.",
+        "meaning_zh": "只是",
+        "cefr": "A1",
+        "ipa": "/dʒʌst/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "want",
+        "surface": "wanted",
+        "pos": "v.",
+        "meaning_zh": "想要",
+        "cefr": "A1",
+        "ipa": "/wɒnt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "warrior",
+        "surface": "Warrior",
+        "pos": "n.",
+        "meaning_zh": "勇士",
+        "cefr": "B1",
+        "ipa": "/ˈwɒriə/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "interesting",
+        "surface": "interesting",
+        "pos": "adj.",
+        "meaning_zh": "有趣的；耐人寻味的",
+        "cefr": "A1",
+        "ipa": "/ˈɪntrəstɪŋ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "master",
+        "surface": "Master",
+        "pos": "n.",
+        "meaning_zh": "大师；师父（尊称）",
+        "cefr": "B1",
+        "ipa": "/ˈmɑːstə/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "universe",
+        "surface": "universe",
+        "pos": "n.",
+        "meaning_zh": "宇宙；天地",
+        "cefr": "B1",
+        "ipa": "/ˈjuːnɪvɜːs/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "bring",
+        "surface": "brought",
+        "pos": "v.",
+        "meaning_zh": "带来",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "both",
+        "surface": "both",
+        "pos": "pron.",
+        "meaning_zh": "两人都；双方都",
+        "cefr": "A1",
+        "ipa": "/bəʊθ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "what's going on",
+        "surface": "What's going on",
+        "school_level": "小学",
+        "explanation_zh": "表示‘怎么回事’，常用于发现出乎意料的情况。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "want to see",
+        "surface": "wanted to see",
+        "school_level": "小学",
+        "explanation_zh": "wanted 后面用 to see，表示过去想看或了解某事。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "point at",
+        "surface": "pointing at me",
+        "school_level": "小学",
+        "explanation_zh": "表示用手或物件指向某人；此处是指着阿宝。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "bring someone someone",
+        "surface": "brought us",
+        "school_level": "初中",
+        "explanation_zh": "bring 后可接接受者 us，再接带来的对象；这里指给大家带来了神龙大侠。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "who 引导间接问句",
+        "surface": "who the Dragon Warrior was",
+        "school_level": "高中",
+        "explanation_zh": "who the Dragon Warrior was 作 see 的宾语，不用直接问句语序 who was…。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "How＋形容词的感叹句",
+        "surface": "How interesting",
+        "school_level": "初中",
+        "explanation_zh": "How＋形容词可以单独使用，表示说话人觉得这事有意思。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "be＋主语＋动词-ing疑问句",
+        "surface": "pointing at me",
+        "school_level": "小学",
+        "explanation_zh": "前面的 are you 与 pointing 组成一般疑问句，问眼下是否正在指着自己。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "surface": "has brought",
+        "school_level": "高中",
+        "explanation_zh": "强调神龙大侠现在已经来到众人面前，而不只是讲过去动作。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
