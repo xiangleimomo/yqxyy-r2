@@ -1,0 +1,830 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "72c4d837877cbc7ee6c685d6c4f97edad96fcb9cccc5210a8d4cee8378a867ca",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1297842-ep10",
+      "title_zh": "最后一球没进，不等于一无所有",
+      "title_en": "One Missed Shot Does Not Tell the Whole Story",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "duration_seconds": 5980,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1297842"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgkwekiq.json",
+        "sha256": "d45db34c3c7ea47dac50dd1849ad429f64d513cfa568f4d24d8766a74291eea8",
+        "count": 2383
+      },
+      "zh": {
+        "url": "https://u.pone.rs/gpcmrshi.json",
+        "sha256": "ece58d1b95265759470f067be700cc602acb36889e36e0b663ee0b55e1a55d22",
+        "count": 2383
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "72c4d837877cbc7ee6c685d6c4f97edad96fcb9cccc5210a8d4cee8378a867ca",
+  "course_id": "vs-film-tmdb1297842-ep10",
+  "source_sha256": "840121da9fcc2aecc86ddee5080b913dab5936e4d5d6447d14be1e747f5dd43a",
+  "title_zh": "最后一球没进，不等于一无所有",
+  "title_en": "One Missed Shot Does Not Tell the Whole Story",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "remember",
+      "surface": "remember",
+      "pos": "v.",
+      "meaning_zh": "记得",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "score",
+      "surface": "scored",
+      "pos": "v.",
+      "meaning_zh": "得分",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "point",
+      "surface": "points",
+      "pos": "n.",
+      "meaning_zh": "分；计分单位",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "miss",
+      "surface": "missed",
+      "pos": "v.",
+      "meaning_zh": "没有投进；没打中",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "shot",
+      "surface": "shot",
+      "pos": "n.",
+      "meaning_zh": "投篮；一次出手",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hater",
+      "surface": "haters",
+      "pos": "n.",
+      "meaning_zh": "黑粉；总批评某人或球队的人（口语）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lie",
+      "surface": "lie",
+      "pos": "n.",
+      "meaning_zh": "谎话",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stop",
+      "surface": "stop",
+      "pos": "n.",
+      "meaning_zh": "车站；停靠点",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00005",
+        "cue_00007"
+      ],
+      "explanation_zh": "scored 与 missed 回顾同一场比赛的得分和最后一球。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "We're getting off 表示当前即将执行的下车安排。",
+      "pattern": "主语 + am/is/are + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "对应得分、分数、一次出手和停靠点。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "score",
+          "zh": "得分"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "point",
+          "zh": "分；计分单位"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "shot",
+          "zh": "投篮；一次出手"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "stop",
+          "zh": "车站；停靠点"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "威尔记得杰特在那场比赛得了多少分？",
+      "options": [
+        {
+          "id": "A",
+          "text": "70分"
+        },
+        {
+          "id": "B",
+          "text": "17分"
+        },
+        {
+          "id": "C",
+          "text": "7分"
+        },
+        {
+          "id": "D",
+          "text": "50分"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "威尔说 You scored 70 points。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "杰特自己最记得哪件事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "看台太小"
+        },
+        {
+          "id": "B",
+          "text": "最后一次投篮没进"
+        },
+        {
+          "id": "C",
+          "text": "自己得了七十分很高兴"
+        },
+        {
+          "id": "D",
+          "text": "球队拿到了奖杯"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 I missed the last shot，接着说没能打进利爪杯。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分数"
+        },
+        {
+          "id": "B",
+          "text": "车站"
+        },
+        {
+          "id": "C",
+          "text": "一次投篮"
+        },
+        {
+          "id": "D",
+          "text": "批评"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "last shot 是最后一次投篮。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "shot",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "passed"
+        },
+        {
+          "id": "B",
+          "text": "missed"
+        },
+        {
+          "id": "C",
+          "text": "lost"
+        },
+        {
+          "id": "D",
+          "text": "scored"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "威尔记得杰特得了70分。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That was amazing!\nYou scored 70 points!",
+        "answer": "scored",
+        "start_char": 22,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 3440146,
+        "end_ms": 3442857
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "haters"
+        },
+        {
+          "id": "B",
+          "text": "players"
+        },
+        {
+          "id": "C",
+          "text": "coaches"
+        },
+        {
+          "id": "D",
+          "text": "teammates"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "威尔问杰特是不是要在意少数几个黑粉的声音。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You're seriously gonna listen\nto a couple of haters?",
+        "answer": "haters",
+        "start_char": 45,
+        "end_char": 51
+      },
+      "clip": {
+        "start_ms": 3458914,
+        "end_ms": 3461333
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "两人怎样看待同一场比赛？",
+      "options": [
+        {
+          "id": "A",
+          "text": "都觉得完全没有值得记的事"
+        },
+        {
+          "id": "B",
+          "text": "威尔记得高分，杰特记得最后的失手"
+        },
+        {
+          "id": "C",
+          "text": "威尔记得失手，杰特只说获胜"
+        },
+        {
+          "id": "D",
+          "text": "两人都不记得比赛叫什么"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "不同视角分别突出了已经做到的事和未能完成的最后一球。",
+      "word_ids": [
+        "w02",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We're getting off right here 的 right here 是指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "球场中央"
+        },
+        {
+          "id": "B",
+          "text": "最后一投的位置"
+        },
+        {
+          "id": "C",
+          "text": "眼前的市中心停靠站"
+        },
+        {
+          "id": "D",
+          "text": "餐馆的柜台"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "广播说下一站城市中心，威尔马上说咱们就在这儿下车。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00014",
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "act like you've been losing forever 是对什么的批评？",
+      "options": [
+        {
+          "id": "A",
+          "text": "杰特根本没打过比赛"
+        },
+        {
+          "id": "B",
+          "text": "球队不想参加下一场"
+        },
+        {
+          "id": "C",
+          "text": "对手没有足够得分"
+        },
+        {
+          "id": "D",
+          "text": "别人只看失败，好像她从来没成功过"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "威尔反对这种说法，并马上提到她曾有70分的精彩表现。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "得分，开头 /sk/ 连读。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "score",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "score",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "用什么动词可以说‘得了七十分’？",
+      "options": [
+        {
+          "id": "A",
+          "text": "score"
+        },
+        {
+          "id": "B",
+          "text": "store"
+        },
+        {
+          "id": "C",
+          "text": "scare"
+        },
+        {
+          "id": "D",
+          "text": "stare"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "得分，开头 /sk/ 连读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1297842",
+  "series_id": "film-tmdb1297842",
+  "series_title_zh": "奇迹梦之队",
+  "series_title_en": "GOAT",
+  "episode_number": 10,
+  "segment_start_ms": 3433013,
+  "segment_end_ms": 3469550,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。威尔试着安慰遭受批评的杰特。他记得杰特那场比赛得了七十分，杰特却只记得最后一球没投进、球队没打进决赛。重点是不同角度看同一场比赛。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "act",
+        "surface": "act",
+        "pos": "v.",
+        "meaning_zh": "表现得好像；搭配 act like",
+        "cefr": "A2",
+        "ipa": "/ækt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "losing",
+        "pos": "v.",
+        "meaning_zh": "输掉比赛",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "forever",
+        "surface": "forever",
+        "pos": "adv.",
+        "meaning_zh": "永远；此处夸张地说一直",
+        "cefr": "A2",
+        "ipa": "/fərˈevə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "remember",
+        "surface": "remember",
+        "pos": "v.",
+        "meaning_zh": "记得",
+        "cefr": "A1",
+        "ipa": "/rɪˈmembə/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "score",
+        "surface": "scored",
+        "pos": "v.",
+        "meaning_zh": "得分",
+        "cefr": "A2",
+        "ipa": "/skɔː/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "point",
+        "surface": "points",
+        "pos": "n.",
+        "meaning_zh": "分；计分单位",
+        "cefr": "A1",
+        "ipa": "/pɔɪnt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "choke",
+        "surface": "choked",
+        "pos": "v.",
+        "meaning_zh": "没发挥好；运动中指压力下失手，不是物理上的窒息",
+        "cefr": "B2",
+        "ipa": "/tʃəʊk/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "miss",
+        "surface": "missed",
+        "pos": "v.",
+        "meaning_zh": "没有投进；没打中",
+        "cefr": "A2",
+        "ipa": "/mɪs/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "shot",
+        "surface": "shot",
+        "pos": "n.",
+        "meaning_zh": "投篮；一次出手",
+        "cefr": "A2",
+        "ipa": "/ʃɒt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "hater",
+        "surface": "haters",
+        "pos": "n.",
+        "meaning_zh": "黑粉；总批评某人或球队的人（口语）",
+        "cefr": "B2",
+        "ipa": "/ˈheɪtə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "lie",
+        "surface": "lie",
+        "pos": "n.",
+        "meaning_zh": "谎话",
+        "cefr": "A2",
+        "ipa": "/laɪ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "stop",
+        "surface": "stop",
+        "pos": "n.",
+        "meaning_zh": "车站；停靠点",
+        "cefr": "A1",
+        "ipa": "/stɒp/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "act like",
+        "surface": "act like you've been losing forever",
+        "school_level": "初中",
+        "explanation_zh": "表现得好像某件事真的如此，说话人实际上不认同。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "score 70 points",
+        "surface": "scored 70 points",
+        "school_level": "小学",
+        "explanation_zh": "得到七十分。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "miss the last shot",
+        "surface": "missed the last shot",
+        "school_level": "初中",
+        "explanation_zh": "最后一次投篮没进。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "ever since then",
+        "surface": "Ever since then",
+        "school_level": "初中",
+        "explanation_zh": "从那场比赛之后一直到现在。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "a couple of",
+        "surface": "a couple of haters",
+        "school_level": "小学",
+        "explanation_zh": "两个或少数几个；口语不必是精确两个。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "get off",
+        "surface": "getting off right here",
+        "school_level": "小学",
+        "explanation_zh": "下车；指在这里出站。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "like 接整句表达假象",
+        "surface": "they act like you've been losing forever",
+        "school_level": "初中",
+        "explanation_zh": "act like 后接完整句；威尔不赞同‘一直输’的说法。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "一般现在时表示现在仍使用的名称",
+        "surface": "they call it the Furball game",
+        "school_level": "初中",
+        "explanation_zh": "因为那是过去发生的比赛，但 call it 使用一般现在时说今天仍这样称呼。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "didn't 加动词原形",
+        "surface": "We didn't make the Claw",
+        "school_level": "小学",
+        "explanation_zh": "didn't 后面的 make 保持原形；这里表示没打进利爪杯。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "进行时表示接下来即刻安排",
+        "surface": "We're getting off right here",
+        "school_level": "初中",
+        "explanation_zh": "说车要停了，表示马上在这里下车。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      }
+    ]
+  }
+}
