@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e506538c9ea8abf0966afc0ed1ccebcf6184a229b560566a8751c51011db3534",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb140300-ep03",
+      "title_zh": "原来他们一直在找彼此",
+      "title_en": "Father and Son Find Each Other",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+      "duration_seconds": 5683,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-140300"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/fvudgmxr.json",
+        "sha256": "abaad5447a284b508d998561788e7538279f4f25b2e76ecc6dbb106c1f6cc6a2",
+        "count": 1737
+      },
+      "zh": {
+        "url": "https://u.pone.rs/fiopwjbe.json",
+        "sha256": "9a577659843761e38956813a32fe153b2a332e5f98438a2070aef10107f90cea",
+        "count": 1737
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e506538c9ea8abf0966afc0ed1ccebcf6184a229b560566a8751c51011db3534",
+  "course_id": "vs-film-tmdb140300-ep03",
+  "source_sha256": "340d5865162d2acc1a2efc84b2da1b44d03bf296d5904c5214d356f52138a60c",
+  "title_zh": "原来他们一直在找彼此",
+  "title_en": "Father and Son Find Each Other",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "record",
+      "surface": "record",
+      "pos": "n.",
+      "meaning_zh": "纪录",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "son",
+      "surface": "son",
+      "pos": "n.",
+      "meaning_zh": "儿子",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lose",
+      "surface": "lost",
+      "pos": "v.",
+      "meaning_zh": "失去；和某人走散",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "father",
+      "surface": "father",
+      "pos": "n.",
+      "meaning_zh": "父亲",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hope",
+      "surface": "hope",
+      "pos": "v.",
+      "meaning_zh": "希望",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hug",
+      "surface": "hug",
+      "pos": "n.",
+      "meaning_zh": "拥抱",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00024",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "alive",
+      "surface": "alive",
+      "pos": "adj.",
+      "meaning_zh": "仍活着的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00026",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "forever",
+      "surface": "forever",
+      "pos": "adv.",
+      "meaning_zh": "永远",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00028",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "I'm looking 表示还在寻找，不是已找到。",
+      "pattern": "主语 + am/is/are + 动词-ing"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "explanation_zh": "you find your son 是 hope 的宾语。",
+      "pattern": "hope + (that) + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按父子相认的语境配对。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "son",
+          "zh": "儿子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "father",
+          "zh": "父亲"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "hug",
+          "zh": "拥抱"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "alive",
+          "zh": "仍活着的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "李山说自己来到这里是想找谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "儿子"
+        },
+        {
+          "id": "B",
+          "text": "师父"
+        },
+        {
+          "id": "C",
+          "text": "面馆老板"
+        },
+        {
+          "id": "D",
+          "text": "一位老师"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 I'm looking for my son。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "阿宝说自己也失去了谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自己的儿子"
+        },
+        {
+          "id": "B",
+          "text": "父亲"
+        },
+        {
+          "id": "C",
+          "text": "师父"
+        },
+        {
+          "id": "D",
+          "text": "一位同学"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说 I lost my father。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "面馆"
+        },
+        {
+          "id": "B",
+          "text": "纪录"
+        },
+        {
+          "id": "C",
+          "text": "拥抱"
+        },
+        {
+          "id": "D",
+          "text": "希望"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "hug 在这里是拥抱。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hug",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "today"
+        },
+        {
+          "id": "B",
+          "text": "later"
+        },
+        {
+          "id": "C",
+          "text": "ahead"
+        },
+        {
+          "id": "D",
+          "text": "ago"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "many years ago 表示好多年前。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Many years ago.",
+        "answer": "ago",
+        "start_char": 11,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 968613,
+        "end_ms": 971097
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "alive"
+        },
+        {
+          "id": "B",
+          "text": "alone"
+        },
+        {
+          "id": "C",
+          "text": "angry"
+        },
+        {
+          "id": "D",
+          "text": "asleep"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "alive 表示仍活着。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I can't believe\nyou're alive!",
+        "answer": "alive",
+        "start_char": 23,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 1009610,
+        "end_ms": 1011525
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "两人还没有认出来时，怎样回应对方？",
+      "options": [
+        {
+          "id": "A",
+          "text": "奇怪地换了话题"
+        },
+        {
+          "id": "B",
+          "text": "祝对方能找到失散的家人"
+        },
+        {
+          "id": "C",
+          "text": "约定要比赛"
+        },
+        {
+          "id": "D",
+          "text": "已经开始拥抱"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "阿宝希望对方找到儿子，李山希望对方找到父亲。",
+      "word_ids": [
+        "w05",
+        "w02",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "相认后，李山请阿宝做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "回去拿东西"
+        },
+        {
+          "id": "B",
+          "text": "重新介绍自己"
+        },
+        {
+          "id": "C",
+          "text": "过来拥抱自己"
+        },
+        {
+          "id": "D",
+          "text": "站在原地"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Give your old man a hug 意思是给你爸爸一个拥抱。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I thought I lost you forever 说明李山以前怎么想？",
+      "options": [
+        {
+          "id": "A",
+          "text": "以为阿宝一直待在附近"
+        },
+        {
+          "id": "B",
+          "text": "以为马上会见到他"
+        },
+        {
+          "id": "C",
+          "text": "以为阿宝已经找到自己"
+        },
+        {
+          "id": "D",
+          "text": "以为再也找不到他了"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "forever 表示永远，表达他曾以为是永久的分别。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "还活着的。注意重音在第二音节。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "alive",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "alive",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘你还活着’里的‘活着’是哪两个音节的形容词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "alive"
+        },
+        {
+          "id": "B",
+          "text": "alone"
+        },
+        {
+          "id": "C",
+          "text": "aware"
+        },
+        {
+          "id": "D",
+          "text": "awake"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "还活着的。注意重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-140300",
+  "series_id": "film-tmdb140300",
+  "series_title_zh": "功夫熊猫3",
+  "series_title_en": "Kung Fu Panda 3",
+  "episode_number": 3,
+  "segment_start_ms": 948375,
+  "segment_end_ms": 1019620,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。李山来到面馆寻找走散的儿子，阿宝也说自己失去了父亲。两个人一开始没有认出来，最后在众人面前相认。选段不含前面的吃饺子比赛。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "record",
+        "surface": "record",
+        "pos": "n.",
+        "meaning_zh": "纪录",
+        "cefr": "A2",
+        "ipa": "/ˈrekɔːd/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "look",
+        "surface": "looking",
+        "pos": "v.",
+        "meaning_zh": "寻找（与 for 搭配）",
+        "cefr": "A1",
+        "ipa": "/lʊk/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "son",
+        "surface": "son",
+        "pos": "n.",
+        "meaning_zh": "儿子",
+        "cefr": "A1",
+        "ipa": "/sʌn/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lost",
+        "pos": "v.",
+        "meaning_zh": "失去；和某人走散",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "ago",
+        "surface": "ago",
+        "pos": "adv.",
+        "meaning_zh": "以前",
+        "cefr": "A1",
+        "ipa": "/əˈɡəʊ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "father",
+        "surface": "father",
+        "pos": "n.",
+        "meaning_zh": "父亲",
+        "cefr": "A1",
+        "ipa": "/ˈfɑːðə/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "sorry",
+        "surface": "sorry",
+        "pos": "adj.",
+        "meaning_zh": "遗憾；难过",
+        "cefr": "A1",
+        "ipa": "/ˈsɒri/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "hope",
+        "surface": "hope",
+        "pos": "v.",
+        "meaning_zh": "希望",
+        "cefr": "A1",
+        "ipa": "/həʊp/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "find",
+        "surface": "find",
+        "pos": "v.",
+        "meaning_zh": "找到",
+        "cefr": "A1",
+        "ipa": "/faɪnd/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "gosh",
+        "surface": "gosh",
+        "pos": "interj.",
+        "meaning_zh": "天哪（非正式）",
+        "cefr": "B1",
+        "ipa": "/ɡɒʃ/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "hug",
+        "surface": "hug",
+        "pos": "n.",
+        "meaning_zh": "拥抱",
+        "cefr": "A2",
+        "ipa": "/hʌɡ/",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "cheer",
+        "surface": "CHEERING",
+        "pos": "v.",
+        "meaning_zh": "欢呼",
+        "cefr": "A2",
+        "ipa": "/tʃɪə/",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "alive",
+        "surface": "alive",
+        "pos": "adj.",
+        "meaning_zh": "仍活着的",
+        "cefr": "A2",
+        "ipa": "/əˈlaɪv/",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "forever",
+        "surface": "forever",
+        "pos": "adv.",
+        "meaning_zh": "永远",
+        "cefr": "A2",
+        "ipa": "/fərˈevə/",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "lotus",
+        "surface": "Lotus",
+        "pos": "n.",
+        "meaning_zh": "莲花（这里是小名）",
+        "cefr": "B2",
+        "ipa": "/ˈləʊtəs/",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "new record",
+        "surface": "a new record",
+        "school_level": "小学",
+        "explanation_zh": "表示新纪录；台词只在问是不是新的纪录。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "look for",
+        "surface": "looking for my son",
+        "school_level": "小学",
+        "explanation_zh": "表示寻找，强调正在找，而不是已经找到。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "many years ago",
+        "surface": "Many years ago",
+        "school_level": "小学",
+        "explanation_zh": "指多年前，与现在区分开。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "good luck to you",
+        "surface": "good luck to you",
+        "school_level": "小学",
+        "explanation_zh": "表示祝某人好运。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "oh my gosh",
+        "surface": "Oh, my gosh",
+        "school_level": "初中",
+        "explanation_zh": "口语感叹，表示很吃惊。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "your old man",
+        "surface": "your old man",
+        "school_level": "拓展",
+        "explanation_zh": "在亲近而非正式的语境里，可指你的爸爸。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "give someone a hug",
+        "surface": "Give your old man a hug",
+        "school_level": "小学",
+        "explanation_zh": "表示拥抱某人；give 后可接人，再接 a hug。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在进行时",
+        "surface": "I'm looking for my son",
+        "school_level": "小学",
+        "explanation_zh": "am＋looking 表示正在进行的寻找。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "不规则动词过去式",
+        "surface": "I lost my father",
+        "school_level": "小学",
+        "explanation_zh": "lost 是 lose 的过去式。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "hope 后接从句",
+        "surface": "I hope you find your son",
+        "school_level": "初中",
+        "explanation_zh": "you find your son 作 hope 的宾语，that 可以省略。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "表示惊讶的宾语从句",
+        "surface": "I can't believe you're alive",
+        "school_level": "初中",
+        "explanation_zh": "you're alive 整体说明不能相信的内容。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "thought 后接过去式",
+        "surface": "I thought I lost you forever",
+        "school_level": "初中",
+        "explanation_zh": "呈现过去曾经相信的情况；现在重逢，说明当时的判断变了。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      }
+    ]
+  }
+}
