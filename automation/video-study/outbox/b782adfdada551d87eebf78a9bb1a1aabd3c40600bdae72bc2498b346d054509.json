@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b782adfdada551d87eebf78a9bb1a1aabd3c40600bdae72bc2498b346d054509",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb140300-ep11",
+      "title_zh": "这一次，师父请阿宝来教",
+      "title_en": "This Time, Shifu Asks Po to Teach",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+      "duration_seconds": 5683,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-140300"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/fvudgmxr.json",
+        "sha256": "abaad5447a284b508d998561788e7538279f4f25b2e76ecc6dbb106c1f6cc6a2",
+        "count": 1737
+      },
+      "zh": {
+        "url": "https://u.pone.rs/fiopwjbe.json",
+        "sha256": "9a577659843761e38956813a32fe153b2a332e5f98438a2070aef10107f90cea",
+        "count": 1737
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b782adfdada551d87eebf78a9bb1a1aabd3c40600bdae72bc2498b346d054509",
+  "course_id": "vs-film-tmdb140300-ep11",
+  "source_sha256": "2b29d354ac2dc16a25d81ed48f3c438ccf689b6d63c251eed388aa2d783c771b",
+  "title_zh": "这一次，师父请阿宝来教",
+  "title_en": "This Time, Shifu Asks Po to Teach",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "disappear",
+      "surface": "disappearing",
+      "pos": "v.",
+      "meaning_zh": "消失",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "petal",
+      "surface": "petals",
+      "pos": "n.",
+      "meaning_zh": "花瓣",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lose",
+      "surface": "lost",
+      "pos": "v.",
+      "meaning_zh": "失去；失散",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "save",
+      "surface": "saved",
+      "pos": "v.",
+      "meaning_zh": "救助；挽救",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hug",
+      "surface": "Hugs",
+      "pos": "n.",
+      "meaning_zh": "拥抱",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "student",
+      "surface": "student",
+      "pos": "n.",
+      "meaning_zh": "学生",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "realm",
+      "surface": "Realm",
+      "pos": "n.",
+      "meaning_zh": "领域；这里指虚构世界",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "teach",
+      "surface": "teach",
+      "pos": "v.",
+      "meaning_zh": "教",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "explanation_zh": "Where did you get that? 用 did 提问过去得到物品的地点，get 保持原形。",
+      "pattern": "Where + did + 主语 + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按最终重逢与师生对话区分词义。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "disappear",
+          "zh": "消失"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "petal",
+          "zh": "花瓣"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "hug",
+          "zh": "拥抱"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "student",
+          "zh": "学生"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝认为是谁救了自己？",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有来到身边支持他的人"
+        },
+        {
+          "id": "B",
+          "text": "只有自己"
+        },
+        {
+          "id": "C",
+          "text": "只有自己的生父"
+        },
+        {
+          "id": "D",
+          "text": "只有龟大师"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 No, you saved me，马上加上 You all did。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "两位父亲重逢时为何提出不要让同样的事再发生？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们不想让阿宝再问问题"
+        },
+        {
+          "id": "B",
+          "text": "他们曾以为失去了阿宝"
+        },
+        {
+          "id": "C",
+          "text": "他们以为他不喜欢拥抱"
+        },
+        {
+          "id": "D",
+          "text": "他们觉得他不适合教学"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "We thought we lost you 解释了刚才的担心。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "树根"
+        },
+        {
+          "id": "B",
+          "text": "面汤"
+        },
+        {
+          "id": "C",
+          "text": "花瓣"
+        },
+        {
+          "id": "D",
+          "text": "斗篷"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "petal 指花瓣。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "petal",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "visitor"
+        },
+        {
+          "id": "B",
+          "text": "master"
+        },
+        {
+          "id": "C",
+          "text": "friend"
+        },
+        {
+          "id": "D",
+          "text": "student"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "师父开始说的是 The student has truly become…。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The student has truly\nbecome the tea...",
+        "answer": "student",
+        "start_char": 4,
+        "end_char": 11
+      },
+      "clip": {
+        "start_ms": 4861284,
+        "end_ms": 4864243
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "teach"
+        },
+        {
+          "id": "B",
+          "text": "follow"
+        },
+        {
+          "id": "C",
+          "text": "call"
+        },
+        {
+          "id": "D",
+          "text": "find"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "师父现在询问阿宝能否教自己。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Can you teach me?",
+        "answer": "teach",
+        "start_char": 8,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 4877996,
+        "end_ms": 4879911
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "阿宝说那件东西来自哪里？",
+      "options": [
+        {
+          "id": "A",
+          "text": "熊猫村的礼品店"
+        },
+        {
+          "id": "B",
+          "text": "龟大师在灵界给了他"
+        },
+        {
+          "id": "C",
+          "text": "面馆里偷偷拿的"
+        },
+        {
+          "id": "D",
+          "text": "父亲出发时给的"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "阿宝说 Oogway gave it to me in the Spirit Realm。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00013",
+        "cue_00014"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "You all did 中 did 代替什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "替阿宝找到一位师父"
+        },
+        {
+          "id": "B",
+          "text": "教阿宝学习"
+        },
+        {
+          "id": "C",
+          "text": "救了阿宝"
+        },
+        {
+          "id": "D",
+          "text": "给阿宝一件礼物"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "did 代替上一句的 saved me。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "最后是谁请求对方来教自己？",
+      "options": [
+        {
+          "id": "A",
+          "text": "李山请平先生教下厨"
+        },
+        {
+          "id": "B",
+          "text": "村民请龟大师教写字"
+        },
+        {
+          "id": "C",
+          "text": "阿宝请师父继续教同一课"
+        },
+        {
+          "id": "D",
+          "text": "师父请阿宝来教他"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "结尾 Can you teach me? 是师父向阿宝询问，呼应开头的学习主题。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017",
+        "cue_00018",
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "教。注意结尾辅音 /tʃ/。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "teach",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "teach",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "Can you ___ me? 里‘教’的动词是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "teach"
+        },
+        {
+          "id": "B",
+          "text": "touch"
+        },
+        {
+          "id": "C",
+          "text": "taste"
+        },
+        {
+          "id": "D",
+          "text": "talk"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "教。注意结尾辅音 /tʃ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-140300",
+  "series_id": "film-tmdb140300",
+  "series_title_zh": "功夫熊猫3",
+  "series_title_en": "Kung Fu Panda 3",
+  "episode_number": 11,
+  "segment_start_ms": 4837072,
+  "segment_end_ms": 4879911,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝回到家人与村民面前，把成功归功于大家。师父认可他的成长，并问阿宝能不能教自己，把‘大师仍能学习’的开场主题带回结尾。选段止于邀请，未纳入后续表演。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "son",
+        "surface": "Son",
+        "pos": "n.",
+        "meaning_zh": "儿子",
+        "cefr": "A1",
+        "ipa": "/sʌn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "disappear",
+        "surface": "disappearing",
+        "pos": "v.",
+        "meaning_zh": "消失",
+        "cefr": "A2",
+        "ipa": "/ˌdɪsəˈpɪə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "petal",
+        "surface": "petals",
+        "pos": "n.",
+        "meaning_zh": "花瓣",
+        "cefr": "B2",
+        "ipa": "/ˈpetəl/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "think",
+        "surface": "thought",
+        "pos": "v.",
+        "meaning_zh": "以为；认为",
+        "cefr": "A1",
+        "ipa": "/θɪŋk/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lost",
+        "pos": "v.",
+        "meaning_zh": "失去；失散",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "save",
+        "surface": "saved",
+        "pos": "v.",
+        "meaning_zh": "救助；挽救",
+        "cefr": "A2",
+        "ipa": "/seɪv/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "hug",
+        "surface": "Hugs",
+        "pos": "n.",
+        "meaning_zh": "拥抱",
+        "cefr": "A2",
+        "ipa": "/hʌɡ/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "student",
+        "surface": "student",
+        "pos": "n.",
+        "meaning_zh": "学生",
+        "cefr": "A1",
+        "ipa": "/ˈstjuːdənt/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "truly",
+        "surface": "truly",
+        "pos": "adv.",
+        "meaning_zh": "真正地；确实",
+        "cefr": "B1",
+        "ipa": "/ˈtruːli/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "become",
+        "surface": "become",
+        "pos": "v.",
+        "meaning_zh": "成为",
+        "cefr": "A1",
+        "ipa": "/bɪˈkʌm/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "give",
+        "surface": "gave",
+        "pos": "v.",
+        "meaning_zh": "给",
+        "cefr": "A1",
+        "ipa": "/ɡɪv/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "realm",
+        "surface": "Realm",
+        "pos": "n.",
+        "meaning_zh": "领域；这里指虚构世界",
+        "cefr": "C1",
+        "ipa": "/relm/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "master",
+        "surface": "mastered",
+        "pos": "v.",
+        "meaning_zh": "真正掌握",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːstə/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "teach",
+        "surface": "teach",
+        "pos": "v.",
+        "meaning_zh": "教",
+        "cefr": "A1",
+        "ipa": "/tiːtʃ/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "ever again",
+        "surface": "ever again",
+        "school_level": "初中",
+        "explanation_zh": "表示今后再也；与 don't 连用强调不希望再发生。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "come on over",
+        "surface": "come on over here",
+        "school_level": "小学",
+        "explanation_zh": "招呼别人到自己这边来。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "where did you get",
+        "surface": "Where did you get that",
+        "school_level": "小学",
+        "explanation_zh": "问某物从哪里得到；在这里是师父询问阿宝带回的东西。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "of course",
+        "surface": "Of course you did",
+        "school_level": "初中",
+        "explanation_zh": "表示说话人并不意外，肯定对方刚才说过的事。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Don't you＋动词原形",
+        "surface": "Don't you go disappearing",
+        "school_level": "高中",
+        "explanation_zh": "把 you 放在 Don't 后以加强语气，表达担心而不是普通的疑问。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "did 代替上一句谓语",
+        "surface": "You all did",
+        "school_level": "初中",
+        "explanation_zh": "did 替代 saved me，all 强调不是只靠一人。",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "surface": "has truly become",
+        "school_level": "高中",
+        "explanation_zh": "has＋become 表示到现在确实发生了身份转变。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "can 发出请求",
+        "surface": "Can you teach me",
+        "school_level": "小学",
+        "explanation_zh": "Can you＋动词原形可请对方做事，语气自然。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ]
+  }
+}
