@@ -1,0 +1,33 @@
+{
+  "contentId": "C0013596",
+  "seriesId": "little-fox-nero-the-talking-dog-fs0183",
+  "episodeNumber": 12,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-15T09:17:45.146Z",
+  "status": "video_supplemented_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 16,
+      "latestEpisode": {
+        "episodeId": 16,
+        "title": "The Bear's Roar",
+        "contentId": "C0013600"
+      },
+      "targetExists": true,
+      "matchingEntries": [
+        {
+          "episodeId": 12,
+          "title": "Fighting Dr. Shady",
+          "contentId": "C0013596"
+        }
+      ]
+    },
+    {
+      "name": "user_authorized_video_only",
+      "changedObjects": 1,
+      "backup": "data/__littlefox-sync/backups/video-supplement-C0013596-2026-12-15T09-17-45-556Z/little-fox-nero-the-talking-dog-fs0183/episodes.json"
+    }
+  ]
+}
