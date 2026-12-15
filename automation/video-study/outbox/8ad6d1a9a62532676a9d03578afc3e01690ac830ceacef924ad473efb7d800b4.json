@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "8ad6d1a9a62532676a9d03578afc3e01690ac830ceacef924ad473efb7d800b4",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1297842-ep15",
+      "title_zh": "奖杯带回家，球队也留下了",
+      "title_en": "The Trophy Comes Home, and the Team Stays",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "duration_seconds": 5980,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1297842"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgkwekiq.json",
+        "sha256": "d45db34c3c7ea47dac50dd1849ad429f64d513cfa568f4d24d8766a74291eea8",
+        "count": 2383
+      },
+      "zh": {
+        "url": "https://u.pone.rs/gpcmrshi.json",
+        "sha256": "ece58d1b95265759470f067be700cc602acb36889e36e0b663ee0b55e1a55d22",
+        "count": 2383
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "8ad6d1a9a62532676a9d03578afc3e01690ac830ceacef924ad473efb7d800b4",
+  "course_id": "vs-film-tmdb1297842-ep15",
+  "source_sha256": "b584e6dd077fe3c39dc43ec930f7b5951ce8c3e8b5db9d7482d9be9e9fbf43fa",
+  "title_zh": "奖杯带回家，球队也留下了",
+  "title_en": "The Trophy Comes Home, and the Team Stays",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "bring",
+      "surface": "brought",
+      "pos": "v.",
+      "meaning_zh": "带来；过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "home",
+      "surface": "home",
+      "pos": "adv.",
+      "meaning_zh": "回家；bring home 表带回家",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "take",
+      "surface": "take",
+      "pos": "v.",
+      "meaning_zh": "拿；取走",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "champion",
+      "surface": "champions",
+      "pos": "n.",
+      "meaning_zh": "冠军",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "forever",
+      "surface": "forever",
+      "pos": "adv.",
+      "meaning_zh": "永远；一直（片中强调自豪）",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stay",
+      "surface": "staying",
+      "pos": "v.",
+      "meaning_zh": "留下；继续待在原来的地方",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "owner",
+      "surface": "owner",
+      "pos": "n.",
+      "meaning_zh": "所有者；球队老板",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "brought 表已经带回来了。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "will 表说话人对未来的肯定宣言。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分冠军、永远、留下与拥有者。",
+      "word_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w04",
+          "en": "champion",
+          "zh": "冠军"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "forever",
+          "zh": "永远；一直（片中强调自豪）"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "stay",
+          "zh": "留下；继续待在原来的地方"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "owner",
+          "zh": "所有者；球队老板"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "威尔宣布球队给家乡带回了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "利爪奖杯"
+        },
+        {
+          "id": "B",
+          "text": "新的赛程表"
+        },
+        {
+          "id": "C",
+          "text": "更多训练服"
+        },
+        {
+          "id": "D",
+          "text": "外地球迷送来的食品"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它说 We brought the Claw home。",
+      "word_ids": [
+        "w01",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "莫多说荆棘队接下来将去哪里？",
+      "options": [
+        {
+          "id": "A",
+          "text": "迁往球场之外"
+        },
+        {
+          "id": "B",
+          "text": "留在藤蔓城"
+        },
+        {
+          "id": "C",
+          "text": "去另一个国家"
+        },
+        {
+          "id": "D",
+          "text": "回到他自己的村子"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它宣布 Thorns staying in Vineland。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "队员"
+        },
+        {
+          "id": "B",
+          "text": "冠军"
+        },
+        {
+          "id": "C",
+          "text": "所有者"
+        },
+        {
+          "id": "D",
+          "text": "观众"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "team owner 是拥有球队的人。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "owner",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "trophy"
+        },
+        {
+          "id": "B",
+          "text": "game"
+        },
+        {
+          "id": "C",
+          "text": "league"
+        },
+        {
+          "id": "D",
+          "text": "home"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他们把利爪奖杯带回家。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We brought the Claw home!",
+        "answer": "home",
+        "start_char": 20,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 5490861,
+        "end_ms": 5494364
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "champions"
+        },
+        {
+          "id": "B",
+          "text": "heroes"
+        },
+        {
+          "id": "C",
+          "text": "winners"
+        },
+        {
+          "id": "D",
+          "text": "stars"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这座城会永远记得自己的冠军。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Vineland will be\nchampions forever!",
+        "answer": "champions",
+        "start_char": 17,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 5515761,
+        "end_ms": 5518972
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "为什么威尔先说 even if？",
+      "options": [
+        {
+          "id": "A",
+          "text": "确定球队已离开"
+        },
+        {
+          "id": "B",
+          "text": "即便担心球队可能离开，已获的荣誉不会变"
+        },
+        {
+          "id": "C",
+          "text": "不知道比赛有没有开场"
+        },
+        {
+          "id": "D",
+          "text": "忘了队伍来自哪里"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它假设最坏变化，仍强调奖杯与荣誉无法夺去。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "这段结束前，莫多说自己是什么身份？",
+      "options": [
+        {
+          "id": "A",
+          "text": "出场裁判"
+        },
+        {
+          "id": "B",
+          "text": "队员教练"
+        },
+        {
+          "id": "C",
+          "text": "新的球队老板"
+        },
+        {
+          "id": "D",
+          "text": "负责带奖杯的人"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "它说 Modo is team owner。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Vineland will be champions forever 更像什么话？",
+      "options": [
+        {
+          "id": "A",
+          "text": "下赛季的具体比赛规则"
+        },
+        {
+          "id": "B",
+          "text": "询问奖杯材料的问题"
+        },
+        {
+          "id": "C",
+          "text": "对对手发出的邀请"
+        },
+        {
+          "id": "D",
+          "text": "庆祝夺冠并表达城市的长久自豪"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "forever 带强烈庆祝语气，不是在保证以后每一季都赢。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "冠军；重音在第一音节。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "champion",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "champion",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词指赢下比赛的冠军？",
+      "options": [
+        {
+          "id": "A",
+          "text": "champion"
+        },
+        {
+          "id": "B",
+          "text": "championship"
+        },
+        {
+          "id": "C",
+          "text": "companion"
+        },
+        {
+          "id": "D",
+          "text": "campaign"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "冠军；重音在第一音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1297842",
+  "series_id": "film-tmdb1297842",
+  "series_title_zh": "奇迹梦之队",
+  "series_title_en": "GOAT",
+  "episode_number": 15,
+  "segment_start_ms": 5490861,
+  "segment_end_ms": 5534613,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。荆棘队夺得奖杯，威尔告诉球迷这座城仍可为冠军自豪。随后莫多宣布球队将留在藤蔓城。选段到消息宣布为止，不包括之后的牌局或解释方式。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "bring",
+        "surface": "brought",
+        "pos": "v.",
+        "meaning_zh": "带来；过去式",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "home",
+        "surface": "home",
+        "pos": "adv.",
+        "meaning_zh": "回家；bring home 表带回家",
+        "cefr": "A1",
+        "ipa": "/həʊm/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "anymore",
+        "surface": "anymore",
+        "pos": "adv.",
+        "meaning_zh": "再；不再，常用于否定句末",
+        "cefr": "A2",
+        "ipa": "/ˌeniˈmɔː/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "take",
+        "surface": "take",
+        "pos": "v.",
+        "meaning_zh": "拿；取走",
+        "cefr": "A1",
+        "ipa": "/teɪk/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "away",
+        "surface": "away",
+        "pos": "adv.",
+        "meaning_zh": "离开；take away 指拿走",
+        "cefr": "A1",
+        "ipa": "/əˈweɪ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "champion",
+        "surface": "champions",
+        "pos": "n.",
+        "meaning_zh": "冠军",
+        "cefr": "A2",
+        "ipa": "/ˈtʃæmpiən/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "forever",
+        "surface": "forever",
+        "pos": "adv.",
+        "meaning_zh": "永远；一直（片中强调自豪）",
+        "cefr": "A2",
+        "ipa": "/fərˈevə/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "stay",
+        "surface": "staying",
+        "pos": "v.",
+        "meaning_zh": "留下；继续待在原来的地方",
+        "cefr": "A1",
+        "ipa": "/steɪ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "owner",
+        "surface": "owner",
+        "pos": "n.",
+        "meaning_zh": "所有者；球队老板",
+        "cefr": "A2",
+        "ipa": "/ˈəʊnə/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "bring the Claw home",
+        "surface": "brought the Claw home",
+        "school_level": "初中",
+        "explanation_zh": "把利爪奖杯带回家乡，即球队获得冠军。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "even if",
+        "surface": "even if the Thorns don't have a home",
+        "school_level": "初中",
+        "explanation_zh": "即使某个不好的情况发生，也不改变后面的主张。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "take away from someone",
+        "surface": "take this Claw away from us",
+        "school_level": "初中",
+        "explanation_zh": "从某人手中夺走；此处还比喻谁也夺不走已经取得的成就。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "champions forever",
+        "surface": "champions forever",
+        "school_level": "初中",
+        "explanation_zh": "永远是冠军；带庆祝语气，表这一段冠军故事长存。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "something to say",
+        "surface": "something to say",
+        "school_level": "小学",
+        "explanation_zh": "有话要说。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "stay in",
+        "surface": "staying in Vineland",
+        "school_level": "小学",
+        "explanation_zh": "留在藤蔓城。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "brought 是 bring 的过去式",
+        "surface": "We brought the Claw home",
+        "school_level": "小学",
+        "explanation_zh": "比赛已结束，用 brought 回顾夺杯。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "even if 表让步",
+        "surface": "even if the Thorns don't have a home in Vineland anymore",
+        "school_level": "初中",
+        "explanation_zh": "即使球队不再在本地，夺冠成就本身也不会改变。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "no one 表否定任何人",
+        "surface": "no one can take this Claw away from us",
+        "school_level": "初中",
+        "explanation_zh": "no one 已经是否定主语，谓语 can 不再额外加 not。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "will 表对未来的宣言",
+        "surface": "Vineland will be champions forever",
+        "school_level": "小学",
+        "explanation_zh": "will be 在庆典里强调将来仍保有这份冠军荣誉。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
