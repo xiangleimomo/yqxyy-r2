@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "df37880c3e76b874c113f565b4b349d9fc828426be870be59dda0730c26a12eb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb404368-ep06",
+      "title_zh": "同一个赛车世界，两种感受",
+      "title_en": "The Same Racing Game, Two Very Different Reactions",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/iVCrhBcpDaHGvv7CLYbK6PuXZo1.jpg",
+      "duration_seconds": 6747,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-404368"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/tzqgrhkd.json",
+        "sha256": "5d492f441d8e4d81a66e1d8256daad140d970610f68cd16bbb5185abf304fec6",
+        "count": 2459
+      },
+      "zh": {
+        "url": "https://u.pone.rs/firccflp.json",
+        "sha256": "cde9e3e4e65f6f59ac8dcfcbf3a3e20f060edf8a1d5c9d7bda966ff12dd341bc",
+        "count": 2459
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "df37880c3e76b874c113f565b4b349d9fc828426be870be59dda0730c26a12eb",
+  "course_id": "vs-film-tmdb404368-ep06",
+  "source_sha256": "e8ceae469cadd62863da0a4221b0281bb821e180ddf2013dd4434ba8b84e9f8c",
+  "title_zh": "同一个赛车世界，两种感受",
+  "title_en": "The Same Racing Game, Two Very Different Reactions",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "scary",
+      "surface": "scary",
+      "pos": "adj.",
+      "meaning_zh": "吓人的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "exciting",
+      "surface": "exciting",
+      "pos": "adj.",
+      "meaning_zh": "令人兴奋的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "cool",
+      "surface": "coolest",
+      "pos": "adj.",
+      "meaning_zh": "很酷的；最酷是 coolest",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "next-level",
+      "surface": "next-level",
+      "pos": "adj.",
+      "meaning_zh": "高出一档的；特别出色的（口语）",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hair",
+      "surface": "hair",
+      "pos": "n.",
+      "meaning_zh": "头发；发型",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "trust",
+      "surface": "trust",
+      "pos": "v.",
+      "meaning_zh": "信任",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "coolest 是 cool 的最高级。",
+      "pattern": "the + 形容词最高级 + 名词"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "explanation_zh": "what to do 和 where to go 说明行动或地点。",
+      "pattern": "疑问词 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "注意两个人用不同形容词描述同一个游戏。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "scary",
+          "zh": "吓人的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "exciting",
+          "zh": "令人兴奋的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "hair",
+          "zh": "头发；发型"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "trust",
+          "zh": "信任"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "拉尔夫首先怎样描述那个赛车世界？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让人害怕"
+        },
+        {
+          "id": "B",
+          "text": "平静"
+        },
+        {
+          "id": "C",
+          "text": "普通"
+        },
+        {
+          "id": "D",
+          "text": "熟悉"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他评价 that place was scary。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "云妮洛普怎样看待同一段经历？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她认为没有任何趣味"
+        },
+        {
+          "id": "B",
+          "text": "她觉得很刺激、令人兴奋"
+        },
+        {
+          "id": "C",
+          "text": "她认为太容易了，不值得玩"
+        },
+        {
+          "id": "D",
+          "text": "她和拉尔夫一样只想离开"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 It was so exciting，随后还称游戏 next-level。",
+      "word_ids": [
+        "w02",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "担忧"
+        },
+        {
+          "id": "B",
+          "text": "追赶"
+        },
+        {
+          "id": "C",
+          "text": "信任"
+        },
+        {
+          "id": "D",
+          "text": "改写"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这里 trust 是信任某人。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "trust",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "people"
+        },
+        {
+          "id": "B",
+          "text": "story"
+        },
+        {
+          "id": "C",
+          "text": "teacher"
+        },
+        {
+          "id": "D",
+          "text": "person"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "云妮洛普在夸闪姐是对方见过最酷的人。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "that Shank lady wasn't the\ncoolest person you ever met?",
+        "answer": "person",
+        "start_char": 35,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 2510680,
+        "end_ms": 2513640
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "hair"
+        },
+        {
+          "id": "B",
+          "text": "voice"
+        },
+        {
+          "id": "C",
+          "text": "work"
+        },
+        {
+          "id": "D",
+          "text": "name"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "拉尔夫以为朋友是在说自己的头发不酷。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Wait a minute, are you saying\nmy hair isn't cool?",
+        "answer": "hair",
+        "start_char": 33,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 2520960,
+        "end_ms": 2522960
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "云妮洛普说这个新游戏在哪一点上给她自由？",
+      "options": [
+        {
+          "id": "A",
+          "text": "每天有固定时间表"
+        },
+        {
+          "id": "B",
+          "text": "没有人规定她做什么或去哪里"
+        },
+        {
+          "id": "C",
+          "text": "只能听一位新老师的话"
+        },
+        {
+          "id": "D",
+          "text": "必须按照旧路线完成任务"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "what to do or where to go 指做什么与去哪儿两件事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "the coolest person 是怎样构成的比较？",
+      "options": [
+        {
+          "id": "A",
+          "text": "用 cool 的原形"
+        },
+        {
+          "id": "B",
+          "text": "用 cool 的比较级"
+        },
+        {
+          "id": "C",
+          "text": "用 cool 的最高级"
+        },
+        {
+          "id": "D",
+          "text": "不表示比较"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "coolest 是最高级。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Well, I do 的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "我也不认识她"
+        },
+        {
+          "id": "B",
+          "text": "我也反对继续走"
+        },
+        {
+          "id": "C",
+          "text": "我会回去找原来的任务"
+        },
+        {
+          "id": "D",
+          "text": "我相信闪姐"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "do 替代上一句的 trust，和拉尔夫不信任的态度正相反。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00019",
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "令人兴奋的。重音在第二音节。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "exciting",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "exciting",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "想说‘那场游戏太刺激了’，可用哪个形容词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "exciting"
+        },
+        {
+          "id": "B",
+          "text": "excited"
+        },
+        {
+          "id": "C",
+          "text": "existing"
+        },
+        {
+          "id": "D",
+          "text": "expensive"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "令人兴奋的。重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-404368",
+  "series_id": "film-tmdb404368",
+  "series_title_zh": "无敌破坏王2：大闹互联网",
+  "series_title_en": "Ralph Breaks the Internet",
+  "episode_number": 6,
+  "segment_start_ms": 2498640,
+  "segment_end_ms": 2546120,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。离开赛车场后，拉尔夫觉得刚才很吓人，云妮洛普却找到从未有过的自由和乐趣。两人就应不应该相信新认识的闪姐意见不同。选段不含追逐或驾驶动作。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "scary",
+        "surface": "scary",
+        "pos": "adj.",
+        "meaning_zh": "吓人的",
+        "cefr": "A2",
+        "ipa": "/ˈskeəri/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "exciting",
+        "surface": "exciting",
+        "pos": "adj.",
+        "meaning_zh": "令人兴奋的",
+        "cefr": "A1",
+        "ipa": "/ɪkˈsaɪtɪŋ/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "smile",
+        "surface": "smile",
+        "pos": "v.",
+        "meaning_zh": "微笑",
+        "cefr": "A1",
+        "ipa": "/smaɪl/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "clench",
+        "surface": "clench",
+        "pos": "v.",
+        "meaning_zh": "紧紧夹住或握紧",
+        "cefr": "C1",
+        "ipa": "/klentʃ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "honestly",
+        "surface": "honestly",
+        "pos": "adv.",
+        "meaning_zh": "真的；说实话",
+        "cefr": "B1",
+        "ipa": "/ˈɒnɪstli/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "cool",
+        "surface": "coolest",
+        "pos": "adj.",
+        "meaning_zh": "很酷的；最酷是 coolest",
+        "cefr": "A2",
+        "ipa": "/kuːl/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "meet",
+        "surface": "met",
+        "pos": "v.",
+        "meaning_zh": "遇见",
+        "cefr": "A1",
+        "ipa": "/miːt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "drive",
+        "surface": "drives",
+        "pos": "v.",
+        "meaning_zh": "驾驶",
+        "cefr": "A1",
+        "ipa": "/draɪv/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "hair",
+        "surface": "hair",
+        "pos": "n.",
+        "meaning_zh": "头发；发型",
+        "cefr": "A1",
+        "ipa": "/heə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "next-level",
+        "surface": "next-level",
+        "pos": "adj.",
+        "meaning_zh": "高出一档的；特别出色的（口语）",
+        "cefr": "C1",
+        "ipa": "/ˌnekst ˈlevəl/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "loot",
+        "surface": "loot",
+        "pos": "n.",
+        "meaning_zh": "游戏中的可收集道具或战利品",
+        "cefr": "B2",
+        "ipa": "/luːt/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "trust",
+        "surface": "trust",
+        "pos": "v.",
+        "meaning_zh": "信任",
+        "cefr": "A2",
+        "ipa": "/trʌst/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "bit",
+        "surface": "bit",
+        "pos": "n.",
+        "meaning_zh": "小量；一点",
+        "cefr": "A2",
+        "ipa": "/bɪt/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "come on",
+        "surface": "come on",
+        "school_level": "小学",
+        "explanation_zh": "在这里表示不认同或请对方认真听，不是单纯叫对方跟上。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "name one thing about …",
+        "surface": "Name one cool thing about her",
+        "school_level": "初中",
+        "explanation_zh": "要求说出关于某人的一个理由或例子。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "wait a minute",
+        "surface": "Wait a minute",
+        "school_level": "小学",
+        "explanation_zh": "表示等等，让说话人暂停思考或反驳。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "tell someone what to do",
+        "surface": "telling you what to do",
+        "school_level": "初中",
+        "explanation_zh": "告诉某人该做什么；这里对应云妮洛普在新游戏里感到自由。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "be supposed to",
+        "surface": "we're supposed to see",
+        "school_level": "初中",
+        "explanation_zh": "按照安排应该做某事。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "not … one bit",
+        "surface": "don't trust that Shank one bit",
+        "school_level": "初中",
+        "explanation_zh": "加强否定语气，表示一点也不。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "the＋最高级＋定语从句",
+        "surface": "the coolest person you ever met",
+        "school_level": "高中",
+        "explanation_zh": "coolest 是最高级，you ever met 限定‘你遇见的人’。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "tell＋宾语＋疑问词不定式",
+        "surface": "what to do or where to go",
+        "school_level": "高中",
+        "explanation_zh": "what to do 与 where to go 并列，表示做什么或去哪里。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "do替代上一句动词",
+        "surface": "Well, I do",
+        "school_level": "初中",
+        "explanation_zh": "do 代表 trust；云妮洛普用肯定回应拉尔夫的不信任。",
+        "cue_ids": [
+          "cue_00019",
+          "cue_00020"
+        ]
+      }
+    ]
+  }
+}
