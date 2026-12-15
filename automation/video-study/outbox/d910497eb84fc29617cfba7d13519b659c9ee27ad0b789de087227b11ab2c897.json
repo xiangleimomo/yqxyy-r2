@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d910497eb84fc29617cfba7d13519b659c9ee27ad0b789de087227b11ab2c897",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1327819-ep06",
+      "title_zh": "欢迎新朋友：池塘第一条规矩",
+      "title_en": "Welcome to the Pond: Learn Someone’s Name",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "duration_seconds": 6191,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1327819"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qxvuebjm.json",
+        "sha256": "cf2eb9fc33e7ad21251b0eaefec1029f59215f0915861e6811440998d201d5bf",
+        "count": 1612
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqntwaxm.json",
+        "sha256": "754c93114e43d0a23f1ccb7afc0650b08c8047f3ac9a12ccd7179329b3bfd905",
+        "count": 1612
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d910497eb84fc29617cfba7d13519b659c9ee27ad0b789de087227b11ab2c897",
+  "course_id": "vs-film-tmdb1327819-ep06",
+  "source_sha256": "4931b13517a56179db4e782ee325599f2aef23070281130c186dfcd89e69ce02",
+  "title_zh": "欢迎新朋友：池塘第一条规矩",
+  "title_en": "Welcome to the Pond: Learn Someone’s Name",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "welcome",
+      "surface": "welcome",
+      "pos": "v.",
+      "meaning_zh": "欢迎",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "room",
+      "surface": "room",
+      "pos": "n.",
+      "meaning_zh": "空位；容纳更多成员的空间",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "tour",
+      "surface": "tour",
+      "pos": "n.",
+      "meaning_zh": "参观；转一圈",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "pond",
+      "surface": "pond",
+      "pos": "n.",
+      "meaning_zh": "池塘",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "rule",
+      "surface": "rules",
+      "pos": "n.",
+      "meaning_zh": "规矩；共同约定",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stranger",
+      "surface": "stranger",
+      "pos": "n.",
+      "meaning_zh": "陌生人",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hard",
+      "surface": "harder",
+      "pos": "adj.",
+      "meaning_zh": "更难的；比较级",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "name",
+      "surface": "name",
+      "pos": "n.",
+      "meaning_zh": "名字",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "这里 There's 表任何时候都能再接纳一位。",
+      "pattern": "There is + 名词"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "harder 是 hard 的比较级，表示更难。",
+      "pattern": "hard → harder"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对参观、池塘、规则和陌生人。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "tour",
+          "zh": "参观；转一圈"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "pond",
+          "zh": "池塘"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "rule",
+          "zh": "规矩；共同约定"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "stranger",
+          "zh": "陌生人"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "乔治先请池塘居民怎么对待梅宝？",
+      "options": [
+        {
+          "id": "A",
+          "text": "欢迎她"
+        },
+        {
+          "id": "B",
+          "text": "把她送回原处"
+        },
+        {
+          "id": "C",
+          "text": "不要介绍名字"
+        },
+        {
+          "id": "D",
+          "text": "让她自己离开"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "乔治说 Let's welcome Mabel。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "为什么池塘居民需要定规矩？",
+      "options": [
+        {
+          "id": "A",
+          "text": "鱼很多所以不能介绍自己"
+        },
+        {
+          "id": "B",
+          "text": "许多动物分享同一个小池塘"
+        },
+        {
+          "id": "C",
+          "text": "动物们都要搬出去住"
+        },
+        {
+          "id": "D",
+          "text": "梅宝要卖自己的空地"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "很多动物住在一个小地方，规则帮助大家在一起生活。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "朋友"
+        },
+        {
+          "id": "B",
+          "text": "来宾"
+        },
+        {
+          "id": "C",
+          "text": "陌生人"
+        },
+        {
+          "id": "D",
+          "text": "邻居"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "stranger 是还不认识的人。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "stranger",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fish"
+        },
+        {
+          "id": "B",
+          "text": "sun"
+        },
+        {
+          "id": "C",
+          "text": "trees"
+        },
+        {
+          "id": "D",
+          "text": "room"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "乔治说总能再接纳一个人。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "There's always room for one more.",
+        "answer": "room",
+        "start_char": 15,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 1794208,
+        "end_ms": 1796500
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "stranger"
+        },
+        {
+          "id": "B",
+          "text": "teacher"
+        },
+        {
+          "id": "C",
+          "text": "farmer"
+        },
+        {
+          "id": "D",
+          "text": "helper"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "第一条规矩是别做完全不认识大家的陌生人。",
+      "word_ids": [
+        "w06",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Pond rule number one, don't be a stranger.",
+        "answer": "stranger",
+        "start_char": 33,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 1810125,
+        "end_ms": 1812457
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "乔治为什么觉得知道别人的名字有帮助？",
+      "options": [
+        {
+          "id": "A",
+          "text": "认识后会更容易争抢地方"
+        },
+        {
+          "id": "B",
+          "text": "认识后不那么容易冲对方发火"
+        },
+        {
+          "id": "C",
+          "text": "这样能在池塘免费买东西"
+        },
+        {
+          "id": "D",
+          "text": "这样每个人都不用学习规矩"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说认识一个人的名字之后，要对那人生气反而没那么容易。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "always room for one more 在场景里表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不接受一个新成员"
+        },
+        {
+          "id": "B",
+          "text": "池塘最多只能住一只动物"
+        },
+        {
+          "id": "C",
+          "text": "还有空间欢迎另一位伙伴"
+        },
+        {
+          "id": "D",
+          "text": "必须再盖一间房间"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "room 这里不是一间房，而是表示还有容纳空间。",
+      "word_ids": [
+        "w02",
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "乔治用 Looking good, Ron 实际示范了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "对动物讲新的数学题"
+        },
+        {
+          "id": "B",
+          "text": "请别人不要开口说话"
+        },
+        {
+          "id": "C",
+          "text": "让梅宝尝试变成别的动物"
+        },
+        {
+          "id": "D",
+          "text": "主动叫出名字，友好打招呼"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "它刚讲了别当陌生人，马上叫出罗恩的名字来问候。",
+      "word_ids": [
+        "w08",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "欢迎；第一音节读重。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "welcome",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "welcome",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词可表示欢迎新伙伴？",
+      "options": [
+        {
+          "id": "A",
+          "text": "welcome"
+        },
+        {
+          "id": "B",
+          "text": "weather"
+        },
+        {
+          "id": "C",
+          "text": "weekend"
+        },
+        {
+          "id": "D",
+          "text": "wellness"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "欢迎；第一音节读重。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1327819",
+  "series_id": "film-tmdb1327819",
+  "series_title_zh": "河狸变身计划",
+  "series_title_en": "Hoppers",
+  "episode_number": 6,
+  "segment_start_ms": 1789500,
+  "segment_end_ms": 1816957,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。乔治接待梅宝，带她认识池塘里的伙伴。动物很多，大家制定了规则来相处。第一条是认识别人，而不是继续做陌生人。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "clear",
+        "surface": "clearing",
+        "pos": "v.",
+        "meaning_zh": "清掉；这里指清空接下来的安排",
+        "cefr": "B1",
+        "ipa": "/klɪə/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "rest",
+        "surface": "rest",
+        "pos": "n.",
+        "meaning_zh": "剩余部分",
+        "cefr": "A2",
+        "ipa": "/rest/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "welcome",
+        "surface": "welcome",
+        "pos": "v.",
+        "meaning_zh": "欢迎",
+        "cefr": "A1",
+        "ipa": "/ˈwelkəm/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "room",
+        "surface": "room",
+        "pos": "n.",
+        "meaning_zh": "空位；容纳更多成员的空间",
+        "cefr": "A1",
+        "ipa": "/ruːm/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "tour",
+        "surface": "tour",
+        "pos": "n.",
+        "meaning_zh": "参观；转一圈",
+        "cefr": "A2",
+        "ipa": "/tʊə/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "animal",
+        "surface": "animals",
+        "pos": "n.",
+        "meaning_zh": "动物",
+        "cefr": "A1",
+        "ipa": "/ˈænɪməl/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "pond",
+        "surface": "pond",
+        "pos": "n.",
+        "meaning_zh": "池塘",
+        "cefr": "A2",
+        "ipa": "/pɒnd/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "rule",
+        "surface": "rules",
+        "pos": "n.",
+        "meaning_zh": "规矩；共同约定",
+        "cefr": "A2",
+        "ipa": "/ruːl/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "stranger",
+        "surface": "stranger",
+        "pos": "n.",
+        "meaning_zh": "陌生人",
+        "cefr": "A2",
+        "ipa": "/ˈstreɪndʒə/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "hard",
+        "surface": "harder",
+        "pos": "adj.",
+        "meaning_zh": "更难的；比较级",
+        "cefr": "A1",
+        "ipa": "/hɑːd/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "someone",
+        "surface": "someone",
+        "pos": "pron.",
+        "meaning_zh": "某个人；有人",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmwʌn/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "name",
+        "surface": "name",
+        "pos": "n.",
+        "meaning_zh": "名字",
+        "cefr": "A1",
+        "ipa": "/neɪm/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "the rest of the day",
+        "surface": "the rest of the day",
+        "school_level": "小学",
+        "explanation_zh": "今天剩下的时间。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "room for one more",
+        "surface": "room for one more",
+        "school_level": "初中",
+        "explanation_zh": "总能再接纳一个人，不具体指一间额外的房间。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "take the tour",
+        "surface": "take the tour",
+        "school_level": "小学",
+        "explanation_zh": "跟着参观去看看。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "make it work",
+        "surface": "make it work",
+        "school_level": "初中",
+        "explanation_zh": "设法让集体安排运行得好。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "don't be a stranger",
+        "surface": "don't be a stranger",
+        "school_level": "初中",
+        "explanation_zh": "别把自己当陌生人，主动打招呼、认识人。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "be mad at someone",
+        "surface": "be mad at someone",
+        "school_level": "小学",
+        "explanation_zh": "对某个人生气。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "let's 表邀请大家做同一件事",
+        "surface": "Let's welcome Mabel",
+        "school_level": "小学",
+        "explanation_zh": "把 welcome 放原形，提议大家欢迎梅宝。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "there's 表有位置",
+        "surface": "There's always room for one more",
+        "school_level": "小学",
+        "explanation_zh": "there's 即 there is；room 在这里是不可数的空间。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "better 加原形作建议",
+        "surface": "you better learn them too",
+        "school_level": "初中",
+        "explanation_zh": "口语省略 had，you had better 表最好做某事。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "harder 作比较级",
+        "surface": "It's harder to be mad at someone",
+        "school_level": "初中",
+        "explanation_zh": "如果认识对方，比不认识时更难对他随意生气。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
