@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "5fb8bb135a2fb0388585c4dcd5982e838e229fa4996eb17da4bc394a06618247",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb76492-ep04",
+      "title_zh": "你说得对，爸爸",
+      "title_en": "Dad, You Were Right",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
+      "duration_seconds": 5148,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-76492"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/lqmrjfeo.json",
+        "sha256": "ba59bb6e074e1d5695963e51458eccfcd934266f7ab096e0ff8a2105bb335055",
+        "count": 1297
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zkdvooaa.json",
+        "sha256": "fe5c590d98ddf2c86c44dbda1b9f74599a8d47d9bf241f4c20b045963563801c",
+        "count": 1297
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "5fb8bb135a2fb0388585c4dcd5982e838e229fa4996eb17da4bc394a06618247",
+  "course_id": "vs-film-tmdb76492-ep04",
+  "source_sha256": "b0b94b5cb3bfbbe0c039c2ec405a554cc5befc2188373587aa33286891b0e3bc",
+  "title_zh": "你说得对，爸爸",
+  "title_en": "Dad, You Were Right",
+  "cefr": "A2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "return",
+      "surface": "returned",
+      "pos": "v.",
+      "meaning_zh": "回来；返回",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w02",
+      "lemma": "matter",
+      "surface": "matter",
+      "pos": "n.",
+      "meaning_zh": "事情；问题",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w03",
+      "lemma": "awful",
+      "surface": "awful",
+      "pos": "adj.",
+      "meaning_zh": "糟透的；可怕的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w04",
+      "lemma": "garlic",
+      "surface": "garlic",
+      "pos": "n.",
+      "meaning_zh": "大蒜",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w05",
+      "lemma": "goose bumps",
+      "surface": "goose bumps",
+      "pos": "n.",
+      "meaning_zh": "因寒冷、害怕或激动而起的鸡皮疙瘩",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w06",
+      "lemma": "doubt",
+      "surface": "doubted",
+      "pos": "v.",
+      "meaning_zh": "怀疑；不相信",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w07",
+      "lemma": "bring",
+      "surface": "brought",
+      "pos": "v.",
+      "meaning_zh": "带来；brought 是过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "primary_cue_id": "cue_00020",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "id": "w08",
+      "lemma": "present",
+      "surface": "present",
+      "pos": "n.",
+      "meaning_zh": "礼物",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "primary_cue_id": "cue_00023",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "I’ll 是 I will；never 放在 will 之后，leave 用原形。",
+      "pattern": "主语 + will + never + 动词原形"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "第一个 that 引出 hate 的内容，最后的 that 指她在外面看见的事。",
+      "pattern": "动词 + that + 从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的词与它们在本集中的意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "present 在这里是生日礼物，不是“现在”。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "return",
+          "zh": "回来；返回"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "garlic",
+          "zh": "大蒜"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "doubt",
+          "zh": "怀疑；不相信"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "present",
+          "zh": "礼物"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅菲丝为什么对父亲说对不起？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她先前怀疑父亲说的话"
+        },
+        {
+          "id": "B",
+          "text": "她弄丢了妈妈的礼物"
+        },
+        {
+          "id": "C",
+          "text": "她把蛋糕忘在屋外"
+        },
+        {
+          "id": "D",
+          "text": "她没有邀请父亲参加生日会"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 I’m so sorry I doubted you。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "父亲为让女儿好受一点，拿来了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一份行程单"
+        },
+        {
+          "id": "B",
+          "text": "虫虫蛋糕"
+        },
+        {
+          "id": "C",
+          "text": "一块蒜蓉面包"
+        },
+        {
+          "id": "D",
+          "text": "一双鞋"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他让梅菲丝看看带来的东西，接着说 Your wormcakes。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00020",
+        "cue_00021"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听发音并选择本集的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "面包"
+        },
+        {
+          "id": "B",
+          "text": "礼物"
+        },
+        {
+          "id": "C",
+          "text": "大蒜"
+        },
+        {
+          "id": "D",
+          "text": "鸡皮疙瘩"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "garlic 是大蒜。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "garlic",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第一句，选出听到的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "softer"
+        },
+        {
+          "id": "B",
+          "text": "slow"
+        },
+        {
+          "id": "C",
+          "text": "long"
+        },
+        {
+          "id": "D",
+          "text": "soon"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "so soon 表示这么快。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Sweetheart, have you returned so soon?",
+        "answer": "soon",
+        "start_char": 33,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 1074532,
+        "end_ms": 1078244
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第二句，选出听到的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "doubted"
+        },
+        {
+          "id": "B",
+          "text": "counted"
+        },
+        {
+          "id": "C",
+          "text": "called"
+        },
+        {
+          "id": "D",
+          "text": "found"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "doubted 是 doubt 的过去式，表示怀疑过。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm so sorry I doubted you.",
+        "answer": "doubted",
+        "start_char": 15,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 1108399,
+        "end_ms": 1110902
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：Don’t be sad ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "nowhere"
+        },
+        {
+          "id": "B",
+          "text": "anymore"
+        },
+        {
+          "id": "C",
+          "text": "someday"
+        },
+        {
+          "id": "D",
+          "text": "outside"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Don’t … anymore 表示别再……。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I’ll never leave here again 中，I’ll 是什么的缩写？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I had"
+        },
+        {
+          "id": "B",
+          "text": "I would"
+        },
+        {
+          "id": "C",
+          "text": "I will"
+        },
+        {
+          "id": "D",
+          "text": "I am"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "I’ll = I will；后面的 leave 用原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I hate that you had to see that 中，第一个 that 后的从句说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她在哪里"
+        },
+        {
+          "id": "B",
+          "text": "她哪天回来"
+        },
+        {
+          "id": "C",
+          "text": "她看了多久"
+        },
+        {
+          "id": "D",
+          "text": "说话者对此感到难受的事情"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "从句说明让父亲难受的是，女儿不得不看见那些事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "doubt：怀疑；b 不发音。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "doubt",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "doubt",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "doubt 在对话中是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "怀疑"
+        },
+        {
+          "id": "B",
+          "text": "庆祝"
+        },
+        {
+          "id": "C",
+          "text": "记得"
+        },
+        {
+          "id": "D",
+          "text": "休息"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "梅菲丝对先前怀疑父亲表示歉意。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-76492",
+  "series_id": "film-tmdb76492",
+  "series_title_zh": "精灵旅社",
+  "series_title_en": "Hotel Transylvania",
+  "episode_number": 4,
+  "segment_start_ms": 1074532,
+  "segment_end_ms": 1134509,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。连续选取梅菲丝从村庄返回旅社、谈起她的看法以及父亲提起生日和礼物的对话；本课不将片中角色对人类的陈述当作事实；保留原片绝对时间。V3 双语知识锚点核验，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "sweetheart",
+        "surface": "Sweetheart",
+        "pos": "n.",
+        "meaning_zh": "亲爱的；父亲对女儿的爱称",
+        "cefr": "B1",
+        "ipa": "/ˈswiːt.hɑːrt/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "return",
+        "surface": "returned",
+        "pos": "v.",
+        "meaning_zh": "回来；返回",
+        "cefr": "A2",
+        "ipa": "/rɪˈtɝːn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "soon",
+        "surface": "soon",
+        "pos": "adv.",
+        "meaning_zh": "很快；不久",
+        "cefr": "A1",
+        "ipa": "/suːn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "matter",
+        "surface": "matter",
+        "pos": "n.",
+        "meaning_zh": "事情；问题",
+        "cefr": "A2",
+        "ipa": "/ˈmæt̬.ɚ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "right",
+        "surface": "right",
+        "pos": "adj.",
+        "meaning_zh": "正确的；说得对的",
+        "cefr": "A1",
+        "ipa": "/raɪt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "awful",
+        "surface": "awful",
+        "pos": "adj.",
+        "meaning_zh": "糟透的；可怕的",
+        "cefr": "A2",
+        "ipa": "/ˈɑː.fəl/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "bite",
+        "surface": "bite",
+        "pos": "v.",
+        "meaning_zh": "咬",
+        "cefr": "A2",
+        "ipa": "/baɪt/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "toe",
+        "surface": "toes",
+        "pos": "n.",
+        "meaning_zh": "脚趾",
+        "cefr": "A2",
+        "ipa": "/toʊ/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "garlic",
+        "surface": "garlic",
+        "pos": "n.",
+        "meaning_zh": "大蒜",
+        "cefr": "A2",
+        "ipa": "/ˈɡɑːr.lɪk/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "goose bumps",
+        "surface": "goose bumps",
+        "pos": "n.",
+        "meaning_zh": "因寒冷、害怕或激动而起的鸡皮疙瘩",
+        "cefr": "B2",
+        "ipa": "/ˈɡuːs ˌbʌmps/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "scared",
+        "surface": "scared",
+        "pos": "adj.",
+        "meaning_zh": "害怕的",
+        "cefr": "A2",
+        "ipa": "/skerd/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "doubt",
+        "surface": "doubted",
+        "pos": "v.",
+        "meaning_zh": "怀疑；不相信",
+        "cefr": "B1",
+        "ipa": "/daʊt/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "leave",
+        "surface": "leave",
+        "pos": "v.",
+        "meaning_zh": "离开",
+        "cefr": "A1",
+        "ipa": "/liːv/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "bring",
+        "surface": "brought",
+        "pos": "v.",
+        "meaning_zh": "带来；brought 是过去式",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "anymore",
+        "surface": "anymore",
+        "pos": "adv.",
+        "meaning_zh": "再；用于否定结构时表示“不再”",
+        "cefr": "A2",
+        "ipa": "/ˌen.iˈmɔːr/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "present",
+        "surface": "present",
+        "pos": "n.",
+        "meaning_zh": "礼物",
+        "cefr": "A1",
+        "ipa": "/ˈprez.ənt/",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "come in",
+        "surface": "Come in",
+        "school_level": "小学",
+        "explanation_zh": "请对方进来；此处是邀请。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "How did it go?",
+        "surface": "How'd it go?",
+        "school_level": "初中",
+        "explanation_zh": "问事情或经历进展如何；How’d 是 How did 的缩写。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "out there",
+        "surface": "out there",
+        "school_level": "小学",
+        "explanation_zh": "指说话地点以外的地方，此处指旅社外面。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "What’s the matter?",
+        "surface": "What's the matter?",
+        "school_level": "小学",
+        "explanation_zh": "询问对方出了什么事，也可用来表达关心。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "get goose bumps",
+        "surface": "getting goose bumps",
+        "school_level": "高中",
+        "explanation_zh": "表示起鸡皮疙瘩，不一定只是因为觉得冷。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "I’m sorry (that) …",
+        "surface": "I'm so sorry I doubted you",
+        "school_level": "初中",
+        "explanation_zh": "用 sorry 表示抱歉，后面的句子说明原因。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "never … again",
+        "surface": "never leave here again",
+        "school_level": "初中",
+        "explanation_zh": "表示今后再也不做某事；never 放在助动词后，again 通常放句尾。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "not … anymore",
+        "surface": "Don't be sad anymore",
+        "school_level": "初中",
+        "explanation_zh": "表示别再把目前的状态持续下去。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在完成时问过去动作的当前结果",
+        "surface": "have you returned so soon",
+        "school_level": "初中",
+        "explanation_zh": "have + returned，强调“现在人已经回来”这一结果。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "did 后用动词原形",
+        "surface": "How'd it go?",
+        "school_level": "初中",
+        "explanation_zh": "did 已标记过去，后面说 go，不说 went。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "感受与评价的宾语从句",
+        "surface": "I hate that you had to see that",
+        "school_level": "高中",
+        "explanation_zh": "第一个 that 引出 hate 的内容，最后的 that 指她在外面看见的事。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "一般将来时与否定频度副词",
+        "surface": "I'll never leave here again",
+        "school_level": "初中",
+        "explanation_zh": "I’ll 是 I will；never 放在 will 之后，leave 用原形。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "口语夸张最高级 bestest",
+        "surface": "bestest birthday ever",
+        "school_level": "拓展",
+        "explanation_zh": "bestest 是角色夸张的非标准说法；正式英语用 best birthday ever。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "what 引导的从句",
+        "surface": "what I brought you",
+        "school_level": "初中",
+        "explanation_zh": "what 表示“我给你带来的东西”；从句内部保持 I brought 的陈述语序。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "否定祈使句",
+        "surface": "Don't be sad anymore",
+        "school_level": "小学",
+        "explanation_zh": "Don’t + 动词原形 be，表示劝对方别再难过。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      }
+    ]
+  }
+}
