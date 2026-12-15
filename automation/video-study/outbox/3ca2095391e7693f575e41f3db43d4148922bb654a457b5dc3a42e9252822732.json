@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "3ca2095391e7693f575e41f3db43d4148922bb654a457b5dc3a42e9252822732",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb20352-ep07",
+      "title_zh": "睡前故事一定要读吗？",
+      "title_en": "Will You Read Us a Bedtime Story?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+      "duration_seconds": 5215,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-20352"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/waaaidtf.json",
+        "sha256": "bdae5b2bc7b1a9b1e546d476abd1bc59e67b47a1d77fe63ebc548d5eae8e01d9",
+        "count": 930
+      },
+      "zh": {
+        "url": "https://u.pone.rs/bwqboflw.json",
+        "sha256": "4918b03ff0367c8b53834aee6bd6f690a880584c47a5e62699f14c31057bdf00",
+        "count": 930
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "3ca2095391e7693f575e41f3db43d4148922bb654a457b5dc3a42e9252822732",
+  "course_id": "vs-film-tmdb20352-ep07",
+  "source_sha256": "305025248a6ec5c6a08f12ead3f034dce6cf448cbfe39e04a070e84ea5d61e3d",
+  "title_zh": "睡前故事一定要读吗？",
+  "title_en": "Will You Read Us a Bedtime Story?",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "tired",
+      "surface": "tired",
+      "pos": "adj.",
+      "meaning_zh": "累的；困倦的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bedtime",
+      "surface": "bedtime",
+      "pos": "n.",
+      "meaning_zh": "就寝时间；bedtime story 指睡前故事",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "story",
+      "surface": "story",
+      "pos": "n.",
+      "meaning_zh": "故事",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "difference",
+      "surface": "difference",
+      "pos": "n.",
+      "meaning_zh": "区别；作用",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hyper",
+      "surface": "hyper",
+      "pos": "adj.",
+      "meaning_zh": "兴奋过头的；停不下来的（口语）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bug",
+      "surface": "bugging",
+      "pos": "v.",
+      "meaning_zh": "烦扰；纠缠（口语）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "kitten",
+      "surface": "Kittens",
+      "pos": "n.",
+      "meaning_zh": "小猫",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "puppet",
+      "surface": "Puppets",
+      "pos": "n.",
+      "meaning_zh": "手偶；木偶",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "Will you…? 能用来请求别人做一件事。",
+      "pattern": "Will you + 动词原形…?"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "we'll just keep getting up 用 will 描述接下来可能不断做的事。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分两种状态和讲故事时的两个名词。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "tired",
+          "zh": "累的；困倦的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "hyper",
+          "zh": "兴奋过头的；停不下来的（口语）"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "kitten",
+          "zh": "小猫"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "puppet",
+          "zh": "手偶；木偶"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "三个女孩想让格鲁帮忙做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "读个睡前故事"
+        },
+        {
+          "id": "B",
+          "text": "再带她们去跳舞"
+        },
+        {
+          "id": "C",
+          "text": "帮忙重新卖饼干"
+        },
+        {
+          "id": "D",
+          "text": "第二天早些叫醒她们"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她们问 Will you read us a bedtime story?。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "格鲁没马上答应时，女孩解释了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "手偶弄丢了"
+        },
+        {
+          "id": "B",
+          "text": "她们太兴奋，睡不着"
+        },
+        {
+          "id": "C",
+          "text": "她们已经读完了书"
+        },
+        {
+          "id": "D",
+          "text": "老师不让她们马上睡"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她们直接说 We're all hyper!。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "枕头"
+        },
+        {
+          "id": "B",
+          "text": "牙刷"
+        },
+        {
+          "id": "C",
+          "text": "手偶"
+        },
+        {
+          "id": "D",
+          "text": "故事书"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "女孩回答 Puppets，并说讲故事时用它们。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "puppet",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "school"
+        },
+        {
+          "id": "B",
+          "text": "dinner"
+        },
+        {
+          "id": "C",
+          "text": "morning"
+        },
+        {
+          "id": "D",
+          "text": "bedtime"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "女孩请求听睡前故事。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Will you read us a bedtime story?",
+        "answer": "bedtime",
+        "start_char": 19,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 3594600,
+        "end_ms": 3596720
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "difference"
+        },
+        {
+          "id": "B",
+          "text": "promise"
+        },
+        {
+          "id": "C",
+          "text": "sense"
+        },
+        {
+          "id": "D",
+          "text": "noise"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁说怎么央求都不会让他改变主意。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The physical appearance of the\n\"please\" makes no difference.",
+        "answer": "difference",
+        "start_char": 49,
+        "end_char": 59
+      },
+      "clip": {
+        "start_ms": 3603120,
+        "end_ms": 3606800
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "孩子说 all night long，想强调什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "最多一分钟"
+        },
+        {
+          "id": "B",
+          "text": "会持续整整一夜"
+        },
+        {
+          "id": "C",
+          "text": "一直到第二天下午"
+        },
+        {
+          "id": "D",
+          "text": "每天晚上只发生一次"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "all night long 强调一整晚。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "讲故事用的 them 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "三只真的猫"
+        },
+        {
+          "id": "B",
+          "text": "睡衣"
+        },
+        {
+          "id": "C",
+          "text": "手偶"
+        },
+        {
+          "id": "D",
+          "text": "三个枕头"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "上一句刚把这些东西称作 Puppets。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "格鲁说 let's get this over with，怎样理解这个转变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他决定让孩子们自己读"
+        },
+        {
+          "id": "B",
+          "text": "他已经读完了"
+        },
+        {
+          "id": "C",
+          "text": "他更想玩手偶，不念故事"
+        },
+        {
+          "id": "D",
+          "text": "他同意念，但只想快点念完"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "get this over with 表示把一件不太想做的事尽快完成。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013",
+        "cue_00017"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "手偶；发音 /ˈpʌpɪt/，重音在前。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "puppet",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "puppet",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个英文单词指讲故事时摆动的手偶？",
+      "options": [
+        {
+          "id": "A",
+          "text": "puppet"
+        },
+        {
+          "id": "B",
+          "text": "kitten"
+        },
+        {
+          "id": "C",
+          "text": "pillow"
+        },
+        {
+          "id": "D",
+          "text": "picture"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "手偶；发音 /ˈpʌpɪt/，重音在前。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-20352",
+  "series_id": "film-tmdb20352",
+  "series_title_zh": "神偷奶爸",
+  "series_title_en": "Despicable Me",
+  "episode_number": 7,
+  "segment_start_ms": 3587480,
+  "segment_end_ms": 3639040,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。女孩们坚持请格鲁念个睡前故事。格鲁开头拒绝，发现她们不会轻易睡下，只好同意拿起书和手偶。选段停在开始读书前。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "kid",
+        "surface": "kidding",
+        "pos": "v.",
+        "meaning_zh": "开玩笑；kid 的 -ing 形式",
+        "cefr": "B1",
+        "ipa": "/ˈkɪdɪŋ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "tired",
+        "surface": "tired",
+        "pos": "adj.",
+        "meaning_zh": "累的；困倦的",
+        "cefr": "A1",
+        "ipa": "/taɪəd/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "bedtime",
+        "surface": "bedtime",
+        "pos": "n.",
+        "meaning_zh": "就寝时间；bedtime story 指睡前故事",
+        "cefr": "A2",
+        "ipa": "/ˈbedtaɪm/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "story",
+        "surface": "story",
+        "pos": "n.",
+        "meaning_zh": "故事",
+        "cefr": "A1",
+        "ipa": "/ˈstɔːri/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "appearance",
+        "surface": "appearance",
+        "pos": "n.",
+        "meaning_zh": "外表；样子",
+        "cefr": "B1",
+        "ipa": "/əˈpɪərəns/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "difference",
+        "surface": "difference",
+        "pos": "n.",
+        "meaning_zh": "区别；作用",
+        "cefr": "A2",
+        "ipa": "/ˈdɪfrəns/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "hyper",
+        "surface": "hyper",
+        "pos": "adj.",
+        "meaning_zh": "兴奋过头的；停不下来的（口语）",
+        "cefr": "B2",
+        "ipa": "/ˈhaɪpə/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "without",
+        "surface": "without",
+        "pos": "prep.",
+        "meaning_zh": "没有；如果缺了",
+        "cefr": "A2",
+        "ipa": "/wɪˈðaʊt/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "bug",
+        "surface": "bugging",
+        "pos": "v.",
+        "meaning_zh": "烦扰；纠缠（口语）",
+        "cefr": "B2",
+        "ipa": "/bʌɡ/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "kitten",
+        "surface": "Kittens",
+        "pos": "n.",
+        "meaning_zh": "小猫",
+        "cefr": "A2",
+        "ipa": "/ˈkɪtən/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "puppet",
+        "surface": "Puppets",
+        "pos": "n.",
+        "meaning_zh": "手偶；木偶",
+        "cefr": "B1",
+        "ipa": "/ˈpʌpɪt/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "kid around",
+        "surface": "I'm not kidding around",
+        "school_level": "初中",
+        "explanation_zh": "表示不是开玩笑，是认真的。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "pretty please",
+        "surface": "Pretty please",
+        "school_level": "初中",
+        "explanation_zh": "比单说 please 更撒娇或更恳切；常见于小孩央求。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "make no difference",
+        "surface": "makes no difference",
+        "school_level": "初中",
+        "explanation_zh": "表示不起作用、不会改变结果。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "go to sleep",
+        "surface": "go to sleep",
+        "school_level": "小学",
+        "explanation_zh": "入睡；和 go to bed 去上床不完全相同。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "keep getting up",
+        "surface": "keep getting up",
+        "school_level": "初中",
+        "explanation_zh": "反复起床；keep 后用动词 -ing。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "all night long",
+        "surface": "All night long",
+        "school_level": "初中",
+        "explanation_zh": "整整一夜；强调持续时间。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "get this over with",
+        "surface": "get this over with",
+        "school_level": "高中",
+        "explanation_zh": "把不太想做的事快点做完，语气有点不情愿。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "Will you 提出请求",
+        "surface": "Will you read us a bedtime story",
+        "school_level": "小学",
+        "explanation_zh": "Will you…? 是请求；read us a story 指给我们读故事。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "without 引出条件",
+        "surface": "without a bedtime story, we'll just keep getting up and bugging you",
+        "school_level": "初中",
+        "explanation_zh": "without 表示‘如果没有’；will 引出预期的结果。",
+        "cue_ids": [
+          "cue_00009",
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "when 说明动作发生的时间",
+        "surface": "when you tell the story",
+        "school_level": "初中",
+        "explanation_zh": "when 引出用手偶的时间：在讲故事的时候。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "let's 加动词原形",
+        "surface": "let's get this over with",
+        "school_level": "小学",
+        "explanation_zh": "let's 表示提议大家做某件事，后接 get 原形。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
