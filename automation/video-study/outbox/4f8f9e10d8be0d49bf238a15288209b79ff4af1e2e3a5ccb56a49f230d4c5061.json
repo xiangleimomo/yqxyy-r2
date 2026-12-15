@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "4f8f9e10d8be0d49bf238a15288209b79ff4af1e2e3a5ccb56a49f230d4c5061",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb49444-ep05",
+      "title_zh": "最重要的时间就是现在",
+      "title_en": "The Most Important Time Is Now",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+      "duration_seconds": 4880,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-49444"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/azphjqvn.json",
+        "sha256": "a45617a10f01430fce96643a7c66722b0657171e34b7c5e6c0311309c19866da",
+        "count": 1290
+      },
+      "zh": {
+        "url": "https://u.pone.rs/alghffnr.json",
+        "sha256": "c3fab23477aa240f92fadd7076f810f556e9a9ff630510cc9da706af0ccd1e40",
+        "count": 1290
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "4f8f9e10d8be0d49bf238a15288209b79ff4af1e2e3a5ccb56a49f230d4c5061",
+  "course_id": "vs-film-tmdb49444-ep05",
+  "source_sha256": "bdd57fcb955c7a7bad2f429af60dbd5875410110935b0397cd754934735d4182",
+  "title_zh": "最重要的时间就是现在",
+  "title_en": "The Most Important Time Is Now",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "future",
+      "surface": "future",
+      "pos": "n.",
+      "meaning_zh": "未来",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "peacock",
+      "surface": "peacock",
+      "pos": "n.",
+      "meaning_zh": "孔雀",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "warrior",
+      "surface": "warrior",
+      "pos": "n.",
+      "meaning_zh": "勇士",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "change",
+      "surface": "changed",
+      "pos": "v.",
+      "meaning_zh": "变化",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "impossible",
+      "surface": "impossible",
+      "pos": "adj.",
+      "meaning_zh": "不可能的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "furry",
+      "surface": "furry",
+      "pos": "adj.",
+      "meaning_zh": "毛茸茸的",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "eyesight",
+      "surface": "eyesight",
+      "pos": "n.",
+      "meaning_zh": "视力",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "truth",
+      "surface": "truth",
+      "pos": "n.",
+      "meaning_zh": "真相",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "important 的最高级用 the most important。",
+      "pattern": "the most + 多音节形容词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按预言与动物描述出现的词义配对。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "peacock",
+          "zh": "孔雀"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "warrior",
+          "zh": "勇士"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "furry",
+          "zh": "毛茸茸的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "eyesight",
+          "zh": "视力"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "预言师说最重要的时间是什么时候？",
+      "options": [
+        {
+          "id": "A",
+          "text": "现在"
+        },
+        {
+          "id": "B",
+          "text": "去年"
+        },
+        {
+          "id": "C",
+          "text": "明天"
+        },
+        {
+          "id": "D",
+          "text": "故事开始以前"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 The most important time is now。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "预言里的勇士有什么显眼特征？",
+      "options": [
+        {
+          "id": "A",
+          "text": "全身金色"
+        },
+        {
+          "id": "B",
+          "text": "黑白相间"
+        },
+        {
+          "id": "C",
+          "text": "身穿绿衣"
+        },
+        {
+          "id": "D",
+          "text": "戴着红帽"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 warrior of black and white。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "记忆"
+        },
+        {
+          "id": "B",
+          "text": "力量"
+        },
+        {
+          "id": "C",
+          "text": "视力"
+        },
+        {
+          "id": "D",
+          "text": "方向"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "eyesight 指看东西的能力、视力。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "eyesight",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "summer"
+        },
+        {
+          "id": "B",
+          "text": "lesson"
+        },
+        {
+          "id": "C",
+          "text": "promise"
+        },
+        {
+          "id": "D",
+          "text": "future"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "see the future 是预见未来。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But if you really want\nto see the future...",
+        "answer": "future",
+        "start_char": 34,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 1713494,
+        "end_ms": 1715757
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "truth"
+        },
+        {
+          "id": "B",
+          "text": "picture"
+        },
+        {
+          "id": "C",
+          "text": "news"
+        },
+        {
+          "id": "D",
+          "text": "message"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "see the truth 在这段是理解真相。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "[Soothsayer] Even with\nhis poor eyesight,\nhe can see the truth.",
+        "answer": "truth",
+        "start_char": 57,
+        "end_char": 62
+      },
+      "clip": {
+        "start_ms": 1767374,
+        "end_ms": 1770638
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Nothing has changed 想表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她决定换一个新预言"
+        },
+        {
+          "id": "B",
+          "text": "预言仍然没有改变"
+        },
+        {
+          "id": "C",
+          "text": "沈王爷已经离开"
+        },
+        {
+          "id": "D",
+          "text": "大家还没见到预言师"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她重提同一个预言，并说到现在也没有改变。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "沈王爷为什么不肯相信对方见到熊猫？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他的名字不是阿宝"
+        },
+        {
+          "id": "B",
+          "text": "他只见过白色动物"
+        },
+        {
+          "id": "C",
+          "text": "他认为现在已经没有熊猫了"
+        },
+        {
+          "id": "D",
+          "text": "他说当时天太黑"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "他直接说 There are no more pandas。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "预言师提到视力差，真正要指出什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "那人需要一副新眼镜"
+        },
+        {
+          "id": "B",
+          "text": "任何人都得站到近处"
+        },
+        {
+          "id": "C",
+          "text": "外形已经说不清"
+        },
+        {
+          "id": "D",
+          "text": "能否理解真相不只看眼睛好不好"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她把身体视力和认识事实作了对照。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "真相。尾音 /θ/ 要清楚。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "truth",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "truth",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "see the ___ 在这里表示看清真相，填哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "truth"
+        },
+        {
+          "id": "B",
+          "text": "tree"
+        },
+        {
+          "id": "C",
+          "text": "track"
+        },
+        {
+          "id": "D",
+          "text": "trade"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "真相。尾音 /θ/ 要清楚。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-49444",
+  "series_id": "film-tmdb49444",
+  "series_title_zh": "功夫熊猫2",
+  "series_title_en": "Kung Fu Panda 2",
+  "episode_number": 5,
+  "segment_start_ms": 1705268,
+  "segment_end_ms": 1773772,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。沈王爷想听预言，预言师先提醒他正视当下，再指出一位黑白相间的勇士。这里讨论认知、事实与预言，不包含器械使用。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "happen",
+        "surface": "happening",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "cefr": "A1",
+        "ipa": "/ˈhæpən/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "important",
+        "surface": "important",
+        "pos": "adj.",
+        "meaning_zh": "重要的",
+        "cefr": "A1",
+        "ipa": "/ɪmˈpɔːtənt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "future",
+        "surface": "future",
+        "pos": "n.",
+        "meaning_zh": "未来",
+        "cefr": "A2",
+        "ipa": "/ˈfjuːtʃə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "peacock",
+        "surface": "peacock",
+        "pos": "n.",
+        "meaning_zh": "孔雀",
+        "cefr": "B1",
+        "ipa": "/ˈpiːkɒk/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "defeat",
+        "surface": "defeated",
+        "pos": "v.",
+        "meaning_zh": "战胜",
+        "cefr": "B1",
+        "ipa": "/dɪˈfiːt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "warrior",
+        "surface": "warrior",
+        "pos": "n.",
+        "meaning_zh": "勇士",
+        "cefr": "B1",
+        "ipa": "/ˈwɒriə/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "change",
+        "surface": "changed",
+        "pos": "v.",
+        "meaning_zh": "变化",
+        "cefr": "A1",
+        "ipa": "/tʃeɪndʒ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "impossible",
+        "surface": "impossible",
+        "pos": "adj.",
+        "meaning_zh": "不可能的",
+        "cefr": "A2",
+        "ipa": "/ɪmˈpɒsəbəl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "panda",
+        "surface": "panda",
+        "pos": "n.",
+        "meaning_zh": "熊猫",
+        "cefr": "A1",
+        "ipa": "/ˈpændə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "furry",
+        "surface": "furry",
+        "pos": "adj.",
+        "meaning_zh": "毛茸茸的",
+        "cefr": "B2",
+        "ipa": "/ˈfɜːri/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "squishy",
+        "surface": "squishy",
+        "pos": "adj.",
+        "meaning_zh": "软乎乎、能压变形的（口语）",
+        "cefr": "C1",
+        "ipa": "/ˈskwɪʃi/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "plush",
+        "surface": "plush",
+        "pos": "adj.",
+        "meaning_zh": "软绒绒的",
+        "cefr": "C1",
+        "ipa": "/plʌʃ/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "cuddly",
+        "surface": "cuddly",
+        "pos": "adj.",
+        "meaning_zh": "让人想抱的",
+        "cefr": "B2",
+        "ipa": "/ˈkʌdli/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "eyesight",
+        "surface": "eyesight",
+        "pos": "n.",
+        "meaning_zh": "视力",
+        "cefr": "B2",
+        "ipa": "/ˈaɪsaɪt/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "truth",
+        "surface": "truth",
+        "pos": "n.",
+        "meaning_zh": "真相",
+        "cefr": "B1",
+        "ipa": "/truːθ/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "what's happening",
+        "surface": "what's happening",
+        "school_level": "小学",
+        "explanation_zh": "表示正在发生的事；原句指预言师此刻所说的是眼前的事。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "see the future",
+        "surface": "see the future",
+        "school_level": "初中",
+        "explanation_zh": "表示预见未来，并不是实际用眼睛看见未来。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "black and white",
+        "surface": "black and white",
+        "school_level": "小学",
+        "explanation_zh": "这里指黑白相间的外形，不指判断过于绝对。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "kind of",
+        "surface": "Kind of plush and cuddly",
+        "school_level": "初中",
+        "explanation_zh": "放在形容词前，表示有点儿，弱化语气。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "no more",
+        "surface": "no more pandas",
+        "school_level": "初中",
+        "explanation_zh": "表示某种人或事物不再有。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "see the truth",
+        "surface": "see the truth",
+        "school_level": "高中",
+        "explanation_zh": "看清真相；see 作比喻，强调理解事实。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "最高级",
+        "surface": "The most important",
+        "school_level": "初中",
+        "explanation_zh": "important 音节较多，最高级用 most important，不加 -est。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "被动语态",
+        "surface": "is defeated by",
+        "school_level": "初中",
+        "explanation_zh": "is defeated 表被击败，by 引出造成结果的人。",
+        "cue_ids": [
+          "cue_00005",
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "surface": "Nothing has changed",
+        "school_level": "高中",
+        "explanation_zh": "到说话时都没有变化，这里表示预言没有过时。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "even with 让步",
+        "surface": "Even with his poor eyesight",
+        "school_level": "高中",
+        "explanation_zh": "说明尽管有视力上的障碍，结论依然成立。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "why is it that 强调问题",
+        "surface": "Why is it that you cannot",
+        "school_level": "拓展",
+        "explanation_zh": "用强调问句追问原因，cannot 后省略前文 see the truth。",
+        "cue_ids": [
+          "cue_00017",
+          "cue_00018"
+        ]
+      }
+    ]
+  }
+}
