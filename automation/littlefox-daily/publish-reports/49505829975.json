@@ -1,0 +1,33 @@
+{
+  "contentId": "C0013668",
+  "seriesId": "little-fox-nursery-rhymes-3-srv01028",
+  "episodeNumber": 33,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-15T09:16:32.991Z",
+  "status": "video_supplemented_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 34,
+      "latestEpisode": {
+        "episodeId": 34,
+        "title": "Hickory, Dickory Dock 2",
+        "contentId": "C0013673"
+      },
+      "targetExists": true,
+      "matchingEntries": [
+        {
+          "episodeId": 33,
+          "title": "Baa, Baa, Black Sheep 2",
+          "contentId": "C0013668"
+        }
+      ]
+    },
+    {
+      "name": "user_authorized_video_only",
+      "changedObjects": 1,
+      "backup": "data/__littlefox-sync/backups/video-supplement-C0013668-2026-12-15T09-16-33-295Z/little-fox-nursery-rhymes-3-srv01028/episodes.json"
+    }
+  ]
+}
