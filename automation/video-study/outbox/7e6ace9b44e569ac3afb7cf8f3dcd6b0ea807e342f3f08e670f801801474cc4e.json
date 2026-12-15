@@ -1,0 +1,825 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "7e6ace9b44e569ac3afb7cf8f3dcd6b0ea807e342f3f08e670f801801474cc4e",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb260513-ep05",
+      "title_zh": "温斯顿提出新机会，为什么先选海伦？",
+      "title_en": "Winston Makes an Offer and Chooses Helen First",
+      "category": "影视片段",
+      "cefr_hint": "B2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
+      "duration_seconds": 6943,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-260513"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/twvkodjk.json",
+        "sha256": "88d6af6a3bbf2aecca1d5b3dc020578f46e9da61a9a42e62c3778677b49c65ca",
+        "count": 2316
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmqndmeo.json",
+        "sha256": "0bebd369e3cfab7fda9f02299d8f577ad715417c7281d39590cbbdb60e2ee6b3",
+        "count": 2316
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "7e6ace9b44e569ac3afb7cf8f3dcd6b0ea807e342f3f08e670f801801474cc4e",
+  "course_id": "vs-film-tmdb260513-ep05",
+  "source_sha256": "18fcdcfa098f3373ce2895d98cbbc6713706e3e7befd574de4f4e392c2c3cee5",
+  "title_zh": "温斯顿提出新机会，为什么先选海伦？",
+  "title_en": "Winston Makes an Offer and Chooses Helen First",
+  "cefr": "B2",
+  "words": [
+    {
+      "lemma": "resource",
+      "surface": "resources",
+      "pos": "n.",
+      "meaning_zh": "资源；可动用的支持",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "connection",
+      "surface": "connections",
+      "pos": "n.",
+      "meaning_zh": "人脉；联系",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "insurance",
+      "surface": "insurance",
+      "pos": "n.",
+      "meaning_zh": "保险",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "legal",
+      "surface": "legal",
+      "pos": "adj.",
+      "meaning_zh": "合法的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "assignment",
+      "surface": "assignment",
+      "pos": "n.",
+      "meaning_zh": "任务；分派的工作",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "enthusiasm",
+      "surface": "enthusiasm",
+      "pos": "n.",
+      "meaning_zh": "热情；积极性",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "play",
+      "surface": "play",
+      "pos": "n.",
+      "meaning_zh": "当前可选的一手；此处指人选",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "credit",
+      "surface": "credit",
+      "pos": "n.",
+      "meaning_zh": "荣耀；能体现优秀之处的人或事",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013"
+      ],
+      "explanation_zh": "best 是 good 的最高级；better 在追问两人对比。",
+      "pattern": "good / better / best"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "Help me make 在 help 后省略 to，make 表帮助做的事。",
+      "pattern": "help + 人 + (to) + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对资源、保险、任务和热情。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "resource",
+          "zh": "资源；可动用的支持"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "insurance",
+          "zh": "保险"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "assignment",
+          "zh": "任务；分派的工作"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "enthusiasm",
+          "zh": "热情；积极性"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "温斯顿想大家一起实现什么目标？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让超级英雄重新合法"
+        },
+        {
+          "id": "B",
+          "text": "让英雄立刻退休"
+        },
+        {
+          "id": "C",
+          "text": "让大家先去同一所学校"
+        },
+        {
+          "id": "D",
+          "text": "给鲍勃换一个名字"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他直接请求 Help me make all Supers legal again。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "谁最初被认为是最合适的人选？",
+      "options": [
+        {
+          "id": "A",
+          "text": "最先抢答的鲍勃"
+        },
+        {
+          "id": "B",
+          "text": "海伦，也就是弹力女超人"
+        },
+        {
+          "id": "C",
+          "text": "鲍勃与海伦的孩子"
+        },
+        {
+          "id": "D",
+          "text": "现场没提人选"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "温斯顿明确说 Elastigirl is our best play。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "任务"
+        },
+        {
+          "id": "B",
+          "text": "人脉"
+        },
+        {
+          "id": "C",
+          "text": "热情"
+        },
+        {
+          "id": "D",
+          "text": "规则"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "enthusiasm 是鲍勃跃跃欲试时表现的热情。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "enthusiasm",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "work"
+        },
+        {
+          "id": "B",
+          "text": "key"
+        },
+        {
+          "id": "C",
+          "text": "case"
+        },
+        {
+          "id": "D",
+          "text": "insurance"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "温斯顿把保险单独指出是必要支持之一。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and very important, insurance.",
+        "answer": "insurance",
+        "start_char": 20,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 1204120,
+        "end_ms": 1206280
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "assignment"
+        },
+        {
+          "id": "B",
+          "text": "message"
+        },
+        {
+          "id": "C",
+          "text": "walk"
+        },
+        {
+          "id": "D",
+          "text": "lunch"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "鲍勃一听邀请就想知道第一个任务是什么。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Let's get this going.\nWhat's my first assignment?",
+        "answer": "assignment",
+        "start_char": 38,
+        "end_char": 48
+      },
+      "clip": {
+        "start_ms": 1217560,
+        "end_ms": 1219480
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Hold on to it 的 it 指代什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一张保险凭证"
+        },
+        {
+          "id": "B",
+          "text": "鲍勃刚表现出的热情"
+        },
+        {
+          "id": "C",
+          "text": "一部电影"
+        },
+        {
+          "id": "D",
+          "text": "已有的采访工作"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "前一句说 enthusiasm，再用 it 指回这种热情。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "our best play 在这段对话里是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "表演水平最高的节目"
+        },
+        {
+          "id": "B",
+          "text": "拍得最清楚的镜头"
+        },
+        {
+          "id": "C",
+          "text": "在现有条件下最合适的一个选择"
+        },
+        {
+          "id": "D",
+          "text": "买到的最好的一份保险"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "他们在决定人选，best play 不是指戏剧。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "make all Supers legal again 里，legal 描述什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "负责提议的是谁"
+        },
+        {
+          "id": "B",
+          "text": "这项提议在什么时间"
+        },
+        {
+          "id": "C",
+          "text": "谁想要第一个任务"
+        },
+        {
+          "id": "D",
+          "text": "超级英雄最终希望获得的合法状态"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "make + 对象 + 形容词表示使对象达到某种状态。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "被分派的任务；重读 sign 所在音节。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "assignment",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "assignment",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示分派给某人做的任务？",
+      "options": [
+        {
+          "id": "A",
+          "text": "assignment"
+        },
+        {
+          "id": "B",
+          "text": "agreement"
+        },
+        {
+          "id": "C",
+          "text": "appointment"
+        },
+        {
+          "id": "D",
+          "text": "announcement"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "被分派的任务；重读 sign 所在音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-260513",
+  "series_id": "film-tmdb260513",
+  "series_title_zh": "超人总动员2",
+  "series_title_en": "Incredibles 2",
+  "episode_number": 5,
+  "segment_start_ms": 1201240,
+  "segment_end_ms": 1237640,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。温斯顿列出具备的支持条件并邀请三人加入，希望让故事中的超级英雄重新合法。鲍勃满怀热情，却发现先被选中的是海伦。本集从公开的邀请开始，不包含前面的设备讨论。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "resource",
+        "surface": "resources",
+        "pos": "n.",
+        "meaning_zh": "资源；可动用的支持",
+        "cefr": "B1",
+        "ipa": "/rɪˈzɔːs/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "lobbyist",
+        "surface": "lobbyists",
+        "pos": "n.",
+        "meaning_zh": "游说者；试图影响公共决定的人",
+        "cefr": "C1",
+        "ipa": "/ˈlɒbiɪst/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "worldwide",
+        "surface": "worldwide",
+        "pos": "adj.",
+        "meaning_zh": "世界各地的",
+        "cefr": "B1",
+        "ipa": "/ˌwɜːldˈwaɪd/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "connection",
+        "surface": "connections",
+        "pos": "n.",
+        "meaning_zh": "人脉；联系",
+        "cefr": "B1",
+        "ipa": "/kəˈnekʃən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "insurance",
+        "surface": "insurance",
+        "pos": "n.",
+        "meaning_zh": "保险",
+        "cefr": "B1",
+        "ipa": "/ɪnˈʃʊərəns/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "key",
+        "surface": "key",
+        "pos": "adj.",
+        "meaning_zh": "关键的",
+        "cefr": "A2",
+        "ipa": "/kiː/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "legal",
+        "surface": "legal",
+        "pos": "adj.",
+        "meaning_zh": "合法的",
+        "cefr": "B1",
+        "ipa": "/ˈliːɡəl/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "assignment",
+        "surface": "assignment",
+        "pos": "n.",
+        "meaning_zh": "任务；分派的工作",
+        "cefr": "B1",
+        "ipa": "/əˈsaɪnmənt/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "enthusiasm",
+        "surface": "enthusiasm",
+        "pos": "n.",
+        "meaning_zh": "热情；积极性",
+        "cefr": "B2",
+        "ipa": "/ɪnˈθjuːziæzəm/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "golden",
+        "surface": "golden",
+        "pos": "adj.",
+        "meaning_zh": "宝贵的；很出色的",
+        "cefr": "B2",
+        "ipa": "/ˈɡəʊldən/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "play",
+        "surface": "play",
+        "pos": "n.",
+        "meaning_zh": "当前可选的一手；此处指人选",
+        "cefr": "B2",
+        "ipa": "/pleɪ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "credit",
+        "surface": "credit",
+        "pos": "n.",
+        "meaning_zh": "荣耀；能体现优秀之处的人或事",
+        "cefr": "B2",
+        "ipa": "/ˈkredɪt/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "have got",
+        "surface": "We've got resources",
+        "school_level": "小学",
+        "explanation_zh": "我们拥有资源。We've got 可替换成 We have。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "worldwide connections",
+        "surface": "worldwide connections",
+        "school_level": "初中",
+        "explanation_zh": "分布在全球各地的人脉。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "be key",
+        "surface": "Insurance is key",
+        "school_level": "初中",
+        "explanation_zh": "是关键；key 在这里修饰重要程度，不是开门的钥匙。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "get something going",
+        "surface": "get this going",
+        "school_level": "初中",
+        "explanation_zh": "让这件事开始运转，开始行动。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "hold on to",
+        "surface": "hold on to it",
+        "school_level": "高中",
+        "explanation_zh": "保持、别丢掉；it 指之前说的热情。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "best play",
+        "surface": "our best play",
+        "school_level": "拓展",
+        "explanation_zh": "目前最合适的选择；不是指最棒的一场戏。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "make + 宾语 + 形容词",
+        "surface": "make all Supers legal again",
+        "school_level": "初中",
+        "explanation_zh": "legal 说明 all Supers 最后希望变成的状态。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "That + 名词指对方刚显出的态度",
+        "surface": "That enthusiasm is golden",
+        "school_level": "初中",
+        "explanation_zh": "That 指的就是鲍勃刚才表现出的积极性。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "最高级 best 修饰选项",
+        "surface": "our best play",
+        "school_level": "小学",
+        "explanation_zh": "best 是 good 的最高级，表示多个选择中最合适的一个。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "省略重复成分的比较句",
+        "surface": "Better than me",
+        "school_level": "初中",
+        "explanation_zh": "完整意思是‘她比我更合适吗？’，省略了刚刚讨论的共同信息。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ]
+  }
+}
