@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a36e994d80282c0cc2b4d72fe8ee6ab7a58410888ff29f8ef5ce8f03ca990b90",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb519182-ep06",
+      "title_zh": "初次见邻居：你是做哪一行的？",
+      "title_en": "Meeting the Neighbors: What Do You Do?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+      "duration_seconds": 5531,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-519182"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ptpgjphl.json",
+        "sha256": "e24506aea63ed385d96220c5d1cf79a914eea5e2c3b121ed68978751a3933b53",
+        "count": 1330
+      },
+      "zh": {
+        "url": "https://u.pone.rs/agqzhope.json",
+        "sha256": "e8105acaa0037e60e7025f453056703e69c63e07fc08164895ab79838c64ed74",
+        "count": 1330
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a36e994d80282c0cc2b4d72fe8ee6ab7a58410888ff29f8ef5ce8f03ca990b90",
+  "course_id": "vs-film-tmdb519182-ep06",
+  "source_sha256": "1368b777b33058c5a2568b2b24ce0412424a81f5b114142a5279d167b4f56ee2",
+  "title_zh": "初次见邻居：你是做哪一行的？",
+  "title_en": "Meeting the Neighbors: What Do You Do?",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "neighbor",
+      "surface": "Neighbors",
+      "pos": "n.",
+      "meaning_zh": "邻居（美式拼写）",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "neighborhood",
+      "surface": "neighborhood",
+      "pos": "n.",
+      "meaning_zh": "附近社区；街区（美式拼写）",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sell",
+      "surface": "sell",
+      "pos": "v.",
+      "meaning_zh": "销售",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "own",
+      "surface": "own",
+      "pos": "v.",
+      "meaning_zh": "拥有",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "dealer",
+      "surface": "dealer",
+      "pos": "n.",
+      "meaning_zh": "经销商",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "state",
+      "surface": "state",
+      "pos": "n.",
+      "meaning_zh": "州；美国的行政区",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "impressive",
+      "surface": "impressive",
+      "pos": "adj.",
+      "meaning_zh": "令人印象深刻的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "daughter",
+      "surface": "daughter",
+      "pos": "n.",
+      "meaning_zh": "女儿",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "What do you do? 是初见时问职业的常用表达。",
+      "pattern": "What + do + 主语 + do?"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "largest 用来表示同一范围内最大的，前面通常有 the。",
+      "pattern": "large → larger → the largest"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分邻里身份、家庭关系、经销商和地区。",
+      "word_ids": [
+        "w01",
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "neighbor",
+          "zh": "邻居（美式拼写）"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "dealer",
+          "zh": "经销商"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "state",
+          "zh": "州；美国的行政区"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "daughter",
+          "zh": "女儿"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁先用什么身份介绍自己与佩里的关系？",
+      "options": [
+        {
+          "id": "A",
+          "text": "新邻居"
+        },
+        {
+          "id": "B",
+          "text": "小学老师"
+        },
+        {
+          "id": "C",
+          "text": "老同学"
+        },
+        {
+          "id": "D",
+          "text": "他的顾客"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁说 I'm your new neighbor。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "佩里说自己拥有哪种公司？",
+      "options": [
+        {
+          "id": "A",
+          "text": "卖太阳能板的公司"
+        },
+        {
+          "id": "B",
+          "text": "一家汽车经销商"
+        },
+        {
+          "id": "C",
+          "text": "一家理发店"
+        },
+        {
+          "id": "D",
+          "text": "一座学校"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说拥有 Prescott Motors，接着说是全州最大的汽车经销商。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "没关系的"
+        },
+        {
+          "id": "B",
+          "text": "刚来到的"
+        },
+        {
+          "id": "C",
+          "text": "令人印象深刻的"
+        },
+        {
+          "id": "D",
+          "text": "不好解释的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "格鲁听到对方的生意规模后表示佩服。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "impressive",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "rental"
+        },
+        {
+          "id": "B",
+          "text": "price"
+        },
+        {
+          "id": "C",
+          "text": "bill"
+        },
+        {
+          "id": "D",
+          "text": "daughter"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "格鲁接着介绍自己的女儿。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "This is my daughter Margo.",
+        "answer": "daughter",
+        "start_char": 11,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 1476688,
+        "end_ms": 1478690
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sell"
+        },
+        {
+          "id": "B",
+          "text": "rent"
+        },
+        {
+          "id": "C",
+          "text": "fix"
+        },
+        {
+          "id": "D",
+          "text": "bring"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说自己销售太阳能板。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "That's it. I sell solar panels.",
+        "answer": "sell",
+        "start_char": 13,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 1456067,
+        "end_ms": 1459002
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "What do you do, Perry? 在这个对话里问的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "你正往哪走？"
+        },
+        {
+          "id": "B",
+          "text": "你是做什么工作的？"
+        },
+        {
+          "id": "C",
+          "text": "你现在在修什么？"
+        },
+        {
+          "id": "D",
+          "text": "你愿意帮我吗？"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "佩里用自己的职业和公司作回答。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "the largest auto dealer 比较的范围是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "全世界"
+        },
+        {
+          "id": "B",
+          "text": "这个街区"
+        },
+        {
+          "id": "C",
+          "text": "这个州"
+        },
+        {
+          "id": "D",
+          "text": "全家"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "in the state 表示全州范围。",
+      "word_ids": [
+        "w06",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "玛戈为什么在自我介绍后提醒爸爸？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他说错了佩里的工作"
+        },
+        {
+          "id": "B",
+          "text": "他漏说了州的名字"
+        },
+        {
+          "id": "C",
+          "text": "他说自己来卖汽车"
+        },
+        {
+          "id": "D",
+          "text": "他把她的新名字叫成了玛戈"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她立刻说 Bree, Dad，格鲁也回问自己是不是说了 Margo。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019",
+        "cue_00020",
+        "cue_00022"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "邻居；美式写法不加 u。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "neighbor",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "neighbor",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个单词指隔壁或附近的人？",
+      "options": [
+        {
+          "id": "A",
+          "text": "neighbor"
+        },
+        {
+          "id": "B",
+          "text": "neighborhood"
+        },
+        {
+          "id": "C",
+          "text": "nature"
+        },
+        {
+          "id": "D",
+          "text": "number"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "邻居；美式写法不加 u。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-519182",
+  "series_id": "film-tmdb519182",
+  "series_title_zh": "神偷奶爸4",
+  "series_title_en": "Despicable Me 4",
+  "episode_number": 6,
+  "segment_start_ms": 1432009,
+  "segment_end_ms": 1483394,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。格鲁和女儿遇到新邻居佩里。格鲁先介绍自己，再问对方做什么工作，最后一时口误把女儿的新名字叫错。截取社交寒暄，不把故事里的身份设定当生活示范。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "neighbor",
+        "surface": "Neighbors",
+        "pos": "n.",
+        "meaning_zh": "邻居（美式拼写）",
+        "cefr": "A1",
+        "ipa": "/ˈneɪbə/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "new",
+        "surface": "new",
+        "pos": "adj.",
+        "meaning_zh": "新的",
+        "cefr": "A1",
+        "ipa": "/njuː/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "bring",
+        "surface": "brings",
+        "pos": "v.",
+        "meaning_zh": "带来；这里指因什么原因来到",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "neighborhood",
+        "surface": "neighborhood",
+        "pos": "n.",
+        "meaning_zh": "附近社区；街区（美式拼写）",
+        "cefr": "A2",
+        "ipa": "/ˈneɪbəhʊd/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "solar",
+        "surface": "solar",
+        "pos": "adj.",
+        "meaning_zh": "太阳能的；与太阳有关的",
+        "cefr": "B1",
+        "ipa": "/ˈsəʊlə/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "panel",
+        "surface": "panels",
+        "pos": "n.",
+        "meaning_zh": "面板；solar panels 指太阳能板",
+        "cefr": "B1",
+        "ipa": "/ˈpænəl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "sell",
+        "surface": "sell",
+        "pos": "v.",
+        "meaning_zh": "销售",
+        "cefr": "A1",
+        "ipa": "/sel/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "join",
+        "surface": "joined",
+        "pos": "v.",
+        "meaning_zh": "加入；参加",
+        "cefr": "A1",
+        "ipa": "/dʒɔɪn/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "revolution",
+        "surface": "revolution",
+        "pos": "n.",
+        "meaning_zh": "重大改变；这里是推销语",
+        "cefr": "B2",
+        "ipa": "/ˌrevəˈluːʃən/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "own",
+        "surface": "own",
+        "pos": "v.",
+        "meaning_zh": "拥有",
+        "cefr": "A2",
+        "ipa": "/əʊn/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "large",
+        "surface": "largest",
+        "pos": "adj.",
+        "meaning_zh": "规模大的；largest 表最大",
+        "cefr": "A1",
+        "ipa": "/lɑːdʒ/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "dealer",
+        "surface": "dealer",
+        "pos": "n.",
+        "meaning_zh": "经销商",
+        "cefr": "B2",
+        "ipa": "/ˈdiːlə/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "state",
+        "surface": "state",
+        "pos": "n.",
+        "meaning_zh": "州；美国的行政区",
+        "cefr": "A2",
+        "ipa": "/steɪt/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "impressive",
+        "surface": "impressive",
+        "pos": "adj.",
+        "meaning_zh": "令人印象深刻的",
+        "cefr": "B1",
+        "ipa": "/ɪmˈpresɪv/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "daughter",
+        "surface": "daughter",
+        "pos": "n.",
+        "meaning_zh": "女儿",
+        "cefr": "A1",
+        "ipa": "/ˈdɔːtə/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "you got this",
+        "surface": "You got this",
+        "school_level": "初中",
+        "explanation_zh": "口语鼓励：你能行，不是在说东西已经到手。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "what brings you to",
+        "surface": "what, uh, brings you to the neighborhood",
+        "school_level": "初中",
+        "explanation_zh": "用来询问是什么原因让对方来到某地。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "solar panels",
+        "surface": "solar panels",
+        "school_level": "初中",
+        "explanation_zh": "太阳能板，是格鲁口中的工作产品。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "good to know",
+        "surface": "Good to know",
+        "school_level": "初中",
+        "explanation_zh": "回应对方消息：知道了。有时只是一种礼貌的接话。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "what do you do",
+        "surface": "what do you do",
+        "school_level": "小学",
+        "explanation_zh": "初见寒暄时常问‘你做哪一行？’。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "auto dealer",
+        "surface": "auto dealer",
+        "school_level": "高中",
+        "explanation_zh": "汽车经销商。auto 是 automobile 的简称。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what 作主语",
+        "surface": "what, uh, brings you to the neighborhood",
+        "school_level": "初中",
+        "explanation_zh": "what 代指原因而且是主语，因此 brings 不需要 do 助动词。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "have 加过去分词",
+        "surface": "Have you joined the solar revolution",
+        "school_level": "初中",
+        "explanation_zh": "现在完成时问对方至今有没有参与这件事。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "the 加最高级",
+        "surface": "the largest auto dealer in the state",
+        "school_level": "初中",
+        "explanation_zh": "用 largest 比较全州同行另外加 in 说明范围。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "this is 介绍别人",
+        "surface": "This is my daughter Margo",
+        "school_level": "小学",
+        "explanation_zh": "用 this is 加身份和名字介绍旁边的人。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ]
+  }
+}
