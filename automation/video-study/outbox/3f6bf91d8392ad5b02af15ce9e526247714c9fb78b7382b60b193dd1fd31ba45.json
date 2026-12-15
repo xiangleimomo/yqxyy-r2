@@ -1,0 +1,808 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "3f6bf91d8392ad5b02af15ce9e526247714c9fb78b7382b60b193dd1fd31ba45",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb328111-ep04",
+      "title_zh": "麦克斯不见了，朋友能帮上忙吗？",
+      "title_en": "Max Is Missing: Will His Friends Help?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
+      "duration_seconds": 5186,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-328111"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mrhhospe.json",
+        "sha256": "0484afe9dcb8de8ac2195d226e75a3a56ea223a9befadec58ba692d9533b22f0",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yqqzvxhg.json",
+        "sha256": "2a466ce937a57284fd90a7688af43eec49cdbadfcc4bcea03b0b15f773716738",
+        "count": 1919
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "3f6bf91d8392ad5b02af15ce9e526247714c9fb78b7382b60b193dd1fd31ba45",
+  "course_id": "vs-film-tmdb328111-ep04",
+  "source_sha256": "c0993d903e7831d9c2780ea7a1ef6463fac34a8c4b2d7596b4c8c3fccff9910f",
+  "title_zh": "麦克斯不见了，朋友能帮上忙吗？",
+  "title_en": "Max Is Missing: Will His Friends Help?",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "missing",
+      "surface": "missing",
+      "pos": "adj.",
+      "meaning_zh": "找不到的；失踪的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lost",
+      "surface": "Lost",
+      "pos": "adj.",
+      "meaning_zh": "迷路的；找不到路的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "scared",
+      "surface": "Scared",
+      "pos": "adj.",
+      "meaning_zh": "害怕的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "find",
+      "surface": "find",
+      "pos": "v.",
+      "meaning_zh": "找到",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bring",
+      "surface": "bring",
+      "pos": "v.",
+      "meaning_zh": "带来；bring him home 说把他带回家",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "loud",
+      "surface": "loud",
+      "pos": "adj.",
+      "meaning_zh": "响亮的；这里指吵闹",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "scary",
+      "surface": "scary",
+      "pos": "adj.",
+      "meaning_zh": "令人害怕的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "help",
+      "surface": "help",
+      "pos": "v.",
+      "meaning_zh": "帮忙",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "explanation_zh": "is going to 用于预告会有人来帮忙。",
+      "pattern": "主语 + be going to + 动词原形"
+    },
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "is missing 描述现在的状态已经找不到了。",
+      "pattern": "主语 + am/is/are + 形容词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对不见、害怕、响亮和帮助。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "missing",
+          "zh": "找不到的；失踪的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "scared",
+          "zh": "害怕的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "loud",
+          "zh": "响亮的；这里指吵闹"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "help",
+          "zh": "帮忙"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "啾啾向大家报告了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "麦克斯不见了"
+        },
+        {
+          "id": "B",
+          "text": "麦克斯已经回家睡觉"
+        },
+        {
+          "id": "C",
+          "text": "早饭被忘了"
+        },
+        {
+          "id": "D",
+          "text": "宠物店明天关门"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她宣布 Max is missing。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "它希望大家做哪两件事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "选一家宠物店，再去买狗粮"
+        },
+        {
+          "id": "B",
+          "text": "找到麦克斯，再把他带回家"
+        },
+        {
+          "id": "C",
+          "text": "拜访凯蒂，再带她去公园"
+        },
+        {
+          "id": "D",
+          "text": "先睡一觉，再问邻居"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "find him and bring him home 是先找人，再带回家。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "吵的"
+        },
+        {
+          "id": "B",
+          "text": "大方的"
+        },
+        {
+          "id": "C",
+          "text": "害怕的"
+        },
+        {
+          "id": "D",
+          "text": "帅气的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "啾啾想象麦克斯迷路、很害怕。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "scared",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sleeping"
+        },
+        {
+          "id": "B",
+          "text": "hungry"
+        },
+        {
+          "id": "C",
+          "text": "tired"
+        },
+        {
+          "id": "D",
+          "text": "missing"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "啾啾报告狗走失了。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Max is missing!",
+        "answer": "missing",
+        "start_char": 7,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 2577283,
+        "end_ms": 2579118
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "loud"
+        },
+        {
+          "id": "B",
+          "text": "bright"
+        },
+        {
+          "id": "C",
+          "text": "easy"
+        },
+        {
+          "id": "D",
+          "text": "silent"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "有朋友觉得外面吵又可怕。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But the outside world is loud and scary.",
+        "answer": "loud",
+        "start_char": 25,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 2586876,
+        "end_ms": 2590004
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "out there somewhere 表示位置已经确定了吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "已经知道在哪个门口"
+        },
+        {
+          "id": "B",
+          "text": "还不知道具体在哪里"
+        },
+        {
+          "id": "C",
+          "text": "已经知道在凯蒂家"
+        },
+        {
+          "id": "D",
+          "text": "大家没有谈他在哪里"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "somewhere 表示某处，但没有确定是哪一处。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "她介绍提比略，主要想说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他不认识大家"
+        },
+        {
+          "id": "B",
+          "text": "他也走失了"
+        },
+        {
+          "id": "C",
+          "text": "他会协助他们"
+        },
+        {
+          "id": "D",
+          "text": "他一直住在这间公寓"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "她介绍自己的朋友，接着说 He's going to help us。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "为什么啾啾补充说 He's not going to eat us？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她在点晚饭"
+        },
+        {
+          "id": "B",
+          "text": "她要教麦克斯吃东西"
+        },
+        {
+          "id": "C",
+          "text": "她自己不想参与"
+        },
+        {
+          "id": "D",
+          "text": "有伙伴看到鹰有点害怕"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "前面刚有人惊问 Is that a hawk?，她是想安抚伙伴。",
+      "word_ids": [
+        "w03",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "不见了；从 miss 加 -ing 构成。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "missing",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "missing",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示某人暂时找不到了？",
+      "options": [
+        {
+          "id": "A",
+          "text": "missing"
+        },
+        {
+          "id": "B",
+          "text": "mixing"
+        },
+        {
+          "id": "C",
+          "text": "moving"
+        },
+        {
+          "id": "D",
+          "text": "meeting"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "不见了；从 miss 加 -ing 构成。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-328111",
+  "series_id": "film-tmdb328111",
+  "series_title_zh": "爱宠大机密",
+  "series_title_en": "The Secret Life of Pets",
+  "episode_number": 4,
+  "segment_start_ms": 2577283,
+  "segment_end_ms": 2596635,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。啾啾通知其他宠物麦克斯走失，希望大家帮忙把他带回家。几个朋友对外面有顾虑，她便介绍愿意帮忙的提比略。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "missing",
+        "surface": "missing",
+        "pos": "adj.",
+        "meaning_zh": "找不到的；失踪的",
+        "cefr": "A2",
+        "ipa": "/ˈmɪsɪŋ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "somewhere",
+        "surface": "somewhere",
+        "pos": "adv.",
+        "meaning_zh": "在某个不确定的地方",
+        "cefr": "A2",
+        "ipa": "/ˈsʌmweə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "lost",
+        "surface": "Lost",
+        "pos": "adj.",
+        "meaning_zh": "迷路的；找不到路的",
+        "cefr": "A2",
+        "ipa": "/lɒst/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "scared",
+        "surface": "Scared",
+        "pos": "adj.",
+        "meaning_zh": "害怕的",
+        "cefr": "A2",
+        "ipa": "/skeəd/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "handsome",
+        "surface": "handsome",
+        "pos": "adj.",
+        "meaning_zh": "好看的；帅气的",
+        "cefr": "A2",
+        "ipa": "/ˈhænsəm/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "find",
+        "surface": "find",
+        "pos": "v.",
+        "meaning_zh": "找到",
+        "cefr": "A1",
+        "ipa": "/faɪnd/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "bring",
+        "surface": "bring",
+        "pos": "v.",
+        "meaning_zh": "带来；bring him home 说把他带回家",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "outside",
+        "surface": "outside",
+        "pos": "adj.",
+        "meaning_zh": "外部的；outside world 指外面的世界",
+        "cefr": "A1",
+        "ipa": "/ˌaʊtˈsaɪd/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "loud",
+        "surface": "loud",
+        "pos": "adj.",
+        "meaning_zh": "响亮的；这里指吵闹",
+        "cefr": "A1",
+        "ipa": "/laʊd/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "scary",
+        "surface": "scary",
+        "pos": "adj.",
+        "meaning_zh": "令人害怕的",
+        "cefr": "A2",
+        "ipa": "/ˈskeəri/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "hawk",
+        "surface": "hawk",
+        "pos": "n.",
+        "meaning_zh": "鹰",
+        "cefr": "B2",
+        "ipa": "/hɔːk/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "help",
+        "surface": "help",
+        "pos": "v.",
+        "meaning_zh": "帮忙",
+        "cefr": "A1",
+        "ipa": "/help/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be missing",
+        "surface": "Max is missing",
+        "school_level": "小学",
+        "explanation_zh": "告诉别人麦克斯不见了、还没找到。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "out there somewhere",
+        "surface": "out there somewhere",
+        "school_level": "初中",
+        "explanation_zh": "在外面某个不确定的地方。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "bring him home",
+        "surface": "bring him home",
+        "school_level": "小学",
+        "explanation_zh": "把他带回家；home 在这里是副词，不用 to。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "outside world",
+        "surface": "the outside world",
+        "school_level": "初中",
+        "explanation_zh": "熟悉的小圈子之外的地方。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "have got to 说必须做的事",
+        "surface": "We have got to find him",
+        "school_level": "初中",
+        "explanation_zh": "have got to 相当于 have to，表达事情有必要而且紧急。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "and 并列两个动作",
+        "surface": "find him and bring him home",
+        "school_level": "初中",
+        "explanation_zh": "find 和 bring 并列，先找到，再带回家。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "be going to 说将来的帮助",
+        "surface": "He's going to help us",
+        "school_level": "初中",
+        "explanation_zh": "打算或预计要做某事，此处帮助还没开始。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "be going to 的否定",
+        "surface": "He's not going to eat us",
+        "school_level": "初中",
+        "explanation_zh": "not 放在 is 后，否定接下来会做的事。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
