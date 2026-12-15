@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "26cb3b8abf50eb5f1570b7221224660a47db0c2a2b9e7e853efb0c9e649389b9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb159824-ep09",
+      "title_zh": "他值得被爱",
+      "title_en": "Give Him the Love He Deserves",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+      "duration_seconds": 4825,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-159824"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cdweikch.json",
+        "sha256": "02b025e026bb355bff4e6614f7f4bf87ae9df81b9b237369d2d2f96e546d9ea5",
+        "count": 1100
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmghxzkb.json",
+        "sha256": "3d338fb1ae28f3b58689706d904429d54708df4f74395784113ba3e5bccb9333",
+        "count": 1100
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "26cb3b8abf50eb5f1570b7221224660a47db0c2a2b9e7e853efb0c9e649389b9",
+  "course_id": "vs-film-tmdb159824-ep09",
+  "source_sha256": "2ade87104e898cd1f22a774db6d623ee86a5078a809cb2867aee63972b7fd15b",
+  "title_zh": "他值得被爱",
+  "title_en": "Give Him the Love He Deserves",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "vampire",
+      "surface": "vampire",
+      "pos": "n.",
+      "meaning_zh": "吸血鬼",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "human",
+      "surface": "human",
+      "pos": "n.",
+      "meaning_zh": "人类；人",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "marry",
+      "surface": "marry",
+      "pos": "v.",
+      "meaning_zh": "与……结婚",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fool",
+      "surface": "fool",
+      "pos": "n.",
+      "meaning_zh": "傻瓜；作出愚蠢判断的人（贬义）",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "great-grandson",
+      "surface": "great-grandson",
+      "pos": "n.",
+      "meaning_zh": "曾孙；曾外孙（由家庭关系决定）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "kind",
+      "surface": "kindest",
+      "pos": "adj.",
+      "meaning_zh": "善良的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "special",
+      "surface": "special",
+      "pos": "adj.",
+      "meaning_zh": "特别的；不一般的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "deserve",
+      "surface": "deserves",
+      "pos": "v.",
+      "meaning_zh": "值得得到；本来应该得到",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009"
+      ],
+      "explanation_zh": "sweetest、kindest 和 most special 都是最高级，用来高度评价丹尼斯。",
+      "pattern": "the + 最高级"
+    },
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "I’ve ever met 修饰 boy；作动词宾语的 that 可省略。",
+      "pattern": "先行词 + (that) + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "great-grandson 要按家谱判断是曾孙还是曾外孙。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "vampire",
+          "zh": "吸血鬼"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "marry",
+          "zh": "与……结婚"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "great-grandson",
+          "zh": "曾孙；曾外孙（由家庭关系决定）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "deserve",
+          "zh": "值得得到；本来应该得到"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "弗拉德发现什么之后感到意外？",
+      "options": [
+        {
+          "id": "A",
+          "text": "梅菲丝嫁给了人类，丹尼斯也有人类血统"
+        },
+        {
+          "id": "B",
+          "text": "派对已经提前结束"
+        },
+        {
+          "id": "C",
+          "text": "丹尼斯没找到生日礼物"
+        },
+        {
+          "id": "D",
+          "text": "德古拉不认识乔尼"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "弗拉德直接问德古拉怎么会同意女儿与人类结婚。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "德古拉认为应该怎样看待丹尼斯？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只看他有没有吸血鬼尖牙"
+        },
+        {
+          "id": "B",
+          "text": "无论是不是半人类，他都值得被爱"
+        },
+        {
+          "id": "C",
+          "text": "先让他离开旅社"
+        },
+        {
+          "id": "D",
+          "text": "只看他听话不听话"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "德古拉称赞丹尼斯，并说不能因为他的血统拒绝给他应得的爱。",
+      "word_ids": [
+        "w08",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009",
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "拒绝"
+        },
+        {
+          "id": "B",
+          "text": "庆祝"
+        },
+        {
+          "id": "C",
+          "text": "值得得到"
+        },
+        {
+          "id": "D",
+          "text": "忘记"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "deserve 表示值得得到某样东西。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "deserve",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sweet"
+        },
+        {
+          "id": "B",
+          "text": "sweeter"
+        },
+        {
+          "id": "C",
+          "text": "sweetly"
+        },
+        {
+          "id": "D",
+          "text": "sweetest"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "德古拉用最高级称赞丹尼斯。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Your great-grandson is the sweetest, kindest,",
+        "answer": "sweetest",
+        "start_char": 27,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 4322526,
+        "end_ms": 4324862
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "special"
+        },
+        {
+          "id": "B",
+          "text": "sudden"
+        },
+        {
+          "id": "C",
+          "text": "similar"
+        },
+        {
+          "id": "D",
+          "text": "separate"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说丹尼斯是他见过最特别的孩子。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "most special boy I've ever met.",
+        "answer": "special",
+        "start_char": 5,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 4325154,
+        "end_ms": 4328073
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：We don’t hate humans ___. 表示“我们已经不再憎恨人类”。",
+      "options": [
+        {
+          "id": "A",
+          "text": "already"
+        },
+        {
+          "id": "B",
+          "text": "anymore"
+        },
+        {
+          "id": "C",
+          "text": "always"
+        },
+        {
+          "id": "D",
+          "text": "sometimes"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "not … anymore 表示现在不再这样。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "kindest 是 kind 的什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "形容词原级"
+        },
+        {
+          "id": "B",
+          "text": "形容词比较级"
+        },
+        {
+          "id": "C",
+          "text": "形容词最高级"
+        },
+        {
+          "id": "D",
+          "text": "名词复数"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "kindest 是最高级。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "the most special boy I’ve ever met 中，I’ve ever met 修饰哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "special"
+        },
+        {
+          "id": "B",
+          "text": "most"
+        },
+        {
+          "id": "C",
+          "text": "ever"
+        },
+        {
+          "id": "D",
+          "text": "boy"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这是修饰 boy 的定语从句。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "deserve：值得得到。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "deserve",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "deserve",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "the love he deserves 最接近哪个意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他应当得到的关爱"
+        },
+        {
+          "id": "B",
+          "text": "他送出的礼物"
+        },
+        {
+          "id": "C",
+          "text": "他等待的机会"
+        },
+        {
+          "id": "D",
+          "text": "他忘记的往事"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "deserve：值得得到。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-159824",
+  "series_id": "film-tmdb159824",
+  "series_title_zh": "精灵旅社2",
+  "series_title_en": "Hotel Transylvania 2",
+  "episode_number": 9,
+  "segment_start_ms": 4290327,
+  "segment_end_ms": 4336248,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。连续收录身份揭开后，弗拉德质疑跨族婚姻、德古拉明说不再憎恨人类并为丹尼斯发声的完整对话。夸张的吸血鬼台词留在原轨，不选作操练句。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "vampire",
+        "surface": "vampire",
+        "pos": "n.",
+        "meaning_zh": "吸血鬼",
+        "cefr": "A2",
+        "ipa": "/ˈvæm.paɪr/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "human",
+        "pos": "n.",
+        "meaning_zh": "人类；人",
+        "cefr": "A2",
+        "ipa": "/ˈhjuː.mən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "son",
+        "surface": "son",
+        "pos": "n.",
+        "meaning_zh": "儿子",
+        "cefr": "A1",
+        "ipa": "/sʌn/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "marry",
+        "surface": "marry",
+        "pos": "v.",
+        "meaning_zh": "与……结婚",
+        "cefr": "A2",
+        "ipa": "/ˈmer.i/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "anymore",
+        "surface": "anymore",
+        "pos": "adv.",
+        "meaning_zh": "（用于否定）不再",
+        "cefr": "A2",
+        "ipa": "/ˌen.iˈmɔːr/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "fool",
+        "surface": "fool",
+        "pos": "n.",
+        "meaning_zh": "傻瓜；作出愚蠢判断的人（贬义）",
+        "cefr": "B1",
+        "ipa": "/fuːl/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "great-grandson",
+        "surface": "great-grandson",
+        "pos": "n.",
+        "meaning_zh": "曾孙；曾外孙（由家庭关系决定）",
+        "cefr": "B2",
+        "ipa": "/ˌɡreɪt ˈɡræn.sʌn/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "sweet",
+        "surface": "sweetest",
+        "pos": "adj.",
+        "meaning_zh": "可爱的；体贴的；此处不是味道甜",
+        "cefr": "A2",
+        "ipa": "/swiːt/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "kind",
+        "surface": "kindest",
+        "pos": "adj.",
+        "meaning_zh": "善良的",
+        "cefr": "A1",
+        "ipa": "/kaɪnd/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "special",
+        "surface": "special",
+        "pos": "adj.",
+        "meaning_zh": "特别的；不一般的",
+        "cefr": "A1",
+        "ipa": "/ˈspeʃ.əl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "deserve",
+        "surface": "deserves",
+        "pos": "v.",
+        "meaning_zh": "值得得到；本来应该得到",
+        "cefr": "B1",
+        "ipa": "/dɪˈzɝːv/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "half-human",
+        "surface": "half-human",
+        "pos": "adj.",
+        "meaning_zh": "有一半人类血统的（虚构情节设定）",
+        "cefr": "B2",
+        "ipa": "/ˌhæf ˈhjuː.mən/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "of course",
+        "surface": "Of course he's human",
+        "school_level": "小学",
+        "explanation_zh": "表示事情显然如此；这里是肯定地回答。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "let someone marry",
+        "surface": "let your daughter marry",
+        "school_level": "初中",
+        "explanation_zh": "让某人结婚；let 后接人和动词原形。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "not … anymore",
+        "surface": "don't hate humans anymore",
+        "school_level": "初中",
+        "explanation_zh": "表示过去曾有的状态如今不再继续。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "the most special boy I’ve ever met",
+        "surface": "most special boy I've ever met",
+        "school_level": "初中",
+        "explanation_zh": "到目前为止见过的最特别的孩子；I’ve ever met 修饰 boy。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "the love someone deserves",
+        "surface": "the love he deserves",
+        "school_level": "高中",
+        "explanation_zh": "某人本来就应该获得的关爱。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "if …, then …",
+        "surface": "if you can't give him",
+        "school_level": "初中",
+        "explanation_zh": "用 if 说明条件，下一条用 then 引出说话者的判断。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "let + 宾语 + 原形",
+        "surface": "let your daughter marry",
+        "school_level": "初中",
+        "explanation_zh": "marry 不带 to；结婚的人是 your daughter。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "and 并列两组否定陈述",
+        "surface": "We don't hate humans anymore, and they don't hate us",
+        "school_level": "初中",
+        "explanation_zh": "and 连接两边的立场，主语 we 和 they 分别指怪物与人类。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "多项最高级并列",
+        "surface": "the sweetest, kindest, most special boy",
+        "school_level": "初中",
+        "explanation_zh": "短形容词常加 -est；special 这里用 most special。",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "省略关系词的定语从句",
+        "surface": "boy I've ever met",
+        "school_level": "初中",
+        "explanation_zh": "I’ve ever met 修饰 boy；作 met 宾语的 that 可以省略。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "if 和 because 在同句中的不同作用",
+        "surface": "if you can't give him the love he deserves because he's half-human",
+        "school_level": "高中",
+        "explanation_zh": "if 建立整个条件，because 说明拒绝给予关爱的原因。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
