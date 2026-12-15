@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "26ddfc9500e4951c3e49f54af2eb266cdff5ae868b11735b2601bfb946b95262",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb159824-ep08",
+      "title_zh": "我邀请了弗拉德外公",
+      "title_en": "I Invited Grandpa Vlad",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+      "duration_seconds": 4825,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-159824"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cdweikch.json",
+        "sha256": "02b025e026bb355bff4e6614f7f4bf87ae9df81b9b237369d2d2f96e546d9ea5",
+        "count": 1100
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmghxzkb.json",
+        "sha256": "3d338fb1ae28f3b58689706d904429d54708df4f74395784113ba3e5bccb9333",
+        "count": 1100
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "26ddfc9500e4951c3e49f54af2eb266cdff5ae868b11735b2601bfb946b95262",
+  "course_id": "vs-film-tmdb159824-ep08",
+  "source_sha256": "54be33e31e0cda8c5ecdbec9445b07243145d1a98cc79b4ccb9cd69cb99e207c",
+  "title_zh": "我邀请了弗拉德外公",
+  "title_en": "I Invited Grandpa Vlad",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "whole",
+      "surface": "whole",
+      "pos": "adj.",
+      "meaning_zh": "整个的；全部的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "cousin",
+      "surface": "cousins",
+      "pos": "n.",
+      "meaning_zh": "堂、表兄弟姐妹",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "awkward",
+      "surface": "Awkward",
+      "pos": "adj.",
+      "meaning_zh": "尴尬的；让人不自在的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "grandpa",
+      "surface": "Grandpa",
+      "pos": "n.",
+      "meaning_zh": "祖父或外祖父；梅菲丝的外公",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "invite",
+      "surface": "invited",
+      "pos": "v.",
+      "meaning_zh": "邀请",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "meet",
+      "surface": "meet",
+      "pos": "v.",
+      "meaning_zh": "见面；认识",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "once",
+      "surface": "once",
+      "pos": "adv.",
+      "meaning_zh": "一次；这里表示至少见一面",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "peachy",
+      "surface": "Peachy",
+      "pos": "adj.",
+      "meaning_zh": "好极了（非正式）；这里反讽地说“真是太好了”",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "He’ll 是 He will，谈预定的出席。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "want 后接宾语和 to meet，说明希望谁做什么。",
+      "pattern": "want + 宾语 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按亲属、邀请和聚会场景理解词在对应台词中的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "whole",
+          "zh": "整个的；全部的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "cousin",
+          "zh": "堂、表兄弟姐妹"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "awkward",
+          "zh": "尴尬的；让人不自在的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "invite",
+          "zh": "邀请"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅菲丝说谁将来参加生日派对？",
+      "options": [
+        {
+          "id": "A",
+          "text": "弗拉德外公"
+        },
+        {
+          "id": "B",
+          "text": "一位同学"
+        },
+        {
+          "id": "C",
+          "text": "陌生的旅社员工"
+        },
+        {
+          "id": "D",
+          "text": "她的表妹"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说外公会来，并确认是自己邀请的。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "她为什么想请弗拉德来？",
+      "options": [
+        {
+          "id": "A",
+          "text": "派对缺少筹办人"
+        },
+        {
+          "id": "B",
+          "text": "他从没见过丹尼斯，她希望离开前他们见一面"
+        },
+        {
+          "id": "C",
+          "text": "她要让他照顾旅社"
+        },
+        {
+          "id": "D",
+          "text": "他需要归还一份礼物"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她解释说外公没见过丹尼斯。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "离开"
+        },
+        {
+          "id": "B",
+          "text": "记住"
+        },
+        {
+          "id": "C",
+          "text": "邀请"
+        },
+        {
+          "id": "D",
+          "text": "等待"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "invite 指邀请某人来。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "invite",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "visited"
+        },
+        {
+          "id": "B",
+          "text": "interrupted"
+        },
+        {
+          "id": "C",
+          "text": "informed"
+        },
+        {
+          "id": "D",
+          "text": "invited"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅菲丝说是她发出了邀请。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Yeah. He'll be at the party. I invited him.",
+        "answer": "invited",
+        "start_char": 31,
+        "end_char": 38
+      },
+      "clip": {
+        "start_ms": 3678341,
+        "end_ms": 3681636
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "once"
+        },
+        {
+          "id": "B",
+          "text": "only"
+        },
+        {
+          "id": "C",
+          "text": "still"
+        },
+        {
+          "id": "D",
+          "text": "again"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她希望他们在离开前至少见一面。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Dad, he's never seen Dennis. I wanted them to meet once before we go.",
+        "answer": "once",
+        "start_char": 51,
+        "end_char": 55
+      },
+      "clip": {
+        "start_ms": 3683179,
+        "end_ms": 3687308
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：Dad, he’s never ___ Dennis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "see"
+        },
+        {
+          "id": "B",
+          "text": "seen"
+        },
+        {
+          "id": "C",
+          "text": "saw"
+        },
+        {
+          "id": "D",
+          "text": "sees"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "he’s 是 he has，后接过去分词 seen。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "He’ll be at the party. 里的 He’ll 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "He is"
+        },
+        {
+          "id": "B",
+          "text": "He has"
+        },
+        {
+          "id": "C",
+          "text": "He will"
+        },
+        {
+          "id": "D",
+          "text": "He had"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "He’ll = He will，表示将来。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I wanted them to meet once. 里，哪两个词表示梅菲丝希望他们做的事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "I wanted"
+        },
+        {
+          "id": "B",
+          "text": "wanted them"
+        },
+        {
+          "id": "C",
+          "text": "meet once"
+        },
+        {
+          "id": "D",
+          "text": "to meet"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "to meet 是 want 后的不定式，说明想让他们见面。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "invite：邀请。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "invite",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "invite",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "invite 在生日派对对话中是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "邀请"
+        },
+        {
+          "id": "B",
+          "text": "开门"
+        },
+        {
+          "id": "C",
+          "text": "等待"
+        },
+        {
+          "id": "D",
+          "text": "道歉"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "invite：邀请。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-159824",
+  "series_id": "film-tmdb159824",
+  "series_title_zh": "精灵旅社2",
+  "series_title_en": "Hotel Transylvania 2",
+  "episode_number": 8,
+  "segment_start_ms": 3655652,
+  "segment_end_ms": 3691896,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。连续取两家人谈亲属关系、梅菲丝说外公会参加生日派对、德古拉意外得知邀请的对白。谱系按剧情作教学解释，原中英文轨保持不动。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "whole",
+        "surface": "whole",
+        "pos": "adj.",
+        "meaning_zh": "整个的；全部的",
+        "cefr": "A2",
+        "ipa": "/hoʊl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "together",
+        "surface": "together",
+        "pos": "adv.",
+        "meaning_zh": "一起；在一起",
+        "cefr": "A1",
+        "ipa": "/təˈɡeð.ɚ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "cousin",
+        "surface": "cousins",
+        "pos": "n.",
+        "meaning_zh": "堂、表兄弟姐妹",
+        "cefr": "A1",
+        "ipa": "/ˈkʌz.ən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "thingy",
+        "surface": "thingies",
+        "pos": "n.",
+        "meaning_zh": "说不出或不在意具体名称的人或东西（口语）",
+        "cefr": "C1",
+        "ipa": "/ˈθɪŋ.i/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lost",
+        "pos": "v.",
+        "meaning_zh": "失去；此处委婉指亲人过世",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "angry",
+        "surface": "angry",
+        "pos": "adj.",
+        "meaning_zh": "生气的；愤怒的",
+        "cefr": "A1",
+        "ipa": "/ˈæŋ.ɡri/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "awkward",
+        "surface": "Awkward",
+        "pos": "adj.",
+        "meaning_zh": "尴尬的；让人不自在的",
+        "cefr": "B1",
+        "ipa": "/ˈɑː.kwɚd/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "grandpa",
+        "surface": "Grandpa",
+        "pos": "n.",
+        "meaning_zh": "祖父或外祖父；梅菲丝的外公",
+        "cefr": "A1",
+        "ipa": "/ˈɡræn.pɑː/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "invite",
+        "surface": "invited",
+        "pos": "v.",
+        "meaning_zh": "邀请",
+        "cefr": "A1",
+        "ipa": "/ɪnˈvaɪt/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "meet",
+        "surface": "meet",
+        "pos": "v.",
+        "meaning_zh": "见面；认识",
+        "cefr": "A1",
+        "ipa": "/miːt/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "once",
+        "surface": "once",
+        "pos": "adv.",
+        "meaning_zh": "一次；这里表示至少见一面",
+        "cefr": "A2",
+        "ipa": "/wʌns/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "peachy",
+        "surface": "Peachy",
+        "pos": "adj.",
+        "meaning_zh": "好极了（非正式）；这里反讽地说“真是太好了”",
+        "cefr": "C1",
+        "ipa": "/ˈpiː.tʃi/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "the whole family",
+        "surface": "the whole family together",
+        "school_level": "小学",
+        "explanation_zh": "把一家人全都聚在一起。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "it’s just been …",
+        "surface": "It's just been me and Dad",
+        "school_level": "初中",
+        "explanation_zh": "说明过去到现在，家里一直只有这两个人。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "how you lost your mom",
+        "surface": "how you lost your mom",
+        "school_level": "高中",
+        "explanation_zh": "委婉询问对方母亲是怎么过世的，而不是问对方在哪里走散。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "be at the party",
+        "surface": "be at the party",
+        "school_level": "小学",
+        "explanation_zh": "会到派对现场；at 表示处在活动场合。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "want them to meet",
+        "surface": "wanted them to meet",
+        "school_level": "初中",
+        "explanation_zh": "希望他们见一面；them 指外公和丹尼斯。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "before we go",
+        "surface": "before we go",
+        "school_level": "小学",
+        "explanation_zh": "在我们离开之前。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "否定疑问句表达感叹",
+        "surface": "Isn't it nice to have the whole family together",
+        "school_level": "初中",
+        "explanation_zh": "问句外形是否定，语气实际是感叹“一家人聚到一起真好”。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "现在完成时表达持续状态",
+        "surface": "It's just been me and Dad",
+        "school_level": "初中",
+        "explanation_zh": "It’s 在此是 It has，不是 It is；been 与前者构成现在完成时。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "how 引导间接问句",
+        "surface": "how you lost your mom",
+        "school_level": "初中",
+        "explanation_zh": "宾语从句用 you lost 的陈述语序。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "will 描述预计安排",
+        "surface": "He'll be at the party",
+        "school_level": "小学",
+        "explanation_zh": "He’ll = he will，表示弗拉德会来派对。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "现在完成时谈过去至今的经历",
+        "surface": "he's never seen Dennis",
+        "school_level": "初中",
+        "explanation_zh": "he’s = he has；从过去到现在从来没见过丹尼斯。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "want + 宾语 + 动词不定式",
+        "surface": "I wanted them to meet once",
+        "school_level": "初中",
+        "explanation_zh": "them 是想让去见面的人，to meet 表达希望的动作。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
