@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "352489b8052761fcfa1a995335b752a631470df3af5ac3a1c27b88c301c6cd4e",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb49444-ep06",
+      "title_zh": "悍娇虎说，她明白",
+      "title_en": "Tigress Says She Understands",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+      "duration_seconds": 4880,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-49444"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/azphjqvn.json",
+        "sha256": "a45617a10f01430fce96643a7c66722b0657171e34b7c5e6c0311309c19866da",
+        "count": 1290
+      },
+      "zh": {
+        "url": "https://u.pone.rs/alghffnr.json",
+        "sha256": "c3fab23477aa240f92fadd7076f810f556e9a9ff630510cc9da706af0ccd1e40",
+        "count": 1290
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "352489b8052761fcfa1a995335b752a631470df3af5ac3a1c27b88c301c6cd4e",
+  "course_id": "vs-film-tmdb49444-ep06",
+  "source_sha256": "972a1451fecd174e6192921db835d8fd333f9eef79a28ad528ca841ae9dc181d",
+  "title_zh": "悍娇虎说，她明白",
+  "title_en": "Tigress Says She Understands",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "peacock",
+      "surface": "peacock",
+      "pos": "n.",
+      "meaning_zh": "孔雀",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "parent",
+      "surface": "parents",
+      "pos": "n.",
+      "meaning_zh": "父母（parents 为复数）",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "happen",
+      "surface": "happened",
+      "pos": "v.",
+      "meaning_zh": "发生",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hardcore",
+      "surface": "hardcore",
+      "pos": "adj.",
+      "meaning_zh": "硬派的；极强硬的（口语，这里名词化）",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "understand",
+      "surface": "understand",
+      "pos": "v.",
+      "meaning_zh": "理解",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "watch",
+      "surface": "watch",
+      "pos": "v.",
+      "meaning_zh": "看着；眼睁睁看着",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "friend",
+      "surface": "friend",
+      "pos": "n.",
+      "meaning_zh": "朋友",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "what happened 是 knows 的宾语，说明对方知道的内容。",
+      "pattern": "主语 + know + what + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按阿宝与悍娇虎这段坦白对话的语境配对。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "peacock",
+          "zh": "孔雀"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "parent",
+          "zh": "父母（parents 为复数）"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "understand",
+          "zh": "理解"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "friend",
+          "zh": "朋友"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝为什么坚持找孔雀？",
+      "options": [
+        {
+          "id": "A",
+          "text": "孔雀可能知道他的身世"
+        },
+        {
+          "id": "B",
+          "text": "孔雀借了他一本书"
+        },
+        {
+          "id": "C",
+          "text": "孔雀要带他去面馆"
+        },
+        {
+          "id": "D",
+          "text": "孔雀是他的师父"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "孔雀出现在阿宝关于亲生父母的记忆中，阿宝认为对方知道自己的来历。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "悍娇虎用哪句话明确表示理解阿宝？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Look, I'm going."
+        },
+        {
+          "id": "B",
+          "text": "The hardcore do understand."
+        },
+        {
+          "id": "C",
+          "text": "Where I came from."
+        },
+        {
+          "id": "D",
+          "text": "He was there!"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "do understand 加强肯定语气，直接回应阿宝的质疑。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "父母"
+        },
+        {
+          "id": "B",
+          "text": "朋友"
+        },
+        {
+          "id": "C",
+          "text": "孔雀"
+        },
+        {
+          "id": "D",
+          "text": "山谷"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "peacock 表示孔雀。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "peacock",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "fell"
+        },
+        {
+          "id": "B",
+          "text": "looked"
+        },
+        {
+          "id": "C",
+          "text": "returned"
+        },
+        {
+          "id": "D",
+          "text": "happened"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "what happened 是发生了什么事。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "He knows what happened.\nWhere I came from.",
+        "answer": "happened",
+        "start_char": 14,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 3094439,
+        "end_ms": 3098051
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "friend"
+        },
+        {
+          "id": "B",
+          "text": "teacher"
+        },
+        {
+          "id": "C",
+          "text": "brother"
+        },
+        {
+          "id": "D",
+          "text": "visitor"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "悍娇虎把阿宝称作朋友。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But I can't watch\nmy friend be killed.",
+        "answer": "friend",
+        "start_char": 21,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 3121379,
+        "end_ms": 3125252
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "who I am 说的是阿宝想弄清什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们现在要在哪里见面"
+        },
+        {
+          "id": "B",
+          "text": "自己的身份到底是什么"
+        },
+        {
+          "id": "C",
+          "text": "谁需要借他一张地图"
+        },
+        {
+          "id": "D",
+          "text": "悍娇虎喜欢什么"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "who I am 接续身世问题，指‘我到底是谁’。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "The hardcore do understand 中 do 的作用是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "构成一般疑问句"
+        },
+        {
+          "id": "B",
+          "text": "表示完成了某件事"
+        },
+        {
+          "id": "C",
+          "text": "加强肯定语气"
+        },
+        {
+          "id": "D",
+          "text": "表示事情已过去"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这里的 do 后用 understand 原形，强调真的明白。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "悍娇虎理解阿宝，却仍然反对他独自前往，为什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她不相信阿宝记得过去"
+        },
+        {
+          "id": "B",
+          "text": "她认为朋友不该讨论家庭"
+        },
+        {
+          "id": "C",
+          "text": "她觉得身世问题不重要"
+        },
+        {
+          "id": "D",
+          "text": "她不忍看朋友遇险"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "悍娇虎最后一句表明，担心阿宝的安危并不等于不理解他。",
+      "word_ids": [
+        "w07",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "理解、明白。读出重音落在后半部分。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "understand",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "understand",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "表示‘我明白’时用哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "understand"
+        },
+        {
+          "id": "B",
+          "text": "undertake"
+        },
+        {
+          "id": "C",
+          "text": "undergo"
+        },
+        {
+          "id": "D",
+          "text": "underline"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "理解、明白。读出重音落在后半部分。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-49444",
+  "series_id": "film-tmdb49444",
+  "series_title_zh": "功夫熊猫2",
+  "series_title_en": "Kung Fu Panda 2",
+  "episode_number": 6,
+  "segment_start_ms": 3083123,
+  "segment_end_ms": 3125252,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝坦白，孔雀出现在自己最后一次见到亲生父母的记忆中。悍娇虎理解他想寻找答案，也担心朋友遭遇危险。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "get",
+        "surface": "get",
+        "pos": "v.",
+        "meaning_zh": "到达；找到某人",
+        "cefr": "A1",
+        "ipa": "/ɡet/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "peacock",
+        "surface": "peacock",
+        "pos": "n.",
+        "meaning_zh": "孔雀",
+        "cefr": "B1",
+        "ipa": "/ˈpiːkɒk/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "last",
+        "surface": "last",
+        "pos": "adj.",
+        "meaning_zh": "最近的一次；最后一次",
+        "cefr": "A1",
+        "ipa": "/lɑːst/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "parent",
+        "surface": "parents",
+        "pos": "n.",
+        "meaning_zh": "父母（parents 为复数）",
+        "cefr": "A1",
+        "ipa": "/ˈpeərənt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "happen",
+        "surface": "happened",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "cefr": "A1",
+        "ipa": "/ˈhæpən/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "hardcore",
+        "surface": "hardcore",
+        "pos": "adj.",
+        "meaning_zh": "硬派的；极强硬的（口语，这里名词化）",
+        "cefr": "C1",
+        "ipa": "/ˈhɑːdkɔː/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "understand",
+        "surface": "understand",
+        "pos": "v.",
+        "meaning_zh": "理解",
+        "cefr": "A1",
+        "ipa": "/ˌʌndəˈstænd/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "watch",
+        "surface": "watch",
+        "pos": "v.",
+        "meaning_zh": "看着；眼睁睁看着",
+        "cefr": "A1",
+        "ipa": "/wɒtʃ/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "friend",
+        "surface": "friend",
+        "pos": "n.",
+        "meaning_zh": "朋友",
+        "cefr": "A1",
+        "ipa": "/frend/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "have to",
+        "surface": "have to get to him",
+        "school_level": "小学",
+        "explanation_zh": "表示一定要做，句中指阿宝坚持要找到知道真相的人。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "the last time",
+        "surface": "the last time",
+        "school_level": "初中",
+        "explanation_zh": "连起上一次见父母的时间与孔雀当时在场。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "come from",
+        "surface": "came from",
+        "school_level": "小学",
+        "explanation_zh": "在谈身份和过去时表示‘从哪里来’。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "the hardcore",
+        "surface": "The hardcore",
+        "school_level": "拓展",
+        "explanation_zh": "the＋形容词在这里指被称为非常强硬的一群人。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "watch someone be …",
+        "surface": "watch my friend be",
+        "school_level": "高中",
+        "explanation_zh": "这里是 watch＋宾语＋be＋过去分词，表达看着别人遭遇某事。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "祈使句后的间接疑问",
+        "surface": "tell me why",
+        "school_level": "初中",
+        "explanation_zh": "why 后省略双方已经明白的内容，表示请解释原因。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "what引导宾语从句",
+        "surface": "He knows what happened",
+        "school_level": "初中",
+        "explanation_zh": "what happened 整体作 knows 的宾语；what 同时作 happened 的主语。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "省略后的并列回答",
+        "surface": "Who I am",
+        "school_level": "高中",
+        "explanation_zh": "可以补成 (He knows) who I am，与上一条字幕的 where 从句并列。",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "用 do 强调肯定",
+        "surface": "do understand",
+        "school_level": "高中",
+        "explanation_zh": "悍娇虎用 do 加强语气，回应前一句 can't understand，表示‘确实明白’。",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      }
+    ]
+  }
+}
