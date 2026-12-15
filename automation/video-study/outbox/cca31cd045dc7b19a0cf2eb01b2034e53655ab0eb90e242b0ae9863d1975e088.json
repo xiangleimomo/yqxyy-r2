@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cca31cd045dc7b19a0cf2eb01b2034e53655ab0eb90e242b0ae9863d1975e088",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1011985-ep11",
+      "title_zh": "最好的菜，有时来自最意想不到的食材",
+      "title_en": "The Best Dishes Come from Unexpected Ingredients",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "duration_seconds": 5275,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1011985"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xwqepcmb.json",
+        "sha256": "b45d9f1965544c9ca87f697f79cdef5be717293b2c78797447c3fe7237b3dcb6",
+        "count": 1361
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cjtdfkvn.json",
+        "sha256": "fbb04acd67ab3aafa04ff19a9d1d6b341d31c8a861013ea2d92a7c6e89e2abae",
+        "count": 1361
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cca31cd045dc7b19a0cf2eb01b2034e53655ab0eb90e242b0ae9863d1975e088",
+  "course_id": "vs-film-tmdb1011985-ep11",
+  "source_sha256": "1080414f1ea2208193301c5ffafc49e66209c01157fe45cdb29b0d5ee273a301",
+  "title_zh": "最好的菜，有时来自最意想不到的食材",
+  "title_en": "The Best Dishes Come from Unexpected Ingredients",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "candidate",
+      "surface": "candidates",
+      "pos": "n.",
+      "meaning_zh": "候选人",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "successor",
+      "surface": "successor",
+      "pos": "n.",
+      "meaning_zh": "接班人；继任者",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ready",
+      "surface": "ready",
+      "pos": "adj.",
+      "meaning_zh": "准备好的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "kitchen",
+      "surface": "kitchen",
+      "pos": "n.",
+      "meaning_zh": "厨房",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "dish",
+      "surface": "dishes",
+      "pos": "n.",
+      "meaning_zh": "一道菜",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "unlikely",
+      "surface": "unlikely",
+      "pos": "adj.",
+      "meaning_zh": "不大可能的；意想不到的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ingredient",
+      "surface": "ingredients",
+      "pos": "n.",
+      "meaning_zh": "食材；原料",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "proverb",
+      "surface": "proverb",
+      "pos": "n.",
+      "meaning_zh": "谚语；格言",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "explanation_zh": "greatest 与 most unlikely 是两种最高级构法。",
+      "pattern": "the + 最高级 + 名词"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "I'm getting 表正在逐渐熟悉。",
+      "pattern": "主语 + am/is/are + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分人选和阿宝用来打比方的做菜词语。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "candidate",
+          "zh": "候选人"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "kitchen",
+          "zh": "厨房"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "dish",
+          "zh": "一道菜"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "ingredient",
+          "zh": "食材；原料"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝选谁来培养为继任者？",
+      "options": [
+        {
+          "id": "A",
+          "text": "小真"
+        },
+        {
+          "id": "B",
+          "text": "师父"
+        },
+        {
+          "id": "C",
+          "text": "平先生"
+        },
+        {
+          "id": "D",
+          "text": "龟大师"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "师父问为什么选择那只狐狸，指的是小真。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "师父表示怀疑之后，小真对自己有什么感受？",
+      "options": [
+        {
+          "id": "A",
+          "text": "确信什么都不需要学"
+        },
+        {
+          "id": "B",
+          "text": "不确定自己是否准备好"
+        },
+        {
+          "id": "C",
+          "text": "想马上离开和平谷"
+        },
+        {
+          "id": "D",
+          "text": "觉得阿宝是在开无关的玩笑"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "What about me says I'm ready for this? 说明她对自己没有把握。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "称号"
+        },
+        {
+          "id": "B",
+          "text": "候选人"
+        },
+        {
+          "id": "C",
+          "text": "食材"
+        },
+        {
+          "id": "D",
+          "text": "厨房"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "ingredient 在煮菜的比方中指食材。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ingredient",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "treat"
+        },
+        {
+          "id": "B",
+          "text": "rest"
+        },
+        {
+          "id": "C",
+          "text": "watch"
+        },
+        {
+          "id": "D",
+          "text": "train"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "师父提到要培养 chosen successor。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Out of all the candidates you choose\nto train as your worthy successor,",
+        "answer": "train",
+        "start_char": 40,
+        "end_char": 45
+      },
+      "clip": {
+        "start_ms": 4979605,
+        "end_ms": 4983483
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "unlikely"
+        },
+        {
+          "id": "B",
+          "text": "usual"
+        },
+        {
+          "id": "C",
+          "text": "fresh"
+        },
+        {
+          "id": "D",
+          "text": "simple"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "unlikely 表示最意想不到的食材。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "sometimes the greatest dishes come\nfrom the most unlikely ingredients.",
+        "answer": "unlikely",
+        "start_char": 49,
+        "end_char": 57
+      },
+      "clip": {
+        "start_ms": 5013096,
+        "end_ms": 5017684
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "He'll come around 里的 come around 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "可能会到厨房转一圈"
+        },
+        {
+          "id": "B",
+          "text": "他会慢慢想通"
+        },
+        {
+          "id": "C",
+          "text": "他会马上提出另一人选"
+        },
+        {
+          "id": "D",
+          "text": "他准备去旅行"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "阿宝在安慰小真，表示师父会渐渐接受。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "阿宝用最好菜肴的比喻想说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有候选人必须会做饭"
+        },
+        {
+          "id": "B",
+          "text": "最好菜肴只来自熟悉食材"
+        },
+        {
+          "id": "C",
+          "text": "看起来最意想不到的人也可能做得很好"
+        },
+        {
+          "id": "D",
+          "text": "如果没准备好可以先藏起来"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "意想不到的食材比喻出人意料却合适的人选。",
+      "word_ids": [
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00013",
+        "cue_00014"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝说自己开始掌握了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "打坐一整天"
+        },
+        {
+          "id": "B",
+          "text": "管理厨房进货"
+        },
+        {
+          "id": "C",
+          "text": "改变人们的外形"
+        },
+        {
+          "id": "D",
+          "text": "说格言这件事的门道"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "getting the hang of this proverb thing 指逐渐学会说格言。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "谚语；格言。重音在第一个音节。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "proverb",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "proverb",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "一句概括经验的‘格言’用哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "proverb"
+        },
+        {
+          "id": "B",
+          "text": "problem"
+        },
+        {
+          "id": "C",
+          "text": "progress"
+        },
+        {
+          "id": "D",
+          "text": "project"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "谚语；格言。重音在第一个音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1011985",
+  "series_id": "film-tmdb1011985",
+  "series_title_zh": "功夫熊猫4",
+  "series_title_en": "Kung Fu Panda 4",
+  "episode_number": 11,
+  "segment_start_ms": 4975017,
+  "segment_end_ms": 5024441,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝选小真做继任者。师父一时怀疑，小真也不确定自己是否准备好；阿宝用在父亲厨房学到的比喻鼓励她，同时体现自己已学着承担精神领袖的新角色。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "candidate",
+        "surface": "candidates",
+        "pos": "n.",
+        "meaning_zh": "候选人",
+        "cefr": "B1",
+        "ipa": "/ˈkændɪdət/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "train",
+        "surface": "train",
+        "pos": "v.",
+        "meaning_zh": "培训；培养",
+        "cefr": "A2",
+        "ipa": "/treɪn/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "worthy",
+        "surface": "worthy",
+        "pos": "adj.",
+        "meaning_zh": "值得选的；够资格的",
+        "cefr": "B2",
+        "ipa": "/ˈwɜːði/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "successor",
+        "surface": "successor",
+        "pos": "n.",
+        "meaning_zh": "接班人；继任者",
+        "cefr": "C1",
+        "ipa": "/səkˈsesə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "fox",
+        "surface": "fox",
+        "pos": "n.",
+        "meaning_zh": "狐狸",
+        "cefr": "A1",
+        "ipa": "/fɒks/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "thief",
+        "surface": "thief",
+        "pos": "n.",
+        "meaning_zh": "小偷",
+        "cefr": "A2",
+        "ipa": "/θiːf/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "bother",
+        "surface": "bother",
+        "pos": "v.",
+        "meaning_zh": "费心；操心",
+        "cefr": "B1",
+        "ipa": "/ˈbɒðə/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "meditate",
+        "surface": "meditate",
+        "pos": "v.",
+        "meaning_zh": "冥想；打坐",
+        "cefr": "B2",
+        "ipa": "/ˈmedɪteɪt/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "surface": "Probably",
+        "pos": "adv.",
+        "meaning_zh": "很可能；大概",
+        "cefr": "A2",
+        "ipa": "/ˈprɒbəbli/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "ready",
+        "surface": "ready",
+        "pos": "adj.",
+        "meaning_zh": "准备好的",
+        "cefr": "A1",
+        "ipa": "/ˈredi/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "kitchen",
+        "surface": "kitchen",
+        "pos": "n.",
+        "meaning_zh": "厨房",
+        "cefr": "A1",
+        "ipa": "/ˈkɪtʃən/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "dish",
+        "surface": "dishes",
+        "pos": "n.",
+        "meaning_zh": "一道菜",
+        "cefr": "A1",
+        "ipa": "/dɪʃ/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "unlikely",
+        "surface": "unlikely",
+        "pos": "adj.",
+        "meaning_zh": "不大可能的；意想不到的",
+        "cefr": "B1",
+        "ipa": "/ʌnˈlaɪkli/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "ingredient",
+        "surface": "ingredients",
+        "pos": "n.",
+        "meaning_zh": "食材；原料",
+        "cefr": "B1",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "spiritual",
+        "surface": "Spiritual",
+        "pos": "adj.",
+        "meaning_zh": "精神层面的",
+        "cefr": "B2",
+        "ipa": "/ˈspɪrɪtʃuəl/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "proverb",
+        "surface": "proverb",
+        "pos": "n.",
+        "meaning_zh": "谚语；格言",
+        "cefr": "B2",
+        "ipa": "/ˈprɒvɜːb/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "out of all the candidates",
+        "surface": "Out of all the candidates",
+        "school_level": "初中",
+        "explanation_zh": "表示从所有候选人中进行选择，强调有很多可选的人。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "I don't know why I bother",
+        "surface": "I don't even know why I bother",
+        "school_level": "高中",
+        "explanation_zh": "带无奈语气，表示都不明白自己为什么还要费心。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "come around",
+        "surface": "come around",
+        "school_level": "高中",
+        "explanation_zh": "这里指改变态度，慢慢想通并接受。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "be ready for",
+        "surface": "I'm ready for this",
+        "school_level": "小学",
+        "explanation_zh": "表示做好准备应对某件事。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "come from",
+        "surface": "come from the most unlikely ingredients",
+        "school_level": "小学",
+        "explanation_zh": "表示源自；在比喻中，好的结果有时来自令人意外的条件。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "get the hang of",
+        "surface": "getting the hang of",
+        "school_level": "拓展",
+        "explanation_zh": "表示逐渐摸到门道、学会一种技能。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "疑问词＋宾语从句",
+        "surface": "why I bother",
+        "school_level": "初中",
+        "explanation_zh": "why I bother 跟在 know 后作宾语，用 I bother 的陈述语序。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "as 引出根据",
+        "surface": "as I learned",
+        "school_level": "高中",
+        "explanation_zh": "as 说明下面的话依据自己的学习经历。",
+        "cue_ids": [
+          "cue_00013",
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "最高级 greatest 与 most unlikely",
+        "surface": "the greatest dishes",
+        "school_level": "初中",
+        "explanation_zh": "greatest 用 -est，most unlikely 用 most；两种最高级放在同一个比喻里。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "现在进行时表现进步",
+        "surface": "I'm getting the hang",
+        "school_level": "初中",
+        "explanation_zh": "am getting 表示正在慢慢熟悉，不是声称已经完全掌握。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
