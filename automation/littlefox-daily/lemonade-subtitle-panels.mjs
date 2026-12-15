@@ -5,7 +5,39 @@ const words=s=>s.normalize('NFKC').toLowerCase().match(/[a-z0-9]+/g)||[];
 const shape=[2,4,4,3,3,3,3,3,3,3,3,3,5,3,3,4];
 const panels=/<div\s+class=["']([ek])["']\s*>((?:\s*<div\s+class=["']talk["']\s*>\s*<span>[\s\S]*?<\/span>\s*<\/div>)+)\s*<\/div>/gi;
 const entries=s=>[...s.matchAll(/<span>([\s\S]*?)<\/span>/gi)].map(x=>cleanHtml(x[1])).filter(Boolean);
+const opening=new Map(Object.entries({"C0005181":{"n":1,"readCount":45,"shape":[4,3,3,6,4,4,4,5,3,2,2,4,4,3,4],"sizes":[1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]},"C0005186":{"n":2,"readCount":46,"shape":[3,3,3,4,3,3,3,5,4,3,3,4,3,3,2,4],"sizes":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]},"C0005187":{"n":3,"readCount":37,"shape":[3,3,3,3,4,3,2,2,3,3,2,3,4,3,2],"sizes":[1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]}}));
+
+function alignReviewedOpening(m,original,translated){
+ const config=opening.get(m.fc_id);
+ assert(m.translationProfile===lemonadePanelProfile&&m.seriesId==='little-fox-the-lemonade-detectives-fs0055'&&config&&m.episodeNumber===config.n,'Unexpected reviewed Lemonade opening profile');
+ const source=textParagraphs(original),groups=[...translated.matchAll(panels)];
+ assert.equal(source.length,config.readCount,'Official opening Read paragraph count changed');
+ assert.equal(groups.length,config.shape.length*2,'Official opening panel count changed');
+ const en=[],zh=[];
+ for(const [i,len] of config.shape.entries()){
+  const g=groups[2*i],z=groups[2*i+1];assert(g[1]==='e'&&z[1]==='k','Official opening panel order changed');
+  const a=entries(g[2]),b=entries(z[2]);
+  assert.equal(a.length,len,'Official opening English panel changed');assert.equal(b.length,len,'Official opening Chinese panel changed');
+  assert(a.every(x=>words(x).length>0)&&b.every(x=>/[\u3400-\u9fff]/u.test(x)),'Official opening subtitle is empty');
+  en.push(...a);zh.push(...b);
+ }
+ assert.deepEqual(en.flatMap(words),source.flatMap(x=>words(x.text)),'Opening English no longer matches official Read');
+ let i=0;
+ const out=config.sizes.map((size,j)=>{
+  const end=i+size,row={id:'p'+(j+1),text:en.slice(i,end).join(' '),translation:zh.slice(i,end).join(' ')};i=end;return row;
+ });
+ assert.equal(i,en.length,'Opening panel coverage incomplete');
+ const corrections=config.n===1?[[21,'她微笑着说：','她咧嘴一笑。'],[22,'给婴儿的','给小孩子玩的'],[32,'祝你新好运','祝你的新生意顺利']]:
+  config.n===2?[[37,'从逻辑上想一想.','从逻辑上想一想。'],[44,'一定是消失钱财时在附近的人','一定是钱不见时在附近的人']]:
+  [[28,'滑着滑板翻滚到亨利身边','踩着滑板滑到亨利身边']];
+ for(const [j,before,after] of corrections){
+  const x=out[j];assert.equal(x.translation.split(before).length,2,'Reviewed opening translation changed');x.translation=x.translation.replace(before,after);
+ }
+ return out;
+}
+
 export function alignReviewedLemonadePanels(m,original,translated){
+ if([1,2,3].includes(m?.episodeNumber))return alignReviewedOpening(m,original,translated);
  assert(m.translationProfile===lemonadePanelProfile&&m.seriesId==='little-fox-the-lemonade-detectives-fs0055'&&m.episodeNumber===4&&m.fc_id==='C0005188','Unexpected reviewed Lemonade profile');
  const source=textParagraphs(original);
  assert.equal(source.length,43,'Original Read paragraphs changed');
