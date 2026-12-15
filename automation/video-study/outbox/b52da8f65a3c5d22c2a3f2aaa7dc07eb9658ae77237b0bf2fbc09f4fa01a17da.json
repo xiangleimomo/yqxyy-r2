@@ -1,0 +1,838 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b52da8f65a3c5d22c2a3f2aaa7dc07eb9658ae77237b0bf2fbc09f4fa01a17da",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb159824-ep07",
+      "title_zh": "你心里接受他们了吗？",
+      "title_en": "Have You Let Them into Your Heart?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+      "duration_seconds": 4825,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-159824"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cdweikch.json",
+        "sha256": "02b025e026bb355bff4e6614f7f4bf87ae9df81b9b237369d2d2f96e546d9ea5",
+        "count": 1100
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmghxzkb.json",
+        "sha256": "3d338fb1ae28f3b58689706d904429d54708df4f74395784113ba3e5bccb9333",
+        "count": 1100
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b52da8f65a3c5d22c2a3f2aaa7dc07eb9658ae77237b0bf2fbc09f4fa01a17da",
+  "course_id": "vs-film-tmdb159824-ep07",
+  "source_sha256": "961847d42b2871a3e3584a6cfdf4ef21299a2f759448aa51e434f42b9f67edb7",
+  "title_zh": "你心里接受他们了吗？",
+  "title_en": "Have You Let Them into Your Heart?",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "worried",
+      "surface": "worried",
+      "pos": "adj.",
+      "meaning_zh": "担心的；忧虑的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "safe",
+      "surface": "safe",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "matter",
+      "surface": "matter",
+      "pos": "v.",
+      "meaning_zh": "重要；要紧",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "birthday",
+      "surface": "birthday",
+      "pos": "n.",
+      "meaning_zh": "生日",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "Wednesday",
+      "surface": "Wednesday",
+      "pos": "n.",
+      "meaning_zh": "星期三",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "move",
+      "surface": "moving",
+      "pos": "v.",
+      "meaning_zh": "搬家；迁居",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "leave",
+      "surface": "leave",
+      "pos": "v.",
+      "meaning_zh": "离开",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "heart",
+      "surface": "heart",
+      "pos": "n.",
+      "meaning_zh": "内心；情感或态度",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "We’ll 表示接下来决定做的事。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "I don’t think 后的句子说明她不认为父亲做到了什么。",
+      "pattern": "think + (that) + 从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "safe 表示处于安全状态；worried 表示担心。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "worried",
+          "zh": "担心的；忧虑的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "safe",
+          "zh": "安全的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "Wednesday",
+          "zh": "星期三"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "leave",
+          "zh": "离开"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "为什么梅菲丝这次对父亲失去信任？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她觉得丹尼斯跟父亲待在一起也可能不安全"
+        },
+        {
+          "id": "B",
+          "text": "父亲取消了生日派对"
+        },
+        {
+          "id": "C",
+          "text": "父亲突然不让他们住旅社"
+        },
+        {
+          "id": "D",
+          "text": "父亲明说再也不想见丹尼斯"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说连丹尼斯与外公相处，她也觉得不安全。",
+      "word_ids": [
+        "w02",
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "她决定在派对之后怎么做？",
+      "options": [
+        {
+          "id": "A",
+          "text": "再邀请更多怪物"
+        },
+        {
+          "id": "B",
+          "text": "搬走"
+        },
+        {
+          "id": "C",
+          "text": "留一周帮父亲收拾"
+        },
+        {
+          "id": "D",
+          "text": "继续旅行而不搬家"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说周三在这里过生日，然后他们就搬走。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有趣的"
+        },
+        {
+          "id": "B",
+          "text": "愤怒的"
+        },
+        {
+          "id": "C",
+          "text": "担心的"
+        },
+        {
+          "id": "D",
+          "text": "惊喜的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "worried 表示担心。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "worried",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monday"
+        },
+        {
+          "id": "B",
+          "text": "Friday"
+        },
+        {
+          "id": "C",
+          "text": "Sunday"
+        },
+        {
+          "id": "D",
+          "text": "Wednesday"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "她说生日将在星期三举行。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We'll have his birthday party here on Wednesday.",
+        "answer": "Wednesday",
+        "start_char": 38,
+        "end_char": 47
+      },
+      "clip": {
+        "start_ms": 3491613,
+        "end_ms": 3494282
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "heart"
+        },
+        {
+          "id": "B",
+          "text": "house"
+        },
+        {
+          "id": "C",
+          "text": "hand"
+        },
+        {
+          "id": "D",
+          "text": "hotel"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "梅菲丝说父亲还没有在内心接纳他们。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But I don't think you've let them into your heart.",
+        "answer": "heart",
+        "start_char": 44,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 3502207,
+        "end_ms": 3504709
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：Then we’re ___. 这里表达已经决定要搬家。",
+      "options": [
+        {
+          "id": "A",
+          "text": "moved"
+        },
+        {
+          "id": "B",
+          "text": "moving"
+        },
+        {
+          "id": "C",
+          "text": "moves"
+        },
+        {
+          "id": "D",
+          "text": "move"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "be + moving 可表示已有安排。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We’ll have his birthday party here. 中，We’ll 是什么的缩写？",
+      "options": [
+        {
+          "id": "A",
+          "text": "We are"
+        },
+        {
+          "id": "B",
+          "text": "We were"
+        },
+        {
+          "id": "C",
+          "text": "We will"
+        },
+        {
+          "id": "D",
+          "text": "We had"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "We’ll = We will。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I don’t think you’ve let them into your heart. 中，think 后面的内容说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "时间"
+        },
+        {
+          "id": "B",
+          "text": "派对地点"
+        },
+        {
+          "id": "C",
+          "text": "谁先说的话"
+        },
+        {
+          "id": "D",
+          "text": "她不认为父亲做到了什么"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "后一部分是 think 的内容，在这里用比喻指出父亲并未真正接纳。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "safe：安全的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "safe",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "safe",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "feel someone is safe 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "觉得某人处境安全"
+        },
+        {
+          "id": "B",
+          "text": "觉得某人很有意思"
+        },
+        {
+          "id": "C",
+          "text": "决定马上搬家"
+        },
+        {
+          "id": "D",
+          "text": "忘记了某件事"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "safe：安全的。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-159824",
+  "series_id": "film-tmdb159824",
+  "series_title_zh": "精灵旅社2",
+  "series_title_en": "Hotel Transylvania 2",
+  "episode_number": 7,
+  "segment_start_ms": 3476681,
+  "segment_end_ms": 3504709,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。连续取丹尼斯险情之后母女家庭冲突：梅菲丝指出父亲只让人类进旅社，还没有真正接纳他们，宣布过完生日将搬走。避免重复演示或语言练习危险举动。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "worried",
+        "surface": "worried",
+        "pos": "adj.",
+        "meaning_zh": "担心的；忧虑的",
+        "cefr": "A2",
+        "ipa": "/ˈwɝː.id/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "safe",
+        "surface": "safe",
+        "pos": "adj.",
+        "meaning_zh": "安全的",
+        "cefr": "A1",
+        "ipa": "/seɪf/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "around",
+        "surface": "around",
+        "pos": "preposition",
+        "meaning_zh": "在……身边；与……相处时",
+        "cefr": "A2",
+        "ipa": "/əˈraʊnd/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "even",
+        "surface": "even",
+        "pos": "adv.",
+        "meaning_zh": "甚至；连……也",
+        "cefr": "A2",
+        "ipa": "/ˈiː.vən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "feel like",
+        "surface": "feel like",
+        "pos": "v.",
+        "meaning_zh": "感觉像；feel like + 句子表示觉得某种情况成立",
+        "cefr": "B1",
+        "ipa": "/fiːl laɪk/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "matter",
+        "surface": "matter",
+        "pos": "v.",
+        "meaning_zh": "重要；要紧",
+        "cefr": "A2",
+        "ipa": "/ˈmæt̬.ɚ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "birthday",
+        "surface": "birthday",
+        "pos": "n.",
+        "meaning_zh": "生日",
+        "cefr": "A1",
+        "ipa": "/ˈbɝːθ.deɪ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "Wednesday",
+        "surface": "Wednesday",
+        "pos": "n.",
+        "meaning_zh": "星期三",
+        "cefr": "A1",
+        "ipa": "/ˈwenz.deɪ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "move",
+        "surface": "moving",
+        "pos": "v.",
+        "meaning_zh": "搬家；迁居",
+        "cefr": "A2",
+        "ipa": "/muːv/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "leave",
+        "surface": "leave",
+        "pos": "v.",
+        "meaning_zh": "离开",
+        "cefr": "A1",
+        "ipa": "/liːv/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "let",
+        "surface": "let",
+        "pos": "v.",
+        "meaning_zh": "让；允许",
+        "cefr": "A1",
+        "ipa": "/let/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "heart",
+        "surface": "heart",
+        "pos": "n.",
+        "meaning_zh": "内心；情感或态度",
+        "cefr": "A1",
+        "ipa": "/hɑːrt/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be worried",
+        "surface": "I was worried",
+        "school_level": "小学",
+        "explanation_zh": "担心；后面可以用一个句子来说明担心什么。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "feel like someone is safe",
+        "surface": "feel like he's safe around you",
+        "school_level": "初中",
+        "explanation_zh": "feel like + 从句在这里表示“觉得……”，不是 feel like doing 的“想做”。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "it doesn’t matter",
+        "surface": "it didn't matter",
+        "school_level": "小学",
+        "explanation_zh": "不重要；没有关系。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "have a birthday party",
+        "surface": "have his birthday party",
+        "school_level": "小学",
+        "explanation_zh": "给某人举行生日派对。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "let somebody into",
+        "surface": "let humans into your hotel",
+        "school_level": "初中",
+        "explanation_zh": "允许某人进入某个实际地点。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "let someone into your heart",
+        "surface": "let them into your heart",
+        "school_level": "高中",
+        "explanation_zh": "比喻真正从心里接纳某人。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "形容词后的内容从句",
+        "surface": "I was worried Dennis wasn't safe",
+        "school_level": "初中",
+        "explanation_zh": "worried 后可跟不带 that 的从句说明担心的内容。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "not even 表示更强的否定",
+        "surface": "I don't even feel like he's safe",
+        "school_level": "初中",
+        "explanation_zh": "even 强调出乎意料的更坏情形。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "will 表示对日程的决定",
+        "surface": "We'll have his birthday party here",
+        "school_level": "小学",
+        "explanation_zh": "We’ll 是 we will，表达对下一步日程的决定。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在进行时表达已决定的将来安排",
+        "surface": "Then we're moving",
+        "school_level": "初中",
+        "explanation_zh": "we’re moving 并非说正在搬东西，而是确定接下来会搬家。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "否定祈使句",
+        "surface": "Don't leave",
+        "school_level": "小学",
+        "explanation_zh": "Don’t + 动词原形，请对方别离开。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "现在完成时说明已经发生的改变",
+        "surface": "you've let humans into your hotel",
+        "school_level": "初中",
+        "explanation_zh": "have let 说明此前已让人类进入，现在谈这一步还不够。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ]
+  }
+}
