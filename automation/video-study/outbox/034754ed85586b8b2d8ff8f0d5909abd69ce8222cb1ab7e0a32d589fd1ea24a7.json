@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "034754ed85586b8b2d8ff8f0d5909abd69ce8222cb1ab7e0a32d589fd1ea24a7",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1327819-ep05",
+      "title_zh": "有王冠的河狸，却请大家叫它乔治",
+      "title_en": "A Beaver with a Crown Named George",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "duration_seconds": 6191,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1327819"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qxvuebjm.json",
+        "sha256": "cf2eb9fc33e7ad21251b0eaefec1029f59215f0915861e6811440998d201d5bf",
+        "count": 1612
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqntwaxm.json",
+        "sha256": "754c93114e43d0a23f1ccb7afc0650b08c8047f3ac9a12ccd7179329b3bfd905",
+        "count": 1612
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "034754ed85586b8b2d8ff8f0d5909abd69ce8222cb1ab7e0a32d589fd1ea24a7",
+  "course_id": "vs-film-tmdb1327819-ep05",
+  "source_sha256": "0a3adb5c28f2b713a38070f7ecd3d559d6f50e743e86e3661755ace2f71291a7",
+  "title_zh": "有王冠的河狸，却请大家叫它乔治",
+  "title_en": "A Beaver with a Crown Named George",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "crown",
+      "surface": "crown",
+      "pos": "n.",
+      "meaning_zh": "王冠",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "question",
+      "surface": "question",
+      "pos": "n.",
+      "meaning_zh": "问题",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "beaver",
+      "surface": "Beaver",
+      "pos": "n.",
+      "meaning_zh": "河狸",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "name",
+      "surface": "name",
+      "pos": "n.",
+      "meaning_zh": "名字",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ask",
+      "surface": "ask",
+      "pos": "v.",
+      "meaning_zh": "问",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "majesty",
+      "surface": "Majesty",
+      "pos": "n.",
+      "meaning_zh": "陛下；称呼君主的礼节性说法",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "father",
+      "surface": "father",
+      "pos": "n.",
+      "meaning_zh": "父亲",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sir",
+      "surface": "Sir",
+      "pos": "n.",
+      "meaning_zh": "对男性的尊称；先生",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "How did he get…? 问的是某物过去怎样得到。",
+      "pattern": "How + did + 主语 + 动词原形?"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "need to ask 说明要做什么。",
+      "pattern": "need + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "对应王冠、问题、陛下与父亲。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "crown",
+          "zh": "王冠"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "question",
+          "zh": "问题"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "majesty",
+          "zh": "陛下；称呼君主的礼节性说法"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "father",
+          "zh": "父亲"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅宝先注意到河狸戴着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一顶小王冠"
+        },
+        {
+          "id": "B",
+          "text": "一副眼镜"
+        },
+        {
+          "id": "C",
+          "text": "一双鞋"
+        },
+        {
+          "id": "D",
+          "text": "一张比赛入场券"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她先问 How did he get a little crown?。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "对方问名字时，梅宝怎样回答？",
+      "options": [
+        {
+          "id": "A",
+          "text": "叫我乔治"
+        },
+        {
+          "id": "B",
+          "text": "叫我梅宝"
+        },
+        {
+          "id": "C",
+          "text": "我没有名字"
+        },
+        {
+          "id": "D",
+          "text": "我刚搬出池塘"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她先小声说 Mabel，然后又重复得更清楚。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "父亲"
+        },
+        {
+          "id": "B",
+          "text": "冠军"
+        },
+        {
+          "id": "C",
+          "text": "陛下"
+        },
+        {
+          "id": "D",
+          "text": "朋友"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Your Majesty 是对君主的尊称。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "majesty",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "coat"
+        },
+        {
+          "id": "B",
+          "text": "cap"
+        },
+        {
+          "id": "C",
+          "text": "bell"
+        },
+        {
+          "id": "D",
+          "text": "crown"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅宝注意到它头上是一顶小王冠。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "How did he get a little crown?",
+        "answer": "crown",
+        "start_char": 24,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 1758417,
+        "end_ms": 1760041
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "father"
+        },
+        {
+          "id": "B",
+          "text": "brother"
+        },
+        {
+          "id": "C",
+          "text": "neighbor"
+        },
+        {
+          "id": "D",
+          "text": "coach"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "乔治笑说‘陛下’是它父亲的称呼。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "\"Your Majesty\" was my father.\nI'm George.",
+        "answer": "father",
+        "start_char": 22,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 1772667,
+        "end_ms": 1775124
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Come again? 是在请对方做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "日后再来"
+        },
+        {
+          "id": "B",
+          "text": "把刚刚的回答再说一次"
+        },
+        {
+          "id": "C",
+          "text": "不要再问名字"
+        },
+        {
+          "id": "D",
+          "text": "去取王冠"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "因为梅宝接下来就重复自己的名字。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I need to ask you something 表示她想做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "请对方猜她的名字"
+        },
+        {
+          "id": "B",
+          "text": "告诉对方自己来自哪里"
+        },
+        {
+          "id": "C",
+          "text": "先请对方听自己问件事"
+        },
+        {
+          "id": "D",
+          "text": "马上和对方告别"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "ask you something 是说有问题要问。",
+      "word_ids": [
+        "w05",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "听到 Your Majesty 后，乔治怎样介绍自己？",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续要求这个尊称"
+        },
+        {
+          "id": "B",
+          "text": "换个地方不回答"
+        },
+        {
+          "id": "C",
+          "text": "说它父亲叫梅宝"
+        },
+        {
+          "id": "D",
+          "text": "让她知道自己叫乔治"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "它说 I'm George，把对话拉回自然的名字称呼。",
+      "word_ids": [
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "王冠。元音 /aʊ/。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "crown",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crown",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词指国王或女王戴的王冠？",
+      "options": [
+        {
+          "id": "A",
+          "text": "crown"
+        },
+        {
+          "id": "B",
+          "text": "crowd"
+        },
+        {
+          "id": "C",
+          "text": "clown"
+        },
+        {
+          "id": "D",
+          "text": "brown"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "王冠。元音 /aʊ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1327819",
+  "series_id": "film-tmdb1327819",
+  "series_title_zh": "河狸变身计划",
+  "series_title_en": "Hoppers",
+  "episode_number": 5,
+  "segment_start_ms": 1758417,
+  "segment_end_ms": 1777666,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。梅宝在池塘遇见戴小王冠的乔治。她想问一个问题，先很郑重地称它陛下，乔治则轻松地介绍自己的名字。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "little",
+        "surface": "little",
+        "pos": "adj.",
+        "meaning_zh": "小的；little crown 指小王冠",
+        "cefr": "A1",
+        "ipa": "/ˈlɪtəl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "crown",
+        "surface": "crown",
+        "pos": "n.",
+        "meaning_zh": "王冠",
+        "cefr": "A2",
+        "ipa": "/kraʊn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "question",
+        "surface": "question",
+        "pos": "n.",
+        "meaning_zh": "问题",
+        "cefr": "A1",
+        "ipa": "/ˈkwestʃən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "beaver",
+        "surface": "Beaver",
+        "pos": "n.",
+        "meaning_zh": "河狸",
+        "cefr": "B1",
+        "ipa": "/ˈbiːvə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "name",
+        "surface": "name",
+        "pos": "n.",
+        "meaning_zh": "名字",
+        "cefr": "A1",
+        "ipa": "/neɪm/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "ask",
+        "surface": "ask",
+        "pos": "v.",
+        "meaning_zh": "问",
+        "cefr": "A1",
+        "ipa": "/ɑːsk/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "majesty",
+        "surface": "Majesty",
+        "pos": "n.",
+        "meaning_zh": "陛下；称呼君主的礼节性说法",
+        "cefr": "B2",
+        "ipa": "/ˈmædʒəsti/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "father",
+        "surface": "father",
+        "pos": "n.",
+        "meaning_zh": "父亲",
+        "cefr": "A1",
+        "ipa": "/ˈfɑːðə/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "sir",
+        "surface": "Sir",
+        "pos": "n.",
+        "meaning_zh": "对男性的尊称；先生",
+        "cefr": "A2",
+        "ipa": "/sɜː/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get a crown",
+        "surface": "get a little crown",
+        "school_level": "小学",
+        "explanation_zh": "得到一顶小王冠。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "you got a name",
+        "surface": "you got a name",
+        "school_level": "初中",
+        "explanation_zh": "口语里可省略助动词，问对方名字。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "come again",
+        "surface": "Come again",
+        "school_level": "初中",
+        "explanation_zh": "没听清，请对方再说一次。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "ask you something",
+        "surface": "ask you something",
+        "school_level": "小学",
+        "explanation_zh": "问你一件事；先征得对方听你提问。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "your majesty",
+        "surface": "Your Majesty",
+        "school_level": "高中",
+        "explanation_zh": "礼节性地称呼君主时说陛下。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "how did 简问过去方式",
+        "surface": "How did he get a little crown",
+        "school_level": "小学",
+        "explanation_zh": "did 表过去，后面的动词 get 不变过去式。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "got a name 的非正式问句",
+        "surface": "you got a name",
+        "school_level": "初中",
+        "explanation_zh": "用接近陈述句的短问法，正式些可以说 Do you have a name?。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "need to 问之前的开场",
+        "surface": "I need to ask you something",
+        "school_level": "小学",
+        "explanation_zh": "need to 加 ask 原形，表示有事情想问。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "I'm 加名字",
+        "surface": "I'm George",
+        "school_level": "小学",
+        "explanation_zh": "告诉别人自己的名字。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  }
+}
