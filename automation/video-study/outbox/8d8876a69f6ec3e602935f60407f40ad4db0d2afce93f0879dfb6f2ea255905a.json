@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "8d8876a69f6ec3e602935f60407f40ad4db0d2afce93f0879dfb6f2ea255905a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb404368-ep03",
+      "title_zh": "拉尔夫决定替朋友找零件",
+      "title_en": "Ralph’s Plan to Help His Friend",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/iVCrhBcpDaHGvv7CLYbK6PuXZo1.jpg",
+      "duration_seconds": 6747,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-404368"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/tzqgrhkd.json",
+        "sha256": "5d492f441d8e4d81a66e1d8256daad140d970610f68cd16bbb5185abf304fec6",
+        "count": 2459
+      },
+      "zh": {
+        "url": "https://u.pone.rs/firccflp.json",
+        "sha256": "cde9e3e4e65f6f59ac8dcfcbf3a3e20f060edf8a1d5c9d7bda966ff12dd341bc",
+        "count": 2459
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "8d8876a69f6ec3e602935f60407f40ad4db0d2afce93f0879dfb6f2ea255905a",
+  "course_id": "vs-film-tmdb404368-ep03",
+  "source_sha256": "7e720473da6493a32e203d3593fdc723fa6fddfbf58e0a5a4de1c5f16d2e9f8d",
+  "title_zh": "拉尔夫决定替朋友找零件",
+  "title_en": "Ralph’s Plan to Help His Friend",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "arcade",
+      "surface": "arcade",
+      "pos": "n.",
+      "meaning_zh": "游戏厅",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "part",
+      "surface": "part",
+      "pos": "n.",
+      "meaning_zh": "零件",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fix",
+      "surface": "fix",
+      "pos": "v.",
+      "meaning_zh": "修好",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mission",
+      "surface": "mission",
+      "pos": "n.",
+      "meaning_zh": "任务",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "cover",
+      "surface": "cover",
+      "pos": "v.",
+      "meaning_zh": "替人顶班；也可指代付",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "tab",
+      "surface": "tab",
+      "pos": "n.",
+      "meaning_zh": "账单（口语）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "owe",
+      "surface": "owe",
+      "pos": "v.",
+      "meaning_zh": "欠钱；欠某人",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "pay",
+      "surface": "paying",
+      "pos": "v.",
+      "meaning_zh": "付钱",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00020",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "what are you getting at 问你现在想说什么。",
+      "pattern": "What + are + 主语 + 动词-ing"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "I will cover for you 是主动提出帮助。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分城市地点、维修零件、账单和欠钱动作。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "arcade",
+          "zh": "游戏厅"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "part",
+          "zh": "零件"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "tab",
+          "zh": "账单（口语）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "owe",
+          "zh": "欠钱；欠某人"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "拉尔夫为什么想找方向盘零件？",
+      "options": [
+        {
+          "id": "A",
+          "text": "希望修好游戏，让云妮洛普重新开心"
+        },
+        {
+          "id": "B",
+          "text": "想给自己开一个新商店"
+        },
+        {
+          "id": "C",
+          "text": "打算改成一个赛车手"
+        },
+        {
+          "id": "D",
+          "text": "准备换掉游戏厅的招牌"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他把修好游戏和让朋友重新开心连在一起。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "费利克斯说游戏修好以后，住在他家的那些玩家会怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续住在他的屋里"
+        },
+        {
+          "id": "B",
+          "text": "重新有自己的家"
+        },
+        {
+          "id": "C",
+          "text": "去别处给他找饮料"
+        },
+        {
+          "id": "D",
+          "text": "一定都成为赛车冠军"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "will have homes of their own again 指重新有自己的家。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013",
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "付款已经结束"
+        },
+        {
+          "id": "B",
+          "text": "提前买票"
+        },
+        {
+          "id": "C",
+          "text": "欠钱"
+        },
+        {
+          "id": "D",
+          "text": "替人值班"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "owe 表欠钱或欠某人某样东西。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "owe",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "trip"
+        },
+        {
+          "id": "B",
+          "text": "idea"
+        },
+        {
+          "id": "C",
+          "text": "favor"
+        },
+        {
+          "id": "D",
+          "text": "mission"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "费利克斯说这是一个重要的任务。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Ralph, this is an important\nmission. A noble mission!",
+        "answer": "mission",
+        "start_char": 28,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 1000800,
+        "end_ms": 1004000
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "tab"
+        },
+        {
+          "id": "B",
+          "text": "book"
+        },
+        {
+          "id": "C",
+          "text": "car"
+        },
+        {
+          "id": "D",
+          "text": "cup"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "服务员问拉尔夫这笔账该怎么办。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Ralph, what about your tab?\nYou owe me for the root beer.",
+        "answer": "tab",
+        "start_char": 23,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 1006840,
+        "end_ms": 1009360
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I will cover for you 在费利克斯的原意里最可能是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "替对方保管衣服"
+        },
+        {
+          "id": "B",
+          "text": "替拉尔夫照应本来的工作或职责"
+        },
+        {
+          "id": "C",
+          "text": "为所有顾客付钱"
+        },
+        {
+          "id": "D",
+          "text": "不知道这件事"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他把它当成需要做的重要任务，表示愿意帮忙顶着。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016",
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "拉尔夫接着把这句承诺用到了哪件事上？",
+      "options": [
+        {
+          "id": "A",
+          "text": "确定方向盘型号"
+        },
+        {
+          "id": "B",
+          "text": "预订一辆赛车"
+        },
+        {
+          "id": "C",
+          "text": "替自己付饮料账单"
+        },
+        {
+          "id": "D",
+          "text": "找人关掉游戏厅"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "别人提到 tab 后，他说 Felix is gonna cover for me。",
+      "word_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019",
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "What are you getting at? 实际上在问什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "你手上拿着哪个零件"
+        },
+        {
+          "id": "B",
+          "text": "你能在什么时候回来"
+        },
+        {
+          "id": "C",
+          "text": "你准备在哪里买饮料"
+        },
+        {
+          "id": "D",
+          "text": "你到底想说什么"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "getting at 在这里询问意图，不是伸手拿物件。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "任务。注意中间 /ʃ/ 的发音。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "mission",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "mission",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘这是个重要任务’里的‘任务’用哪个单词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "mission"
+        },
+        {
+          "id": "B",
+          "text": "message"
+        },
+        {
+          "id": "C",
+          "text": "motion"
+        },
+        {
+          "id": "D",
+          "text": "mirror"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "任务。注意中间 /ʃ/ 的发音。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-404368",
+  "series_id": "film-tmdb404368",
+  "series_title_zh": "无敌破坏王2：大闹互联网",
+  "series_title_en": "Ralph Breaks the Internet",
+  "episode_number": 3,
+  "segment_start_ms": 972720,
+  "segment_end_ms": 1013600,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。拉尔夫想起有人在网上找到同款零件，决定帮云妮洛普修好游戏。费利克斯愿意先照应他的工作，拉尔夫却玩笑般理解成他也愿意替大家付账。课程只讲朋友互助和表达双关。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "arcade",
+        "surface": "arcade",
+        "pos": "n.",
+        "meaning_zh": "游戏厅",
+        "cefr": "B1",
+        "ipa": "/ɑːˈkeɪd/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "steering",
+        "surface": "steering",
+        "pos": "n.",
+        "meaning_zh": "转向；与 wheel 合成‘方向盘’",
+        "cefr": "B1",
+        "ipa": "/ˈstɪərɪŋ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "part",
+        "surface": "part",
+        "pos": "n.",
+        "meaning_zh": "零件",
+        "cefr": "A2",
+        "ipa": "/pɑːt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "fix",
+        "surface": "fix",
+        "pos": "v.",
+        "meaning_zh": "修好",
+        "cefr": "A2",
+        "ipa": "/fɪks/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "lovable",
+        "surface": "lovable",
+        "pos": "adj.",
+        "meaning_zh": "讨人喜欢的",
+        "cefr": "B2",
+        "ipa": "/ˈlʌvəbəl/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "scamp",
+        "surface": "scamps",
+        "pos": "n.",
+        "meaning_zh": "小淘气；淘气鬼",
+        "cefr": "C1",
+        "ipa": "/skæmp/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "sanity",
+        "surface": "sanity",
+        "pos": "n.",
+        "meaning_zh": "理智；清醒状态",
+        "cefr": "C1",
+        "ipa": "/ˈsænəti/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "mission",
+        "surface": "mission",
+        "pos": "n.",
+        "meaning_zh": "任务",
+        "cefr": "B1",
+        "ipa": "/ˈmɪʃən/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "noble",
+        "surface": "noble",
+        "pos": "adj.",
+        "meaning_zh": "高尚的；值得敬重的",
+        "cefr": "B2",
+        "ipa": "/ˈnəʊbəl/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "cover",
+        "surface": "cover",
+        "pos": "v.",
+        "meaning_zh": "替人顶班；也可指代付",
+        "cefr": "B1",
+        "ipa": "/ˈkʌvə/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "pal",
+        "surface": "pal",
+        "pos": "n.",
+        "meaning_zh": "朋友；老兄",
+        "cefr": "B1",
+        "ipa": "/pæl/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "tab",
+        "surface": "tab",
+        "pos": "n.",
+        "meaning_zh": "账单（口语）",
+        "cefr": "B2",
+        "ipa": "/tæb/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "owe",
+        "surface": "owe",
+        "pos": "v.",
+        "meaning_zh": "欠钱；欠某人",
+        "cefr": "B1",
+        "ipa": "/əʊ/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "pay",
+        "surface": "paying",
+        "pos": "v.",
+        "meaning_zh": "付钱",
+        "cefr": "A1",
+        "ipa": "/peɪ/",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get at",
+        "surface": "getting at",
+        "school_level": "高中",
+        "explanation_zh": "委婉问对方真正想表达什么，不是说正伸手拿东西。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "steering wheel",
+        "surface": "steering wheel",
+        "school_level": "小学",
+        "explanation_zh": "用于控制方向的方向盘。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "make someone happy",
+        "surface": "make Vanellope happy again",
+        "school_level": "小学",
+        "explanation_zh": "使某人开心；happy 是补充说明结果的形容词。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "destroy someone's sanity",
+        "surface": "destroying my sanity",
+        "school_level": "拓展",
+        "explanation_zh": "夸张说让自己快受不了了；不是对他人心理状况的判断。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "of one's own",
+        "surface": "of their own",
+        "school_level": "初中",
+        "explanation_zh": "表示属于某人自己、由他们自己使用。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "cover for someone",
+        "surface": "cover for you",
+        "school_level": "高中",
+        "explanation_zh": "替别人照应工作等；后面在付账场景中拉尔夫玩笑地借用 cover 的另一层意思。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "owe someone for something",
+        "surface": "owe me for the root beer",
+        "school_level": "初中",
+        "explanation_zh": "因某种物品或服务欠某人钱。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "on the house",
+        "surface": "on the house",
+        "school_level": "拓展",
+        "explanation_zh": "在餐馆或饮料店里，表示由店方请客、不向顾客收钱；拉尔夫接着说其实由费利克斯付。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what 开头问真正意思",
+        "surface": "what are you getting at",
+        "school_level": "初中",
+        "explanation_zh": "用现在进行时问某人眼下想说什么。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "surface": "Getting that part's the only thing",
+        "school_level": "高中",
+        "explanation_zh": "Getting that part 整体是主语，part’s 在这里是 part is 的缩写。",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "if 条件从句的被动",
+        "surface": "if Sugar Rush is fixed",
+        "school_level": "高中",
+        "explanation_zh": "is fixed 表被修好；主句 will have 说的是此后会发生什么。",
+        "cue_ids": [
+          "cue_00011",
+          "cue_00012",
+          "cue_00013",
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "情态／将来承诺",
+        "surface": "I will cover for you",
+        "school_level": "初中",
+        "explanation_zh": "will 在对话里表达说话人作出的承诺。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      }
+    ]
+  }
+}
