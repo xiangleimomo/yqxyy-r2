@@ -1,0 +1,821 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "520a756286c6db9f4083872a617158a19f68f37657ffba86572ac1d764890b88",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1327819-ep08",
+      "title_zh": "人类和动物，真能算一起的吗？",
+      "title_en": "Are Humans and Animals in This Together?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "duration_seconds": 6191,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1327819"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qxvuebjm.json",
+        "sha256": "cf2eb9fc33e7ad21251b0eaefec1029f59215f0915861e6811440998d201d5bf",
+        "count": 1612
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqntwaxm.json",
+        "sha256": "754c93114e43d0a23f1ccb7afc0650b08c8047f3ac9a12ccd7179329b3bfd905",
+        "count": 1612
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "520a756286c6db9f4083872a617158a19f68f37657ffba86572ac1d764890b88",
+  "course_id": "vs-film-tmdb1327819-ep08",
+  "source_sha256": "7485b51968a976d08a618c13b869fdd0800d932ea801d2ba2a9320bde2cb6a0c",
+  "title_zh": "人类和动物，真能算一起的吗？",
+  "title_en": "Are Humans and Animals in This Together?",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "rule",
+      "surface": "rules",
+      "pos": "n.",
+      "meaning_zh": "规则；规矩",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "everyone",
+      "surface": "everyone",
+      "pos": "pron.",
+      "meaning_zh": "每个人；所有人",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "human",
+      "surface": "Humans",
+      "pos": "n.",
+      "meaning_zh": "人类",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "part",
+      "surface": "part",
+      "pos": "n.",
+      "meaning_zh": "一部分",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "together",
+      "surface": "together",
+      "pos": "adv.",
+      "meaning_zh": "一起；共同",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "remember",
+      "surface": "remember",
+      "pos": "v.",
+      "meaning_zh": "记得",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "place",
+      "surface": "place",
+      "pos": "n.",
+      "meaning_zh": "地方；共同的环境",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "heart",
+      "surface": "hearts",
+      "pos": "n.",
+      "meaning_zh": "内心；in their hearts 指在他们内心深处",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "humans are not a part 表示梅宝眼下的看法。",
+      "pattern": "主语 + be + not + 表语"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "I think 后面的 they do 表达乔治的判断。",
+      "pattern": "I think + (that) + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对规则、人类、一部分和地方。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "rule",
+          "zh": "规则；规矩"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "human",
+          "zh": "人类"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "part",
+          "zh": "一部分"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "place",
+          "zh": "地方；共同的环境"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "乔治觉得池塘规矩要适合哪些对象？",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有人，包括动物和人类"
+        },
+        {
+          "id": "B",
+          "text": "只适用于河狸"
+        },
+        {
+          "id": "C",
+          "text": "只适用于新来的人"
+        },
+        {
+          "id": "D",
+          "text": "只适用于梅宝自己"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它说 they got to work for everyone，并把人类也列在其中。",
+      "word_ids": [
+        "w02",
+        "w01",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "乔治怎样看待动物和人的不同家园？",
+      "options": [
+        {
+          "id": "A",
+          "text": "它们永远无法共存"
+        },
+        {
+          "id": "B",
+          "text": "其实都是同一个大地方"
+        },
+        {
+          "id": "C",
+          "text": "它们分别由不同的学校管理"
+        },
+        {
+          "id": "D",
+          "text": "动物需要搬到更远的地方"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它说 Animal homes, human homes, they're all just one big place。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "规则"
+        },
+        {
+          "id": "B",
+          "text": "朋友"
+        },
+        {
+          "id": "C",
+          "text": "一部分"
+        },
+        {
+          "id": "D",
+          "text": "动物"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "part of 指属于整体的一部分。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "part",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "one"
+        },
+        {
+          "id": "B",
+          "text": "number"
+        },
+        {
+          "id": "C",
+          "text": "today"
+        },
+        {
+          "id": "D",
+          "text": "everyone"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "乔治说规矩得对所有人有用。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But they got to work for everyone.",
+        "answer": "everyone",
+        "start_char": 25,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 1881208,
+        "end_ms": 1882666
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "together"
+        },
+        {
+          "id": "B",
+          "text": "away"
+        },
+        {
+          "id": "C",
+          "text": "later"
+        },
+        {
+          "id": "D",
+          "text": "again"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "乔治说大家是在同一条船上。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We're all in this together, remember?",
+        "answer": "together",
+        "start_char": 18,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 1889917,
+        "end_ms": 1891791
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Humans just don't see it that way 里 it 指什么看法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "梅宝认为乔治不记得她的名字"
+        },
+        {
+          "id": "B",
+          "text": "人和动物共享同一个家园"
+        },
+        {
+          "id": "C",
+          "text": "人都不能看到池塘水"
+        },
+        {
+          "id": "D",
+          "text": "森林面积太小无法住河狸"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "上一句刚描述人和动物的家是在同一个大地方。",
+      "word_ids": [
+        "w03",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009",
+        "cue_00010",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I think in their hearts, they do 中 do 替代什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "看见水"
+        },
+        {
+          "id": "B",
+          "text": "把东西拿走"
+        },
+        {
+          "id": "C",
+          "text": "关心周围其他伙伴"
+        },
+        {
+          "id": "D",
+          "text": "记住一条规则"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "上一句说他们 don't care，乔治说他们内心其实在乎。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00013",
+        "cue_00014",
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "两位角色争论的真正分歧是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "这条规定是第几条"
+        },
+        {
+          "id": "B",
+          "text": "哪位朋友先到池塘"
+        },
+        {
+          "id": "C",
+          "text": "乔治是不是认识梅宝"
+        },
+        {
+          "id": "D",
+          "text": "人类是否属于共同体，也是否关心其他生命"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅宝不看好这种关心，乔治相信彼此属于共同家园。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00006",
+        "cue_00007",
+        "cue_00008",
+        "cue_00012",
+        "cue_00014",
+        "cue_00015"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "一起；第二音节重读。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "together",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "together",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示一起做一件事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "together"
+        },
+        {
+          "id": "B",
+          "text": "weather"
+        },
+        {
+          "id": "C",
+          "text": "gather"
+        },
+        {
+          "id": "D",
+          "text": "another"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "一起；第二音节重读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1327819",
+  "series_id": "film-tmdb1327819",
+  "series_title_zh": "河狸变身计划",
+  "series_title_en": "Hoppers",
+  "episode_number": 8,
+  "segment_start_ms": 1877125,
+  "segment_end_ms": 1910666,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。梅宝觉得人类不算池塘共同体的一部分，乔治却认为动物的家和人的家是同一个大地方。两人对人类能不能在乎别的生命有不同判断。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "inconsistent",
+        "surface": "inconsistent",
+        "pos": "adj.",
+        "meaning_zh": "前后不一致，彼此冲突",
+        "cefr": "C1",
+        "ipa": "/ˌɪnkənˈsɪstənt/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "rule",
+        "surface": "rules",
+        "pos": "n.",
+        "meaning_zh": "规则；规矩",
+        "cefr": "A2",
+        "ipa": "/ruːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "everyone",
+        "surface": "everyone",
+        "pos": "pron.",
+        "meaning_zh": "每个人；所有人",
+        "cefr": "A1",
+        "ipa": "/ˈevriwʌn/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "Humans",
+        "pos": "n.",
+        "meaning_zh": "人类",
+        "cefr": "A2",
+        "ipa": "/ˈhjuːmən/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "part",
+        "surface": "part",
+        "pos": "n.",
+        "meaning_zh": "一部分",
+        "cefr": "A1",
+        "ipa": "/pɑːt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "together",
+        "surface": "together",
+        "pos": "adv.",
+        "meaning_zh": "一起；共同",
+        "cefr": "A1",
+        "ipa": "/təˈɡeðə/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "remember",
+        "surface": "remember",
+        "pos": "v.",
+        "meaning_zh": "记得",
+        "cefr": "A1",
+        "ipa": "/rɪˈmembə/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "place",
+        "surface": "place",
+        "pos": "n.",
+        "meaning_zh": "地方；共同的环境",
+        "cefr": "A1",
+        "ipa": "/pleɪs/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "themselves",
+        "surface": "themselves",
+        "pos": "pron.",
+        "meaning_zh": "他们自己",
+        "cefr": "A2",
+        "ipa": "/ðəmˈselvz/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "heart",
+        "surface": "hearts",
+        "pos": "n.",
+        "meaning_zh": "内心；in their hearts 指在他们内心深处",
+        "cefr": "A2",
+        "ipa": "/hɑːt/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "work for everyone",
+        "surface": "work for everyone",
+        "school_level": "初中",
+        "explanation_zh": "规则对所有人适用且能发挥作用。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "a part of",
+        "surface": "a part of your pond",
+        "school_level": "小学",
+        "explanation_zh": "是你们池塘共同体的一部分。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "in this together",
+        "surface": "we're all in this together",
+        "school_level": "初中",
+        "explanation_zh": "共同处于这个处境，需要一起面对。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "see it that way",
+        "surface": "don't see it that way",
+        "school_level": "初中",
+        "explanation_zh": "没有那样看待事情；不是眼睛看不到。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "keep it to oneself",
+        "surface": "want it all to themselves",
+        "school_level": "高中",
+        "explanation_zh": "希望所有东西只归自己。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "in their hearts",
+        "surface": "in their hearts",
+        "school_level": "初中",
+        "explanation_zh": "打心底里。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "do too",
+        "surface": "Do too",
+        "school_level": "拓展",
+        "explanation_zh": "非正式简短反驳，指‘就是有/就是会’；本段对应他们确实在乎。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "got to 指必须",
+        "surface": "they got to work for everyone",
+        "school_level": "初中",
+        "explanation_zh": "口语中 got to 相当于 have to，说明规则必须对大家都合适。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "not a part 表否定归属",
+        "surface": "humans are not a part of your pond",
+        "school_level": "小学",
+        "explanation_zh": "主语 humans 是复数，用 are；not 否定属于。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "they do 代替前述动作",
+        "surface": "I think in their hearts, they do",
+        "school_level": "初中",
+        "explanation_zh": "do 代替 care about you or anyone else，乔治认为他们内心仍在乎。",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "反身代词加强只为自己",
+        "surface": "They want it all to themselves",
+        "school_level": "初中",
+        "explanation_zh": "to themselves 在这里表示一切只留给自己。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ]
+  }
+}
