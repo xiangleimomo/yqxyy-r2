@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "7cd4a995106a5fc2fa96764e4ba346f24c9037addc6249a9098265faff036c44",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb140300-ep01",
+      "title_zh": "就算是大师，也永远有东西可学",
+      "title_en": "Even a Master Has More to Learn",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+      "duration_seconds": 5683,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-140300"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/fvudgmxr.json",
+        "sha256": "abaad5447a284b508d998561788e7538279f4f25b2e76ecc6dbb106c1f6cc6a2",
+        "count": 1737
+      },
+      "zh": {
+        "url": "https://u.pone.rs/fiopwjbe.json",
+        "sha256": "9a577659843761e38956813a32fe153b2a332e5f98438a2070aef10107f90cea",
+        "count": 1737
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "7cd4a995106a5fc2fa96764e4ba346f24c9037addc6249a9098265faff036c44",
+  "course_id": "vs-film-tmdb140300-ep01",
+  "source_sha256": "0d80e04ae089f36d1450eb012eb01d656a2d252efdf75555ba795f86df43acc0",
+  "title_zh": "就算是大师，也永远有东西可学",
+  "title_en": "Even a Master Has More to Learn",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "occasion",
+      "surface": "occasion",
+      "pos": "n.",
+      "meaning_zh": "特别场合；缘由",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "final",
+      "surface": "final",
+      "pos": "adj.",
+      "meaning_zh": "最后的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "healthy",
+      "surface": "healthy",
+      "pos": "adj.",
+      "meaning_zh": "健康的；气色好的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "training",
+      "surface": "training",
+      "pos": "n.",
+      "meaning_zh": "训练；培养",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "warrior",
+      "surface": "Warrior",
+      "pos": "n.",
+      "meaning_zh": "勇士",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "teach",
+      "surface": "teach",
+      "pos": "v.",
+      "meaning_zh": "教；授课",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "master",
+      "surface": "master",
+      "pos": "n.",
+      "meaning_zh": "大师；技艺高超的人",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "Today will be 是用 will 陈述将要发生的安排。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "explanation_zh": "what to do 表示该做什么。",
+      "pattern": "疑问词 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分场合、课程阶段、训练和人的身份。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "occasion",
+          "zh": "特别场合；缘由"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "final",
+          "zh": "最后的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "training",
+          "zh": "训练；培养"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "master",
+          "zh": "大师；技艺高超的人"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "师父宣布这一天是什么日子？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自己教最后一堂课的日子"
+        },
+        {
+          "id": "B",
+          "text": "阿宝第一次进山的日子"
+        },
+        {
+          "id": "C",
+          "text": "五侠休假的日子"
+        },
+        {
+          "id": "D",
+          "text": "师父身体检查的日子"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 Today will be my final class。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "师父把接下来的训练交给了谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "悍娇虎"
+        },
+        {
+          "id": "B",
+          "text": "神龙大侠阿宝"
+        },
+        {
+          "id": "C",
+          "text": "一位陌生师父"
+        },
+        {
+          "id": "D",
+          "text": "任由五侠自己决定"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "in the hands of the Dragon Warrior 表示交到神龙大侠手里，由他负责。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "翅膀"
+        },
+        {
+          "id": "B",
+          "text": "理由不明的动作"
+        },
+        {
+          "id": "C",
+          "text": "特别的场合"
+        },
+        {
+          "id": "D",
+          "text": "安静的地方"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "occasion 这里指特别的场合或事情。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "occasion",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "cooking"
+        },
+        {
+          "id": "B",
+          "text": "paintings"
+        },
+        {
+          "id": "C",
+          "text": "reading"
+        },
+        {
+          "id": "D",
+          "text": "training"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "师父在安排今后的训练。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "your training will be\nin the hands",
+        "answer": "training",
+        "start_char": 5,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 374280,
+        "end_ms": 376630
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "master"
+        },
+        {
+          "id": "B",
+          "text": "visitor"
+        },
+        {
+          "id": "C",
+          "text": "customer"
+        },
+        {
+          "id": "D",
+          "text": "neighbor"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "师父强调大师也不能停止学习。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "There is always something\nmore to learn, even for a master.",
+        "answer": "master",
+        "start_char": 52,
+        "end_char": 58
+      },
+      "clip": {
+        "start_ms": 396317,
+        "end_ms": 400001
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "阿宝提到悍娇虎时，举的是哪个理由？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她刚学会写字"
+        },
+        {
+          "id": "B",
+          "text": "她常告诉大家该做什么"
+        },
+        {
+          "id": "C",
+          "text": "她生病了不想教"
+        },
+        {
+          "id": "D",
+          "text": "她已经教完最后一课"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "阿宝调侃她总是告诉别人该做什么。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "from now on 指从什么时候起？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从很久以前起"
+        },
+        {
+          "id": "B",
+          "text": "从明年某个月起"
+        },
+        {
+          "id": "C",
+          "text": "从现在起"
+        },
+        {
+          "id": "D",
+          "text": "从下一场比赛结束之后起"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "from now on 指此时起的后续安排。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "师父最后想让阿宝明白什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "五侠已经没有什么可学"
+        },
+        {
+          "id": "B",
+          "text": "成为大师后可以不再上课"
+        },
+        {
+          "id": "C",
+          "text": "只有入门学生才需要学习"
+        },
+        {
+          "id": "D",
+          "text": "即使是大师，也总有可以学的东西"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "There is always something more to learn, even for a master 正是他的回答。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "教；动词。注意结尾 /tʃ/。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "teach",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "teach",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "用英语说‘教别人’时，应该用哪个动词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "teach"
+        },
+        {
+          "id": "B",
+          "text": "reach"
+        },
+        {
+          "id": "C",
+          "text": "touch"
+        },
+        {
+          "id": "D",
+          "text": "taste"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "教；动词。注意结尾 /tʃ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-140300",
+  "series_id": "film-tmdb140300",
+  "series_title_zh": "功夫熊猫3",
+  "series_title_en": "Kung Fu Panda 3",
+  "episode_number": 1,
+  "segment_start_ms": 357089,
+  "segment_end_ms": 400001,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。师父宣布这是他的最后一堂课，把五侠的训练交给阿宝。阿宝担心没有什么可教，师父提醒他大师也要不断学习。选段止于这个提醒，不包含之后的身体动作演示。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "dramatic",
+        "surface": "Dramatic",
+        "pos": "adj.",
+        "meaning_zh": "引人注目的；有戏剧性的",
+        "cefr": "B1",
+        "ipa": "/drəˈmætɪk/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "entrance",
+        "surface": "Entrance",
+        "pos": "n.",
+        "meaning_zh": "入场；登场",
+        "cefr": "B1",
+        "ipa": "/ˈentrəns/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "occasion",
+        "surface": "occasion",
+        "pos": "n.",
+        "meaning_zh": "特别场合；缘由",
+        "cefr": "B1",
+        "ipa": "/əˈkeɪʒən/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "final",
+        "surface": "final",
+        "pos": "adj.",
+        "meaning_zh": "最后的",
+        "cefr": "A2",
+        "ipa": "/ˈfaɪnəl/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "class",
+        "surface": "class",
+        "pos": "n.",
+        "meaning_zh": "一堂课",
+        "cefr": "A1",
+        "ipa": "/klɑːs/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "sick",
+        "surface": "sick",
+        "pos": "adj.",
+        "meaning_zh": "生病的",
+        "cefr": "A2",
+        "ipa": "/sɪk/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "although",
+        "surface": "Although",
+        "pos": "conj.",
+        "meaning_zh": "虽然",
+        "cefr": "B1",
+        "ipa": "/ɔːlˈðəʊ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "healthy",
+        "surface": "healthy",
+        "pos": "adj.",
+        "meaning_zh": "健康的；气色好的",
+        "cefr": "A1",
+        "ipa": "/ˈhelθi/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "training",
+        "surface": "training",
+        "pos": "n.",
+        "meaning_zh": "训练；培养",
+        "cefr": "A2",
+        "ipa": "/ˈtreɪnɪŋ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "warrior",
+        "surface": "Warrior",
+        "pos": "n.",
+        "meaning_zh": "勇士",
+        "cefr": "B1",
+        "ipa": "/ˈwɒriə/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "teach",
+        "surface": "teach",
+        "pos": "v.",
+        "meaning_zh": "教；授课",
+        "cefr": "A1",
+        "ipa": "/tiːtʃ/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "quiet",
+        "surface": "quiet",
+        "pos": "adj.",
+        "meaning_zh": "安静的",
+        "cefr": "A1",
+        "ipa": "/ˈkwaɪət/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "mean",
+        "surface": "mean",
+        "pos": "v.",
+        "meaning_zh": "意指；想表达",
+        "cefr": "A2",
+        "ipa": "/miːn/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "master",
+        "surface": "master",
+        "pos": "n.",
+        "meaning_zh": "大师；技艺高超的人",
+        "cefr": "B1",
+        "ipa": "/ˈmɑːstə/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "what's the occasion",
+        "surface": "What's the occasion",
+        "school_level": "高中",
+        "explanation_zh": "询问为什么有特别的安排或庆祝；阿宝看到不同寻常的登场才问。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "from now on",
+        "surface": "from now on",
+        "school_level": "初中",
+        "explanation_zh": "表示从现在开始，之后一直如此。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "in the hands of",
+        "surface": "in the hands",
+        "school_level": "高中",
+        "explanation_zh": "比喻某事由某人负责或掌管；下一条字幕说负责的是神龙大侠。",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "tell someone what to do",
+        "surface": "telling everyone what to do",
+        "school_level": "初中",
+        "explanation_zh": "告诉某人该怎么做。本句带阿宝的调侃。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "you see what I mean",
+        "surface": "You see what I mean",
+        "school_level": "初中",
+        "explanation_zh": "询问对方现在是否明白自己的意思，常接在一个刚发生的例子后面。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "come on",
+        "surface": "Come on",
+        "school_level": "初中",
+        "explanation_zh": "这里表示难以置信或想反驳，近似‘拜托’，并非邀人走过来。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "will 表将来的安排",
+        "surface": "Today will be",
+        "school_level": "小学",
+        "explanation_zh": "用 will be 陈述师父已经宣布的安排。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "省略的反问 Why not",
+        "surface": "Why not Tigress",
+        "school_level": "初中",
+        "explanation_zh": "省略了更长的 why shouldn't Tigress teach，简洁地问为什么不是她。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "疑问词＋不定式",
+        "surface": "what to do",
+        "school_level": "初中",
+        "explanation_zh": "what to do 指该做什么，跟在 telling everyone 后说明被告知的内容。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "there is 表存在",
+        "surface": "There is always something",
+        "school_level": "小学",
+        "explanation_zh": "there is 用于说明总有某个东西或某件事存在。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "不定式作后置定语",
+        "surface": "something more to learn",
+        "school_level": "高中",
+        "explanation_zh": "to learn 修饰 something more，表示还有可以学的东西。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ]
+  }
+}
