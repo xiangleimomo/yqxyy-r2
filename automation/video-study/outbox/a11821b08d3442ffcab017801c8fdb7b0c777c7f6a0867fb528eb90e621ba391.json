@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a11821b08d3442ffcab017801c8fdb7b0c777c7f6a0867fb528eb90e621ba391",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1011985-ep05",
+      "title_zh": "一颗桃核，提醒人还有潜力",
+      "title_en": "A Peach Pit Full of Possibility",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "duration_seconds": 5275,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1011985"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xwqepcmb.json",
+        "sha256": "b45d9f1965544c9ca87f697f79cdef5be717293b2c78797447c3fe7237b3dcb6",
+        "count": 1361
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cjtdfkvn.json",
+        "sha256": "fbb04acd67ab3aafa04ff19a9d1d6b341d31c8a861013ea2d92a7c6e89e2abae",
+        "count": 1361
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a11821b08d3442ffcab017801c8fdb7b0c777c7f6a0867fb528eb90e621ba391",
+  "course_id": "vs-film-tmdb1011985-ep05",
+  "source_sha256": "398fbb64a035f441fa82bda4ded02cfc42368e164eae1b7f7dfc9db428175fc2",
+  "title_zh": "一颗桃核，提醒人还有潜力",
+  "title_en": "A Peach Pit Full of Possibility",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "pit",
+      "surface": "pit",
+      "pos": "n.",
+      "meaning_zh": "果核（美式）",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wisdom",
+      "surface": "wisdom",
+      "pos": "n.",
+      "meaning_zh": "智慧",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "remind",
+      "surface": "remind",
+      "pos": "v.",
+      "meaning_zh": "提醒；使想起",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "promise",
+      "surface": "promise",
+      "pos": "n.",
+      "meaning_zh": "潜力；有希望实现的可能",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mighty",
+      "surface": "mighty",
+      "pos": "adj.",
+      "meaning_zh": "强大的；参天的",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "compliment",
+      "surface": "compliment",
+      "pos": "n.",
+      "meaning_zh": "称赞",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "insult",
+      "surface": "insult",
+      "pos": "n.",
+      "meaning_zh": "侮辱；冒犯的话",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "that every pit holds ... 说明阿宝想起的内容。",
+      "pattern": "remind + 人 + that + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分桃核象征和对话结尾的两种言语评价。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "pit",
+          "zh": "果核（美式）"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "wisdom",
+          "zh": "智慧"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "compliment",
+          "zh": "称赞"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "insult",
+          "zh": "侮辱；冒犯的话"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝拿给小真看的是哪样东西？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一颗桃核"
+        },
+        {
+          "id": "B",
+          "text": "一块智慧之杖"
+        },
+        {
+          "id": "C",
+          "text": "一个新招牌"
+        },
+        {
+          "id": "D",
+          "text": "一本写满格言的书"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "小真认出那是一颗 chewed-up peach pit。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "桃核提醒阿宝想起什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有树都已经成熟"
+        },
+        {
+          "id": "B",
+          "text": "小小的东西也可能长成强大的大树"
+        },
+        {
+          "id": "C",
+          "text": "只有龟大师可以送东西"
+        },
+        {
+          "id": "D",
+          "text": "每个人必须搬去种树"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "every pit holds the promise of a mighty tree 表达的是潜力。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "威胁"
+        },
+        {
+          "id": "B",
+          "text": "回答"
+        },
+        {
+          "id": "C",
+          "text": "称赞"
+        },
+        {
+          "id": "D",
+          "text": "智慧"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "compliment 是称赞的话。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "compliment",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "truth"
+        },
+        {
+          "id": "B",
+          "text": "lesson"
+        },
+        {
+          "id": "C",
+          "text": "secret"
+        },
+        {
+          "id": "D",
+          "text": "promise"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "holds the promise of 说的是内含希望和可能。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "It's supposed to remind me that every pit\nholds the promise of a mighty tree.",
+        "answer": "promise",
+        "start_char": 52,
+        "end_char": 59
+      },
+      "clip": {
+        "start_ms": 2961837,
+        "end_ms": 2966091
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "wisdom"
+        },
+        {
+          "id": "B",
+          "text": "comfort"
+        },
+        {
+          "id": "C",
+          "text": "music"
+        },
+        {
+          "id": "D",
+          "text": "power"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "小真手里的桃核来自龟大师与智慧有关的桃树。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "One from Master Oogway's peach tree\nof heavenly wisdom.",
+        "answer": "wisdom",
+        "start_char": 48,
+        "end_char": 54
+      },
+      "clip": {
+        "start_ms": 2955497,
+        "end_ms": 2958458
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "阿宝说小真是 a fox of your word，想赞赏她什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "长得像别的狐狸"
+        },
+        {
+          "id": "B",
+          "text": "说话算话"
+        },
+        {
+          "id": "C",
+          "text": "会自己种树"
+        },
+        {
+          "id": "D",
+          "text": "能说许多格言"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "of your word 表示忠于自己说过的话。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Maybe it'll do the same for you 的 same 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "送她一张新招牌"
+        },
+        {
+          "id": "B",
+          "text": "叫她回和平谷"
+        },
+        {
+          "id": "C",
+          "text": "也提醒她别小看自己的潜力"
+        },
+        {
+          "id": "D",
+          "text": "让她立刻找一棵树"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "前一句说桃核提醒阿宝相信可能性，他也希望小真得到一样的提醒。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝问是不是夸奖或冒犯，小真用 Yes 回答为什么好笑？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她没有听到任何问题"
+        },
+        {
+          "id": "B",
+          "text": "她只同意第一个意思"
+        },
+        {
+          "id": "C",
+          "text": "她只认第二个意思"
+        },
+        {
+          "id": "D",
+          "text": "她没有二选一，故意暗示两种意思都可以"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "compliment or insult 按常理需要二选一，但 Yes 把二者都接住。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "这里指有希望实现的潜力。读清开头重音。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "promise",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "promise",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "hold the ___ of 在这段表达满怀希望的可能，要填哪个名词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "promise"
+        },
+        {
+          "id": "B",
+          "text": "problem"
+        },
+        {
+          "id": "C",
+          "text": "progress"
+        },
+        {
+          "id": "D",
+          "text": "project"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这里指有希望实现的潜力。读清开头重音。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1011985",
+  "series_id": "film-tmdb1011985",
+  "series_title_zh": "功夫熊猫4",
+  "series_title_en": "Kung Fu Panda 4",
+  "episode_number": 5,
+  "segment_start_ms": 2949032,
+  "segment_end_ms": 2994870,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝拿出龟大师的桃核，告诉小真，渺小的种子也可能长成大树。对话表现他对小真的信任，后面的玩笑不作为行为示范。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "fox",
+        "surface": "fox",
+        "pos": "n.",
+        "meaning_zh": "狐狸",
+        "cefr": "A1",
+        "ipa": "/fɒks/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "chew",
+        "surface": "chewed-up",
+        "pos": "v.",
+        "meaning_zh": "咀嚼；这里的 chewed-up 指被咬过的",
+        "cefr": "B1",
+        "ipa": "/tʃuː/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "peach",
+        "surface": "peach",
+        "pos": "n.",
+        "meaning_zh": "桃子",
+        "cefr": "A2",
+        "ipa": "/piːtʃ/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "pit",
+        "surface": "pit",
+        "pos": "n.",
+        "meaning_zh": "果核（美式）",
+        "cefr": "B1",
+        "ipa": "/pɪt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "heavenly",
+        "surface": "heavenly",
+        "pos": "adj.",
+        "meaning_zh": "天界的；神圣的",
+        "cefr": "B2",
+        "ipa": "/ˈhevənli/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "wisdom",
+        "surface": "wisdom",
+        "pos": "n.",
+        "meaning_zh": "智慧",
+        "cefr": "B2",
+        "ipa": "/ˈwɪzdəm/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "remind",
+        "surface": "remind",
+        "pos": "v.",
+        "meaning_zh": "提醒；使想起",
+        "cefr": "A2",
+        "ipa": "/rɪˈmaɪnd/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "promise",
+        "surface": "promise",
+        "pos": "n.",
+        "meaning_zh": "潜力；有希望实现的可能",
+        "cefr": "B2",
+        "ipa": "/ˈprɒmɪs/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "mighty",
+        "surface": "mighty",
+        "pos": "adj.",
+        "meaning_zh": "强大的；参天的",
+        "cefr": "B2",
+        "ipa": "/ˈmaɪti/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "wise",
+        "surface": "wise",
+        "pos": "adj.",
+        "meaning_zh": "有智慧的",
+        "cefr": "B1",
+        "ipa": "/waɪz/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "compliment",
+        "surface": "compliment",
+        "pos": "n.",
+        "meaning_zh": "称赞",
+        "cefr": "B1",
+        "ipa": "/ˈkɒmplɪmənt/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "insult",
+        "surface": "insult",
+        "pos": "n.",
+        "meaning_zh": "侮辱；冒犯的话",
+        "cefr": "B2",
+        "ipa": "/ˈɪnsʌlt/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "of your word",
+        "surface": "a fox of your word",
+        "school_level": "拓展",
+        "explanation_zh": "传统表达 a person of their word 指守信用的人；由于小真是狐狸，阿宝开玩笑换成 fox。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "peach pit",
+        "surface": "peach pit",
+        "school_level": "小学",
+        "explanation_zh": "桃子里的果核；不是地上的坑。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "remind someone that",
+        "surface": "remind me that",
+        "school_level": "初中",
+        "explanation_zh": "提醒某人一件事，后面接 that 从句。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "hold the promise of",
+        "surface": "holds the promise of",
+        "school_level": "高中",
+        "explanation_zh": "表示内含某种值得期待的可能性，并不保证一定实现。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "do the same for",
+        "surface": "do the same for you",
+        "school_level": "初中",
+        "explanation_zh": "为你起同样的作用，这里指提醒小真还有潜力。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "a real piece of work",
+        "surface": "a real piece of work",
+        "school_level": "拓展",
+        "explanation_zh": "可用来调侃一个人让人惊讶或难应付；不一定是称赞。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be supposed to",
+        "surface": "It's supposed to remind me",
+        "school_level": "初中",
+        "explanation_zh": "这里表达桃核被送来是为了起到某种提醒作用。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "every＋单数名词",
+        "surface": "every pit holds",
+        "school_level": "初中",
+        "explanation_zh": "every 后接单数，因此谓语用 holds。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "that引导宾语从句",
+        "surface": "that every pit holds",
+        "school_level": "高中",
+        "explanation_zh": "跟在 remind me 后面，说明被提醒的内容。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "or提出两种选择",
+        "surface": "a compliment or an insult",
+        "school_level": "小学",
+        "explanation_zh": "or 把两种不同解释并列出来让人选择。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ]
+  }
+}
