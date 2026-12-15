@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b1b0796942aae24a925d8cb7362035cd83a23352bd11f5401cdf9d7bcba5da5d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb20352-ep06",
+      "title_zh": "游乐场里那只毛茸茸的独角兽",
+      "title_en": "A Fluffy Unicorn at the Fair",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+      "duration_seconds": 5215,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-20352"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/waaaidtf.json",
+        "sha256": "bdae5b2bc7b1a9b1e546d476abd1bc59e67b47a1d77fe63ebc548d5eae8e01d9",
+        "count": 930
+      },
+      "zh": {
+        "url": "https://u.pone.rs/bwqboflw.json",
+        "sha256": "4918b03ff0367c8b53834aee6bd6f690a880584c47a5e62699f14c31057bdf00",
+        "count": 930
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b1b0796942aae24a925d8cb7362035cd83a23352bd11f5401cdf9d7bcba5da5d",
+  "course_id": "vs-film-tmdb20352-ep06",
+  "source_sha256": "c970e6477299a49c1e5f60fb09d5146283c67b0360af80ae48c802015edc84cd",
+  "title_zh": "游乐场里那只毛茸茸的独角兽",
+  "title_en": "A Fluffy Unicorn at the Fair",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "fluffy",
+      "surface": "fluffy",
+      "pos": "adj.",
+      "meaning_zh": "毛茸茸的；蓬松的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "unicorn",
+      "surface": "unicorn",
+      "pos": "n.",
+      "meaning_zh": "独角兽；这里指玩偶",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "look",
+      "surface": "Look",
+      "pos": "v.",
+      "meaning_zh": "看；把注意力转向",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "let",
+      "surface": "let",
+      "pos": "v.",
+      "meaning_zh": "让；允许",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "play",
+      "surface": "play",
+      "pos": "v.",
+      "meaning_zh": "玩；这里指参加游乐场游戏",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sale",
+      "surface": "sale",
+      "pos": "n.",
+      "meaning_zh": "出售；for sale 意思是待售",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "How much for…? 在购物口语中可以直接问某样物品的价格。",
+      "pattern": "How much for + 物品?"
+    },
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "It is not for sale 表达目前这件物品不出售。",
+      "pattern": "主语 + be + not + 表语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "辨认玩偶、质感和摊位用语。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "fluffy",
+          "zh": "毛茸茸的；蓬松的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "unicorn",
+          "zh": "独角兽；这里指玩偶"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "play",
+          "zh": "玩；这里指参加游乐场游戏"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "sale",
+          "zh": "出售；for sale 意思是待售"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "艾格尼丝一眼看中的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "毛茸茸的独角兽玩偶"
+        },
+        {
+          "id": "B",
+          "text": "游乐场的地图"
+        },
+        {
+          "id": "C",
+          "text": "一袋饼干"
+        },
+        {
+          "id": "D",
+          "text": "一张舞蹈票"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 Look at that fluffy unicorn!。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "格鲁向摊主问了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "今天几点关门"
+        },
+        {
+          "id": "B",
+          "text": "那只毛绒独角兽多少钱"
+        },
+        {
+          "id": "C",
+          "text": "坐过山车要等多久"
+        },
+        {
+          "id": "D",
+          "text": "能不能买到大号饼干"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "How much for…? 是问价格。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "不出售的"
+        },
+        {
+          "id": "B",
+          "text": "细长的"
+        },
+        {
+          "id": "C",
+          "text": "毛茸茸的"
+        },
+        {
+          "id": "D",
+          "text": "有条纹的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "fluffy 指毛绒玩偶表面的触感。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fluffy",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "close"
+        },
+        {
+          "id": "B",
+          "text": "go"
+        },
+        {
+          "id": "C",
+          "text": "look"
+        },
+        {
+          "id": "D",
+          "text": "play"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "女孩说让我们参加游戏试着拿到它。",
+      "word_ids": [
+        "w05",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You've gotta let us play for it!",
+        "answer": "play",
+        "start_char": 20,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 2903800,
+        "end_ms": 2905200
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "sale"
+        },
+        {
+          "id": "B",
+          "text": "hire"
+        },
+        {
+          "id": "C",
+          "text": "lunch"
+        },
+        {
+          "id": "D",
+          "text": "free"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "摊主说玩偶不出售。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Well, it is not for sale.",
+        "answer": "sale",
+        "start_char": 20,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 2913320,
+        "end_ms": 2915160
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "not for sale 表明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只卖给小孩子"
+        },
+        {
+          "id": "B",
+          "text": "这一件不出售"
+        },
+        {
+          "id": "C",
+          "text": "正好在打折"
+        },
+        {
+          "id": "D",
+          "text": "一人可以买两件"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "for sale 是待售；not 否定。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Oh, my gosh! 传达了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她在道歉"
+        },
+        {
+          "id": "B",
+          "text": "她准备告别"
+        },
+        {
+          "id": "C",
+          "text": "她看到了惊喜的东西"
+        },
+        {
+          "id": "D",
+          "text": "她在告诉别人价格"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "感叹之后，她马上让大家看独角兽。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "let us play 里的 us 指谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "游乐场的工作人员"
+        },
+        {
+          "id": "B",
+          "text": "买票的大人"
+        },
+        {
+          "id": "C",
+          "text": "停在门口的一群人"
+        },
+        {
+          "id": "D",
+          "text": "想参加游戏的女孩们"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "是女孩自己在请格鲁允许她们参加游戏。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "毛茸茸的；重音在前，双写 f 不改变音节。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "fluffy",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fluffy",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词描述这个玩偶毛茸茸的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "fluffy"
+        },
+        {
+          "id": "B",
+          "text": "shiny"
+        },
+        {
+          "id": "C",
+          "text": "tall"
+        },
+        {
+          "id": "D",
+          "text": "strong"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "毛茸茸的；重音在前，双写 f 不改变音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-20352",
+  "series_id": "film-tmdb20352",
+  "series_title_zh": "神偷奶爸",
+  "series_title_en": "Despicable Me",
+  "episode_number": 6,
+  "segment_start_ms": 2895360,
+  "segment_end_ms": 2915160,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。艾格尼丝在游乐场一眼看中独角兽玩偶。格鲁替女孩询问价格，却被告知玩偶不出售。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "gosh",
+        "surface": "gosh",
+        "pos": "interj.",
+        "meaning_zh": "天哪；表示惊讶",
+        "cefr": "B1",
+        "ipa": "/ɡɒʃ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "fluffy",
+        "surface": "fluffy",
+        "pos": "adj.",
+        "meaning_zh": "毛茸茸的；蓬松的",
+        "cefr": "B1",
+        "ipa": "/ˈflʌfi/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "unicorn",
+        "surface": "unicorn",
+        "pos": "n.",
+        "meaning_zh": "独角兽；这里指玩偶",
+        "cefr": "B1",
+        "ipa": "/ˈjuːnɪkɔːn/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "look",
+        "surface": "Look",
+        "pos": "v.",
+        "meaning_zh": "看；把注意力转向",
+        "cefr": "A1",
+        "ipa": "/lʊk/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "let",
+        "surface": "let",
+        "pos": "v.",
+        "meaning_zh": "让；允许",
+        "cefr": "A2",
+        "ipa": "/let/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "play",
+        "surface": "play",
+        "pos": "v.",
+        "meaning_zh": "玩；这里指参加游乐场游戏",
+        "cefr": "A1",
+        "ipa": "/pleɪ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "much",
+        "surface": "much",
+        "pos": "det.",
+        "meaning_zh": "多少钱；how much 此处问价格",
+        "cefr": "A1",
+        "ipa": "/mʌtʃ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "sale",
+        "surface": "sale",
+        "pos": "n.",
+        "meaning_zh": "出售；for sale 意思是待售",
+        "cefr": "A2",
+        "ipa": "/seɪl/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "oh, my gosh",
+        "surface": "Oh, my gosh",
+        "school_level": "初中",
+        "explanation_zh": "看到意外或令人兴奋的事物时的感叹。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "look at",
+        "surface": "Look at that fluffy unicorn",
+        "school_level": "小学",
+        "explanation_zh": "让对方把目光转向某人或某物。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "you've gotta",
+        "surface": "You've gotta let us play for it",
+        "school_level": "拓展",
+        "explanation_zh": "口语中表示‘你一定得……’；正式写作可使用 you have to。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "how much for",
+        "surface": "How much for the fluffy unicorn",
+        "school_level": "小学",
+        "explanation_zh": "在商店或摊位直接问某商品多少钱。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "not for sale",
+        "surface": "not for sale",
+        "school_level": "初中",
+        "explanation_zh": "不出售，不是‘折扣卖完了’。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "that 指较远的物体",
+        "surface": "that fluffy unicorn",
+        "school_level": "小学",
+        "explanation_zh": "that 放在名词前，指说话人正在指的那只独角兽。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "so 加形容词加强语气",
+        "surface": "He's so fluffy",
+        "school_level": "小学",
+        "explanation_zh": "so 帮助表达她觉得玩偶格外毛茸茸。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "let 加宾语和动词原形",
+        "surface": "let us play",
+        "school_level": "初中",
+        "explanation_zh": "us 是 let 的宾语，后面 play 不加 to。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "how much 的简略问价",
+        "surface": "How much for the fluffy unicorn",
+        "school_level": "小学",
+        "explanation_zh": "口语里可省略 is it，直接问某件商品多少钱。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ]
+  }
+}
