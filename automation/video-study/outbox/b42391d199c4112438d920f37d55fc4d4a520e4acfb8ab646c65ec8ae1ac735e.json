@@ -1,0 +1,838 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b42391d199c4112438d920f37d55fc4d4a520e4acfb8ab646c65ec8ae1ac735e",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb159824-ep12",
+      "title_zh": "生日派对还没结束",
+      "title_en": "Isn’t It Still Somebody’s Birthday?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+      "duration_seconds": 4825,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-159824"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cdweikch.json",
+        "sha256": "02b025e026bb355bff4e6614f7f4bf87ae9df81b9b237369d2d2f96e546d9ea5",
+        "count": 1100
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmghxzkb.json",
+        "sha256": "3d338fb1ae28f3b58689706d904429d54708df4f74395784113ba3e5bccb9333",
+        "count": 1100
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b42391d199c4112438d920f37d55fc4d4a520e4acfb8ab646c65ec8ae1ac735e",
+  "course_id": "vs-film-tmdb159824-ep12",
+  "source_sha256": "105ee58cafdafdc94e06445302f533ea19e2687a149fd6f07f11f99da62823a0",
+  "title_zh": "生日派对还没结束",
+  "title_en": "Isn’t It Still Somebody’s Birthday?",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "family",
+      "surface": "family",
+      "pos": "n.",
+      "meaning_zh": "家人；一家人",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "save",
+      "surface": "saved",
+      "pos": "v.",
+      "meaning_zh": "救下；使免受伤害",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "human",
+      "surface": "human",
+      "pos": "n.",
+      "meaning_zh": "人类",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "pressure",
+      "surface": "pressure",
+      "pos": "n.",
+      "meaning_zh": "压力；这里指急于得出结果的紧张状态",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fang",
+      "surface": "fangs",
+      "pos": "n.",
+      "meaning_zh": "尖牙",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mine",
+      "surface": "Mine",
+      "pos": "pron.",
+      "meaning_zh": "我的东西；在这里代指我自己的尖牙",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "still",
+      "surface": "still",
+      "pos": "adv.",
+      "meaning_zh": "仍然；还",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "birthday",
+      "surface": "birthday",
+      "pos": "n.",
+      "meaning_zh": "生日",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "explanation_zh": "saved 表示刚才已经救下一个人。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "Isn’t 提到句首构成否定一般疑问句，用来提醒。",
+      "pattern": "Isn’t + 主语 + 其他？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "pressure 在这里是心理压力，fang 指尖牙。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "family",
+          "zh": "家人；一家人"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "save",
+          "zh": "救下；使免受伤害"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "pressure",
+          "zh": "压力；这里指急于得出结果的紧张状态"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "fang",
+          "zh": "尖牙"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅菲丝指出父亲刚做了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "救了一个人类"
+        },
+        {
+          "id": "B",
+          "text": "邀请了新的狼人"
+        },
+        {
+          "id": "C",
+          "text": "找回了礼物"
+        },
+        {
+          "id": "D",
+          "text": "让丹尼斯离开旅社"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她直接指出 Daddy, you just saved a human。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "最后一句话把大家的注意力转回什么事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "丹尼斯的尖牙何时长出来"
+        },
+        {
+          "id": "B",
+          "text": "继续为正在过生日的人庆祝"
+        },
+        {
+          "id": "C",
+          "text": "酒店什么时候开业"
+        },
+        {
+          "id": "D",
+          "text": "父亲何时离开"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Isn’t it still somebody’s birthday? 是提醒大家回到庆祝。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "家庭"
+        },
+        {
+          "id": "B",
+          "text": "节日"
+        },
+        {
+          "id": "C",
+          "text": "压力"
+        },
+        {
+          "id": "D",
+          "text": "爱好"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "pressure 在这一段指围绕长尖牙的压力。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "pressure",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "seen"
+        },
+        {
+          "id": "B",
+          "text": "said"
+        },
+        {
+          "id": "C",
+          "text": "sang"
+        },
+        {
+          "id": "D",
+          "text": "saved"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅菲丝说父亲刚刚救了一个人类。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Daddy, you just saved a human.",
+        "answer": "saved",
+        "start_char": 16,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 4742612,
+        "end_ms": 4746324
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "birthday"
+        },
+        {
+          "id": "B",
+          "text": "breakfast"
+        },
+        {
+          "id": "C",
+          "text": "brother"
+        },
+        {
+          "id": "D",
+          "text": "bedroom"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "最后一句问是不是还有人在过生日。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Hey! Isn't it still somebody's birthday?",
+        "answer": "birthday",
+        "start_char": 31,
+        "end_char": 39
+      },
+      "clip": {
+        "start_ms": 4759796,
+        "end_ms": 4763717
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：Mine came out years ___. 表示“早在多年前”。",
+      "options": [
+        {
+          "id": "A",
+          "text": "later"
+        },
+        {
+          "id": "B",
+          "text": "ago"
+        },
+        {
+          "id": "C",
+          "text": "yet"
+        },
+        {
+          "id": "D",
+          "text": "next"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "years ago 表示多年前。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Daddy, you just saved a human. 中，saved 是什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "将来时"
+        },
+        {
+          "id": "B",
+          "text": "现在进行时"
+        },
+        {
+          "id": "C",
+          "text": "一般过去时"
+        },
+        {
+          "id": "D",
+          "text": "祈使句"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "saved 是 save 的过去式；just 说明刚刚发生。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Isn’t it still somebody’s birthday? 为什么用问句？",
+      "options": [
+        {
+          "id": "A",
+          "text": "要查哪天是周末"
+        },
+        {
+          "id": "B",
+          "text": "要学习怎么做蛋糕"
+        },
+        {
+          "id": "C",
+          "text": "要问外公的名字"
+        },
+        {
+          "id": "D",
+          "text": "提醒大家生日还没过完"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这是否定疑问句的提醒功能，不是在打听出生日期。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "pressure：压力。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "pressure",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "pressure",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "pressure about when the boy’s fangs were coming out 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "太在意男孩何时长尖牙而感到的压力"
+        },
+        {
+          "id": "B",
+          "text": "看到牙齿时感觉开心"
+        },
+        {
+          "id": "C",
+          "text": "给旅社顾客指路"
+        },
+        {
+          "id": "D",
+          "text": "已经知道所有人的生日"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "pressure：压力。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-159824",
+  "series_id": "film-tmdb159824",
+  "series_title_zh": "精灵旅社2",
+  "series_title_en": "Hotel Transylvania 2",
+  "episode_number": 12,
+  "segment_start_ms": 4724761,
+  "segment_end_ms": 4763717,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。片尾最后一段完整对白：弗拉德保护人类后划清界线，家人放下对尖牙的执着，回到丹尼斯生日。截止到派对召集语，保留完整对白但不引入以后片尾歌曲。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "near",
+        "surface": "near",
+        "pos": "prep.",
+        "meaning_zh": "接近；靠近",
+        "cefr": "A1",
+        "ipa": "/nɪr/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "family",
+        "surface": "family",
+        "pos": "n.",
+        "meaning_zh": "家人；一家人",
+        "cefr": "A1",
+        "ipa": "/ˈfæm.əl.i/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "save",
+        "surface": "saved",
+        "pos": "v.",
+        "meaning_zh": "救下；使免受伤害",
+        "cefr": "A2",
+        "ipa": "/seɪv/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "human",
+        "pos": "n.",
+        "meaning_zh": "人类",
+        "cefr": "A2",
+        "ipa": "/ˈhjuː.mən/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "pressure",
+        "surface": "pressure",
+        "pos": "n.",
+        "meaning_zh": "压力；这里指急于得出结果的紧张状态",
+        "cefr": "B1",
+        "ipa": "/ˈpreʃ.ɚ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "fang",
+        "surface": "fangs",
+        "pos": "n.",
+        "meaning_zh": "尖牙",
+        "cefr": "B2",
+        "ipa": "/fæŋ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "care",
+        "surface": "cares",
+        "pos": "v.",
+        "meaning_zh": "在意；介意",
+        "cefr": "A2",
+        "ipa": "/ker/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "mine",
+        "surface": "Mine",
+        "pos": "pron.",
+        "meaning_zh": "我的东西；在这里代指我自己的尖牙",
+        "cefr": "A1",
+        "ipa": "/maɪn/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "ago",
+        "surface": "ago",
+        "pos": "adv.",
+        "meaning_zh": "以前；距现在某时长之前",
+        "cefr": "A1",
+        "ipa": "/əˈɡoʊ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "barf",
+        "surface": "barf",
+        "pos": "v.",
+        "meaning_zh": "呕吐（非正式，带戏谑）",
+        "cefr": "C1",
+        "ipa": "/bɑːrf/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "still",
+        "surface": "still",
+        "pos": "adv.",
+        "meaning_zh": "仍然；还",
+        "cefr": "A1",
+        "ipa": "/stɪl/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "birthday",
+        "surface": "birthday",
+        "pos": "n.",
+        "meaning_zh": "生日",
+        "cefr": "A1",
+        "ipa": "/ˈbɝːθ.deɪ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "don’t ever … again",
+        "surface": "Don't ever come near me or my family again",
+        "school_level": "初中",
+        "explanation_zh": "非常坚决地表示永远不要再做某事；语气强硬，不适用于普通礼貌请求。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "save a human",
+        "surface": "saved a human",
+        "school_level": "小学",
+        "explanation_zh": "救下一位人类；saved 是 save 的过去式。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "pressure about",
+        "surface": "pressure about when",
+        "school_level": "初中",
+        "explanation_zh": "为某件事而感到紧张、着急或受压。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "come out",
+        "surface": "came out years ago",
+        "school_level": "小学",
+        "explanation_zh": "这里指牙齿长出来，不是走出一个房间。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "who cares",
+        "surface": "Who cares",
+        "school_level": "初中",
+        "explanation_zh": "反问，表示这件事并没有那么重要。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "put them back",
+        "surface": "put 'em back in",
+        "school_level": "初中",
+        "explanation_zh": "put … back 是把某物放回原处；’em 是口语弱读的 them。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "否定命令加 ever",
+        "surface": "Don't ever come near me",
+        "school_level": "初中",
+        "explanation_zh": "Don’t 加动词原形，ever 加强否定语气。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "just 配合过去时强调刚发生",
+        "surface": "you just saved a human",
+        "school_level": "小学",
+        "explanation_zh": "just 表示刚刚，saved 是过去式。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "when 从句用于句中",
+        "surface": "when the boy's fangs were coming out",
+        "school_level": "初中",
+        "explanation_zh": "when 从句说明大家在为什么时候长尖牙着急；用陈述语序。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "mine 代替 my + 名词",
+        "surface": "Mine came out years ago",
+        "school_level": "初中",
+        "explanation_zh": "mine 在这里代替 my fangs，避免重复。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "ago 与一般过去时",
+        "surface": "came out years ago",
+        "school_level": "小学",
+        "explanation_zh": "years ago 指多年前，和过去式 came 搭配。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "否定一般疑问句用来转移关注",
+        "surface": "Isn't it still somebody's birthday",
+        "school_level": "初中",
+        "explanation_zh": "带有提醒意味：还在过生日呢，把注意力转回庆祝。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ]
+  }
+}
