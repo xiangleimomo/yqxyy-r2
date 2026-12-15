@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1c3d887fb1cb58c5916c974eb9dedd8048145a6749cd49cc181247d812fcaf75",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb328111-ep03",
+      "title_zh": "那是我的碗：第一次商量家规",
+      "title_en": "That’s My Bowl: Sharing Space at Home",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
+      "duration_seconds": 5186,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-328111"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mrhhospe.json",
+        "sha256": "0484afe9dcb8de8ac2195d226e75a3a56ea223a9befadec58ba692d9533b22f0",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yqqzvxhg.json",
+        "sha256": "2a466ce937a57284fd90a7688af43eec49cdbadfcc4bcea03b0b15f773716738",
+        "count": 1919
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1c3d887fb1cb58c5916c974eb9dedd8048145a6749cd49cc181247d812fcaf75",
+  "course_id": "vs-film-tmdb328111-ep03",
+  "source_sha256": "c649727810556ccac40a790e23d5cc13e609ddc4d3d7144904f3527d5d148069",
+  "title_zh": "那是我的碗：第一次商量家规",
+  "title_en": "That’s My Bowl: Sharing Space at Home",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "maybe",
+      "surface": "maybe",
+      "pos": "adv.",
+      "meaning_zh": "也许；可能",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "name",
+      "surface": "names",
+      "pos": "n.",
+      "meaning_zh": "名字",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bowl",
+      "surface": "bowl",
+      "pos": "n.",
+      "meaning_zh": "碗；这里是宠物的饭碗",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "think",
+      "surface": "thinking",
+      "pos": "v.",
+      "meaning_zh": "想；考虑",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "institute",
+      "surface": "institute",
+      "pos": "v.",
+      "meaning_zh": "制定；正式建立",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "rule",
+      "surface": "rules",
+      "pos": "n.",
+      "meaning_zh": "规则；约定",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "need",
+      "surface": "need",
+      "pos": "v.",
+      "meaning_zh": "需要",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "explanation_zh": "could 在此用于礼貌提议，而非直接命令。",
+      "pattern": "主语 + could + 动词原形"
+    },
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "was thinking 是过去进行时，这里用于委婉开启话题。",
+      "pattern": "主语 + was/were + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "把名字、饭碗、规则和需要配到正确意思。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "name",
+          "zh": "名字"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "bowl",
+          "zh": "碗；这里是宠物的饭碗"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "rule",
+          "zh": "规则；约定"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "need",
+          "zh": "需要"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯在提醒杜老大，什么东西是自己的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "饭碗"
+        },
+        {
+          "id": "B",
+          "text": "小床"
+        },
+        {
+          "id": "C",
+          "text": "一把钥匙"
+        },
+        {
+          "id": "D",
+          "text": "窗边的位置"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它说 that's my bowl。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "为了减少摩擦，它原本提议做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "住到别处去"
+        },
+        {
+          "id": "B",
+          "text": "制定几条基本规则"
+        },
+        {
+          "id": "C",
+          "text": "把名字都换掉"
+        },
+        {
+          "id": "D",
+          "text": "把碗藏起来"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它说 maybe we could institute some ground rules。",
+      "word_ids": [
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "门"
+        },
+        {
+          "id": "B",
+          "text": "名字"
+        },
+        {
+          "id": "C",
+          "text": "碗"
+        },
+        {
+          "id": "D",
+          "text": "桌子"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "bowl 在这一幕是宠物饭碗。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bowl",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "labels"
+        },
+        {
+          "id": "B",
+          "text": "rules"
+        },
+        {
+          "id": "C",
+          "text": "cards"
+        },
+        {
+          "id": "D",
+          "text": "names"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "麦克斯猜对方可能没看上面的名字。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I know maybe you didn't read the names, but...",
+        "answer": "names",
+        "start_char": 33,
+        "end_char": 38
+      },
+      "clip": {
+        "start_ms": 919711,
+        "end_ms": 922296
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "institute"
+        },
+        {
+          "id": "B",
+          "text": "remove"
+        },
+        {
+          "id": "C",
+          "text": "make"
+        },
+        {
+          "id": "D",
+          "text": "draw"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克斯提议制定一些共同规则。",
+      "word_ids": [
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "maybe we could institute some ground rules.",
+        "answer": "institute",
+        "start_char": 15,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 930471,
+        "end_ms": 932390
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "麦克斯提出建议时的口气怎样？",
+      "options": [
+        {
+          "id": "A",
+          "text": "已经命令对方必须接受"
+        },
+        {
+          "id": "B",
+          "text": "比较试探，不太直接"
+        },
+        {
+          "id": "C",
+          "text": "根本没有想商量"
+        },
+        {
+          "id": "D",
+          "text": "只是在说过去的规定"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "I was just thinking 和 maybe we could 都让提议不那么直接。",
+      "word_ids": [
+        "w04",
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "说 Or-or not 时，麦克斯的态度有什么变化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "坚持必须马上定规则"
+        },
+        {
+          "id": "B",
+          "text": "决定把碗送人"
+        },
+        {
+          "id": "C",
+          "text": "又收回了刚刚的提议"
+        },
+        {
+          "id": "D",
+          "text": "开始介绍别的邻居"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "or not 在这里表示刚才的提议也可以不做。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "that's my bowl 里的 my 表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不知道这是什么"
+        },
+        {
+          "id": "B",
+          "text": "碗的材质"
+        },
+        {
+          "id": "C",
+          "text": "有多少只碗"
+        },
+        {
+          "id": "D",
+          "text": "碗属于麦克斯"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "my 是第一人称所属，表示这个饭碗是它的。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "规则；元音读长音 /uː/。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "rule",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "rule",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词指大家约定要遵守的规定？",
+      "options": [
+        {
+          "id": "A",
+          "text": "rule"
+        },
+        {
+          "id": "B",
+          "text": "role"
+        },
+        {
+          "id": "C",
+          "text": "room"
+        },
+        {
+          "id": "D",
+          "text": "roll"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "规则；元音读长音 /uː/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-328111",
+  "series_id": "film-tmdb328111",
+  "series_title_zh": "爱宠大机密",
+  "series_title_en": "The Secret Life of Pets",
+  "episode_number": 3,
+  "segment_start_ms": 919711,
+  "segment_end_ms": 938229,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。麦克斯面对新来的杜老大，试着说明饭碗是谁的，并提议订几条基本规矩。杜老大没有给出明确回应，麦克斯又打退堂鼓。连续原轨，不含此段前方语序错置的 cue 和随后的打闹。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "maybe",
+        "surface": "maybe",
+        "pos": "adv.",
+        "meaning_zh": "也许；可能",
+        "cefr": "A1",
+        "ipa": "/ˈmeɪbi/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "read",
+        "surface": "read",
+        "pos": "v.",
+        "meaning_zh": "读；didn't 后接 read 原形，念 /riːd/",
+        "cefr": "A1",
+        "ipa": "/riːd/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "name",
+        "surface": "names",
+        "pos": "n.",
+        "meaning_zh": "名字",
+        "cefr": "A1",
+        "ipa": "/neɪm/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "bowl",
+        "surface": "bowl",
+        "pos": "n.",
+        "meaning_zh": "碗；这里是宠物的饭碗",
+        "cefr": "A1",
+        "ipa": "/bəʊl/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "think",
+        "surface": "thinking",
+        "pos": "v.",
+        "meaning_zh": "想；考虑",
+        "cefr": "A1",
+        "ipa": "/θɪŋk/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "institute",
+        "surface": "institute",
+        "pos": "v.",
+        "meaning_zh": "制定；正式建立",
+        "cefr": "C1",
+        "ipa": "/ˈɪnstɪtjuːt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "rule",
+        "surface": "rules",
+        "pos": "n.",
+        "meaning_zh": "规则；约定",
+        "cefr": "A2",
+        "ipa": "/ruːl/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "need",
+        "surface": "need",
+        "pos": "v.",
+        "meaning_zh": "需要",
+        "cefr": "A1",
+        "ipa": "/niːd/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "I was just thinking",
+        "surface": "I was just thinking",
+        "school_level": "初中",
+        "explanation_zh": "先说明‘我只是在想’，比较委婉，给后面的提议留空间。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "ground rules",
+        "surface": "some ground rules",
+        "school_level": "高中",
+        "explanation_zh": "共同活动之前先约定的几条基本规则。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "or not",
+        "surface": "Or-or not",
+        "school_level": "小学",
+        "explanation_zh": "提出主意后又补上‘或者不用’，表示在收回或弱化建议。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "I don't need",
+        "surface": "I don't need a bowl",
+        "school_level": "小学",
+        "explanation_zh": "表示不需要某物；这里是临时退让，不一定真的不需要。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "maybe 给判断留余地",
+        "surface": "maybe you didn't read the names",
+        "school_level": "初中",
+        "explanation_zh": "不是直接责怪对方，先加 maybe 表示自己不确定。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "my 表所属",
+        "surface": "that's my bowl",
+        "school_level": "小学",
+        "explanation_zh": "my 放在名词前表示是谁的碗。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "could 作委婉提议",
+        "surface": "maybe we could institute some ground rules",
+        "school_level": "初中",
+        "explanation_zh": "could 这里不是过去的能力，而是在试着提出一个可选择的方案。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "I was thinking 作为软化铺垫",
+        "surface": "I was just thinking",
+        "school_level": "初中",
+        "explanation_zh": "过去进行时形式在这里让接下来要说的话显得不太直接。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      }
+    ]
+  }
+}
