@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b1d375f1e35a79ef766a6167a88b878ef5e8cb910e44388634c4b667c5f96c40",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb774825-ep03",
+      "title_zh": "有了彼此，艾莉才觉得有了家",
+      "title_en": "Ellie Finds a Sense of Home",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/9ginbMWmt9y7PIHW1c9hnbIVWPm.jpg",
+      "duration_seconds": 4673,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-774825"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/chpmklmy.json",
+        "sha256": "37fdb04a1faac13ea069b8a18aee2b81ada428b3c4fdcbb8eaa95b8cded22911",
+        "count": 1366
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ugeererr.json",
+        "sha256": "be28c66d9b6072c8e261d2617a8768181ff41f2b7745907a4faa69c10610b4d1",
+        "count": 1366
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b1d375f1e35a79ef766a6167a88b878ef5e8cb910e44388634c4b667c5f96c40",
+  "course_id": "vs-film-tmdb774825-ep03",
+  "source_sha256": "07520610ff150be403ae49d893e59a82ce7fb943ff19a97e2dd0c80362a2f9b7",
+  "title_zh": "有了彼此，艾莉才觉得有了家",
+  "title_en": "Ellie Finds a Sense of Home",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "finally",
+      "surface": "finally",
+      "pos": "adv.",
+      "meaning_zh": "终于；总算",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "home",
+      "surface": "home",
+      "pos": "n.",
+      "meaning_zh": "家；也表示一种归属感",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lose",
+      "surface": "lost",
+      "pos": "v.",
+      "meaning_zh": "失去；过去式",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "heartbroken",
+      "surface": "heartbroken",
+      "pos": "adj.",
+      "meaning_zh": "伤心欲绝的",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "possum",
+      "surface": "possum",
+      "pos": "n.",
+      "meaning_zh": "负鼠",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "address",
+      "surface": "address",
+      "pos": "n.",
+      "meaning_zh": "地址",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "find",
+      "surface": "found",
+      "pos": "v.",
+      "meaning_zh": "找到；过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00001",
+        "cue_00006"
+      ],
+      "explanation_zh": "felt 和 lost 都说过去的经历。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "过去视角的将来用 would，说明以后一直还能相互支持。",
+      "pattern": "主语 + would + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对家、极度伤心、负鼠和地址。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "home",
+          "zh": "家；也表示一种归属感"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "heartbroken",
+          "zh": "伤心欲绝的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "possum",
+          "zh": "负鼠"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "address",
+          "zh": "地址"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "和养母、弟弟们一起生活后，艾莉终于有了什么感觉？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有了一个家"
+        },
+        {
+          "id": "B",
+          "text": "迷失了方向"
+        },
+        {
+          "id": "C",
+          "text": "想一个人离开"
+        },
+        {
+          "id": "D",
+          "text": "想成为球队队长"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 I finally felt like I was home。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "失去养母后，艾莉仍确定什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她会马上搬到更远的地方"
+        },
+        {
+          "id": "B",
+          "text": "她和弟弟们永远还有彼此"
+        },
+        {
+          "id": "C",
+          "text": "家里不会有人再相互说话"
+        },
+        {
+          "id": "D",
+          "text": "只有她一个人在乎过去的事"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她知道兄弟姐妹 would always have each other。",
+      "word_ids": [
+        "w03",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "惊讶的"
+        },
+        {
+          "id": "B",
+          "text": "忙碌的"
+        },
+        {
+          "id": "C",
+          "text": "非常伤心的"
+        },
+        {
+          "id": "D",
+          "text": "不在乎的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "失去养母让她非常伤心。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "heartbroken",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "never"
+        },
+        {
+          "id": "B",
+          "text": "rarely"
+        },
+        {
+          "id": "C",
+          "text": "fast"
+        },
+        {
+          "id": "D",
+          "text": "finally"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "终于找到归属感。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "[Ellie] I finally felt like I was home.",
+        "answer": "finally",
+        "start_char": 10,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 676051,
+        "end_ms": 678720
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "address"
+        },
+        {
+          "id": "B",
+          "text": "phone"
+        },
+        {
+          "id": "C",
+          "text": "message"
+        },
+        {
+          "id": "D",
+          "text": "map"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "希德说自己的妈妈搬走时没留下转寄地址。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Well, technically, she moved away\nwithout leaving a forwarding address.",
+        "answer": "address",
+        "start_char": 63,
+        "end_char": 70
+      },
+      "clip": {
+        "start_ms": 729104,
+        "end_ms": 731981
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "have each other 在这个场景里什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "互相交换住址"
+        },
+        {
+          "id": "B",
+          "text": "还能互相支持和依靠"
+        },
+        {
+          "id": "C",
+          "text": "两个人没有一起生活过"
+        },
+        {
+          "id": "D",
+          "text": "已经决定再也不说话"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "哥哥姐姐面对离别时，仍知道自己不是一人。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Which family member did Sid say he found? 他后来找到了哪位家人？",
+      "options": [
+        {
+          "id": "A",
+          "text": "艾莉"
+        },
+        {
+          "id": "B",
+          "text": "巴克"
+        },
+        {
+          "id": "C",
+          "text": "曼尼"
+        },
+        {
+          "id": "D",
+          "text": "乔治"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "最后他说 But then I found Manny here。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "without leaving a forwarding address 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "先留下新地址再搬走"
+        },
+        {
+          "id": "B",
+          "text": "家里没有地图"
+        },
+        {
+          "id": "C",
+          "text": "已寄出一张门票"
+        },
+        {
+          "id": "D",
+          "text": "搬走后没留下可以继续联系的地址"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "without 加动词 -ing 指没有做某事；这里没有留下地址。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "伤心欲绝的。由 heart 和 broken 组成。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "heartbroken",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "heartbroken",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示失去重要的人后极为伤心？",
+      "options": [
+        {
+          "id": "A",
+          "text": "heartbroken"
+        },
+        {
+          "id": "B",
+          "text": "hardworking"
+        },
+        {
+          "id": "C",
+          "text": "homesick"
+        },
+        {
+          "id": "D",
+          "text": "hearted"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "伤心欲绝的。由 heart 和 broken 组成。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-774825",
+  "series_id": "film-tmdb774825",
+  "series_title_zh": "冰河世纪：巴克大冒险",
+  "series_title_en": "The Ice Age Adventures of Buck Wild",
+  "episode_number": 3,
+  "segment_start_ms": 676051,
+  "segment_end_ms": 733441,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。艾莉回忆失去养母后仍与两位弟弟彼此扶持。家人听到这里，也谈起怎样找到新的归属。连续段落止于希德找到曼尼，不包含后面的攻击叙述。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "finally",
+        "surface": "finally",
+        "pos": "adv.",
+        "meaning_zh": "终于；总算",
+        "cefr": "A2",
+        "ipa": "/ˈfaɪnəli/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "feel",
+        "surface": "felt",
+        "pos": "v.",
+        "meaning_zh": "感觉；过去式",
+        "cefr": "A1",
+        "ipa": "/fiːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "home",
+        "surface": "home",
+        "pos": "n.",
+        "meaning_zh": "家；也表示一种归属感",
+        "cefr": "A1",
+        "ipa": "/həʊm/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lost",
+        "pos": "v.",
+        "meaning_zh": "失去；过去式",
+        "cefr": "A2",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "heartbroken",
+        "surface": "heartbroken",
+        "pos": "adj.",
+        "meaning_zh": "伤心欲绝的",
+        "cefr": "B2",
+        "ipa": "/ˈhɑːtbrəʊkən/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "know",
+        "surface": "knew",
+        "pos": "v.",
+        "meaning_zh": "知道；过去式",
+        "cefr": "A1",
+        "ipa": "/nəʊ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "possum",
+        "surface": "possum",
+        "pos": "n.",
+        "meaning_zh": "负鼠",
+        "cefr": "C1",
+        "ipa": "/ˈpɒsəm/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "technically",
+        "surface": "technically",
+        "pos": "adv.",
+        "meaning_zh": "严格来说；按字面来说",
+        "cefr": "B2",
+        "ipa": "/ˈteknɪkli/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "address",
+        "surface": "address",
+        "pos": "n.",
+        "meaning_zh": "地址",
+        "cefr": "A1",
+        "ipa": "/əˈdres/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "find",
+        "surface": "found",
+        "pos": "v.",
+        "meaning_zh": "找到；过去式",
+        "cefr": "A1",
+        "ipa": "/faɪnd/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "feel like home",
+        "surface": "felt like I was home",
+        "school_level": "初中",
+        "explanation_zh": "感到有了家和归属，不是强调某处是产权上的家。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "when we lost her",
+        "surface": "when we lost her",
+        "school_level": "初中",
+        "explanation_zh": "当那个重要的人离去时；此处是温和地说失去了养母。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "have each other",
+        "surface": "have each other",
+        "school_level": "初中",
+        "explanation_zh": "还有彼此、可以相互支持。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "head of the family",
+        "surface": "head possum of the family",
+        "school_level": "初中",
+        "explanation_zh": "家庭中带领或照顾其他成员的人；片中夹入 possum 幽默。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "move away",
+        "surface": "moved away",
+        "school_level": "初中",
+        "explanation_zh": "搬走，离开原来居住的地方。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "forwarding address",
+        "surface": "forwarding address",
+        "school_level": "高中",
+        "explanation_zh": "搬走后留下的可转寄邮件或后续联系的地址。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "felt like 接熟悉的感受",
+        "surface": "I finally felt like I was home",
+        "school_level": "初中",
+        "explanation_zh": "felt like 后面的完整句指她感到就像到了自己的家。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "when 加过去式",
+        "surface": "when we lost her",
+        "school_level": "小学",
+        "explanation_zh": "when 说过去那个时刻，lost 指已经失去。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "would 表过去设想到的将来",
+        "surface": "would always have each other",
+        "school_level": "初中",
+        "explanation_zh": "她在过去就相信以后会一直相互扶持。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "without 加 -ing",
+        "surface": "without leaving a forwarding address",
+        "school_level": "初中",
+        "explanation_zh": "without 表搬走时没有做的另一件事，后跟 leaving。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
