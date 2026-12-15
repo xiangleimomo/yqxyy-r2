@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "533c2c15e229a0d587a3a8cda95a2cd0eef28ec971cbfa274b6126af37378d22",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb774825-ep04",
+      "title_zh": "负鼠兄弟悄悄离家，艾莉从安静中发现不对",
+      "title_en": "The Brothers Leave, and Ellie Notices the Quiet",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/9ginbMWmt9y7PIHW1c9hnbIVWPm.jpg",
+      "duration_seconds": 4673,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-774825"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/chpmklmy.json",
+        "sha256": "37fdb04a1faac13ea069b8a18aee2b81ada428b3c4fdcbb8eaa95b8cded22911",
+        "count": 1366
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ugeererr.json",
+        "sha256": "be28c66d9b6072c8e261d2617a8768181ff41f2b7745907a4faa69c10610b4d1",
+        "count": 1366
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "533c2c15e229a0d587a3a8cda95a2cd0eef28ec971cbfa274b6126af37378d22",
+  "course_id": "vs-film-tmdb774825-ep04",
+  "source_sha256": "525c0ec18cddf2f50fecd3894497d144fc49b8252f9a00d904c0a312163bcee5",
+  "title_zh": "负鼠兄弟悄悄离家，艾莉从安静中发现不对",
+  "title_en": "The Brothers Leave, and Ellie Notices the Quiet",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "leave",
+      "surface": "leave",
+      "pos": "v.",
+      "meaning_zh": "离开",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "goodbye",
+      "surface": "goodbye",
+      "pos": "n.",
+      "meaning_zh": "道别；say goodbye 指告别",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "destiny",
+      "surface": "destiny",
+      "pos": "n.",
+      "meaning_zh": "命运；未来终会发生的事",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lunch",
+      "surface": "lunch",
+      "pos": "n.",
+      "meaning_zh": "午饭",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hear",
+      "surface": "hear",
+      "pos": "v.",
+      "meaning_zh": "听见",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "quiet",
+      "surface": "quiet",
+      "pos": "adj.",
+      "meaning_zh": "安静的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mean",
+      "surface": "mean",
+      "pos": "v.",
+      "meaning_zh": "意味着",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "gone",
+      "surface": "gone",
+      "pos": "adj.",
+      "meaning_zh": "已经离开了的；不在",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "Did you hear that? 问刚才听到没有。",
+      "pattern": "Did + 主语 + 动词原形…?"
+    },
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "explanation_zh": "may 表不确定，不能当作事实。",
+      "pattern": "主语 + may + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对道别、命运、午餐和安静。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "goodbye",
+          "zh": "道别；say goodbye 指告别"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "destiny",
+          "zh": "命运；未来终会发生的事"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "lunch",
+          "zh": "午饭"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "quiet",
+          "zh": "安静的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "兄弟俩要离开时先决定做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "向艾莉道别"
+        },
+        {
+          "id": "B",
+          "text": "让全家一起来"
+        },
+        {
+          "id": "C",
+          "text": "先去找巴克拿地图"
+        },
+        {
+          "id": "D",
+          "text": "向邻居借一间房"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他们不愿 without saying goodbye 就离开。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "艾莉醒来后为什么察觉不寻常？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为别人已经告诉她了"
+        },
+        {
+          "id": "B",
+          "text": "因为身边过于安静"
+        },
+        {
+          "id": "C",
+          "text": "因为大家都在大声唱歌"
+        },
+        {
+          "id": "D",
+          "text": "因为早餐没准备好"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 It's too quiet，没听见平时会有的声音。",
+      "word_ids": [
+        "w06",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "独立"
+        },
+        {
+          "id": "B",
+          "text": "生气"
+        },
+        {
+          "id": "C",
+          "text": "安静"
+        },
+        {
+          "id": "D",
+          "text": "在外面"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "quiet 指几乎没有声音。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "quiet",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "place"
+        },
+        {
+          "id": "B",
+          "text": "job"
+        },
+        {
+          "id": "C",
+          "text": "plan"
+        },
+        {
+          "id": "D",
+          "text": "destiny"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "兄弟俩说要自己决定未来。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Goodbye, Sis.\nIt's time for us to make our own destiny.",
+        "answer": "destiny",
+        "start_char": 47,
+        "end_char": 54
+      },
+      "clip": {
+        "start_ms": 810935,
+        "end_ms": 814939
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "gone"
+        },
+        {
+          "id": "B",
+          "text": "ready"
+        },
+        {
+          "id": "C",
+          "text": "lost"
+        },
+        {
+          "id": "D",
+          "text": "close"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "艾莉猜出两位弟弟已经离开。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "They're gone. They took all their things.",
+        "answer": "gone",
+        "start_char": 8,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 867909,
+        "end_ms": 870829
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "We may never see you again 是否确认以后不会再见？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，后续完全确定"
+        },
+        {
+          "id": "B",
+          "text": "没有，may 只说可能"
+        },
+        {
+          "id": "C",
+          "text": "是，他们写了详细证明"
+        },
+        {
+          "id": "D",
+          "text": "没有，因为他们其实还没离开"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "情态动词 may 表不能确定。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Did you hear that? 的 that 是否指一个很响的声音？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，有人砸破东西"
+        },
+        {
+          "id": "B",
+          "text": "是，曼尼正在打鼾"
+        },
+        {
+          "id": "C",
+          "text": "不是，她反常地什么都没听见"
+        },
+        {
+          "id": "D",
+          "text": "是，有声音明确告诉她弟弟走了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "她接着明确说太安静了，反常的是缺少平常的响动。",
+      "word_ids": [
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "她听出太安静后，得出什么结论？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只剩一个弟弟在家"
+        },
+        {
+          "id": "B",
+          "text": "弟弟们正在另一边睡觉"
+        },
+        {
+          "id": "C",
+          "text": "弟弟们才刚回来"
+        },
+        {
+          "id": "D",
+          "text": "弟弟们都不在家了"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "That can only mean one thing 后，她直接说 They're gone。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "命运；重音在第一音节。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "destiny",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "destiny",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词可以表示自己想决定的未来或命运？",
+      "options": [
+        {
+          "id": "A",
+          "text": "destiny"
+        },
+        {
+          "id": "B",
+          "text": "destination"
+        },
+        {
+          "id": "C",
+          "text": "distance"
+        },
+        {
+          "id": "D",
+          "text": "density"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "命运；重音在第一音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-774825",
+  "series_id": "film-tmdb774825",
+  "series_title_zh": "冰河世纪：巴克大冒险",
+  "series_title_en": "The Ice Age Adventures of Buck Wild",
+  "episode_number": 4,
+  "segment_start_ms": 803720,
+  "segment_end_ms": 873540,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。克拉什与埃迪想自己决定未来，轻声向艾莉道别。第二天，艾莉发现周围异常安静，从中察觉他们离开了。用家庭担忧的剧情练习说明线索，不把擅自离家当作行为建议。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "leave",
+        "surface": "leave",
+        "pos": "v.",
+        "meaning_zh": "离开",
+        "cefr": "A1",
+        "ipa": "/liːv/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "goodbye",
+        "surface": "goodbye",
+        "pos": "n.",
+        "meaning_zh": "道别；say goodbye 指告别",
+        "cefr": "A1",
+        "ipa": "/ˌɡʊdˈbaɪ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "destiny",
+        "surface": "destiny",
+        "pos": "n.",
+        "meaning_zh": "命运；未来终会发生的事",
+        "cefr": "B2",
+        "ipa": "/ˈdestəni/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "own",
+        "surface": "own",
+        "pos": "adj.",
+        "meaning_zh": "自己的；不是他人的",
+        "cefr": "A1",
+        "ipa": "/əʊn/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "lunch",
+        "surface": "lunch",
+        "pos": "n.",
+        "meaning_zh": "午饭",
+        "cefr": "A1",
+        "ipa": "/lʌntʃ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "hear",
+        "surface": "hear",
+        "pos": "v.",
+        "meaning_zh": "听见",
+        "cefr": "A1",
+        "ipa": "/hɪə/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "quiet",
+        "surface": "quiet",
+        "pos": "adj.",
+        "meaning_zh": "安静的",
+        "cefr": "A1",
+        "ipa": "/ˈkwaɪət/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "break",
+        "surface": "breaking",
+        "pos": "v.",
+        "meaning_zh": "打破；碎掉",
+        "cefr": "A1",
+        "ipa": "/breɪk/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "mean",
+        "surface": "mean",
+        "pos": "v.",
+        "meaning_zh": "意味着",
+        "cefr": "A2",
+        "ipa": "/miːn/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "gone",
+        "surface": "gone",
+        "pos": "adj.",
+        "meaning_zh": "已经离开了的；不在",
+        "cefr": "A2",
+        "ipa": "/ɡɒn/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "exactly",
+        "surface": "Exactly",
+        "pos": "adv.",
+        "meaning_zh": "正是；一点不错",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzæktli/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "without saying goodbye",
+        "surface": "without saying goodbye",
+        "school_level": "小学",
+        "explanation_zh": "没有道别就离开。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "make our own destiny",
+        "surface": "make our own destiny",
+        "school_level": "高中",
+        "explanation_zh": "用自己的选择决定未来。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "never see you again",
+        "surface": "never see you again",
+        "school_level": "初中",
+        "explanation_zh": "以后可能再也见不到你；在这里用 may 表不确定。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "too quiet",
+        "surface": "too quiet",
+        "school_level": "小学",
+        "explanation_zh": "太过安静；不寻常的安静。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "mean one thing",
+        "surface": "mean one thing",
+        "school_level": "初中",
+        "explanation_zh": "只能说明一个情况。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "take all their things",
+        "surface": "took all their things",
+        "school_level": "小学",
+        "explanation_zh": "把自己的东西都带去。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "without 加 -ing",
+        "surface": "without saying goodbye",
+        "school_level": "初中",
+        "explanation_zh": "without 后接 saying，表示没道别这一步。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "may 表不确定的将来",
+        "surface": "We may never see you again",
+        "school_level": "初中",
+        "explanation_zh": "只是角色设想的一种可能，不是确定不会再见。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "did 加原形问已听见的内容",
+        "surface": "Did you hear that",
+        "school_level": "小学",
+        "explanation_zh": "did 标记过去，hear 用原形。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "no one 加单数",
+        "surface": "No one's fighting",
+        "school_level": "初中",
+        "explanation_zh": "No one 按单数，'s 是 is；表示没有人正在争吵。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "took 回顾已发生的动作",
+        "surface": "They took all their things",
+        "school_level": "小学",
+        "explanation_zh": "took 是 take 的过去式；根据现状推测之前的离开。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ]
+  }
+}
