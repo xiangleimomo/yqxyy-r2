@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b370ca5b429063354bf1fa7d663e46ad28ffed2812c7e39e2133666ad558048d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1327819-ep12",
+      "title_zh": "先承认那种无力感，再学着彼此共处",
+      "title_en": "Recognizing a Shared Feeling",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "duration_seconds": 6191,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1327819"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qxvuebjm.json",
+        "sha256": "cf2eb9fc33e7ad21251b0eaefec1029f59215f0915861e6811440998d201d5bf",
+        "count": 1612
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqntwaxm.json",
+        "sha256": "754c93114e43d0a23f1ccb7afc0650b08c8047f3ac9a12ccd7179329b3bfd905",
+        "count": 1612
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b370ca5b429063354bf1fa7d663e46ad28ffed2812c7e39e2133666ad558048d",
+  "course_id": "vs-film-tmdb1327819-ep12",
+  "source_sha256": "77948d81fe2b261493f3997f1d4d0f2605f0cc5c62b18f8e9e84add087ce69b1",
+  "title_zh": "先承认那种无力感，再学着彼此共处",
+  "title_en": "Recognizing a Shared Feeling",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "care",
+      "surface": "care",
+      "pos": "v.",
+      "meaning_zh": "在乎；关心",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "happen",
+      "surface": "happened",
+      "pos": "v.",
+      "meaning_zh": "发生",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "powerless",
+      "surface": "Powerless",
+      "pos": "adj.",
+      "meaning_zh": "无能为力的",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "feel",
+      "surface": "felt",
+      "pos": "v.",
+      "meaning_zh": "感到；felt 是过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wish",
+      "surface": "wish",
+      "pos": "v.",
+      "meaning_zh": "希望；wish I hadn't 在此表示后悔",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "late",
+      "surface": "late",
+      "pos": "adj.",
+      "meaning_zh": "晚的；not too late 表为时未晚",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "learn",
+      "surface": "learn",
+      "pos": "v.",
+      "meaning_zh": "学习；逐渐学会",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "human",
+      "surface": "human",
+      "pos": "adj.",
+      "meaning_zh": "人类的；human homes 指人的家",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00003",
+        "cue_00006"
+      ],
+      "explanation_zh": "felt 和 happened 回说曾有的感受和事件。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "can still 表仍有可能学习共处。",
+      "pattern": "主语 + can still + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对在意、无能为力、感到和学会。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "care",
+          "zh": "在乎；关心"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "powerless",
+          "zh": "无能为力的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "feel",
+          "zh": "感到；felt 是过去式"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "learn",
+          "zh": "学习；逐渐学会"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "对方一时没有说出感受，梅宝替他猜的是哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "无能为力"
+        },
+        {
+          "id": "B",
+          "text": "没有兴趣"
+        },
+        {
+          "id": "C",
+          "text": "非常自信"
+        },
+        {
+          "id": "D",
+          "text": "兴高采烈"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "对方犹豫时，梅宝问 Powerless?，得到了同意。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "两个人有没有过相同的感受？",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有，梅宝只是在问对方姓名"
+        },
+        {
+          "id": "B",
+          "text": "有，梅宝说自己也那样感觉过"
+        },
+        {
+          "id": "C",
+          "text": "没有，对方不想继续说话"
+        },
+        {
+          "id": "D",
+          "text": "有，但双方都不想承认"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她直接用 I felt that way too 表示自己也有过。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勇敢的"
+        },
+        {
+          "id": "B",
+          "text": "耐心的"
+        },
+        {
+          "id": "C",
+          "text": "无能为力的"
+        },
+        {
+          "id": "D",
+          "text": "充满希望的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "powerless 表觉得完全无力改变当时情况。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "powerless",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "want"
+        },
+        {
+          "id": "B",
+          "text": "guess"
+        },
+        {
+          "id": "C",
+          "text": "need"
+        },
+        {
+          "id": "D",
+          "text": "wish"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅宝说对以前做的一些事有遗憾。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And it made me do things I wish I hadn't.",
+        "answer": "wish",
+        "start_char": 27,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 4719292,
+        "end_ms": 4722542
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "learn"
+        },
+        {
+          "id": "B",
+          "text": "leave"
+        },
+        {
+          "id": "C",
+          "text": "look"
+        },
+        {
+          "id": "D",
+          "text": "laugh"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她认为大家还有机会学习共处。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We can still learn\nto live with each other.",
+        "answer": "learn",
+        "start_char": 13,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 4725417,
+        "end_ms": 4728167
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "I wish I hadn't 说明那些事情是什么时候做的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "还没做"
+        },
+        {
+          "id": "B",
+          "text": "以前已做过，现在后悔"
+        },
+        {
+          "id": "C",
+          "text": "别人将来才会去做"
+        },
+        {
+          "id": "D",
+          "text": "话里没有行为的意思"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "这里用 hadn't 说的是已经过去、希望当初没有做的事。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "梅宝说“还不晚”，希望接下来怎样改变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不要再谈感受"
+        },
+        {
+          "id": "B",
+          "text": "让所有动物离开"
+        },
+        {
+          "id": "C",
+          "text": "学着一起生活"
+        },
+        {
+          "id": "D",
+          "text": "自己搬到别处"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "not too late 的下一句就是仍能学会彼此共处。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "One big place 指谁共享的生活环境？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只指博士住处"
+        },
+        {
+          "id": "B",
+          "text": "只指梅宝外婆的家"
+        },
+        {
+          "id": "C",
+          "text": "只指河狸生活的水坝"
+        },
+        {
+          "id": "D",
+          "text": "动物与人类共同生活的地方"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "对白先明确 animal homes, human homes，然后说这些都属于同一个大家园。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "无能为力的。power 加表示‘没有’的 -less。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "powerless",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "powerless",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示觉得自己无法改变局面？",
+      "options": [
+        {
+          "id": "A",
+          "text": "powerless"
+        },
+        {
+          "id": "B",
+          "text": "powerful"
+        },
+        {
+          "id": "C",
+          "text": "careless"
+        },
+        {
+          "id": "D",
+          "text": "restless"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "无能为力的。power 加表示‘没有’的 -less。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1327819",
+  "series_id": "film-tmdb1327819",
+  "series_title_zh": "河狸变身计划",
+  "series_title_en": "Hoppers",
+  "episode_number": 12,
+  "segment_start_ms": 4703792,
+  "segment_end_ms": 4734417,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。梅宝指出对方也在乎家人，两边在失落时都有过无能为力的感觉。她提出彼此学习共同生活。选段只用和解、感受和共同家园，不收录此前冲突方式或其后的动作。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "care",
+        "surface": "care",
+        "pos": "v.",
+        "meaning_zh": "在乎；关心",
+        "cefr": "A2",
+        "ipa": "/keə/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "mom",
+        "surface": "mom",
+        "pos": "n.",
+        "meaning_zh": "妈妈（美式口语）",
+        "cefr": "A1",
+        "ipa": "/mɒm/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "happen",
+        "surface": "happened",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "cefr": "A1",
+        "ipa": "/ˈhæpən/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "powerless",
+        "surface": "Powerless",
+        "pos": "adj.",
+        "meaning_zh": "无能为力的",
+        "cefr": "B2",
+        "ipa": "/ˈpaʊələs/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "feel",
+        "surface": "felt",
+        "pos": "v.",
+        "meaning_zh": "感到；felt 是过去式",
+        "cefr": "A1",
+        "ipa": "/fiːl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "wish",
+        "surface": "wish",
+        "pos": "v.",
+        "meaning_zh": "希望；wish I hadn't 在此表示后悔",
+        "cefr": "A2",
+        "ipa": "/wɪʃ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "late",
+        "surface": "late",
+        "pos": "adj.",
+        "meaning_zh": "晚的；not too late 表为时未晚",
+        "cefr": "A1",
+        "ipa": "/leɪt/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "learn",
+        "surface": "learn",
+        "pos": "v.",
+        "meaning_zh": "学习；逐渐学会",
+        "cefr": "A1",
+        "ipa": "/lɜːn/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "human",
+        "pos": "adj.",
+        "meaning_zh": "人类的；human homes 指人的家",
+        "cefr": "A2",
+        "ipa": "/ˈhjuːmən/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "place",
+        "surface": "place",
+        "pos": "n.",
+        "meaning_zh": "地方；此处比喻相连的生活环境",
+        "cefr": "A1",
+        "ipa": "/pleɪs/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "of course",
+        "surface": "Of course you care",
+        "school_level": "小学",
+        "explanation_zh": "当然；强调自己理解对方的感受。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "feel that way",
+        "surface": "I felt that way too",
+        "school_level": "初中",
+        "explanation_zh": "我也有过那种感觉。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "I wish I hadn't",
+        "surface": "I wish I hadn't",
+        "school_level": "高中",
+        "explanation_zh": "真希望我当初没那样做；对过去的事感到后悔。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "it's not too late",
+        "surface": "it's not too late",
+        "school_level": "小学",
+        "explanation_zh": "现在做或改变还来得及。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "live with each other",
+        "surface": "live with each other",
+        "school_level": "初中",
+        "explanation_zh": "学习彼此共处。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "one big place",
+        "surface": "one big place",
+        "school_level": "小学",
+        "explanation_zh": "同一处广阔的共同家园。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "when 说发生时的感受",
+        "surface": "When it happened",
+        "school_level": "初中",
+        "explanation_zh": "when 说到那个事件发生的时候，接下来描述自己的心情。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "felt 加方式短语",
+        "surface": "I felt that way too",
+        "school_level": "小学",
+        "explanation_zh": "felt 表之前的感受；too 在句尾说‘我也一样’。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "wish 后过去完成形式表遗憾",
+        "surface": "I wish I hadn't",
+        "school_level": "高中",
+        "explanation_zh": "hadn't 后省略 done them；对已发生的行为感到后悔。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "can still 表仍然可做",
+        "surface": "We can still learn to live with each other",
+        "school_level": "初中",
+        "explanation_zh": "仍有机会，不是说过去已经实现共处。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ]
+  }
+}
