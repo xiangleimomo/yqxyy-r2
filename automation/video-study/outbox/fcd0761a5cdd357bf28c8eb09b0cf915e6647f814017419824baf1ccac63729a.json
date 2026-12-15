@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "fcd0761a5cdd357bf28c8eb09b0cf915e6647f814017419824baf1ccac63729a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb412117-ep02",
+      "title_zh": "宝宝利亚姆来了，麦克斯得重新习惯",
+      "title_en": "Baby Liam Changes Life at Home",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+      "duration_seconds": 5155,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-412117"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ezlqvmmj.json",
+        "sha256": "cf7259aed167c040da4f5ab63eb1152b85cf48bf2a025c52614ae4e54d22cc4b",
+        "count": 1643
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uivzrnsg.json",
+        "sha256": "877ec18d0611681bb7329123953564b829c5369562c61e8d03715587101fe375",
+        "count": 1643
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "fcd0761a5cdd357bf28c8eb09b0cf915e6647f814017419824baf1ccac63729a",
+  "course_id": "vs-film-tmdb412117-ep02",
+  "source_sha256": "df8367961ada94033822d8cb373174b2bbb002777cbc6799c2cc7aa527933511",
+  "title_zh": "宝宝利亚姆来了，麦克斯得重新习惯",
+  "title_en": "Baby Liam Changes Life at Home",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "sleep",
+      "surface": "slept",
+      "pos": "v.",
+      "meaning_zh": "睡觉；slept 为过去式",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "cute",
+      "surface": "cute",
+      "pos": "adj.",
+      "meaning_zh": "可爱的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "place",
+      "surface": "place",
+      "pos": "n.",
+      "meaning_zh": "位置；自己的空间",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mine",
+      "surface": "mine",
+      "pos": "pron.",
+      "meaning_zh": "我的（东西或地方）",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "crawl",
+      "surface": "crawling",
+      "pos": "v.",
+      "meaning_zh": "爬；这里是婴儿爬行",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "safe",
+      "surface": "safe",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "tiny",
+      "surface": "tiny",
+      "pos": "adj.",
+      "meaning_zh": "非常小的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "distance",
+      "surface": "distance",
+      "pos": "n.",
+      "meaning_zh": "距离",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00020",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00004",
+        "cue_00012",
+        "cue_00014"
+      ],
+      "explanation_zh": "slept、started 用于叙述已经发生的成长变化。",
+      "pattern": "主语 + 动词过去式"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "explanation_zh": "to keep a safe distance 说明麦克斯尽力要实现的目标。",
+      "pattern": "do one's best + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分空间、爬行、很小和距离。",
+      "word_ids": [
+        "w03",
+        "w05",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "place",
+          "zh": "位置；自己的空间"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "crawl",
+          "zh": "爬；这里是婴儿爬行"
+        },
+        {
+          "id": "p3",
+          "word_id": "w07",
+          "en": "tiny",
+          "zh": "非常小的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "distance",
+          "zh": "距离"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "利亚姆是谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "凯蒂和查克的孩子"
+        },
+        {
+          "id": "B",
+          "text": "公园里遇到的另一只狗"
+        },
+        {
+          "id": "C",
+          "text": "查克的朋友"
+        },
+        {
+          "id": "D",
+          "text": "麦克斯的旧主人"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "开头说明凯蒂和查克有了自己的孩子，名字叫利亚姆。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "起初利亚姆一天中经常做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自己出门"
+        },
+        {
+          "id": "B",
+          "text": "睡觉"
+        },
+        {
+          "id": "C",
+          "text": "学走路"
+        },
+        {
+          "id": "D",
+          "text": "和麦克斯玩球"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "麦克斯说 At first, he slept all the time。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "坐下"
+        },
+        {
+          "id": "B",
+          "text": "跑步"
+        },
+        {
+          "id": "C",
+          "text": "爬行"
+        },
+        {
+          "id": "D",
+          "text": "睡觉"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "crawl 是在手和膝盖上向前移动。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crawl",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "walked"
+        },
+        {
+          "id": "B",
+          "text": "cried"
+        },
+        {
+          "id": "C",
+          "text": "stood"
+        },
+        {
+          "id": "D",
+          "text": "slept"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "宝宝起初总在睡觉。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "At first,\nhe slept all the time.",
+        "answer": "slept",
+        "start_char": 13,
+        "end_char": 18
+      },
+      "clip": {
+        "start_ms": 155155,
+        "end_ms": 157074
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "distance"
+        },
+        {
+          "id": "B",
+          "text": "silent"
+        },
+        {
+          "id": "C",
+          "text": "system"
+        },
+        {
+          "id": "D",
+          "text": "freedom"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克斯当时想和宝宝保持一点距离。",
+      "word_ids": [
+        "w08",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "(LIAM LAUGHING)\nNow, I did my best to keep a safe distance.",
+        "answer": "distance",
+        "start_char": 50,
+        "end_char": 58
+      },
+      "clip": {
+        "start_ms": 195529,
+        "end_ms": 198490
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "and I had mine 里 mine 替代什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "我的名字"
+        },
+        {
+          "id": "B",
+          "text": "我自己的地方"
+        },
+        {
+          "id": "C",
+          "text": "我的朋友"
+        },
+        {
+          "id": "D",
+          "text": "我自己的饭"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "前面提到 he had his place，mine 指 my place。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "什么时候家里的感觉开始发生变化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "凯蒂刚出门时"
+        },
+        {
+          "id": "B",
+          "text": "麦克斯找到新的碗时"
+        },
+        {
+          "id": "C",
+          "text": "利亚姆开始说话，后来又学会爬时"
+        },
+        {
+          "id": "D",
+          "text": "查克刚回到家时"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "麦克斯先说直到孩子开始说话，再说他后来爬行。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00014"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "tiny monster 是谁的夸张说法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "凯蒂正在讲童话"
+        },
+        {
+          "id": "B",
+          "text": "查克说公园有怪兽"
+        },
+        {
+          "id": "C",
+          "text": "利亚姆对着玩具说的"
+        },
+        {
+          "id": "D",
+          "text": "麦克斯还没适应孩子，把他夸张地形容成小怪兽"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这是麦克斯叙述时的主观感受，不是对小孩的真实描述。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00017",
+        "cue_00019",
+        "cue_00020"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "爬行；唇形不要把 /ɔː/ 念成 /aʊ/。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "crawl",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crawl",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词形容宝宝手脚撑地前进？",
+      "options": [
+        {
+          "id": "A",
+          "text": "crawl"
+        },
+        {
+          "id": "B",
+          "text": "crowd"
+        },
+        {
+          "id": "C",
+          "text": "crash"
+        },
+        {
+          "id": "D",
+          "text": "call"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "爬行；唇形不要把 /ɔː/ 念成 /aʊ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-412117",
+  "series_id": "film-tmdb412117",
+  "series_title_zh": "爱宠大机密2",
+  "series_title_en": "The Secret Life of Pets 2",
+  "episode_number": 2,
+  "segment_start_ms": 147356,
+  "segment_end_ms": 198490,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。凯蒂和查克有了宝宝。起初利亚姆常常睡觉，麦克斯以为彼此各有自己的空间；随着孩子学说话和爬行，麦克斯夸张地形容自己还没有适应。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "kid",
+        "surface": "kid",
+        "pos": "n.",
+        "meaning_zh": "孩子（口语）",
+        "cefr": "A1",
+        "ipa": "/kɪd/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "own",
+        "surface": "own",
+        "pos": "adj.",
+        "meaning_zh": "自己的",
+        "cefr": "A1",
+        "ipa": "/əʊn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "sleep",
+        "surface": "slept",
+        "pos": "v.",
+        "meaning_zh": "睡觉；slept 为过去式",
+        "cefr": "A1",
+        "ipa": "/sliːp/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "dream",
+        "surface": "dream",
+        "pos": "v.",
+        "meaning_zh": "做梦",
+        "cefr": "A1",
+        "ipa": "/driːm/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "cute",
+        "surface": "cute",
+        "pos": "adj.",
+        "meaning_zh": "可爱的",
+        "cefr": "A1",
+        "ipa": "/kjuːt/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "place",
+        "surface": "place",
+        "pos": "n.",
+        "meaning_zh": "位置；自己的空间",
+        "cefr": "A1",
+        "ipa": "/pleɪs/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "mine",
+        "surface": "mine",
+        "pos": "pron.",
+        "meaning_zh": "我的（东西或地方）",
+        "cefr": "A1",
+        "ipa": "/maɪn/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "seem",
+        "surface": "seemed",
+        "pos": "v.",
+        "meaning_zh": "看起来；似乎",
+        "cefr": "A2",
+        "ipa": "/siːm/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "eventually",
+        "surface": "eventually",
+        "pos": "adv.",
+        "meaning_zh": "最后；后来终于",
+        "cefr": "B1",
+        "ipa": "/ɪˈventʃuəli/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "crawl",
+        "surface": "crawling",
+        "pos": "v.",
+        "meaning_zh": "爬；这里是婴儿爬行",
+        "cefr": "A2",
+        "ipa": "/krɔːl/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "safe",
+        "surface": "safe",
+        "pos": "adj.",
+        "meaning_zh": "安全的",
+        "cefr": "A2",
+        "ipa": "/seɪf/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "tiny",
+        "surface": "tiny",
+        "pos": "adj.",
+        "meaning_zh": "非常小的",
+        "cefr": "A2",
+        "ipa": "/ˈtaɪni/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "distance",
+        "surface": "distance",
+        "pos": "n.",
+        "meaning_zh": "距离",
+        "cefr": "A2",
+        "ipa": "/ˈdɪstəns/",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "of their own",
+        "surface": "a kid of their own",
+        "school_level": "初中",
+        "explanation_zh": "表示他们自己有了一个孩子。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "at first",
+        "surface": "At first",
+        "school_level": "小学",
+        "explanation_zh": "起初、最早的时候，常用于叙述后来的变化。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "all the time",
+        "surface": "all the time",
+        "school_level": "小学",
+        "explanation_zh": "一直、总是；口语中可用来夸张地说很经常。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "sort of",
+        "surface": "Sort of",
+        "school_level": "初中",
+        "explanation_zh": "有点像；不完全算是。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "take over",
+        "surface": "taking it over",
+        "school_level": "初中",
+        "explanation_zh": "接管；麦克斯夸张地说宝宝占了自己的地方。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "do one's best",
+        "surface": "I did my best",
+        "school_level": "初中",
+        "explanation_zh": "尽自己最大努力。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "keep a safe distance",
+        "surface": "keep a safe distance",
+        "school_level": "初中",
+        "explanation_zh": "保持安全距离；这里描述角色怕小孩接近的夸张反应。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "名词性物主代词",
+        "surface": "and I had mine",
+        "school_level": "小学",
+        "explanation_zh": "mine 代替 my place，避免重复。",
+        "cue_ids": [
+          "cue_00007",
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "until 引出原状态结束的时间",
+        "surface": "Until he started talking",
+        "school_level": "初中",
+        "explanation_zh": "表示原来的情况持续到利亚姆开始说话才改变。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "start 加动词-ing",
+        "surface": "he started crawling",
+        "school_level": "初中",
+        "explanation_zh": "开始做某事，start 后用 crawling。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "not … anymore 表以前是、现在不是",
+        "surface": "wasn't safe anymore",
+        "school_level": "初中",
+        "explanation_zh": "麦克斯主观上认为家不再像以前那么安全。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
