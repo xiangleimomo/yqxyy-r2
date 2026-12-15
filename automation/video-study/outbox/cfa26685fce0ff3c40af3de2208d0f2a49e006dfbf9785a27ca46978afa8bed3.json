@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "cfa26685fce0ff3c40af3de2208d0f2a49e006dfbf9785a27ca46978afa8bed3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1011985-ep10",
+      "title_zh": "真正的改变是从内心开始的",
+      "title_en": "Real Change Happens from Within",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "duration_seconds": 5275,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1011985"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xwqepcmb.json",
+        "sha256": "b45d9f1965544c9ca87f697f79cdef5be717293b2c78797447c3fe7237b3dcb6",
+        "count": 1361
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cjtdfkvn.json",
+        "sha256": "fbb04acd67ab3aafa04ff19a9d1d6b341d31c8a861013ea2d92a7c6e89e2abae",
+        "count": 1361
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "cfa26685fce0ff3c40af3de2208d0f2a49e006dfbf9785a27ca46978afa8bed3",
+  "course_id": "vs-film-tmdb1011985-ep10",
+  "source_sha256": "b5b1eba1388a43d61c16610c90b9fac0e6ecdb5612a5cb54c760b2e96f464473",
+  "title_zh": "真正的改变是从内心开始的",
+  "title_en": "Real Change Happens from Within",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "vision",
+      "surface": "vision",
+      "pos": "n.",
+      "meaning_zh": "预兆；突然出现的画面",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "realize",
+      "surface": "realized",
+      "pos": "v.",
+      "meaning_zh": "明白；意识到",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "change",
+      "surface": "change",
+      "pos": "n.",
+      "meaning_zh": "改变",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "outside",
+      "surface": "outside",
+      "pos": "n.",
+      "meaning_zh": "外表；外面",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "within",
+      "surface": "within",
+      "pos": "adv.",
+      "meaning_zh": "从内在；内部",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "alike",
+      "surface": "alike",
+      "pos": "adj.",
+      "meaning_zh": "相似的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "better",
+      "surface": "better",
+      "pos": "adj.",
+      "meaning_zh": "更好的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "explanation_zh": "better 是 good 的比较级；than 引出现在的状态。",
+      "pattern": "比较级 + than + 比较对象"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按两人说的预兆、认识和外部／内部变化配对。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "vision",
+          "zh": "预兆；突然出现的画面"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "realize",
+          "zh": "明白；意识到"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "outside",
+          "zh": "外表；外面"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "within",
+          "zh": "从内在；内部"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝意识到自己现在该做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "作出改变"
+        },
+        {
+          "id": "B",
+          "text": "把任何改变推迟到以后"
+        },
+        {
+          "id": "C",
+          "text": "停止思考自己的责任"
+        },
+        {
+          "id": "D",
+          "text": "只改变衣服和外形"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 it's probably time I made a change。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "魅影妖后怎样回应关于改变的建议？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她同意过去一直一成不变"
+        },
+        {
+          "id": "B",
+          "text": "她说自己一直都在变"
+        },
+        {
+          "id": "C",
+          "text": "她没有听过对方的称号"
+        },
+        {
+          "id": "D",
+          "text": "她让阿宝不要再提内心"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 I do nothing but change，把变身当作改变。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "向外"
+        },
+        {
+          "id": "B",
+          "text": "曾经"
+        },
+        {
+          "id": "C",
+          "text": "从内在"
+        },
+        {
+          "id": "D",
+          "text": "向下"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "from within 表示从内心开始。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "within",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "forever"
+        },
+        {
+          "id": "B",
+          "text": "better"
+        },
+        {
+          "id": "C",
+          "text": "waiting"
+        },
+        {
+          "id": "D",
+          "text": "change"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "made a change 表示作出改变。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But I've realized\nthat it's probably time I made a change.",
+        "answer": "change",
+        "start_char": 51,
+        "end_char": 57
+      },
+      "clip": {
+        "start_ms": 4405864,
+        "end_ms": 4409451
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "within"
+        },
+        {
+          "id": "B",
+          "text": "outside"
+        },
+        {
+          "id": "C",
+          "text": "above"
+        },
+        {
+          "id": "D",
+          "text": "away"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "真正改变来自内在。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Real change happens from within.",
+        "answer": "within",
+        "start_char": 25,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 4416667,
+        "end_ms": 4419419
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "阿宝怎样区分两种改变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "外表改变更难学习"
+        },
+        {
+          "id": "B",
+          "text": "妖后变的是外在，真正改变来自内心"
+        },
+        {
+          "id": "C",
+          "text": "只要外表变了就足够"
+        },
+        {
+          "id": "D",
+          "text": "内心改变一定能变换外貌"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Only on the outside 与 Real change happens from within 形成对照。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "it's time I made a change 表示阿宝已经改变完了吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，过去一直如此"
+        },
+        {
+          "id": "B",
+          "text": "是，他现在拒绝再变"
+        },
+        {
+          "id": "C",
+          "text": "不是，表示现在该迈出改变的一步"
+        },
+        {
+          "id": "D",
+          "text": "不是，阿宝指的是对方过去的事情"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "it's time 后的过去式是表示眼下应该做，而非已完成。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝期待放下旧我之后发生什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让所有人穿一样的衣服"
+        },
+        {
+          "id": "B",
+          "text": "恢复到从前一模一样的生活"
+        },
+        {
+          "id": "C",
+          "text": "只为赢得争执"
+        },
+        {
+          "id": "D",
+          "text": "成为比现在更好的人"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "better than we already are 明确说与现在相比变得更好。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "相似的。注意重音在第二音节。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "alike",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "alike",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘两人十分相像’里，两人 look ___，用哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "alike"
+        },
+        {
+          "id": "B",
+          "text": "alive"
+        },
+        {
+          "id": "C",
+          "text": "alone"
+        },
+        {
+          "id": "D",
+          "text": "awake"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "相似的。注意重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1011985",
+  "series_id": "film-tmdb1011985",
+  "series_title_zh": "功夫熊猫4",
+  "series_title_en": "Kung Fu Panda 4",
+  "episode_number": 10,
+  "segment_start_ms": 4396313,
+  "segment_end_ms": 4426343,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。面对只改变外貌的魅影妖后，阿宝承认自己也得改变，并把外表变化与内心成长区分开。选段在提出共同成长处结束，不含之后的动作。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "vision",
+        "surface": "vision",
+        "pos": "n.",
+        "meaning_zh": "预兆；突然出现的画面",
+        "cefr": "B2",
+        "ipa": "/ˈvɪʒən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "warrior",
+        "surface": "Warrior",
+        "pos": "n.",
+        "meaning_zh": "勇士",
+        "cefr": "B1",
+        "ipa": "/ˈwɒriə/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "realize",
+        "surface": "realized",
+        "pos": "v.",
+        "meaning_zh": "明白；意识到",
+        "cefr": "B1",
+        "ipa": "/ˈrɪəlaɪz/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "surface": "probably",
+        "pos": "adv.",
+        "meaning_zh": "也许；很可能",
+        "cefr": "A2",
+        "ipa": "/ˈprɒbəbli/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "change",
+        "surface": "change",
+        "pos": "n.",
+        "meaning_zh": "改变",
+        "cefr": "A2",
+        "ipa": "/tʃeɪndʒ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "outside",
+        "surface": "outside",
+        "pos": "n.",
+        "meaning_zh": "外表；外面",
+        "cefr": "A2",
+        "ipa": "/ˌaʊtˈsaɪd/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "within",
+        "surface": "within",
+        "pos": "adv.",
+        "meaning_zh": "从内在；内部",
+        "cefr": "B1",
+        "ipa": "/wɪˈðɪn/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "alike",
+        "surface": "alike",
+        "pos": "adj.",
+        "meaning_zh": "相似的",
+        "cefr": "B1",
+        "ipa": "/əˈlaɪk/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "better",
+        "surface": "better",
+        "pos": "adj.",
+        "meaning_zh": "更好的",
+        "cefr": "A1",
+        "ipa": "/ˈbetə/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "already",
+        "surface": "already",
+        "pos": "adv.",
+        "meaning_zh": "已经",
+        "cefr": "A1",
+        "ipa": "/ɔːlˈredi/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "for now",
+        "surface": "for now",
+        "school_level": "小学",
+        "explanation_zh": "眼下；暂时。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "at least",
+        "surface": "at least",
+        "school_level": "小学",
+        "explanation_zh": "至少；限定前面说法的适用范围。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "make a change",
+        "surface": "made a change",
+        "school_level": "初中",
+        "explanation_zh": "表示作出改变。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "do nothing but",
+        "surface": "do nothing but change",
+        "school_level": "高中",
+        "explanation_zh": "只做某事，nothing but 后直接接 change。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "on the outside",
+        "surface": "on the outside",
+        "school_level": "初中",
+        "explanation_zh": "这里指外在形象。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "from within",
+        "surface": "from within",
+        "school_level": "高中",
+        "explanation_zh": "从内心或内部发生。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "let go of",
+        "surface": "let go of who we were",
+        "school_level": "高中",
+        "explanation_zh": "不再固守过去的自己，不是忘掉全部经历。",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "It's time 后接一般过去时",
+        "surface": "it's probably time I made a change",
+        "school_level": "高中",
+        "explanation_zh": "made 是形式上的过去式，具体指现在该改变，而非已完成。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "so should you 表同样适用",
+        "surface": "so should you",
+        "school_level": "初中",
+        "explanation_zh": "同样的建议也适用于你；省略 make a change。",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "as … as … 作同级比较",
+        "surface": "as alike as you say",
+        "school_level": "初中",
+        "explanation_zh": "相似的程度与对方所说的一样。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "what 或 who 从句作介词宾语",
+        "surface": "of who we were",
+        "school_level": "高中",
+        "explanation_zh": "who we were 整体放在 of 后，指过去是什么样的人。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "better than 比较级",
+        "surface": "better than we already are",
+        "school_level": "初中",
+        "explanation_zh": "比较现在的自己和有机会变成的更好的自己。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      }
+    ]
+  }
+}
