@@ -5,6 +5,7 @@ import {bilingualTextParagraphs,ORIGINAL_TEXT,TRANSLATED_TEXT} from './core.mjs'
 import {buildStore} from './publish-subtitle-timeline.mjs';
 import {alignApprovedRedMagicPanels,redMagicPanelProfile} from './red-magic-subtitle-panels.mjs';
 import {alignReviewedLemonadePanels,lemonadePanelProfile} from './lemonade-subtitle-panels.mjs';
+import {alignReviewedCampTranslation,campEvergreenReviewProfile} from './camp-evergreen-subtitle-review.mjs';
 import {isReviewedDefaultHls,alignReviewedTkOfficialRows,legacyLabelRoute} from './three-kingdoms-subtitle-routing.mjs';
 
 const sha=x=>createHash('sha256').update(x).digest('hex');
@@ -97,7 +98,7 @@ export async function applyReviewedBilingual({m,store,http=fetch,publish=false,a
   assert(oldZh&&oldBi&&sha(oldZh.text)===correction.previousChineseSha256&&sha(oldBi.text)===correction.previousBilingualSha256,'Existing tracks differ from reviewed correction baseline');
  }else assert((!oldTracks.english||oldTracks.english===enUrl)&&(!oldTracks.englishChinese||oldTracks.englishChinese===biUrl)&&(!oldTracks.chinese||oldTracks.chinese===zhUrl),'Existing track mapping differs');
  const [org,trans]=await Promise.all([getOfficialText(http,ORIGINAL_TEXT(m.fc_id)),getOfficialText(http,TRANSLATED_TEXT(m.fc_id))]);
- const rows=m.translationProfile===undefined?bilingualTextParagraphs(org,trans):m.translationProfile===redMagicPanelProfile?alignApprovedRedMagicPanels(m,org,trans):m.translationProfile===lemonadePanelProfile?alignReviewedLemonadePanels(m,org,trans):alignReviewedTkOfficialRows(m,org,trans);
+ const rows=m.translationProfile===undefined?bilingualTextParagraphs(org,trans):m.translationProfile===redMagicPanelProfile?alignApprovedRedMagicPanels(m,org,trans):m.translationProfile===lemonadePanelProfile?alignReviewedLemonadePanels(m,org,trans):m.translationProfile===campEvergreenReviewProfile?alignReviewedCampTranslation(m,org,trans):alignReviewedTkOfficialRows(m,org,trans);
  assert.equal(sha(JSON.stringify(rows)),m.translationRowsSha256,'Official bilingual text changed');
  const out=buildBilingualVtts(en.text,rows,m.cuts);
  assert.equal(sha(out.zh),m.chineseSha256,'Reviewed Chinese VTT changed');
