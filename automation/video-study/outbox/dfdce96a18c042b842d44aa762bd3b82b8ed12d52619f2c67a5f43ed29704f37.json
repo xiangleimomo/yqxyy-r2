@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "dfdce96a18c042b842d44aa762bd3b82b8ed12d52619f2c67a5f43ed29704f37",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb519182-ep03",
+      "title_zh": "要搬家了，我的朋友们怎么办？",
+      "title_en": "Moving Away: What About My Friends?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+      "duration_seconds": 5531,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-519182"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ptpgjphl.json",
+        "sha256": "e24506aea63ed385d96220c5d1cf79a914eea5e2c3b121ed68978751a3933b53",
+        "count": 1330
+      },
+      "zh": {
+        "url": "https://u.pone.rs/agqzhope.json",
+        "sha256": "e8105acaa0037e60e7025f453056703e69c63e07fc08164895ab79838c64ed74",
+        "count": 1330
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "dfdce96a18c042b842d44aa762bd3b82b8ed12d52619f2c67a5f43ed29704f37",
+  "course_id": "vs-film-tmdb519182-ep03",
+  "source_sha256": "e5d8fded298b8d671db19771fcead758cf2a9da27436571485bd5b907eb033f4",
+  "title_zh": "要搬家了，我的朋友们怎么办？",
+  "title_en": "Moving Away: What About My Friends?",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "leave",
+      "surface": "Leave",
+      "pos": "v.",
+      "meaning_zh": "离开",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "home",
+      "surface": "home",
+      "pos": "n.",
+      "meaning_zh": "家",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "safe",
+      "surface": "safe",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "school",
+      "surface": "school",
+      "pos": "n.",
+      "meaning_zh": "学校",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "friend",
+      "surface": "friends",
+      "pos": "n.",
+      "meaning_zh": "朋友",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "believe",
+      "surface": "believe",
+      "pos": "v.",
+      "meaning_zh": "相信",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "emotion",
+      "surface": "emotions",
+      "pos": "n.",
+      "meaning_zh": "情绪",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "change",
+      "surface": "change",
+      "pos": "n.",
+      "meaning_zh": "变化",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00006",
+        "cue_00010"
+      ],
+      "explanation_zh": "You'll get… 和 You'll make… 是在描述搬家后的情况。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "better 是 good 的不规则比较级。",
+      "pattern": "good → better"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "对应新住所和学校，以及孩子牵挂的人与情绪。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "safe",
+          "zh": "安全的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "school",
+          "zh": "学校"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "friend",
+          "zh": "朋友"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "emotion",
+          "zh": "情绪"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "女孩首先追问的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "要离开现在的家吗"
+        },
+        {
+          "id": "B",
+          "text": "能不能先去买牛奶"
+        },
+        {
+          "id": "C",
+          "text": "新学校几点开门"
+        },
+        {
+          "id": "D",
+          "text": "谁准备了新房间"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "第一句就是 Leave our home?。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "听到什么都是新的，女孩最牵挂什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "新房间的颜色"
+        },
+        {
+          "id": "B",
+          "text": "她现在的朋友"
+        },
+        {
+          "id": "C",
+          "text": "今天晚饭吃什么"
+        },
+        {
+          "id": "D",
+          "text": "她的文具"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她问 What about all my friends?。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "住房"
+        },
+        {
+          "id": "B",
+          "text": "课程"
+        },
+        {
+          "id": "C",
+          "text": "情绪"
+        },
+        {
+          "id": "D",
+          "text": "朋友"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Lot of emotions 指一下子有许多情绪。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "emotion",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "pool"
+        },
+        {
+          "id": "B",
+          "text": "street"
+        },
+        {
+          "id": "C",
+          "text": "park"
+        },
+        {
+          "id": "D",
+          "text": "school"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "大人说她们将会去一所新学校。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Yeah, you'll get a new room,\ngo to a new school.",
+        "answer": "school",
+        "start_char": 41,
+        "end_char": 47
+      },
+      "clip": {
+        "start_ms": 738683,
+        "end_ms": 741153
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "safe"
+        },
+        {
+          "id": "B",
+          "text": "fast"
+        },
+        {
+          "id": "C",
+          "text": "right"
+        },
+        {
+          "id": "D",
+          "text": "ready"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "搬去的地方被说成又有趣，又安全。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and it's fun, and it's safe,",
+        "answer": "safe",
+        "start_char": 23,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 734579,
+        "end_ms": 736380
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "make new friends 里的 make 怎么理解？",
+      "options": [
+        {
+          "id": "A",
+          "text": "动手制作"
+        },
+        {
+          "id": "B",
+          "text": "与别人建立新的友谊"
+        },
+        {
+          "id": "C",
+          "text": "请朋友做家务"
+        },
+        {
+          "id": "D",
+          "text": "安排朋友上车"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "make friends 是交朋友。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "probably better ones 里的 ones 替代什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "rooms"
+        },
+        {
+          "id": "B",
+          "text": "schools"
+        },
+        {
+          "id": "C",
+          "text": "friends"
+        },
+        {
+          "id": "D",
+          "text": "emotions"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "上一部分先说会交到新朋友，ones 接着代指那些朋友。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "大人承认搬家对女孩们意味着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "新学校更早放学"
+        },
+        {
+          "id": "B",
+          "text": "只要换一个新名字"
+        },
+        {
+          "id": "C",
+          "text": "没有任何不同"
+        },
+        {
+          "id": "D",
+          "text": "会带来复杂的情绪和重大生活变化"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他们提到 Lot of emotions, big life change。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "情绪、情感，重音在第二音节。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "emotion",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "emotion",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示人心里的感受？",
+      "options": [
+        {
+          "id": "A",
+          "text": "emotion"
+        },
+        {
+          "id": "B",
+          "text": "motion"
+        },
+        {
+          "id": "C",
+          "text": "edition"
+        },
+        {
+          "id": "D",
+          "text": "station"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "情绪、情感，重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-519182",
+  "series_id": "film-tmdb519182",
+  "series_title_zh": "神偷奶爸4",
+  "series_title_en": "Despicable Me 4",
+  "episode_number": 3,
+  "segment_start_ms": 729841,
+  "segment_end_ms": 758170,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。家人突然告诉女孩们要暂时搬走，尝试把换房间、换学校说成新鲜事。女孩首先想到的是会和朋友分开。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "leave",
+        "surface": "Leave",
+        "pos": "v.",
+        "meaning_zh": "离开",
+        "cefr": "A1",
+        "ipa": "/liːv/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "home",
+        "surface": "home",
+        "pos": "n.",
+        "meaning_zh": "家",
+        "cefr": "A1",
+        "ipa": "/həʊm/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "safe",
+        "surface": "safe",
+        "pos": "adj.",
+        "meaning_zh": "安全的",
+        "cefr": "A2",
+        "ipa": "/seɪf/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "fantastic",
+        "surface": "fantastic",
+        "pos": "adj.",
+        "meaning_zh": "极好的；非常棒",
+        "cefr": "A2",
+        "ipa": "/fænˈtæstɪk/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "room",
+        "surface": "room",
+        "pos": "n.",
+        "meaning_zh": "房间",
+        "cefr": "A1",
+        "ipa": "/ruːm/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "school",
+        "surface": "school",
+        "pos": "n.",
+        "meaning_zh": "学校",
+        "cefr": "A1",
+        "ipa": "/skuːl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "everything",
+        "surface": "Everything's",
+        "pos": "pron.",
+        "meaning_zh": "所有东西；所有事情",
+        "cefr": "A2",
+        "ipa": "/ˈevriθɪŋ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "friend",
+        "surface": "friends",
+        "pos": "n.",
+        "meaning_zh": "朋友",
+        "cefr": "A1",
+        "ipa": "/frend/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "surface": "probably",
+        "pos": "adv.",
+        "meaning_zh": "很可能；大概",
+        "cefr": "A2",
+        "ipa": "/ˈprɒbəbli/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "believe",
+        "surface": "believe",
+        "pos": "v.",
+        "meaning_zh": "相信",
+        "cefr": "A2",
+        "ipa": "/bɪˈliːv/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "emotion",
+        "surface": "emotions",
+        "pos": "n.",
+        "meaning_zh": "情绪",
+        "cefr": "B1",
+        "ipa": "/ɪˈməʊʃən/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "change",
+        "surface": "change",
+        "pos": "n.",
+        "meaning_zh": "变化",
+        "cefr": "A2",
+        "ipa": "/tʃeɪndʒ/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "safe house",
+        "surface": "safe house",
+        "school_level": "高中",
+        "explanation_zh": "剧情中供家人暂住的安全住所；并非一般的住宅名称。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "make new friends",
+        "surface": "make new friends",
+        "school_level": "小学",
+        "explanation_zh": "交新朋友；交朋友搭配 make。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "lot of emotions",
+        "surface": "Lot of emotions",
+        "school_level": "初中",
+        "explanation_zh": "这里口语省略 a，表示很多复杂的情绪。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "big life change",
+        "surface": "big life change",
+        "school_level": "初中",
+        "explanation_zh": "生活中的重大变化。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "here we go",
+        "surface": "Here we go",
+        "school_level": "初中",
+        "explanation_zh": "表示正要出发或开始，也可用于准备做某事。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "gonna 表将来",
+        "surface": "you're gonna love it",
+        "school_level": "初中",
+        "explanation_zh": "口语 gonna 相当于 going to；说话人用它安慰对方。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "will 描述新安排",
+        "surface": "you'll get a new room",
+        "school_level": "小学",
+        "explanation_zh": "you'll 即 you will，表示未来会有新房间。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "what about 表关心与追问",
+        "surface": "What about all my friends",
+        "school_level": "小学",
+        "explanation_zh": "提出还没解决的事：原来的朋友要怎么办。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "better 是 good 的比较级",
+        "surface": "probably better ones",
+        "school_level": "初中",
+        "explanation_zh": "ones 代指 friends；better 说明说话人认为新的‘说不定更好’。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
