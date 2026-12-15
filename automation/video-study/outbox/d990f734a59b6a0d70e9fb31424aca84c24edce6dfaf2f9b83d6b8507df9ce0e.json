@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d990f734a59b6a0d70e9fb31424aca84c24edce6dfaf2f9b83d6b8507df9ce0e",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1011985-ep03",
+      "title_zh": "原来两个人都懂得失去和被收留",
+      "title_en": "Po and Zhen Talk About Family and Change",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "duration_seconds": 5275,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1011985"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xwqepcmb.json",
+        "sha256": "b45d9f1965544c9ca87f697f79cdef5be717293b2c78797447c3fe7237b3dcb6",
+        "count": 1361
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cjtdfkvn.json",
+        "sha256": "fbb04acd67ab3aafa04ff19a9d1d6b341d31c8a861013ea2d92a7c6e89e2abae",
+        "count": 1361
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d990f734a59b6a0d70e9fb31424aca84c24edce6dfaf2f9b83d6b8507df9ce0e",
+  "course_id": "vs-film-tmdb1011985-ep03",
+  "source_sha256": "e06e946785fd82d9490d4c4f3fb70ed62e76f4d0a39721bd706174f23f30646a",
+  "title_zh": "原来两个人都懂得失去和被收留",
+  "title_en": "Po and Zhen Talk About Family and Change",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "orphan",
+      "surface": "orphan",
+      "pos": "n.",
+      "meaning_zh": "孤儿",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "adopt",
+      "surface": "adopted",
+      "pos": "v.",
+      "meaning_zh": "领养",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "local",
+      "surface": "local",
+      "pos": "n.",
+      "meaning_zh": "本地人",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "roof",
+      "surface": "roof",
+      "pos": "n.",
+      "meaning_zh": "屋顶；这里用来代表住处",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "alone",
+      "surface": "alone",
+      "pos": "adj.",
+      "meaning_zh": "独自一人的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lucky",
+      "surface": "lucky",
+      "pos": "adj.",
+      "meaning_zh": "幸运的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "successor",
+      "surface": "successor",
+      "pos": "n.",
+      "meaning_zh": "继任者",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "proverb",
+      "surface": "proverbs",
+      "pos": "n.",
+      "meaning_zh": "谚语；格言",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00020",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00025",
+        "cue_00026"
+      ],
+      "explanation_zh": "easier … than … 比较两个做法的难易。",
+      "pattern": "比较级 + than + 比较对象"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分身世、住处和格言这几个主题的词义。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "orphan",
+          "zh": "孤儿"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "local",
+          "zh": "本地人"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "roof",
+          "zh": "屋顶；这里用来代表住处"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "proverb",
+          "zh": "谚语；格言"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝说谁最先领养了他？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他的鹅爸爸"
+        },
+        {
+          "id": "B",
+          "text": "他的熊猫爸爸"
+        },
+        {
+          "id": "C",
+          "text": "一个当地陌生人"
+        },
+        {
+          "id": "D",
+          "text": "翡翠宫的师父"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 My goose dad adopted me，随后才是熊猫爸爸找到他。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "小真说是什么改变了自己一直独处的状态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "她开始写格言"
+        },
+        {
+          "id": "B",
+          "text": "有本地人收留并照顾她"
+        },
+        {
+          "id": "C",
+          "text": "她选好了继任者"
+        },
+        {
+          "id": "D",
+          "text": "她搬回和平谷"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "小真说遇到一个本地人后有了住处、衣食，不再孤单。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "住房"
+        },
+        {
+          "id": "B",
+          "text": "家人"
+        },
+        {
+          "id": "C",
+          "text": "格言"
+        },
+        {
+          "id": "D",
+          "text": "道路"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "proverb 指谚语或格言。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "proverb",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "office"
+        },
+        {
+          "id": "B",
+          "text": "desk"
+        },
+        {
+          "id": "C",
+          "text": "window"
+        },
+        {
+          "id": "D",
+          "text": "roof"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "roof over my head 指有可住之处。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Put a roof over my head,\ngave me clothes to wear, food to eat.",
+        "answer": "roof",
+        "start_char": 6,
+        "end_char": 10
+      },
+      "clip": {
+        "start_ms": 1950409,
+        "end_ms": 1953871
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "successor"
+        },
+        {
+          "id": "B",
+          "text": "visitor"
+        },
+        {
+          "id": "C",
+          "text": "helper"
+        },
+        {
+          "id": "D",
+          "text": "teacher"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "新角色需要由继任者接手以前的职责。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I have to find a worthy successor\nto take over as the Dragon Warrior.",
+        "answer": "successor",
+        "start_char": 24,
+        "end_char": 33
+      },
+      "clip": {
+        "start_ms": 1969970,
+        "end_ms": 1973056
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "阿宝成为精神领袖之前需要做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "发明一句新格言"
+        },
+        {
+          "id": "B",
+          "text": "找到够资格接任神龙大侠的人"
+        },
+        {
+          "id": "C",
+          "text": "永远离开和平谷"
+        },
+        {
+          "id": "D",
+          "text": "搬去和小真同住"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说明要找 a worthy successor 接任。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016",
+        "cue_00017"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "这段比较认为哪项做起来更容易？",
+      "options": [
+        {
+          "id": "A",
+          "text": "学习角色转换的新规则"
+        },
+        {
+          "id": "B",
+          "text": "向陌生人求助"
+        },
+        {
+          "id": "C",
+          "text": "守着自己熟悉的生活"
+        },
+        {
+          "id": "D",
+          "text": "马上搬去新的地方"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "easier to hold on to the life you know 表示守住熟悉生活比开始陌生生活容易。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00025",
+        "cue_00026"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝和小真的过去有一处什么共同点？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们都从小住在和平谷"
+        },
+        {
+          "id": "B",
+          "text": "他们都有两个爸爸"
+        },
+        {
+          "id": "C",
+          "text": "他们都擅长写格言"
+        },
+        {
+          "id": "D",
+          "text": "曾独自无依，但后来有人接纳他们"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "阿宝由鹅爸爸收养，小真说一位本地人收留了她。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002",
+        "cue_00003",
+        "cue_00006",
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "领养。注意第二音节重读。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "adopt",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "adopt",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘被一家人领养’中的‘领养’，用哪个动词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "adopt"
+        },
+        {
+          "id": "B",
+          "text": "adapt"
+        },
+        {
+          "id": "C",
+          "text": "arrive"
+        },
+        {
+          "id": "D",
+          "text": "admit"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "领养。注意第二音节重读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1011985",
+  "series_id": "film-tmdb1011985",
+  "series_title_zh": "功夫熊猫4",
+  "series_title_en": "Kung Fu Panda 4",
+  "episode_number": 3,
+  "segment_start_ms": 1934518,
+  "segment_end_ms": 1997164,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。旅途中两人聊起被收养和收留的过去。阿宝还坦白，陌生的新职责让自己不安，小真理解他更想守着熟悉生活的感受。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "orphan",
+        "surface": "orphan",
+        "pos": "n.",
+        "meaning_zh": "孤儿",
+        "cefr": "B1",
+        "ipa": "/ˈɔːfən/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "goose",
+        "surface": "goose",
+        "pos": "n.",
+        "meaning_zh": "鹅",
+        "cefr": "A2",
+        "ipa": "/ɡuːs/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "adopt",
+        "surface": "adopted",
+        "pos": "v.",
+        "meaning_zh": "领养",
+        "cefr": "B2",
+        "ipa": "/əˈdɒpt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "local",
+        "surface": "local",
+        "pos": "n.",
+        "meaning_zh": "本地人",
+        "cefr": "A2",
+        "ipa": "/ˈləʊkəl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "roof",
+        "surface": "roof",
+        "pos": "n.",
+        "meaning_zh": "屋顶；这里用来代表住处",
+        "cefr": "A2",
+        "ipa": "/ruːf/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "clothes",
+        "surface": "clothes",
+        "pos": "n.",
+        "meaning_zh": "衣服",
+        "cefr": "A1",
+        "ipa": "/kləʊðz/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "alone",
+        "surface": "alone",
+        "pos": "adj.",
+        "meaning_zh": "独自一人的",
+        "cefr": "A2",
+        "ipa": "/əˈləʊn/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "lucky",
+        "surface": "lucky",
+        "pos": "adj.",
+        "meaning_zh": "幸运的",
+        "cefr": "A1",
+        "ipa": "/ˈlʌki/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "successor",
+        "surface": "successor",
+        "pos": "n.",
+        "meaning_zh": "继任者",
+        "cefr": "C1",
+        "ipa": "/səkˈsesə/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "suppose",
+        "surface": "supposed",
+        "pos": "v.",
+        "meaning_zh": "认为；这里指被要求、按安排应该",
+        "cefr": "B1",
+        "ipa": "/səˈpəʊz/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "worthy",
+        "surface": "worthy",
+        "pos": "adj.",
+        "meaning_zh": "合适的；够资格的",
+        "cefr": "B2",
+        "ipa": "/ˈwɜːði/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "proverb",
+        "surface": "proverbs",
+        "pos": "n.",
+        "meaning_zh": "谚语；格言",
+        "cefr": "B2",
+        "ipa": "/ˈprɒvɜːb/",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "enemy",
+        "surface": "enemy",
+        "pos": "n.",
+        "meaning_zh": "敌人；这里比喻阻碍",
+        "cefr": "A2",
+        "ipa": "/ˈenəmi/",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "easier",
+        "surface": "easier",
+        "pos": "adj.",
+        "meaning_zh": "更容易的",
+        "cefr": "A1",
+        "ipa": "/ˈiːziə/",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "so am I",
+        "surface": "So am I",
+        "school_level": "小学",
+        "explanation_zh": "回应前一人的情况和自己相同；阿宝随后补充那是过去。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "it takes all kinds",
+        "surface": "it takes all kinds",
+        "school_level": "拓展",
+        "explanation_zh": "口语表示世上有各种各样的人，这里说家庭可以由不同的人组成。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "take someone in",
+        "surface": "took me in",
+        "school_level": "初中",
+        "explanation_zh": "收留某人，让对方有地方住。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "put a roof over someone's head",
+        "surface": "Put a roof over my head",
+        "school_level": "拓展",
+        "explanation_zh": "给某人提供住所，不是现场盖屋顶。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "be supposed to",
+        "surface": "I'm supposed to become",
+        "school_level": "初中",
+        "explanation_zh": "表示按约定或安排应该做某事。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "take over as",
+        "surface": "take over as the Dragon Warrior",
+        "school_level": "高中",
+        "explanation_zh": "接替别人担任一个职位。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "come up with",
+        "surface": "come up with",
+        "school_level": "初中",
+        "explanation_zh": "想出点子、说法或办法。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "hold on to",
+        "surface": "hold on to the life you know",
+        "school_level": "高中",
+        "explanation_zh": "这里比喻保留熟悉的生活方式。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "move on to",
+        "surface": "move on to",
+        "school_level": "初中",
+        "explanation_zh": "转向下一阶段，或开始另一种生活。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "So＋be 动词＋主语",
+        "surface": "So am I",
+        "school_level": "初中",
+        "explanation_zh": "用 so am I 表示自己也属于前面提到的情形。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "where 表地点的表语从句",
+        "surface": "that's where you wanna stay",
+        "school_level": "高中",
+        "explanation_zh": "where 从句说明想停留在什么位置；on top 比喻处在最好的地位。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "it 作形式主语的比较",
+        "surface": "it's just easier to hold on",
+        "school_level": "高中",
+        "explanation_zh": "不定式说两种做法，easier … than … 表示保留旧生活更容易。",
+        "cue_ids": [
+          "cue_00025",
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "One 含义替换",
+        "surface": "the one you don't",
+        "school_level": "高中",
+        "explanation_zh": "one 代替 life；don't 后省略 know。",
+        "cue_ids": [
+          "cue_00025",
+          "cue_00026"
+        ]
+      }
+    ]
+  }
+}
