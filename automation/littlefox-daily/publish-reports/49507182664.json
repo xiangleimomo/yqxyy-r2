@@ -1,0 +1,33 @@
+{
+  "contentId": "C0013575",
+  "seriesId": "little-fox-red-magic-fs0059",
+  "episodeNumber": 215,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-15T09:23:55.981Z",
+  "status": "video_supplemented_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 218,
+      "latestEpisode": {
+        "episodeId": 218,
+        "title": "Far from Home",
+        "contentId": "C0013578"
+      },
+      "targetExists": true,
+      "matchingEntries": [
+        {
+          "episodeId": 215,
+          "title": "A Dangerous Surprise",
+          "contentId": "C0013575"
+        }
+      ]
+    },
+    {
+      "name": "user_authorized_video_only",
+      "changedObjects": 1,
+      "backup": "data/__littlefox-sync/backups/video-supplement-C0013575-2026-12-15T09-23-56-401Z/little-fox-red-magic-fs0059/episodes.json"
+    }
+  ]
+}
