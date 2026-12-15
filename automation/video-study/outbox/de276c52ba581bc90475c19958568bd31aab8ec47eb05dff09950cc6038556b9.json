@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "de276c52ba581bc90475c19958568bd31aab8ec47eb05dff09950cc6038556b9",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb49444-ep02",
+      "title_zh": "阿宝想知道自己从哪里来",
+      "title_en": "Where Did I Come From?",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+      "duration_seconds": 4880,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-49444"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/azphjqvn.json",
+        "sha256": "a45617a10f01430fce96643a7c66722b0657171e34b7c5e6c0311309c19866da",
+        "count": 1290
+      },
+      "zh": {
+        "url": "https://u.pone.rs/alghffnr.json",
+        "sha256": "c3fab23477aa240f92fadd7076f810f556e9a9ff630510cc9da706af0ccd1e40",
+        "count": 1290
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "de276c52ba581bc90475c19958568bd31aab8ec47eb05dff09950cc6038556b9",
+  "course_id": "vs-film-tmdb49444-ep02",
+  "source_sha256": "91e26001973d961a713500cc8b545b270f57b5a6c37b7fdaea3aff740f558655",
+  "title_zh": "阿宝想知道自己从哪里来",
+  "title_en": "Where Did I Come From?",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "fine",
+      "surface": "fine",
+      "pos": "adj.",
+      "meaning_zh": "没事的；尚好的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "vision",
+      "surface": "vision",
+      "pos": "n.",
+      "meaning_zh": "突然浮现、如同亲眼所见的画面",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "baby",
+      "surface": "baby",
+      "pos": "n.",
+      "meaning_zh": "婴儿",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "goose",
+      "surface": "geese",
+      "pos": "n.",
+      "meaning_zh": "鹅（复数 geese）",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mean",
+      "surface": "meant",
+      "pos": "v.",
+      "meaning_zh": "意指；想说",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "adopt",
+      "surface": "adopted",
+      "pos": "v.",
+      "meaning_zh": "领养",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00022",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "actually",
+      "surface": "Actually",
+      "pos": "adv.",
+      "meaning_zh": "实际上；其实",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00028",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "happen",
+      "surface": "happened",
+      "pos": "v.",
+      "meaning_zh": "发生",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "explanation_zh": "where the egg comes from 是接在 ask 后的间接疑问。",
+      "pattern": "where + 主语 + 谓语"
+    },
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "explanation_zh": "should have told 表示过去该告知而未及时告知。",
+      "pattern": "should have + 过去分词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按家人谈论过去的语境配对。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "vision",
+          "zh": "突然浮现、如同亲眼所见的画面"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "baby",
+          "zh": "婴儿"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "goose",
+          "zh": "鹅（复数 geese）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "adopt",
+          "zh": "领养"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝觉得自己在画面里看见了谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "母亲和还是宝宝的自己"
+        },
+        {
+          "id": "B",
+          "text": "师父和一群鹅"
+        },
+        {
+          "id": "C",
+          "text": "父亲年轻时的照片"
+        },
+        {
+          "id": "D",
+          "text": "餐馆门口的客人"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 I think I saw my mom and me … as a baby。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "父亲终于坦白了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "阿宝应该换一份工作"
+        },
+        {
+          "id": "B",
+          "text": "阿宝是被领养的"
+        },
+        {
+          "id": "C",
+          "text": "他要离开这个城市"
+        },
+        {
+          "id": "D",
+          "text": "他也看见了同一个画面"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "父亲终于说出了 adopted。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019",
+        "cue_00020",
+        "cue_00021",
+        "cue_00022"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "配料"
+        },
+        {
+          "id": "B",
+          "text": "安排"
+        },
+        {
+          "id": "C",
+          "text": "浮现的画面"
+        },
+        {
+          "id": "D",
+          "text": "过去的日期"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这里 vision 是突然出现在眼前的画面，而不是一般的视力。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "vision",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "dad"
+        },
+        {
+          "id": "B",
+          "text": "son"
+        },
+        {
+          "id": "C",
+          "text": "friend"
+        },
+        {
+          "id": "D",
+          "text": "baby"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "as a baby 说明他看到的是婴儿时期的自己。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I think I saw my mom\nand me... as a baby.",
+        "answer": "baby",
+        "start_char": 36,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 728510,
+        "end_ms": 731556
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "meant"
+        },
+        {
+          "id": "B",
+          "text": "wanted"
+        },
+        {
+          "id": "C",
+          "text": "said"
+        },
+        {
+          "id": "D",
+          "text": "learned"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "That's not what I meant 表示‘我说的不是那个意思’。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Dad, that's not what I meant.",
+        "answer": "meant",
+        "start_char": 23,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 757278,
+        "end_ms": 759759
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "父亲先用什么说法回避了阿宝的问题？",
+      "options": [
+        {
+          "id": "A",
+          "text": "师父会告诉他答案"
+        },
+        {
+          "id": "B",
+          "text": "小鹅来自小小的蛋"
+        },
+        {
+          "id": "C",
+          "text": "他要先去采购"
+        },
+        {
+          "id": "D",
+          "text": "他们要先煮面"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "父亲绕去解释 baby geese 是从蛋里孵出的。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00013",
+        "cue_00014",
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "should have told you 表示父亲怎样看待自己以前的做法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "以前已经说得很清楚"
+        },
+        {
+          "id": "B",
+          "text": "过去不应该谈这件事"
+        },
+        {
+          "id": "C",
+          "text": "早该说但没有及时说"
+        },
+        {
+          "id": "D",
+          "text": "以后也不能提起"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "should have told 是对过去没有做的事感到遗憾。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝知道自己是被领养后，下一步想弄清什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "什么时候能出发"
+        },
+        {
+          "id": "B",
+          "text": "父亲在哪里上班"
+        },
+        {
+          "id": "C",
+          "text": "谁写了那封信"
+        },
+        {
+          "id": "D",
+          "text": "自己最早是怎样来到这里的"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他再次追问 How did I get here? Where did I come from?。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00022",
+        "cue_00027"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "领养。注意第二音节重读。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "adopt",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "adopt",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "成为一个孩子的收养父母，英文用哪个动词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "adopt"
+        },
+        {
+          "id": "B",
+          "text": "adapt"
+        },
+        {
+          "id": "C",
+          "text": "admit"
+        },
+        {
+          "id": "D",
+          "text": "attend"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "领养。注意第二音节重读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-49444",
+  "series_id": "film-tmdb49444",
+  "series_title_zh": "功夫熊猫2",
+  "series_title_en": "Kung Fu Panda 2",
+  "episode_number": 2,
+  "segment_start_ms": 713887,
+  "segment_end_ms": 800016,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝把浮现的童年画面告诉父亲。父亲先回避，随后告诉他自己是被领养的。题目只围绕记忆、家庭和坦诚沟通。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "fine",
+        "surface": "fine",
+        "pos": "adj.",
+        "meaning_zh": "没事的；尚好的",
+        "cefr": "A1",
+        "ipa": "/faɪn/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "earlier",
+        "surface": "Earlier",
+        "pos": "adv.",
+        "meaning_zh": "早些时候",
+        "cefr": "A2",
+        "ipa": "/ˈɜːliə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "bandit",
+        "surface": "bandits",
+        "pos": "n.",
+        "meaning_zh": "强盗",
+        "cefr": "B2",
+        "ipa": "/ˈbændɪt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "dangerous",
+        "surface": "dangerous",
+        "pos": "adj.",
+        "meaning_zh": "危险的",
+        "cefr": "A2",
+        "ipa": "/ˈdeɪndʒərəs/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "happen",
+        "surface": "happened",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "cefr": "A1",
+        "ipa": "/ˈhæpən/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "strange",
+        "surface": "strangest",
+        "pos": "adj.",
+        "meaning_zh": "奇怪的",
+        "cefr": "A2",
+        "ipa": "/streɪndʒ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "vision",
+        "surface": "vision",
+        "pos": "n.",
+        "meaning_zh": "突然浮现、如同亲眼所见的画面",
+        "cefr": "B2",
+        "ipa": "/ˈvɪʒən/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "baby",
+        "surface": "baby",
+        "pos": "n.",
+        "meaning_zh": "婴儿",
+        "cefr": "A1",
+        "ipa": "/ˈbeɪbi/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "whimper",
+        "surface": "whimpers",
+        "pos": "v.",
+        "meaning_zh": "呜咽；低声哭",
+        "cefr": "C1",
+        "ipa": "/ˈwɪmpə/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "goose",
+        "surface": "geese",
+        "pos": "n.",
+        "meaning_zh": "鹅（复数 geese）",
+        "cefr": "A2",
+        "ipa": "/ɡuːs/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "egg",
+        "surface": "egg",
+        "pos": "n.",
+        "meaning_zh": "蛋",
+        "cefr": "A1",
+        "ipa": "/eɡ/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "mean",
+        "surface": "meant",
+        "pos": "v.",
+        "meaning_zh": "意指；想说",
+        "cefr": "A2",
+        "ipa": "/miːn/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "adopt",
+        "surface": "adopted",
+        "pos": "v.",
+        "meaning_zh": "领养",
+        "cefr": "B2",
+        "ipa": "/əˈdɒpt/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "actually",
+        "surface": "Actually",
+        "pos": "adv.",
+        "meaning_zh": "实际上；其实",
+        "cefr": "A2",
+        "ipa": "/ˈæktʃuəli/",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "are you all right",
+        "surface": "are you all right",
+        "school_level": "小学",
+        "explanation_zh": "询问对方是否感觉还好、有没有出事。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "you know",
+        "surface": "you know",
+        "school_level": "初中",
+        "explanation_zh": "这里是说话过程中想词的口语填充，不是真的在询问知识。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "as a baby",
+        "surface": "as a baby",
+        "school_level": "初中",
+        "explanation_zh": "这里表示‘还是婴儿的时候’，修饰画面里的阿宝。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "come from",
+        "surface": "come from",
+        "school_level": "小学",
+        "explanation_zh": "表示来自；在这段里阿宝问的是自己的来历。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "that's not what I meant",
+        "surface": "that's not what I meant",
+        "school_level": "初中",
+        "explanation_zh": "表示刚才被误解了，礼貌地纠正对方。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "a long time ago",
+        "surface": "a long time ago",
+        "school_level": "小学",
+        "explanation_zh": "表示很久以前，父亲承认早就该坦诚。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "kind of",
+        "surface": "kind of",
+        "school_level": "初中",
+        "explanation_zh": "这里是‘有点算是’，说话人用来缓和不好说出口的话。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "过去进行时作背景",
+        "surface": "I was fighting",
+        "school_level": "初中",
+        "explanation_zh": "用 was fighting 交代画面出现前阿宝当时在做什么。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "间接疑问句语序",
+        "surface": "where the egg comes from",
+        "school_level": "高中",
+        "explanation_zh": "作 ask 的宾语时，用 where＋主语 the egg＋谓语 comes。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "should have＋过去分词",
+        "surface": "I should have told you",
+        "school_level": "高中",
+        "explanation_zh": "表示过去本该说出某事，但当时并没说。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "might have been＋过去分词",
+        "surface": "You might have been kind of",
+        "school_level": "拓展",
+        "explanation_zh": "父亲用 might have been adopted 加上犹豫的 kind of，委婉陈述过去的领养。",
+        "cue_ids": [
+          "cue_00020",
+          "cue_00021",
+          "cue_00022"
+        ]
+      }
+    ]
+  }
+}
