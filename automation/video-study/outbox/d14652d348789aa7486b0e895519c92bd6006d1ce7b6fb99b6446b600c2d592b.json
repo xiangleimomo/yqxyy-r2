@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d14652d348789aa7486b0e895519c92bd6006d1ce7b6fb99b6446b600c2d592b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1011985-ep01",
+      "title_zh": "阿宝，你该选一位接班人了",
+      "title_en": "It’s Time to Choose Your Successor",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "duration_seconds": 5275,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1011985"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xwqepcmb.json",
+        "sha256": "b45d9f1965544c9ca87f697f79cdef5be717293b2c78797447c3fe7237b3dcb6",
+        "count": 1361
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cjtdfkvn.json",
+        "sha256": "fbb04acd67ab3aafa04ff19a9d1d6b341d31c8a861013ea2d92a7c6e89e2abae",
+        "count": 1361
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d14652d348789aa7486b0e895519c92bd6006d1ce7b6fb99b6446b600c2d592b",
+  "course_id": "vs-film-tmdb1011985-ep01",
+  "source_sha256": "925218dec2cebe9d9186ff3838edaf8a4dd87eb3a45813e5a96cb1cd07b038f7",
+  "title_zh": "阿宝，你该选一位接班人了",
+  "title_en": "It’s Time to Choose Your Successor",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "persevere",
+      "surface": "persevered",
+      "pos": "v.",
+      "meaning_zh": "坚持下去",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "journey",
+      "surface": "journey",
+      "pos": "n.",
+      "meaning_zh": "旅程；在这里也比喻人生历程",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "successor",
+      "surface": "successor",
+      "pos": "n.",
+      "meaning_zh": "继任者；接班人",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "advance",
+      "surface": "advance",
+      "pos": "v.",
+      "meaning_zh": "前进；升到更高等级",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "leader",
+      "surface": "Leader",
+      "pos": "n.",
+      "meaning_zh": "领袖",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wisdom",
+      "surface": "wisdom",
+      "pos": "n.",
+      "meaning_zh": "智慧",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00021",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "promotion",
+      "surface": "promotion",
+      "pos": "n.",
+      "meaning_zh": "升职；提升",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00022",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "appreciate",
+      "surface": "appreciate",
+      "pos": "v.",
+      "meaning_zh": "感激；认可",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00022",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "在 It is time for you to choose 中，to choose 指应该做的事。",
+      "pattern": "It is time + for + 人 + to + 动词原形"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "you will advance 说下一步安排。",
+      "pattern": "主语 + will + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分经历、继任人、新角色和需要传递的内容。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "journey",
+          "zh": "旅程；在这里也比喻人生历程"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "successor",
+          "zh": "继任者；接班人"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "leader",
+          "zh": "领袖"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "wisdom",
+          "zh": "智慧"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "师父要求阿宝先做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "挑选下一任神龙大侠"
+        },
+        {
+          "id": "B",
+          "text": "重新从山脚爬一次"
+        },
+        {
+          "id": "C",
+          "text": "开一家新的面店"
+        },
+        {
+          "id": "D",
+          "text": "把翡翠宫的门修好"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "It is time for you to choose your successor，下一条解释接的是神龙大侠的位置。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "选出继任者后，阿宝的新身份是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "学徒"
+        },
+        {
+          "id": "B",
+          "text": "和平谷的精神领袖"
+        },
+        {
+          "id": "C",
+          "text": "餐馆老板"
+        },
+        {
+          "id": "D",
+          "text": "翡翠宫的守门人"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "选好新的神龙大侠后，师父说阿宝要成为和平谷的精神领袖。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016",
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提拔"
+        },
+        {
+          "id": "B",
+          "text": "交接"
+        },
+        {
+          "id": "C",
+          "text": "坚持下去"
+        },
+        {
+          "id": "D",
+          "text": "回想"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "persevere 表示遇到困难还继续坚持。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "persevere",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "game"
+        },
+        {
+          "id": "B",
+          "text": "lesson"
+        },
+        {
+          "id": "C",
+          "text": "class"
+        },
+        {
+          "id": "D",
+          "text": "journey"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "next step on your journey 比喻进入新的人生阶段。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And once again, destiny calls for you\nto take the next step on your journey.",
+        "answer": "journey",
+        "start_char": 68,
+        "end_char": 75
+      },
+      "clip": {
+        "start_ms": 391600,
+        "end_ms": 395854
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "wisdom"
+        },
+        {
+          "id": "B",
+          "text": "wishes"
+        },
+        {
+          "id": "C",
+          "text": "money"
+        },
+        {
+          "id": "D",
+          "text": "tickets"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "passing along wisdom 指传授智慧。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You will oversee the Valley,\npassing along wisdom and inspiring hope.",
+        "answer": "wisdom",
+        "start_char": 43,
+        "end_char": 49
+      },
+      "clip": {
+        "start_ms": 436728,
+        "end_ms": 441358
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "师父为什么提到阿宝以前爬台阶？",
+      "options": [
+        {
+          "id": "A",
+          "text": "要证明阿宝以前训练不足"
+        },
+        {
+          "id": "B",
+          "text": "借他曾坚持登顶，鼓励他迈出人生下一步"
+        },
+        {
+          "id": "C",
+          "text": "教阿宝一种爬台阶的技术"
+        },
+        {
+          "id": "D",
+          "text": "要求马上重做同一件事"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "台阶先是实际的楼梯，随后 next step 比喻新的职责。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002",
+        "cue_00003",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Once a successor is chosen 这里的 Once 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "曾经"
+        },
+        {
+          "id": "B",
+          "text": "仅一次"
+        },
+        {
+          "id": "C",
+          "text": "一旦"
+        },
+        {
+          "id": "D",
+          "text": "再也不"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "once 引出新职位开始前必须满足的条件。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "阿宝对升职的第一反应是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "立刻开始面试继任者"
+        },
+        {
+          "id": "B",
+          "text": "觉得不需要考虑"
+        },
+        {
+          "id": "C",
+          "text": "准备当晚正式交接"
+        },
+        {
+          "id": "D",
+          "text": "感谢提拔，但想继续做神龙大侠"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他先说 appreciate the promotion，接着说要 stick with 原来的角色。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00022",
+        "cue_00023"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "继任者。读出第二音节的重音。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "successor",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "successor",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "‘下一任接班人’中的‘接班人’是哪一个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "successor"
+        },
+        {
+          "id": "B",
+          "text": "supporter"
+        },
+        {
+          "id": "C",
+          "text": "spectator"
+        },
+        {
+          "id": "D",
+          "text": "survivor"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "继任者。读出第二音节的重音。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1011985",
+  "series_id": "film-tmdb1011985",
+  "series_title_zh": "功夫熊猫4",
+  "series_title_en": "Kung Fu Panda 4",
+  "episode_number": 1,
+  "segment_start_ms": 382925,
+  "segment_end_ms": 447239,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。师父借阿宝第一次爬上翡翠宫的经历，解释他该选择继任者并准备承担新的责任。选段是完整的职位交接对话，结束于阿宝表达不想换角色。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "remember",
+        "surface": "remember",
+        "pos": "v.",
+        "meaning_zh": "记得",
+        "cefr": "A1",
+        "ipa": "/rɪˈmembə/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "climb",
+        "surface": "climbed",
+        "pos": "v.",
+        "meaning_zh": "攀登；爬",
+        "cefr": "A2",
+        "ipa": "/klaɪm/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "step",
+        "surface": "steps",
+        "pos": "n.",
+        "meaning_zh": "台阶；步骤",
+        "cefr": "A1",
+        "ipa": "/step/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "top",
+        "surface": "top",
+        "pos": "n.",
+        "meaning_zh": "顶端",
+        "cefr": "A1",
+        "ipa": "/tɒp/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "persevere",
+        "surface": "persevered",
+        "pos": "v.",
+        "meaning_zh": "坚持下去",
+        "cefr": "C1",
+        "ipa": "/ˌpɜːsəˈvɪə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "destiny",
+        "surface": "destiny",
+        "pos": "n.",
+        "meaning_zh": "命运；注定要做的事",
+        "cefr": "B2",
+        "ipa": "/ˈdestəni/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "journey",
+        "surface": "journey",
+        "pos": "n.",
+        "meaning_zh": "旅程；在这里也比喻人生历程",
+        "cefr": "A2",
+        "ipa": "/ˈdʒɜːni/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "already",
+        "surface": "already",
+        "pos": "adv.",
+        "meaning_zh": "已经",
+        "cefr": "A1",
+        "ipa": "/ɔːlˈredi/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "successor",
+        "surface": "successor",
+        "pos": "n.",
+        "meaning_zh": "继任者；接班人",
+        "cefr": "C1",
+        "ipa": "/səkˈsesə/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "anymore",
+        "surface": "anymore",
+        "pos": "adv.",
+        "meaning_zh": "不再（常与否定连用）",
+        "cefr": "A2",
+        "ipa": "/ˌeniˈmɔː/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "advance",
+        "surface": "advance",
+        "pos": "v.",
+        "meaning_zh": "前进；升到更高等级",
+        "cefr": "B2",
+        "ipa": "/ədˈvɑːns/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "spiritual",
+        "surface": "Spiritual",
+        "pos": "adj.",
+        "meaning_zh": "精神层面的",
+        "cefr": "B2",
+        "ipa": "/ˈspɪrɪtʃuəl/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "leader",
+        "surface": "Leader",
+        "pos": "n.",
+        "meaning_zh": "领袖",
+        "cefr": "A2",
+        "ipa": "/ˈliːdə/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "oversee",
+        "surface": "oversee",
+        "pos": "v.",
+        "meaning_zh": "负责照管；监督",
+        "cefr": "C1",
+        "ipa": "/ˌəʊvəˈsiː/",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "wisdom",
+        "surface": "wisdom",
+        "pos": "n.",
+        "meaning_zh": "智慧",
+        "cefr": "B2",
+        "ipa": "/ˈwɪzdəm/",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "inspire",
+        "surface": "inspiring",
+        "pos": "v.",
+        "meaning_zh": "激发；鼓舞",
+        "cefr": "B2",
+        "ipa": "/ɪnˈspaɪə/",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "appreciate",
+        "surface": "appreciate",
+        "pos": "v.",
+        "meaning_zh": "感激；认可",
+        "cefr": "B1",
+        "ipa": "/əˈpriːʃieɪt/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "promotion",
+        "surface": "promotion",
+        "pos": "n.",
+        "meaning_zh": "升职；提升",
+        "cefr": "B1",
+        "ipa": "/prəˈməʊʃən/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "make it to the top",
+        "surface": "make it to the top",
+        "school_level": "初中",
+        "explanation_zh": "表示成功到达顶端；make it 指设法做到。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "once again",
+        "surface": "once again",
+        "school_level": "小学",
+        "explanation_zh": "表示再一次。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "take the next step",
+        "surface": "take the next step",
+        "school_level": "初中",
+        "explanation_zh": "既能指走下一步，也能比喻进入新的阶段。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "get it",
+        "surface": "I get it",
+        "school_level": "小学",
+        "explanation_zh": "口语表示我明白了。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "advance to",
+        "surface": "advance to the highest level",
+        "school_level": "高中",
+        "explanation_zh": "升到更高水平或职位。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "pass along",
+        "surface": "passing along wisdom",
+        "school_level": "高中",
+        "explanation_zh": "传递、传授；这里传的是智慧，不是物品。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "stick with",
+        "surface": "stick with",
+        "school_level": "初中",
+        "explanation_zh": "继续选择已经在做的事；阿宝想继续担任原来的角色。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "过去视角中的未来",
+        "surface": "I thought I'd never make it",
+        "school_level": "高中",
+        "explanation_zh": "I'd 在这里是 I would；从过去的某一刻看，那时认为以后也做不到。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "现在完成时加反意问句",
+        "surface": "I've already taken all the steps",
+        "school_level": "高中",
+        "explanation_zh": "I've taken＝I have taken；Haven't I? 用否定简短问句寻求确认。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "It is time for someone to",
+        "surface": "It is time for you to choose",
+        "school_level": "初中",
+        "explanation_zh": "for you 指应该行动的人；to choose 表示该做的事。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "once 时间从句和被动语态",
+        "surface": "Once a successor is chosen",
+        "school_level": "高中",
+        "explanation_zh": "once 表一旦；is chosen 表有人完成选择这一动作，但没有写出人。",
+        "cue_ids": [
+          "cue_00015",
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "现在分词补充职责",
+        "surface": "passing along wisdom and inspiring hope",
+        "school_level": "高中",
+        "explanation_zh": "两个 -ing 短语说明照管和平谷具体会做什么。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      }
+    ]
+  }
+}
