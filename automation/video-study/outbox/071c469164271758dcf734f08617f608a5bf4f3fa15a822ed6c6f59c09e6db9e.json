@@ -1,0 +1,950 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "071c469164271758dcf734f08617f608a5bf4f3fa15a822ed6c6f59c09e6db9e",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb9502-ep01",
+      "title_zh": "阿宝的面条梦",
+      "title_en": "Po’s Noodle Dream",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "duration_seconds": 5136,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-9502"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/xdpwqxpi.json",
+        "sha256": "003a2b14c54e31964aa382c24958a3992c2b110fd578eba36f46380cf23766ce",
+        "count": 1185
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ioudspki.json",
+        "sha256": "e99f2f70f80657d5d272c227cfc4bc29814d3076c159d0d02eaf375200a306ff",
+        "count": 1185
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "071c469164271758dcf734f08617f608a5bf4f3fa15a822ed6c6f59c09e6db9e",
+  "course_id": "vs-film-tmdb9502-ep01",
+  "source_sha256": "ba3bbee0bb23791bda1cbc16ccf64da36d2c6cf75e20b00966f4f650a52bd101",
+  "title_zh": "阿宝的面条梦",
+  "title_en": "Po’s Noodle Dream",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "noodle",
+      "surface": "noodles",
+      "pos": "n.",
+      "meaning_zh": "面条",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "noise",
+      "surface": "noise",
+      "pos": "n.",
+      "meaning_zh": "噪声；动静",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "dream",
+      "surface": "dream",
+      "pos": "n.",
+      "meaning_zh": "梦",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "moment",
+      "surface": "moment",
+      "pos": "n.",
+      "meaning_zh": "时刻",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sign",
+      "surface": "sign",
+      "pos": "n.",
+      "meaning_zh": "信号；兆头",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ingredient",
+      "surface": "ingredient",
+      "pos": "n.",
+      "meaning_zh": "配料",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "destiny",
+      "surface": "destiny",
+      "pos": "n.",
+      "meaning_zh": "命运；注定要做的事",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "restaurant",
+      "surface": "restaurant",
+      "pos": "n.",
+      "meaning_zh": "餐馆",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00019",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "broth",
+      "surface": "Broth",
+      "pos": "n.",
+      "meaning_zh": "汤；清汤",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "id": "w09",
+      "primary_cue_id": "cue_00024",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "explanation_zh": "were you doing 问过去某个时刻正在做什么。",
+      "pattern": "疑问词 + was/were + 主语 + 动词-ing"
+    },
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00020",
+        "cue_00021"
+      ],
+      "explanation_zh": "who took it over 补充说明上一句的 father。",
+      "pattern": "人 + who + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按面馆父子对话的语境配对。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "noise",
+          "zh": "噪声；动静"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "moment",
+          "zh": "时刻"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "sign",
+          "zh": "信号；兆头"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "broth",
+          "zh": "汤；清汤"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "阿宝对父亲说他梦见了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "面条"
+        },
+        {
+          "id": "B",
+          "text": "豆腐"
+        },
+        {
+          "id": "C",
+          "text": "甜点"
+        },
+        {
+          "id": "D",
+          "text": "新的客人"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他犹豫后回答 noodles。",
+      "word_ids": [
+        "w01",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "父亲把这个梦当成了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "店里太吵的原因"
+        },
+        {
+          "id": "B",
+          "text": "阿宝快能继承家业的信号"
+        },
+        {
+          "id": "C",
+          "text": "忘记菜谱的提示"
+        },
+        {
+          "id": "D",
+          "text": "餐馆应该关门的消息"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "父亲说 This is a sign，随后说阿宝快可以接手配料和餐馆。",
+      "word_ids": [
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016",
+        "cue_00017",
+        "cue_00018",
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "餐馆"
+        },
+        {
+          "id": "B",
+          "text": "命运"
+        },
+        {
+          "id": "C",
+          "text": "配料"
+        },
+        {
+          "id": "D",
+          "text": "动静"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "ingredient 指一道食物所用的配料。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ingredient",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "class"
+        },
+        {
+          "id": "B",
+          "text": "letter"
+        },
+        {
+          "id": "C",
+          "text": "ticket"
+        },
+        {
+          "id": "D",
+          "text": "dream"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "阿宝说自己做了一个怪梦。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh. Nothing.\nI just had a crazy dream.",
+        "answer": "dream",
+        "start_char": 32,
+        "end_char": 37
+      },
+      "clip": {
+        "start_ms": 211211,
+        "end_ms": 213561
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "destiny"
+        },
+        {
+          "id": "B",
+          "text": "worker"
+        },
+        {
+          "id": "C",
+          "text": "friend"
+        },
+        {
+          "id": "D",
+          "text": "father"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "父亲认为接手餐馆是阿宝的使命。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And then you will\nfulfill your destiny",
+        "answer": "destiny",
+        "start_char": 31,
+        "end_char": 38
+      },
+      "clip": {
+        "start_ms": 255298,
+        "end_ms": 257822
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "接管餐馆可以说 take ___ the restaurant。",
+      "options": [
+        {
+          "id": "A",
+          "text": "up"
+        },
+        {
+          "id": "B",
+          "text": "over"
+        },
+        {
+          "id": "C",
+          "text": "back"
+        },
+        {
+          "id": "D",
+          "text": "off"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "take over 表示接手工作或经营。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "What were you doing up there? 问的是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "每周都会做什么"
+        },
+        {
+          "id": "B",
+          "text": "之后想要做什么"
+        },
+        {
+          "id": "C",
+          "text": "听到声响时正在做什么"
+        },
+        {
+          "id": "D",
+          "text": "以前已经做完什么"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "were doing 是过去进行时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Broth runs through our veins 在这里想强调什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "喝汤能跑得更快"
+        },
+        {
+          "id": "B",
+          "text": "大家正在开另一家店"
+        },
+        {
+          "id": "C",
+          "text": "父亲认错了配料"
+        },
+        {
+          "id": "D",
+          "text": "做面条是他们家族的一部分"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "父亲用比喻强调一家人与面馆的关系。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配料。注意重音在第二音节。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "ingredient",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ingredient",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "做汤所用的‘配料’用哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "ingredient"
+        },
+        {
+          "id": "B",
+          "text": "envelope"
+        },
+        {
+          "id": "C",
+          "text": "calendar"
+        },
+        {
+          "id": "D",
+          "text": "paragraph"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "配料。注意重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-9502",
+  "series_id": "film-tmdb9502",
+  "series_title_zh": "功夫熊猫",
+  "series_title_en": "Kung Fu Panda",
+  "episode_number": 1,
+  "segment_start_ms": 204378,
+  "segment_end_ms": 275362,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。阿宝回到家里的面馆，说自己梦见了面条。父亲把这当成他接管面馆的信号，建立两人对未来的不同期待；课程不包含开篇幻想打斗。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "noodle",
+        "surface": "noodles",
+        "pos": "n.",
+        "meaning_zh": "面条",
+        "cefr": "A1",
+        "ipa": "/ˈnuːdəl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "noise",
+        "surface": "noise",
+        "pos": "n.",
+        "meaning_zh": "噪声；动静",
+        "cefr": "A2",
+        "ipa": "/nɔɪz/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "crazy",
+        "surface": "crazy",
+        "pos": "adj.",
+        "meaning_zh": "稀奇古怪的",
+        "cefr": "A2",
+        "ipa": "/ˈkreɪzi/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "dream",
+        "surface": "dream",
+        "pos": "n.",
+        "meaning_zh": "梦",
+        "cefr": "A1",
+        "ipa": "/driːm/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "finally",
+        "surface": "finally",
+        "pos": "adv.",
+        "meaning_zh": "终于",
+        "cefr": "A2",
+        "ipa": "/ˈfaɪnəli/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "moment",
+        "surface": "moment",
+        "pos": "n.",
+        "meaning_zh": "时刻",
+        "cefr": "A2",
+        "ipa": "/ˈməʊmənt/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "sign",
+        "surface": "sign",
+        "pos": "n.",
+        "meaning_zh": "信号；兆头",
+        "cefr": "A2",
+        "ipa": "/saɪn/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "almost",
+        "surface": "almost",
+        "pos": "adv.",
+        "meaning_zh": "几乎；差不多",
+        "cefr": "A2",
+        "ipa": "/ˈɔːlməʊst/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "entrust",
+        "surface": "entrusted",
+        "pos": "v.",
+        "meaning_zh": "托付",
+        "cefr": "C1",
+        "ipa": "/ɪnˈtrʌst/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "secret",
+        "surface": "secret",
+        "pos": "adj.",
+        "meaning_zh": "保密的；不外传的",
+        "cefr": "A2",
+        "ipa": "/ˈsiːkrət/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "ingredient",
+        "surface": "ingredient",
+        "pos": "n.",
+        "meaning_zh": "配料",
+        "cefr": "B1",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "fulfill",
+        "surface": "fulfill",
+        "pos": "v.",
+        "meaning_zh": "实现；履行",
+        "cefr": "B2",
+        "ipa": "/fʊlˈfɪl/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "destiny",
+        "surface": "destiny",
+        "pos": "n.",
+        "meaning_zh": "命运；注定要做的事",
+        "cefr": "B2",
+        "ipa": "/ˈdestəni/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "restaurant",
+        "surface": "restaurant",
+        "pos": "n.",
+        "meaning_zh": "餐馆",
+        "cefr": "A1",
+        "ipa": "/ˈrestrɒnt/",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "mahjong",
+        "surface": "mahjong",
+        "pos": "n.",
+        "meaning_zh": "麻将",
+        "cefr": "B2",
+        "ipa": "/ˌmɑːˈdʒɒŋ/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "folk",
+        "surface": "folk",
+        "pos": "n.",
+        "meaning_zh": "人们；某一类人（口语）",
+        "cefr": "B2",
+        "ipa": "/fəʊk/",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "broth",
+        "surface": "Broth",
+        "pos": "n.",
+        "meaning_zh": "汤；清汤",
+        "cefr": "B2",
+        "ipa": "/brɒθ/",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "vein",
+        "surface": "veins",
+        "pos": "n.",
+        "meaning_zh": "静脉；血管",
+        "cefr": "B2",
+        "ipa": "/veɪn/",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "up there",
+        "surface": "up there",
+        "school_level": "小学",
+        "explanation_zh": "指说话人上方的位置，这里指楼上。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "have a dream",
+        "surface": "had a crazy dream",
+        "school_level": "小学",
+        "explanation_zh": "have 搭配 dream 可表示做了梦；本句用过去式 had。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "dream about",
+        "surface": "dreaming about",
+        "school_level": "小学",
+        "explanation_zh": "表示梦到，about 后接梦里的对象。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "wait for",
+        "surface": "waiting for this moment",
+        "school_level": "小学",
+        "explanation_zh": "表示等待某人或某件事；这里是等这一刻。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "entrust someone with",
+        "surface": "to be entrusted",
+        "school_level": "高中",
+        "explanation_zh": "entrust someone with something 是‘把某事托付给某人’；本句用被动，with 的内容接在下一条字幕。",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "secret ingredient",
+        "surface": "secret ingredient",
+        "school_level": "初中",
+        "explanation_zh": "表示不对外公开的配料。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "fulfill one's destiny",
+        "surface": "fulfill your destiny",
+        "school_level": "拓展",
+        "explanation_zh": "完成某人认为命中注定的事；并不保证这种安排会成为现实。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "take over",
+        "surface": "take over",
+        "school_level": "初中",
+        "explanation_zh": "表示接手职责或经营；本句接管的是店。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "run through one's veins",
+        "surface": "runs through our veins",
+        "school_level": "拓展",
+        "explanation_zh": "字面是流经血管；父亲用夸张的比喻，说做面已是家族的一部分。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "过去进行时询问当时的动作",
+        "surface": "What were you doing up there?",
+        "school_level": "初中",
+        "explanation_zh": "were doing 指父亲听见声响时阿宝正在做的事；what 提前构成疑问句。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "how long 引导宾语从句",
+        "surface": "how long I've",
+        "school_level": "高中",
+        "explanation_zh": "how long I've been waiting 整体是 know 的宾语；从句用陈述语序。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "现在完成进行时",
+        "surface": "been waiting for this moment",
+        "school_level": "高中",
+        "explanation_zh": "I've been waiting 强调从过去到当时一直在等待的过程。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "不定式的被动形式",
+        "surface": "to be entrusted",
+        "school_level": "高中",
+        "explanation_zh": "to be＋过去分词说明阿宝将接受托付，而非由他托付他人。",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "who 引导定语从句",
+        "surface": "who took it over",
+        "school_level": "高中",
+        "explanation_zh": "who 修饰前一句的 father，做 took 的主语，补充父亲如何接手餐馆。",
+        "cue_ids": [
+          "cue_00020",
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "a 与 the 区分普通和特指",
+        "surface": "it was just a dream",
+        "school_level": "初中",
+        "explanation_zh": "a dream 表示一个普通的梦；父亲用 the dream 强调这正是他盼望的那个梦。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      }
+    ]
+  }
+}
