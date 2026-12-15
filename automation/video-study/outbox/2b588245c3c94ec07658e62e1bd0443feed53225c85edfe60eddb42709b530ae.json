@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "2b588245c3c94ec07658e62e1bd0443feed53225c85edfe60eddb42709b530ae",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb49444-ep07",
+      "title_zh": "想填满的，是一只没有底的杯子",
+      "title_en": "The Cup Has No Bottom",
+      "category": "影视片段",
+      "cefr_hint": "B2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+      "duration_seconds": 4880,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-49444"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/azphjqvn.json",
+        "sha256": "a45617a10f01430fce96643a7c66722b0657171e34b7c5e6c0311309c19866da",
+        "count": 1290
+      },
+      "zh": {
+        "url": "https://u.pone.rs/alghffnr.json",
+        "sha256": "c3fab23477aa240f92fadd7076f810f556e9a9ff630510cc9da706af0ccd1e40",
+        "count": 1290
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "2b588245c3c94ec07658e62e1bd0443feed53225c85edfe60eddb42709b530ae",
+  "course_id": "vs-film-tmdb49444-ep07",
+  "source_sha256": "a3be2eca08505b2ddcd5c88cd00cce145846e39875db358b7cc5d08a58675e94",
+  "title_zh": "想填满的，是一只没有底的杯子",
+  "title_en": "The Cup Has No Bottom",
+  "cefr": "B2",
+  "words": [
+    {
+      "lemma": "fill",
+      "surface": "fill",
+      "pos": "v.",
+      "meaning_zh": "填满",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bottom",
+      "surface": "bottom",
+      "pos": "n.",
+      "meaning_zh": "底；底部",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "wrong",
+      "surface": "wronged",
+      "pos": "v.",
+      "meaning_zh": "亏待；不公正地对待",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "past",
+      "surface": "past",
+      "pos": "n.",
+      "meaning_zh": "过去",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "future",
+      "surface": "future",
+      "pos": "n.",
+      "meaning_zh": "未来",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "happiness",
+      "surface": "happiness",
+      "pos": "n.",
+      "meaning_zh": "幸福；快乐",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mine",
+      "surface": "mine",
+      "pos": "pron.",
+      "meaning_zh": "我的那一个；我的那份",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "you choose to fill 修饰 cup，省略宾语关系词。",
+      "pattern": "名词 + (that) + 主语 + 谓语"
+    },
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "must be taken 是情态动词加被动形式；角色相信幸福要夺来。",
+      "pattern": "must + be + 过去分词"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分比喻的杯子、时间词与祝福。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "fill",
+          "zh": "填满"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "bottom",
+          "zh": "底；底部"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "future",
+          "zh": "未来"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "happiness",
+          "zh": "幸福；快乐"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "预言师用无底杯提醒沈王爷什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "靠不断争夺填不满内心的不满足"
+        },
+        {
+          "id": "B",
+          "text": "杯子应该换成更大的"
+        },
+        {
+          "id": "C",
+          "text": "应当把所有杯子放下"
+        },
+        {
+          "id": "D",
+          "text": "城里没有足够的饮水"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "无底杯不会被填满，暗示外在所得无法让他满足。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "沈王爷认为父母怎样对待他？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们从未认识他"
+        },
+        {
+          "id": "B",
+          "text": "他们恨他、亏待他"
+        },
+        {
+          "id": "C",
+          "text": "他们安排他等待客人"
+        },
+        {
+          "id": "D",
+          "text": "他们要求他去旅行"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他先说 My parents hated me，再说 They wronged me。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "逝者"
+        },
+        {
+          "id": "B",
+          "text": "误会"
+        },
+        {
+          "id": "C",
+          "text": "幸福"
+        },
+        {
+          "id": "D",
+          "text": "劝告"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "happiness 是幸福、快乐。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "happiness",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "surface"
+        },
+        {
+          "id": "B",
+          "text": "side"
+        },
+        {
+          "id": "C",
+          "text": "handle"
+        },
+        {
+          "id": "D",
+          "text": "bottom"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "杯子没有底。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "The cup you choose to fill\nhas no bottom.",
+        "answer": "bottom",
+        "start_char": 34,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 3181265,
+        "end_ms": 3184006
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "future"
+        },
+        {
+          "id": "B",
+          "text": "past"
+        },
+        {
+          "id": "C",
+          "text": "plan"
+        },
+        {
+          "id": "D",
+          "text": "story"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "tend to the future 是顾好将来。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "...and I must tend\nto the future.",
+        "answer": "future",
+        "start_char": 26,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 3218389,
+        "end_ms": 3220652
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "预言师怎样回应沈王爷对父母的看法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "说父母从来不管他"
+        },
+        {
+          "id": "B",
+          "text": "说父母深爱他，送走他让他们痛苦"
+        },
+        {
+          "id": "C",
+          "text": "说自己也不知道"
+        },
+        {
+          "id": "D",
+          "text": "只问他接下来要去哪里"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她先说 They loved you，再说明不得不送他走让他们非常痛心。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Happiness must be taken 属于什么语法结构？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般现在时主动语态"
+        },
+        {
+          "id": "B",
+          "text": "祈使句"
+        },
+        {
+          "id": "C",
+          "text": "情态动词＋被动语态"
+        },
+        {
+          "id": "D",
+          "text": "过去进行时"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "must 后面用 be taken，taken 是过去分词。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "预言师告别时祝沈王爷什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "赢得认可"
+        },
+        {
+          "id": "B",
+          "text": "富有"
+        },
+        {
+          "id": "C",
+          "text": "顺利离开"
+        },
+        {
+          "id": "D",
+          "text": "获得幸福"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "I wish you happiness 直接表达祝福。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "幸福、快乐。happiness 是名词。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "happiness",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "happiness",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "能填入 I wish you ___，表示祝愿幸福的是哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "happiness"
+        },
+        {
+          "id": "B",
+          "text": "hungry"
+        },
+        {
+          "id": "C",
+          "text": "happen"
+        },
+        {
+          "id": "D",
+          "text": "happily"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "幸福、快乐。happiness 是名词。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-49444",
+  "series_id": "film-tmdb49444",
+  "series_title_zh": "功夫熊猫2",
+  "series_title_en": "Kung Fu Panda 2",
+  "episode_number": 7,
+  "segment_start_ms": 3181265,
+  "segment_end_ms": 3240193,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。预言师用无底杯提醒沈王爷，争夺不会填满内心的空缺。两人也对父母当年的选择、幸福能否被夺取持不同看法。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "choose",
+        "surface": "choose",
+        "pos": "v.",
+        "meaning_zh": "选择",
+        "cefr": "A1",
+        "ipa": "/tʃuːz/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "fill",
+        "surface": "fill",
+        "pos": "v.",
+        "meaning_zh": "填满",
+        "cefr": "A1",
+        "ipa": "/fɪl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "bottom",
+        "surface": "bottom",
+        "pos": "n.",
+        "meaning_zh": "底；底部",
+        "cefr": "A2",
+        "ipa": "/ˈbɒtəm/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "madness",
+        "surface": "madness",
+        "pos": "n.",
+        "meaning_zh": "疯狂的行为",
+        "cefr": "B2",
+        "ipa": "/ˈmædnəs/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "rest",
+        "surface": "rest",
+        "pos": "v.",
+        "meaning_zh": "安息；休息",
+        "cefr": "A1",
+        "ipa": "/rest/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "hate",
+        "surface": "hated",
+        "pos": "v.",
+        "meaning_zh": "憎恨；厌恶",
+        "cefr": "A1",
+        "ipa": "/heɪt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "wrong",
+        "surface": "wronged",
+        "pos": "v.",
+        "meaning_zh": "亏待；不公正地对待",
+        "cefr": "C1",
+        "ipa": "/rɒŋ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "exist",
+        "surface": "exist",
+        "pos": "v.",
+        "meaning_zh": "存在",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzɪst/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "past",
+        "surface": "past",
+        "pos": "n.",
+        "meaning_zh": "过去",
+        "cefr": "A2",
+        "ipa": "/pɑːst/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "tend",
+        "surface": "tend",
+        "pos": "v.",
+        "meaning_zh": "照管；处理",
+        "cefr": "B2",
+        "ipa": "/tend/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "future",
+        "surface": "future",
+        "pos": "n.",
+        "meaning_zh": "未来",
+        "cefr": "A2",
+        "ipa": "/ˈfjuːtʃə/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "set",
+        "surface": "Set",
+        "pos": "v.",
+        "meaning_zh": "使处于某种状态",
+        "cefr": "B1",
+        "ipa": "/set/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "happiness",
+        "surface": "happiness",
+        "pos": "n.",
+        "meaning_zh": "幸福；快乐",
+        "cefr": "A2",
+        "ipa": "/ˈhæpinəs/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "mine",
+        "surface": "mine",
+        "pos": "pron.",
+        "meaning_zh": "我的那一个；我的那份",
+        "cefr": "A2",
+        "ipa": "/maɪn/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "have no bottom",
+        "surface": "has no bottom",
+        "school_level": "高中",
+        "explanation_zh": "说杯子没底是比喻追求永远得不到满足。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "why on earth",
+        "surface": "Why on earth",
+        "school_level": "初中",
+        "explanation_zh": "强烈追问究竟为什么，常带惊讶或不满。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "rest in peace",
+        "surface": "rest in peace",
+        "school_level": "高中",
+        "explanation_zh": "祝逝去的人安息，不是请活着的人保持安静。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "make it right",
+        "surface": "make it right",
+        "school_level": "初中",
+        "explanation_zh": "纠正自己认为不公或有错的情况；沈王爷把它理解为讨回旧账。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "send someone away",
+        "surface": "send you away",
+        "school_level": "初中",
+        "explanation_zh": "把人送离原来的地方。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "tend to the future",
+        "surface": "tend to the future",
+        "school_level": "高中",
+        "explanation_zh": "这里指顾好、安排将来；不是 tend to do 表示常常做。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "set someone free",
+        "surface": "Set the Soothsayer free",
+        "school_level": "初中",
+        "explanation_zh": "释放某人，使其自由。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "wish someone happiness",
+        "surface": "I wish you happiness",
+        "school_level": "初中",
+        "explanation_zh": "向别人祝愿幸福；wish 后面可以接人再接所祝愿的事物。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "省略关系词的定语从句",
+        "surface": "The cup you choose to fill",
+        "school_level": "高中",
+        "explanation_zh": "you choose to fill 修饰 cup，省略作 fill 宾语的 that。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "it is time to＋动词原形",
+        "surface": "It is time to stop",
+        "school_level": "初中",
+        "explanation_zh": "表示到了做某事的时候。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "so … that … 表结果",
+        "surface": "They loved you so much",
+        "school_level": "初中",
+        "explanation_zh": "so much 的程度引出下一字幕 that 从句，交代送走他时十分痛心。",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "情态动词的被动语态",
+        "surface": "Happiness must be taken",
+        "school_level": "高中",
+        "explanation_zh": "must be taken 表‘必须被夺来’；这是角色的看法，不是叙述事实。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
