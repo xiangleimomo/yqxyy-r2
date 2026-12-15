@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b65d43627ee0af375edbbc10d1766895acef2c69e66520e708477bb231eb0423",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb519182-ep02",
+      "title_zh": "小格鲁什么时候会喊爸爸？",
+      "title_en": "Will Junior Say Dada?",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+      "duration_seconds": 5531,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-519182"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ptpgjphl.json",
+        "sha256": "e24506aea63ed385d96220c5d1cf79a914eea5e2c3b121ed68978751a3933b53",
+        "count": 1330
+      },
+      "zh": {
+        "url": "https://u.pone.rs/agqzhope.json",
+        "sha256": "e8105acaa0037e60e7025f453056703e69c63e07fc08164895ab79838c64ed74",
+        "count": 1330
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "b65d43627ee0af375edbbc10d1766895acef2c69e66520e708477bb231eb0423",
+  "course_id": "vs-film-tmdb519182-ep02",
+  "source_sha256": "39ba50df184371afe0ef258e1b4f3bb63e79088baaf4da3fa9912ace77e7a3a2",
+  "title_zh": "小格鲁什么时候会喊爸爸？",
+  "title_en": "Will Junior Say Dada?",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "wife",
+      "surface": "wife",
+      "pos": "n.",
+      "meaning_zh": "妻子",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "missing",
+      "surface": "missing",
+      "pos": "adj.",
+      "meaning_zh": "缺少的；没在场的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hug",
+      "surface": "hug",
+      "pos": "n.",
+      "meaning_zh": "拥抱",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "cranky",
+      "surface": "cranky",
+      "pos": "adj.",
+      "meaning_zh": "烦躁的；有点闹脾气的（口语）",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "dada",
+      "surface": "dada",
+      "pos": "n.",
+      "meaning_zh": "爸爸；幼儿学说话时用的称呼",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "show",
+      "surface": "show",
+      "pos": "v.",
+      "meaning_zh": "表现；让别人看出来",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "face",
+      "surface": "face",
+      "pos": "n.",
+      "meaning_zh": "脸；此处指脸上的表情",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00017",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "language",
+      "surface": "language",
+      "pos": "n.",
+      "meaning_zh": "语言；body language 指肢体语言",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "doesn't show 描述平时不怎么表现出来的一种状态。",
+      "pattern": "主语 + does not + 动词原形"
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "explanation_zh": "how much you love him 说明让爸爸看到的内容，仍用 you love 的陈述语序。",
+      "pattern": "疑问词组 + 主语 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "找出表示缺少、拥抱、烦躁和脸部的常用词。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "missing",
+          "zh": "缺少的；没在场的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "hug",
+          "zh": "拥抱"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "cranky",
+          "zh": "烦躁的；有点闹脾气的（口语）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "face",
+          "zh": "脸；此处指脸上的表情"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁数完三个女孩和妻子后发现什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "还有个家人没数到"
+        },
+        {
+          "id": "B",
+          "text": "每个人都忘了买牛奶"
+        },
+        {
+          "id": "C",
+          "text": "门口来了课外老师"
+        },
+        {
+          "id": "D",
+          "text": "大家要一起出门跳舞"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他说 Something is missing，随后想起小儿子。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00004",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "格鲁希望小儿子说哪个词？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bye"
+        },
+        {
+          "id": "B",
+          "text": "Dada"
+        },
+        {
+          "id": "C",
+          "text": "Dog"
+        },
+        {
+          "id": "D",
+          "text": "Milk"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "格鲁重复请孩子说 Dada。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00014",
+        "cue_00015"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "问候"
+        },
+        {
+          "id": "B",
+          "text": "表情"
+        },
+        {
+          "id": "C",
+          "text": "拥抱"
+        },
+        {
+          "id": "D",
+          "text": "家庭"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "格鲁想要孩子抱他一下。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hug",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "cousin"
+        },
+        {
+          "id": "B",
+          "text": "friend"
+        },
+        {
+          "id": "C",
+          "text": "mother"
+        },
+        {
+          "id": "D",
+          "text": "wife"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "格鲁把三个女孩和妻子逐个数到。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "One wife.",
+        "answer": "wife",
+        "start_char": 4,
+        "end_char": 8
+      },
+      "clip": {
+        "start_ms": 569414,
+        "end_ms": 570548
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "cranky"
+        },
+        {
+          "id": "B",
+          "text": "happy"
+        },
+        {
+          "id": "C",
+          "text": "sleepy"
+        },
+        {
+          "id": "D",
+          "text": "hungry"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁觉得孩子现在有一点闹脾气。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh, looks like somebody's\na little cranky.",
+        "answer": "cranky",
+        "start_char": 35,
+        "end_char": 41
+      },
+      "clip": {
+        "start_ms": 591102,
+        "end_ms": 593137
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "露西说孩子没把情绪表现在哪里？",
+      "options": [
+        {
+          "id": "A",
+          "text": "鞋子和帽子上"
+        },
+        {
+          "id": "B",
+          "text": "脸上和肢体动作上"
+        },
+        {
+          "id": "C",
+          "text": "小狗的食盆里"
+        },
+        {
+          "id": "D",
+          "text": "故事书里"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她具体说 on his face 和 body language。",
+      "word_ids": [
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "something is missing 里的 is 为什么不用 are？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为只用来表示过去"
+        },
+        {
+          "id": "B",
+          "text": "因为 missing 是复数"
+        },
+        {
+          "id": "C",
+          "text": "因为 something 当单数用"
+        },
+        {
+          "id": "D",
+          "text": "因为这句没有主语"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "something 是不定代词，搭配单数 is。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Show Daddy how much you love him 中 how much 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一份礼物多少钱"
+        },
+        {
+          "id": "B",
+          "text": "你要等多长时间"
+        },
+        {
+          "id": "C",
+          "text": "有几个孩子在场"
+        },
+        {
+          "id": "D",
+          "text": "有多爱他"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "how much 修饰 love 的程度，不是在问价格。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "拥抱；中间的元音是短音 /ʌ/。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "hug",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hug",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示拥抱？",
+      "options": [
+        {
+          "id": "A",
+          "text": "hug"
+        },
+        {
+          "id": "B",
+          "text": "hat"
+        },
+        {
+          "id": "C",
+          "text": "hugely"
+        },
+        {
+          "id": "D",
+          "text": "hike"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "拥抱；中间的元音是短音 /ʌ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-519182",
+  "series_id": "film-tmdb519182",
+  "series_title_zh": "神偷奶爸4",
+  "series_title_en": "Despicable Me 4",
+  "episode_number": 2,
+  "segment_start_ms": 565109,
+  "segment_end_ms": 614158,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。格鲁想抱抱小儿子，也盼他叫一声爸爸；孩子没马上回应。露西告诉格鲁，爱不一定表现在脸上，给片尾的回应做铺垫。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "wife",
+        "surface": "wife",
+        "pos": "n.",
+        "meaning_zh": "妻子",
+        "cefr": "A1",
+        "ipa": "/waɪf/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "missing",
+        "surface": "missing",
+        "pos": "adj.",
+        "meaning_zh": "缺少的；没在场的",
+        "cefr": "A2",
+        "ipa": "/ˈmɪsɪŋ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "forget",
+        "surface": "forgetting",
+        "pos": "v.",
+        "meaning_zh": "忘记",
+        "cefr": "A1",
+        "ipa": "/fəˈɡet/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "boy",
+        "surface": "boy",
+        "pos": "n.",
+        "meaning_zh": "男孩；my boy 也可亲昵称呼儿子",
+        "cefr": "A1",
+        "ipa": "/bɔɪ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "daddy",
+        "surface": "Daddy's",
+        "pos": "n.",
+        "meaning_zh": "爸爸（儿童用语）；这里为所有格",
+        "cefr": "A1",
+        "ipa": "/ˈdædi/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "hug",
+        "surface": "hug",
+        "pos": "n.",
+        "meaning_zh": "拥抱",
+        "cefr": "A2",
+        "ipa": "/hʌɡ/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "cranky",
+        "surface": "cranky",
+        "pos": "adj.",
+        "meaning_zh": "烦躁的；有点闹脾气的（口语）",
+        "cefr": "B2",
+        "ipa": "/ˈkræŋki/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "sourpuss",
+        "surface": "sourpuss",
+        "pos": "n.",
+        "meaning_zh": "总板着脸的人；这里格鲁打趣孩子",
+        "cefr": "C1",
+        "ipa": "/ˈsaʊəpʊs/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "dada",
+        "surface": "dada",
+        "pos": "n.",
+        "meaning_zh": "爸爸；幼儿学说话时用的称呼",
+        "cefr": "A2",
+        "ipa": "/ˈdɑːdɑː/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "show",
+        "surface": "show",
+        "pos": "v.",
+        "meaning_zh": "表现；让别人看出来",
+        "cefr": "A1",
+        "ipa": "/ʃəʊ/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "face",
+        "surface": "face",
+        "pos": "n.",
+        "meaning_zh": "脸；此处指脸上的表情",
+        "cefr": "A1",
+        "ipa": "/feɪs/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "language",
+        "surface": "language",
+        "pos": "n.",
+        "meaning_zh": "语言；body language 指肢体语言",
+        "cefr": "A1",
+        "ipa": "/ˈlæŋɡwɪdʒ/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "wait a minute",
+        "surface": "Wait a minute",
+        "school_level": "小学",
+        "explanation_zh": "先等一下；此处格鲁突然意识到少了一个人。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "keep forgetting",
+        "surface": "I keep forgetting",
+        "school_level": "初中",
+        "explanation_zh": "反复忘记；keep 后面跟动词 -ing。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "there he is",
+        "surface": "There he is",
+        "school_level": "小学",
+        "explanation_zh": "看到要找的人时说‘他在那儿呢’。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "look like",
+        "surface": "looks like somebody's a little cranky",
+        "school_level": "初中",
+        "explanation_zh": "相当于‘看起来好像’，后面能接一句判断。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "go on",
+        "surface": "Go on",
+        "school_level": "初中",
+        "explanation_zh": "这里是鼓励对方做下去：来吧。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "body language",
+        "surface": "body language",
+        "school_level": "初中",
+        "explanation_zh": "指姿态、动作等传递的信息，不是口头语言。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "how much you love him",
+        "surface": "how much you love him",
+        "school_level": "初中",
+        "explanation_zh": "此处 how much 问程度；不是问价格。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "something 作主语",
+        "surface": "Something is missing",
+        "school_level": "小学",
+        "explanation_zh": "不定代词 something 通常看作单数，搭配 is。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "keep 加动词-ing",
+        "surface": "I keep forgetting",
+        "school_level": "初中",
+        "explanation_zh": "表达反复发生；forget 加 -ing 要双写 t。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "somebody's 表 somebody is",
+        "surface": "somebody's a little cranky",
+        "school_level": "初中",
+        "explanation_zh": "后面跟形容词 cranky，所以这里的 's 是 is，不是所有格。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "doesn't 后接动词原形",
+        "surface": "he just doesn't show it",
+        "school_level": "小学",
+        "explanation_zh": "第三人称单数的否定用 doesn't，show 用原形。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
