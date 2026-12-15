@@ -1,0 +1,810 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "7dfb66831d358b68976a50f3e0adc272c5f0e453e9755fb66f11545a7ca12ca3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1297842-ep07",
+      "title_zh": "第一次记者会，威尔觉得像做梦一样",
+      "title_en": "Will’s First Press Conference Feels Surreal",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "duration_seconds": 5980,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1297842"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgkwekiq.json",
+        "sha256": "d45db34c3c7ea47dac50dd1849ad429f64d513cfa568f4d24d8766a74291eea8",
+        "count": 2383
+      },
+      "zh": {
+        "url": "https://u.pone.rs/gpcmrshi.json",
+        "sha256": "ece58d1b95265759470f067be700cc602acb36889e36e0b663ee0b55e1a55d22",
+        "count": 2383
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "7dfb66831d358b68976a50f3e0adc272c5f0e453e9755fb66f11545a7ca12ca3",
+  "course_id": "vs-film-tmdb1297842-ep07",
+  "source_sha256": "595d46b15f4efe330db1f8b23476b20aa1a604da0f85e0339406a46215ab8151",
+  "title_zh": "第一次记者会，威尔觉得像做梦一样",
+  "title_en": "Will’s First Press Conference Feels Surreal",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "repeat",
+      "surface": "repeat",
+      "pos": "v.",
+      "meaning_zh": "重复；再说一遍",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "question",
+      "surface": "question",
+      "pos": "n.",
+      "meaning_zh": "问题",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "media",
+      "surface": "media",
+      "pos": "n.",
+      "meaning_zh": "媒体；新闻机构",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "professional",
+      "surface": "professional",
+      "pos": "adj.",
+      "meaning_zh": "职业的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "contract",
+      "surface": "contract",
+      "pos": "n.",
+      "meaning_zh": "合同；协议",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "honest",
+      "surface": "honest",
+      "pos": "adj.",
+      "meaning_zh": "诚实的；to be honest 指说实话",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "surreal",
+      "surface": "surreal",
+      "pos": "adj.",
+      "meaning_zh": "不真实的；像做梦似的",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "crib",
+      "surface": "crib",
+      "pos": "n.",
+      "meaning_zh": "住处（非正式）；这里不是婴儿床",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "Can you repeat…? 请求对方把刚说的话再说一次。",
+      "pattern": "Can + 主语 + 动词原形?"
+    },
+    {
+      "point_id": "L3-11",
+      "point_name": "过去进行时",
+      "curriculum_point_id": "L3-11",
+      "curriculum_point_name": "过去进行时",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "explanation_zh": "was fighting off 描述过去某一时段里的情景。",
+      "pattern": "主语 + was/were + 动词-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分提问、媒体、合同和不真实的感觉。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "question",
+          "zh": "问题"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "media",
+          "zh": "媒体；新闻机构"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "contract",
+          "zh": "合同；协议"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "surreal",
+          "zh": "不真实的；像做梦似的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "威尔没听清时，他请求记者做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "把问题再说一遍"
+        },
+        {
+          "id": "B",
+          "text": "先问别的球员"
+        },
+        {
+          "id": "C",
+          "text": "换到更大的房间"
+        },
+        {
+          "id": "D",
+          "text": "不要再拍照"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它说 Can you repeat the question?。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "被问到签约感想时，威尔怎么形容自己的感觉？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不耐烦"
+        },
+        {
+          "id": "B",
+          "text": "像在做梦一样"
+        },
+        {
+          "id": "C",
+          "text": "觉得每天都很普通"
+        },
+        {
+          "id": "D",
+          "text": "因为裤子弄脏而尴尬"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说 it's all kinda surreal。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "新闻"
+        },
+        {
+          "id": "B",
+          "text": "球服"
+        },
+        {
+          "id": "C",
+          "text": "合同"
+        },
+        {
+          "id": "D",
+          "text": "赛程"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "professional roarball contract 是作为职业球员签订的合同。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "contract",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "same"
+        },
+        {
+          "id": "B",
+          "text": "all"
+        },
+        {
+          "id": "C",
+          "text": "few"
+        },
+        {
+          "id": "D",
+          "text": "time"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "同伴要求记者一个一个来。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Hey, hey. One at a time, y'all.",
+        "answer": "time",
+        "start_char": 19,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 1745953,
+        "end_ms": 1748372
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "honest"
+        },
+        {
+          "id": "B",
+          "text": "lucky"
+        },
+        {
+          "id": "C",
+          "text": "happy"
+        },
+        {
+          "id": "D",
+          "text": "clear"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "威尔先说 to be honest with you，再讲自己的真实想法。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Uh, to be honest with you,\nit's all kinda surreal.",
+        "answer": "honest",
+        "start_char": 10,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 1755087,
+        "end_ms": 1758674
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "为什么威尔说昨晚和现在反差很大？",
+      "options": [
+        {
+          "id": "A",
+          "text": "昨天打球，今天去送餐"
+        },
+        {
+          "id": "B",
+          "text": "昨晚还借住朋友家，现在要为荆棘队效力"
+        },
+        {
+          "id": "C",
+          "text": "昨天刚从职业队退役"
+        },
+        {
+          "id": "D",
+          "text": "因为球队把球馆换了"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它讲到昨晚在朋友家遇到蟑螂，今天已经签约。",
+      "word_ids": [
+        "w08",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-11"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "one at a time 想解决什么问题？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有人没有麦克风"
+        },
+        {
+          "id": "B",
+          "text": "谁先坐下"
+        },
+        {
+          "id": "C",
+          "text": "大家同时提问，威尔难以回答"
+        },
+        {
+          "id": "D",
+          "text": "所有问题都太简单了"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "one at a time 在这里要求排队提问，不要一窝蜂地说。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "You shouldn't have said that 对应哪个含义？",
+      "options": [
+        {
+          "id": "A",
+          "text": "那句话还没人说过"
+        },
+        {
+          "id": "B",
+          "text": "现在用不着听后面的问题"
+        },
+        {
+          "id": "C",
+          "text": "希望它以后再解释"
+        },
+        {
+          "id": "D",
+          "text": "已经说出去了，但听者觉得当时不该说"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "shouldn't have + 过去分词用于评价已经发生的事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "像梦一样不真实。重音在第二音节。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "surreal",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "surreal",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示感觉不真实？",
+      "options": [
+        {
+          "id": "A",
+          "text": "surreal"
+        },
+        {
+          "id": "B",
+          "text": "surprise"
+        },
+        {
+          "id": "C",
+          "text": "survive"
+        },
+        {
+          "id": "D",
+          "text": "surround"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "像梦一样不真实。重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1297842",
+  "series_id": "film-tmdb1297842",
+  "series_title_zh": "奇迹梦之队",
+  "series_title_en": "GOAT",
+  "episode_number": 7,
+  "segment_start_ms": 1743868,
+  "segment_end_ms": 1766265,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。正式签下职业合同后，威尔面对许多记者，一时没听清提问，同伴请大家一个一个来。威尔坦白自己感觉很不真实，昨晚还借住朋友家，今天已经为荆棘队效力。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "repeat",
+        "surface": "repeat",
+        "pos": "v.",
+        "meaning_zh": "重复；再说一遍",
+        "cefr": "A2",
+        "ipa": "/rɪˈpiːt/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "question",
+        "surface": "question",
+        "pos": "n.",
+        "meaning_zh": "问题",
+        "cefr": "A1",
+        "ipa": "/ˈkwestʃən/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "media",
+        "surface": "media",
+        "pos": "n.",
+        "meaning_zh": "媒体；新闻机构",
+        "cefr": "B1",
+        "ipa": "/ˈmiːdiə/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "train",
+        "surface": "trained",
+        "pos": "v.",
+        "meaning_zh": "培训；trained 表受过训练",
+        "cefr": "A2",
+        "ipa": "/treɪn/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "professional",
+        "surface": "professional",
+        "pos": "adj.",
+        "meaning_zh": "职业的",
+        "cefr": "B1",
+        "ipa": "/prəˈfeʃənəl/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "contract",
+        "surface": "contract",
+        "pos": "n.",
+        "meaning_zh": "合同；协议",
+        "cefr": "B1",
+        "ipa": "/ˈkɒntrækt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "honest",
+        "surface": "honest",
+        "pos": "adj.",
+        "meaning_zh": "诚实的；to be honest 指说实话",
+        "cefr": "A2",
+        "ipa": "/ˈɒnɪst/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "surreal",
+        "surface": "surreal",
+        "pos": "adj.",
+        "meaning_zh": "不真实的；像做梦似的",
+        "cefr": "C1",
+        "ipa": "/səˈrɪəl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "roach",
+        "surface": "roaches",
+        "pos": "n.",
+        "meaning_zh": "蟑螂（口语）",
+        "cefr": "B1",
+        "ipa": "/rəʊtʃ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "crib",
+        "surface": "crib",
+        "pos": "n.",
+        "meaning_zh": "住处（非正式）；这里不是婴儿床",
+        "cefr": "C1",
+        "ipa": "/krɪb/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "repeat the question",
+        "surface": "repeat the question",
+        "school_level": "小学",
+        "explanation_zh": "没听清时请对方把问题再说一次。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "one at a time",
+        "surface": "One at a time",
+        "school_level": "初中",
+        "explanation_zh": "一个一个来，不要所有人一起说。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "how does it feel",
+        "surface": "How does it feel",
+        "school_level": "初中",
+        "explanation_zh": "询问当事人对某次经历有什么感受。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "sign a contract",
+        "surface": "sign a professional roarball contract",
+        "school_level": "初中",
+        "explanation_zh": "签订合同；此处是签职业赛事合同。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "to be honest",
+        "surface": "to be honest with you",
+        "school_level": "初中",
+        "explanation_zh": "说实话；先说明接着说的是真实感受。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "kinda surreal",
+        "surface": "kinda surreal",
+        "school_level": "拓展",
+        "explanation_zh": "kinda 是 kind of 的口语缩写，指有点像做梦。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "play for",
+        "surface": "playing for the Thorns",
+        "school_level": "小学",
+        "explanation_zh": "为荆棘队效力。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "can you 礼貌请求",
+        "surface": "Can you repeat the question",
+        "school_level": "小学",
+        "explanation_zh": "can you 在会话里可用于请对方做一件事。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "to sign 说明首次做的事",
+        "surface": "the first small ever to sign a professional roarball contract",
+        "school_level": "高中",
+        "explanation_zh": "to sign 说明‘第一个’做了什么。",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "过去进行时说昨晚的情景",
+        "surface": "last night I was fighting off roaches",
+        "school_level": "初中",
+        "explanation_zh": "was fighting off 用于回忆昨晚正在应付的事。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "shouldn't have 表过去不妥",
+        "surface": "You shouldn't have said that",
+        "school_level": "高中",
+        "explanation_zh": "已经说出口，听者认为那句话当时不应该说。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
