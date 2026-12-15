@@ -1,0 +1,33 @@
+{
+  "contentId": "C0013597",
+  "seriesId": "little-fox-nero-the-talking-dog-fs0183",
+  "episodeNumber": 13,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-15T09:18:26.018Z",
+  "status": "video_supplemented_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 16,
+      "latestEpisode": {
+        "episodeId": 16,
+        "title": "The Bear's Roar",
+        "contentId": "C0013600"
+      },
+      "targetExists": true,
+      "matchingEntries": [
+        {
+          "episodeId": 13,
+          "title": "Setting Up Camp",
+          "contentId": "C0013597"
+        }
+      ]
+    },
+    {
+      "name": "user_authorized_video_only",
+      "changedObjects": 1,
+      "backup": "data/__littlefox-sync/backups/video-supplement-C0013597-2026-12-15T09-18-26-369Z/little-fox-nero-the-talking-dog-fs0183/episodes.json"
+    }
+  ]
+}
