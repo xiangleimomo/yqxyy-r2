@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "20be965603275a3e016ea782d9d39d0bed7658d485defa8aac4feb79ebd8504f",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb435129-ep02",
+      "title_zh": "一家人为卖不卖裙子商量办法",
+      "title_en": "The Family Talks About Whether to Sell the Dress",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/2d6qmkJz9AWqmk9wBWtd2uFX89t.jpg",
+      "duration_seconds": 5136,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-435129"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/kmnxfotg.json",
+        "sha256": "9e4b5244edef63cf4a548d62aff0df0e8e33211d5b4c1b7c0f0369475b3739b8",
+        "count": 1261
+      },
+      "zh": {
+        "url": "https://u.pone.rs/rmmixtdo.json",
+        "sha256": "fbf4501df9cf3c983342c8a7f0bdb156e1860f707c4d4813f90ea6ebb662feb7",
+        "count": 1113
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "20be965603275a3e016ea782d9d39d0bed7658d485defa8aac4feb79ebd8504f",
+  "course_id": "vs-film-tmdb435129-ep02",
+  "source_sha256": "d2f192e135cbc2fc478d959addaa5f6b0eaa3127ea9ddc29c70b7c59f88f6f18",
+  "title_zh": "一家人为卖不卖裙子商量办法",
+  "title_en": "The Family Talks About Whether to Sell the Dress",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "dress",
+      "surface": "dress",
+      "pos": "n.",
+      "meaning_zh": "连衣裙",
+      "cefr": "A1",
+      "ipa": "/dres/",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "business",
+      "surface": "business",
+      "pos": "n.",
+      "meaning_zh": "生意，经营活动",
+      "cefr": "A2",
+      "ipa": "/ˈbɪznəs/",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mention",
+      "surface": "mention",
+      "pos": "v.",
+      "meaning_zh": "提到",
+      "cefr": "A2",
+      "ipa": "/ˈmenʃən/",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "sell",
+      "surface": "selling",
+      "pos": "v.",
+      "meaning_zh": "出售",
+      "cefr": "A1",
+      "ipa": "/sel/",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mean",
+      "surface": "meant",
+      "pos": "v.",
+      "meaning_zh": "指的是，意思是",
+      "cefr": "A1",
+      "ipa": "/miːn/",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "money",
+      "surface": "money",
+      "pos": "n.",
+      "meaning_zh": "钱",
+      "cefr": "A1",
+      "ipa": "/ˈmʌni/",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "dinner",
+      "surface": "dinner",
+      "pos": "n.",
+      "meaning_zh": "晚饭",
+      "cefr": "A1",
+      "ipa": "/ˈdɪnə/",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "tired",
+      "surface": "tired",
+      "pos": "adj.",
+      "meaning_zh": "累的",
+      "cefr": "A1",
+      "ipa": "/ˈtaɪəd/",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013"
+      ],
+      "explanation_zh": "满足生意好起来的条件，就不必卖掉裙子。",
+      "pattern": "if 从句用现在时，主句用 won't"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "用较柔和的说法谈某人也许想做什么。",
+      "pattern": "would like to read"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "配对英文词与中文意思。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词义来自这段原始字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "dress",
+          "zh": "连衣裙"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "business",
+          "zh": "生意，经营活动"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "mention",
+          "zh": "提到"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "sell",
+          "zh": "出售"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕尔瓦娜请爸爸别提什么？",
+      "options": [
+        {
+          "text": "那条裙子",
+          "id": "A"
+        },
+        {
+          "text": "今晚的故事",
+          "id": "B"
+        },
+        {
+          "text": "丝绸之路",
+          "id": "C"
+        },
+        {
+          "text": "她妹妹",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她直接说别提那条裙子。",
+      "word_ids": [
+        "w01",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003",
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "妈妈为什么认为还是需要考虑卖裙子？",
+      "options": [
+        {
+          "text": "裙子不合她穿",
+          "id": "A"
+        },
+        {
+          "text": "家里需要钱",
+          "id": "B"
+        },
+        {
+          "text": "故事太多了",
+          "id": "C"
+        },
+        {
+          "text": "晚饭已经好了",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她直接告诉家人需要钱。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听英语单词，选中文含义。",
+      "options": [
+        {
+          "text": "展品",
+          "id": "A"
+        },
+        {
+          "text": "毛衣",
+          "id": "B"
+        },
+        {
+          "text": "连衣裙",
+          "id": "C"
+        },
+        {
+          "text": "课桌",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "连衣裙",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "dress",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择实际听到的词。",
+      "options": [
+        {
+          "text": "dress",
+          "id": "A"
+        },
+        {
+          "text": "press",
+          "id": "B"
+        },
+        {
+          "text": "drags",
+          "id": "C"
+        },
+        {
+          "text": "grace",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她希望别提那条裙子。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Please don't mention the dress.",
+        "answer": "dress",
+        "start_char": 25,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 472040,
+        "end_ms": 473633
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选择实际听到的词。",
+      "options": [
+        {
+          "text": "buildings",
+          "id": "A"
+        },
+        {
+          "text": "business",
+          "id": "B"
+        },
+        {
+          "text": "busyness",
+          "id": "C"
+        },
+        {
+          "text": "bitterness",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "爸爸预计生意会好起来。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I think business will pick up.",
+        "answer": "business",
+        "start_char": 8,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 493040,
+        "end_ms": 494793
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "爸爸觉得什么变化可以让他们不用卖掉裙子？",
+      "options": [
+        {
+          "text": "多讲一篇故事",
+          "id": "A"
+        },
+        {
+          "text": "买下新衣服",
+          "id": "B"
+        },
+        {
+          "text": "生意回暖",
+          "id": "C"
+        },
+        {
+          "text": "找到新的饭桌",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "爸爸认为生意可能好起来，那样就不用卖。",
+      "word_ids": [
+        "w02",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "for a while 在这里说什么？",
+      "options": [
+        {
+          "text": "永久不再提起",
+          "id": "A"
+        },
+        {
+          "text": "从早到晚",
+          "id": "B"
+        },
+        {
+          "text": "等到下个月",
+          "id": "C"
+        },
+        {
+          "text": "暂时先不想这件事",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "饭前讲故事是为了暂时把裙子的事放下。",
+      "word_ids": [
+        "w01",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00015",
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "为什么帕尔瓦娜现在不想读故事？",
+      "options": [
+        {
+          "text": "她太累了",
+          "id": "A"
+        },
+        {
+          "text": "妈妈没有请她读",
+          "id": "B"
+        },
+        {
+          "text": "她没听到",
+          "id": "C"
+        },
+        {
+          "text": "她已经去给人送信",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她直说自己累了。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读；不能录音时做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "生意，经营活动",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "business",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "business",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选出与“生意，经营活动”相符的词。",
+      "options": [
+        {
+          "text": "business",
+          "id": "A"
+        },
+        {
+          "text": "busyness",
+          "id": "B"
+        },
+        {
+          "text": "bitterness",
+          "id": "C"
+        },
+        {
+          "text": "buildings",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "生意，经营活动"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-435129",
+  "series_id": "film-tmdb435129",
+  "series_title_zh": "养家之人",
+  "series_title_en": "The Breadwinner",
+  "episode_number": 2,
+  "segment_start_ms": 452080,
+  "segment_end_ms": 515880,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权整片双语原轨，核对实际字幕和教学内容，原片绝对时间轴，未实播。父母和帕尔瓦娜的连续家常谈话，家庭需要钱，孩子舍不得漂亮裙子。用英文原句讨论预算、愿望与不同意见；中文字句会合并相邻原始时间，不重排。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "dress",
+        "surface": "dress",
+        "pos": "n.",
+        "meaning_zh": "连衣裙",
+        "cefr": "A1",
+        "ipa": "/dres/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "business",
+        "surface": "business",
+        "pos": "n.",
+        "meaning_zh": "生意，经营活动",
+        "cefr": "A2",
+        "ipa": "/ˈbɪznəs/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "mention",
+        "surface": "mention",
+        "pos": "v.",
+        "meaning_zh": "提到",
+        "cefr": "A2",
+        "ipa": "/ˈmenʃən/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "sell",
+        "surface": "selling",
+        "pos": "v.",
+        "meaning_zh": "出售",
+        "cefr": "A1",
+        "ipa": "/sel/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "mean",
+        "surface": "meant",
+        "pos": "v.",
+        "meaning_zh": "指的是，意思是",
+        "cefr": "A1",
+        "ipa": "/miːn/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "money",
+        "surface": "money",
+        "pos": "n.",
+        "meaning_zh": "钱",
+        "cefr": "A1",
+        "ipa": "/ˈmʌni/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "dinner",
+        "surface": "dinner",
+        "pos": "n.",
+        "meaning_zh": "晚饭",
+        "cefr": "A1",
+        "ipa": "/ˈdɪnə/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "tired",
+        "surface": "tired",
+        "pos": "adj.",
+        "meaning_zh": "累的",
+        "cefr": "A1",
+        "ipa": "/ˈtaɪəd/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "have a word with",
+        "surface": "have a word with Mama-jan",
+        "school_level": "初中",
+        "explanation_zh": "同某人简短说几句话。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "sort it all out",
+        "surface": "sort it all out",
+        "school_level": "初中",
+        "explanation_zh": "把问题处理妥当。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "never hear the end of it",
+        "surface": "I'll never hear the end of it",
+        "school_level": "高中",
+        "explanation_zh": "某话题会被反复提起、唠叨个没完。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "that's not what I meant",
+        "surface": "That's not what I meant",
+        "school_level": "初中",
+        "explanation_zh": "我并不是那个意思。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "business picks up",
+        "surface": "business will pick up",
+        "school_level": "高中",
+        "explanation_zh": "生意回升、变好。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "for a while",
+        "surface": "for a while",
+        "school_level": "小学",
+        "explanation_zh": "在一小段时间里。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "not right now",
+        "surface": "Not right now",
+        "school_level": "小学",
+        "explanation_zh": "现在还不想这样做或现在不方便。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在完成时与 always",
+        "surface": "You've always loved stories",
+        "school_level": "初中",
+        "explanation_zh": "从过去到现在一直喜欢。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "Please don't + 动词",
+        "surface": "Please don't mention the dress",
+        "school_level": "小学",
+        "explanation_zh": "用 please 使否定请求不显得直接。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "what 引导表语从句",
+        "surface": "That's not what I meant",
+        "school_level": "高中",
+        "explanation_zh": "what I meant 指‘我的意思’这一内容。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "if 条件句配 will",
+        "surface": "If business picks up, then we won't have to sell it",
+        "school_level": "初中",
+        "explanation_zh": "满足生意好起来的条件，就不必卖掉裙子。",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "would like to + 动词",
+        "surface": "Parvana would like to read something",
+        "school_level": "小学",
+        "explanation_zh": "用较柔和的说法谈某人也许想做什么。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
