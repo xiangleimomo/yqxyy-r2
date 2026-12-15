@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e89647cfdb96288fc7fd3c1b83352c4ee71eb85e6a821b01925643cec8b2959b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1327819-ep02",
+      "title_zh": "对别人是空地，对动物却是家",
+      "title_en": "Empty Land to Some, Home to the Animals",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "duration_seconds": 6191,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1327819"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qxvuebjm.json",
+        "sha256": "cf2eb9fc33e7ad21251b0eaefec1029f59215f0915861e6811440998d201d5bf",
+        "count": 1612
+      },
+      "zh": {
+        "url": "https://u.pone.rs/eqntwaxm.json",
+        "sha256": "754c93114e43d0a23f1ccb7afc0650b08c8047f3ac9a12ccd7179329b3bfd905",
+        "count": 1612
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e89647cfdb96288fc7fd3c1b83352c4ee71eb85e6a821b01925643cec8b2959b",
+  "course_id": "vs-film-tmdb1327819-ep02",
+  "source_sha256": "29a1a8c27706167f1ca054f719f89654bd4a273501b9e272b8d88ed367d94e3f",
+  "title_zh": "对别人是空地，对动物却是家",
+  "title_en": "Empty Land to Some, Home to the Animals",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "glade",
+      "surface": "glade",
+      "pos": "n.",
+      "meaning_zh": "林间空地",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "frog",
+      "surface": "Frogs",
+      "pos": "n.",
+      "meaning_zh": "青蛙",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "duck",
+      "surface": "duck",
+      "pos": "n.",
+      "meaning_zh": "鸭子",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "relax",
+      "surface": "relax",
+      "pos": "v.",
+      "meaning_zh": "放松",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "rage",
+      "surface": "rage",
+      "pos": "n.",
+      "meaning_zh": "盛怒；很大的怒气",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "empty",
+      "surface": "empty",
+      "pos": "adj.",
+      "meaning_zh": "空的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "land",
+      "surface": "land",
+      "pos": "n.",
+      "meaning_zh": "土地",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "home",
+      "surface": "home",
+      "pos": "n.",
+      "meaning_zh": "家",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "to calm down and relax 说明适合做什么。",
+      "pattern": "名词 + to + 动词原形"
+    },
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "it's home 用现在时表一种事实或当前归属。",
+      "pattern": "主语 + be + 表语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "辨认林间空地、青蛙、放松和‘空的’。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "glade",
+          "zh": "林间空地"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "frog",
+          "zh": "青蛙"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "relax",
+          "zh": "放松"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "empty",
+          "zh": "空的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "梅宝说自己为什么熟悉这片林间空地？",
+      "options": [
+        {
+          "id": "A",
+          "text": "小时候常待在那里"
+        },
+        {
+          "id": "B",
+          "text": "几天前刚第一次知道它"
+        },
+        {
+          "id": "C",
+          "text": "那是邻居的后院"
+        },
+        {
+          "id": "D",
+          "text": "这是学校的新操场"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说自己 growing up 时基本都在那里。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "对空地上的动物来说，这片地方意味着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "工作的地方"
+        },
+        {
+          "id": "B",
+          "text": "它们的家"
+        },
+        {
+          "id": "C",
+          "text": "比赛的地方"
+        },
+        {
+          "id": "D",
+          "text": "没人去过的城市公园"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "梅宝说 But for those animals, it's home。",
+      "word_ids": [
+        "w08",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发火"
+        },
+        {
+          "id": "B",
+          "text": "命名"
+        },
+        {
+          "id": "C",
+          "text": "放松"
+        },
+        {
+          "id": "D",
+          "text": "离开"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "calm down and relax 表平静并放松。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "relax",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "live"
+        },
+        {
+          "id": "B",
+          "text": "cute"
+        },
+        {
+          "id": "C",
+          "text": "clean"
+        },
+        {
+          "id": "D",
+          "text": "empty"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "梅宝说有些人只把这里当成空地。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "To some people,\nit's an empty piece of land.",
+        "answer": "empty",
+        "start_char": 24,
+        "end_char": 29
+      },
+      "clip": {
+        "start_ms": 645542,
+        "end_ms": 648041
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frogs"
+        },
+        {
+          "id": "B",
+          "text": "Dogs"
+        },
+        {
+          "id": "C",
+          "text": "Bears"
+        },
+        {
+          "id": "D",
+          "text": "Birds"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她列举了青蛙、鱼和鸭子。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Frogs, fish, cute duck family,",
+        "answer": "Frogs",
+        "start_char": 0,
+        "end_char": 5
+      },
+      "clip": {
+        "start_ms": 628333,
+        "end_ms": 631291
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "the perfect place to calm down 的理由是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "那里可以立即盖一栋楼"
+        },
+        {
+          "id": "B",
+          "text": "她在那儿很容易平静下来"
+        },
+        {
+          "id": "C",
+          "text": "那里负责照顾老人"
+        },
+        {
+          "id": "D",
+          "text": "有很多店铺卖裤子"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "梅宝把空地形容为适合平静和放松的地方。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Come again? 这段对白中要对方做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在另一周回来"
+        },
+        {
+          "id": "B",
+          "text": "把坐垫换掉"
+        },
+        {
+          "id": "C",
+          "text": "重复或解释刚说的话"
+        },
+        {
+          "id": "D",
+          "text": "到户外再讲给别人听"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "这是随口说‘你刚说什么’，不是重新约时间。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011",
+        "cue_00012",
+        "cue_00013",
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "第9、10条对白的对比突出什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有人看到的是完全一样的"
+        },
+        {
+          "id": "B",
+          "text": "动物们以前从不来这里"
+        },
+        {
+          "id": "C",
+          "text": "梅宝不喜欢那些鸭子"
+        },
+        {
+          "id": "D",
+          "text": "人们对一块地的看法不一定等同于动物的需要"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "某些人只觉得是空地，但梅宝提醒那里是动物的家。",
+      "word_ids": [
+        "w06",
+        "w07",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "放松，重音在第二音节。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "relax",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "relax",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词对应让自己放松？",
+      "options": [
+        {
+          "id": "A",
+          "text": "relax"
+        },
+        {
+          "id": "B",
+          "text": "react"
+        },
+        {
+          "id": "C",
+          "text": "release"
+        },
+        {
+          "id": "D",
+          "text": "relate"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "放松，重音在第二音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-1327819",
+  "series_id": "film-tmdb1327819",
+  "series_title_zh": "河狸变身计划",
+  "series_title_en": "Hoppers",
+  "episode_number": 2,
+  "segment_start_ms": 625833,
+  "segment_end_ms": 667250,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。梅宝向邻居解释为什么自己在乎林间空地：它是她长大的地方，也是许多动物的家。邻居一开始误会梅宝的来意，这段用邻里对白练习解释和倡议。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "glade",
+        "surface": "glade",
+        "pos": "n.",
+        "meaning_zh": "林间空地",
+        "cefr": "C1",
+        "ipa": "/ɡleɪd/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "special",
+        "surface": "special",
+        "pos": "adj.",
+        "meaning_zh": "特别的",
+        "cefr": "A1",
+        "ipa": "/ˈspeʃəl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "frog",
+        "surface": "Frogs",
+        "pos": "n.",
+        "meaning_zh": "青蛙",
+        "cefr": "A1",
+        "ipa": "/frɒɡ/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "duck",
+        "surface": "duck",
+        "pos": "n.",
+        "meaning_zh": "鸭子",
+        "cefr": "A1",
+        "ipa": "/dʌk/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "basically",
+        "surface": "basically",
+        "pos": "adv.",
+        "meaning_zh": "基本上；差不多",
+        "cefr": "A2",
+        "ipa": "/ˈbeɪsɪkli/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "comfy",
+        "surface": "comfy",
+        "pos": "adj.",
+        "meaning_zh": "舒服的（口语）",
+        "cefr": "B1",
+        "ipa": "/ˈkʌmfi/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "calm",
+        "surface": "calm",
+        "pos": "v.",
+        "meaning_zh": "平静下来；常与 down 连用",
+        "cefr": "A2",
+        "ipa": "/kɑːm/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "relax",
+        "surface": "relax",
+        "pos": "v.",
+        "meaning_zh": "放松",
+        "cefr": "A1",
+        "ipa": "/rɪˈlæks/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "rage",
+        "surface": "rage",
+        "pos": "n.",
+        "meaning_zh": "盛怒；很大的怒气",
+        "cefr": "B2",
+        "ipa": "/reɪdʒ/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "empty",
+        "surface": "empty",
+        "pos": "adj.",
+        "meaning_zh": "空的",
+        "cefr": "A1",
+        "ipa": "/ˈempti/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "land",
+        "surface": "land",
+        "pos": "n.",
+        "meaning_zh": "土地",
+        "cefr": "A1",
+        "ipa": "/lænd/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "home",
+        "surface": "home",
+        "pos": "n.",
+        "meaning_zh": "家",
+        "cefr": "A1",
+        "ipa": "/həʊm/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "grow up",
+        "surface": "growing up",
+        "school_level": "小学",
+        "explanation_zh": "长大；这里指在成长的那些年。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "look comfy",
+        "surface": "look comfy",
+        "school_level": "初中",
+        "explanation_zh": "看上去很舒服；look 后面跟形容词。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "calm down and relax",
+        "surface": "calm down and relax",
+        "school_level": "初中",
+        "explanation_zh": "让心情平静下来并且放松。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "deal with",
+        "surface": "deal with your rage issues",
+        "school_level": "初中",
+        "explanation_zh": "处理、应对；句中是处理容易生气的问题。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "a piece of land",
+        "surface": "an empty piece of land",
+        "school_level": "小学",
+        "explanation_zh": "一块土地。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "what do you say",
+        "surface": "what do you say",
+        "school_level": "初中",
+        "explanation_zh": "征求意见，可译‘你觉得怎样’。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "come again",
+        "surface": "Come again",
+        "school_level": "初中",
+        "explanation_zh": "没听清时请对方再说一次，不是让对方改天再来。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "to 不定式说明地方用途",
+        "surface": "the perfect place to calm down and relax",
+        "school_level": "初中",
+        "explanation_zh": "to calm down 说明这个地方适合做什么。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "to some people 表一个看法",
+        "surface": "To some people, it's an empty piece of land",
+        "school_level": "初中",
+        "explanation_zh": "用 to 表‘在某些人看来’，提示不同立场。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "but 用于对比不同立场",
+        "surface": "But for those animals, it's home",
+        "school_level": "小学",
+        "explanation_zh": "but 转折；对动物，这不是单纯的一块地，而是自己的家。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "was saying 表刚才在说",
+        "surface": "I was just saying",
+        "school_level": "初中",
+        "explanation_zh": "过去进行时回到刚刚的话题，just 让语气随意些。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ]
+  }
+}
