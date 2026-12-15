@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f7662fba4beea6423d7585488119438a9174b16b2911433c7e2a41002fee2cba",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb159824-ep11",
+      "title_zh": "不管怎样，你都很好",
+      "title_en": "You’re Perfect No Matter What",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+      "duration_seconds": 4825,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-159824"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cdweikch.json",
+        "sha256": "02b025e026bb355bff4e6614f7f4bf87ae9df81b9b237369d2d2f96e546d9ea5",
+        "count": 1100
+      },
+      "zh": {
+        "url": "https://u.pone.rs/cmghxzkb.json",
+        "sha256": "3d338fb1ae28f3b58689706d904429d54708df4f74395784113ba3e5bccb9333",
+        "count": 1100
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f7662fba4beea6423d7585488119438a9174b16b2911433c7e2a41002fee2cba",
+  "course_id": "vs-film-tmdb159824-ep11",
+  "source_sha256": "fece87c9f0d20af459b0b645c29c797e0e95b6d6d1cd5d56cdaffd4f9afff98e",
+  "title_zh": "不管怎样，你都很好",
+  "title_en": "You’re Perfect No Matter What",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "cool",
+      "surface": "cool",
+      "pos": "adj.",
+      "meaning_zh": "很棒的；讨人喜欢的（口语）",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "always",
+      "surface": "always",
+      "pos": "adv.",
+      "meaning_zh": "一直；始终",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "human",
+      "surface": "Human",
+      "pos": "n.",
+      "meaning_zh": "人类",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "perfect",
+      "surface": "perfect",
+      "pos": "adj.",
+      "meaning_zh": "完美的；无需为了被接纳而改变",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stay",
+      "surface": "stay",
+      "pos": "v.",
+      "meaning_zh": "留下；继续留在这里",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00004",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "visit",
+      "surface": "visit",
+      "pos": "v.",
+      "meaning_zh": "拜访；来看望",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "holiday",
+      "surface": "holiday",
+      "pos": "n.",
+      "meaning_zh": "假日；节假日",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fine",
+      "surface": "fine",
+      "pos": "adj.",
+      "meaning_zh": "可以的；没问题的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "am 放到 I 前面形成提问。",
+      "pattern": "Be + 主语 + 其他？"
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "explanation_zh": "be going to + visit 谈今后的计划。",
+      "pattern": "be going to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "visit 是来看望；holiday 指亲属约定来探望的节假日。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "human",
+          "zh": "人类"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "perfect",
+          "zh": "完美的；无需为了被接纳而改变"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "visit",
+          "zh": "拜访；来看望"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "holiday",
+          "zh": "假日；节假日"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "丹尼斯问自己现在是不是才变得很酷，家人怎么答？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他一直都很好，并不是现在才好"
+        },
+        {
+          "id": "B",
+          "text": "以后要看他住在哪里"
+        },
+        {
+          "id": "C",
+          "text": "等派对结束再回答"
+        },
+        {
+          "id": "D",
+          "text": "只要是吸血鬼就比以前好"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "对方反问 'Now'? 接着明确说 you were always cool。",
+      "word_ids": [
+        "w02",
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "接下来关于居住和家人探望，哪项说得对？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们搬到加州，旅社不再见面"
+        },
+        {
+          "id": "B",
+          "text": "他们可以留在旅社，亲属计划每逢假日来看他们"
+        },
+        {
+          "id": "C",
+          "text": "他们住哪儿都不确定，节假日也不探亲"
+        },
+        {
+          "id": "D",
+          "text": "他们只能暂时待一天"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "丹尼斯提出留下，得到 Yes；亲属也说节假日都会来。",
+      "word_ids": [
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "早晨"
+        },
+        {
+          "id": "B",
+          "text": "逛街"
+        },
+        {
+          "id": "C",
+          "text": "假日"
+        },
+        {
+          "id": "D",
+          "text": "朋友"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "holiday 指假日或节假日。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "holiday",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "almost"
+        },
+        {
+          "id": "B",
+          "text": "sometimes"
+        },
+        {
+          "id": "C",
+          "text": "later"
+        },
+        {
+          "id": "D",
+          "text": "always"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "对丹尼斯的肯定是一直如此的。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "\"Now\"? Dennis, you were always cool.",
+        "answer": "always",
+        "start_char": 24,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 4684388,
+        "end_ms": 4687891
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "visit"
+        },
+        {
+          "id": "B",
+          "text": "video"
+        },
+        {
+          "id": "C",
+          "text": "vivid"
+        },
+        {
+          "id": "D",
+          "text": "visible"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "亲属说今后会来看望他们。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "we're going to visit you here every holiday.",
+        "answer": "visit",
+        "start_char": 15,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 4704700,
+        "end_ms": 4707119
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "补全：You’re perfect no ___ what.",
+      "options": [
+        {
+          "id": "A",
+          "text": "notice"
+        },
+        {
+          "id": "B",
+          "text": "matter"
+        },
+        {
+          "id": "C",
+          "text": "match"
+        },
+        {
+          "id": "D",
+          "text": "message"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "no matter what 表示不管怎样。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Am I cool now? 中，am 为什么在 I 前面？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为句子是命令"
+        },
+        {
+          "id": "B",
+          "text": "因为 am 是人名"
+        },
+        {
+          "id": "C",
+          "text": "因为这是以 be 动词开头的一般疑问句"
+        },
+        {
+          "id": "D",
+          "text": "因为是表示将来的从句"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "一般疑问句把 be 动词提到主语前。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "We’re going to visit you here every holiday. 中，用来表达将来安排的结构是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "text": "we’re"
+        },
+        {
+          "id": "B",
+          "text": "visit you"
+        },
+        {
+          "id": "C",
+          "text": "every holiday"
+        },
+        {
+          "id": "D",
+          "text": "be going to + 动词原形"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "be going to 后接 visit，说明已经表达的未来打算。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "visit：来看望；拜访。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "visit",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "visit",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "visit you here 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "来这儿看望你"
+        },
+        {
+          "id": "B",
+          "text": "带你离开这里"
+        },
+        {
+          "id": "C",
+          "text": "告诉你地址"
+        },
+        {
+          "id": "D",
+          "text": "留你一个人在这里"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "visit：来看望；拜访。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-159824",
+  "series_id": "film-tmdb159824",
+  "series_title_zh": "精灵旅社2",
+  "series_title_en": "Hotel Transylvania 2",
+  "episode_number": 11,
+  "segment_start_ms": 4682761,
+  "segment_end_ms": 4709246,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。冲突结束后选取丹尼斯确认身份是否影响家人对他的看法，家人明确接纳他、同意留下并约定假日探望的完整连续对话。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "cool",
+        "surface": "cool",
+        "pos": "adj.",
+        "meaning_zh": "很棒的；讨人喜欢的（口语）",
+        "cefr": "A2",
+        "ipa": "/kuːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "always",
+        "surface": "always",
+        "pos": "adv.",
+        "meaning_zh": "一直；始终",
+        "cefr": "A1",
+        "ipa": "/ˈɑːl.weɪz/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "human",
+        "surface": "Human",
+        "pos": "n.",
+        "meaning_zh": "人类",
+        "cefr": "A2",
+        "ipa": "/ˈhjuː.mən/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "vampire",
+        "surface": "vampire",
+        "pos": "n.",
+        "meaning_zh": "吸血鬼",
+        "cefr": "A2",
+        "ipa": "/ˈvæm.paɪr/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "unicorn",
+        "surface": "unicorn",
+        "pos": "n.",
+        "meaning_zh": "独角兽",
+        "cefr": "B1",
+        "ipa": "/ˈjuː.nə.kɔːrn/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "perfect",
+        "surface": "perfect",
+        "pos": "adj.",
+        "meaning_zh": "完美的；无需为了被接纳而改变",
+        "cefr": "A2",
+        "ipa": "/ˈpɝː.fekt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "since",
+        "surface": "since",
+        "pos": "conjunction",
+        "meaning_zh": "既然；因为",
+        "cefr": "A2",
+        "ipa": "/sɪns/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "stay",
+        "surface": "stay",
+        "pos": "v.",
+        "meaning_zh": "留下；继续留在这里",
+        "cefr": "A1",
+        "ipa": "/steɪ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "visit",
+        "surface": "visit",
+        "pos": "v.",
+        "meaning_zh": "拜访；来看望",
+        "cefr": "A1",
+        "ipa": "/ˈvɪz.ɪt/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "holiday",
+        "surface": "holiday",
+        "pos": "n.",
+        "meaning_zh": "假日；节假日",
+        "cefr": "A2",
+        "ipa": "/ˈhɑː.lə.deɪ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "fine",
+        "surface": "fine",
+        "pos": "adj.",
+        "meaning_zh": "可以的；没问题的",
+        "cefr": "A1",
+        "ipa": "/faɪn/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "no matter what",
+        "surface": "no matter what",
+        "school_level": "初中",
+        "explanation_zh": "不管怎样；这里是不管丹尼斯属于哪一类。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "can we stay here",
+        "surface": "can we stay here",
+        "school_level": "小学",
+        "explanation_zh": "问是否允许继续留在这里。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "all right",
+        "surface": "All right",
+        "school_level": "小学",
+        "explanation_zh": "这里说的是“好耶”，不是问是否身体没事。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "have to know",
+        "surface": "you have to know",
+        "school_level": "初中",
+        "explanation_zh": "提示对方有件事一定要知道；注意该条下一句才说明具体内容。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "visit you here every holiday",
+        "surface": "visit you here every holiday",
+        "school_level": "小学",
+        "explanation_zh": "每逢假日都来这里看你们；every holiday 表示频率。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "be 动词移到句首",
+        "surface": "Am I cool now",
+        "school_level": "小学",
+        "explanation_zh": "Am I…? 询问我是不是……。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "过去时与 always",
+        "surface": "you were always cool",
+        "school_level": "初中",
+        "explanation_zh": "不是说现在才好，而是过去就一直很好。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "since 引出原因",
+        "surface": "since I'm a vampire",
+        "school_level": "初中",
+        "explanation_zh": "since 在此表示既然；身份成为丹尼斯提出留下来的理由。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "can 表示许可",
+        "surface": "can we stay here",
+        "school_level": "小学",
+        "explanation_zh": "问家长是否同意留下，不是问有没有能力。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "be going to 表示计划",
+        "surface": "we're going to visit you here every holiday",
+        "school_level": "小学",
+        "explanation_zh": "going to 后接 visit 原形，表示亲属已表示要来探望。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  }
+}
