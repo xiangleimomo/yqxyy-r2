@@ -54,9 +54,16 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
         if(!reviewedMarkerCleanup)throw Error('Marker cleanup must preserve the already-reviewed playback timing and prior hash');
       }
     }
-    let reviewedBilingualRetry=false;
+    let reviewedBilingualRetry=false,reviewedBoundaryCorrection=false;
     if(bilingualSubtitle&&t.change==='M'){
       const next=JSON.parse(await fs.readFile(t.path,'utf8'));
+      if(next.cueBoundaryCorrection!==undefined){
+        if(changed.length!==1)throw Error('Boundary correction requires one reviewed manifest and no other changes');
+        const previous=JSON.parse(execFileSync('git',['show',event.before+':'+t.path],{encoding:'utf8'}));
+        const {matchesReviewedBoundaryCorrection}=await import('./publish-bilingual-subtitle.mjs');
+        reviewedBoundaryCorrection=next.fc_id===contentId&&matchesReviewedBoundaryCorrection(previous,next);
+        if(!reviewedBoundaryCorrection)throw Error('Boundary correction must preserve the source, timing, policy and prior track hashes');
+      }
       if(next.retryOfRunId!==undefined){
         if(!/^\d{8,16}$/.test(next.retryOfRunId))throw Error('Invalid failed bilingual run ID');
         const previous=JSON.parse(execFileSync('git',['show',event.before+':'+t.path],{encoding:'utf8'}));
@@ -67,7 +74,7 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
         if(!reviewedBilingualRetry)throw Error('Only the identical bilingual request may retry a guarded conditional-binding failure');
       }
     }
-    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedBilingualRetry||reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,...(subtitleTimeline?{subtitleTimeline:true}:{}),...(bilingualSubtitle?{bilingualSubtitle:true}:{})};
+    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedBoundaryCorrection||reviewedBilingualRetry||reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,...(subtitleTimeline?{subtitleTimeline:true}:{}),...(bilingualSubtitle?{bilingualSubtitle:true}:{})};
   }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
 }else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
   if(!['course','video_supplement','subtitle_timeline','bilingual_subtitle'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
