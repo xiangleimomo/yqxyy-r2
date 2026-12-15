@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "ca0bba27d32369edc124198ef095592c0afb5341ae9ba6d0ab36002627250476",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb519182-ep07",
+      "title_zh": "明天俱乐部见：一场网球邀约",
+      "title_en": "A Tennis Invitation for Tomorrow",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+      "duration_seconds": 5531,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-519182"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ptpgjphl.json",
+        "sha256": "e24506aea63ed385d96220c5d1cf79a914eea5e2c3b121ed68978751a3933b53",
+        "count": 1330
+      },
+      "zh": {
+        "url": "https://u.pone.rs/agqzhope.json",
+        "sha256": "e8105acaa0037e60e7025f453056703e69c63e07fc08164895ab79838c64ed74",
+        "count": 1330
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "ca0bba27d32369edc124198ef095592c0afb5341ae9ba6d0ab36002627250476",
+  "course_id": "vs-film-tmdb519182-ep07",
+  "source_sha256": "9bfd5cf704f0609c8b67530a827151e69c1f00aeee2ec69b0f4ac52553d223af",
+  "title_zh": "明天俱乐部见：一场网球邀约",
+  "title_en": "A Tennis Invitation for Tomorrow",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "idea",
+      "surface": "ideas",
+      "pos": "n.",
+      "meaning_zh": "主意",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fourth",
+      "surface": "fourth",
+      "pos": "n.",
+      "meaning_zh": "第四个人；这里指第四个参加者",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "tennis",
+      "surface": "tennis",
+      "pos": "n.",
+      "meaning_zh": "网球",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "tomorrow",
+      "surface": "tomorrow",
+      "pos": "adv.",
+      "meaning_zh": "明天",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "racket",
+      "surface": "racket",
+      "pos": "n.",
+      "meaning_zh": "球拍",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "ball",
+      "surface": "balls",
+      "pos": "n.",
+      "meaning_zh": "球",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "fuzzy",
+      "surface": "fuzzy",
+      "pos": "adj.",
+      "meaning_zh": "毛绒绒的；这里形容网球表面",
+      "cefr": "B2",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "club",
+      "surface": "club",
+      "pos": "n.",
+      "meaning_zh": "俱乐部",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "explanation_zh": "play tennis 指会打或平常打网球，不是正在进行。",
+      "pattern": "主语 + 动词原形"
+    },
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "explanation_zh": "So, you play tennis? 口语里保留陈述语序，用上扬语调确认会不会打。",
+      "pattern": "主语 + 谓语…?（确认问句）"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分活动、时间、用具和地点。",
+      "word_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "tennis",
+          "zh": "网球"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "tomorrow",
+          "zh": "明天"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "racket",
+          "zh": "球拍"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "club",
+          "zh": "俱乐部"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "帕齐为什么想到邀请邻居？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他们打网球还缺第四人"
+        },
+        {
+          "id": "B",
+          "text": "她想请人借球拍给她"
+        },
+        {
+          "id": "C",
+          "text": "球场这天没人管理"
+        },
+        {
+          "id": "D",
+          "text": "她要改去买台电视"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说 Perry needs a fourth for tennis tomorrow。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "是谁自称是网球先生？",
+      "options": [
+        {
+          "id": "A",
+          "text": "佩里"
+        },
+        {
+          "id": "B",
+          "text": "格鲁"
+        },
+        {
+          "id": "C",
+          "text": "帕齐"
+        },
+        {
+          "id": "D",
+          "text": "玛戈"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "格鲁听到别人怀疑他不会打，马上说 I'm Mr. Tennis。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "球场"
+        },
+        {
+          "id": "B",
+          "text": "比赛"
+        },
+        {
+          "id": "C",
+          "text": "球拍"
+        },
+        {
+          "id": "D",
+          "text": "俱乐部"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "网球用 racket 击球。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "racket",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "three"
+        },
+        {
+          "id": "B",
+          "text": "first"
+        },
+        {
+          "id": "C",
+          "text": "fifth"
+        },
+        {
+          "id": "D",
+          "text": "fourth"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "帕齐正需要第四名参加者。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Perry needs a fourth\nfor tennis tomorrow.",
+        "answer": "fourth",
+        "start_char": 14,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 2461372,
+        "end_ms": 2464375
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "club"
+        },
+        {
+          "id": "B",
+          "text": "home"
+        },
+        {
+          "id": "C",
+          "text": "door"
+        },
+        {
+          "id": "D",
+          "text": "shop"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "帕齐说第二天在俱乐部见。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "See you two at the club\ntomorrow.",
+        "answer": "club",
+        "start_char": 19,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 2485396,
+        "end_ms": 2487098
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "we're all set 在这里是说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "请重新找场地"
+        },
+        {
+          "id": "B",
+          "text": "明天的约定已经谈妥"
+        },
+        {
+          "id": "C",
+          "text": "比赛成绩已经出来"
+        },
+        {
+          "id": "D",
+          "text": "所有人坐在椅子上"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "all set 表示安排好了，下一句就确定了明天见。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "yellow and fuzzy 在这里形容什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "球拍把手"
+        },
+        {
+          "id": "B",
+          "text": "运动服"
+        },
+        {
+          "id": "C",
+          "text": "网球"
+        },
+        {
+          "id": "D",
+          "text": "俱乐部的墙"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "格鲁先说 racket 和 balls，最后把球说成黄澄澄、毛茸茸。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "So, you play tennis? 这句是在确认什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "他是不是俱乐部老板"
+        },
+        {
+          "id": "B",
+          "text": "他买过多少网球"
+        },
+        {
+          "id": "C",
+          "text": "他现在有没有在打球"
+        },
+        {
+          "id": "D",
+          "text": "他会不会打网球"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "这是对刚才听到的说法作确认，不是在问眼前的动作。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L1-13",
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "球拍。重音在第一音节。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "racket",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "racket",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "网球比赛用什么击球？",
+      "options": [
+        {
+          "id": "A",
+          "text": "racket"
+        },
+        {
+          "id": "B",
+          "text": "rocket"
+        },
+        {
+          "id": "C",
+          "text": "basket"
+        },
+        {
+          "id": "D",
+          "text": "ticket"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "球拍。重音在第一音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-519182",
+  "series_id": "film-tmdb519182",
+  "series_title_zh": "神偷奶爸4",
+  "series_title_en": "Despicable Me 4",
+  "episode_number": 7,
+  "segment_start_ms": 2459204,
+  "segment_end_ms": 2497876,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。帕齐说网球比赛刚好缺一人，提议邻居来凑数。格鲁夸张地说自己是网球先生，双方约好次日去俱乐部。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "brilliant",
+        "surface": "brilliant",
+        "pos": "adj.",
+        "meaning_zh": "绝妙的；很聪明的",
+        "cefr": "B1",
+        "ipa": "/ˈbrɪliənt/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "idea",
+        "surface": "ideas",
+        "pos": "n.",
+        "meaning_zh": "主意",
+        "cefr": "A1",
+        "ipa": "/aɪˈdɪə/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "fourth",
+        "surface": "fourth",
+        "pos": "n.",
+        "meaning_zh": "第四个人；这里指第四个参加者",
+        "cefr": "A2",
+        "ipa": "/fɔːθ/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "tennis",
+        "surface": "tennis",
+        "pos": "n.",
+        "meaning_zh": "网球",
+        "cefr": "A1",
+        "ipa": "/ˈtenɪs/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "tomorrow",
+        "surface": "tomorrow",
+        "pos": "adv.",
+        "meaning_zh": "明天",
+        "cefr": "A1",
+        "ipa": "/təˈmɒrəʊ/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "seem",
+        "surface": "seem",
+        "pos": "v.",
+        "meaning_zh": "似乎；看起来",
+        "cefr": "A2",
+        "ipa": "/siːm/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "favorite",
+        "surface": "favorite",
+        "pos": "n.",
+        "meaning_zh": "最喜欢的事物",
+        "cefr": "A1",
+        "ipa": "/ˈfeɪvərɪt/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "sport",
+        "surface": "sports",
+        "pos": "n.",
+        "meaning_zh": "体育运动",
+        "cefr": "A1",
+        "ipa": "/spɔːt/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "racket",
+        "surface": "racket",
+        "pos": "n.",
+        "meaning_zh": "球拍",
+        "cefr": "A2",
+        "ipa": "/ˈrækɪt/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "ball",
+        "surface": "balls",
+        "pos": "n.",
+        "meaning_zh": "球",
+        "cefr": "A1",
+        "ipa": "/bɔːl/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "fuzzy",
+        "surface": "fuzzy",
+        "pos": "adj.",
+        "meaning_zh": "毛绒绒的；这里形容网球表面",
+        "cefr": "B2",
+        "ipa": "/ˈfʌzi/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "club",
+        "surface": "club",
+        "pos": "n.",
+        "meaning_zh": "俱乐部",
+        "cefr": "A2",
+        "ipa": "/klʌb/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "a fourth for tennis",
+        "surface": "a fourth for tennis",
+        "school_level": "初中",
+        "explanation_zh": "凑满四人所需的第四位网球参加者。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "not much of a … guy",
+        "surface": "doesn't seem like much of a tennis guy",
+        "school_level": "高中",
+        "explanation_zh": "语气较委婉地说某人看着不怎么擅长或热衷做某事。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "all set",
+        "surface": "we're all set",
+        "school_level": "初中",
+        "explanation_zh": "都安排妥当了，没什么需要再准备的。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "see you at",
+        "surface": "See you two at the club tomorrow",
+        "school_level": "小学",
+        "explanation_zh": "告别时顺便确认下次见面的地点和时间。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "toodle-oo",
+        "surface": "Toodle-oo",
+        "school_level": "拓展",
+        "explanation_zh": "俏皮且略老派的再见；和朋友可用，正式告别通常不用。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "one of 加复数",
+        "surface": "one of my brilliant ideas",
+        "school_level": "初中",
+        "explanation_zh": "从一组主意里挑其中一个；ideas 在 of 后用复数。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "doesn't seem 加 like",
+        "surface": "He doesn't seem like much of a tennis guy",
+        "school_level": "初中",
+        "explanation_zh": "用 doesn't 表否定，seem 保持原形；like 后接比较对象。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "all 表两人以上都包括",
+        "surface": "we're all set",
+        "school_level": "小学",
+        "explanation_zh": "all 修饰 we，表示一群人的安排都妥当。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "一般现在时谈日常技能",
+        "surface": "I play tennis",
+        "school_level": "小学",
+        "explanation_zh": "并不是‘我现在正在打’，是说自己会打网球。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      }
+    ]
+  }
+}
