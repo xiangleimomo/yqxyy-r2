@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a2cc6205ed9841a8b87c9ad1b99125bcb28eb58c2f31bc51e0f132e440803690",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb140300-ep08",
+      "title_zh": "阿宝需要两个爸爸",
+      "title_en": "Po Needs Both His Dads",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+      "duration_seconds": 5683,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-140300"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/fvudgmxr.json",
+        "sha256": "abaad5447a284b508d998561788e7538279f4f25b2e76ecc6dbb106c1f6cc6a2",
+        "count": 1737
+      },
+      "zh": {
+        "url": "https://u.pone.rs/fiopwjbe.json",
+        "sha256": "9a577659843761e38956813a32fe153b2a332e5f98438a2070aef10107f90cea",
+        "count": 1737
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "a2cc6205ed9841a8b87c9ad1b99125bcb28eb58c2f31bc51e0f132e440803690",
+  "course_id": "vs-film-tmdb140300-ep08",
+  "source_sha256": "2667d91572d193695350d4e1afecae173a82888162eab97c771951dae58276c1",
+  "title_zh": "阿宝需要两个爸爸",
+  "title_en": "Po Needs Both His Dads",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "worried",
+      "surface": "worried",
+      "pos": "adj.",
+      "meaning_zh": "担心的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hungry",
+      "surface": "hungry",
+      "pos": "adj.",
+      "meaning_zh": "饥饿的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "parenthood",
+      "surface": "parenthood",
+      "pos": "n.",
+      "meaning_zh": "当父母的状态或经历",
+      "cefr": "C1",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00016",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "forgive",
+      "surface": "forgive",
+      "pos": "v.",
+      "meaning_zh": "原谅",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "reason",
+      "surface": "reasons",
+      "pos": "n.",
+      "meaning_zh": "原因；理由",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00021",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "hurt",
+      "surface": "hurt",
+      "pos": "adj.",
+      "meaning_zh": "受到伤害的；伤心的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00023",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "confused",
+      "surface": "confused",
+      "pos": "adj.",
+      "meaning_zh": "困惑的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00024",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "both",
+      "surface": "both",
+      "pos": "det.",
+      "meaning_zh": "两者都",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00026",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "explanation_zh": "you'd steal Po from me 描述过去时担心的内容。",
+      "pattern": "be worried + (that) + 主语 + would + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "按两位父亲澄清误会时的意思配对。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "hungry",
+          "zh": "饥饿的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "parenthood",
+          "zh": "当父母的状态或经历"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "forgive",
+          "zh": "原谅"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "confused",
+          "zh": "困惑的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "平先生承认自己原先真正担心什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "李山会把阿宝从自己身边抢走"
+        },
+        {
+          "id": "B",
+          "text": "阿宝食物不够"
+        },
+        {
+          "id": "C",
+          "text": "李山找不到回村的路"
+        },
+        {
+          "id": "D",
+          "text": "无法准备好行李"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他明确说 I was worried you'd steal Po from me。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00002",
+        "cue_00003",
+        "cue_00004",
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "平先生后来发现，有李山在阿宝的生活中意味着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "阿宝只能挑一位父亲"
+        },
+        {
+          "id": "B",
+          "text": "阿宝会得到更多关爱"
+        },
+        {
+          "id": "C",
+          "text": "自己以后不能见阿宝"
+        },
+        {
+          "id": "D",
+          "text": "李山不用再帮助阿宝"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "It means more for Po；重点是孩子得到更多支持。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "怀疑"
+        },
+        {
+          "id": "B",
+          "text": "相信"
+        },
+        {
+          "id": "C",
+          "text": "原谅"
+        },
+        {
+          "id": "D",
+          "text": "离开"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "forgive 表示原谅。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "forgive",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "open"
+        },
+        {
+          "id": "B",
+          "text": "quiet"
+        },
+        {
+          "id": "C",
+          "text": "alone"
+        },
+        {
+          "id": "D",
+          "text": "hungry"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "go hungry 是挨饿。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "because I was worried Po\nwould go hungry. [CHUCKLES]",
+        "answer": "hungry",
+        "start_char": 34,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 3381371,
+        "end_ms": 3384156
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "both"
+        },
+        {
+          "id": "B",
+          "text": "neither"
+        },
+        {
+          "id": "C",
+          "text": "one"
+        },
+        {
+          "id": "D",
+          "text": "other"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "both his dads 强调两个都重要。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "He needs both his dads.",
+        "answer": "both",
+        "start_char": 9,
+        "end_char": 13
+      },
+      "clip": {
+        "start_ms": 3446871,
+        "end_ms": 3449439
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "李山为什么以为阿宝不会再让自己参与他的生活？",
+      "options": [
+        {
+          "id": "A",
+          "text": "觉得平先生不喜欢自己"
+        },
+        {
+          "id": "B",
+          "text": "他撒过谎，担心阿宝不会原谅自己"
+        },
+        {
+          "id": "C",
+          "text": "结对比赛已经结束"
+        },
+        {
+          "id": "D",
+          "text": "他准备回到另一个村子"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "李山说 I lied to him，并说担心他不会原谅。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "do the wrong things for the right reasons 想说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "行为正确就不必分享原因"
+        },
+        {
+          "id": "B",
+          "text": "找对理由以后不可能犯错"
+        },
+        {
+          "id": "C",
+          "text": "有时出于好意也会做错事"
+        },
+        {
+          "id": "D",
+          "text": "同一件事既对又错，没办法分辨"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "wrong things 与 right reasons 区分行为结果和动机。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "平先生最后认为阿宝需要谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只需要师父"
+        },
+        {
+          "id": "B",
+          "text": "只需要生父"
+        },
+        {
+          "id": "C",
+          "text": "只需要养父"
+        },
+        {
+          "id": "D",
+          "text": "需要两位父亲一起支持他"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "He needs both his dads 清楚地说两个人都需要。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "原谅。/ɡɪv/ 是重读音节。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "forgive",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "forgive",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "说‘原谅某人’时，哪个动词最准确？",
+      "options": [
+        {
+          "id": "A",
+          "text": "forgive"
+        },
+        {
+          "id": "B",
+          "text": "forget"
+        },
+        {
+          "id": "C",
+          "text": "follow"
+        },
+        {
+          "id": "D",
+          "text": "finish"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原谅。/ɡɪv/ 是重读音节。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-140300",
+  "series_id": "film-tmdb140300",
+  "series_title_zh": "功夫熊猫3",
+  "series_title_en": "Kung Fu Panda 3",
+  "episode_number": 8,
+  "segment_start_ms": 3379717,
+  "segment_end_ms": 3449439,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。平先生坦白，自己原先担心李山会抢走阿宝；后来发现有两个爸爸并不会让任何人的角色变少，反而让阿宝得到更多支持。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "worried",
+        "surface": "worried",
+        "pos": "adj.",
+        "meaning_zh": "担心的",
+        "cefr": "A2",
+        "ipa": "/ˈwʌrid/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "hungry",
+        "surface": "hungry",
+        "pos": "adj.",
+        "meaning_zh": "饥饿的",
+        "cefr": "A1",
+        "ipa": "/ˈhʌŋɡri/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "steal",
+        "surface": "steal",
+        "pos": "v.",
+        "meaning_zh": "偷走；此处比喻抢走",
+        "cefr": "A2",
+        "ipa": "/stiːl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "crazy",
+        "surface": "crazy",
+        "pos": "adj.",
+        "meaning_zh": "荒唐的；不合理的",
+        "cefr": "A2",
+        "ipa": "/ˈkreɪzi/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "realize",
+        "surface": "realize",
+        "pos": "v.",
+        "meaning_zh": "意识到",
+        "cefr": "B1",
+        "ipa": "/ˈrɪəlaɪz/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "less",
+        "surface": "less",
+        "pos": "pron.",
+        "meaning_zh": "更少的东西",
+        "cefr": "A2",
+        "ipa": "/les/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "more",
+        "surface": "more",
+        "pos": "pron.",
+        "meaning_zh": "更多的东西",
+        "cefr": "A1",
+        "ipa": "/mɔː/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "anymore",
+        "surface": "anymore",
+        "pos": "adv.",
+        "meaning_zh": "不再",
+        "cefr": "A2",
+        "ipa": "/ˌeniˈmɔː/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "mad",
+        "surface": "mad",
+        "pos": "adj.",
+        "meaning_zh": "生气的（美式口语）",
+        "cefr": "A2",
+        "ipa": "/mæd/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "parenthood",
+        "surface": "parenthood",
+        "pos": "n.",
+        "meaning_zh": "当父母的状态或经历",
+        "cefr": "C1",
+        "ipa": "/ˈpeərənthʊd/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "lie",
+        "surface": "lied",
+        "pos": "v.",
+        "meaning_zh": "撒谎",
+        "cefr": "A2",
+        "ipa": "/laɪ/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "forgive",
+        "surface": "forgive",
+        "pos": "v.",
+        "meaning_zh": "原谅",
+        "cefr": "B1",
+        "ipa": "/fəˈɡɪv/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "reason",
+        "surface": "reasons",
+        "pos": "n.",
+        "meaning_zh": "原因；理由",
+        "cefr": "A2",
+        "ipa": "/ˈriːzən/",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "hurt",
+        "surface": "hurt",
+        "pos": "adj.",
+        "meaning_zh": "受到伤害的；伤心的",
+        "cefr": "A2",
+        "ipa": "/hɜːt/",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "confused",
+        "surface": "confused",
+        "pos": "adj.",
+        "meaning_zh": "困惑的",
+        "cefr": "B1",
+        "ipa": "/kənˈfjuːzd/",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "both",
+        "surface": "both",
+        "pos": "det.",
+        "meaning_zh": "两者都",
+        "cefr": "A1",
+        "ipa": "/bəʊθ/",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "come along",
+        "surface": "come along",
+        "school_level": "初中",
+        "explanation_zh": "表示跟着一起来。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "go hungry",
+        "surface": "go hungry",
+        "school_level": "初中",
+        "explanation_zh": "挨饿；go 在这个搭配里表示进入某种状态，不是出发。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "be worried about",
+        "surface": "worried about you",
+        "school_level": "小学",
+        "explanation_zh": "表示为某人或某事而担心。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "mean more for someone",
+        "surface": "means more for Po",
+        "school_level": "初中",
+        "explanation_zh": "意味着某人会得到更多；这里指更多关爱和支持。",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "get mad at",
+        "surface": "got mad at you",
+        "school_level": "初中",
+        "explanation_zh": "对某人生气；at 后接情绪针对的对象。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "welcome to parenthood",
+        "surface": "Welcome to parenthood",
+        "school_level": "拓展",
+        "explanation_zh": "此处是带安慰和幽默的说法，表示当家长也会遇到这种情况。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "for the right reasons",
+        "surface": "for the right reasons",
+        "school_level": "初中",
+        "explanation_zh": "因为正当、出于善意的理由；不表示所做之事一定正确。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "because 引出被否认的原因",
+        "surface": "I didn't really come along because",
+        "school_level": "初中",
+        "explanation_zh": "否定在这里不是说‘没跟来’，而是否认‘怕他挨饿’才跟来。",
+        "cue_ids": [
+          "cue_00001",
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "would 表过去所担心的事",
+        "surface": "I was worried you'd steal Po",
+        "school_level": "高中",
+        "explanation_zh": "you'd 在这里是 you would，表示从过去看将来可能发生的事。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "surface": "having you in Po's life doesn't mean",
+        "school_level": "高中",
+        "explanation_zh": "having you in Po's life 整体作主语，所以后面是 doesn't mean。",
+        "cue_ids": [
+          "cue_00009",
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "both 修饰两者",
+        "surface": "both his dads",
+        "school_level": "小学",
+        "explanation_zh": "both 强调两位父亲都需要，不是只要其中一位。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      }
+    ]
+  }
+}
