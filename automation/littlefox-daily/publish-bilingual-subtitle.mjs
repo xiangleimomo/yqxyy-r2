@@ -49,12 +49,32 @@ function reviewed(m){
  assert(Array.isArray(m.cuts)&&m.cuts.length<=1500,'Invalid reviewed cut map');
  assert(!Object.keys(m).some(k=>/url|token|password|secret/i.test(k)),'URLs or credentials are not accepted');
 }
+function reviewedBoundaryCorrection(m){
+ const c=m.cueBoundaryCorrection;
+ if(c===undefined)return null;
+ assert(m.seriesId==='little-fox-red-magic-fs0059'&&m.translationProfile===redMagicPanelProfile&&m.episodeNumber>=129&&m.episodeNumber<=139&&
+   m.fc_id==='C'+String(m.episodeNumber+7016+(m.episodeNumber>=131?1:0)).padStart(7,'0'),'Boundary correction scope mismatch');
+ assert(c&&Object.keys(c).sort().join(',')==='previousBilingualSha256,previousChineseSha256'&&hashOK(c.previousChineseSha256)&&hashOK(c.previousBilingualSha256)&&c.previousChineseSha256!==m.chineseSha256&&c.previousBilingualSha256!==m.bilingualSha256,'Invalid reviewed boundary correction');
+ return c;
+}
+export function matchesReviewedBoundaryCorrection(previous,next){
+ try{
+  reviewed(previous);reviewed(next);
+  const c=reviewedBoundaryCorrection(next);
+  if(!c||previous.cueBoundaryCorrection!==undefined||previous.retryOfRunId!==undefined||next.retryOfRunId!==undefined)return false;
+  const {cuts:oldCuts,chineseSha256:oldZh,bilingualSha256:oldBi,...oldStable}=previous;
+  const {cuts:newCuts,chineseSha256,bilingualSha256,cueBoundaryCorrection,...newStable}=next;
+  return c.previousChineseSha256===oldZh&&c.previousBilingualSha256===oldBi&&
+   JSON.stringify(oldStable)===JSON.stringify(newStable)&&JSON.stringify(oldCuts)!==JSON.stringify(newCuts);
+ }catch{return false;}
+}
 async function getOfficialText(http,url){
  const r=await http(url,{redirect:'error',signal:AbortSignal.timeout(18000)});assert(r.ok,'Official Read or Trans unavailable');
  const s=await r.text();assert(s.length>0&&s.length<=2_500_000,'Invalid official Read length');return s;
 }
 export async function applyReviewedBilingual({m,store,http=fetch,publish=false,allowPublish=false}){
  reviewed(m);
+ const correction=reviewedBoundaryCorrection(m);
  const indexKey='data/'+m.seriesId+'/episodes.json', fixed='data/'+m.seriesId+'/subtitles/', n=String(m.episodeNumber).padStart(3,'0');
  const enKey=fixed+n+'.vtt';
  const revision=m.bilingualSha256.slice(0,20), zhKey=fixed+'bilingual/'+n+'/'+revision+'/zh.vtt', biKey=fixed+'bilingual/'+n+'/'+revision+'/en-zh.vtt';
@@ -67,7 +87,14 @@ export async function applyReviewedBilingual({m,store,http=fetch,publish=false,a
   (!hits[0].sourceContentId||!hits[0].storyBook?.contentId||hits[0].sourceContentId===hits[0].storyBook.contentId)&&
   isReviewedDefaultHls(m,hits[0],true),'Unexpected playback/caption route');
  const ep=hits[0], oldTracks=ep.subtitleTracks||{};
- assert((!oldTracks.english||oldTracks.english===enUrl)&&(!oldTracks.englishChinese||oldTracks.englishChinese===biUrl)&&(!oldTracks.chinese||oldTracks.chinese===zhUrl),'Existing track mapping differs');
+ if(correction){
+  const oldRoot=fixed+'bilingual/'+n+'/'+correction.previousBilingualSha256.slice(0,20)+'/';
+  const hasExpectedPointers=(oldTracks.english===enUrl&&oldTracks.chinese==='/'+oldRoot+'zh.vtt'&&oldTracks.englishChinese==='/'+oldRoot+'en-zh.vtt');
+  const alreadyCorrected=(oldTracks.english===enUrl&&oldTracks.chinese===zhUrl&&oldTracks.englishChinese===biUrl);
+  assert(hasExpectedPointers||alreadyCorrected,'Existing track mapping differs from reviewed correction baseline');
+  const [oldZh,oldBi]=await Promise.all([store.get(oldRoot+'zh.vtt'),store.get(oldRoot+'en-zh.vtt')]);
+  assert(oldZh&&oldBi&&sha(oldZh.text)===correction.previousChineseSha256&&sha(oldBi.text)===correction.previousBilingualSha256,'Existing tracks differ from reviewed correction baseline');
+ }else assert((!oldTracks.english||oldTracks.english===enUrl)&&(!oldTracks.englishChinese||oldTracks.englishChinese===biUrl)&&(!oldTracks.chinese||oldTracks.chinese===zhUrl),'Existing track mapping differs');
  const [org,trans]=await Promise.all([getOfficialText(http,ORIGINAL_TEXT(m.fc_id)),getOfficialText(http,TRANSLATED_TEXT(m.fc_id))]);
  const rows=m.translationProfile===undefined?bilingualTextParagraphs(org,trans):m.translationProfile===redMagicPanelProfile?alignApprovedRedMagicPanels(m,org,trans):alignReviewedTkOfficialRows(m,org,trans);
  assert.equal(sha(JSON.stringify(rows)),m.translationRowsSha256,'Official bilingual text changed');
