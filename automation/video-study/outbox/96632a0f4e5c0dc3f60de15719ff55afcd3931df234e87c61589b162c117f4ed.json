@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "96632a0f4e5c0dc3f60de15719ff55afcd3931df234e87c61589b162c117f4ed",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb328111-ep08",
+      "title_zh": "凯蒂终于回家，两只狗一起迎接她",
+      "title_en": "Katie’s Back: Two Dogs at the Door",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
+      "duration_seconds": 5186,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-328111"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mrhhospe.json",
+        "sha256": "0484afe9dcb8de8ac2195d226e75a3a56ea223a9befadec58ba692d9533b22f0",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yqqzvxhg.json",
+        "sha256": "2a466ce937a57284fd90a7688af43eec49cdbadfcc4bcea03b0b15f773716738",
+        "count": 1919
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "96632a0f4e5c0dc3f60de15719ff55afcd3931df234e87c61589b162c117f4ed",
+  "course_id": "vs-film-tmdb328111-ep08",
+  "source_sha256": "8ec5b919947ec7f19a3eb4a07232d684b90ecded5693ec546bfc0a3857952a80",
+  "title_zh": "凯蒂终于回家，两只狗一起迎接她",
+  "title_en": "Katie’s Back: Two Dogs at the Door",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "wait",
+      "surface": "Wait",
+      "pos": "v.",
+      "meaning_zh": "等一下",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "lock",
+      "surface": "lock",
+      "pos": "n.",
+      "meaning_zh": "门锁；lock clicking 是音效说明",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00005",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "boy",
+      "surface": "boys",
+      "pos": "n.",
+      "meaning_zh": "男孩；这里是对两只狗的亲昵称呼",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "great",
+      "surface": "Great",
+      "pos": "adj.",
+      "meaning_zh": "很棒的",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00011",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "bump",
+      "surface": "bumps",
+      "pos": "n.",
+      "meaning_zh": "颠簸；这里比喻遇到的波折",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00014",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-13",
+      "point_name": "基础疑问句",
+      "curriculum_point_id": "L1-13",
+      "curriculum_point_name": "基础疑问句",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "Is that her? 把 is 放在主语前询问。",
+      "pattern": "Is + 主语 + 其他…?"
+    },
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "how'd it go 说的是已经过完的那一天，how'd 是 how did。",
+      "pattern": "How + did + 主语 + 动词原形?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "辨认等一下、门锁、感叹和比喻性的波折。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "wait",
+          "zh": "等一下"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "lock",
+          "zh": "门锁；lock clicking 是音效说明"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "great",
+          "zh": "很棒的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w05",
+          "en": "bump",
+          "zh": "颠簸；这里比喻遇到的波折"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "两只狗在门口确认到家的人是谁？",
+      "options": [
+        {
+          "id": "A",
+          "text": "凯蒂"
+        },
+        {
+          "id": "B",
+          "text": "隔壁邻居"
+        },
+        {
+          "id": "C",
+          "text": "杜老大的前主人"
+        },
+        {
+          "id": "D",
+          "text": "动物管理人员"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "两只狗听到门锁后一起叫 Katie。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "凯蒂进门之后问了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "它们午饭吃什么"
+        },
+        {
+          "id": "B",
+          "text": "它们这一天过得怎么样"
+        },
+        {
+          "id": "C",
+          "text": "它们现在看到了谁"
+        },
+        {
+          "id": "D",
+          "text": "它们为什么不去散步"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "她说 So, how'd it go?。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "艰难的"
+        },
+        {
+          "id": "B",
+          "text": "平静的"
+        },
+        {
+          "id": "C",
+          "text": "很棒的"
+        },
+        {
+          "id": "D",
+          "text": "让人着急的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Great, right? 在这里是乐观地猜想两只狗过得不错。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "great",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "worries"
+        },
+        {
+          "id": "B",
+          "text": "jumps"
+        },
+        {
+          "id": "C",
+          "text": "walks"
+        },
+        {
+          "id": "D",
+          "text": "bumps"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "凯蒂半开玩笑地说可能有点波折。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "So, maybe a few bumps.",
+        "answer": "bumps",
+        "start_char": 16,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 4753082,
+        "end_ms": 4756293
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "boys"
+        },
+        {
+          "id": "B",
+          "text": "babies"
+        },
+        {
+          "id": "C",
+          "text": "friends"
+        },
+        {
+          "id": "D",
+          "text": "men"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她用 my boys 亲切地称呼两只狗。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Oh, my boys.",
+        "answer": "boys",
+        "start_char": 7,
+        "end_char": 11
+      },
+      "clip": {
+        "start_ms": 4744823,
+        "end_ms": 4747784
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "There they are 说明她看见了几个对象？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一个"
+        },
+        {
+          "id": "B",
+          "text": "不止一个"
+        },
+        {
+          "id": "C",
+          "text": "一个也不在"
+        },
+        {
+          "id": "D",
+          "text": "只听见声音没看见"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "they 指门口迎接她的两只狗。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "a few bumps 应当如何理解？",
+      "options": [
+        {
+          "id": "A",
+          "text": "锁门时出现的声音"
+        },
+        {
+          "id": "B",
+          "text": "两个角色都饿了"
+        },
+        {
+          "id": "C",
+          "text": "有一点儿波折"
+        },
+        {
+          "id": "D",
+          "text": "地面上的石子"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "凯蒂用颠簸比喻短暂的麻烦。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011",
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "由 Is that her? 变成 That's her!，语气变化是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从开心变成生气"
+        },
+        {
+          "id": "B",
+          "text": "从叫名字变成道歉"
+        },
+        {
+          "id": "C",
+          "text": "从以为她来了变成决定出门"
+        },
+        {
+          "id": "D",
+          "text": "从不确定变成确认"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "一开始问 Is that her?，随后确认 That's her!。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00004"
+      ],
+      "grammar_point_ids": [
+        "L1-13"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "颠一下或小小的波折。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "bump",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "bump",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "什么词可以比喻遇到的一次小波折？",
+      "options": [
+        {
+          "id": "A",
+          "text": "bump"
+        },
+        {
+          "id": "B",
+          "text": "jump"
+        },
+        {
+          "id": "C",
+          "text": "pump"
+        },
+        {
+          "id": "D",
+          "text": "dump"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "颠一下或小小的波折。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-328111",
+  "series_id": "film-tmdb328111",
+  "series_title_zh": "爱宠大机密",
+  "series_title_en": "The Secret Life of Pets",
+  "episode_number": 8,
+  "segment_start_ms": 4732019,
+  "segment_end_ms": 4756293,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。外出的凯蒂返回，两只狗终于一起在家门口迎接她。凯蒂关心它们过得怎样，说这一天可能有一点波折。此段不含原轨语序有问题的后续一句或歌曲。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "wait",
+        "surface": "Wait",
+        "pos": "v.",
+        "meaning_zh": "等一下",
+        "cefr": "A1",
+        "ipa": "/weɪt/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "lock",
+        "surface": "lock",
+        "pos": "n.",
+        "meaning_zh": "门锁；lock clicking 是音效说明",
+        "cefr": "A2",
+        "ipa": "/lɒk/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "boy",
+        "surface": "boys",
+        "pos": "n.",
+        "meaning_zh": "男孩；这里是对两只狗的亲昵称呼",
+        "cefr": "A1",
+        "ipa": "/bɔɪ/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "great",
+        "surface": "Great",
+        "pos": "adj.",
+        "meaning_zh": "很棒的",
+        "cefr": "A1",
+        "ipa": "/ɡreɪt/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "bump",
+        "surface": "bumps",
+        "pos": "n.",
+        "meaning_zh": "颠簸；这里比喻遇到的波折",
+        "cefr": "B1",
+        "ipa": "/bʌmp/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "is that her",
+        "surface": "Is that her",
+        "school_level": "小学",
+        "explanation_zh": "听到或看到有人过来时确认是不是那个人。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "that's her",
+        "surface": "That's her",
+        "school_level": "小学",
+        "explanation_zh": "确认刚才等的就是她。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "there they are",
+        "surface": "There they are",
+        "school_level": "小学",
+        "explanation_zh": "看到等的人时可说‘他们就在这儿呢’。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "how'd it go",
+        "surface": "how'd it go",
+        "school_level": "初中",
+        "explanation_zh": "how did it go 的口语缩写，问刚才一件事过得怎么样。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "a few bumps",
+        "surface": "a few bumps",
+        "school_level": "高中",
+        "explanation_zh": "字面几个小颠簸，这里轻描淡写地说发生了一些小波折。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "is 提到句首用于确认",
+        "surface": "Is that her",
+        "school_level": "小学",
+        "explanation_zh": "把陈述的 That is her 改成 Is that her? 即询问。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "that's 缩写",
+        "surface": "That's her",
+        "school_level": "小学",
+        "explanation_zh": "That's 是 That is，将问句换回陈述顺序表示确认。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "they are 指多位对象",
+        "surface": "There they are",
+        "school_level": "小学",
+        "explanation_zh": "they 指两只狗，所以用 are。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "how'd 缩写问过去情况",
+        "surface": "how'd it go",
+        "school_level": "初中",
+        "explanation_zh": "how'd 此处即 how did；did 后的 go 用原形。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "a few 加可数名词复数",
+        "surface": "a few bumps",
+        "school_level": "小学",
+        "explanation_zh": "a few 表几个，后接 bumps 的复数。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ]
+  }
+}
