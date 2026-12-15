@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d4ec616d4d4dbb057b5e10b7b137bfb51c7ac1bc720e6c3ea28bb3ae5658ec66",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb328111-ep01",
+      "title_zh": "凯蒂说晚上见，麦克斯为什么舍不得？",
+      "title_en": "See You Tonight, Max",
+      "category": "影视片段",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
+      "duration_seconds": 5186,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-328111"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mrhhospe.json",
+        "sha256": "0484afe9dcb8de8ac2195d226e75a3a56ea223a9befadec58ba692d9533b22f0",
+        "count": 1919
+      },
+      "zh": {
+        "url": "https://u.pone.rs/yqqzvxhg.json",
+        "sha256": "2a466ce937a57284fd90a7688af43eec49cdbadfcc4bcea03b0b15f773716738",
+        "count": 1919
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "d4ec616d4d4dbb057b5e10b7b137bfb51c7ac1bc720e6c3ea28bb3ae5658ec66",
+  "course_id": "vs-film-tmdb328111-ep01",
+  "source_sha256": "3bc724cc968b99a801e9a3c770b3ae91866a49a6c0699536ac9ff7db61a8ddc7",
+  "title_zh": "凯蒂说晚上见，麦克斯为什么舍不得？",
+  "title_en": "See You Tonight, Max",
+  "cefr": "A2",
+  "words": [
+    {
+      "lemma": "tonight",
+      "surface": "tonight",
+      "pos": "adv.",
+      "meaning_zh": "今晚；今天晚上",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "try",
+      "surface": "try",
+      "pos": "v.",
+      "meaning_zh": "试；尝试",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "stay",
+      "surface": "stay",
+      "pos": "v.",
+      "meaning_zh": "留下；停留",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "spin",
+      "surface": "Spin",
+      "pos": "v.",
+      "meaning_zh": "旋转；转个圈",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00006",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "speak",
+      "surface": "Speak",
+      "pos": "v.",
+      "meaning_zh": "说话；对狗的口令表示叫一声",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "never",
+      "surface": "never",
+      "pos": "adv.",
+      "meaning_zh": "从不",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "work",
+      "surface": "works",
+      "pos": "v.",
+      "meaning_zh": "起作用；办法奏效",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "go",
+      "surface": "going",
+      "pos": "v.",
+      "meaning_zh": "去；前往",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "explanation_zh": "I'll see you tonight 说的是晚一点会见面。",
+      "pattern": "主语 + will + 动词原形"
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "explanation_zh": "Where is she going? 询问此刻正在去哪里。",
+      "pattern": "Where + am/is/are + 主语 + 动词-ing?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分晚上、留下、转圈和频率。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "tonight",
+          "zh": "今晚；今天晚上"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "stay",
+          "zh": "留下；停留"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "spin",
+          "zh": "旋转；转个圈"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "never",
+          "zh": "从不"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "凯蒂跟麦克斯说什么时候再见？",
+      "options": [
+        {
+          "id": "A",
+          "text": "晚上"
+        },
+        {
+          "id": "B",
+          "text": "中午"
+        },
+        {
+          "id": "C",
+          "text": "明天早晨"
+        },
+        {
+          "id": "D",
+          "text": "下个星期"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她道别时说 I'll see you tonight。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯为什么试着做一些事？",
+      "options": [
+        {
+          "id": "A",
+          "text": "想早点吃晚饭"
+        },
+        {
+          "id": "B",
+          "text": "想让凯蒂留下"
+        },
+        {
+          "id": "C",
+          "text": "想到楼下散步"
+        },
+        {
+          "id": "D",
+          "text": "想去找别的狗"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它说尝试这些办法是 to get her to stay。",
+      "word_ids": [
+        "w02",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "去"
+        },
+        {
+          "id": "B",
+          "text": "留在这里"
+        },
+        {
+          "id": "C",
+          "text": "转个圈"
+        },
+        {
+          "id": "D",
+          "text": "说话"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "Spin 是让它转圈的口令。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "spin",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "go"
+        },
+        {
+          "id": "B",
+          "text": "run"
+        },
+        {
+          "id": "C",
+          "text": "walk"
+        },
+        {
+          "id": "D",
+          "text": "stay"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "麦克斯盼凯蒂留下。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "-to get her to stay. -Mwah!",
+        "answer": "stay",
+        "start_char": 15,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 193360,
+        "end_ms": 195236
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "never"
+        },
+        {
+          "id": "B",
+          "text": "usually"
+        },
+        {
+          "id": "C",
+          "text": "sometimes"
+        },
+        {
+          "id": "D",
+          "text": "always"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "麦克斯说这种办法从没奏效。",
+      "word_ids": [
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But it never works.",
+        "answer": "never",
+        "start_char": 7,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 205288,
+        "end_ms": 208042
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "凯蒂说 Speak 时，希望小狗做什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "坐好"
+        },
+        {
+          "id": "B",
+          "text": "叫一声"
+        },
+        {
+          "id": "C",
+          "text": "起床"
+        },
+        {
+          "id": "D",
+          "text": "摇尾巴"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Speak 在这儿是让狗叫一声的口令。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "it never works 中的 it 指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "凯蒂的门锁"
+        },
+        {
+          "id": "B",
+          "text": "凯蒂晚上的行程"
+        },
+        {
+          "id": "C",
+          "text": "麦克斯让凯蒂留下的办法"
+        },
+        {
+          "id": "D",
+          "text": "麦克斯的狗粮"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "麦克斯提到自己为了让凯蒂留下会尝试办法，后面说这些从不奏效。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "Where is she going? 想知道的是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "凯蒂的名字"
+        },
+        {
+          "id": "B",
+          "text": "凯蒂是不是已经回来"
+        },
+        {
+          "id": "C",
+          "text": "她什么时候下班"
+        },
+        {
+          "id": "D",
+          "text": "凯蒂要往哪里去"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "Where 提问地点，going 表示她正在前往那里。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "转圈；元音是短音 /ɪ/。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "spin",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "spin",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示转圈？",
+      "options": [
+        {
+          "id": "A",
+          "text": "spin"
+        },
+        {
+          "id": "B",
+          "text": "sit"
+        },
+        {
+          "id": "C",
+          "text": "speak"
+        },
+        {
+          "id": "D",
+          "text": "stay"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "转圈；元音是短音 /ɪ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-328111",
+  "series_id": "film-tmdb328111",
+  "series_title_zh": "爱宠大机密",
+  "series_title_en": "The Secret Life of Pets",
+  "episode_number": 1,
+  "segment_start_ms": 190065,
+  "segment_end_ms": 209960,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。动画开头麦克斯舍不得凯蒂每天出门。她和它道别，让它做几项普通口令。此处只用中英语序与含义准确对应的十条字幕，保留其间轻笑或狗叫提示；不把前后字幕有倒置的旁白放入课程。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "see",
+        "surface": "see",
+        "pos": "v.",
+        "meaning_zh": "看见；告别时 see you 表之后再见",
+        "cefr": "A1",
+        "ipa": "/siː/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "tonight",
+        "surface": "tonight",
+        "pos": "adv.",
+        "meaning_zh": "今晚；今天晚上",
+        "cefr": "A1",
+        "ipa": "/təˈnaɪt/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "sometimes",
+        "surface": "Sometimes",
+        "pos": "adv.",
+        "meaning_zh": "有时候",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmtaɪmz/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "try",
+        "surface": "try",
+        "pos": "v.",
+        "meaning_zh": "试；尝试",
+        "cefr": "A1",
+        "ipa": "/traɪ/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "stuff",
+        "surface": "stuff",
+        "pos": "n.",
+        "meaning_zh": "东西；这里泛指一些方法或花招",
+        "cefr": "A2",
+        "ipa": "/stʌf/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "stay",
+        "surface": "stay",
+        "pos": "v.",
+        "meaning_zh": "留下；停留",
+        "cefr": "A1",
+        "ipa": "/steɪ/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "sit",
+        "surface": "Sit",
+        "pos": "v.",
+        "meaning_zh": "坐下",
+        "cefr": "A1",
+        "ipa": "/sɪt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "spin",
+        "surface": "Spin",
+        "pos": "v.",
+        "meaning_zh": "旋转；转个圈",
+        "cefr": "B1",
+        "ipa": "/spɪn/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "speak",
+        "surface": "Speak",
+        "pos": "v.",
+        "meaning_zh": "说话；对狗的口令表示叫一声",
+        "cefr": "A1",
+        "ipa": "/spiːk/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "never",
+        "surface": "never",
+        "pos": "adv.",
+        "meaning_zh": "从不",
+        "cefr": "A1",
+        "ipa": "/ˈnevə/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "work",
+        "surface": "works",
+        "pos": "v.",
+        "meaning_zh": "起作用；办法奏效",
+        "cefr": "A1",
+        "ipa": "/wɜːk/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "go",
+        "surface": "going",
+        "pos": "v.",
+        "meaning_zh": "去；前往",
+        "cefr": "A1",
+        "ipa": "/ɡəʊ/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "see you tonight",
+        "surface": "see you tonight",
+        "school_level": "小学",
+        "explanation_zh": "约好或期待今晚再见的道别用语。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "try stuff",
+        "surface": "try stuff",
+        "school_level": "初中",
+        "explanation_zh": "试做一些事；stuff 很口语，这里带着‘想点小办法’的意味。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "get her to stay",
+        "surface": "get her to stay",
+        "school_level": "初中",
+        "explanation_zh": "设法让她留下；后面用带 to 的动词。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "good boy",
+        "surface": "a good boy",
+        "school_level": "小学",
+        "explanation_zh": "这里是在赞小狗乖，不是向陌生男孩发指令。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "never works",
+        "surface": "never works",
+        "school_level": "小学",
+        "explanation_zh": "用来形容一件事总不奏效。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "will 的缩写说将来",
+        "surface": "I'll see you tonight",
+        "school_level": "小学",
+        "explanation_zh": "I'll 是 I will，说明晚上会再见。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "动词不定式说明目的",
+        "surface": "to get her to stay",
+        "school_level": "初中",
+        "explanation_zh": "开头的 to get 说明麦克斯尝试各种小办法的目的。",
+        "cue_ids": [
+          "cue_00002",
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "动词原形作口令",
+        "surface": "Sit",
+        "school_level": "小学",
+        "explanation_zh": "简短口令可以只用动词原形，不用把主语说出来。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "never 放在实义动词之前",
+        "surface": "it never works",
+        "school_level": "小学",
+        "explanation_zh": "副词 never 放在 works 前，强调每一次都没奏效。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "where 加现在进行时",
+        "surface": "Where is she going",
+        "school_level": "初中",
+        "explanation_zh": "问某人正在往哪里去；is 放到主语前。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      }
+    ]
+  }
+}
