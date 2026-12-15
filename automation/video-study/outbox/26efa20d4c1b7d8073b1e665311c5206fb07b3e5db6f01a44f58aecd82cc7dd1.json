@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "26efa20d4c1b7d8073b1e665311c5206fb07b3e5db6f01a44f58aecd82cc7dd1",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb412117-ep11",
+      "title_zh": "一切恢复正常……但生活总会变",
+      "title_en": "Back to Normal, Mostly",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+      "duration_seconds": 5155,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-412117"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ezlqvmmj.json",
+        "sha256": "cf7259aed167c040da4f5ab63eb1152b85cf48bf2a025c52614ae4e54d22cc4b",
+        "count": 1643
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uivzrnsg.json",
+        "sha256": "877ec18d0611681bb7329123953564b829c5369562c61e8d03715587101fe375",
+        "count": 1643
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "26efa20d4c1b7d8073b1e665311c5206fb07b3e5db6f01a44f58aecd82cc7dd1",
+  "course_id": "vs-film-tmdb412117-ep11",
+  "source_sha256": "5a933e6d88c4061361d6308fe907237aa7318c27e1f86cda471815f9fbe52d81",
+  "title_zh": "一切恢复正常……但生活总会变",
+  "title_en": "Back to Normal, Mostly",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "normal",
+      "surface": "normal",
+      "pos": "adj.",
+      "meaning_zh": "正常的；平常的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "mostly",
+      "surface": "mostly",
+      "pos": "adv.",
+      "meaning_zh": "大体上；基本",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00003",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "life",
+      "surface": "life",
+      "pos": "n.",
+      "meaning_zh": "生活",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00007",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "window",
+      "surface": "window",
+      "pos": "n.",
+      "meaning_zh": "窗；这里帮助构成幽默比喻",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00008",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "everything",
+      "surface": "everything",
+      "pos": "pron.",
+      "meaning_zh": "每件事；一切",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "change",
+      "surface": "changes",
+      "pos": "v.",
+      "meaning_zh": "变化；改变",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "same",
+      "surface": "same",
+      "pos": "adj.",
+      "meaning_zh": "相同的；保持原样",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00015",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "surprise",
+      "surface": "surprising",
+      "pos": "v.",
+      "meaning_zh": "让人惊讶；出人意料",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00018",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-12",
+      "point_name": "一般现在时",
+      "curriculum_point_id": "L1-12",
+      "curriculum_point_name": "一般现在时",
+      "cue_ids": [
+        "cue_00013",
+        "cue_00015"
+      ],
+      "explanation_zh": "everything changes 和 Nothing stays the same 都是在说一般感受，主语按单数用。",
+      "pattern": "不定代词 + 单数谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分正常、窗、变化和惊喜。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "normal",
+          "zh": "正常的；平常的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "window",
+          "zh": "窗；这里帮助构成幽默比喻"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "change",
+          "zh": "变化；改变"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "surprise",
+          "zh": "让人惊讶；出人意料"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯最初怎样描述事情之后的状态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "恢复正常了，至少大体上如此"
+        },
+        {
+          "id": "B",
+          "text": "所有角色都搬家了"
+        },
+        {
+          "id": "C",
+          "text": "家庭彻底忘了之前发生的事"
+        },
+        {
+          "id": "D",
+          "text": "什么都不会变"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它先说 things got back to normal，再补充 mostly。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00001",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "它把‘生活关上一扇门’接成了什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "谁都应该留在原地"
+        },
+        {
+          "id": "B",
+          "text": "打开爱猫奶奶的一扇窗"
+        },
+        {
+          "id": "C",
+          "text": "马上再开同一扇门"
+        },
+        {
+          "id": "D",
+          "text": "大家回农场吧"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它改编成打开 cat lady 的窗，通过画面的反差制造笑点。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "完全"
+        },
+        {
+          "id": "B",
+          "text": "偶尔"
+        },
+        {
+          "id": "C",
+          "text": "大体上"
+        },
+        {
+          "id": "D",
+          "text": "立刻"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "mostly 表基本如此，并非所有细节都相同。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "mostly",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "loud"
+        },
+        {
+          "id": "B",
+          "text": "new"
+        },
+        {
+          "id": "C",
+          "text": "warm"
+        },
+        {
+          "id": "D",
+          "text": "normal"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "麦克斯说生活回到正常状态。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "MAX: Okay, so,\nthings got back to normal.",
+        "answer": "normal",
+        "start_char": 34,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 4547877,
+        "end_ms": 4550046
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "same"
+        },
+        {
+          "id": "B",
+          "text": "best"
+        },
+        {
+          "id": "C",
+          "text": "good"
+        },
+        {
+          "id": "D",
+          "text": "easy"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它说没有什么能一直保持原样。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Nothing stays the same\nfor long.",
+        "answer": "same",
+        "start_char": 18,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 4581995,
+        "end_ms": 4583579
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "the minute you're used to something 为什么用 the minute？",
+      "options": [
+        {
+          "id": "A",
+          "text": "准确计时六十秒"
+        },
+        {
+          "id": "B",
+          "text": "为了强调刚习惯就可能发生变化"
+        },
+        {
+          "id": "C",
+          "text": "表示错过一次约会"
+        },
+        {
+          "id": "D",
+          "text": "用来问时间"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "the minute 可表示一……就……，后面接生活又给你惊喜。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "everything changes 里的 changes 为什么加 -s？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因为 change 是过去时"
+        },
+        {
+          "id": "B",
+          "text": "因为主语明确是几个人"
+        },
+        {
+          "id": "C",
+          "text": "因为 everything 按单数处理"
+        },
+        {
+          "id": "D",
+          "text": "因为这句话表示过去的连续动作"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "everything 表一切，但语法上取单数谓语。",
+      "word_ids": [
+        "w05",
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [
+        "L1-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "结尾一句 life finds a way of surprising you 想说什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "生活必须完全可预测"
+        },
+        {
+          "id": "B",
+          "text": "做事应该拒绝改变"
+        },
+        {
+          "id": "C",
+          "text": "生活只能不断重复"
+        },
+        {
+          "id": "D",
+          "text": "即使习惯了某件事，生活仍可能给人意外"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "上一句说刚以为生活就是这样，后面一句就表明仍会有惊喜。",
+      "word_ids": [
+        "w03",
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00016",
+        "cue_00017",
+        "cue_00018"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "正常的，第一音节重读。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "normal",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "normal",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词可以说情况恢复了正常？",
+      "options": [
+        {
+          "id": "A",
+          "text": "normal"
+        },
+        {
+          "id": "B",
+          "text": "formal"
+        },
+        {
+          "id": "C",
+          "text": "nearly"
+        },
+        {
+          "id": "D",
+          "text": "narrow"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "正常的，第一音节重读。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-412117",
+  "series_id": "film-tmdb412117",
+  "series_title_zh": "爱宠大机密2",
+  "series_title_en": "The Secret Life of Pets 2",
+  "episode_number": 11,
+  "segment_start_ms": 4547877,
+  "segment_end_ms": 4593965,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。事情告一段落，麦克斯说日常基本恢复了。画面有些出人意料的变化，麦克斯开玩笑改编一句格言，接着说生活总会给人惊喜。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "normal",
+        "surface": "normal",
+        "pos": "adj.",
+        "meaning_zh": "正常的；平常的",
+        "cefr": "A2",
+        "ipa": "/ˈnɔːməl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "mostly",
+        "surface": "mostly",
+        "pos": "adv.",
+        "meaning_zh": "大体上；基本",
+        "cefr": "A2",
+        "ipa": "/ˈməʊstli/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "life",
+        "surface": "life",
+        "pos": "n.",
+        "meaning_zh": "生活",
+        "cefr": "A1",
+        "ipa": "/laɪf/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "door",
+        "surface": "door",
+        "pos": "n.",
+        "meaning_zh": "门；这里也比喻一个机会或处境",
+        "cefr": "A1",
+        "ipa": "/dɔː/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "window",
+        "surface": "window",
+        "pos": "n.",
+        "meaning_zh": "窗；这里帮助构成幽默比喻",
+        "cefr": "A1",
+        "ipa": "/ˈwɪndəʊ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "kitty",
+        "surface": "kitty",
+        "pos": "n.",
+        "meaning_zh": "猫咪；对猫的亲昵称呼",
+        "cefr": "A2",
+        "ipa": "/ˈkɪti/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "everything",
+        "surface": "everything",
+        "pos": "pron.",
+        "meaning_zh": "每件事；一切",
+        "cefr": "A1",
+        "ipa": "/ˈevriθɪŋ/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "change",
+        "surface": "changes",
+        "pos": "v.",
+        "meaning_zh": "变化；改变",
+        "cefr": "A2",
+        "ipa": "/tʃeɪndʒ/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "same",
+        "surface": "same",
+        "pos": "adj.",
+        "meaning_zh": "相同的；保持原样",
+        "cefr": "A1",
+        "ipa": "/seɪm/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "surprise",
+        "surface": "surprising",
+        "pos": "v.",
+        "meaning_zh": "让人惊讶；出人意料",
+        "cefr": "A2",
+        "ipa": "/səˈpraɪz/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "back to normal",
+        "surface": "back to normal",
+        "school_level": "初中",
+        "explanation_zh": "恢复成常见或过去的状态。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "I mean, mostly",
+        "surface": "I mean, mostly",
+        "school_level": "初中",
+        "explanation_zh": "说完一句又把语气修正，说大概如此，不保证完全如此。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "you know what they say",
+        "surface": "You know what they say",
+        "school_level": "初中",
+        "explanation_zh": "引出谚语或大伙常说的一句话。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "stay the same",
+        "surface": "stays the same",
+        "school_level": "初中",
+        "explanation_zh": "保持不变。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "be used to something",
+        "surface": "you're used to something",
+        "school_level": "初中",
+        "explanation_zh": "已对某件事比较习惯，不是 used to do 曾经做。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "find a way of doing",
+        "surface": "finds a way of surprising you",
+        "school_level": "初中",
+        "explanation_zh": "找到办法做某事；原句把生活当作会给人惊喜的角色。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "when 描述条件或时机",
+        "surface": "When life closes a door, it opens a cat lady's window",
+        "school_level": "初中",
+        "explanation_zh": "when 先说触发的情形，后半句给出意想不到的结果。",
+        "cue_ids": [
+          "cue_00007",
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "something 和 everything 偏单数",
+        "surface": "everything changes",
+        "school_level": "小学",
+        "explanation_zh": "everything 做主语时常视为单数，谓语加 -s。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "nothing 加单数动词",
+        "surface": "Nothing stays the same for long",
+        "school_level": "小学",
+        "explanation_zh": "nothing 指任何事情都不，以单数 stays 搭配。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "the minute 引出刚刚发生",
+        "surface": "The minute you're used to something",
+        "school_level": "高中",
+        "explanation_zh": "这个短语可表示‘一……就……’；与后面主句读在一起。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      }
+    ]
+  }
+}
