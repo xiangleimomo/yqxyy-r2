@@ -67,11 +67,11 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
         if(!reviewedBilingualRetry)throw Error('Only the identical bilingual request may retry a guarded conditional-binding failure');
       }
     }
-    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedBilingualRetry||reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,subtitleTimeline,bilingualSubtitle};
+    req={mode:'reviewed_littlefox_v2',contentId,publish:reviewedBilingualRetry||reviewedMarkerCleanup||supplementVideo||t.change==='A',supplementVideo,...(subtitleTimeline?{subtitleTimeline:true}:{}),...(bilingualSubtitle?{bilingualSubtitle:true}:{})};
   }else if(!changed.some(x=>x.path===checkedPath))throw Error('No reviewed content operation in push');
 }else if(process.env.LF_REQUEST_MODE&&process.env.LF_REQUEST_MODE!=='legacy_request'){
   if(!['course','video_supplement','subtitle_timeline','bilingual_subtitle'].includes(process.env.LF_REQUEST_MODE))throw Error('Unknown manual operation');
-  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement',subtitleTimeline:process.env.LF_REQUEST_MODE==='subtitle_timeline',bilingualSubtitle:process.env.LF_REQUEST_MODE==='bilingual_subtitle'};
+  req={mode:'reviewed_littlefox_v2',contentId:process.env.LF_CONTENT_ID,publish:process.env.LF_REQUEST_PUBLISH==='true',supplementVideo:process.env.LF_REQUEST_MODE==='video_supplement',...(process.env.LF_REQUEST_MODE==='subtitle_timeline'?{subtitleTimeline:true}:{}),...(process.env.LF_REQUEST_MODE==='bilingual_subtitle'?{bilingualSubtitle:true}:{})};
 }
 req=req||JSON.parse(await fs.readFile(checkedPath,'utf8'));
 if(req.mode!=='reviewed_littlefox_v2'||!/^C\d{7}$/.test(req.contentId||'')||typeof req.publish!=='boolean')throw Error('Invalid release request');
