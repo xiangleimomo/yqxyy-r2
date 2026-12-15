@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "79167ce7bd16ca51979ee462c8987e54f35b6de299a33be90eb9042e7298bfb8",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb412117-ep12",
+      "title_zh": "和利亚姆一起学勇敢",
+      "title_en": "Helping Liam Be Brave",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+      "duration_seconds": 5155,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-412117"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ezlqvmmj.json",
+        "sha256": "cf7259aed167c040da4f5ab63eb1152b85cf48bf2a025c52614ae4e54d22cc4b",
+        "count": 1643
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uivzrnsg.json",
+        "sha256": "877ec18d0611681bb7329123953564b829c5369562c61e8d03715587101fe375",
+        "count": 1643
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "79167ce7bd16ca51979ee462c8987e54f35b6de299a33be90eb9042e7298bfb8",
+  "course_id": "vs-film-tmdb412117-ep12",
+  "source_sha256": "d86f572e00fb28d7b4e85cc85d92bbfd4243a800e136e5fb737911bd40add1e0",
+  "title_zh": "和利亚姆一起学勇敢",
+  "title_en": "Helping Liam Be Brave",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "life",
+      "surface": "life",
+      "pos": "n.",
+      "meaning_zh": "生活",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "primary_cue_id": "cue_00001",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "choice",
+      "surface": "choices",
+      "pos": "n.",
+      "meaning_zh": "选择",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "primary_cue_id": "cue_00002",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "brave",
+      "surface": "brave",
+      "pos": "adj.",
+      "meaning_zh": "勇敢的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w03",
+      "primary_cue_id": "cue_00009",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "help",
+      "surface": "help",
+      "pos": "v.",
+      "meaning_zh": "帮助；协助",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w04",
+      "primary_cue_id": "cue_00010",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "world",
+      "surface": "world",
+      "pos": "n.",
+      "meaning_zh": "世界；这里指家之外的广阔生活",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w05",
+      "primary_cue_id": "cue_00012",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "scary",
+      "surface": "scary",
+      "pos": "adj.",
+      "meaning_zh": "让人害怕的",
+      "cefr": "A2",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w06",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "incredible",
+      "surface": "incredible",
+      "pos": "adj.",
+      "meaning_zh": "不可思议的；惊人的",
+      "cefr": "B1",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w07",
+      "primary_cue_id": "cue_00013",
+      "frequency": "unknown",
+      "type": "word"
+    },
+    {
+      "lemma": "always",
+      "surface": "Always",
+      "pos": "adv.",
+      "meaning_zh": "一直；永远",
+      "cefr": "A1",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "id": "w08",
+      "primary_cue_id": "cue_00022",
+      "frequency": "unknown",
+      "type": "word"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "explanation_zh": "I'm gonna be brave 表自己对将来行动的打算。",
+      "pattern": "主语 + be going to + 动词原形"
+    },
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "explanation_zh": "I want him to see the world 用不定式写出期待孩子做的事。",
+      "pattern": "want + 宾语 + to + 动词原形"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把字幕里的英文词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "配对选择、勇敢、世界和一直。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "choice",
+          "zh": "选择"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "brave",
+          "zh": "勇敢的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "world",
+          "zh": "世界；这里指家之外的广阔生活"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "always",
+          "zh": "一直；永远"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯给面对新情况的人哪两种选择？",
+      "options": [
+        {
+          "id": "A",
+          "text": "回避它，或者迎接它"
+        },
+        {
+          "id": "B",
+          "text": "先去旅游，再回家"
+        },
+        {
+          "id": "C",
+          "text": "叫一声，或者不说话"
+        },
+        {
+          "id": "D",
+          "text": "找两只狗，或者先问老师"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它说 Run from it … or run at it，用两个方向作比喻。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "麦克斯希望帮助谁变得勇敢？",
+      "options": [
+        {
+          "id": "A",
+          "text": "啾啾"
+        },
+        {
+          "id": "B",
+          "text": "利亚姆"
+        },
+        {
+          "id": "C",
+          "text": "凯蒂"
+        },
+        {
+          "id": "D",
+          "text": "鲁斯特"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "它明确说 I'm gonna help Liam be brave。",
+      "word_ids": [
+        "w04",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词发音，选择它在本集里的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "疲倦的"
+        },
+        {
+          "id": "B",
+          "text": "谨慎的"
+        },
+        {
+          "id": "C",
+          "text": "勇敢的"
+        },
+        {
+          "id": "D",
+          "text": "准备好的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "brave 表示愿意面对害怕的事情。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "brave",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "turns"
+        },
+        {
+          "id": "B",
+          "text": "guesses"
+        },
+        {
+          "id": "C",
+          "text": "changes"
+        },
+        {
+          "id": "D",
+          "text": "choices"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "麦克斯说面对变化有两种选择。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And you have two choices.",
+        "answer": "choices",
+        "start_char": 17,
+        "end_char": 24
+      },
+      "clip": {
+        "start_ms": 4610106,
+        "end_ms": 4611691
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出实际听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "world"
+        },
+        {
+          "id": "B",
+          "text": "town"
+        },
+        {
+          "id": "C",
+          "text": "farm"
+        },
+        {
+          "id": "D",
+          "text": "park"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "它希望利亚姆有机会看看广阔世界。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Because he's my kid,\nand I want him to see the world.",
+        "answer": "world",
+        "start_char": 47,
+        "end_char": 52
+      },
+      "clip": {
+        "start_ms": 4642805,
+        "end_ms": 4646225
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "from this point on 表示哪个时间范围？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只发生在刚才一分钟"
+        },
+        {
+          "id": "B",
+          "text": "从这一刻起的以后"
+        },
+        {
+          "id": "C",
+          "text": "前一天的整天"
+        },
+        {
+          "id": "D",
+          "text": "未开始的过去"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "from…on 从指定时刻开始继续往后。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I want him to see the world 里想让谁认识世界？",
+      "options": [
+        {
+          "id": "A",
+          "text": "麦克斯自己"
+        },
+        {
+          "id": "B",
+          "text": "查克"
+        },
+        {
+          "id": "C",
+          "text": "利亚姆"
+        },
+        {
+          "id": "D",
+          "text": "小白"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "前面刚说帮助利亚姆，him 指这个孩子。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00012"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "麦克斯在这段对话里的决定说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "它认为所有变化都是坏事"
+        },
+        {
+          "id": "B",
+          "text": "它要离开这个家"
+        },
+        {
+          "id": "C",
+          "text": "它不再关心孩子"
+        },
+        {
+          "id": "D",
+          "text": "它愿意自己面对变化，也支持孩子变勇敢"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "它连续说自己会勇敢，也会帮助利亚姆勇敢。",
+      "word_ids": [
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010",
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "勇敢的；元音读 /eɪ/。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "brave",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "brave",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个单词表示面对困难时有勇气？",
+      "options": [
+        {
+          "id": "A",
+          "text": "brave"
+        },
+        {
+          "id": "B",
+          "text": "brief"
+        },
+        {
+          "id": "C",
+          "text": "bring"
+        },
+        {
+          "id": "D",
+          "text": "brush"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "勇敢的；元音读 /eɪ/。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-412117",
+  "series_id": "film-tmdb412117",
+  "series_title_zh": "爱宠大机密2",
+  "series_title_en": "The Secret Life of Pets 2",
+  "episode_number": 12,
+  "segment_start_ms": 4606894,
+  "segment_end_ms": 4679384,
+  "grammar_reference_version": 1,
+  "reviewNotes": "复用授权、正式发布的整片独立双轨。新的一天利亚姆要离开父母和两只狗片刻。麦克斯想通了：遇到生活变化可以面对，而不是一味躲开；它希望利亚姆也有机会认识世界。保留分开和道别的对白，不含后面的歌曲。。保留原片绝对时间，V3 双语锚点已核对，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "life",
+        "surface": "life",
+        "pos": "n.",
+        "meaning_zh": "生活",
+        "cefr": "A1",
+        "ipa": "/laɪf/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "throw",
+        "surface": "throw",
+        "pos": "v.",
+        "meaning_zh": "扔；这里比喻把意外的事情带到面前",
+        "cefr": "A2",
+        "ipa": "/θrəʊ/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "choice",
+        "surface": "choices",
+        "pos": "n.",
+        "meaning_zh": "选择",
+        "cefr": "A2",
+        "ipa": "/tʃɔɪs/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "big",
+        "surface": "big",
+        "pos": "adj.",
+        "meaning_zh": "大的；big day 指重要的一天",
+        "cefr": "A1",
+        "ipa": "/bɪɡ/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "point",
+        "surface": "point",
+        "pos": "n.",
+        "meaning_zh": "时间点；时刻",
+        "cefr": "A2",
+        "ipa": "/pɔɪnt/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "brave",
+        "surface": "brave",
+        "pos": "adj.",
+        "meaning_zh": "勇敢的",
+        "cefr": "A2",
+        "ipa": "/breɪv/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "help",
+        "surface": "help",
+        "pos": "v.",
+        "meaning_zh": "帮助；协助",
+        "cefr": "A1",
+        "ipa": "/help/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "world",
+        "surface": "world",
+        "pos": "n.",
+        "meaning_zh": "世界；这里指家之外的广阔生活",
+        "cefr": "A1",
+        "ipa": "/wɜːld/",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "scary",
+        "surface": "scary",
+        "pos": "adj.",
+        "meaning_zh": "让人害怕的",
+        "cefr": "A2",
+        "ipa": "/ˈskeəri/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "incredible",
+        "surface": "incredible",
+        "pos": "adj.",
+        "meaning_zh": "不可思议的；惊人的",
+        "cefr": "B1",
+        "ipa": "/ɪnˈkredəbəl/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "always",
+        "surface": "Always",
+        "pos": "adv.",
+        "meaning_zh": "一直；永远",
+        "cefr": "A1",
+        "ipa": "/ˈɔːlweɪz/",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "throw at you",
+        "surface": "what life is gonna throw at you",
+        "school_level": "高中",
+        "explanation_zh": "把生活拟人化，比喻你会碰到什么未知的事。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "run from it",
+        "surface": "Run from it",
+        "school_level": "初中",
+        "explanation_zh": "逃开；这里比喻回避一个问题，而不是比赛跑步。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "run at it",
+        "surface": "run at it",
+        "school_level": "初中",
+        "explanation_zh": "朝它迎过去；这里比喻正面面对生活变化。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "from this point on",
+        "surface": "from this point on",
+        "school_level": "初中",
+        "explanation_zh": "从这一刻开始，继续往后。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "help someone be brave",
+        "surface": "help Liam be brave",
+        "school_level": "初中",
+        "explanation_zh": "帮助利亚姆鼓起勇气；help 后能用宾语加动词原形。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "see the world",
+        "surface": "see the world",
+        "school_level": "初中",
+        "explanation_zh": "去认识并体验外面的世界。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what 引导已嵌入的未知内容",
+        "surface": "what life is gonna throw at you",
+        "school_level": "初中",
+        "explanation_zh": "在 know 后整体当宾语，意思是‘生活会让你遇上什么’。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "or 并列两种选择",
+        "surface": "or run at it",
+        "school_level": "小学",
+        "explanation_zh": "or 表要么……要么……；话里的两个动作都用原形。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004",
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "gonna 加原形表未来",
+        "surface": "I'm gonna be brave",
+        "school_level": "初中",
+        "explanation_zh": "相当于 I am going to be brave，表达自己准备勇敢面对。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "want someone to 做的事",
+        "surface": "I want him to see the world",
+        "school_level": "初中",
+        "explanation_zh": "him 是希望去体验世界的人，to see 是麦克斯希望他做的事。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      }
+    ]
+  }
+}
