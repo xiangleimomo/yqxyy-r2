@@ -1,0 +1,33 @@
+{
+  "contentId": "C0013670",
+  "seriesId": "little-fox-nursery-rhymes-4-srv01029",
+  "episodeNumber": 33,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-15T09:15:43.900Z",
+  "status": "video_supplemented_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 33,
+      "latestEpisode": {
+        "episodeId": 33,
+        "title": "Old MacDonald Had a Farm 2",
+        "contentId": "C0013670"
+      },
+      "targetExists": true,
+      "matchingEntries": [
+        {
+          "episodeId": 33,
+          "title": "Old MacDonald Had a Farm 2",
+          "contentId": "C0013670"
+        }
+      ]
+    },
+    {
+      "name": "user_authorized_video_only",
+      "changedObjects": 1,
+      "backup": "data/__littlefox-sync/backups/video-supplement-C0013670-2026-12-15T09-15-44-338Z/little-fox-nursery-rhymes-4-srv01029/episodes.json"
+    }
+  ]
+}
