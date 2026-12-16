@@ -16,15 +16,20 @@ export function validateBilingualRetry(request,report,changes){
  return ids;
 }
 export async function reviewedBilingualRetryIds({runId,path,http=fetch,env=process.env}){
- assert(/^\d{8,16}$/.test(runId)&&path===prefix+'bilingual-batch-retries/'+runId+'.json','Invalid bilingual batch retry path');
- const request=JSON.parse(await readFile(path,'utf8'));
+ const dir=prefix+'bilingual-batch-retries/';
+ assert(/^\d{8,16}$/.test(runId)&&path.startsWith(dir)&&new RegExp('^'+runId+'(?:-[2-9])?[.]json$').test(path.slice(dir.length)),'Invalid bilingual batch retry path');
+ const content=await readFile(path,'utf8');
+ if(path!==dir+runId+'.json')assert.equal(content,await readFile(dir+runId+'.json','utf8'),'Retry sequence must use the same request');
+ const request=JSON.parse(content);
  assert(request&&/^[a-f0-9]{40}$/.test(request.originalCommit),'Invalid original commit');
  const repo=env.GITHUB_REPOSITORY;
  assert(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo??''),'Missing GitHub repository');
+ const token=env.LF_GITHUB_ACTIONS_READ_TOKEN;
+ assert(token,'GitHub Actions read token not configured');
  const r=await http('https://api.github.com/repos/'+repo+'/actions/runs/'+runId,{
-  headers:{Accept:'application/vnd.github+json'},redirect:'error',signal:AbortSignal.timeout(12000)
+  headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+token},redirect:'error',signal:AbortSignal.timeout(12000)
  });
- assert(r.ok,'Cannot verify original GitHub Actions run');
+ assert(r.ok,'Cannot verify original GitHub Actions run (HTTP '+r.status+')');
  const run=await r.json();
  assert(run.head_sha===request.originalCommit&&run.head_branch==='main'&&run.event==='push'&&run.conclusion==='failure'&&
   run.path==='.github/workflows/littlefox-outbox-publish.yml'&&String(run.id)===runId,'GitHub run does not match the original batch');

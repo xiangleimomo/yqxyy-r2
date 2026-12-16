@@ -14,7 +14,7 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
   const event=JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
   const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
-  const batchRetry=/^automation\/littlefox-daily\/bilingual-batch-retries\/(\d{8,16})\.json$/;
+  const batchRetry=/^automation\/littlefox-daily\/bilingual-batch-retries\/(\d{8,16})(?:-([2-9]))?\.json$/;
   if(changed.some(x=>batchRetry.test(x.path))){
     if(changed.length!==1||changed[0].change!=='A')throw Error('Batch retry requires one new standalone request');
     const runId=changed[0].path.match(batchRetry)[1];
