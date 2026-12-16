@@ -61,6 +61,7 @@ jobs:
             python3 android/apk-size-audit.py candidate/YQXYY-Android-Slim.apk | tee candidate/size-report.txt
           fi
           cp /tmp/verified-artwork.json candidate/artwork-manifest.json
+          cp /tmp/artwork-failures.json candidate/artwork-failures.json
           unzip -l candidate/YQXYY-Android-Slim.apk > candidate/apk-entries.txt
           if grep -E 'assets/site/(arcade/|assets/bili-cc-lab/|js/episode-games.js|js/mobile-games.js)' candidate/apk-entries.txt; then exit 1; fi
           du -h candidate/YQXYY-Android-Slim.apk
