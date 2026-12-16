@@ -1,0 +1,72 @@
+name: Android slim candidate (no release)
+on:
+  workflow_dispatch:
+  push:
+    branches: [optimize/android-apk-size]
+    paths:
+      - '.github/workflows/build-android-slim.yml'
+permissions:
+  contents: read
+concurrency:
+  group: android-slim-candidate
+  cancel-in-progress: true
+jobs:
+  candidate:
+    if: github.ref == 'refs/heads/optimize/android-apk-size'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Install Android platform
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+      - name: Verify snapshot and prepare artwork
+        run: |
+          node scripts/build-android-slim.cjs
+          python3 -m pip install --break-system-packages Pillow
+          python3 -c 'from PIL import Image; im=Image.open("assets/icons/announcements.png"); im.thumbnail((144,144),Image.Resampling.LANCZOS); im.save("/tmp/announcements.png",optimize=True)'
+      - name: Publish and verify public artwork in isolated R2 prefix
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 android/publish-artwork.py --manifest /tmp/verified-artwork.json
+      - name: Build slim APK
+        env:
+          APK_ARTWORK_MANIFEST: /tmp/verified-artwork.json
+          APK_ANNOUNCEMENT_ICON: /tmp/announcements.png
+        run: bash android/build-slim.sh
+      - name: Check APK and record size
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p candidate /tmp/baseline
+          cp android/app/build/outputs/apk/slim/app-slim.apk candidate/YQXYY-Android-Slim.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs candidate/YQXYY-Android-Slim.apk | tee candidate/signature.txt
+          if gh release download android-app-latest --pattern YQXYY-Android.apk --dir /tmp/baseline; then
+            python3 android/apk-size-audit.py candidate/YQXYY-Android-Slim.apk --baseline /tmp/baseline/YQXYY-Android.apk | tee candidate/size-report.txt
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs /tmp/baseline/YQXYY-Android.apk > candidate/baseline-signature.txt
+          else
+            python3 android/apk-size-audit.py candidate/YQXYY-Android-Slim.apk | tee candidate/size-report.txt
+          fi
+          cp /tmp/verified-artwork.json candidate/artwork-manifest.json
+          cp /tmp/artwork-failures.json candidate/artwork-failures.json
+          unzip -l candidate/YQXYY-Android-Slim.apk > candidate/apk-entries.txt
+          if grep -E 'assets/site/(arcade/|assets/bili-cc-lab/|js/episode-games.js|js/mobile-games.js)' candidate/apk-entries.txt; then exit 1; fi
+          du -h candidate/YQXYY-Android-Slim.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YQXYY-Android-Slim-candidate
+          path: candidate/
+          retention-days: 14

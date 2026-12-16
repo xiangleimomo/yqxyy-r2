@@ -38,6 +38,13 @@ final class R2PublicDataProxy {
         if (!"https".equalsIgnoreCase(uri.getScheme()) ||
             !appHost.equalsIgnoreCase(uri.getHost())) return null;
         String path = uri.getEncodedPath();
+        // Versioned public artwork migrated out of the APK. Original website path
+        // remains a compatibility fallback if the new object is not available.
+        boolean artwork = path != null &&
+            (path.startsWith("/assets/covers/") || path.startsWith("/shiguang/assets/reference/")) &&
+            path.toLowerCase(java.util.Locale.ROOT).matches(".*[.](png|jpe?g|webp)$") &&
+            "GET".equalsIgnoreCase(request.getMethod());
+        if (artwork) path = "/data/app-assets/v1" + path + ".webp";
         // Only /data/ belongs to R2. Homepage, bundled scripts, CSS and APIs must fall through.
         if (!R2PathPolicy.isR2Request(path)) return null;
         if (!R2PathPolicy.allowed(path)) return failure(400, "Invalid R2 object path");
@@ -63,7 +70,12 @@ final class R2PublicDataProxy {
                 return fetch(request, path, diskCache, cached, true);
             }
         }
-        return fetch(request, path, diskCache, null, cacheable);
+        WebResourceResponse result = fetch(request, path, diskCache, null, cacheable);
+        if (artwork && result != null && result.getStatusCode() >= 400) {
+            try { if (result.getData() != null) result.getData().close(); } catch (IOException ignored) {}
+            return null;
+        }
+        return result;
     }
 
     private static WebResourceResponse fetch(WebResourceRequest request, String path,
