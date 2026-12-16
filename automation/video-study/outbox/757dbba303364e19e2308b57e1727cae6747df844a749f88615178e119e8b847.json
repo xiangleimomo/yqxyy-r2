@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb438148-ep05",
+  "title_zh": "格鲁向小黄人宣布好消息",
+  "title_en": "Gru Shares His News with the Minions",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "overall",
+      "surface": "overalls",
+      "pos": "n.",
+      "meaning_zh": "工装背带裤；片中用复数",
+      "cefr": "B2",
+      "ipa": "/ˈoʊvərɔːlz/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "goggles",
+      "surface": "goggles",
+      "pos": "n.",
+      "meaning_zh": "护目镜",
+      "cefr": "B2",
+      "ipa": "/ˈɡɑːɡəlz/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "meet",
+      "surface": "meet",
+      "pos": "v.",
+      "meaning_zh": "见面；此处指对方想见格鲁",
+      "cefr": "A1",
+      "ipa": "/miːt/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "call",
+      "surface": "calling",
+      "pos": "v.",
+      "meaning_zh": "称呼某人",
+      "cefr": "A1",
+      "ipa": "/kɔːl/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "accept",
+      "surface": "accepted",
+      "pos": "v.",
+      "meaning_zh": "接受、接纳；这里指录取为全队成员",
+      "cefr": "A2",
+      "ipa": "/əkˈsept/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "quiet",
+      "surface": "quiet",
+      "pos": "adj.",
+      "meaning_zh": "安静的",
+      "cefr": "A1",
+      "ipa": "/ˈkwaɪət/",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00014"
+    },
+    {
+      "lemma": "work",
+      "surface": "work",
+      "pos": "n.",
+      "meaning_zh": "工作、付出的劳动",
+      "cefr": "A1",
+      "ipa": "/wɜːrk/",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w07",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00016"
+    },
+    {
+      "lemma": "rest",
+      "surface": "rest",
+      "pos": "n.",
+      "meaning_zh": "休息",
+      "cefr": "A2",
+      "ipa": "/rest/",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w08",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00017"
+    },
+    {
+      "lemma": "big",
+      "surface": "biggest",
+      "pos": "adj.",
+      "meaning_zh": "重大的；biggest 是最高级",
+      "cefr": "A1",
+      "ipa": "/bɪɡ/",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w09",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00018"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "pattern": "haven't accepted me yet",
+      "explanation_zh": "haven’t accepted 加 yet，说明截至现在仍未被接纳。"
+    },
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "pattern": "the biggest day",
+      "explanation_zh": "big 的最高级是 biggest；形容这一天对他格外重要。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "配对这一段里的四个英文词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "四个词均能在实际对白找到。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w05",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "goggles",
+          "zh": "护目镜"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "call",
+          "zh": "称呼某人"
+        },
+        {
+          "id": "p3",
+          "word_id": "w05",
+          "en": "accept",
+          "zh": "接受、接纳；这里指录取为全队成员"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "rest",
+          "zh": "休息"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁告诉小黄人，邪恶六人组计划什么时候见他？",
+      "options": [
+        {
+          "text": "当天晚上",
+          "id": "A"
+        },
+        {
+          "text": "明天",
+          "id": "B"
+        },
+        {
+          "text": "下个月",
+          "id": "C"
+        },
+        {
+          "text": "周末之后",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "紧接 wants to meet me 的句子是 Tomorrow!。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "请根据格鲁的澄清判断：团队目前有没有接纳他？",
+      "options": [
+        {
+          "text": "早已接纳",
+          "id": "A"
+        },
+        {
+          "text": "还未接纳",
+          "id": "B"
+        },
+        {
+          "text": "接纳后又撤回",
+          "id": "C"
+        },
+        {
+          "text": "他已经拒绝加入",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "haven't accepted me yet 说明截至现在还未接纳。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词，选出格鲁想去做的事。",
+      "options": [
+        {
+          "text": "写信",
+          "id": "A"
+        },
+        {
+          "text": "庆祝",
+          "id": "B"
+        },
+        {
+          "text": "休息",
+          "id": "C"
+        },
+        {
+          "text": "拍照",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "rest 在 get some rest 里意为休息。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "rest",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听格鲁澄清自己的进展，补全动词。",
+      "options": [
+        {
+          "text": "allowed",
+          "id": "A"
+        },
+        {
+          "text": "answered",
+          "id": "B"
+        },
+        {
+          "text": "asked",
+          "id": "C"
+        },
+        {
+          "text": "accepted",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "accepted 在这里指接纳、录取。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "And also,\nthey haven't accepted me yet.",
+        "answer": "accepted",
+        "start_char": 23,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 845640,
+        "end_ms": 848760
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听格鲁表达期待，补全形容词。",
+      "options": [
+        {
+          "text": "biggest",
+          "id": "A"
+        },
+        {
+          "text": "best",
+          "id": "B"
+        },
+        {
+          "text": "busiest",
+          "id": "C"
+        },
+        {
+          "text": "brightest",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁将它称作自己最重要的一天。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Tomorrow is the biggest day\nof my life!",
+        "answer": "biggest",
+        "start_char": 16,
+        "end_char": 23
+      },
+      "clip": {
+        "start_ms": 876840,
+        "end_ms": 879400
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "格鲁说 Please stop calling me that. 他请大家别再做什么？",
+      "options": [
+        {
+          "text": "别再穿背带裤",
+          "id": "A"
+        },
+        {
+          "text": "别再叫他小老板",
+          "id": "B"
+        },
+        {
+          "text": "别再感谢他",
+          "id": "C"
+        },
+        {
+          "text": "别再谈明天",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "that 指前一句小黄人反复喊的 Mini-Boss。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004",
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "哪组词在片中表示“截至现在还没有接纳”？",
+      "options": [
+        {
+          "text": "accept me tomorrow",
+          "id": "A"
+        },
+        {
+          "text": "are accepting me now",
+          "id": "B"
+        },
+        {
+          "text": "haven’t accepted me yet",
+          "id": "C"
+        },
+        {
+          "text": "never accept me",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "haven’t + 过去分词，配上 yet，表示到现在还没发生。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "the biggest day 里 biggest 的作用是什么？",
+      "options": [
+        {
+          "text": "指出他实际的年龄",
+          "id": "A"
+        },
+        {
+          "text": "描述工装裤的大小",
+          "id": "B"
+        },
+        {
+          "text": "表示两天同样重要",
+          "id": "C"
+        },
+        {
+          "text": "说那天对他最重要",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "biggest 是最高级；此处不是尺寸大，而是重要。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范后跟读“护目镜”，不便录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "goggles 指护目镜。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "goggles",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "goggles",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词指护目镜？",
+      "options": [
+        {
+          "text": "goggles",
+          "id": "A"
+        },
+        {
+          "text": "gloves",
+          "id": "B"
+        },
+        {
+          "text": "helmets",
+          "id": "C"
+        },
+        {
+          "text": "boots",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁让大家拿稳护目镜。",
+      "word_ids": [],
+      "cue_ids": [],
+      "grammar_point_ids": []
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-438148",
+  "series_id": "film-tmdb438148",
+  "series_title_zh": "小黄人大眼萌：神偷奶爸前传",
+  "series_title_en": "Minions: The Rise of Gru",
+  "episode_number": 5,
+  "segment_start_ms": 828320,
+  "segment_end_ms": 882600,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权 2022 版正片独立 EN/ZH；格鲁向小黄人宣布面试并明确尚未录取，主要教学为说计划、澄清状态和表达期待。保留原片绝对时间，非英语拟声和配乐不当作英文例句；未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "overall",
+        "surface": "overalls",
+        "pos": "n.",
+        "meaning_zh": "工装背带裤；片中用复数",
+        "cefr": "B2",
+        "ipa": "/ˈoʊvərɔːlz/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "goggles",
+        "surface": "goggles",
+        "pos": "n.",
+        "meaning_zh": "护目镜",
+        "cefr": "B2",
+        "ipa": "/ˈɡɑːɡəlz/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "meet",
+        "surface": "meet",
+        "pos": "v.",
+        "meaning_zh": "见面；此处指对方想见格鲁",
+        "cefr": "A1",
+        "ipa": "/miːt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "call",
+        "surface": "calling",
+        "pos": "v.",
+        "meaning_zh": "称呼某人",
+        "cefr": "A1",
+        "ipa": "/kɔːl/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "accept",
+        "surface": "accepted",
+        "pos": "v.",
+        "meaning_zh": "接受、接纳；这里指录取为全队成员",
+        "cefr": "A2",
+        "ipa": "/əkˈsept/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "quiet",
+        "surface": "quiet",
+        "pos": "adj.",
+        "meaning_zh": "安静的",
+        "cefr": "A1",
+        "ipa": "/ˈkwaɪət/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "work",
+        "surface": "work",
+        "pos": "n.",
+        "meaning_zh": "工作、付出的劳动",
+        "cefr": "A1",
+        "ipa": "/wɜːrk/",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "rest",
+        "surface": "rest",
+        "pos": "n.",
+        "meaning_zh": "休息",
+        "cefr": "A2",
+        "ipa": "/rest/",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "big",
+        "surface": "biggest",
+        "pos": "adj.",
+        "meaning_zh": "重大的；biggest 是最高级",
+        "cefr": "A1",
+        "ipa": "/bɪɡ/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "listen up",
+        "surface": "listen up",
+        "school_level": "初中",
+        "explanation_zh": "请大家注意听。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "hold on to",
+        "surface": "Hold on to",
+        "school_level": "初中",
+        "explanation_zh": "此处表示抓稳或拿牢。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "call someone something",
+        "surface": "calling me that",
+        "school_level": "初中",
+        "explanation_zh": "call 在此不是打电话，而是用某个称呼叫某人。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "thanks for",
+        "surface": "thanks for the hard work",
+        "school_level": "小学",
+        "explanation_zh": "for 后说明为什么感谢。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "get some rest",
+        "surface": "get some rest",
+        "school_level": "小学",
+        "explanation_zh": "去休息一会儿。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "watch out",
+        "surface": "Watch out",
+        "school_level": "初中",
+        "explanation_zh": "通常提醒当心；格鲁在此夸张地宣称自己要登场。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "stop + 动名词",
+        "surface": "stop calling me that",
+        "school_level": "初中",
+        "explanation_zh": "stop doing 表示停止正在做的事。这里请小黄人停止用那个称呼。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "现在完成时的否定句和 yet",
+        "surface": "haven't accepted me yet",
+        "school_level": "初中",
+        "explanation_zh": "haven’t accepted 加 yet，说明截至现在仍未被接纳。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "形容词最高级",
+        "surface": "the biggest day",
+        "school_level": "初中",
+        "explanation_zh": "big 的最高级是 biggest；形容这一天对他格外重要。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      }
+    ]
+  },
+  "task_id": "757dbba303364e19e2308b57e1727cae6747df844a749f88615178e119e8b847",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "757dbba303364e19e2308b57e1727cae6747df844a749f88615178e119e8b847",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb438148-ep05",
+      "title_zh": "格鲁向小黄人宣布好消息",
+      "title_en": "Gru Shares His News with the Minions",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "duration_seconds": 5045,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-438148"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgyueoxn.json",
+        "sha256": "f99ab6470817276db136066cc1a47cfba1fd2ce38917872be69212d50f50a643",
+        "count": 1502
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ffkivdjx.json",
+        "sha256": "ea3de690e2ef07c576e2ae6e83b6e54e78d6f5db8df4b45a99553bf9dfe5d000",
+        "count": 1224
+      }
+    }
+  },
+  "source_sha256": "25b0d8d917adb9d2abd72e06b36912571dd4539b76c37900fc5fc4f8aed32cba"
+}
