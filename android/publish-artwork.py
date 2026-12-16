@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Publish optimized public artwork to isolated R2 namespace, verify before pruning APK."""
-import argparse, hashlib, json, os, subprocess, tempfile
+import argparse, hashlib, json, os, subprocess, tempfile, time
+from urllib.request import Request
 from pathlib import Path
 from urllib.request import urlopen
 from urllib.parse import quote
@@ -23,6 +24,7 @@ def main():
                AWS_SECRET_ACCESS_KEY=os.environ["R2_SECRET_ACCESS_KEY"],
                AWS_DEFAULT_REGION="auto", AWS_PAGER="")
     records = []
+    failures = []
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp) / "asset.webp"
         for directory, limit in [("assets/covers", (720, 1000)),
@@ -41,28 +43,50 @@ def main():
                     img.save(tmp, "WEBP", quality=82, method=6)
                 data = tmp.read_bytes()
                 key = PREFIX + rel + ".webp"
-                url = PUBLIC + "/" + quote(key, safe="/") + "?verify=" + digest(data)[:16]
                 def verified():
                     try:
-                        with urlopen(url, timeout=25) as response:
-                            return digest(response.read(len(data)+1)) == digest(data)
-                    except Exception:
-                        return False
-                if not verified():
-                    subprocess.run(["aws","s3","cp",str(tmp),"s3://"+bucket+"/"+key,
-                                    "--endpoint-url",endpoint,"--content-type","image/webp",
-                                    "--cache-control","public,max-age=86400","--only-show-errors"],
-                                   env=env,check=True)
-                if not verified():
-                    raise RuntimeError("R2 public verification failed: "+rel)
+                        url = PUBLIC + "/" + quote(key, safe="/") + "?verify=" + digest(data)[:16] + "-" + str(time.time_ns())
+                        request = Request(url, headers={"User-Agent":"Mozilla/5.0","Cache-Control":"no-cache","Accept-Encoding":"identity"})
+                        with urlopen(request, timeout=15) as response:
+                            got = response.read(len(data)+1)
+                            if digest(got) == digest(data):
+                                return True
+                            print("Public hash mismatch:", rel, "bytes", len(got), "expected", len(data))
+                    except Exception as error:
+                        print("Public verification:", rel, type(error).__name__, str(error)[:180])
+                    return False
+                try:
+                    ok = verified()
+                    if not ok:
+                        subprocess.run(["aws","s3","cp",str(tmp),"s3://"+bucket+"/"+key,
+                                        "--endpoint-url",endpoint,"--content-type","image/webp",
+                                        "--cache-control","public,max-age=86400","--only-show-errors"],
+                                       env=env,check=True)
+                        # Confirm the signed object independently of the public CDN.
+                        readback = Path(temp) / "readback.webp"
+                        subprocess.run(["aws","s3","cp","s3://"+bucket+"/"+key,str(readback),
+                                        "--endpoint-url",endpoint,"--only-show-errors"],env=env,check=True)
+                        if digest(readback.read_bytes()) != digest(data):
+                            raise RuntimeError("Signed R2 readback mismatch")
+                        for delay in (0, 1, 2, 4):
+                            if delay:
+                                time.sleep(delay)
+                            if verified():
+                                ok = True
+                                break
+                    if not ok:
+                        raise RuntimeError("Public R2 readback mismatch")
+                except Exception as error:
+                    failures.append({"path":rel,"error":str(error)[:250]})
+                    print("KEEP LOCAL:",rel,str(error)[:250])
+                    continue
                 records.append({"path":rel,"key":key,"source_sha256":digest(file.read_bytes()),
                                 "sha256":digest(data),"original_bytes":file.stat().st_size,"remote_bytes":len(data)})
                 print(rel, file.stat().st_size, "->", len(data))
-    if not records:
-        raise RuntimeError("No verified artwork")
     args.manifest.parent.mkdir(parents=True,exist_ok=True)
     args.manifest.write_text(json.dumps(records,ensure_ascii=False,indent=2),encoding="utf-8")
-    print("Verified",len(records),"R2 assets; source bytes",sum(x["original_bytes"] for x in records))
+    args.manifest.with_name("artwork-failures.json").write_text(json.dumps(failures,ensure_ascii=False,indent=2),encoding="utf-8")
+    print("Verified",len(records),"R2 assets; source bytes",sum(x["original_bytes"] for x in records),"retained locally",len(failures))
 
 if __name__ == "__main__":
     main()
