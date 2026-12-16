@@ -20,9 +20,9 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    // v1.8.36: Bundle Shiguang archive with unified account.
-    versionCode 83
-    versionName '1.8.36'
+    // v1.8.37: Slim learning client candidate.
+    versionCode 84
+    versionName '1.8.37'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
@@ -37,12 +37,10 @@ android {
       minifyEnabled true
       shrinkResources true
       proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
-          rootProject.file('pure-engine/proguard-rules.pro'),
           file('proguard-slim.pro')
     }
   }
-  buildFeatures { buildConfig true; compose true }
-  composeOptions { kotlinCompilerExtensionVersion '1.5.11' }
+  buildFeatures { buildConfig true }
   compileOptions {
     sourceCompatibility JavaVersion.VERSION_17
     targetCompatibility JavaVersion.VERSION_17
@@ -51,13 +49,6 @@ android {
   packaging { resources { excludes += '/META-INF/{AL2.0,LGPL2.1}' } }
 }
 dependencies {
-  implementation project(':pure-engine')
-  implementation platform('androidx.compose:compose-bom:2024.04.01')
-  implementation 'androidx.activity:activity-compose:1.8.2'
-  implementation 'androidx.compose.ui:ui'
-  implementation 'androidx.compose.material3:material3'
-  implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0'
-  implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.7.0'
   implementation 'androidx.webkit:webkit:1.12.1'
   implementation 'androidx.media3:media3-exoplayer:1.4.1'
   implementation 'androidx.media3:media3-exoplayer-hls:1.4.1'
