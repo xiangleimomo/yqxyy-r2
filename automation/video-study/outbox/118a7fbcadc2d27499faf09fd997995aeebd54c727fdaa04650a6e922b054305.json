@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb438148-ep07",
+  "title_zh": "格鲁想归还石头，却发现它不见了",
+  "title_en": "Gru’s Plan Hits a Problem",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "real",
+      "surface": "real",
+      "pos": "adj.",
+      "meaning_zh": "真正的",
+      "cefr": "A1",
+      "ipa": "/riːl/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "worst",
+      "surface": "worst",
+      "pos": "adj.",
+      "meaning_zh": "最坏的；bad 的最高级",
+      "cefr": "A2",
+      "ipa": "/wɜːrst/",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "bring",
+      "surface": "bring",
+      "pos": "v.",
+      "meaning_zh": "拿、带；bring back 指带回",
+      "cefr": "A1",
+      "ipa": "/brɪŋ/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "terrible",
+      "surface": "terrible",
+      "pos": "adj.",
+      "meaning_zh": "糟糕的、严重的",
+      "cefr": "A2",
+      "ipa": "/ˈterəbəl/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "mistake",
+      "surface": "mistake",
+      "pos": "n.",
+      "meaning_zh": "错误",
+      "cefr": "A2",
+      "ipa": "/mɪˈsteɪk/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "join",
+      "surface": "join",
+      "pos": "v.",
+      "meaning_zh": "加入",
+      "cefr": "A2",
+      "ipa": "/dʒɔɪn/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "member",
+      "surface": "member",
+      "pos": "n.",
+      "meaning_zh": "成员",
+      "cefr": "A2",
+      "ipa": "/ˈmembər/",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w07",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00008"
+    },
+    {
+      "lemma": "need",
+      "surface": "need",
+      "pos": "v.",
+      "meaning_zh": "需要",
+      "cefr": "A1",
+      "ipa": "/niːd/",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00009"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "pattern": "We have made a terrible mistake",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "have made 形式是现在完成时；这里是格鲁想象对方会承认他们先前判断有误。",
+      "cue_ids": [
+        "cue_00006"
+      ]
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "pattern": "I will be the newest member",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "explanation_zh": "will be 表示格鲁想象将来会成为新成员，并非说已经加入。",
+      "cue_ids": [
+        "cue_00008"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把格鲁谈到的四个词和中文配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词义按本段上下文。",
+      "word_ids": [
+        "w03",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w03",
+          "en": "bring",
+          "zh": "拿、带；bring back 指带回"
+        },
+        {
+          "id": "p2",
+          "word_id": "w05",
+          "en": "mistake",
+          "zh": "错误"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "join",
+          "zh": "加入"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "member",
+          "zh": "成员"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "他想象归还石头之后，团伙会怎么做？",
+      "options": [
+        {
+          "text": "邀请他加入",
+          "id": "A"
+        },
+        {
+          "text": "请他离开城市",
+          "id": "B"
+        },
+        {
+          "text": "让他找一位老师",
+          "id": "C"
+        },
+        {
+          "text": "让他照看一只宠物",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他想象对方承认错误并说 Please join us。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005",
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "他说现在最需要找到谁？",
+      "options": [
+        {
+          "text": "凯文",
+          "id": "A"
+        },
+        {
+          "text": "奥托",
+          "id": "B"
+        },
+        {
+          "text": "妈妈",
+          "id": "C"
+        },
+        {
+          "text": "老师",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他说 Now all I need is Otto。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00009",
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词，选择最符合此处英语含义的中文。",
+      "options": [
+        {
+          "text": "机会",
+          "id": "A"
+        },
+        {
+          "text": "奖励",
+          "id": "B"
+        },
+        {
+          "text": "错误",
+          "id": "C"
+        },
+        {
+          "text": "回信",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "mistake 是错误。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "mistake",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听设想中对方的邀请，补全英语动词。",
+      "options": [
+        {
+          "text": "follow",
+          "id": "A"
+        },
+        {
+          "text": "bring",
+          "id": "B"
+        },
+        {
+          "text": "meet",
+          "id": "C"
+        },
+        {
+          "text": "join",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "join 意为加入。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "\"We have made a terrible mistake.\nPlease join us. Please, Gru.\"",
+        "answer": "join",
+        "start_char": 41,
+        "end_char": 45
+      },
+      "clip": {
+        "start_ms": 1713280,
+        "end_ms": 1718800
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听格鲁想象自己的答复，补出他希望成为的身份。",
+      "options": [
+        {
+          "text": "member",
+          "id": "A"
+        },
+        {
+          "text": "teacher",
+          "id": "B"
+        },
+        {
+          "text": "neighbor",
+          "id": "C"
+        },
+        {
+          "text": "driver",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "member 表示团体的一员。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "\"I will be the newest member\nof the Vicious Six!\"",
+        "answer": "member",
+        "start_char": 22,
+        "end_char": 28
+      },
+      "clip": {
+        "start_ms": 1721360,
+        "end_ms": 1725280
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "片段末尾，他要奥托交代哪样东西去了哪里？",
+      "options": [
+        {
+          "text": "地图",
+          "id": "A"
+        },
+        {
+          "text": "那块石头",
+          "id": "B"
+        },
+        {
+          "text": "通知书",
+          "id": "C"
+        },
+        {
+          "text": "护目镜",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他直接问 Otto, where is the stone?。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "We have made a terrible mistake 中，哪一部分构成现在完成时？",
+      "options": [
+        {
+          "text": "a terrible mistake",
+          "id": "A"
+        },
+        {
+          "text": "we have",
+          "id": "B"
+        },
+        {
+          "text": "have made",
+          "id": "C"
+        },
+        {
+          "text": "made a terrible",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "have 加过去分词 made 构成现在完成时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I will be the newest member 在这段对白中指什么？",
+      "options": [
+        {
+          "text": "已经加入且任职多年",
+          "id": "A"
+        },
+        {
+          "text": "是假装过去在团队里",
+          "id": "B"
+        },
+        {
+          "text": "是在描述奥托的身份",
+          "id": "C"
+        },
+        {
+          "text": "是在设想将来加入",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "will be 表示未来；这是格鲁设想的结果。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读“成员”，如不能录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "member 指团体成员。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "member",
+        "lang": "en-US"
+      },
+      "target_text": "member",
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示团体中的一员？",
+      "options": [
+        {
+          "text": "member",
+          "id": "A"
+        },
+        {
+          "text": "meeting",
+          "id": "B"
+        },
+        {
+          "text": "message",
+          "id": "C"
+        },
+        {
+          "text": "mistake",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "member 是组织或团体中的一员。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-438148",
+  "series_id": "film-tmdb438148",
+  "series_title_zh": "小黄人大眼萌：神偷奶爸前传",
+  "series_title_en": "Minions: The Rise of Gru",
+  "episode_number": 7,
+  "segment_start_ms": 1696240,
+  "segment_end_ms": 1756920,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权同版双轨，聚焦格鲁设想归还石头后受邀，却在寻找石头时发现不对劲。夸张犯罪叙事是剧情，不是行为指导；不把角色口语误说用作标准表达。原片绝对时间轴，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "real",
+        "surface": "real",
+        "pos": "adj.",
+        "meaning_zh": "真正的",
+        "cefr": "A1",
+        "ipa": "/riːl/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "worst",
+        "surface": "worst",
+        "pos": "adj.",
+        "meaning_zh": "最坏的；bad 的最高级",
+        "cefr": "A2",
+        "ipa": "/wɜːrst/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "bring",
+        "surface": "bring",
+        "pos": "v.",
+        "meaning_zh": "拿、带；bring back 指带回",
+        "cefr": "A1",
+        "ipa": "/brɪŋ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "terrible",
+        "surface": "terrible",
+        "pos": "adj.",
+        "meaning_zh": "糟糕的、严重的",
+        "cefr": "A2",
+        "ipa": "/ˈterəbəl/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "mistake",
+        "surface": "mistake",
+        "pos": "n.",
+        "meaning_zh": "错误",
+        "cefr": "A2",
+        "ipa": "/mɪˈsteɪk/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "join",
+        "surface": "join",
+        "pos": "v.",
+        "meaning_zh": "加入",
+        "cefr": "A2",
+        "ipa": "/dʒɔɪn/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "member",
+        "surface": "member",
+        "pos": "n.",
+        "meaning_zh": "成员",
+        "cefr": "A2",
+        "ipa": "/ˈmembər/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "need",
+        "surface": "need",
+        "pos": "v.",
+        "meaning_zh": "需要",
+        "cefr": "A1",
+        "ipa": "/niːd/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "bring back",
+        "surface": "bring it back",
+        "school_level": "初中",
+        "explanation_zh": "把某样东西带回；宾格代词 it 放在 bring 和 back 之间。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "make a mistake",
+        "surface": "made a terrible mistake",
+        "school_level": "初中",
+        "explanation_zh": "犯错；terrible 说明错误很严重。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "all I need is",
+        "surface": "all I need is",
+        "school_level": "高中",
+        "explanation_zh": "我现在需要的就只有……；这里聚焦找奥托。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "there you are",
+        "surface": "There you are",
+        "school_level": "初中",
+        "explanation_zh": "找到想找的人时说“原来你在这儿”。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "when 引导将来的时间从句",
+        "surface": "When I bring it back to them",
+        "school_level": "初中",
+        "explanation_zh": "主句说将来会发生什么，但 when 从句这里用一般现在时。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "一般将来时",
+        "surface": "I will be the newest member",
+        "school_level": "初中",
+        "explanation_zh": "用 will be 表达设想中的未来结果。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "surface": "We have made a terrible mistake",
+        "school_level": "初中",
+        "explanation_zh": "过去做错了事，格鲁想象对方现在承认错误。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ]
+  },
+  "task_id": "118a7fbcadc2d27499faf09fd997995aeebd54c727fdaa04650a6e922b054305",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "118a7fbcadc2d27499faf09fd997995aeebd54c727fdaa04650a6e922b054305",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb438148-ep07",
+      "title_zh": "格鲁想归还石头，却发现它不见了",
+      "title_en": "Gru’s Plan Hits a Problem",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "duration_seconds": 5045,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-438148"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgyueoxn.json",
+        "sha256": "f99ab6470817276db136066cc1a47cfba1fd2ce38917872be69212d50f50a643",
+        "count": 1502
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ffkivdjx.json",
+        "sha256": "ea3de690e2ef07c576e2ae6e83b6e54e78d6f5db8df4b45a99553bf9dfe5d000",
+        "count": 1224
+      }
+    }
+  },
+  "source_sha256": "ec45ac753c717993e2c6060bffa9ba30a3378c706969b860c1f96bbd6ea8d4d4"
+}
