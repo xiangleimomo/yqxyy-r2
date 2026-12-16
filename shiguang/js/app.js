@@ -269,7 +269,7 @@ $('#photo-upload').addEventListener('change', async event => {
     const body = new FormData(); body.append('file', blob, 'cover.jpg');
     const { data: sessionData, error: sessionError } = await store.getClient().auth.getSession();
     if (sessionError || !sessionData.session) throw new Error('请先登录一起学英语。');
-    const response = await fetch('/.netlify/functions/shiguang-upload-cover', { method: 'POST', headers: { Authorization: `Bearer ${sessionData.session.access_token}` }, body, signal: AbortSignal.timeout(35000) });
+    const response = await fetch('/.netlify/functions/shiguang-upload-cover', { method: 'POST', headers: { Authorization: `Bearer ${sessionData.session.access_token}`, apikey: (await import('../config.js')).APP_CONFIG.supabasePublishableKey }, body, signal: AbortSignal.timeout(35000) });
     const result = await response.json();
     if (!response.ok || !safeURL(result.url)) throw new Error(result.error || '上传未成功，请重试。');
     if (identity !== (store.currentUser()?.id || null) || editingEntry !== editor || !$('#editor-dialog').open || $('#photo-upload').files?.[0] !== file) return;

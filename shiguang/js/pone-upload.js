@@ -11,7 +11,7 @@ export async function uploadPone(file, onProgress = () => {}) {
   const body = new FormData(); body.append('files[]', file);
   return new Promise((resolve, reject) => {
     const xhr = new XMLHttpRequest();
-    xhr.open('POST', `${APP_CONFIG.supabaseUrl}/functions/v1/pone-upload`);
+    xhr.open('POST', `${APP_CONFIG.supabaseUrl}/functions/v1/shiguang-pone-upload`);
     xhr.setRequestHeader('Authorization', `Bearer ${data.session.access_token}`);
     xhr.setRequestHeader('apikey', APP_CONFIG.supabasePublishableKey);
     xhr.timeout = 140000;
