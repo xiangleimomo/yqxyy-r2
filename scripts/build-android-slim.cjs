@@ -7,7 +7,20 @@ cp.execFileSync(process.execPath,[path.join(root,'scripts/build-static.cjs')],{s
 const dist = path.join(root,'dist');
 const dest = path.join(root,'android/app/src/main/assets/site');
 fs.rmSync(dest,{recursive:true,force:true});
-fs.cpSync(dist,dest,{recursive:true});
+// Runtime allowlist; source-lab is shared core only, not experimental UI.
+fs.mkdirSync(dest,{recursive:true});
+const roots=['index.html','assets','css','js','shiguang'];
+const runtimeExt=/[.](?:html|js|mjs|css|json|png|jpe?g|webp|gif|avif|svg|ico|woff2?|ttf|otf|mp3|m4a|mp4|vtt|srt|wasm|pdf|txt)$/i;
+for(const name of roots){
+  fs.cpSync(path.join(dist,name),path.join(dest,name),{recursive:true,filter:src=>{
+    if(fs.statSync(src).isDirectory())return true;
+    const filename=path.basename(src);
+    return !/[.](?:test|spec)[.]/.test(filename) &&
+      (runtimeExt.test(filename)||/^(?:LICENSE|NOTICE|COPYING)(?:[.]md)?$/i.test(filename)||src.includes(path.sep+'vendor'+path.sep)&&filename==='README.md');
+  }});
+}
+fs.mkdirSync(path.join(dest,'source-lab'),{recursive:true});
+fs.copyFileSync(path.join(dist,'source-lab/core.js'),path.join(dest,'source-lab/core.js'));
 function change(file, pairs){
   const p=path.join(dest,file);let content=fs.readFileSync(p,'utf8');
   for(const [from,to] of pairs){
@@ -105,7 +118,7 @@ function pruneTests(dir){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
     const full=path.join(dir,entry.name);
     if(entry.isDirectory())pruneTests(full);
-    else if(/[.]test[.](?:js|cjs|mjs)$/.test(entry.name)||/^[A-Za-z0-9_-]+[.]md$/.test(entry.name))fs.rmSync(full);
+    else if(/[.]test[.](?:js|cjs|mjs)$/.test(entry.name))fs.rmSync(full);
   }
 }
 pruneTests(dest);
@@ -161,8 +174,22 @@ let cat=fs.readFileSync(catPath,'utf8');
 let start=cat.indexOf(' async function admin(app){');
 if(start<0)throw Error('Admin route changed');
 // The website's full admin implementation stays on GitHub; the APK route is blocked.
-cat=cat.replace(' async function admin(app){',' async function admin(app){ if(window.YQXYYAndroidApp){app.el().textContent="视频精学课程统一由 dot 制作发布；管理请使用网页版。";return;}');
+const adminEnd=cat.indexOf(' return {render,groups,',start);
+if(adminEnd<start)throw Error('Admin function boundary changed');
+cat=cat.slice(0,start)+' async function admin(app){app.el().textContent="视频精学课程统一由 dot 制作发布；管理请使用网页版。";}\n'+cat.slice(adminEnd);
 fs.writeFileSync(catPath,cat);
 cp.execFileSync(process.execPath,['--check',catPath],{stdio:'inherit'});
+
+
+// Remove development entry points and replace oversized announcement icon during CI.
+for(const name of ['index.html','js/mobile-app.js']){
+ const file=path.join(dest,name);let body=fs.readFileSync(file,'utf8');
+ body=body.replace(/<a[^>]*href="\/source-lab\/"[\s\S]*?<\/a>/g,'');
+ if(name==='js/mobile-app.js')body=body.replace(/<a href="#\/video-study\/admin">[^<]*<span>视频精学管理<\/span>›<\/a>/g,'');
+ fs.writeFileSync(file,body);
+ if(name.endsWith('.js'))cp.execFileSync(process.execPath,['--check',file],{stdio:'inherit'});
+}
+const optimizedIcon=process.env.APK_ANNOUNCEMENT_ICON;
+if(optimizedIcon)fs.copyFileSync(optimizedIcon,path.join(dest,'assets/icons/announcements.png'));
 
 console.log('APK-only slim website prepared.');
