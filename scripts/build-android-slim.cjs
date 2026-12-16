@@ -87,10 +87,82 @@ change('index.html', [
 for(const file of ['arcade','js/episode-games.js','js/mobile-games.js','css/mobile-games.css']){
   fs.rmSync(path.join(dest,file),{recursive:true,force:true});
 }
+// Keep the shared provider core, but no experimental pages, test assets or server scripts.
+const sourceCore=fs.readFileSync(path.join(dest,'source-lab/core.js'));
+fs.rmSync(path.join(dest,'source-lab'),{recursive:true,force:true});
+fs.mkdirSync(path.join(dest,'source-lab'),{recursive:true});
+fs.writeFileSync(path.join(dest,'source-lab/core.js'),sourceCore);
+// Retain third-party licensing notices in the distributable.
+for(const name of ['LICENSE','README.md']){
+  const src=path.join(root,'source-lab',name);
+  if(fs.existsSync(src)&&name==='LICENSE')fs.copyFileSync(src,path.join(dest,'source-lab',name));
+}
+for(const dir of ['assets/bili-cc-lab','assets/covers/pdf-reading-test.jpg','assets/subtitles/inside-out-1.en.vtt']){
+  // Do not remove sample cover/subtitle unless reference graph confirms it is unused.
+  if(dir==='assets/bili-cc-lab')fs.rmSync(path.join(dest,dir),{recursive:true,force:true});
+}
+function pruneTests(dir){
+  for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+    const full=path.join(dir,entry.name);
+    if(entry.isDirectory())pruneTests(full);
+    else if(/[.]test[.](?:js|cjs|mjs)$/.test(entry.name)||/^[A-Za-z0-9_-]+[.]md$/.test(entry.name))fs.rmSync(full);
+  }
+}
+pruneTests(dest);
+// Only remove artwork with an exact verified manifest and matching source hash.
+const manifest=process.env.APK_ARTWORK_MANIFEST;
+if(manifest){
+  const crypto=require('node:crypto');
+  const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+  for(const item of JSON.parse(fs.readFileSync(manifest,'utf8'))){
+    if(typeof item.path!=='string'||! /^(assets\/covers\/|shiguang\/assets\/reference\/)/.test(item.path)||
+       item.path.split('/').some(x=>!x||x==='.'||x==='..')||
+       ! /[.](png|jpe?g|webp)$/i.test(item.path)||
+       item.key!=='data/app-assets/v1/'+item.path+'.webp'||!/^[a-f0-9]{64}$/.test(item.sha256))
+      throw new Error('Invalid artwork manifest entry');
+    const file=path.join(dest,item.path);
+    if(sha(fs.readFileSync(file))!==item.source_sha256)throw new Error('Artwork changed since verification: '+item.path);
+    fs.rmSync(file);
+  }
+}
 for(const file of ['js/app.js','index.html']){
   const content=fs.readFileSync(path.join(dest,file),'utf8');
   if(['EpisodeGames','data-go="games"','arcade/index','episode-games.js','mobile-games.js'].some(marker=>content.includes(marker)))
     throw new Error('Residual game entry: '+file);
 }
 cp.execFileSync(process.execPath,['--check',path.join(dest,'js/app.js')],{stdio:'inherit'});
-console.log('APK-only game-free website prepared.');
+
+// Strip Bilibili login and CC buttons and their handlers in the APK snapshot.
+// Keep the HLS runtime subtitle support, imported course subtitles and manual file input.
+const vsHtml=path.join(dest,'assets/video-study/index.html');
+let html=fs.readFileSync(vsHtml,'utf8');
+html=html.replace(/<button id="(?:nativeLogin|nativeLogout|fetchBiliCC|fetchVsub)"[^>]*>[^<]*<\/button>/g,'');
+fs.writeFileSync(vsHtml,html);
+const vsJs=path.join(dest,'assets/video-study/v1-app.js');
+let vs=fs.readFileSync(vsJs,'utf8');
+vs=vs.replace(',nativeLogin=$("nativeLogin")','').replace(',nativeLogout=$("nativeLogout")','');
+vs=vs.replace(/(?:if\(nativeLogin\))?nativeLogin[.]hidden=true;/g,'').replace(/(?:if\(nativeLogout\))?nativeLogout[.]hidden=true;/g,'');
+const loginStart=vs.indexOf('if(nativeBridge){nativeLogin.onclick=');
+const bridgeStart=vs.indexOf('nativeBridge.onmessage=',loginStart);
+if(loginStart<0||bridgeStart<0)throw Error('Native login bridge changed');
+vs=vs.slice(0,loginStart)+'if(nativeBridge){'+vs.slice(bridgeStart);
+const eventStart=vs.indexOf('if(d.event==="login_required")');
+const eventEnd=vs.indexOf('else if(d.event==="source")',eventStart);
+if(eventStart<0||eventEnd<0)throw Error('Native login events changed');
+vs=vs.slice(0,eventStart)+'if(d.event==="guest_mode"){nativeIdentity="游客模式";nativeLabel()}'+vs.slice(eventEnd);
+vs=vs.replace(/^async function (?:fetchBiliSubtitles|fetchVsub)\(\).*\n/gm,'');
+vs=vs.replace('$("fetchBiliCC").onclick=()=>fetchBiliSubtitles().catch(e=>notify(e.message));','').replace('$("fetchVsub").onclick=()=>fetchVsub().catch(e=>notify(e.message));','');
+if(/nativeLogin|nativeLogout|fetchBiliSubtitles|fetchVsub\(/.test(vs))throw Error('Residual Bilibili login or subtitle collector');
+fs.writeFileSync(vsJs,vs);
+cp.execFileSync(process.execPath,['--check',vsJs],{stdio:'inherit'});
+// Video-study content administration belongs to dot or the full website.
+const catPath=path.join(dest,'js/video-study-catalog.js');
+let cat=fs.readFileSync(catPath,'utf8');
+let start=cat.indexOf(' async function admin(app){');
+if(start<0)throw Error('Admin route changed');
+// The website's full admin implementation stays on GitHub; the APK route is blocked.
+cat=cat.replace(' async function admin(app){',' async function admin(app){ if(window.YQXYYAndroidApp){app.el().textContent="视频精学课程统一由 dot 制作发布；管理请使用网页版。";return;}');
+fs.writeFileSync(catPath,cat);
+cp.execFileSync(process.execPath,['--check',catPath],{stdio:'inherit'});
+
+console.log('APK-only slim website prepared.');
