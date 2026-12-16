@@ -1,0 +1,1033 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f71e2fe127fdcba4b56442ef8626cbeb2dc698abfc7071de69a2d497683a6c7c",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p192",
+      "title_zh": "质量守恒定律",
+      "title_en": "The law of conservation of mass",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 277,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=192",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 192
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qtebxlxd.json",
+        "sha256": "5f3b9423d05089ca04288f6debc1df86afac93ac9724ba9bce4d2c8da748dce1",
+        "count": 81
+      },
+      "zh": {
+        "url": "https://u.pone.rs/dsstnybv.json",
+        "sha256": "073bb03880a70879b7090edb44ebdbd7f12a31d6167cdb87a1ff370510ac0e91",
+        "count": 82
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f71e2fe127fdcba4b56442ef8626cbeb2dc698abfc7071de69a2d497683a6c7c",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p192",
+  "source_sha256": "ec8b2870cfe7478dabc6f0ada45b8fa6cd13dde26b9d6824dccada19409ecb0e",
+  "cefr": "B2",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 192,
+  "grammar_reference_version": 1,
+  "reviewNotes": "同篇官方 TED-Ed、BV/P、字幕时轴已核对。字幕标明质量与能量不同、断键需输入能量、净能量来自反应整体，且明示不可模仿点火演示。练习只考原子重新组合和语言，不提供实验操作。",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "atom",
+      "surface": "atoms",
+      "pos": "n.",
+      "type": "word",
+      "meaning_zh": "原子",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "id": "w02",
+      "lemma": "conservation",
+      "surface": "conservation",
+      "pos": "n.",
+      "type": "word",
+      "meaning_zh": "守恒",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "primary_cue_id": "cue_00007"
+    },
+    {
+      "id": "w03",
+      "lemma": "boundary",
+      "surface": "boundary",
+      "pos": "n.",
+      "type": "word",
+      "meaning_zh": "边界",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "primary_cue_id": "cue_00009"
+    },
+    {
+      "id": "w04",
+      "lemma": "molecule",
+      "surface": "molecules",
+      "pos": "n.",
+      "type": "word",
+      "meaning_zh": "分子",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "primary_cue_id": "cue_00018"
+    },
+    {
+      "id": "w05",
+      "lemma": "reshuffle",
+      "surface": "reshuffle",
+      "pos": "v.",
+      "type": "word",
+      "meaning_zh": "重新排列",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "primary_cue_id": "cue_00025"
+    },
+    {
+      "id": "w06",
+      "lemma": "account for",
+      "surface": "accounted for",
+      "pos": "phr.",
+      "type": "phrase",
+      "meaning_zh": "清点后能说清去向",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "primary_cue_id": "cue_00027"
+    },
+    {
+      "id": "w07",
+      "lemma": "reaction",
+      "surface": "reactions",
+      "pos": "n.",
+      "type": "word",
+      "meaning_zh": "反应",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "primary_cue_id": "cue_00046"
+    },
+    {
+      "id": "w08",
+      "lemma": "radiate",
+      "surface": "radiates",
+      "pos": "v.",
+      "type": "word",
+      "meaning_zh": "向外辐射",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "primary_cue_id": "cue_00070"
+    },
+    {
+      "id": "w09",
+      "lemma": "supernova",
+      "surface": "supernova",
+      "pos": "n.",
+      "type": "word",
+      "meaning_zh": "超新星爆发；超新星",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "primary_cue_id": "cue_00071"
+    },
+    {
+      "id": "w10",
+      "lemma": "scatter",
+      "surface": "scattered",
+      "pos": "v.",
+      "type": "word",
+      "meaning_zh": "使散布",
+      "cefr": null,
+      "frequency": "unknown",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "primary_cue_id": "cue_00072"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "explanation_zh": "are accounted for 关注被逐个清点的原子。",
+      "pattern": "主语 + be + 过去分词"
+    },
+    {
+      "point_id": "L3-24",
+      "point_name": "定语从句入门",
+      "curriculum_point_id": "L3-24",
+      "curriculum_point_name": "定语从句入门",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "explanation_zh": "that 从句修饰 boundary。",
+      "pattern": "名词 + that + 从句"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本集四个科学词语与其中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "区分组成单位、边界和化学变化。",
+      "word_ids": [
+        "w01",
+        "w04",
+        "w03",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "atom",
+          "zh": "原子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "molecule",
+          "zh": "分子"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "boundary",
+          "zh": "边界"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "reaction",
+          "zh": "反应"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "用原子重新组成糖的动画里，reshuffle 指什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "重新排列"
+        },
+        {
+          "id": "B",
+          "text": "停止反应"
+        },
+        {
+          "id": "C",
+          "text": "改变原子总数"
+        },
+        {
+          "id": "D",
+          "text": "产生新元素"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "原子换了组合方式，原子数没有因此改变。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00025",
+        "cue_00027"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "our atoms are all accounted for 意味着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "原子完全消失"
+        },
+        {
+          "id": "B",
+          "text": "可以清点出每个原子的去向"
+        },
+        {
+          "id": "C",
+          "text": "只有一个元素保留"
+        },
+        {
+          "id": "D",
+          "text": "原子自己变重"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "account for 在这里表示每一个都能对上。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选这个词在星体段落中的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "聚集"
+        },
+        {
+          "id": "B",
+          "text": "凝结"
+        },
+        {
+          "id": "C",
+          "text": "向外辐射"
+        },
+        {
+          "id": "D",
+          "text": "忽然停止"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "能量从恒星向外传播。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00069",
+        "cue_00070"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "radiate",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听原声：讲者用哪条规律解释变化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "conversion"
+        },
+        {
+          "id": "B",
+          "text": "collection"
+        },
+        {
+          "id": "C",
+          "text": "conservation"
+        },
+        {
+          "id": "D",
+          "text": "connection"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "conservation of mass 是质量守恒。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "To answer that question, we look to\nthe law of conservation of mass.",
+        "answer": "conservation",
+        "start_char": 47,
+        "end_char": 59
+      },
+      "clip": {
+        "start_ms": 18550,
+        "end_ms": 22890
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听原声：讲者用哪个词描述恒星的一次爆发？",
+      "options": [
+        {
+          "id": "A",
+          "text": "supernova"
+        },
+        {
+          "id": "B",
+          "text": "satellite"
+        },
+        {
+          "id": "C",
+          "text": "spectrum"
+        },
+        {
+          "id": "D",
+          "text": "system"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "supernova 指超新星爆发或其对应天体。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Eventually, this star went supernova",
+        "answer": "supernova",
+        "start_char": 27,
+        "end_char": 36
+      },
+      "clip": {
+        "start_ms": 229590,
+        "end_ms": 232100
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Where did these atoms come from in the ___ place?",
+      "options": [
+        {
+          "id": "A",
+          "text": "early"
+        },
+        {
+          "id": "B",
+          "text": "begin"
+        },
+        {
+          "id": "C",
+          "text": "start"
+        },
+        {
+          "id": "D",
+          "text": "first"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "in the first place 指最初。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "a boundary that matter and energy cannot cross 中，that 从句说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "物质是什么"
+        },
+        {
+          "id": "B",
+          "text": "能量有什么形式"
+        },
+        {
+          "id": "C",
+          "text": "边界具有什么特征"
+        },
+        {
+          "id": "D",
+          "text": "宇宙在什么时间诞生"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "that 从句修饰 boundary。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [
+        "L3-24"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "our atoms are all accounted for 的被动结构突出什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "被清点的是所有这些原子"
+        },
+        {
+          "id": "B",
+          "text": "清点的地点"
+        },
+        {
+          "id": "C",
+          "text": "说话人如何计时"
+        },
+        {
+          "id": "D",
+          "text": "结果不必核对"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "句子聚焦原子，不强调谁清点。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读；不能录音时完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "scatter 在这里指使元素向不同方向散布。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "scatter",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "scatter",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "scatter 在本句中表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "使散布"
+        },
+        {
+          "id": "B",
+          "text": "称质量"
+        },
+        {
+          "id": "C",
+          "text": "降低温度"
+        },
+        {
+          "id": "D",
+          "text": "收成一堆"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "元素散布到了太空。"
+    }
+  ],
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "atom",
+        "surface": "atoms",
+        "pos": "n.",
+        "meaning_zh": "原子",
+        "cefr": "B2",
+        "ipa": "/ˈætəm/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "fabric",
+        "surface": "fabric",
+        "pos": "n.",
+        "meaning_zh": "结构；构成事物的基础",
+        "cefr": "C1",
+        "ipa": "/ˈfæbrɪk/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "conservation",
+        "surface": "conservation",
+        "pos": "n.",
+        "meaning_zh": "守恒",
+        "cefr": "C1",
+        "ipa": "/ˌkɒnsəˈveɪʃən/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "isolated",
+        "surface": "isolated",
+        "pos": "adj.",
+        "meaning_zh": "孤立的",
+        "cefr": "B2",
+        "ipa": "/ˈaɪsəleɪtɪd/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "boundary",
+        "surface": "boundary",
+        "pos": "n.",
+        "meaning_zh": "边界",
+        "cefr": "B2",
+        "ipa": "/ˈbaʊndəri/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "matter",
+        "surface": "matter",
+        "pos": "n.",
+        "meaning_zh": "物质",
+        "cefr": "B2",
+        "ipa": "/ˈmætə/",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "hydrogen",
+        "surface": "hydrogen",
+        "pos": "n.",
+        "meaning_zh": "氢",
+        "cefr": "B2",
+        "ipa": "/ˈhaɪdrədʒən/",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "bond",
+        "surface": "bond",
+        "pos": "v.",
+        "meaning_zh": "结合成键",
+        "cefr": "C1",
+        "ipa": "/bɒnd/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "molecule",
+        "surface": "molecules",
+        "pos": "n.",
+        "meaning_zh": "分子",
+        "cefr": "B2",
+        "ipa": "/ˈmɒlɪkjuːl/",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "reshuffle",
+        "surface": "reshuffle",
+        "pos": "v.",
+        "meaning_zh": "重新排列",
+        "cefr": "C1",
+        "ipa": "/riːˈʃʌfəl/",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "account for",
+        "surface": "accounted for",
+        "pos": "phr.",
+        "meaning_zh": "清点后能说清去向",
+        "cefr": "B2",
+        "ipa": "/əˈkaʊnt fə/",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "model",
+        "surface": "model",
+        "pos": "v.",
+        "meaning_zh": "模拟",
+        "cefr": "B2",
+        "ipa": "/ˈmɒdəl/",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "reaction",
+        "surface": "reactions",
+        "pos": "n.",
+        "meaning_zh": "反应",
+        "cefr": "B1",
+        "ipa": "/riˈækʃən/",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "accumulate",
+        "surface": "accumulated",
+        "pos": "v.",
+        "meaning_zh": "积累；逐步聚集",
+        "cefr": "B2",
+        "ipa": "/əˈkjuːmjəleɪt/",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "fuse",
+        "surface": "fused",
+        "pos": "v.",
+        "meaning_zh": "聚合；融合",
+        "cefr": "C1",
+        "ipa": "/fjuːz/",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "astounding",
+        "surface": "astounding",
+        "pos": "adj.",
+        "meaning_zh": "惊人的",
+        "cefr": "C1",
+        "ipa": "/əˈstaʊndɪŋ/",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "equivalent",
+        "surface": "equivalent",
+        "pos": "adj.",
+        "meaning_zh": "等价的",
+        "cefr": "B2",
+        "ipa": "/ɪˈkwɪvələnt/",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "radiate",
+        "surface": "radiates",
+        "pos": "v.",
+        "meaning_zh": "向外辐射",
+        "cefr": "C1",
+        "ipa": "/ˈreɪdieɪt/",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "supernova",
+        "surface": "supernova",
+        "pos": "n.",
+        "meaning_zh": "超新星爆发；超新星",
+        "cefr": "C2",
+        "ipa": "/ˌsuːpəˈnəʊvə/",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "scatter",
+        "surface": "scattered",
+        "pos": "v.",
+        "meaning_zh": "使散布",
+        "cefr": "B2",
+        "ipa": "/ˈskætə/",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "mind you",
+        "surface": "mind you",
+        "school_level": "拓展",
+        "explanation_zh": "口语插入语，提醒听众留意限定。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "we look to",
+        "surface": "we look to",
+        "school_level": "高中",
+        "explanation_zh": "借助某个理论找答案。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "to the best of our knowledge",
+        "surface": "to the best of our knowledge",
+        "school_level": "拓展",
+        "explanation_zh": "就目前所知，给观点留下修正空间。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "bond together",
+        "surface": "bond together",
+        "school_level": "高中",
+        "explanation_zh": "结合形成新结构。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "stuck with what we've got",
+        "surface": "stuck with what we've got",
+        "school_level": "高中",
+        "explanation_zh": "没法新增材料，只能用手头已有的。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "a mind of their own",
+        "surface": "a mind of their own",
+        "school_level": "拓展",
+        "explanation_zh": "拟人化说法，仿佛能自行行动。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "all accounted for",
+        "surface": "all accounted for",
+        "school_level": "高中",
+        "explanation_zh": "每一个原子都有去向，没有遗漏。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "holds true",
+        "surface": "holds true",
+        "school_level": "高中",
+        "explanation_zh": "规律或表述在所讨论条件下成立。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "in the first place",
+        "surface": "in the first place",
+        "school_level": "初中",
+        "explanation_zh": "最初，一开始。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "turn back the clock",
+        "surface": "turn back the clock",
+        "school_level": "初中",
+        "explanation_zh": "比喻回到过去。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "At first glance",
+        "surface": "At first glance",
+        "school_level": "高中",
+        "explanation_zh": "初看时，并不表示结论已确定。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "corresponds to",
+        "surface": "corresponds to",
+        "school_level": "高中",
+        "explanation_zh": "与……相对应；此处是质量差与能量的对应。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "Long story short",
+        "surface": "Long story short",
+        "school_level": "初中",
+        "explanation_zh": "长话短说，用于迅速总结。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what they're made of",
+        "surface": "what they're made of",
+        "school_level": "高中",
+        "explanation_zh": "what 从句作名词成分，表示组成材料。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "that matter and energy cannot cross",
+        "surface": "that matter and energy cannot cross",
+        "school_level": "高中",
+        "explanation_zh": "that 从句修饰 boundary，说明边界的特征。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "neither be created nor destroyed",
+        "surface": "neither be created nor destroyed",
+        "school_level": "高中",
+        "explanation_zh": "neither…nor…连接两个并列的被动动作。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "They've formed",
+        "surface": "They've formed",
+        "school_level": "初中",
+        "explanation_zh": "现在完成时强调新分子已经形成。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "are all accounted for",
+        "surface": "are all accounted for",
+        "school_level": "初中",
+        "explanation_zh": "一般现在时被动，重点是所有对象都能在结果里找到。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "Whatever matter and energy",
+        "surface": "Whatever matter and energy",
+        "school_level": "高中",
+        "explanation_zh": "whatever 引导名词性从句，表示不论是什么物质和能量。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "very slightly more than",
+        "surface": "very slightly more than",
+        "school_level": "高中",
+        "explanation_zh": "slightly 限定比较幅度，只多一点点。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "as Carl Sagan famously told us",
+        "surface": "as Carl Sagan famously told us",
+        "school_level": "拓展",
+        "explanation_zh": "as 从句补充引文来源，不是表原因。",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      }
+    ]
+  }
+}
