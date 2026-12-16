@@ -89,7 +89,7 @@ for(const file of ['arcade','js/episode-games.js','js/mobile-games.js','css/mobi
 }
 for(const file of ['js/app.js','index.html']){
   const content=fs.readFileSync(path.join(dest,file),'utf8');
-  if(/EpisodeGames|data-go="games"|arcade\\/index|episode-games\\.js|mobile-games\\.js/.test(content))
+  if(['EpisodeGames','data-go="games"','arcade/index','episode-games.js','mobile-games.js'].some(marker=>content.includes(marker)))
     throw new Error('Residual game entry: '+file);
 }
 cp.execFileSync(process.execPath,['--check',path.join(dest,'js/app.js')],{stdio:'inherit'});
