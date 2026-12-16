@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb211672-ep06",
+  "title_zh": "庆典还在继续，皇冠却不见了",
+  "title_en": "The Crown Goes Missing During the Celebration",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "rough",
+      "surface": "rough",
+      "pos": "adj.",
+      "meaning_zh": "艰难的；这里描述过去的岁月",
+      "cefr": "B1",
+      "ipa": "/rʌf/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "finally",
+      "surface": "finally",
+      "pos": "adv.",
+      "meaning_zh": "终于",
+      "cefr": "A2",
+      "ipa": "/ˈfaɪnəli/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "proud",
+      "surface": "proud",
+      "pos": "adj.",
+      "meaning_zh": "自豪的",
+      "cefr": "A2",
+      "ipa": "/praʊd/",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "missing",
+      "surface": "missing",
+      "pos": "adj.",
+      "meaning_zh": "不见了的、缺失的",
+      "cefr": "A2",
+      "ipa": "/ˈmɪsɪŋ/",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00004"
+    },
+    {
+      "lemma": "show",
+      "surface": "show",
+      "pos": "n.",
+      "meaning_zh": "表现；Good show 是英式口语称赞",
+      "cefr": "A2",
+      "ipa": "/ʃoʊ/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "crown",
+      "surface": "crown",
+      "pos": "n.",
+      "meaning_zh": "皇冠",
+      "cefr": "B1",
+      "ipa": "/kraʊn/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "lose",
+      "surface": "lost",
+      "pos": "v.",
+      "meaning_zh": "丢失；lost 是过去式及过去分词",
+      "cefr": "A1",
+      "ipa": "/luːz/",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w07",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00008"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L5-02",
+      "point_name": "过去完成时",
+      "pattern": "had never been more proud",
+      "curriculum_point_id": "L5-02",
+      "curriculum_point_name": "过去完成时",
+      "explanation_zh": "had been 用来回顾庆典之前的感受；这句强调以前从未这么自豪。",
+      "cue_ids": [
+        "cue_00003"
+      ]
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "pattern": "She's lost the crown",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "这里 She's = She has，遗失的结果此刻仍然存在。",
+      "cue_ids": [
+        "cue_00008"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将庆典转折里的四个词与含义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词义以本场景为准。",
+      "word_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "rough",
+          "zh": "艰难的；这里描述过去的岁月"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "proud",
+          "zh": "自豪的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "missing",
+          "zh": "不见了的、缺失的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w06",
+          "en": "crown",
+          "zh": "皇冠"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "旁白怎样形容小黄人之前经历的时期？",
+      "options": [
+        {
+          "text": "很艰难",
+          "id": "A"
+        },
+        {
+          "text": "刚开始",
+          "id": "B"
+        },
+        {
+          "text": "一帆风顺",
+          "id": "C"
+        },
+        {
+          "text": "完全没印象",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "rough 在这里形容过去的日子不容易。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "在皇冠不见之前，凯文的情绪如何？",
+      "options": [
+        {
+          "text": "很遗憾",
+          "id": "A"
+        },
+        {
+          "text": "前所未有地自豪",
+          "id": "B"
+        },
+        {
+          "text": "完全不在乎",
+          "id": "C"
+        },
+        {
+          "text": "非常恼火",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "had never been more proud 强调他以前从没这么自豪。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词，选英语里对应的物品。",
+      "options": [
+        {
+          "text": "城堡",
+          "id": "A"
+        },
+        {
+          "text": "礼服",
+          "id": "B"
+        },
+        {
+          "text": "皇冠",
+          "id": "C"
+        },
+        {
+          "text": "地图",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "crown 指皇冠。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crown",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听旁白铺垫转折时的句子，补出缺失的词。",
+      "options": [
+        {
+          "text": "mixing",
+          "id": "A"
+        },
+        {
+          "text": "messing",
+          "id": "B"
+        },
+        {
+          "text": "moving",
+          "id": "C"
+        },
+        {
+          "text": "missing",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "something was missing 表示有什么东西缺失。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But something was missing.",
+        "answer": "missing",
+        "start_char": 18,
+        "end_char": 25
+      },
+      "clip": {
+        "start_ms": 4737689,
+        "end_ms": 4739604
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听女王说丢失了什么，补全名词。",
+      "options": [
+        {
+          "text": "crown",
+          "id": "A"
+        },
+        {
+          "text": "coat",
+          "id": "B"
+        },
+        {
+          "text": "coin",
+          "id": "C"
+        },
+        {
+          "text": "card",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说自己皇冠不见了。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Uh, uh-- [ Gasps ]\nMy crown is gone!",
+        "answer": "crown",
+        "start_char": 22,
+        "end_char": 27
+      },
+      "clip": {
+        "start_ms": 4742476,
+        "end_ms": 4745305
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "things were finally going their way 表示什么？",
+      "options": [
+        {
+          "text": "他们不得不改走另一条路",
+          "id": "A"
+        },
+        {
+          "text": "事情终于朝他们希望的方向发展",
+          "id": "B"
+        },
+        {
+          "text": "他们完全迷路了",
+          "id": "C"
+        },
+        {
+          "text": "他们准备庆典时缺少道具",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "going their way 此处为比喻，表示事情顺利。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "Kevin had never been more proud. 里，哪个部分是过去完成时构成的核心？",
+      "options": [
+        {
+          "text": "been more",
+          "id": "A"
+        },
+        {
+          "text": "never more",
+          "id": "B"
+        },
+        {
+          "text": "had been",
+          "id": "C"
+        },
+        {
+          "text": "proud Kevin",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "had + 过去分词 been，never 放在中间。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L5-02"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "She's lost the crown! 里，She’s 应还原为什么？",
+      "options": [
+        {
+          "text": "She was",
+          "id": "A"
+        },
+        {
+          "text": "She will",
+          "id": "B"
+        },
+        {
+          "text": "She is",
+          "id": "C"
+        },
+        {
+          "text": "She has",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "后面是过去分词 lost，构成现在完成时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听并跟读“自豪的”；不便录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "proud 形容凯文的感受。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "proud",
+        "lang": "en-US"
+      },
+      "target_text": "proud",
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词描述凯文的自豪感？",
+      "options": [
+        {
+          "text": "proud",
+          "id": "A"
+        },
+        {
+          "text": "poor",
+          "id": "B"
+        },
+        {
+          "text": "pure",
+          "id": "C"
+        },
+        {
+          "text": "prior",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "proud 表示自豪。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-211672",
+  "series_id": "film-tmdb211672",
+  "series_title_zh": "小黄人大眼萌",
+  "series_title_en": "Minions",
+  "episode_number": 6,
+  "segment_start_ms": 4726634,
+  "segment_end_ms": 4749745,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权 2015 版小黄人大眼萌原片中英文独立轨。承接第5集授勋，补充庆典中的转折与失物；不收录歌曲，不重做既有第1–5集。以实际绝对时间作教学，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "rough",
+        "surface": "rough",
+        "pos": "adj.",
+        "meaning_zh": "艰难的；这里描述过去的岁月",
+        "cefr": "B1",
+        "ipa": "/rʌf/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "finally",
+        "surface": "finally",
+        "pos": "adv.",
+        "meaning_zh": "终于",
+        "cefr": "A2",
+        "ipa": "/ˈfaɪnəli/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "proud",
+        "surface": "proud",
+        "pos": "adj.",
+        "meaning_zh": "自豪的",
+        "cefr": "A2",
+        "ipa": "/praʊd/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "missing",
+        "surface": "missing",
+        "pos": "adj.",
+        "meaning_zh": "不见了的、缺失的",
+        "cefr": "A2",
+        "ipa": "/ˈmɪsɪŋ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "show",
+        "surface": "show",
+        "pos": "n.",
+        "meaning_zh": "表现；Good show 是英式口语称赞",
+        "cefr": "A2",
+        "ipa": "/ʃoʊ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "crown",
+        "surface": "crown",
+        "pos": "n.",
+        "meaning_zh": "皇冠",
+        "cefr": "B1",
+        "ipa": "/kraʊn/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "lose",
+        "surface": "lost",
+        "pos": "v.",
+        "meaning_zh": "丢失；lost 是过去式及过去分词",
+        "cefr": "A1",
+        "ipa": "/luːz/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "no question",
+        "surface": "no question",
+        "school_level": "初中",
+        "explanation_zh": "这里不是说没有人发问，而是表示毫无疑问。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "go someone’s way",
+        "surface": "going their way",
+        "school_level": "初中",
+        "explanation_zh": "事情顺着心意发展。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "good show",
+        "surface": "good show",
+        "school_level": "拓展",
+        "explanation_zh": "英式口语称赞表现，接近“干得好”。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "be gone",
+        "surface": "is gone",
+        "school_level": "初中",
+        "explanation_zh": "这里指东西不见了。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "过去完成时与 never",
+        "surface": "had never\nbeen more proud",
+        "school_level": "高中",
+        "explanation_zh": "到当时为止他从没这么自豪，强调庆典是此生当时特别自豪的时刻。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "has + 过去分词",
+        "surface": "She's lost the crown",
+        "school_level": "初中",
+        "explanation_zh": "She’s 在此是 She has，lost 是过去分词，强调当下的丢失结果。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  },
+  "task_id": "b8022a9c82a8ab17e3afedd426d5320d343a92c2fa6579a47d9cc5464c326f8b",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "b8022a9c82a8ab17e3afedd426d5320d343a92c2fa6579a47d9cc5464c326f8b",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb211672-ep06",
+      "title_zh": "庆典还在继续，皇冠却不见了",
+      "title_en": "The Crown Goes Missing During the Celebration",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/dr02BdCNAUPVU07aOodwPYv6HCf.jpg",
+      "duration_seconds": 5452,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-211672"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vthlcohy.json",
+        "sha256": "8b07fe45ef41dfecd9f5996073fe478db9a5f46146161ea64810303dc6357803",
+        "count": 1703
+      },
+      "zh": {
+        "url": "https://u.pone.rs/sotdwkot.json",
+        "sha256": "9b30e7e08b101ed99c0f7d1a8d1d9f4aa1d01630bdd18719a8bddb3859f39200",
+        "count": 670
+      }
+    }
+  },
+  "source_sha256": "dde477acefe16b896dc390d615b90368f8a02e3a425ae667e18425e34b2b9b81"
+}
