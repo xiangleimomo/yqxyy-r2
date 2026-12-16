@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb438148-ep10",
+  "title_zh": "格鲁选择留下，狂野之拳愿意教他",
+  "title_en": "Gru Stays and Wild Knuckles Offers to Teach Him",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "run",
+      "surface": "run",
+      "pos": "v.",
+      "meaning_zh": "跑走；在这里有离开的意思",
+      "cefr": "A1",
+      "ipa": "/rʌn/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "favourite",
+      "surface": "favourite",
+      "pos": "adj.",
+      "meaning_zh": "最喜欢的",
+      "cefr": "A1",
+      "ipa": "/ˈfeɪvərɪt/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "let",
+      "surface": "let",
+      "pos": "v.",
+      "meaning_zh": "让、任由",
+      "cefr": "A1",
+      "ipa": "/let/",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "crocodile",
+      "surface": "crocodiles",
+      "pos": "n.",
+      "meaning_zh": "鳄鱼",
+      "cefr": "B1",
+      "ipa": "/ˈkrɑːkədaɪl/",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "watch",
+      "surface": "watch",
+      "pos": "v.",
+      "meaning_zh": "观看",
+      "cefr": "A1",
+      "ipa": "/wɑːtʃ/",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00004"
+    },
+    {
+      "lemma": "great",
+      "surface": "great",
+      "pos": "adj.",
+      "meaning_zh": "出色的、很厉害的",
+      "cefr": "A1",
+      "ipa": "/ɡreɪt/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "ever",
+      "surface": "ever",
+      "pos": "adv.",
+      "meaning_zh": "曾经；此处强调一直以来",
+      "cefr": "A2",
+      "ipa": "/ˈevər/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w07",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "teach",
+      "surface": "teach",
+      "pos": "v.",
+      "meaning_zh": "教",
+      "cefr": "A1",
+      "ipa": "/tiːtʃ/",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w08",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00008"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "pattern": "want me to teach",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "explanation_zh": "want + 宾语 + to do 表示希望某人做某事。",
+      "cue_ids": [
+        "cue_00008"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把对话里的四个词和这里的意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "这些词均有实际台词作为依据。",
+      "word_ids": [
+        "w02",
+        "w03",
+        "w06",
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "favourite",
+          "zh": "最喜欢的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w03",
+          "en": "let",
+          "zh": "让、任由"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "great",
+          "zh": "出色的、很厉害的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "teach",
+          "zh": "教"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "狂野之拳首先注意到格鲁本来可以做什么却没做？",
+      "options": [
+        {
+          "text": "跑走",
+          "id": "A"
+        },
+        {
+          "text": "发出邀请",
+          "id": "B"
+        },
+        {
+          "text": "唱歌",
+          "id": "C"
+        },
+        {
+          "text": "等到第二天",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "You could’ve run, but you didn’t. 说明他本可以走，但留下了。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "格鲁用哪个词说明他对狂野之拳的看法？",
+      "options": [
+        {
+          "text": "陌生人",
+          "id": "A"
+        },
+        {
+          "text": "最喜欢的",
+          "id": "B"
+        },
+        {
+          "text": "最年轻的",
+          "id": "C"
+        },
+        {
+          "text": "最安静的",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "favourite 表示最喜欢的。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听英语词，选它在这里的中文。",
+      "options": [
+        {
+          "text": "跑",
+          "id": "A"
+        },
+        {
+          "text": "听",
+          "id": "B"
+        },
+        {
+          "text": "教",
+          "id": "C"
+        },
+        {
+          "text": "休息",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "teach 意为教。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "teach",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听格鲁解释为什么留下，补足形容词。",
+      "options": [
+        {
+          "text": "famous",
+          "id": "A"
+        },
+        {
+          "text": "fastest",
+          "id": "B"
+        },
+        {
+          "text": "funniest",
+          "id": "C"
+        },
+        {
+          "text": "favourite",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "他再次说这是最喜欢的反派。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I told you, you are\nmy favourite villain in the world.",
+        "answer": "favourite",
+        "start_char": 23,
+        "end_char": 32
+      },
+      "clip": {
+        "start_ms": 3298600,
+        "end_ms": 3302400
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听对方提出教他一些东西时，补全动词。",
+      "options": [
+        {
+          "text": "teach",
+          "id": "A"
+        },
+        {
+          "text": "touch",
+          "id": "B"
+        },
+        {
+          "text": "tell",
+          "id": "C"
+        },
+        {
+          "text": "take",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "这里是教他些东西或经验。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "You want me to teach you\na thing or two?",
+        "answer": "teach",
+        "start_char": 15,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 3318000,
+        "end_ms": 3320320
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "狂野之拳愿意做哪件新事情？",
+      "options": [
+        {
+          "text": "让格鲁去陌生地方",
+          "id": "A"
+        },
+        {
+          "text": "教格鲁一点东西",
+          "id": "B"
+        },
+        {
+          "text": "与格鲁绝交",
+          "id": "C"
+        },
+        {
+          "text": "请格鲁等明年",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "结尾提议教格鲁一些东西。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "You could’ve run, but you didn’t. 说明格鲁实际做了什么？",
+      "options": [
+        {
+          "text": "已经跑走",
+          "id": "A"
+        },
+        {
+          "text": "以后会跑走",
+          "id": "B"
+        },
+        {
+          "text": "没有跑走",
+          "id": "C"
+        },
+        {
+          "text": "不知道是否跑走",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "but you didn’t 直接说明没有离开。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "You want me to teach you 里，谁是教的人？",
+      "options": [
+        {
+          "text": "句中的第一个 you",
+          "id": "A"
+        },
+        {
+          "text": "未提到的人",
+          "id": "B"
+        },
+        {
+          "text": "所有小黄人",
+          "id": "C"
+        },
+        {
+          "text": "说话人 me",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "want me to teach 中 me 是不定式动作的执行者。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读“鳄鱼”；不便录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "crocodile 是单数，片中用了复数 crocodiles。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "crocodile",
+        "lang": "en-US"
+      },
+      "target_text": "crocodile",
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示“鳄鱼”？",
+      "options": [
+        {
+          "text": "crocodile",
+          "id": "A"
+        },
+        {
+          "text": "dolphin",
+          "id": "B"
+        },
+        {
+          "text": "penguin",
+          "id": "C"
+        },
+        {
+          "text": "turtle",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "crocodile 指鳄鱼。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-438148",
+  "series_id": "film-tmdb438148",
+  "series_title_zh": "小黄人大眼萌：神偷奶爸前传",
+  "series_title_en": "Minions: The Rise of Gru",
+  "episode_number": 10,
+  "segment_start_ms": 3295520,
+  "segment_end_ms": 3322760,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权同版正片双轨。聚焦互信转折：格鲁留下帮助，狂野之拳愿意教他。只学对话的情感、提议和语法，不收录实际动作机制作为教学。绝对时间轴，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "run",
+        "surface": "run",
+        "pos": "v.",
+        "meaning_zh": "跑走；在这里有离开的意思",
+        "cefr": "A1",
+        "ipa": "/rʌn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "favourite",
+        "surface": "favourite",
+        "pos": "adj.",
+        "meaning_zh": "最喜欢的",
+        "cefr": "A1",
+        "ipa": "/ˈfeɪvərɪt/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "let",
+        "surface": "let",
+        "pos": "v.",
+        "meaning_zh": "让、任由",
+        "cefr": "A1",
+        "ipa": "/let/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "crocodile",
+        "surface": "crocodiles",
+        "pos": "n.",
+        "meaning_zh": "鳄鱼",
+        "cefr": "B1",
+        "ipa": "/ˈkrɑːkədaɪl/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "watch",
+        "surface": "watch",
+        "pos": "v.",
+        "meaning_zh": "观看",
+        "cefr": "A1",
+        "ipa": "/wɑːtʃ/",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "great",
+        "surface": "great",
+        "pos": "adj.",
+        "meaning_zh": "出色的、很厉害的",
+        "cefr": "A1",
+        "ipa": "/ɡreɪt/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "ever",
+        "surface": "ever",
+        "pos": "adv.",
+        "meaning_zh": "曾经；此处强调一直以来",
+        "cefr": "A2",
+        "ipa": "/ˈevər/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "teach",
+        "surface": "teach",
+        "pos": "v.",
+        "meaning_zh": "教",
+        "cefr": "A1",
+        "ipa": "/tiːtʃ/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "could have run",
+        "surface": "could've run",
+        "school_level": "高中",
+        "explanation_zh": "本来可以跑走，却并没有这样做。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "even though",
+        "surface": "Even though",
+        "school_level": "初中",
+        "explanation_zh": "尽管；引出与前一句意思有反差的补充。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "a thing or two",
+        "surface": "a thing or two",
+        "school_level": "初中",
+        "explanation_zh": "口语中指一些有用的事或经验，不强调恰好一两件。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "could have + 过去分词",
+        "surface": "You could've run",
+        "school_level": "高中",
+        "explanation_zh": "这里表示曾有机会离开；后面的 but you didn’t 指出没有那么做。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "want + 人 + to do",
+        "surface": "want me to teach",
+        "school_level": "初中",
+        "explanation_zh": "me 是 teach 的执行者。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  },
+  "task_id": "c517f1486b2de3acce4b9623fecd923df1096bcc57e4f34859b093470757fbb3",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "c517f1486b2de3acce4b9623fecd923df1096bcc57e4f34859b093470757fbb3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb438148-ep10",
+      "title_zh": "格鲁选择留下，狂野之拳愿意教他",
+      "title_en": "Gru Stays and Wild Knuckles Offers to Teach Him",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "duration_seconds": 5045,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-438148"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgyueoxn.json",
+        "sha256": "f99ab6470817276db136066cc1a47cfba1fd2ce38917872be69212d50f50a643",
+        "count": 1502
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ffkivdjx.json",
+        "sha256": "ea3de690e2ef07c576e2ae6e83b6e54e78d6f5db8df4b45a99553bf9dfe5d000",
+        "count": 1224
+      }
+    }
+  },
+  "source_sha256": "aea844373010f7490c828df478f2db65c1d168119b6d4ec7dfe17a5760936afe"
+}
