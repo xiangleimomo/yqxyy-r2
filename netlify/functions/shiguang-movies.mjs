@@ -6,7 +6,7 @@ function movie(data, type = 'movie') {
   const poster = typeof data.poster_path === 'string' && /^\/[\w.-]+$/.test(data.poster_path) ? `https://image.tmdb.org/t/p/w500${data.poster_path}` : '';
   return { id: data.id, title: String((series ? data.name : data.title) || (series ? data.original_name : data.original_title) || '').slice(0, 160), original_title: String((series ? data.original_name : data.original_title) || '').slice(0, 160), release_date: /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : '', poster, source: `https://www.themoviedb.org/${type}/${data.id}`, director: credits.map(person => person.name).join(' / ').slice(0, 120), ...(series && Number.isInteger(data.number_of_episodes) && data.number_of_episodes >= 0 && data.number_of_episodes <= 100000 ? { episodes: data.number_of_episodes } : {}) };
 }
-export async function handleMovieRequest(request, { token = process.env.TMDB_API_READ_TOKEN, fetcher = fetch } = {}) {
+export async function handleMovieRequest(request, { token = (process.env.TMDB_READ_ACCESS_TOKEN || process.env.TMDB_API_READ_TOKEN), fetcher = fetch } = {}) {
   const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
   if (request.method !== 'GET') return json({ error: '仅支持搜索请求。' }, 405);
   const params = new URL(request.url).searchParams;
