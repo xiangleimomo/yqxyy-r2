@@ -247,6 +247,12 @@ public class MainActivity extends Activity {
                 if(movieHandoff!=null)movieHandoff.observe(request);
                 // Serve course catalogue and media straight from public R2,
                 // preserving same-origin URLs for the bundled Android website.
+                String artworkPath = request.getUrl().getPath();
+                if (artworkPath != null &&
+                    (artworkPath.startsWith("/assets/covers/") || artworkPath.startsWith("/shiguang/assets/reference/"))) {
+                    WebResourceResponse localArtwork = bundledWebsiteFile(request);
+                    if (localArtwork != null) return localArtwork;
+                }
                 WebResourceResponse directR2 = R2PublicDataProxy.intercept(
                     request, Uri.parse(BuildConfig.APP_URL).getHost(), r2DiskCache);
                 if (directR2 != null) return directR2;
