@@ -27,6 +27,20 @@ android {
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
   }
+  // Experimental size-optimized APK; leaves the official debug build unchanged.
+  buildTypes {
+    slim {
+      initWith release
+      matchingFallbacks = ['release']
+      signingConfig signingConfigs.debug
+      debuggable false
+      minifyEnabled true
+      shrinkResources true
+      proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+          rootProject.file('pure-engine/proguard-rules.pro'),
+          file('proguard-slim.pro')
+    }
+  }
   buildFeatures { buildConfig true; compose true }
   composeOptions { kotlinCompilerExtensionVersion '1.5.11' }
   compileOptions {
