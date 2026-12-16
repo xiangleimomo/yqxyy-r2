@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb438148-ep12",
+  "title_zh": "格鲁懂得了，重要的事不能独自完成",
+  "title_en": "Gru Learns What Matters",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "together",
+      "surface": "together",
+      "pos": "adv.",
+      "meaning_zh": "在一起",
+      "cefr": "A1",
+      "ipa": "/təˈɡeðər/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "grateful",
+      "surface": "grateful",
+      "pos": "adj.",
+      "meaning_zh": "感激的",
+      "cefr": "B1",
+      "ipa": "/ˈɡreɪtfəl/",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "grow",
+      "surface": "grow",
+      "pos": "v.",
+      "meaning_zh": "长；grow up 指长大",
+      "cefr": "A1",
+      "ipa": "/ɡroʊ/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "proud",
+      "surface": "proud",
+      "pos": "adj.",
+      "meaning_zh": "自豪的",
+      "cefr": "A2",
+      "ipa": "/praʊd/",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00011"
+    },
+    {
+      "lemma": "matter",
+      "surface": "matters",
+      "pos": "v.",
+      "meaning_zh": "重要、有关系",
+      "cefr": "B1",
+      "ipa": "/ˈmætər/",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00013"
+    },
+    {
+      "lemma": "alone",
+      "surface": "alone",
+      "pos": "adv.",
+      "meaning_zh": "独自地",
+      "cefr": "A2",
+      "ipa": "/əˈloʊn/",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00013"
+    },
+    {
+      "lemma": "tribe",
+      "surface": "tribe",
+      "pos": "n.",
+      "meaning_zh": "部落；此处比喻认同、支持自己的伙伴",
+      "cefr": "B2",
+      "ipa": "/traɪb/",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w07",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00014"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "pattern": "the time we did have",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "explanation_zh": "肯定句中的 did 用于强调：虽然时间不多，但确实有过相处。",
+      "cue_ids": [
+        "cue_00003"
+      ]
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "pattern": "I'm going to make you proud",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "explanation_zh": "be going to 表示说话者打算将来做某事。",
+      "cue_ids": [
+        "cue_00011"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把格鲁总结时用到的四个词和意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词义按实际告别对白。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "grateful",
+          "zh": "感激的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "proud",
+          "zh": "自豪的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "alone",
+          "zh": "独自地"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "tribe",
+          "zh": "部落；此处比喻认同、支持自己的伙伴"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "格鲁对与狂野之拳相处的时间抱有什么感受？",
+      "options": [
+        {
+          "text": "感激",
+          "id": "A"
+        },
+        {
+          "text": "失望",
+          "id": "B"
+        },
+        {
+          "text": "无聊",
+          "id": "C"
+        },
+        {
+          "text": "后悔",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "他明确说自己很感激那些相处的时间。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "You can't do anything alone. 强调他学到了什么？",
+      "options": [
+        {
+          "text": "做事永远要抢先",
+          "id": "A"
+        },
+        {
+          "text": "重要的事要和伙伴一起做",
+          "id": "B"
+        },
+        {
+          "text": "一个人比团队有效率",
+          "id": "C"
+        },
+        {
+          "text": "长大以后不用求助",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "alone 是独自；此处在强调伙伴的重要。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词，选这个词在本段的意思。",
+      "options": [
+        {
+          "text": "孤单的",
+          "id": "A"
+        },
+        {
+          "text": "自豪的",
+          "id": "B"
+        },
+        {
+          "text": "感激的",
+          "id": "C"
+        },
+        {
+          "text": "惊讶的",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "grateful 表示感激。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "grateful",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听格鲁说自己想让对方怎样，补上形容词。",
+      "options": [
+        {
+          "text": "prone",
+          "id": "A"
+        },
+        {
+          "text": "pretty",
+          "id": "B"
+        },
+        {
+          "text": "present",
+          "id": "C"
+        },
+        {
+          "text": "proud",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "make you proud 指让你自豪。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But I'm going to make you proud.",
+        "answer": "proud",
+        "start_char": 26,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 4473480,
+        "end_ms": 4475840
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听他总结无法怎样完成事情，补全末尾。",
+      "options": [
+        {
+          "text": "alone",
+          "id": "A"
+        },
+        {
+          "text": "along",
+          "id": "B"
+        },
+        {
+          "text": "aloud",
+          "id": "C"
+        },
+        {
+          "text": "ahead",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "alone 表示独自完成。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Because YOU taught me what matters.\nYou can't do anything alone.",
+        "answer": "alone",
+        "start_char": 58,
+        "end_char": 63
+      },
+      "clip": {
+        "start_ms": 4481120,
+        "end_ms": 4486440
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Find your tribe. 在这段里不是让人真的去找一个部落，而是劝人 ______。",
+      "options": [
+        {
+          "text": "收集一张地图",
+          "id": "A"
+        },
+        {
+          "text": "找到并珍惜自己的伙伴",
+          "id": "B"
+        },
+        {
+          "text": "远离认识的人",
+          "id": "C"
+        },
+        {
+          "text": "永远不改变计划",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "tribe 在这里比喻支持你的同伴；接着他说不要让他们离去。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00013",
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "the time we did have 里的 did 为什么留在肯定句里？",
+      "options": [
+        {
+          "text": "改为提问",
+          "id": "A"
+        },
+        {
+          "text": "表示否定",
+          "id": "B"
+        },
+        {
+          "text": "强调那些时间确实存在",
+          "id": "C"
+        },
+        {
+          "text": "标明每天发生",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "did 作强调，与“相处不多”对比。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "I'm going to make you proud. 表示什么？",
+      "options": [
+        {
+          "text": "早已经让对方很自豪",
+          "id": "A"
+        },
+        {
+          "text": "正在向对方提问",
+          "id": "B"
+        },
+        {
+          "text": "要求对方先道歉",
+          "id": "C"
+        },
+        {
+          "text": "表示自己将来打算努力做到",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "be going to 表达将来的打算。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听并跟读“与他人一起”。不便录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "together 表示一起。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "together",
+        "lang": "en-US"
+      },
+      "target_text": "together",
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪个词表示“在一起”？",
+      "options": [
+        {
+          "text": "together",
+          "id": "A"
+        },
+        {
+          "text": "terrible",
+          "id": "B"
+        },
+        {
+          "text": "towards",
+          "id": "C"
+        },
+        {
+          "text": "tomorrow",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "together 指在一起。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-438148",
+  "series_id": "film-tmdb438148",
+  "series_title_zh": "小黄人大眼萌：神偷奶爸前传",
+  "series_title_en": "Minions: The Rise of Gru",
+  "episode_number": 12,
+  "segment_start_ms": 4440520,
+  "segment_end_ms": 4493880,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权同版正片独立双轨。聚焦格鲁回想相处、表达感谢、总结珍惜伙伴；保留角色的虚构叙事语境，不把片尾歌曲或中文独有歌词作为教学内容。原片绝对时间，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "together",
+        "surface": "together",
+        "pos": "adv.",
+        "meaning_zh": "在一起",
+        "cefr": "A1",
+        "ipa": "/təˈɡeðər/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "grateful",
+        "surface": "grateful",
+        "pos": "adj.",
+        "meaning_zh": "感激的",
+        "cefr": "B1",
+        "ipa": "/ˈɡreɪtfəl/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "grow",
+        "surface": "grow",
+        "pos": "v.",
+        "meaning_zh": "长；grow up 指长大",
+        "cefr": "A1",
+        "ipa": "/ɡroʊ/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "proud",
+        "surface": "proud",
+        "pos": "adj.",
+        "meaning_zh": "自豪的",
+        "cefr": "A2",
+        "ipa": "/praʊd/",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "matter",
+        "surface": "matters",
+        "pos": "v.",
+        "meaning_zh": "重要、有关系",
+        "cefr": "B1",
+        "ipa": "/ˈmætər/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "alone",
+        "surface": "alone",
+        "pos": "adv.",
+        "meaning_zh": "独自地",
+        "cefr": "A2",
+        "ipa": "/əˈloʊn/",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "tribe",
+        "surface": "tribe",
+        "pos": "n.",
+        "meaning_zh": "部落；此处比喻认同、支持自己的伙伴",
+        "cefr": "B2",
+        "ipa": "/traɪb/",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "grateful for",
+        "surface": "grateful for",
+        "school_level": "初中",
+        "explanation_zh": "为某人或经历而感激；此处是感激相处时间。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "grow up",
+        "surface": "grow up",
+        "school_level": "小学",
+        "explanation_zh": "长大。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "make someone proud",
+        "surface": "make you proud",
+        "school_level": "初中",
+        "explanation_zh": "让某人为你感到骄傲。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "what matters",
+        "surface": "what matters",
+        "school_level": "高中",
+        "explanation_zh": "表示“真正重要的事”；当作 taught me 的内容。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "let someone go",
+        "surface": "let them go",
+        "school_level": "初中",
+        "explanation_zh": "字面是放某人离开；这里提醒不要失去自己的伙伴。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "助动词 did 强调肯定句",
+        "surface": "the time we did have",
+        "school_level": "高中",
+        "explanation_zh": "强调确实有过的相处时间，与前面说时间不多形成对照。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "现在完成进行时",
+        "surface": "I've been thinking about",
+        "school_level": "高中",
+        "explanation_zh": "表示从此前一直在想，直到说话时仍在考虑。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "be going to 表示打算",
+        "surface": "I'm going to make you proud",
+        "school_level": "初中",
+        "explanation_zh": "说明格鲁打算努力让对方感到骄傲。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "并列的祈使表达",
+        "surface": "Find your tribe,\nand never, ever let them go.",
+        "school_level": "高中",
+        "explanation_zh": "先劝人找到伙伴，再以 never, ever 强调不要失去他们。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      }
+    ]
+  },
+  "task_id": "5aeaf55f02545eeb69416a275e0491e23446bc320496d1d71317d5b577f86686",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "5aeaf55f02545eeb69416a275e0491e23446bc320496d1d71317d5b577f86686",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb438148-ep12",
+      "title_zh": "格鲁懂得了，重要的事不能独自完成",
+      "title_en": "Gru Learns What Matters",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "duration_seconds": 5045,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-438148"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgyueoxn.json",
+        "sha256": "f99ab6470817276db136066cc1a47cfba1fd2ce38917872be69212d50f50a643",
+        "count": 1502
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ffkivdjx.json",
+        "sha256": "ea3de690e2ef07c576e2ae6e83b6e54e78d6f5db8df4b45a99553bf9dfe5d000",
+        "count": 1224
+      }
+    }
+  },
+  "source_sha256": "316ca695d89e9e131c64d5e6607a65b279c2b5ceb259182eda9ac5798cf70e6e"
+}
