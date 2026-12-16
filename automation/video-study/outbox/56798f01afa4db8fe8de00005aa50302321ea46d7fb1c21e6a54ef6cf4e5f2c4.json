@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb438148-ep02",
+  "title_zh": "拿到石头后，队伍换了头领",
+  "title_en": "The Stone Changes Hands",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "stone",
+      "surface": "stone",
+      "pos": "n.",
+      "meaning_zh": "石头；片中特指他们在争夺的十二生肖石",
+      "cefr": "A2",
+      "ipa": "/stoʊn/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "over",
+      "surface": "over",
+      "pos": "adj.",
+      "meaning_zh": "结束了；此处作表语",
+      "cefr": "A2",
+      "ipa": "/ˈoʊvər/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "group",
+      "surface": "group",
+      "pos": "n.",
+      "meaning_zh": "小组、团体",
+      "cefr": "A1",
+      "ipa": "/ɡruːp/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "team",
+      "surface": "team",
+      "pos": "n.",
+      "meaning_zh": "团队；一起完成事情的人",
+      "cefr": "A1",
+      "ipa": "/tiːm/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "loyalty",
+      "surface": "loyalty",
+      "pos": "n.",
+      "meaning_zh": "忠诚；这里指不背叛同伴",
+      "cefr": "B2",
+      "ipa": "/ˈlɔɪəlti/",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "generation",
+      "surface": "generation",
+      "pos": "n.",
+      "meaning_zh": "一代人；这里指下一代",
+      "cefr": "B1",
+      "ipa": "/ˌdʒenəˈreɪʃən/",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00008"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "pattern": "I started this group!",
+      "explanation_zh": "started 表示过去已发生的动作；说话人指出自己当初组建了团队。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "把这段对白里的四个词和中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "四个词都来自争执时的实际对白。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "stone",
+          "zh": "石头；片中特指他们在争夺的十二生肖石"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "over",
+          "zh": "结束了；此处作表语"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "group",
+          "zh": "小组、团体"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "team",
+          "zh": "团队；一起完成事情的人"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "角色说 I got the stone!，他刚拿到什么？",
+      "options": [
+        {
+          "text": "一块石头",
+          "id": "A"
+        },
+        {
+          "text": "一个箱子",
+          "id": "B"
+        },
+        {
+          "text": "一份名册",
+          "id": "C"
+        },
+        {
+          "text": "一件外套",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "stone 意为石头；片中指十二生肖石。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "有人说团伙有了新的 head honcho，他指什么变化？",
+      "options": [
+        {
+          "text": "搬到了新的地方",
+          "id": "A"
+        },
+        {
+          "text": "换了一个领导人",
+          "id": "B"
+        },
+        {
+          "text": "得到一个新名字",
+          "id": "C"
+        },
+        {
+          "text": "多了一件新道具",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "head honcho 是非正式的“头儿、领头人”。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听系统读词，选该词对应的含义。",
+      "options": [
+        {
+          "text": "计划",
+          "id": "A"
+        },
+        {
+          "text": "力量",
+          "id": "B"
+        },
+        {
+          "text": "忠诚",
+          "id": "C"
+        },
+        {
+          "text": "未来",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "loyalty 指忠诚；质问的是同伴有没有背叛。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "loyalty",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听老队长抗议的片段，补全他提到的对象。",
+      "options": [
+        {
+          "text": "room",
+          "id": "A"
+        },
+        {
+          "text": "road",
+          "id": "B"
+        },
+        {
+          "text": "rule",
+          "id": "C"
+        },
+        {
+          "text": "group",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "group 指由他组建的团体。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Whoa! Hold on! I started this group!",
+        "answer": "group",
+        "start_char": 30,
+        "end_char": 35
+      },
+      "clip": {
+        "start_ms": 367360,
+        "end_ms": 370280
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听队长质问大家时的话，补全关键词。",
+      "options": [
+        {
+          "text": "loyalty",
+          "id": "A"
+        },
+        {
+          "text": "luck",
+          "id": "B"
+        },
+        {
+          "text": "limit",
+          "id": "C"
+        },
+        {
+          "text": "leader",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "角色质问的是对方的忠诚，而不是运气。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We're a team! Where's your loyalty?",
+        "answer": "loyalty",
+        "start_char": 27,
+        "end_char": 34
+      },
+      "clip": {
+        "start_ms": 370400,
+        "end_ms": 373280
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "选一个合适的说法填空：她认为团伙里根本没有这种事。There is _____.",
+      "options": [
+        {
+          "text": "the only choice",
+          "id": "A"
+        },
+        {
+          "text": "no such thing",
+          "id": "B"
+        },
+        {
+          "text": "another room",
+          "id": "C"
+        },
+        {
+          "text": "an empty bag",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "no such thing 表示不存在那样的事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "哪种形式说明“组建团伙”是说话人过去做过的事？",
+      "options": [
+        {
+          "text": "starting",
+          "id": "A"
+        },
+        {
+          "text": "starts",
+          "id": "B"
+        },
+        {
+          "text": "started",
+          "id": "C"
+        },
+        {
+          "text": "start",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "started 是 start 的过去式，说的是先前发生的事。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "It's time for the next generation! 在这里是什么意思？",
+      "options": [
+        {
+          "text": "马上要下雨了",
+          "id": "A"
+        },
+        {
+          "text": "大家应该回家了",
+          "id": "B"
+        },
+        {
+          "text": "需要再等一会儿",
+          "id": "C"
+        },
+        {
+          "text": "到下一代接手的时候了",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "It’s time for + 名词短语，表示某件事或某些人的时机到了。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读英语里表示“一代人”的词。不能录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "generation 指一代人。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "generation",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "generation",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "哪一个词表示“一代人”？",
+      "options": [
+        {
+          "text": "generation",
+          "id": "A"
+        },
+        {
+          "text": "collection",
+          "id": "B"
+        },
+        {
+          "text": "connection",
+          "id": "C"
+        },
+        {
+          "text": "solution",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "generation 的含义是一代人。",
+      "word_ids": [],
+      "cue_ids": [],
+      "grammar_point_ids": []
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-438148",
+  "series_id": "film-tmdb438148",
+  "series_title_zh": "小黄人大眼萌：神偷奶爸前传",
+  "series_title_en": "Minions: The Rise of Gru",
+  "episode_number": 2,
+  "segment_start_ms": 356040,
+  "segment_end_ms": 380400,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权 2022 版正片独立英中对白轨；承接序章寻找十二生肖石，聚焦得到石头之后的团队争执。原片绝对时间，不教学动作或音乐歌词；未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "stone",
+        "surface": "stone",
+        "pos": "n.",
+        "meaning_zh": "石头；片中特指他们在争夺的十二生肖石",
+        "cefr": "A2",
+        "ipa": "/stoʊn/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "over",
+        "surface": "over",
+        "pos": "adj.",
+        "meaning_zh": "结束了；此处作表语",
+        "cefr": "A2",
+        "ipa": "/ˈoʊvər/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "group",
+        "surface": "group",
+        "pos": "n.",
+        "meaning_zh": "小组、团体",
+        "cefr": "A1",
+        "ipa": "/ɡruːp/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "team",
+        "surface": "team",
+        "pos": "n.",
+        "meaning_zh": "团队；一起完成事情的人",
+        "cefr": "A1",
+        "ipa": "/tiːm/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "loyalty",
+        "surface": "loyalty",
+        "pos": "n.",
+        "meaning_zh": "忠诚；这里指不背叛同伴",
+        "cefr": "B2",
+        "ipa": "/ˈlɔɪəlti/",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "generation",
+        "surface": "generation",
+        "pos": "n.",
+        "meaning_zh": "一代人；这里指下一代",
+        "cefr": "B1",
+        "ipa": "/ˌdʒenəˈreɪʃən/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "head honcho",
+        "surface": "head honcho",
+        "school_level": "拓展",
+        "explanation_zh": "非正式地指领头的人，语气俏皮。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "hold on",
+        "surface": "Hold on",
+        "school_level": "初中",
+        "explanation_zh": "这里并非让人抓住东西，而是打断对方，说“等等”。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "no such thing",
+        "surface": "no such thing",
+        "school_level": "高中",
+        "explanation_zh": "这里说对方所提的忠诚在他们这个团伙里并不存在。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "the next generation",
+        "surface": "the next generation",
+        "school_level": "初中",
+        "explanation_zh": "下一代；片中指自称要接手的新人。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "一般过去时",
+        "surface": "I started this group!",
+        "school_level": "初中",
+        "explanation_zh": "started 表示过去已发生的动作；说话人指出自己当初组建了团队。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "There is 表示存在",
+        "surface": "There's no such thing.",
+        "school_level": "初中",
+        "explanation_zh": "There’s 是 There is；no such thing 表示没有那样的事。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "It is time for + 名词",
+        "surface": "It's time for the next generation!",
+        "school_level": "初中",
+        "explanation_zh": "for 后接名词短语，表示到了下一代接手的时机。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      }
+    ]
+  },
+  "task_id": "56798f01afa4db8fe8de00005aa50302321ea46d7fb1c21e6a54ef6cf4e5f2c4",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "56798f01afa4db8fe8de00005aa50302321ea46d7fb1c21e6a54ef6cf4e5f2c4",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb438148-ep02",
+      "title_zh": "拿到石头后，队伍换了头领",
+      "title_en": "The Stone Changes Hands",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "duration_seconds": 5045,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-438148"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgyueoxn.json",
+        "sha256": "f99ab6470817276db136066cc1a47cfba1fd2ce38917872be69212d50f50a643",
+        "count": 1502
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ffkivdjx.json",
+        "sha256": "ea3de690e2ef07c576e2ae6e83b6e54e78d6f5db8df4b45a99553bf9dfe5d000",
+        "count": 1224
+      }
+    }
+  },
+  "source_sha256": "9ba6718f1dccaa22c901448e56eb6801dbda0dd24b80aff616dc7db07dfe68ec"
+}
