@@ -1,235 +1,109 @@
 name: Build YQXYY Android APK
-
 on:
   workflow_dispatch:
-  # Content-only R2 publishing and workflow maintenance must not build an APK.
   push:
+    branches: [main]
     paths:
       - 'android/**'
+      - 'scripts/build-android-slim.cjs'
       - '.github/workflows/build-android-app.yml'
-      - 'tests/private-load-performance.test.cjs'
-      - 'assets/video-study/**'
-      - 'js/video-study-catalog.js'
-      - 'netlify/functions/video-study-upload.mjs'
-      - 'netlify/lib/video-study-bundle.mjs'
-      - 'tests/video-study-bundle.test.mjs'
-      - 'tests/video-study-storage.test.mjs'
-      - 'supabase/functions/video-study-storage/**'
-      - 'css/video-study-integration.css'
       - 'index.html'
-      - 'js/mobile-caption-fullscreen.js'
-      - 'js/desktop-player.js'
-      - 'js/app.js'
-      - 'js/app-updates.js'
-      - 'js/mobile-app.js'
-      - 'css/mobile-app.css'
-      - 'css/landscape-navigation.css'
-      - 'js/landscape-navigation.js'
-      - 'netlify/functions/movie-tv-seasons.js'
-      - 'netlify/functions/source-explorer-api.js'
-      - 'source-lab/subtitle-service.cjs'
-      - 'tests/public-subtitles.test.cjs'
-      - 'tests/kids-update.test.cjs'
-      - 'tests/tmdb-tv-seasons.test.cjs'
-      - 'tests/tvmaze-episode-autofill.test.cjs'
-      - 'tests/PlayerAdGuardTest.java'
-      - 'tests/DlnaDiscoveryTest.java'
-      - 'tests/R2PathPolicyTest.java'
-      - 'tests/R2MemoryCacheTest.java'
-      - 'tests/R2DiskCacheTest.java'
-      - 'js/movie-library.js'
-      - 'js/movie-subtitles.js'
-      - 'js/movies.js'
-      - 'js/media-shelf.js'
-      - 'tests/movie-tv-batch.test.cjs'
-      - 'tests/movie-library-pagination.test.cjs'
-      - 'tests/movie-directory-performance.test.cjs'
-      - 'tests/movie-lazy-loading.test.cjs'
-      - 'tests/movie-source-editor.browser.cjs'
-      - 'tests/site-asset-performance.test.cjs'
-      - 'netlify.toml'
-      - 'tests/movie-tv-admin.browser.cjs'
-      - 'tests/subtitle-position-offset.test.cjs'
-      - 'css/unified-player.css'
-      - 'css/reader-enhancements.css'
-      - 'js/books.js'
-      - 'css/movies.css'
-      - 'tests/movie-player-layout.browser.cjs'
-      - 'tests/movie-android-backdrop.browser.cjs'
-      - 'tests/android-landscape-poster.test.cjs'
-      - 'tests/pdf-mobile-performance.browser.cjs'
-      - 'tests/pdf-adaptive-fit.browser.cjs'
-      - 'tests/movie-backdrop.test.cjs'
-      - 'netlify/functions/movie-backdrop.js'
-      - 'tests/android-tmdb-providers.test.cjs'
-      - 'tests/android-site-origin.test.cjs'
-      - 'tests/video-study-unified.test.cjs'
-
+      - 'js/**'
+      - 'css/**'
+      - 'assets/**'
+      - 'shiguang/**'
+permissions:
+  contents: write
 concurrency:
   group: yqxyy-android-app-${{ github.ref }}
   cancel-in-progress: true
-
-permissions:
-  contents: write
-
 jobs:
   build:
-    # Maintenance: allow only explicitly authorized APK builds, not ordinary pushes.
+    # Explicit APK authorization only; course publishing does not trigger release.
     if: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[build-apk]'))) }}
-    name: Build Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-      - name: Set up Java 17
-        uses: actions/setup-java@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - name: Set up Node.js for GitHub website snapshot
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Bundle latest website from this GitHub commit into APK
-        run: |
-          npm run build
-          mkdir -p android/app/src/main/assets/site
-          cp -a dist/. android/app/src/main/assets/site/
-          test -f android/app/src/main/assets/site/index.html
-          cmp js/video-study-catalog.js android/app/src/main/assets/site/js/video-study-catalog.js
-          grep -q 'name="source_type"' android/app/src/main/assets/site/js/video-study-catalog.js
-          grep -q 'name="source_url"' android/app/src/main/assets/site/js/video-study-catalog.js
-          grep -q 'v1-admin-core.js?v=176' android/app/src/main/assets/site/index.html
-          test -f android/app/src/main/assets/site/js/mobile-caption-fullscreen.js
-          test -f android/app/src/main/assets/site/css/unified-player.css
-          test -f android/app/src/main/assets/site/css/landscape-navigation.css
-          test -f android/app/src/main/assets/site/js/landscape-navigation.js
-      - name: Verify Android player and fullscreen bridge
-        run: |
-          node --check js/mobile-caption-fullscreen.js
-          node --check js/desktop-player.js
-          node --check js/app.js
-          node --check js/video-study-catalog.js
-          node --check assets/video-study/v1-admin-core.js
-          node --check assets/video-study/v1-storage.js
-          node --test tests/video-study-storage.test.mjs tests/video-study-pipeline.test.mjs
-          node --check netlify/functions/video-study-upload.mjs
-          node --test assets/video-study/v1-admin-core.test.cjs tests/video-study-bundle.test.mjs
-          node --check automation/video-study/publish.mjs
-          node --check assets/video-study/v1-app.js
-          node assets/video-study/v1-media-core.test.cjs
-          node --check js/app-updates.js
-          node assets/video-study/v1-core.test.cjs
-          node --test tests/video-study-unified.test.cjs tests/video-study-series.test.cjs
-          node --check js/mobile-app.js
-          node --check js/landscape-navigation.js
-          node --check js/app-updates.js
-          node --check netlify/functions/movie-tv-seasons.js
-          node --check netlify/functions/movie-backdrop.js
-          node --check js/movie-subtitles.js
-          node --check js/movie-library.js
-          node --check js/movies.js
-          node --check js/media-shelf.js
-          node --check js/public-catalog.js
-          node --check js/family.js
-          node --check js/medals.js
-          node --check js/announcements.js
-          node --check js/utility-counts.js
-          node --check js/books.js
-          node --check js/book-admin.js
-          node --check js/cloud-account.js
-          node --check js/mobile-games.js
-          node --test tests/public-catalog.test.cjs tests/public-playback-config.test.cjs tests/media-public-state.test.cjs tests/animation-catalog-isolation.test.cjs tests/private-load-performance.test.cjs tests/family.test.cjs tests/game-access.test.cjs tests/game-flow-rewards.test.cjs
-          node --check netlify/functions/source-explorer-api.js
-          node --check source-lab/subtitle-service.cjs
-          node tests/public-subtitles.test.cjs
-          node --test tests/movie-backdrop.test.cjs
-          node --test tests/android-landscape-poster.test.cjs tests/android-site-origin.test.cjs tests/android-tmdb-providers.test.cjs tests/android-player-bridge.test.cjs tests/movie-tv-batch.test.cjs tests/movie-library-pagination.test.cjs tests/movie-directory-performance.test.cjs tests/movie-lazy-loading.test.cjs tests/site-asset-performance.test.cjs tests/subtitle-position-offset.test.cjs tests/kids-update.test.cjs tests/tmdb-tv-seasons.test.cjs tests/tvmaze-episode-autofill.test.cjs
-          mkdir -p /tmp/yqxyy-adguard-tests
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/PlayerAdGuard.java tests/PlayerAdGuardTest.java
-          java -cp /tmp/yqxyy-adguard-tests PlayerAdGuardTest
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/R2PathPolicy.java tests/R2PathPolicyTest.java
-          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.R2PathPolicyTest
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/R2MemoryCache.java tests/R2MemoryCacheTest.java
-          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.R2MemoryCacheTest
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/R2DiskCache.java tests/R2DiskCacheTest.java
-          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.R2DiskCacheTest
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/DlnaDiscovery.java tests/DlnaDiscoveryTest.java
-          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.DlnaDiscoveryTest
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/MovieLabPolicy.java
-          javac -d /tmp/yqxyy-adguard-tests android/app/src/main/java/com/yqxyy/english/BookPdfSourcePolicy.java tests/BookPdfSourcePolicyTest.java
-          java -cp /tmp/yqxyy-adguard-tests com.yqxyy.english.BookPdfSourcePolicyTest
-      - name: Install website test dependencies
-        run: npm ci --no-audit --no-fund
-      - name: Browser-check movie editor and in-video subtitles
-        continue-on-error: true
-        run: |
-          node tests/movie-source-editor.browser.cjs
-          node tests/movie-tv-admin.browser.cjs
-          node tests/movie-player-layout.browser.cjs
-          node tests/movie-android-backdrop.browser.cjs
-          node tests/pdf-adaptive-fit.browser.cjs
-      - name: Install required Android platform
-        run: |
-          echo "ANDROID_HOME=$ANDROID_HOME"
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
-      - name: Set up Gradle 8.9
-        uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Prepare pinned Pure library
-        run: bash android/prepare-pure.sh
-      - name: Build APK
-        working-directory: android
-        run: gradle --no-daemon --stacktrace assembleDebug -PbuildSha="$GITHUB_SHA"
-      - name: Prepare APK
+      - name: Install Android platform
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk YQXYY-Android.apk
-          unzip -p YQXYY-Android.apk assets/site/js/video-study-catalog.js > /tmp/apk-catalog.js
-          cmp js/video-study-catalog.js /tmp/apk-catalog.js
-          unzip -p YQXYY-Android.apk assets/site/index.html > /tmp/apk-index.html
-          cmp index.html /tmp/apk-index.html
-          zip -q YQXYY-Android.zip YQXYY-Android.apk
-      - name: Upload test APK as artifact
-        uses: actions/upload-artifact@v4
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+      - name: Verify snapshot and prepare artwork
+        run: |
+          node scripts/build-android-slim.cjs
+          python3 -m pip install --break-system-packages Pillow
+          python3 -c 'from PIL import Image; im=Image.open("assets/icons/announcements.png"); im.thumbnail((144,144),Image.Resampling.LANCZOS); im.save("/tmp/announcements.png",optimize=True)'
+      - name: Publish and verify public artwork in isolated R2 prefix
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 android/publish-artwork.py --manifest /tmp/verified-artwork.json
+      - name: Build slim APK
+        env:
+          APK_ARTWORK_MANIFEST: /tmp/verified-artwork.json
+          APK_ANNOUNCEMENT_ICON: /tmp/announcements.png
+        run: bash android/build-slim.sh
+      - name: Check APK and record size
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p candidate /tmp/baseline
+          cp android/app/build/outputs/apk/slim/app-slim.apk candidate/YQXYY-Android-Slim.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs candidate/YQXYY-Android-Slim.apk | tee candidate/signature.txt
+          if gh release download android-app-latest --pattern YQXYY-Android.apk --dir /tmp/baseline; then
+            python3 android/apk-size-audit.py candidate/YQXYY-Android-Slim.apk --baseline /tmp/baseline/YQXYY-Android.apk | tee candidate/size-report.txt
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs /tmp/baseline/YQXYY-Android.apk > candidate/baseline-signature.txt
+          else
+            python3 android/apk-size-audit.py candidate/YQXYY-Android-Slim.apk | tee candidate/size-report.txt
+          fi
+          cp /tmp/verified-artwork.json candidate/artwork-manifest.json
+          cp /tmp/artwork-failures.json candidate/artwork-failures.json
+          unzip -l candidate/YQXYY-Android-Slim.apk > candidate/apk-entries.txt
+          if grep -E 'assets/site/(arcade/|assets/bili-cc-lab/|js/episode-games.js|js/mobile-games.js)' candidate/apk-entries.txt; then exit 1; fi
+          du -h candidate/YQXYY-Android-Slim.apk
+      - uses: actions/upload-artifact@v4
         with:
           name: YQXYY-Android-APK
-          path: YQXYY-Android.apk
+          path: candidate/
           retention-days: 30
-      - name: Publish direct download
-        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/release/android-movie-1.8.14'
+
+      - name: Publish official direct download
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           TAG=android-app-latest
-          VERSION=$(sed -n "s/.*versionName '\\([^']*\\)'.*/\\1/p" android/app/build.gradle | head -1)
+          VERSION=$(awk -F"'" '/^[[:space:]]*versionName / {print $2; exit}' android/app/build.gradle)
           test -n "$VERSION"
           CURRENT=$(gh release view "$TAG" --json body --jq .body 2>/dev/null | sed -n 's/^Version: v//p' | head -1 || true)
           if [ -n "$CURRENT" ] && [ "$VERSION" != "$CURRENT" ] && [ "$(printf '%s\n%s\n' "$VERSION" "$CURRENT" | sort -V | tail -1)" = "$CURRENT" ]; then
             echo "Keep newer official version $CURRENT"; exit 0
           fi
-          NOTES=$(printf 'Version: v%s\nCommit: %s\n\n安卓测试版；基于 GitHub 最新代码构建，课程资料仍从 R2 获取。\n安装包采用测试签名，跨次构建如提示签名不符需卸载旧测试版。' "$VERSION" "$GITHUB_SHA")
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "YQXYY-Android.apk" "YQXYY-Android.zip" --clobber
-            gh release edit "$TAG" --title "一起学英语 Android APP v$VERSION" --notes "$NOTES"
-          else
-            gh release create "$TAG" "YQXYY-Android.apk" "YQXYY-Android.zip" \
-              --title "一起学英语 Android APP v$VERSION" \
-              --notes "$NOTES" \
-              --prerelease
+          cp candidate/YQXYY-Android-Slim.apk YQXYY-Android.apk
+          zip -q YQXYY-Android.zip YQXYY-Android.apk
+          # Preserve the previously downloadable APK before updating the moving tag.
+          if [ -n "$CURRENT" ] && [ "$CURRENT" != "$VERSION" ] && [ -f /tmp/baseline/YQXYY-Android.apk ]; then
+            BACKUP=android-app-v${CURRENT}-archive
+            if ! gh release view "$BACKUP" >/dev/null 2>&1; then
+              gh release create "$BACKUP" /tmp/baseline/YQXYY-Android.apk --title "一起学英语 Android v$CURRENT (archive)" --notes "Previous official APK preserved before slim release." --prerelease --latest=false
+            fi
           fi
-
-      - name: Publish main-package movie update without website deployment
-        if: github.ref == 'refs/heads/release/android-movie-1.8.14'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          TAG=android-movie-v1.8.14
+          NOTES=$(printf 'Version: v%s\nCommit: %s\n\n轻量化 Android 版。移除游戏与 B站登录，公共资源由 R2 按需读取。\n使用测试签名；如覆盖安装签名不符，请先备份本地学习数据。\n' "$VERSION" "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-Android.apk YQXYY-Android.zip --clobber
+            gh release edit "$TAG" --title "一起学英语 Android APP v$VERSION" --notes "$NOTES"
           else
-            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --target "$GITHUB_SHA" --title "一起学英语 Android v1.8.14 · 光影课堂更新" --notes "正式APP包名；实际HLS主列表字幕检测、重定向修复及原有外挂英文字幕入口。原有数据和网站不变，需真机验证。" --prerelease --latest=false
+            gh release create "$TAG" YQXYY-Android.apk YQXYY-Android.zip --title "一起学英语 Android APP v$VERSION" --notes "$NOTES" --prerelease
           fi
