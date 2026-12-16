@@ -42,7 +42,7 @@ final class R2PublicDataProxy {
         // remains a compatibility fallback if the new object is not available.
         boolean artwork = path != null &&
             (path.startsWith("/assets/covers/") || path.startsWith("/shiguang/assets/reference/")) &&
-            path.toLowerCase(java.util.Locale.ROOT).matches(".*\\\\.(png|jpe?g|webp)$") &&
+            path.toLowerCase(java.util.Locale.ROOT).matches(".*[.](png|jpe?g|webp)$") &&
             "GET".equalsIgnoreCase(request.getMethod());
         if (artwork) path = "/data/app-assets/v1" + path + ".webp";
         // Only /data/ belongs to R2. Homepage, bundled scripts, CSS and APIs must fall through.
