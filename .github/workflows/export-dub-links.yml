@@ -1,0 +1,43 @@
+name: Read public film catalog for link export
+on:
+  push:
+    branches: [audit/english-dub-link-export]
+    paths: ['.github/workflows/export-dub-links.yml']
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Read public R2 catalog only
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          root='https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev'
+          def get(path):
+              with urllib.request.urlopen(urllib.request.Request(root+path,headers={'User-Agent':'Mozilla/5.0','Accept':'application/json'}),timeout=25) as r:
+                  return json.load(r)
+          index=get('/data/movie-library/v2/index.json')
+          print('INDEX KEYS',list(index))
+          def walk(obj):
+              if isinstance(obj,dict):
+                  if obj.get('media_type')=='movie' and obj.get('detail_path'):
+                      yield obj
+                  else:
+                      for v in obj.values(): yield from walk(v)
+              elif isinstance(obj,list):
+                  for v in obj: yield from walk(v)
+          rows=list(walk(index))
+          print('MOVIE COUNT',len(rows))
+          for x in rows:
+              print('MOVIE',json.dumps({k:x.get(k) for k in ['id','title','title_zh','tmdb_id','category','detail_path']},ensure_ascii=False))
+          for path in sorted(set(x['detail_path'] for x in rows)):
+              try:
+                  detail=get(path if path.startswith('/') else '/'+path)
+                  for x in detail.get('rows',[]):
+                      if x.get('media_type')!='movie': continue
+                      srcs=[s for s in x.get('playback_sources',[]) if 'reanime' in str(s).lower() or 'dub' in str(s.get('label','')).lower()]
+                      if srcs: print('DUB',json.dumps({'id':x['id'],'title':x.get('title'),'title_zh':x.get('title_zh'),'sources':srcs},ensure_ascii=False))
+              except Exception as e: print('DETAIL_READ_ERROR',path,type(e).__name__)
+          PY
