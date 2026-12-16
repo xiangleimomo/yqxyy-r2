@@ -134,6 +134,13 @@ public class MainActivity extends Activity {
         if (route == null || route.contains("..") || route.contains("\\")) return null;
         String file = null;
         if (route.equals("/") || route.equals("/index.html")) file = "index.html";
+        // Keep the archive on the same trusted origin as the bundled English site.
+        else if (route.equals("/shiguang") || route.equals("/shiguang/")) file = "shiguang/index.html";
+        else if (route.startsWith("/shiguang/")) {
+            if (route.startsWith("/shiguang/assets/") || route.startsWith("/shiguang/js/") ||
+                route.startsWith("/shiguang/css/") || route.equals("/shiguang/config.js")) file = route.substring(1);
+            else if (request.isForMainFrame()) file = "shiguang/index.html";
+        }
         else if (route.startsWith("/js/") || route.startsWith("/css/") ||
                  route.startsWith("/assets/") || route.startsWith("/arcade/") ||
                  route.startsWith("/source-lab/")) file = route.substring(1);

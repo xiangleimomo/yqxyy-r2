@@ -41,3 +41,14 @@ test('R2 proxy falls through for homepage and all non-data routes before path va
   assert(proxy.includes(validation), 'Invalid R2 paths must still be rejected');
   assert(proxy.indexOf(guard)<proxy.indexOf(validation));
 });
+
+test('Shiguang archive pages and static assets are bundled on the shared origin',()=>{
+  const java=fs.readFileSync('android/app/src/main/java/com/yqxyy/english/MainActivity.java','utf8');
+  const build=fs.readFileSync('scripts/build-static.cjs','utf8');
+  assert.ok(build.includes("'shiguang'"));
+  assert.ok(java.includes('route.equals("/shiguang/")'));
+  assert.ok(java.includes('route.startsWith("/shiguang/js/")'));
+  assert.ok(java.includes('else if (request.isForMainFrame()) file = "shiguang/index.html"'));
+  assert.ok(fs.existsSync('shiguang/index.html'));
+  assert.ok(fs.existsSync('shiguang/js/store.js'));
+});

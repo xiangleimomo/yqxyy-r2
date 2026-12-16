@@ -238,6 +238,10 @@ window.SFCloud = {
   },
   async init(app){
     this.app=app;
+    const entryURL=new URL(location.href);
+    this.shiguangReturn=entryURL.searchParams.get('shiguangLogin')==='1';
+    const openAccountFromArchive=entryURL.searchParams.get('account')==='1';
+    if(this.shiguangReturn||openAccountFromArchive){entryURL.searchParams.delete('shiguangLogin');entryURL.searchParams.delete('account');history.replaceState(history.state,'',entryURL.pathname+entryURL.search+entryURL.hash);}
     document.getElementById('accountLink')?.addEventListener('click',e=>{e.preventDefault();this.open();});
     document.getElementById('accountClose')?.addEventListener('click',()=>this.close());
     document.getElementById('accountDialog')?.addEventListener('click',e=>{if(e.target.id==='accountDialog')this.close();});
@@ -273,6 +277,8 @@ window.SFCloud = {
       if(error) throw error;
       if(data.session?.user) await this.onSession(data.session.user);
       this.ready=true;
+      if(this.shiguangReturn){if(this.user){this.shiguangReturn=false;location.replace('/shiguang/');}else this.open();}
+      else if(openAccountFromArchive)this.open();
     }catch(e){this.setMessage('云端连接失败：'+e.message,true);this.updateHeader();}
   },
   async onSession(user){
@@ -321,6 +327,7 @@ window.SFCloud = {
       this.setMessage('已登录，但云端读取失败。此设备记录仍可使用；网络恢复后重试同步。'+e.message,true);
       this.app.updateUtilityNav(); await this.app.render();
     }
+    if(this.ready&&this.shiguangReturn&&this.user?.id===user.id){this.shiguangReturn=false;location.replace('/shiguang/');}
   },
   onSignedOut(){
     window.SFMedals?.identitySwitch();
@@ -383,7 +390,7 @@ window.SFCloud = {
     const modal=document.getElementById('accountDialog');if(!modal)return;
     modal.hidden=false;this.mode(this.user?'account':'login');
   },
-  close(){window.SFMembership?.reset();const modal=document.getElementById('accountDialog');if(modal)modal.hidden=true;if(window.SFFamily)window.SFFamily.settingsVersion++;},
+  close(){this.shiguangReturn=false;window.SFMembership?.reset();const modal=document.getElementById('accountDialog');if(modal)modal.hidden=true;if(window.SFFamily)window.SFFamily.settingsVersion++;},
   mode(mode){
     this.authMode=mode;document.querySelector('.account-modes').hidden=mode==='account';
     document.getElementById('authNicknameRow').hidden=mode!=='signup';

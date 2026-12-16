@@ -43,6 +43,18 @@
   force = true
 
 [[redirects]]
+  from = "/shiguang"
+  to = "/shiguang/"
+  status = 301
+
+# Shiguang is a same-origin module with its own page router.
+[[redirects]]
+  from = "/shiguang/*"
+  to = "/shiguang/index.html"
+  status = 200
+  force = false
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
@@ -424,3 +436,18 @@
   [headers.values]
     Content-Type = "application/vnd.apple.mpegurl"
 
+
+# Isolate the archive page security headers from the English application.
+[[headers]]
+  for = "/shiguang/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' https: data: blob:; media-src 'self' https: blob:; connect-src 'self' https://*.supabase.co https://cdn.jsdelivr.net; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+
+[[headers]]
+  for = "/shiguang/index.html"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"

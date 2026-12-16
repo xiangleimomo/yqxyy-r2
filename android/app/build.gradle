@@ -20,9 +20,9 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    // v1.8.35: Keep study video visible through Android landscape rotation.
-    versionCode 82
-    versionName '1.8.35'
+    // v1.8.36: Bundle Shiguang archive with unified account.
+    versionCode 83
+    versionName '1.8.36'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
