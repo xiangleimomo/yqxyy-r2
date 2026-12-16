@@ -276,7 +276,22 @@ export async function resolveOfficialSeriesEpisode(release,http=fetch){
   const response=await http(`https://www.littlefox.com/en/${section}/contents_list_v2/${sid}`);
   if(!response.ok)throw Error('Official series catalog HTTP '+response.status);
   const entries=officialCatalogEntries(await response.text());
-  const matches=entries.filter(x=>normalize(x.title)===normalize(release.title));
+  const wanted=normalize(release.title);
+  let matches=entries.filter(x=>normalize(x.title)===wanted);
+  // For this exact release, China may list the episode before the English catalog.
+  // Require agreement for the published prefix and an exact next-episode identity.
+  if(matches.length===0&&release.seriesId==='three-kingdoms'&&sid==='FS0182'&&
+    wanted===normalize('A True Hero')&&entries.length===18&&!entries.some(x=>x.id==='C0013415')){
+    const cn=await http('https://cn.littlefox.com/cn/readers/contents_list_v2/FS0182');
+    if(!cn.ok)throw Error('Official Chinese series catalog HTTP '+cn.status);
+    const localized=officialCatalogEntries(await cn.text());
+    const localizedMatches=localized.filter(x=>normalize(x.title)===wanted);
+    const [candidate]=localizedMatches;
+    if(localizedMatches.length!==1||candidate.id!=='C0013415'||candidate.seriesEpisodeNumber!==19||
+      !entries.every((x,i)=>localized[i]?.id===x.id&&normalize(localized[i]?.title)===normalize(x.title)))
+      throw Error('Official Chinese catalog does not verify the exact Three Kingdoms episode 19');
+    matches=localizedMatches;
+  }
   if(matches.length!==1)throw Error(matches.length?'Ambiguous official series title':'Title not found in official series catalog; absolute episode number unverified');
   return {seriesEpisodeNumber:matches[0].seriesEpisodeNumber,contentId:matches[0].id};
 }
