@@ -14,6 +14,16 @@ if(process.env.GITHUB_EVENT_NAME==='push'){
   const event=JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
   const changed=execFileSync('git',['diff','--name-status',event.before,event.after],{encoding:'utf8'})
     .trim().split('\n').filter(Boolean).map(line=>{const [change,path]=line.split('\t');return {change,path};});
+  const batchRetry=/^automation\/littlefox-daily\/bilingual-batch-retries\/(\d{8,16})\.json$/;
+  if(changed.some(x=>batchRetry.test(x.path))){
+    if(changed.length!==1||changed[0].change!=='A')throw Error('Batch retry requires one new standalone request');
+    const runId=changed[0].path.match(batchRetry)[1];
+    const {reviewedBilingualRetryIds}=await import('./bilingual-batch-retry.mjs');
+    const ids=await reviewedBilingualRetryIds({runId,path:changed[0].path});
+    const {publishReviewedBilingualBatch}=await import('./publish-bilingual-subtitle.mjs');
+    await publishReviewedBilingualBatch({ids});
+    process.exit(0);
+  }
   const watchPath='automation/littlefox-daily/watch-supplements/three-kingdoms-07-08.json';
   if(changed.some(x=>x.path===watchPath)){
     if(changed.length!==1||changed[0].change!=='A')throw Error('Watch enable requires a single new approved manifest and no other changes');

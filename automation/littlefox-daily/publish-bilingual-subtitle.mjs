@@ -6,7 +6,7 @@ import {buildStore} from './publish-subtitle-timeline.mjs';
 import {alignApprovedRedMagicPanels,redMagicPanelProfile} from './red-magic-subtitle-panels.mjs';
 import {alignReviewedLemonadePanels,lemonadePanelProfile} from './lemonade-subtitle-panels.mjs';
 import {alignReviewedCampTranslation,campEvergreenReviewProfile} from './camp-evergreen-subtitle-review.mjs';
-import {isReviewedDefaultHls,alignReviewedTkOfficialRows,legacyLabelRoute} from './three-kingdoms-subtitle-routing.mjs';
+import {isReviewedDefaultHls,alignReviewedTkOfficialRows} from './three-kingdoms-subtitle-routing.mjs';
 
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const hashOK=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
@@ -145,10 +145,19 @@ export async function publishReviewedBilingual({id,publish,env=process.env}){
  if(report.status==='failed')throw Error(report.error);
 }
 
+export function validateReviewedBilingualBatch(manifests){
+ assert(Array.isArray(manifests)&&manifests.length>=2&&manifests.length<=8,'A bilingual batch requires 2–8 reviewed requests');
+ for(const m of manifests){
+  reviewed(m);
+  assert(m.cueBoundaryCorrection===undefined&&m.retryOfRunId===undefined,'A correction or single-episode retry must be published on its own');
+ }
+ assert(manifests.every(m=>m.seriesId===manifests[0].seriesId),'Only one series per bilingual batch');
+ assert(new Set(manifests.map(m=>m.fc_id)).size===manifests.length&&new Set(manifests.map(m=>m.episodeNumber)).size===manifests.length,'Duplicate C-ID or episode in bilingual batch');
+ return [...manifests].sort((a,b)=>a.episodeNumber-b.episodeNumber);
+}
 export async function applyReviewedBilingualBatch({manifests,store,http=fetch,allowPublish=false}){
- assert(allowPublish&&Array.isArray(manifests)&&manifests.length>=2&&manifests.length<=8,'Invalid approved bilingual batch');
- assert(new Set(manifests.map(m=>m.fc_id)).size===manifests.length&&manifests.every(m=>m.seriesId==='three-kingdoms'&&m.routePolicy===legacyLabelRoute&&m.episodeNumber>=1&&m.episodeNumber<=8),'Only distinct reviewed Three Kingdoms episode 1–8 subtitle requests may be batched');
- const sorted=[...manifests].sort((a,b)=>a.episodeNumber-b.episodeNumber);
+ assert(allowPublish,'Publishing safeguard disabled');
+ const sorted=validateReviewedBilingualBatch(manifests);
  for(const m of sorted)await applyReviewedBilingual({m,store,http});
  const items=[];
  for(const m of sorted){

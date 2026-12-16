@@ -10,6 +10,7 @@ on:
       - 'automation/littlefox-daily/video-supplements/C*.json'
       - 'automation/littlefox-daily/subtitle-supplements/C*.json'
       - 'automation/littlefox-daily/bilingual-supplements/C*.json'
+      - 'automation/littlefox-daily/bilingual-batch-retries/*.json'
   workflow_dispatch:
     inputs:
       operation:
@@ -59,7 +60,7 @@ jobs:
           node --check automation/littlefox-daily/publish-three-kingdoms-watch.mjs
           node --test automation/littlefox-daily/publish-three-kingdoms-watch.test.mjs
           node --check automation/littlefox-daily/publish-subtitle-timeline.mjs
-          node --check automation/littlefox-daily/publish-bilingual-subtitle.mjs
+          node --test automation/littlefox-daily/publish-bilingual-subtitle.test.mjs
           node --test automation/littlefox-daily/deferred-media.test.mjs automation/littlefox-daily/subtitle-timeline.test.mjs
       - name: Verify official sources and publish only on explicit request
         id: publish
