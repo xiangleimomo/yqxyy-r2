@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "course_id": "vs-film-tmdb438148-ep09",
+  "title_zh": "狂野之拳想找个人作伴",
+  "title_en": "Wild Knuckles Could Use Some Company",
+  "cefr": "B1",
+  "words": [
+    {
+      "lemma": "heaven",
+      "surface": "heaven",
+      "pos": "n.",
+      "meaning_zh": "天堂；这里是格鲁醒来时的惊讶问法",
+      "cefr": "B1",
+      "ipa": "/ˈhevən/",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "fire",
+      "surface": "fire",
+      "pos": "v.",
+      "meaning_zh": "解雇；不是用火",
+      "cefr": "B1",
+      "ipa": "/faɪər/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "henchman",
+      "surface": "henchmen",
+      "pos": "n.",
+      "meaning_zh": "帮手、手下；henchmen 是复数",
+      "cefr": "C2",
+      "ipa": "/ˈhentʃmən/",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "job",
+      "surface": "job",
+      "pos": "n.",
+      "meaning_zh": "工作、任务",
+      "cefr": "A1",
+      "ipa": "/dʒɑːb/",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w04",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "stuff",
+      "surface": "stuff",
+      "pos": "n.",
+      "meaning_zh": "事情；此处是不具体说的杂事",
+      "cefr": "A2",
+      "ipa": "/stʌf/",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w05",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "company",
+      "surface": "company",
+      "pos": "n.",
+      "meaning_zh": "陪伴；这里不是公司",
+      "cefr": "B1",
+      "ipa": "/ˈkʌmpəni/",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w06",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00007"
+    },
+    {
+      "lemma": "chore",
+      "surface": "chores",
+      "pos": "n.",
+      "meaning_zh": "家务、杂务",
+      "cefr": "B1",
+      "ipa": "/tʃɔːr/",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w07",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00008"
+    },
+    {
+      "lemma": "trouble",
+      "surface": "trouble",
+      "pos": "n.",
+      "meaning_zh": "麻烦",
+      "cefr": "A2",
+      "ipa": "/ˈtrʌbəl/",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "frequency": "unknown",
+      "type": "word",
+      "primary_cue_id": "cue_00009"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-15",
+      "point_name": "动词不定式",
+      "pattern": "need you to do some stuff",
+      "curriculum_point_id": "L3-15",
+      "curriculum_point_name": "动词不定式",
+      "explanation_zh": "need + 人 + to do 表示需要对方做某事。",
+      "cue_ids": [
+        "cue_00005"
+      ]
+    },
+    {
+      "point_id": "L3-10",
+      "point_name": "情态动词进阶",
+      "pattern": "it might be … kinda nice",
+      "curriculum_point_id": "L3-10",
+      "curriculum_point_name": "情态动词进阶",
+      "explanation_zh": "might 让说法更委婉，并不表示已经决定。",
+      "cue_ids": [
+        "cue_00006"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "用正确释义配对两人对话里的词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "公司义和陪伴义要看上下文。",
+      "word_ids": [
+        "w02",
+        "w04",
+        "w06",
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w02",
+          "en": "fire",
+          "zh": "解雇；不是用火"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "job",
+          "zh": "工作、任务"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "company",
+          "zh": "陪伴；这里不是公司"
+        },
+        {
+          "id": "p4",
+          "word_id": "w07",
+          "en": "chore",
+          "zh": "家务、杂务"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "狂野之拳说自己为什么解雇了手下？",
+      "options": [
+        {
+          "text": "他们没把事情办好",
+          "id": "A"
+        },
+        {
+          "text": "他们刚搬家",
+          "id": "B"
+        },
+        {
+          "text": "他们不会唱歌",
+          "id": "C"
+        },
+        {
+          "text": "他们想上学",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "weren’t getting the job done 说明他们没把事情办成。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002",
+        "cue_00003"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "他谈到 company 时希望得到什么？",
+      "options": [
+        {
+          "text": "一家新公司",
+          "id": "A"
+        },
+        {
+          "text": "有人作伴",
+          "id": "B"
+        },
+        {
+          "text": "一个新电话",
+          "id": "C"
+        },
+        {
+          "text": "某市的地址",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "have a little company 指有个人陪陪。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听单词，选择它在本段里的意思。",
+      "options": [
+        {
+          "text": "约会",
+          "id": "A"
+        },
+        {
+          "text": "石头",
+          "id": "B"
+        },
+        {
+          "text": "杂务",
+          "id": "C"
+        },
+        {
+          "text": "奖章",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "chores 多指家务或杂务。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "chores",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听他请格鲁帮忙的那句话，补上地点词。",
+      "options": [
+        {
+          "text": "hotel",
+          "id": "A"
+        },
+        {
+          "text": "park",
+          "id": "B"
+        },
+        {
+          "text": "office",
+          "id": "C"
+        },
+        {
+          "text": "house",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "around the house 在家里各处。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I need you to do some stuff\nfor me around the house.",
+        "answer": "house",
+        "start_char": 46,
+        "end_char": 51
+      },
+      "clip": {
+        "start_ms": 3098080,
+        "end_ms": 3101040
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听他说到想有点什么，补全名词。",
+      "options": [
+        {
+          "text": "company",
+          "id": "A"
+        },
+        {
+          "text": "coffee",
+          "id": "B"
+        },
+        {
+          "text": "candy",
+          "id": "C"
+        },
+        {
+          "text": "credit",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "company 在此指陪伴。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "a, a little company around here.",
+        "answer": "company",
+        "start_char": 12,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 3104160,
+        "end_ms": 3105840
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "格鲁将接下来两人一起做的事戏称为 doing some ______。",
+      "options": [
+        {
+          "text": "jobs interviews",
+          "id": "A"
+        },
+        {
+          "text": "chores",
+          "id": "B"
+        },
+        {
+          "text": "home addresses",
+          "id": "C"
+        },
+        {
+          "text": "movie tickets",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "他直接说两个人做家务。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "I need you to do some stuff. 里真正要做事的是谁？",
+      "options": [
+        {
+          "text": "说话人的前手下",
+          "id": "A"
+        },
+        {
+          "text": "刚才工作的人",
+          "id": "B"
+        },
+        {
+          "text": "被叫作 you 的格鲁",
+          "id": "C"
+        },
+        {
+          "text": "没有明确的人",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "need + 宾语 + to do；you 是要行动的人。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [
+        "L3-15"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "might be nice 在这里表达什么语气？",
+      "options": [
+        {
+          "text": "严厉要求",
+          "id": "A"
+        },
+        {
+          "text": "绝对肯定",
+          "id": "B"
+        },
+        {
+          "text": "回忆命令",
+          "id": "C"
+        },
+        {
+          "text": "比较委婉地表示也许不错",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "might 表达可能或弱化语气。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-10"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范后跟读“家务杂事”，不便录音可做备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "chores 是复数。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "chores",
+        "lang": "en-US"
+      },
+      "target_text": "chores",
+      "fallback_question_id": "q10-alt"
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "本段中 chores 指什么？",
+      "options": [
+        {
+          "text": "家务杂事",
+          "id": "A"
+        },
+        {
+          "text": "旅行票据",
+          "id": "B"
+        },
+        {
+          "text": "团队称号",
+          "id": "C"
+        },
+        {
+          "text": "石头地图",
+          "id": "D"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "格鲁在说两人一起做家务。"
+    }
+  ],
+  "movie_resource_id": "tmdb-movie-438148",
+  "series_id": "film-tmdb438148",
+  "series_title_zh": "小黄人大眼萌：神偷奶爸前传",
+  "series_title_en": "Minions: The Rise of Gru",
+  "episode_number": 9,
+  "segment_start_ms": 3088280,
+  "segment_end_ms": 3113160,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权同版正片双轨。聚焦两人由敌对转为暂时相处的对话，学习家务、陪伴和委婉建议；危险处境与角色虚构行为不作教学操作。绝对时间轴，未实播。",
+  "learning_v3": {
+    "words": [
+      {
+        "lemma": "heaven",
+        "surface": "heaven",
+        "pos": "n.",
+        "meaning_zh": "天堂；这里是格鲁醒来时的惊讶问法",
+        "cefr": "B1",
+        "ipa": "/ˈhevən/",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "fire",
+        "surface": "fire",
+        "pos": "v.",
+        "meaning_zh": "解雇；不是用火",
+        "cefr": "B1",
+        "ipa": "/faɪər/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "henchman",
+        "surface": "henchmen",
+        "pos": "n.",
+        "meaning_zh": "帮手、手下；henchmen 是复数",
+        "cefr": "C2",
+        "ipa": "/ˈhentʃmən/",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "job",
+        "surface": "job",
+        "pos": "n.",
+        "meaning_zh": "工作、任务",
+        "cefr": "A1",
+        "ipa": "/dʒɑːb/",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "stuff",
+        "surface": "stuff",
+        "pos": "n.",
+        "meaning_zh": "事情；此处是不具体说的杂事",
+        "cefr": "A2",
+        "ipa": "/stʌf/",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "company",
+        "surface": "company",
+        "pos": "n.",
+        "meaning_zh": "陪伴；这里不是公司",
+        "cefr": "B1",
+        "ipa": "/ˈkʌmpəni/",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "chore",
+        "surface": "chores",
+        "pos": "n.",
+        "meaning_zh": "家务、杂务",
+        "cefr": "B1",
+        "ipa": "/tʃɔːr/",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "trouble",
+        "surface": "trouble",
+        "pos": "n.",
+        "meaning_zh": "麻烦",
+        "cefr": "A2",
+        "ipa": "/ˈtrʌbəl/",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get the job done",
+        "surface": "getting the job done",
+        "school_level": "初中",
+        "explanation_zh": "把工作做完、把事情办妥。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "around the house",
+        "surface": "around the house",
+        "school_level": "初中",
+        "explanation_zh": "在家里各处；这里指家里的各项杂事。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "have company",
+        "surface": "have\na, a little company",
+        "school_level": "初中",
+        "explanation_zh": "有人陪；角色迟疑并重复了 a。",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "get into trouble",
+        "surface": "trouble\nwe could get into",
+        "school_level": "初中",
+        "explanation_zh": "惹上或遇到麻烦；原句把 trouble 提到疑问结构前部。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "need + 人 + to do",
+        "surface": "need you to do some stuff",
+        "school_level": "初中",
+        "explanation_zh": "需要某人做某事，这里是需要格鲁帮忙。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "might 表示不确定或委婉",
+        "surface": "might be, you know,",
+        "school_level": "初中",
+        "explanation_zh": "说话人没有直说自己孤单，用 might 让判断柔和一点。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      }
+    ]
+  },
+  "task_id": "23b1a76f25ea4c35fee53fcd9d099e8f0843ae4932574abd00fa31c80f89aedd",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "23b1a76f25ea4c35fee53fcd9d099e8f0843ae4932574abd00fa31c80f89aedd",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb438148-ep09",
+      "title_zh": "狂野之拳想找个人作伴",
+      "title_en": "Wild Knuckles Could Use Some Company",
+      "category": "影视片段",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+      "duration_seconds": 5045,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-438148"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/cgyueoxn.json",
+        "sha256": "f99ab6470817276db136066cc1a47cfba1fd2ce38917872be69212d50f50a643",
+        "count": 1502
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ffkivdjx.json",
+        "sha256": "ea3de690e2ef07c576e2ae6e83b6e54e78d6f5db8df4b45a99553bf9dfe5d000",
+        "count": 1224
+      }
+    }
+  },
+  "source_sha256": "9a684109111e1a093e1722ef461bc5ad81f99df1722983a115b6df5b0d177cb3"
+}
