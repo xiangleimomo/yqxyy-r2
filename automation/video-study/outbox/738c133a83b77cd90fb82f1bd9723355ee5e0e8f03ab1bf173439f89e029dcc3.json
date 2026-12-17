@@ -1,0 +1,1647 @@
+{
+  "schemaVersion": 2,
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "738c133a83b77cd90fb82f1bd9723355ee5e0e8f03ab1bf173439f89e029dcc3",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p790",
+      "title_zh": "像程序员一样思考：熔炉机器人",
+      "title_en": "The Furnace Bots | Think Like a Coder, Ep 3",
+      "category": "英语学习",
+      "cefr_hint": "B2",
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c8e4d150532f993aee02dfab97f2be1dd46c7e3a.jpg",
+      "duration_seconds": 372,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=790",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 790
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/ofamqnvx.json",
+        "sha256": "4bf05b5f1dee7483ba0e211383885a56e3d959cb4277452a96d492d84b9dbc7f",
+        "count": 86
+      },
+      "zh": {
+        "url": "https://u.pone.rs/kxvgvqjn.json",
+        "sha256": "c9ad080009effaeeb5cd9363b21c6e7ae0a3a53e86e36469f32341b3ee71b32e",
+        "count": 86
+      }
+    }
+  },
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "738c133a83b77cd90fb82f1bd9723355ee5e0e8f03ab1bf173439f89e029dcc3",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p790",
+  "source_sha256": "cb3ca70d2fbb76b94d88decb8618e3718875621986012d2c3bd12cfcbc1e154f",
+  "title_zh": "像程序员一样思考：熔炉机器人",
+  "title_en": "The Furnace Bots | Think Like a Coder, Ep 3",
+  "cefr": "B2",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "furnace",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "熔炉；可在高温下加热或焚烧物品的装置",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00002",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "surface": "furnace"
+    },
+    {
+      "id": "w02",
+      "lemma": "inherit",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "继承；这里指从上一代获得编号",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00010",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "surface": "inherited"
+    },
+    {
+      "id": "w03",
+      "lemma": "activate",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "激活，使开始运作",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "activate"
+    },
+    {
+      "id": "w04",
+      "lemma": "upload",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "上传",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "uploaded"
+    },
+    {
+      "id": "w05",
+      "lemma": "override",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "让原指令失效并以别的指令为准",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00024",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "surface": "override"
+    },
+    {
+      "id": "w06",
+      "lemma": "variable",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "变量；保存可读取、可更新的数据",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00030",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "surface": "variable"
+    },
+    {
+      "id": "w07",
+      "lemma": "simplify",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "简化",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00047",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "surface": "simplify"
+    },
+    {
+      "id": "w08",
+      "lemma": "sequence",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "按顺序排列的一组事物或步骤",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00060",
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "surface": "sequence"
+    },
+    {
+      "id": "w09",
+      "lemma": "loop",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "循环；把同一组操作重复执行",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00062",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "surface": "loop"
+    },
+    {
+      "id": "w10",
+      "lemma": "overwrite",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "把旧数据改写成新数据",
+      "frequency": "unknown",
+      "cefr": null,
+      "primary_cue_id": "cue_00070",
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "surface": "overwriting"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "explanation_zh": "can be written 表示程序可以被编写成某种形式。",
+      "pattern": "can + be + 过去分词"
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "explanation_zh": "if 提出先选中初代机器人的条件，下一条主句说明结果。",
+      "pattern": "if + 一般现在时，主句用 will"
+    },
+    {
+      "point_id": "L4-09",
+      "point_name": "限制性定语从句",
+      "curriculum_point_id": "L4-09",
+      "curriculum_point_name": "限制性定语从句",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "explanation_zh": "whose 表示序列号属于该机器人，缩小 Find 的对象范围。",
+      "pattern": "名词 + whose + 名词 + 谓语"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "按本集内容，把英文词语与中文意思配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "先回忆每个词在这段演讲里的意思。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w06",
+        "w09"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "furnace",
+          "zh": "熔炉；可在高温下加热或焚烧物品的装置"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "inherit",
+          "zh": "继承；这里指从上一代获得编号"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "variable",
+          "zh": "变量；保存可读取、可更新的数据"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "loop",
+          "zh": "循环；把同一组操作重复执行"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "零号机器人会怎样处理其他机器人收到的新指令？",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续执行新指令"
+        },
+        {
+          "id": "B",
+          "text": "让新指令失效"
+        },
+        {
+          "id": "C",
+          "text": "把数据水晶修好"
+        },
+        {
+          "id": "D",
+          "text": "把编号刻在外壳上"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "override 是覆盖，让被覆盖的指令失效。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "overwriting the old one 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "保存两个数字"
+        },
+        {
+          "id": "B",
+          "text": "给旧数字加一"
+        },
+        {
+          "id": "C",
+          "text": "把旧数字写到外壳上"
+        },
+        {
+          "id": "D",
+          "text": "用新数字替掉旧数字"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "循环更新同一个变量，不另存旧值。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00070"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择本集语境里的词义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "激活"
+        },
+        {
+          "id": "B",
+          "text": "归还"
+        },
+        {
+          "id": "C",
+          "text": "复制"
+        },
+        {
+          "id": "D",
+          "text": "简化"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "activate 指使数据水晶开始工作。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "activate",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "route"
+        },
+        {
+          "id": "B",
+          "text": "group"
+        },
+        {
+          "id": "C",
+          "text": "loop"
+        },
+        {
+          "id": "D",
+          "text": "rule"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "loop 是循环，反复执行同一组步骤。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "How? With a loop.",
+        "answer": "loop",
+        "start_char": 12,
+        "end_char": 16
+      },
+      "clip": {
+        "start_ms": 266600,
+        "end_ms": 269010
+      }
+    },
+    {
+      "id": "q06",
+      "type": "video_cloze",
+      "prompt": "听第 2 段原声，选出听到的表达。",
+      "options": [
+        {
+          "id": "A",
+          "text": "outlast"
+        },
+        {
+          "id": "B",
+          "text": "upload"
+        },
+        {
+          "id": "C",
+          "text": "update"
+        },
+        {
+          "id": "D",
+          "text": "unload"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "upload 控制程序是找到零号机器人后的操作。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "so he should upload the control program.",
+        "answer": "upload",
+        "start_char": 13,
+        "end_char": 19
+      },
+      "clip": {
+        "start_ms": 303440,
+        "end_ms": 306120
+      }
+    },
+    {
+      "id": "q07",
+      "type": "sentence_cloze",
+      "prompt": "Let’s first ___ the problem. 先把问题简化。",
+      "options": [
+        {
+          "id": "A",
+          "text": "measure"
+        },
+        {
+          "id": "B",
+          "text": "describe"
+        },
+        {
+          "id": "C",
+          "text": "simplify"
+        },
+        {
+          "id": "D",
+          "text": "repeat"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "simplify 指让问题更简单。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q08",
+      "type": "grammar_mcq",
+      "prompt": "哪一个表达表示「程序可以被编写」？",
+      "options": [
+        {
+          "id": "A",
+          "text": "can be written"
+        },
+        {
+          "id": "B",
+          "text": "can be writing"
+        },
+        {
+          "id": "C",
+          "text": "can write it"
+        },
+        {
+          "id": "D",
+          "text": "can have written"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "can + be + 过去分词是情态动词的被动形式。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "whose shell serial number 中，whose 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "序列号何时出现"
+        },
+        {
+          "id": "B",
+          "text": "序列号有几位"
+        },
+        {
+          "id": "C",
+          "text": "外壳序列号属于该机器人"
+        },
+        {
+          "id": "D",
+          "text": "控制程序属于赫奇"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "whose 表示所属，连接 the bot 与它的外壳序列号。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "grammar_point_ids": [
+        "L4-09"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "听示范并跟读。不能录音时可完成备用题。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "sequence：按顺序排列的一组事物或步骤。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "target_text": "sequence",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sequence",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "选择 sequence 在本集中的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按顺序排列的一组事物或步骤"
+        },
+        {
+          "id": "B",
+          "text": "熔炉；可在高温下加热或焚烧物品的装置"
+        },
+        {
+          "id": "C",
+          "text": "继承；这里指从上一代获得编号"
+        },
+        {
+          "id": "D",
+          "text": "激活，使开始运作"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "sequence：按顺序排列的一组事物或步骤。"
+    }
+  ],
+  "zh_by_cue": {},
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed 双语精学",
+  "series_title_en": "TED-Ed",
+  "episode_number": 790,
+  "grammar_reference_version": 1,
+  "reviewNotes": "依据用户提供的双语字幕核对 BV、分P、官方时长，按完整字幕逐条评估定级，稿件词法和测验均锚定源字幕。",
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "lemma": "resistance",
+        "surface": "resistance",
+        "cefr": "C1",
+        "ipa": "/rɪˈzɪstəns/",
+        "pos": "n.",
+        "meaning_zh": "反抗；此处指反抗组织"
+      },
+      {
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "lemma": "sabotage",
+        "surface": "sabotage",
+        "cefr": "C1",
+        "ipa": "/ˈsæbətɑːʒ/",
+        "pos": "v.",
+        "meaning_zh": "蓄意破坏，使计划或设备无法运作"
+      },
+      {
+        "cue_ids": [
+          "cue_00002"
+        ],
+        "lemma": "furnace",
+        "surface": "furnace",
+        "cefr": "B2",
+        "ipa": "/ˈfɜːrnɪs/",
+        "pos": "n.",
+        "meaning_zh": "熔炉；可在高温下加热或焚烧物品的装置"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "lemma": "promise",
+        "surface": "promises",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːmɪs/",
+        "pos": "v.",
+        "meaning_zh": "承诺"
+      },
+      {
+        "cue_ids": [
+          "cue_00004"
+        ],
+        "lemma": "quest",
+        "surface": "quest",
+        "cefr": "C1",
+        "ipa": "/kwest/",
+        "pos": "n.",
+        "meaning_zh": "寻找重要东西的行动或历程"
+      },
+      {
+        "cue_ids": [
+          "cue_00005"
+        ],
+        "lemma": "artifact",
+        "surface": "artifact",
+        "cefr": "B2",
+        "ipa": "/ˈɑːrtɪfækt/",
+        "pos": "n.",
+        "meaning_zh": "人工制品；故事中指被寻找的神器"
+      },
+      {
+        "cue_ids": [
+          "cue_00007"
+        ],
+        "lemma": "unknown",
+        "surface": "unknown",
+        "cefr": "B1",
+        "ipa": "/ʌnˈnoʊn/",
+        "pos": "adj.",
+        "meaning_zh": "未知的"
+      },
+      {
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "lemma": "randomly",
+        "surface": "randomly",
+        "cefr": "B2",
+        "ipa": "/ˈrændəmli/",
+        "pos": "adv.",
+        "meaning_zh": "随机地"
+      },
+      {
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "lemma": "generate",
+        "surface": "generated",
+        "cefr": "B2",
+        "ipa": "/ˈdʒenəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "生成"
+      },
+      {
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "lemma": "serial",
+        "surface": "serial",
+        "cefr": "B2",
+        "ipa": "/ˈsɪriəl/",
+        "pos": "adj.",
+        "meaning_zh": "成系列的；此处用于 serial number"
+      },
+      {
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "lemma": "self-replicate",
+        "surface": "self-replicated",
+        "cefr": "C1",
+        "ipa": "/ˌself ˈreplɪkeɪt/",
+        "pos": "v.",
+        "meaning_zh": "自我复制"
+      },
+      {
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "lemma": "identical",
+        "surface": "identical",
+        "cefr": "B2",
+        "ipa": "/aɪˈdentɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "完全相同的"
+      },
+      {
+        "cue_ids": [
+          "cue_00010"
+        ],
+        "lemma": "inherit",
+        "surface": "inherited",
+        "cefr": "B2",
+        "ipa": "/ɪnˈherɪt/",
+        "pos": "v.",
+        "meaning_zh": "继承；这里指从上一代获得编号"
+      },
+      {
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "lemma": "unique",
+        "surface": "unique",
+        "cefr": "B1",
+        "ipa": "/juˈniːk/",
+        "pos": "adj.",
+        "meaning_zh": "独一无二的"
+      },
+      {
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "lemma": "inscribe",
+        "surface": "inscribed",
+        "cefr": "C2",
+        "ipa": "/ɪnˈskraɪb/",
+        "pos": "v.",
+        "meaning_zh": "刻写在表面"
+      },
+      {
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "lemma": "shell",
+        "surface": "shell",
+        "cefr": "B1",
+        "ipa": "/ʃel/",
+        "pos": "n.",
+        "meaning_zh": "外壳"
+      },
+      {
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "lemma": "generation",
+        "surface": "generation",
+        "cefr": "B1",
+        "ipa": "/ˌdʒenəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "一代"
+      },
+      {
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "lemma": "offspring",
+        "surface": "offspring’s",
+        "cefr": "C1",
+        "ipa": "/ˈɔːfsprɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "后代；此处加 ’s 表示所属"
+      },
+      {
+        "cue_ids": [
+          "cue_00015"
+        ],
+        "lemma": "order",
+        "surface": "orders",
+        "cefr": "A2",
+        "ipa": "/ˈɔːrdər/",
+        "pos": "n.",
+        "meaning_zh": "命令，指令"
+      },
+      {
+        "cue_ids": [
+          "cue_00016"
+        ],
+        "lemma": "somehow",
+        "surface": "somehow",
+        "cefr": "B2",
+        "ipa": "/ˈsʌmhaʊ/",
+        "pos": "adv.",
+        "meaning_zh": "以某种办法；具体办法未说明"
+      },
+      {
+        "cue_ids": [
+          "cue_00018"
+        ],
+        "lemma": "solution",
+        "surface": "solution",
+        "cefr": "B1",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "解决办法"
+      },
+      {
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "lemma": "crystal",
+        "surface": "crystal",
+        "cefr": "B2",
+        "ipa": "/ˈkrɪstəl/",
+        "pos": "n.",
+        "meaning_zh": "晶体；这里指数据水晶"
+      },
+      {
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "lemma": "activate",
+        "surface": "activate",
+        "cefr": "B2",
+        "ipa": "/ˈæktɪveɪt/",
+        "pos": "v.",
+        "meaning_zh": "激活，使开始运作"
+      },
+      {
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "lemma": "upload",
+        "surface": "uploaded",
+        "cefr": "B1",
+        "ipa": "/ˌʌpˈloʊd/",
+        "pos": "v.",
+        "meaning_zh": "上传"
+      },
+      {
+        "cue_ids": [
+          "cue_00024"
+        ],
+        "lemma": "override",
+        "surface": "override",
+        "cefr": "C1",
+        "ipa": "/ˌoʊvərˈraɪd/",
+        "pos": "v.",
+        "meaning_zh": "让原指令失效并以别的指令为准"
+      },
+      {
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "lemma": "destroy",
+        "surface": "destroy",
+        "cefr": "B1",
+        "ipa": "/dɪˈstrɔɪ/",
+        "pos": "v.",
+        "meaning_zh": "毁坏"
+      },
+      {
+        "cue_ids": [
+          "cue_00028"
+        ],
+        "lemma": "store",
+        "surface": "store",
+        "cefr": "B1",
+        "ipa": "/stɔːr/",
+        "pos": "v.",
+        "meaning_zh": "存储"
+      },
+      {
+        "cue_ids": [
+          "cue_00030"
+        ],
+        "lemma": "variable",
+        "surface": "variable",
+        "cefr": "B2",
+        "ipa": "/ˈveriəbəl/",
+        "pos": "n.",
+        "meaning_zh": "变量；保存可读取、可更新的数据"
+      },
+      {
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "lemma": "container",
+        "surface": "containers",
+        "cefr": "B1",
+        "ipa": "/kənˈteɪnər/",
+        "pos": "n.",
+        "meaning_zh": "容器"
+      },
+      {
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "lemma": "value",
+        "surface": "values",
+        "cefr": "B1",
+        "ipa": "/ˈvæljuː/",
+        "pos": "n.",
+        "meaning_zh": "值；变量中存的内容"
+      },
+      {
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "lemma": "program",
+        "surface": "program",
+        "cefr": "B1",
+        "ipa": "/ˈproʊɡræm/",
+        "pos": "v.",
+        "meaning_zh": "编程；为设备编写执行指令"
+      },
+      {
+        "cue_ids": [
+          "cue_00034"
+        ],
+        "lemma": "hint",
+        "surface": "hint",
+        "cefr": "B1",
+        "ipa": "/hɪnt/",
+        "pos": "n.",
+        "meaning_zh": "提示"
+      },
+      {
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "lemma": "replace",
+        "surface": "replace",
+        "cefr": "B1",
+        "ipa": "/rɪˈpleɪs/",
+        "pos": "v.",
+        "meaning_zh": "替换"
+      },
+      {
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "lemma": "insight",
+        "surface": "insight",
+        "cefr": "C1",
+        "ipa": "/ˈɪnsaɪt/",
+        "pos": "n.",
+        "meaning_zh": "洞见；有助解题的关键认识"
+      },
+      {
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "lemma": "craft",
+        "surface": "craft",
+        "cefr": "C1",
+        "ipa": "/kræft/",
+        "pos": "v.",
+        "meaning_zh": "精心拟定；这里指写出一组指令"
+      },
+      {
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "lemma": "simplify",
+        "surface": "simplify",
+        "cefr": "B2",
+        "ipa": "/ˈsɪmplɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "简化"
+      },
+      {
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "lemma": "scenario",
+        "surface": "scenario",
+        "cefr": "B2",
+        "ipa": "/səˈnæriˌoʊ/",
+        "pos": "n.",
+        "meaning_zh": "某种设定或情境"
+      },
+      {
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "lemma": "guarantee",
+        "surface": "guaranteed",
+        "cefr": "B2",
+        "ipa": "/ˌɡærənˈtiː/",
+        "pos": "v.",
+        "meaning_zh": "保证某结果一定发生"
+      },
+      {
+        "cue_ids": [
+          "cue_00060"
+        ],
+        "lemma": "sequence",
+        "surface": "sequence",
+        "cefr": "B2",
+        "ipa": "/ˈsiːkwəns/",
+        "pos": "n.",
+        "meaning_zh": "按顺序排列的一组事物或步骤"
+      },
+      {
+        "cue_ids": [
+          "cue_00062"
+        ],
+        "lemma": "loop",
+        "surface": "loop",
+        "cefr": "B2",
+        "ipa": "/luːp/",
+        "pos": "n.",
+        "meaning_zh": "循环；把同一组操作重复执行"
+      },
+      {
+        "cue_ids": [
+          "cue_00066"
+        ],
+        "lemma": "equal",
+        "surface": "equals",
+        "cefr": "B1",
+        "ipa": "/ˈiːkwəl/",
+        "pos": "v.",
+        "meaning_zh": "等于"
+      },
+      {
+        "cue_ids": [
+          "cue_00070"
+        ],
+        "lemma": "overwrite",
+        "surface": "overwriting",
+        "cefr": "C1",
+        "ipa": "/ˌoʊvərˈraɪt/",
+        "pos": "v.",
+        "meaning_zh": "把旧数据改写成新数据"
+      },
+      {
+        "cue_ids": [
+          "cue_00074"
+        ],
+        "lemma": "repetition",
+        "surface": "repetitions",
+        "cefr": "B2",
+        "ipa": "/ˌrepəˈtɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "重复的次数"
+      },
+      {
+        "cue_ids": [
+          "cue_00077"
+        ],
+        "lemma": "spread",
+        "surface": "spreads",
+        "cefr": "B1",
+        "ipa": "/spred/",
+        "pos": "v.",
+        "meaning_zh": "传播，扩散"
+      },
+      {
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "lemma": "theatrical",
+        "surface": "theatrical",
+        "cefr": "C1",
+        "ipa": "/θiˈætrɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "戏剧化的，夸张的"
+      },
+      {
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "lemma": "bout",
+        "surface": "bouts",
+        "cefr": "C1",
+        "ipa": "/baʊt/",
+        "pos": "n.",
+        "meaning_zh": "短暂的一阵"
+      },
+      {
+        "cue_ids": [
+          "cue_00080"
+        ],
+        "lemma": "output",
+        "surface": "output",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtpʊt/",
+        "pos": "n.",
+        "meaning_zh": "产出；此处指创作出来的作品"
+      },
+      {
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "lemma": "honor",
+        "surface": "honors",
+        "cefr": "B2",
+        "ipa": "/ˈɑːnər/",
+        "pos": "v.",
+        "meaning_zh": "履行；这里指遵守约定"
+      },
+      {
+        "cue_ids": [
+          "cue_00085"
+        ],
+        "lemma": "immediately",
+        "surface": "immediately",
+        "cefr": "A2",
+        "ipa": "/ɪˈmiːdiətli/",
+        "pos": "adv.",
+        "meaning_zh": "立刻"
+      },
+      {
+        "cue_ids": [
+          "cue_00086"
+        ],
+        "lemma": "steal",
+        "surface": "steal",
+        "cefr": "A2",
+        "ipa": "/stiːl/",
+        "pos": "v.",
+        "meaning_zh": "偷取"
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "agree to do",
+        "cue_ids": [
+          "cue_00001"
+        ],
+        "surface": "agree to help",
+        "school_level": "初中",
+        "explanation_zh": "同意做某事；to 后接动词原形。"
+      },
+      {
+        "expression": "in exchange",
+        "cue_ids": [
+          "cue_00003"
+        ],
+        "surface": "In exchange",
+        "school_level": "高中",
+        "explanation_zh": "表示作为交换，承接上文的帮助。"
+      },
+      {
+        "expression": "serial number",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "serial number",
+        "school_level": "高中",
+        "explanation_zh": "序列号，用来辨认单个对象。"
+      },
+      {
+        "expression": "over time",
+        "cue_ids": [
+          "cue_00009"
+        ],
+        "surface": "Over time",
+        "school_level": "初中",
+        "explanation_zh": "随着时间推移，强调变化逐渐发生。"
+      },
+      {
+        "expression": "in the same way",
+        "cue_ids": [
+          "cue_00012"
+        ],
+        "surface": "in the same way",
+        "school_level": "初中",
+        "explanation_zh": "用相同的方法。"
+      },
+      {
+        "expression": "take over",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "take over",
+        "school_level": "高中",
+        "explanation_zh": "接管，取得控制权。"
+      },
+      {
+        "expression": "all at once",
+        "cue_ids": [
+          "cue_00017"
+        ],
+        "surface": "all at once",
+        "school_level": "高中",
+        "explanation_zh": "一下子；这里是同时接管整支军团。"
+      },
+      {
+        "expression": "the right moment",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "the right moment",
+        "school_level": "初中",
+        "explanation_zh": "适当的时机；right 在这里不是「右边」。"
+      },
+      {
+        "expression": "gain control of",
+        "cue_ids": [
+          "cue_00021"
+        ],
+        "surface": "gain control of",
+        "school_level": "高中",
+        "explanation_zh": "取得对某人或某物的控制。"
+      },
+      {
+        "expression": "other than",
+        "cue_ids": [
+          "cue_00023"
+        ],
+        "surface": "other than",
+        "school_level": "高中",
+        "explanation_zh": "除……之外，这里用来排除初代机器人。"
+      },
+      {
+        "expression": "in the process",
+        "cue_ids": [
+          "cue_00025"
+        ],
+        "surface": "in the process",
+        "school_level": "高中",
+        "explanation_zh": "在做前述事情的过程中。"
+      },
+      {
+        "expression": "get something right",
+        "cue_ids": [
+          "cue_00027"
+        ],
+        "surface": "get this right",
+        "school_level": "高中",
+        "explanation_zh": "把某件事做对。"
+      },
+      {
+        "expression": "hold onto",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "hold onto",
+        "school_level": "高中",
+        "explanation_zh": "保留、存着；这里指变量保存数据。"
+      },
+      {
+        "expression": "as quickly as possible",
+        "cue_ids": [
+          "cue_00032"
+        ],
+        "surface": "as quickly as possible",
+        "school_level": "初中",
+        "explanation_zh": "尽可能快；as…as possible 前后两个 as 都不能省略。"
+      },
+      {
+        "expression": "figure it out",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "figure it out",
+        "school_level": "高中",
+        "explanation_zh": "想出答案、弄懂；it 放在 figure 和 out 之间。"
+      },
+      {
+        "expression": "for yourself",
+        "cue_ids": [
+          "cue_00033"
+        ],
+        "surface": "for yourself",
+        "school_level": "初中",
+        "explanation_zh": "亲自、独立地。"
+      },
+      {
+        "expression": "map out",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "map out",
+        "school_level": "高中",
+        "explanation_zh": "详细梳理；这里指画出机器人的关系。"
+      },
+      {
+        "expression": "right away",
+        "cue_ids": [
+          "cue_00042"
+        ],
+        "surface": "right away",
+        "school_level": "初中",
+        "explanation_zh": "立刻、马上。"
+      },
+      {
+        "expression": "lead straight back to",
+        "cue_ids": [
+          "cue_00045"
+        ],
+        "surface": "leads straight back to",
+        "school_level": "高中",
+        "explanation_zh": "沿着某条路径直接回到起点。"
+      },
+      {
+        "expression": "at random",
+        "cue_ids": [
+          "cue_00050"
+        ],
+        "surface": "at random",
+        "school_level": "高中",
+        "explanation_zh": "随机地，与 pick 连用指不预先挑选。"
+      },
+      {
+        "expression": "family tree",
+        "cue_ids": [
+          "cue_00051"
+        ],
+        "surface": "family tree",
+        "school_level": "初中",
+        "explanation_zh": "家谱、谱系图；这里用来表示机器人的代际关系。"
+      },
+      {
+        "expression": "no matter which",
+        "cue_ids": [
+          "cue_00053"
+        ],
+        "surface": "no matter which",
+        "school_level": "高中",
+        "explanation_zh": "不管是哪一个，后面的结论都不变。"
+      },
+      {
+        "expression": "in one or two moves",
+        "cue_ids": [
+          "cue_00055"
+        ],
+        "surface": "in one or two moves",
+        "school_level": "初中",
+        "explanation_zh": "用一两步；move 在这里指解题的一步。"
+      },
+      {
+        "expression": "in actuality",
+        "cue_ids": [
+          "cue_00056"
+        ],
+        "surface": "In actuality",
+        "school_level": "拓展",
+        "explanation_zh": "实际上，用于从简化例子转回真实情况。"
+      },
+      {
+        "expression": "in a blink",
+        "cue_ids": [
+          "cue_00076"
+        ],
+        "surface": "In a blink",
+        "school_level": "高中",
+        "explanation_zh": "眨眼之间；片中以 mechanical eye 呼应机器人角色。"
+      },
+      {
+        "expression": "give off",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "give off",
+        "school_level": "高中",
+        "explanation_zh": "发出或释放光、热等；这里指喷出火焰。"
+      },
+      {
+        "expression": "hide the fact that",
+        "cue_ids": [
+          "cue_00079"
+        ],
+        "surface": "hide the fact that",
+        "school_level": "高中",
+        "explanation_zh": "掩盖……这个事实；that 后说明事实内容。"
+      },
+      {
+        "expression": "honor one’s end of the deal",
+        "cue_ids": [
+          "cue_00082"
+        ],
+        "surface": "honors her end of the deal",
+        "school_level": "拓展",
+        "explanation_zh": "履行交易中自己应承担的那部分；her 指阿迪拉。"
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "过去分词短语后置修饰",
+        "cue_ids": [
+          "cue_00004",
+          "cue_00005"
+        ],
+        "surface": "artifact called the Node of Power",
+        "school_level": "高中",
+        "explanation_zh": "called 短语说明神器的名称，相当于 artifact that is called…。"
+      },
+      {
+        "point_name": "复合修饰结构",
+        "cue_ids": [
+          "cue_00008"
+        ],
+        "surface": "randomly generated serial number",
+        "school_level": "高中",
+        "explanation_zh": "randomly 修饰 generated，整个短语修饰 serial number。"
+      },
+      {
+        "point_name": "of one’s own 表示归属",
+        "cue_ids": [
+          "cue_00011"
+        ],
+        "surface": "of its own",
+        "school_level": "初中",
+        "explanation_zh": "强调这个序列号是它自己的。"
+      },
+      {
+        "point_name": "现在分词补充说明方式",
+        "cue_ids": [
+          "cue_00013"
+        ],
+        "surface": "always passing their own serial",
+        "school_level": "高中",
+        "explanation_zh": "passing 补充说明复制时如何把编号传给下一代。"
+      },
+      {
+        "point_name": "情态动词条件句",
+        "cue_ids": [
+          "cue_00016",
+          "cue_00017"
+        ],
+        "surface": "if Ethic can find",
+        "school_level": "高中",
+        "explanation_zh": "if 引出达成条件，could 说明条件成立后可能接管军团。"
+      },
+      {
+        "point_name": "现在完成进行时",
+        "cue_ids": [
+          "cue_00019"
+        ],
+        "surface": "she’s been carrying",
+        "school_level": "高中",
+        "explanation_zh": "她多年来一直带着水晶；she’s 在这里是 she has。"
+      },
+      {
+        "point_name": "不定式修饰时机",
+        "cue_ids": [
+          "cue_00020"
+        ],
+        "surface": "the right moment to activate it",
+        "school_level": "高中",
+        "explanation_zh": "to activate it 说明等的是做什么的时机。"
+      },
+      {
+        "point_name": "get 被动式",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ],
+        "surface": "gets stored",
+        "school_level": "高中",
+        "explanation_zh": "信息是被存储的对象；get 加过去分词可表被动。"
+      },
+      {
+        "point_name": "that 引导限制性定语从句",
+        "cue_ids": [
+          "cue_00031"
+        ],
+        "surface": "containers that",
+        "school_level": "高中",
+        "explanation_zh": "that 指 containers，在从句中作主语，后接 hold onto 来说明作用。"
+      },
+      {
+        "point_name": "情态动词被动语态",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "can be written",
+        "school_level": "高中",
+        "explanation_zh": "can + be + 过去分词：程序可以被写成某种形式。"
+      },
+      {
+        "point_name": "as many…as 比较结构",
+        "cue_ids": [
+          "cue_00035"
+        ],
+        "surface": "as many variables as you need",
+        "school_level": "高中",
+        "explanation_zh": "可使用与需求数量相等的变量，即需要多少就用多少。"
+      },
+      {
+        "point_name": "频率的同级比较",
+        "cue_ids": [
+          "cue_00038"
+        ],
+        "surface": "as often as he needs",
+        "school_level": "高中",
+        "explanation_zh": "需要更换多少次就更换多少次，不是只允许一次。"
+      },
+      {
+        "point_name": "否定的 need to",
+        "cue_ids": [
+          "cue_00040"
+        ],
+        "surface": "doesn’t need to",
+        "school_level": "初中",
+        "explanation_zh": "表示没有必要做某事，不等于禁止做。"
+      },
+      {
+        "point_name": "一般现在时条件从句",
+        "cue_ids": [
+          "cue_00042",
+          "cue_00043"
+        ],
+        "surface": "he gets lucky and picks",
+        "school_level": "高中",
+        "explanation_zh": "if 从句用一般现在时提出假设，主句用 will 说明结果。"
+      },
+      {
+        "point_name": "by + 动名词表方式",
+        "cue_ids": [
+          "cue_00046"
+        ],
+        "surface": "by following",
+        "school_level": "高中",
+        "explanation_zh": "表示「通过执行」这些指令找到路径。"
+      },
+      {
+        "point_name": "句首不定式表目的",
+        "cue_ids": [
+          "cue_00047"
+        ],
+        "surface": "To help craft them",
+        "school_level": "高中",
+        "explanation_zh": "先点明要写好指令的目的，再说明要简化问题。"
+      },
+      {
+        "point_name": "which 引导嵌入问句",
+        "cue_ids": [
+          "cue_00049"
+        ],
+        "surface": "which is which",
+        "school_level": "高中",
+        "explanation_zh": "整个问句作 know 的宾语，指分不清谁对应哪个角色。"
+      },
+      {
+        "point_name": "until 引导时间状语从句",
+        "cue_ids": [
+          "cue_00060",
+          "cue_00061"
+        ],
+        "surface": "until he gets to the original",
+        "school_level": "高中",
+        "explanation_zh": "重复动作一直持续到找到初代机器人，不只是做一次。"
+      },
+      {
+        "point_name": "限定循环结束的条件",
+        "cue_ids": [
+          "cue_00065",
+          "cue_00066"
+        ],
+        "surface": "until the stored variable equals 0",
+        "school_level": "高中",
+        "explanation_zh": "the stored variable 作单数主语，equals 加 -s；从句标明停止时机。"
+      },
+      {
+        "point_name": "whose 定语从句表所属",
+        "cue_ids": [
+          "cue_00068"
+        ],
+        "surface": "whose shell serial number",
+        "school_level": "高中",
+        "explanation_zh": "whose 表示「该机器人的」，说明要匹配的是哪台机器人的外壳编号。"
+      },
+      {
+        "point_name": "have + 宾语 + 动词原形",
+        "cue_ids": [
+          "cue_00078"
+        ],
+        "surface": "give off theatrical bouts of flame",
+        "school_level": "高中",
+        "explanation_zh": "上一条的 has the furnace-bots 后接 give off，不加 to，表示让机器人喷火。"
+      },
+      {
+        "point_name": "now that 引导原因状语从句",
+        "cue_ids": [
+          "cue_00081"
+        ],
+        "surface": "Now that Ethic’s delivered",
+        "school_level": "高中",
+        "explanation_zh": "表示「既然……」，已完成的动作成为下一步承诺兑现的理由。"
+      },
+      {
+        "point_name": "地点副词与句子主语",
+        "cue_ids": [
+          "cue_00084",
+          "cue_00085"
+        ],
+        "surface": "one thing is immediately clear",
+        "school_level": "高中",
+        "explanation_zh": "There, 是地点副词；本句主语是 one thing，不是 there be 结构。"
+      }
+    ]
+  }
+}
