@@ -1,0 +1,74 @@
+{
+  "contentId": "C0013579",
+  "seriesId": "little-fox-red-magic-fs0059",
+  "episodeNumber": 219,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-18T04:28:08.146Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 218,
+      "latestEpisode": {
+        "episodeId": 218,
+        "title": "Far from Home",
+        "contentId": "C0013578"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "target_mode",
+      "mode": "new_publish",
+      "previousEntry": false
+    },
+    {
+      "name": "r2_current_index_checked",
+      "existingEpisodes": 218
+    },
+    {
+      "name": "official_catalog_verified",
+      "contentId": "C0013579",
+      "episodeNumber": 219,
+      "videoStatus": "awaiting_user_video"
+    },
+    {
+      "name": "official_text_xml_pdf_verified",
+      "paragraphs": 40,
+      "cues": 70,
+      "storybookStatus": 200
+    },
+    {
+      "name": "v2_curriculum_and_quiz_checked",
+      "words": 14,
+      "questions": 7,
+      "quizStatus": "available",
+      "sections": 3
+    },
+    {
+      "name": "official_storybook_pdf_header_verified",
+      "status": 206,
+      "verification": "pdf-header-v2"
+    },
+    {
+      "name": "storybook_catalog_entry_prepared",
+      "contentId": "C0013579",
+      "episodeNumber": 219,
+      "previousRows": 6233
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 9
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 9,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "available"
+    }
+  ]
+}
