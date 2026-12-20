@@ -18,6 +18,12 @@
 - 只向受信任站点的主页面提供播放通道。子框架不能启动原生播放器。App 不读取用户密码或将网页会话令牌交给播放器。调试测试使用全新游客模拟器。
 - 工程中无签名证书、私钥、R2 凭据和离线课程。未为 App Store 或 TestFlight 自动上传任何版本。
 
+## Windows 个人测试
+
+构建产物中的 YQXYY-iOS-1.0.0-unsigned.ipa 是未签名的真机应用包。IPA 内的程序、资源与真机编译输出逐字节一致。需要使用本人账户完成签名，手机直接点开文件不能安装。
+
+有 Windows 电脑时，可以选择第三方工具 [AltServer](https://altstore.io/) 做个人测试。请先阅读 [Windows 安装说明](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)。用数据线连接自己的设备并确认信任电脑。在任务栏按住 Shift 点 AltServer 图标，选择 Sideload .ipa… 和目标设备，导入本项目的 IPA。只在本机操作，不要向他人发送账户密码、验证码或证书。仅信任你自己的开发者身份。开发者模式会开启额外的开发功能，请先阅读设备提示再决定是否开启。普通账户直装通常每 7 天需要重新签名安装。未在实体设备上验证此步骤。
+
 ## 编译和测试
 
 在 Mac 上打开工程，选择 iPhone 或 iPad 模拟器运行。要安装到自己的设备，在 Xcode 的 Signing & Capabilities 中选择自己的 Team，保留自动签名。若当前团队无法注册默认标识符 com.yqxyy.english，请改用团队持有的唯一 Bundle ID。TestFlight 分发需使用有权限的开发者团队和 App Store Connect 中匹配的 App 记录。
@@ -41,5 +47,6 @@ bash ios/simulator.sh iPad
 独立工作流 [ios-app.yml](../.github/workflows/ios-app.yml) 只读检出代码。向 ios/1.0.0 分支提交 iOS 文件改动且提交说明含 `[ios-check]` 时运行。需要验证在线课程时同时加 `[ios-lesson]`。流程不发布网站、不打包安卓、不上传课件。
 
 - YQXYY-Simulator.app.zip 解压后用于 Apple 芯片 Mac 的 iOS 模拟器。
+- YQXYY-iOS-1.0.0-unsigned.ipa 可供本人后续签名测试。
 - YQXYY-unsigned-iphoneos.app.zip 为未签名的真机编译产物。直接安装到 iPhone 或 iPad 需要先完成苹果签名。
 - iPhone.png 和 iPad.png 用于检查启动页面。启用在线课堂测试后可在日志中查看结果。

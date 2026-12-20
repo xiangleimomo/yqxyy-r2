@@ -26,6 +26,7 @@ for app in "$sim" "$device"; do
 done
 ditto -c -k --keepParent "$sim" ios/build/YQXYY-Simulator.app.zip
 ditto -c -k --keepParent "$device" ios/build/YQXYY-unsigned-iphoneos.app.zip
+python3 ios/package_ipa.py
 if [[ "${RUN_SIMULATORS:-0}" == 1 ]]; then
   for family in iPhone iPad; do bash ios/simulator.sh "$family"; done
 fi
