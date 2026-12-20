@@ -1,0 +1,35 @@
+name: YQXYY iOS build and simulator check
+on:
+  workflow_dispatch:
+  push:
+    branches: ['ios/1.0.0']
+    paths: ['ios/**', '.github/workflows/ios-app.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ios:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ios-check]')
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Test transcripts, build for both SDKs and launch on iPhone and iPad
+        env:
+          RUN_SIMULATORS: '1'
+        run: bash ios/ci.sh
+      - name: Store simulator app and unsigned device build
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: YQXYY-iOS-1.0.0-${{ github.run_number }}
+          path: ios/build/
+          retention-days: 14
+          if-no-files-found: warn
