@@ -34,8 +34,8 @@
     btn.type = 'button';
     btn.dataset.iosStudy = '1';
     btn.className = 'btn';
-    btn.style.cssText = 'margin:10px auto;display:flex;align-items:center;justify-content:center;min-height:44px;width:calc(100% - 24px);max-width:520px;border-radius:14px;background:#087c58;color:white;font-size:15px;font-weight:600';
-    btn.textContent = '精听练习 · 逐句播放与跟读';
+    btn.style.cssText = 'margin:10px auto;display:flex;align-items:center;justify-content:center;min-height:44px;width:calc(100% - 24px);max-width:520px;border-radius:14px;background:#126bc3;color:white;font-size:15px;font-weight:600';
+    btn.textContent = '精听练习 · 逐句循环与查词';
     panel.querySelector('.video-wrap')?.after(btn);
     btn.addEventListener('click', async () => {
       if (current || btn.disabled || typeof App === 'undefined') return;

@@ -57,9 +57,9 @@ final class ClassroomController: UIViewController, WKNavigationDelegate, WKUIDel
         browser.allowsBackForwardNavigationGestures = true
         browser.scrollView.contentInsetAdjustmentBehavior = .never
         browser.scrollView.backgroundColor = .systemBackground
-        spinner.color = .systemGreen
+        spinner.color = .systemBlue
         retry.setTitle("暂时无法打开课堂，点此重试", for: .normal)
-        retry.setTitleColor(.systemGreen, for: .normal)
+        retry.setTitleColor(.systemBlue, for: .normal)
         retry.addTarget(self, action: #selector(start), for: .touchUpInside)
         for element in [browser!, spinner, retry] as [UIView] {
             element.translatesAutoresizingMaskIntoConstraints = false
@@ -84,7 +84,14 @@ final class ClassroomController: UIViewController, WKNavigationDelegate, WKUIDel
         retry.isHidden = true
         browser.isHidden = false
         spinner.startAnimating()
-        browser.load(URLRequest(url: Portal.home, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30))
+        var url = Portal.home
+        #if DEBUG && targetEnvironment(simulator)
+        if SimulatorCheck.enabled {
+            url = URL(string: "#/lesson/three-kingdoms/1", relativeTo: Portal.home)!.absoluteURL
+            SimulatorCheck.start(browser)
+        }
+        #endif
+        browser.load(URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30))
     }
 
     private func failed(_ error: Error? = nil) {
@@ -184,6 +191,9 @@ final class ClassroomController: UIViewController, WKNavigationDelegate, WKUIDel
         host.modalPresentationStyle = .fullScreen
         send(lesson.id, "opened")
         present(host, animated: true)
+        #if DEBUG && targetEnvironment(simulator)
+        if SimulatorCheck.enabled { SimulatorCheck.verify(model, browser: browser) }
+        #endif
     }
 
     private func send(_ id: String, _ kind: String, position: Double = 0, ended: Bool = false) {

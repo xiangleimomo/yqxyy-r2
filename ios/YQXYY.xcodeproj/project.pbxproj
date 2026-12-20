@@ -12,6 +12,7 @@
 		A1C0DE00C0DE000000000021 = {isa = PBXBuildFile; fileRef = A1C0DE00C0DE000000000017; };
 		A1C0DE00C0DE000000000022 = {isa = PBXBuildFile; fileRef = A1C0DE00C0DE000000000018; };
 		A1C0DE00C0DE000000000023 = {isa = PBXBuildFile; fileRef = A1C0DE00C0DE000000000019; };
+		A1C0DE00C0DE000000000032 = {isa = PBXBuildFile; fileRef = A1C0DE00C0DE000000000031; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -23,11 +24,12 @@
 		A1C0DE00C0DE000000000019 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A1C0DE00C0DE00000000001A = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A1C0DE00C0DE000000000004 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YQXYY.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1C0DE00C0DE000000000031 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/SimulatorCheck.swift; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
 		A1C0DE00C0DE000000000003 = {isa = PBXGroup;
-			children = (A1C0DE00C0DE000000000005, A1C0DE00C0DE000000000006, );
+			children = (A1C0DE00C0DE000000000005, A1C0DE00C0DE000000000006, A1C0DE00C0DE000000000031, );
 			sourceTree = "<group>";
 		};
 		A1C0DE00C0DE000000000005 = {isa = PBXGroup;
@@ -45,7 +47,7 @@
 /* Begin PBXSourcesBuildPhase section */
 		A1C0DE00C0DE000000000007 = {isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = (A1C0DE00C0DE00000000001E, A1C0DE00C0DE00000000001F, A1C0DE00C0DE000000000020, A1C0DE00C0DE000000000021, );
+			files = (A1C0DE00C0DE00000000001E, A1C0DE00C0DE00000000001F, A1C0DE00C0DE000000000020, A1C0DE00C0DE000000000021, A1C0DE00C0DE000000000032, );
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */

@@ -27,19 +27,5 @@ done
 ditto -c -k --keepParent "$sim" ios/build/YQXYY-Simulator.app.zip
 ditto -c -k --keepParent "$device" ios/build/YQXYY-unsigned-iphoneos.app.zip
 if [[ "${RUN_SIMULATORS:-0}" == 1 ]]; then
-  for family in iPhone iPad; do
-    deviceID=$(xcrun simctl list devices available -j | python3 -c '
-import json, sys
-devices = json.load(sys.stdin)["devices"]
-print(next(d["udid"] for key in reversed(sorted(devices)) if "iOS-" in key
-           for d in devices[key] if d["name"].startswith(sys.argv[1])))' "$family")
-    echo "Starting $family simulator"
-    xcrun simctl bootstatus "$deviceID" -b
-    xcrun simctl install "$deviceID" "$sim"
-    xcrun simctl launch "$deviceID" com.yqxyy.english
-    sleep 12
-    xcrun simctl spawn "$deviceID" launchctl list | grep -F 'com.yqxyy.english' | grep -E '^[0-9]+'
-    xcrun simctl io "$deviceID" screenshot "ios/build/$family.png"
-    xcrun simctl shutdown "$deviceID"
-  done
+  for family in iPhone iPad; do bash ios/simulator.sh "$family"; done
 fi

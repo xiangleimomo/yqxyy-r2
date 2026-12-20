@@ -2,7 +2,7 @@ import AVKit
 import Combine
 import SwiftUI
 
-private let jade = Color(red: 0.02, green: 0.52, blue: 0.38)
+private let accent = Color(uiColor: .systemBlue)
 
 private final class PlaybackSurface: UIView {
     override class var layerClass: AnyClass { AVPlayerLayer.self }
@@ -26,7 +26,7 @@ private struct AirPlay: UIViewRepresentable {
         let view = AVRoutePickerView()
         view.prioritizesVideoDevices = true
         view.tintColor = .label
-        view.activeTintColor = .systemGreen
+        view.activeTintColor = .systemBlue
         return view
     }
     func updateUIView(_ view: AVRoutePickerView, context: Context) {}
@@ -85,7 +85,7 @@ private struct Sentence: View {
                 }.frame(minWidth: 44, minHeight: 44)
             }
             .accessibilityLabel("从 " + clock(cue.start) + " 播放")
-            .foregroundStyle(active ? jade : Color.secondary)
+            .foregroundStyle(active ? accent : Color.secondary)
             VStack(alignment: .leading, spacing: 5) {
                 if !cue.english.isEmpty {
                     Text(words).font(.body.weight(active ? .semibold : .regular))
@@ -100,9 +100,9 @@ private struct Sentence: View {
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(.vertical, 11).padding(.horizontal, 10)
-        .background(active ? jade.opacity(0.12) : Color.clear, in: RoundedRectangle(cornerRadius: 15))
+        .background(active ? accent.opacity(0.12) : Color.clear, in: RoundedRectangle(cornerRadius: 15))
         .overlay(alignment: .leading) {
-            if active { Capsule().fill(jade).frame(width: 3, height: 28) }
+            if active { Capsule().fill(accent).frame(width: 3, height: 28) }
         }
     }
 }
@@ -139,7 +139,7 @@ struct StudyView: View {
             }
             .background(Color(uiColor: .systemBackground))
         }
-        .tint(jade)
+        .tint(accent)
         .environment(\.openURL, OpenURLAction { url in
             guard url.scheme == "studyword", url.host == "define" else { return .discarded }
             model.pause()
@@ -161,7 +161,7 @@ struct StudyView: View {
                 Image(systemName: "chevron.left").font(.headline).frame(width: 44, height: 44)
             }.accessibilityLabel("返回课堂")
             VStack(alignment: .leading, spacing: 2) {
-                Text(model.lesson.series).font(.caption.weight(.medium)).foregroundStyle(jade)
+                Text(model.lesson.series).font(.caption.weight(.medium)).foregroundStyle(accent)
                 Text(model.lesson.title).font(.headline)
             }.lineLimit(1).frame(maxWidth: .infinity, alignment: .leading)
             AirPlay().frame(width: 44, height: 44).accessibilityLabel("隔空播放")
@@ -251,7 +251,7 @@ struct StudyView: View {
                 Spacer(minLength: 0)
                 Button(action: model.toggle) {
                     Image(systemName: model.playing ? "pause.fill" : "play.fill")
-                        .foregroundStyle(.white).frame(width: 46, height: 46).background(jade, in: Circle())
+                        .foregroundStyle(.white).frame(width: 46, height: 46).background(accent, in: Circle())
                 }.accessibilityLabel(model.playing ? "暂停" : "播放")
                 Spacer(minLength: 0)
                 skip(1)
@@ -260,7 +260,7 @@ struct StudyView: View {
                     Image(systemName: model.loop == nil ? "repeat.1" : "repeat.1.circle.fill")
                         .font(.title2).frame(width: 44, height: 44)
                 }
-                .foregroundStyle(model.loop == nil ? Color.primary : jade)
+                .foregroundStyle(model.loop == nil ? Color.primary : accent)
                 .disabled(model.transcript.cues.isEmpty)
                 .accessibilityLabel(model.loop == nil ? "开始单句循环" : "关闭单句循环")
                 Spacer(minLength: 0)
