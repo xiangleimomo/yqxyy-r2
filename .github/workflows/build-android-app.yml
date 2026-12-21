@@ -52,9 +52,11 @@ jobs:
         run: python3 android/publish-artwork.py --manifest /tmp/verified-artwork.json
       - name: Build slim APK
         env:
+          YQXYY_ANDROID_RELEASE_PKCS12_B64: ${{ secrets.YQXYY_ANDROID_RELEASE_PKCS12_B64 }}
+          YQXYY_ANDROID_RELEASE_PASSWORD: ${{ secrets.YQXYY_ANDROID_RELEASE_PASSWORD }}
           APK_ARTWORK_MANIFEST: /tmp/verified-artwork.json
           APK_ANNOUNCEMENT_ICON: /tmp/announcements.png
-        run: bash android/build-slim.sh
+        run: bash android/ci-build-official.sh
       - name: Check APK and record size
         env:
           GH_TOKEN: ${{ github.token }}
@@ -91,6 +93,15 @@ jobs:
           if [ -n "$CURRENT" ] && [ "$VERSION" != "$CURRENT" ] && [ "$(printf '%s\n%s\n' "$VERSION" "$CURRENT" | sort -V | tail -1)" = "$CURRENT" ]; then
             echo "Keep newer official version $CURRENT"; exit 0
           fi
+          if [ -n "$CURRENT" ]; then
+            a=$(sed -n '/certificate SHA-256 digest:/p' candidate/signature.txt)
+            b=$(sed -n '/certificate SHA-256 digest:/p' candidate/baseline-signature.txt)
+            test -n "$a" && test -n "$b"
+            if [ "$a" != "$b" ]; then
+              echo '::error::First migration from the legacy signature must be explicitly published separately. Current download was preserved.'
+              exit 1
+            fi
+          fi
           cp candidate/YQXYY-Android-Slim.apk YQXYY-Android.apk
           zip -q YQXYY-Android.zip YQXYY-Android.apk
           # Preserve the previously downloadable APK before updating the moving tag.
@@ -100,7 +111,7 @@ jobs:
               gh release create "$BACKUP" /tmp/baseline/YQXYY-Android.apk --title "一起学英语 Android v$CURRENT (archive)" --notes "Previous official APK preserved before slim release." --prerelease --latest=false
             fi
           fi
-          NOTES=$(printf 'Version: v%s\nCommit: %s\n\n轻量化 Android 版。移除游戏与 B站登录，公共资源由 R2 按需读取。\n使用测试签名；如覆盖安装签名不符，请先备份本地学习数据。\n' "$VERSION" "$GITHUB_SHA")
+          NOTES=$(printf 'Version: v%s\nCommit: %s\n\n轻量化 Android 版。移除游戏与 B站登录，公共资源由 R2 按需读取。\n正式固定签名。第一次从旧临时签名版本迁移前，请备份本机学习数据。\n' "$VERSION" "$GITHUB_SHA")
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" YQXYY-Android.apk YQXYY-Android.zip --clobber
             gh release edit "$TAG" --title "一起学英语 Android APP v$VERSION" --notes "$NOTES"
