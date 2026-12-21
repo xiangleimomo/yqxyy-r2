@@ -1,5 +1,6 @@
 name: Build main-package Android APK for handoff
 on:
+  workflow_dispatch:
   push:
     branches: [dot/story-main-apk]
     paths: ['.github/workflows/story-main-apk-build.yml']
@@ -7,6 +8,7 @@ permissions:
   contents: read
 jobs:
   apk:
+    if: github.ref == 'refs/heads/dot/story-main-apk'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -21,6 +23,34 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Restore ORIGINAL v1.8.37 debug signing key and verify certificate
+        env:
+          ORIGINAL_DEBUG_KEYSTORE_B64: ${{ secrets.ANDROID_V1837_DEBUG_KEYSTORE_B64 }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -z "$ORIGINAL_DEBUG_KEYSTORE_B64" ]; then
+            echo "::error::Missing ANDROID_V1837_DEBUG_KEYSTORE_B64. Supply only the original v1.8.37 debug.keystore; do not generate a new key."
+            exit 1
+          fi
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          gh release download android-app-latest --pattern YQXYY-Android.apk --output /tmp/published-baseline.apk --repo "$GITHUB_REPOSITORY"
+          "$sdk/apksigner" verify --print-certs /tmp/published-baseline.apk > /tmp/baseline-signature.txt
+          "$sdk/aapt" dump badging /tmp/published-baseline.apk > /tmp/baseline-badging.txt
+          grep -F "package: name='com.yqxyy.english' versionCode='84' versionName='1.8.37'" /tmp/baseline-badging.txt
+          umask 077
+          mkdir -p "$HOME/.android"
+          printf '%s' "$ORIGINAL_DEBUG_KEYSTORE_B64" | base64 --decode > "$HOME/.android/debug.keystore"
+          keytool -exportcert -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey > /tmp/original-cert.der
+          original=$(sha256sum /tmp/original-cert.der | awk '{print $1}')
+          baseline=$(awk '/Signer #1 certificate SHA-256 digest:/ {print $NF}' /tmp/baseline-signature.txt)
+          test -n "$baseline"
+          if [ "$original" != "$baseline" ]; then
+            echo "::error::The supplied keystore does not match the previously published v1.8.37 APK. No build will run."
+            exit 1
+          fi
+          echo 'Original v1.8.37 signing certificate verified.'
       - name: Build and verify main APK
         run: |
           set -euo pipefail
@@ -34,18 +64,24 @@ jobs:
           "$sdk/apksigner" verify --print-certs candidate/YQXYY-Android-1.8.38.apk > candidate/signature.txt
           "$sdk/aapt" dump badging candidate/YQXYY-Android-1.8.38.apk > candidate/apk-badging.txt
           grep -F "package: name='com.yqxyy.english' versionCode='85' versionName='1.8.38'" candidate/apk-badging.txt
+          unzip -l candidate/YQXYY-Android-1.8.38.apk > candidate/apk-entries.txt
+          grep -F 'assets/site/shiguang/index.html' candidate/apk-entries.txt
+          grep -F 'assets/site/shiguang/js/store.js' candidate/apk-entries.txt
           unzip -p candidate/YQXYY-Android-1.8.38.apk assets/site/index.html | grep -F 'js/story-access-admin.js'
           unzip -p candidate/YQXYY-Android-1.8.38.apk assets/site/js/story-access-admin.js | grep -F '/data/_story-access-admin'
-          curl -fLsS --retry 2 https://github.com/xiangleimomo/yqxyy-r2/releases/download/android-app-latest/YQXYY-Android.apk -o /tmp/published-baseline.apk
           "$sdk/apksigner" verify --print-certs /tmp/published-baseline.apk > candidate/baseline-signature.txt
           "$sdk/aapt" dump badging /tmp/published-baseline.apk > candidate/baseline-badging.txt
           grep -F "package: name='com.yqxyy.english' versionCode='84' versionName='1.8.37'" candidate/baseline-badging.txt
           sed -n '/certificate SHA-256 digest:/p' candidate/signature.txt > /tmp/cert-new
           sed -n '/certificate SHA-256 digest:/p' candidate/baseline-signature.txt > /tmp/cert-old
           test -s /tmp/cert-new && test -s /tmp/cert-old
-          if cmp -s /tmp/cert-new /tmp/cert-old; then echo 'signing-certificate-match' > candidate/upgrade-check.txt; else echo 'signing-certificate-mismatch: do not publish over current download' > candidate/upgrade-check.txt; fi
+          if ! cmp -s /tmp/cert-new /tmp/cert-old; then echo '::error::Signing certificate mismatch; refusing upgrade artifact.'; exit 1; fi
+          echo 'signing-certificate-match' > candidate/upgrade-check.txt
           cat candidate/upgrade-check.txt
           (cd candidate && sha256sum *.apk > SHA256SUMS)
+      - name: Remove private signing key from runner
+        if: always()
+        run: rm -f "$HOME/.android/debug.keystore" /tmp/original-cert.der
       - uses: actions/upload-artifact@v4
         with:
           name: YQXYY-Android-1.8.38
