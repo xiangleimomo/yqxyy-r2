@@ -109,14 +109,14 @@
         <div id="authPasswordConfirmRow" hidden><label for="accountPasswordConfirm">确认密码</label><input id="accountPasswordConfirm" type="password" minlength="8" autocomplete="new-password" placeholder="再次输入密码"></div><button class="account-primary" id="accountSubmit" type="submit">登录</button>
       </form>
       <div id="accountActions" hidden><p id="accountEmailLabel"></p><form id="accountNicknameForm"><label for="accountProfileNickname">账号昵称</label><input id="accountProfileNickname" required minlength="2" maxlength="40" autocomplete="nickname" placeholder="设置公开昵称"><button type="submit">保存昵称</button></form><p class="account-library-links"><a href="#/reading/mine/uploads" id="accountMyBooks">管理我的绘本</a><a href="#/magazines/mine/uploads" id="accountMyMagazines">管理我的期刊</a></p><div id="membershipAccountSettings"></div><div id="familyAccountSettings"></div>
-        <section id="storyAccessAdmin" class="remembered-accounts" hidden aria-label="动画故事授权">
+        <section id="storyAccessAdmin" class="remembered-accounts" hidden aria-label="Little Fox 授权">
           <details id="storyAccessAdminOpen">
-            <summary>动画故事授权</summary>
-            <p>只影响动画故事。对方需先注册并验证邮箱。</p>
+            <summary>Little Fox 授权</summary>
+            <p>只影响 Little Fox 动画故事。其他板块不使用这份名单。</p>
             <form id="storyAccessGrant">
               <label for="storyAccessEmail">账号邮箱</label>
               <input id="storyAccessEmail" type="email" required maxlength="254" autocomplete="off" placeholder="student@example.com">
-              <button type="submit">开通动画故事</button>
+              <button type="submit">开通 Little Fox</button>
             </form>
             <p id="storyAccessAdminStatus" role="status" aria-live="polite"></p>
             <div id="storyAccessList"></div>

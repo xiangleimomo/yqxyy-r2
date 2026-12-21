@@ -1,0 +1,53 @@
+name: Build main-package Android APK for handoff
+on:
+  push:
+    branches: [dot/story-main-apk]
+    paths: ['.github/workflows/story-main-apk-build.yml']
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Build and verify main APK
+        run: |
+          set -euo pipefail
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+          npm ci --no-audit --no-fund
+          npm test
+          bash android/build-slim.sh
+          mkdir -p candidate
+          cp android/app/build/outputs/apk/slim/app-slim.apk candidate/YQXYY-Android-1.8.38.apk
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          "$sdk/apksigner" verify --print-certs candidate/YQXYY-Android-1.8.38.apk > candidate/signature.txt
+          "$sdk/aapt" dump badging candidate/YQXYY-Android-1.8.38.apk > candidate/apk-badging.txt
+          grep -F "package: name='com.yqxyy.english' versionCode='85' versionName='1.8.38'" candidate/apk-badging.txt
+          unzip -p candidate/YQXYY-Android-1.8.38.apk assets/site/index.html | grep -F 'js/story-access-admin.js'
+          unzip -p candidate/YQXYY-Android-1.8.38.apk assets/site/js/story-access-admin.js | grep -F '/data/_story-access-admin'
+          curl -fLsS --retry 2 https://github.com/xiangleimomo/yqxyy-r2/releases/download/android-app-latest/YQXYY-Android.apk -o /tmp/published-baseline.apk
+          "$sdk/apksigner" verify --print-certs /tmp/published-baseline.apk > candidate/baseline-signature.txt
+          "$sdk/aapt" dump badging /tmp/published-baseline.apk > candidate/baseline-badging.txt
+          grep -F "package: name='com.yqxyy.english' versionCode='84' versionName='1.8.37'" candidate/baseline-badging.txt
+          sed -n '/certificate SHA-256 digest:/p' candidate/signature.txt > /tmp/cert-new
+          sed -n '/certificate SHA-256 digest:/p' candidate/baseline-signature.txt > /tmp/cert-old
+          test -s /tmp/cert-new && test -s /tmp/cert-old
+          if cmp -s /tmp/cert-new /tmp/cert-old; then echo 'signing-certificate-match' > candidate/upgrade-check.txt; else echo 'signing-certificate-mismatch: do not publish over current download' > candidate/upgrade-check.txt; fi
+          cat candidate/upgrade-check.txt
+          (cd candidate && sha256sum *.apk > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YQXYY-Android-1.8.38
+          path: candidate/
+          retention-days: 14

@@ -32,6 +32,7 @@
       method:'POST', headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},
       body:JSON.stringify({action,email}), cache:'no-store', signal:AbortSignal.timeout(12000)
     });
+    if ([404,405].includes(response.status)) throw Error('正式站尚未启用动态授权，目前仍按原名单访问。');
     if (response.status === 422) throw Error('找不到唯一匹配且已验证邮箱的账号。请先让对方注册并验证邮箱。');
     if ([401,403].includes(response.status)) throw Error('管理员权限验证未通过。');
     if (!response.ok) throw Error('暂时无法更新或读取授权，请稍后重试。');
