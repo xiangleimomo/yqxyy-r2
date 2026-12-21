@@ -62,7 +62,7 @@ window.BookReader = {
   async library(app, strict = false, kind = null, includeOfficial = true) {
     // Shared public book content is R2-only. Ownership is private user data.
     const publicRead=window.ContentAdmin?window.ContentAdmin.publicIndex('reading'):Promise.resolve(null);
-    const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), (kind==='magazine'||!includeOfficial)?Promise.resolve([]):app.getJSON('data/littlefox-episode-pdfs.json')]);
+    const [bundled, episodePdfs] = await Promise.all([app.getJSON('data/books.json'), (kind==='magazine'||!includeOfficial)?Promise.resolve([]):app.getJSON('data/littlefox-episode-pdfs.json').catch(()=>[])]);
     const official = new Map();
     for (const row of episodePdfs) {
       if (Number(row.level) === 0 || row.availability !== 'pdf' || !/^C\d{7}$/.test(row.contentId)) continue;

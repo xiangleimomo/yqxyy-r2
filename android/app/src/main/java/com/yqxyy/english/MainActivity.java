@@ -73,7 +73,6 @@ public class MainActivity extends Activity {
     private WebView browser;
     private NativeStudyPlayer nativeStudy;
     private MovieNativeHandoff movieHandoff;
-    private R2DiskCache r2DiskCache;
     private DlnaCast dlna;
     // Reuse the same local-network renderer/session as the original player.
     // Called only by NativeStudyPlayer for its current authorized media.
@@ -120,7 +119,7 @@ public class MainActivity extends Activity {
 
 
     // Serve the GitHub main snapshot bundled at build time under the trusted
-    // yqxxyy website origin. R2 /data/* is resolved by R2PublicDataProxy;
+    // yqxxyy website origin. R2 /data/* is resolved by the authenticated website proxy;
     // Supabase and other remote APIs remain online. Only public static assets
     // are packaged, so a site-origin change requires a new APK release.
     private WebResourceResponse bundledWebsiteFile(WebResourceRequest request) {
@@ -176,7 +175,6 @@ public class MainActivity extends Activity {
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
         // Android's app cache directory is OS-managed and does not touch user data.
-        r2DiskCache = new R2DiskCache(new File(getCacheDir(), "r2-assets"));
         getWindow().setStatusBarColor(Color.WHITE);
         getWindow().setNavigationBarColor(Color.WHITE);
         getWindow().getDecorView().setSystemUiVisibility(
@@ -245,19 +243,14 @@ public class MainActivity extends Activity {
                         new ByteArrayInputStream(new byte[0]));
                 }
                 if(movieHandoff!=null)movieHandoff.observe(request);
-                // Serve course catalogue and media straight from public R2,
-                // preserving same-origin URLs for the bundled Android website.
                 String artworkPath = request.getUrl().getPath();
                 if (artworkPath != null &&
                     (artworkPath.startsWith("/assets/covers/") || artworkPath.startsWith("/shiguang/assets/reference/"))) {
                     WebResourceResponse localArtwork = bundledWebsiteFile(request);
                     if (localArtwork != null) return localArtwork;
                 }
-                WebResourceResponse directR2 = R2PublicDataProxy.intercept(
-                    request, Uri.parse(BuildConfig.APP_URL).getHost(), r2DiskCache);
-                if (directR2 != null) return directR2;
-                WebResourceResponse bookPdf = R2BookPdfProxy.intercept(request, Uri.parse(BuildConfig.APP_URL).getHost());
-                if (bookPdf != null) return bookPdf;
+                // Let WebView send same-origin cookies to the private R2 edge proxy.
+                // Do not read the former anonymous R2 or local course cache here.
                 // TMDB landscape backdrop metadata is resolved by the APK,
                 // not by Netlify, while retaining the webpage's same-origin
                 // request URL and avoiding browser CORS restrictions.

@@ -264,30 +264,36 @@ window.SFCloud = {
       const c=window.STORYFOX_SUPABASE;
       this.client=window.supabase.createClient(c.url,c.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
       this.client.auth.onAuthStateChange((event, session)=>{
-        if(event==='SIGNED_OUT'){if(!this.switchingAccount){const uid=this.user?.id;if(uid)this.forgetAccount(uid);this.onSignedOut();}}
+        if(event==='SIGNED_OUT'){if(!this.switchingAccount&&this.user){const uid=this.user.id;this.forgetAccount(uid);this.onSignedOut();}}
         else if(this.switchingAccount)return;
         else if(event==='PASSWORD_RECOVERY') { this.open();this.mode('newPassword');this.setMessage('请设置一个新密码。'); }
         else if(['SIGNED_IN','INITIAL_SESSION','TOKEN_REFRESHED','USER_UPDATED'].includes(event) && session?.user){
           // Auth calls must run after the callback releases the SDK's session lock.
           this.rememberSession(session);
-          setTimeout(async()=>{if(this.switchingAccount)return;const current=await this.client.auth.getSession();if(current.data?.session?.user?.id===session.user.id)await this.onSession(current.data.session.user);},0);
+          setTimeout(async()=>{if(this.switchingAccount)return;const current=await this.client.auth.getSession();if(current.data?.session?.user?.id===session.user.id)await this.onSession(current.data.session.user,current.data.session);},0);
         }
       });
       const {data,error}=await this.client.auth.getSession();
       if(error) throw error;
-      if(data.session?.user) await this.onSession(data.session.user);
+      if(data.session?.user) await this.onSession(data.session.user,data.session);
       this.ready=true;
       if(this.shiguangReturn){if(this.user){this.shiguangReturn=false;location.replace('/shiguang/');}else this.open();}
       else if(openAccountFromArchive)this.open();
     }catch(e){this.setMessage('云端连接失败：'+e.message,true);this.updateHeader();}
   },
-  async onSession(user){
-    if(this.user?.id===user.id && this.active){this.user=user;const before=this.isAdmin();await this.verifyAdmin(user);this.updateHeader();if(before!==this.isAdmin()){this.app?.windowLayer?.replaceChildren();this.app?.updateUtilityNav();await this.app?.render();}return;}
+  async onSession(user,session){
+    if(this.user?.id===user.id && this.active){this.user=user;const before=this.isAdmin(),storyBefore=this.app?.storyAllowed;await Promise.all([this.verifyAdmin(user),this.syncStoryAccess(user,session)]);this.updateHeader();if(before!==this.isAdmin()||storyBefore!==this.app?.storyAllowed){this.app?.windowLayer?.replaceChildren();this.app?.updateUtilityNav();await this.app?.render();}return;}
     if(this.loginTask) return this.loginTask;
-    this.loginTask=this.enterAccount(user).finally(()=>{this.loginTask=null;});
+    this.loginTask=this.enterAccount(user,session).finally(()=>{this.loginTask=null;});
     return this.loginTask;
   },
-  async enterAccount(user){
+  async syncStoryAccess(user,session,reset=false){
+    if(reset)this.app?.resetStoryAccess?.();
+    const actual=session||((await this.client.auth.getSession()).data?.session);
+    if(this.user?.id!==user.id)return false;
+    return this.app?.updateStorySession?.(actual?.user?.id===user.id?actual:null);
+  },
+  async enterAccount(user,session){
     window.SFMembership?.reset();
     window.SFMedals?.identitySwitch();
     // Close previous account/guest floating windows before switching identity.
@@ -295,7 +301,7 @@ window.SFCloud = {
     // Switch scope BEFORE rendering; another account's cache is never shown.
     this.user=user;this.active=false;window.SFFamily?.identitySwitch();this.updateHeader();
     // Both requests are independent; keep admin verification fail-closed.
-    const adminCheck=this.verifyAdmin(user);
+    const adminCheck=Promise.all([this.verifyAdmin(user),this.syncStoryAccess(user,session,true)]);
     try{
       const learning=this.client.from('user_learning_state').select('*').eq('user_id',user.id).maybeSingle();
       const [{data,error}]=await Promise.all([learning,adminCheck]);this.updateHeader();
@@ -336,6 +342,7 @@ window.SFCloud = {
     if(this.timer)clearTimeout(this.timer);
     this.app?.windowLayer?.replaceChildren();
     this.user=null;this.active=false;this.pending=false;
+    this.app?.updateStorySession?.(null);
     document.dispatchEvent(new CustomEvent('sf-access-change'));
     this.updateHeader();this.app?.updateUtilityNav();this.app?.render();
     this.setMessage('已退出账号，当前处于游客模式。');
