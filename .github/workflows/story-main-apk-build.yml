@@ -2,13 +2,13 @@ name: Validate stable Android signing and APK
 on:
   workflow_dispatch:
   push:
-    branches: [dot/story-main-apk]
-    paths: ['.github/workflows/story-main-apk-build.yml', 'android/release-cert.sha256']
+    branches: [dot/story-main-apk-lite]
+    paths: ['.github/workflows/story-main-apk-build.yml', 'android/**', 'scripts/build-android-slim.cjs']
 permissions:
   contents: read
 jobs:
   apk:
-    if: github.ref == 'refs/heads/dot/story-main-apk'
+    if: github.ref == 'refs/heads/dot/story-main-apk-lite'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -20,6 +20,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - name: Install artwork encoder
+        run: python3 -m pip install --break-system-packages Pillow==12.0.0
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
@@ -44,6 +46,9 @@ jobs:
           grep -F 'assets/site/shiguang/js/store.js' candidate/apk-entries.txt
           unzip -p candidate/YQXYY-Android-1.8.38.apk assets/site/index.html | grep -F 'js/story-access-admin.js'
           unzip -p candidate/YQXYY-Android-1.8.38.apk assets/site/js/story-access-admin.js | grep -F '/data/_story-access-admin'
+          bytes=$(stat -c %s candidate/YQXYY-Android-1.8.38.apk)
+          echo "APK bytes: $bytes"
+          test "$bytes" -le 4194304
           (cd candidate && sha256sum *.apk > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
