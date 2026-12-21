@@ -108,7 +108,20 @@
         <label class="remember-device"><input id="rememberDevice" type="checkbox"> 在此受信任设备记住登录（非管理员）</label><div id="authPasswordRow"><label for="accountPassword">密码</label><input id="accountPassword" type="password" minlength="8" autocomplete="current-password" placeholder="至少 8 位"></div>
         <div id="authPasswordConfirmRow" hidden><label for="accountPasswordConfirm">确认密码</label><input id="accountPasswordConfirm" type="password" minlength="8" autocomplete="new-password" placeholder="再次输入密码"></div><button class="account-primary" id="accountSubmit" type="submit">登录</button>
       </form>
-      <div id="accountActions" hidden><p id="accountEmailLabel"></p><form id="accountNicknameForm"><label for="accountProfileNickname">账号昵称</label><input id="accountProfileNickname" required minlength="2" maxlength="40" autocomplete="nickname" placeholder="设置公开昵称"><button type="submit">保存昵称</button></form><p class="account-library-links"><a href="#/reading/mine/uploads" id="accountMyBooks">管理我的绘本</a><a href="#/magazines/mine/uploads" id="accountMyMagazines">管理我的期刊</a></p><div id="membershipAccountSettings"></div><div id="familyAccountSettings"></div><div class="account-data-actions"><button type="button" id="accountSync">立即同步</button><button type="button" id="accountImport">导入本设备游客记录</button><button type="button" id="accountLogout">退出账户</button></div></div>
+      <div id="accountActions" hidden><p id="accountEmailLabel"></p><form id="accountNicknameForm"><label for="accountProfileNickname">账号昵称</label><input id="accountProfileNickname" required minlength="2" maxlength="40" autocomplete="nickname" placeholder="设置公开昵称"><button type="submit">保存昵称</button></form><p class="account-library-links"><a href="#/reading/mine/uploads" id="accountMyBooks">管理我的绘本</a><a href="#/magazines/mine/uploads" id="accountMyMagazines">管理我的期刊</a></p><div id="membershipAccountSettings"></div><div id="familyAccountSettings"></div>
+        <section id="storyAccessAdmin" class="remembered-accounts" hidden aria-label="Little Fox 授权">
+          <details id="storyAccessAdminOpen">
+            <summary>Little Fox 授权</summary>
+            <p>只影响 Little Fox 动画故事。其他板块不使用这份名单。</p>
+            <form id="storyAccessGrant">
+              <label for="storyAccessEmail">账号邮箱</label>
+              <input id="storyAccessEmail" type="email" required maxlength="254" autocomplete="off" placeholder="student@example.com">
+              <button type="submit">开通 Little Fox</button>
+            </form>
+            <p id="storyAccessAdminStatus" role="status" aria-live="polite"></p>
+            <div id="storyAccessList"></div>
+          </details>
+        </section><div class="account-data-actions"><button type="button" id="accountSync">立即同步</button><button type="button" id="accountImport">导入本设备游客记录</button><button type="button" id="accountLogout">退出账户</button></div></div>
       <small class="account-footnote">登录后同步学习进度、测验、收藏和积分；未登录仍可作为游客学习。</small>
     </section>
   </div>
@@ -117,7 +130,8 @@
   <script defer src="js/content-admin.js?v=20261211-r2-native3"></script>
   <script defer src="js/source-access.js?v=20261107-allowlist-2"></script>
   <script defer src="js/membership.js?v=20261107-1"></script>
-  <script defer src="js/cloud-account.js?v=20261216-shiguang"></script>
+  <script defer src="js/cloud-account.js?v=story-access-1"></script>
+  <script defer src="js/story-access-admin.js?v=1"></script>
   <script defer src="js/read-dictionary.js?v=20261104-study-collections-1"></script>
   <script defer src="js/client-protection.js?v=20261101-1"></script>
   <script defer src="js/dytt-ad-skip.js?v=20261017-1"></script>
@@ -146,7 +160,7 @@
   <script defer src="js/desktop-player.js?v=20261202-browser-cast-1"></script>
   <script defer src="js/app-updates.js?v=20261114-kids-update-1"></script>
   <script defer src="js/guest-content.js?v=20261213-guest-scope"></script>
-  <script defer src="js/mobile-app.js?v=20261216-shiguang"></script>
+  <script defer src="js/mobile-app.js?v=story-access-1"></script>
   <script defer src="js/landscape-navigation.js?v=20261204-1"></script>
   <script defer src="js/announcements.js?v=20261211-r2-native2"></script>
   <script defer src="js/utility-counts.js?v=20261209-private-3"></script>
@@ -155,7 +169,7 @@
   <script defer src="assets/video-study/v1-admin-core.js?v=176-r2-unified"></script>
   <script defer src="assets/video-study/v1-storage.js?v=20261213-web-study-sync"></script>
   <script defer src="js/video-study-catalog.js?v=20261213-guest-scope-2"></script>
-  <script defer src="js/app.js?v=20261213-guest-scope-2"></script>
+  <script defer src="js/app.js?v=story-access-1"></script>
   <script defer src="js/mobile-games.js?v=20261209-private-2"></script>
 <div id="readingPopup" class="reading-popup"></div>
 </body>

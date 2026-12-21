@@ -6,8 +6,8 @@ import { getObject, objectURL } from '../netlify/lib/r2.mjs';
 
 test('R2 updates appear on the next request without changing the website URL', async () => {
   let text = 'version 1';
-  const fetcher = async key => { assert.equal(key, 'data/series-list.json'); return new Response(text); };
-  const req = () => new Request('https://example.test/data/series-list.json?v=123');
+  const fetcher = async key => { assert.equal(key, 'data/reading/v2/index.json'); return new Response(text); };
+  const req = () => new Request('https://example.test/data/reading/v2/index.json?v=123');
   assert.equal(await (await serveData(req(), fetcher)).text(), 'version 1');
   text = 'version 2';
   const response = await serveData(req(), fetcher);

@@ -44,9 +44,11 @@ jobs:
         run: python3 android/publish-artwork.py --manifest /tmp/verified-artwork.json
       - name: Build slim APK
         env:
+          YQXYY_ANDROID_RELEASE_PKCS12_B64: ${{ secrets.YQXYY_ANDROID_RELEASE_PKCS12_B64 }}
+          YQXYY_ANDROID_RELEASE_PASSWORD: ${{ secrets.YQXYY_ANDROID_RELEASE_PASSWORD }}
           APK_ARTWORK_MANIFEST: /tmp/verified-artwork.json
           APK_ANNOUNCEMENT_ICON: /tmp/announcements.png
-        run: bash android/build-slim.sh
+        run: bash android/ci-build-official.sh
       - name: Check APK and record size
         env:
           GH_TOKEN: ${{ github.token }}

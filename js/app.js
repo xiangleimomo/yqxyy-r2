@@ -5,16 +5,59 @@ const App = {
   activeLessonTab: 'watch',
   searchTimer: null,
   searchRequest: 0,
+  storyAllowed: false,
+  storyEpoch: 0,
+  storySessionQueue: Promise.resolve(),
+  storyPath(path){
+    const key=String(path).replace(/^\//,'');
+    return ['data/series-list.json','data/search-index.json','data/littlefox-episode-pdfs.json'].includes(key)||
+      /^data\/(?:little-fox-[^/]+|journey-to-the-west|three-kingdoms)\//.test(key);
+  },
+  resetStoryAccess(){
+    this.storyAllowed=false;this.storyEpoch++;
+    for(const path of Object.keys(this.cache))if(this.storyPath(path))delete this.cache[path];
+    for(const path of this.pendingJSON.keys())if(this.storyPath(path))this.pendingJSON.delete(path);
+  },
+  updateStorySession(session,{reset=false}={}){
+    if(reset||!session)this.resetStoryAccess();
+    const epoch=this.storyEpoch;
+    const token=session?.access_token;
+    const run=this.storySessionQueue.then(async()=>{
+      if(epoch!==this.storyEpoch)return false;
+      let allowed=false;
+      try{
+        const response=await fetch('/data/_story-access',{method:token?'POST':'DELETE',credentials:'same-origin',
+          cache:'no-store',redirect:'error',headers:token?{Authorization:'Bearer '+token}:{}});
+        allowed=Boolean(token)&&response.status===204;
+      }catch{}
+      if(epoch!==this.storyEpoch)return false;
+      if(!allowed&&this.storyAllowed)this.resetStoryAccess();
+      this.storyAllowed=allowed;
+      return allowed;
+    });
+    this.storySessionQueue=run.catch(()=>false);
+    return run;
+  },
+  storyGate(){
+    this.el().innerHTML='<div class="empty"><h2>动画故事仅向获授权账号开放</h2><p>其他学习板块不受影响。</p><button type="button" class="btn" data-story-sign-in>登录或切换账号</button></div>';
+    this.el().querySelector('[data-story-sign-in]')?.addEventListener('click',()=>window.SFCloud?.open());
+  },
   async getJSON(path,{refresh=false}={}){
-    if(!refresh&&this.cache[path])return this.cache[path];
+    const restricted=this.storyPath(path),epoch=this.storyEpoch;
+    if(restricted&&!this.storyAllowed)throw new Error('动画故事仅向获授权账号开放');
+    if(!restricted&&!refresh&&this.cache[path])return this.cache[path];
     // Concurrent homepage cards, movie directory and course widgets may
     // request the same R2 JSON. One in-flight request is enough.
     if(this.pendingJSON.has(path))return this.pendingJSON.get(path);
     const request=(async()=>{
       const res=await fetch(path,{cache:'no-store'});
+      if(restricted&&(res.status===401||res.status===403)&&epoch===this.storyEpoch){
+        this.resetStoryAccess();this.render();
+      }
       if(!res.ok)throw new Error('无法加载 '+path);
       const data=await res.json();
-      this.cache[path]=data;
+      if(restricted&&epoch!==this.storyEpoch)throw new Error('账号已切换');
+      if(!restricted)this.cache[path]=data;
       return data;
     })().finally(()=>{
       if(this.pendingJSON.get(path)===request)this.pendingJSON.delete(path);
@@ -60,7 +103,7 @@ const App = {
     if(cloudInit)await cloudInit;
     else if(window.SFCloud&&!needsCloudBeforeRender){
       await window.SFCloud.init(this);
-      if(['movies','movie-hub','announcements','announcement-admin'].includes(this.route()[0])) await this.render();
+      if(['home','search','movies','movie-hub','announcements','announcement-admin'].includes(this.route()[0])) await this.render();
     }
     window.SiteAnnouncements?.mount();
   },
@@ -192,6 +235,9 @@ const App = {
         if(a === 'search') return await window.BookCommunity.renderSearch(this,decodeURIComponent(b || ''));
         return a === 'local' ? window.BookReader.renderLocalLibrary(this) : await window.BookReader.renderList(this);
       }
+      const storyPage=page==='home'||page==='search'||
+        (['series','lesson','series-books'].includes(page)&&this.storyPath('data/'+(a||'')+'/series.json'));
+      if(storyPage&&!this.storyAllowed)return this.storyGate();
       if(['series','lesson','series-books'].includes(page)&&window.GuestContent?.guest()&&!window.GuestContent.story(a))return window.GuestContent.gate(this);
       if(page === 'series-books') return await window.BookReader.renderSeriesLibrary(this, a);
       if(page === 'reader'||page === 'magazine-reader') return await window.BookReader.renderReader(this, a, b);

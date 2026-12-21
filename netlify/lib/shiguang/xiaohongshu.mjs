@@ -1,4 +1,4 @@
-import { normalizeTravelMedia, MAX_TRAVEL_MEDIA } from '../../js/travel-media.js';
+import { normalizeTravelMedia, MAX_TRAVEL_MEDIA } from '../../../shiguang/js/travel-media.js';
 const allowed = url => url.protocol === 'https:' && !url.username && !url.password && ['www.xiaohongshu.com', 'xiaohongshu.com', 'xhslink.com'].includes(url.hostname) && (!url.port || url.port === '443');
 export function parseShareLink(text) {
   const cleaned = String(text || '').replace(/\\([.:/])/g, '$1');

@@ -1,6 +1,10 @@
 import { getObject } from './r2.mjs';
+import { checkStoryRequest, denied, internalStoryBackup, privateHeaders, storyKey, storyAdmin, storyAdminPath, storySession, storySessionPath } from './story-access.mjs';
 
-export async function serveData(request, fetchObject = getObject) {
+export async function serveData(request, fetchObject = getObject, checkAccess = checkStoryRequest) {
+  const path = new URL(request.url).pathname;
+  if (path === storySessionPath) return storySession(request);
+  if (path === storyAdminPath) return storyAdmin(request);
   const headers = new Headers({ 'Cache-Control': 'no-store', 'Netlify-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
   if (!['GET', 'HEAD'].includes(request.method)) {
     headers.set('Allow', 'GET, HEAD');
@@ -11,6 +15,13 @@ export async function serveData(request, fetchObject = getObject) {
   catch { return new Response(null, { status: 400, headers }); }
   if (!key.startsWith('data/') || key.endsWith('/') || key.split('/').some(p => !p || p === '.' || p === '..' || p.includes('\\')) || /[\x00-\x1f]/.test(key)) return new Response(null, { status: 400, headers });
   try {
+    if (storyKey(key)) {
+      const status = await checkAccess(request);
+      if (status !== 204) return denied(status);
+      // Operational backups are not a browser-facing course source.
+      if (internalStoryBackup(key)) return denied(404);
+      for (const [name, value] of Object.entries(privateHeaders)) headers.set(name, value);
+    }
     const forwarded = new Headers();
     for (const name of ['range', 'if-range', 'if-none-match', 'if-modified-since']) if (request.headers.has(name)) forwarded.set(name, request.headers.get(name));
     const upstream = await fetchObject(key, { method: request.method, headers: forwarded, signal: AbortSignal.timeout(20000) });

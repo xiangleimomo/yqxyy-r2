@@ -20,19 +20,31 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    // v1.8.37: Slim learning client candidate.
-    versionCode 84
-    versionName '1.8.37'
+    // v1.8.38: Use same-origin sessions for Little Fox private R2 access.
+    versionCode 85
+    versionName '1.8.38'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
   }
-  // Experimental size-optimized APK; leaves the official debug build unchanged.
+  signingConfigs {
+    official {
+      def releaseStore = System.getenv('YQXYY_RELEASE_STORE')
+      if (releaseStore) {
+        storeFile file(releaseStore)
+        storePassword System.getenv('YQXYY_RELEASE_PASSWORD')
+        keyAlias 'yqxyy-release'
+        keyPassword System.getenv('YQXYY_RELEASE_PASSWORD')
+        storeType 'PKCS12'
+      }
+    }
+  }
+  // Debug builds are for development only. Slim is the official distribution variant.
   buildTypes {
     slim {
       initWith release
       matchingFallbacks = ['release']
-      signingConfig signingConfigs.debug
+      signingConfig signingConfigs.official
       debuggable false
       minifyEnabled true
       shrinkResources true
