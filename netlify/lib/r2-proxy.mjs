@@ -1,8 +1,10 @@
 import { getObject } from './r2.mjs';
-import { checkStoryRequest, denied, internalStoryBackup, privateHeaders, storyKey, storySession, storySessionPath } from './story-access.mjs';
+import { checkStoryRequest, denied, internalStoryBackup, privateHeaders, storyKey, storyAdmin, storyAdminPath, storySession, storySessionPath } from './story-access.mjs';
 
 export async function serveData(request, fetchObject = getObject, checkAccess = checkStoryRequest) {
-  if (new URL(request.url).pathname === storySessionPath) return storySession(request);
+  const path = new URL(request.url).pathname;
+  if (path === storySessionPath) return storySession(request);
+  if (path === storyAdminPath) return storyAdmin(request);
   const headers = new Headers({ 'Cache-Control': 'no-store', 'Netlify-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
   if (!['GET', 'HEAD'].includes(request.method)) {
     headers.set('Allow', 'GET, HEAD');

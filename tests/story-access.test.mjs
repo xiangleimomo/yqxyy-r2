@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkStoryRequest, storyCookie, storySession, verifyStoryToken } from '../netlify/lib/story-access.mjs';
+import { checkStoryRequest, storyAdmin, storyCookie, storySession, verifyStoryToken } from '../netlify/lib/story-access.mjs';
 import { serveData } from '../netlify/lib/r2-proxy.mjs';
 
 const origin = 'https://app.example.test';
@@ -8,9 +8,14 @@ const token = 'test.token.value';
 const admin = {id:'a', app_metadata:{site_admin:true}};
 const allowed = {id:'b', email:'MEMBER@example.test', email_confirmed_at:'2026-12-21'};
 const ordinary = {id:'c', email:'other@example.test', email_confirmed_at:'2026-12-21', user_metadata:{site_admin:true}};
-const verify = (user, status=200) => t => verifyStoryToken(t,{
+const verify = (user, status=200, override=null, decisionStatus=200) => t => verifyStoryToken(t,{
   allowedEmails:'member@example.test',
   fetcher:async (url,opts)=>{
+    if (url.endsWith('/rest/v1/rpc/story_access_decision')) {
+      assert.equal(opts.method,'POST');
+      assert.equal(opts.headers.Authorization,'Bearer '+token);
+      return Response.json(override,{status:decisionStatus});
+    }
     assert.match(url,/^https:\/\/[^/]+\.supabase\.co\/auth\/v1\/user$/);
     assert.equal(opts.headers.Authorization,'Bearer '+token);
     return Response.json(user,{status});
@@ -80,4 +85,44 @@ test('prefetch and authorized requests never expose credentials to R2; other mod
   assert.equal((await serveData(request('/data/__littlefox-sync/backups/day/a',{headers:withCookie}),pass,checked(admin))).status,404);
   for (const file of ['movie-library/v2/index.json','reading/v2/index.json','books.json','video-study/catalog-v2.json','announcements/v1/index.json'])
     assert.equal((await serveData(request('/data/'+file),pass,()=>{assert.fail('unrelated module');})).status,200);
+});
+
+test('permission changes apply on next request, and explicit denial overrides legacy access',async()=>{
+  assert.equal(await verify(ordinary,200,true)(token),204);
+  assert.equal(await verify(allowed,200,false)(token),403);
+  assert.equal(await verify(allowed,200,null,503)(token),503);
+  assert.equal(await verify(ordinary,200,{})(token),503);
+  assert.equal(await verify({...ordinary,email_confirmed_at:null},200,true)(token),403);
+});
+
+test('only a verified administrator can list, grant, or revoke from same origin',async()=>{
+  const make = (action,email='other@example.test',at=origin) => request('/data/_story-access-admin',{
+    method:'POST',headers:{Origin:at,Authorization:'Bearer '+token,'Content-Type':'application/json'},
+    body:JSON.stringify({action,email})
+  });
+  const rows = [{email:'member@example.test',enabled:false},{email:'other@example.test',enabled:true}];
+  let rpcCalls=0;
+  const deps = user=>({allowedEmails:'member@example.test,legacy@example.test',fetcher:async(url,opts)=>{
+    assert.equal(opts.headers.Authorization,'Bearer '+token);
+    if (url.endsWith('/auth/v1/user')) return Response.json(user);
+    assert.match(url,/story_access_manage$/); rpcCalls++;
+    const {p_action,p_email}=JSON.parse(opts.body);
+    if (p_action==='list') return Response.json(rows);
+    return Response.json({email:p_email,enabled:p_action==='grant'});
+  }});
+  assert.equal((await storyAdmin(make('grant',undefined,'https://other.example.test'),deps(admin))).status,403);
+  assert.equal((await storyAdmin(make('list'),deps(ordinary))).status,403);
+  assert.equal((await storyAdmin(make('list'),deps({}))).status,401);
+  assert.equal((await storyAdmin(make('grant','not an email'),deps(admin))).status,400);
+  assert.equal(rpcCalls,0);
+  const read=await storyAdmin(make('list'),deps(admin));
+  assert.equal(read.headers.get('cache-control'),'private, no-store');
+  assert.deepEqual(await read.json(),[
+    {email:'legacy@example.test',enabled:true,source:'legacy'},
+    {email:'member@example.test',enabled:false,source:'dynamic'},
+    {email:'other@example.test',enabled:true,source:'dynamic'}
+  ]);
+  assert.deepEqual(await (await storyAdmin(make('grant'),deps(admin))).json(),{email:'other@example.test',enabled:true});
+  assert.deepEqual(await (await storyAdmin(make('revoke'),deps(admin))).json(),{email:'other@example.test',enabled:false});
+  assert.equal(rpcCalls,3);
 });
