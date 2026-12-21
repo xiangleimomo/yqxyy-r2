@@ -203,7 +203,7 @@ window.SFCloud = {
         link.prepend(image);
       }
       image.src='assets/icons/account.webp';
-      const label=admin?'管理员账户':this.user?(this.nickname()||'我的账户'):'注册 / 登录';
+      const label=admin?'管理员账户':this.user?(this.nickname()||'我的账户'):'登录';
       link.setAttribute('aria-label',label);
       link.setAttribute('title',label);
     }
@@ -264,6 +264,7 @@ window.SFCloud = {
       const c=window.STORYFOX_SUPABASE;
       this.client=window.supabase.createClient(c.url,c.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
       this.client.auth.onAuthStateChange((event, session)=>{
+        if(event==='TOKEN_REFRESHED'&&session?.access_token)fetch('/_admission',{method:'POST',headers:{Authorization:'Bearer '+session.access_token}}).then(r=>{if(!r.ok)location.replace('/')});
         if(event==='SIGNED_OUT'){if(!this.switchingAccount){const uid=this.user?.id;if(uid)this.forgetAccount(uid);this.onSignedOut();}}
         else if(this.switchingAccount)return;
         else if(event==='PASSWORD_RECOVERY') { this.open();this.mode('newPassword');this.setMessage('请设置一个新密码。'); }
@@ -330,6 +331,8 @@ window.SFCloud = {
     if(this.ready&&this.shiguangReturn&&this.user?.id===user.id){this.shiguangReturn=false;location.replace('/shiguang/');}
   },
   onSignedOut(){
+    document.body.hidden=true;
+    fetch('/_admission',{method:'POST'}).finally(()=>location.replace('/'));
     window.SFMedals?.identitySwitch();
     window.SFFamily?.reset();
     this.adminCheckVersion++;this.adminVerified=false;this.adminUserId=null;
@@ -407,7 +410,6 @@ window.SFCloud = {
     document.getElementById('accountPassword').required=mode==='login'||mode==='signup'||mode==='newPassword';
     document.getElementById('accountEmail').required=mode!=='newPassword';
     document.getElementById('accountSubmit').textContent=mode==='signup'?'注册':mode==='reset'?'发送重置邮件':mode==='newPassword'?'设置新密码':'登录';
-    document.getElementById('accountSignup').hidden=mode==='account';
     document.getElementById('accountLogin').hidden=mode==='account';
     document.getElementById('accountReset').hidden=mode==='account';
     document.getElementById('accountEmailLabel').textContent=this.user?(this.nickname()||'请设置账号昵称'):'';
@@ -430,17 +432,7 @@ window.SFCloud = {
       if(this.authMode==='newPassword'){
         if(password.length<8)throw new Error('新密码至少需要 8 位。');
         result=await this.client.auth.updateUser({password});
-      }else if(this.authMode==='signup'){
-        if(password.length<8)throw new Error('密码至少需要 8 位。');
-        const confirmation=document.getElementById('accountPasswordConfirm')?.value;
-        if(confirmation!==password)throw new Error('两次输入的密码不一致，请重新确认。');
-        const nickname=document.getElementById('accountNickname').value.trim();
-        if(nickname.length<2||nickname.length>40)throw new Error('昵称需要 2–40 个字。');
-        const lookup=await this.client.rpc('sf_email_registered',{candidate:email});
-        if(lookup.error)throw new Error('暂时无法检查邮箱，请稍后重试。');
-        if(lookup.data===true)throw new Error('该邮箱已注册，请更换其他邮箱注册使用。');
-        result=await this.client.auth.signUp({email,password,options:{data:{display_name:nickname},emailRedirectTo:location.origin+location.pathname}});
-        if(result.error?.code==='user_already_exists'||(!result.error&&Array.isArray(result.data?.user?.identities)&&result.data.user.identities.length===0))throw new Error('该邮箱已注册，请更换其他邮箱注册使用。');
+      }else if(this.authMode==='signup'){throw Error('请联系管理员开通账号');
       }else if(this.authMode==='reset'){
         result=await this.client.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});
       }else result=await this.client.auth.signInWithPassword({email,password});

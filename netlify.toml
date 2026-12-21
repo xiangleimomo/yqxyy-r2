@@ -4,6 +4,10 @@
   edge_functions = "netlify/edge-functions"
 
 [[edge_functions]]
+  function = "admission"
+  path = "/*"
+
+[[edge_functions]]
   function = "r2-data"
   path = "/data/*"
 
