@@ -6,6 +6,7 @@ test -n "${YQXYY_RELEASE_STORE:-}" && test -s "$YQXYY_RELEASE_STORE" && test -n 
   exit 1
 }
 node scripts/build-android-slim.cjs
+python3 android/optimize-bundled-artwork.py android/app/src/main/assets/site
 cd android
 gradle --no-daemon --stacktrace assembleSlim -PbuildSha="$(git rev-parse HEAD)"
 apk=app/build/outputs/apk/slim/app-slim.apk
