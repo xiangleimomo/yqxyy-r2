@@ -6,6 +6,7 @@
  // Persist only small, validated public snapshots across app restarts.
  const diskKey=g=>"sf-public-catalog-v1:"+g,limit=160000;
  function restore(group){
+  if(group==="books"||group==="movies-animation")return null;
   try{
    const raw=localStorage.getItem(diskKey(group));if(!raw||raw.length>limit)return null;
    const e=JSON.parse(raw),now=Date.now();
@@ -14,7 +15,7 @@
    return e;
   }catch{return null}
  }
- function persist(group,value){try{const raw=JSON.stringify(value);if(raw.length<=limit)localStorage.setItem(diskKey(group),raw);else localStorage.removeItem(diskKey(group))}catch{}}
+ function persist(group,value){if(group==="books"||group==="movies-animation")return;try{const raw=JSON.stringify(value);if(raw.length<=limit)localStorage.setItem(diskKey(group),raw);else localStorage.removeItem(diskKey(group))}catch{}}
  const id=x=>obj(x)&&typeof x.id==="string"&&x.id.length>0&&x.id.length<=160;
  function valid(group,data){
   if(group.startsWith("movies-"))return Array.isArray(data)&&data.every(r=>id(r)&&r.category===group.slice(7)&&["movie","tv"].includes(r.media_type)&&typeof r.title==="string"&&!Object.hasOwn(r,"created_by")&&!Object.hasOwn(r,"playback_sources"));

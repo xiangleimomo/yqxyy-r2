@@ -6,6 +6,11 @@ const App = {
   searchTimer: null,
   searchRequest: 0,
   async getJSON(path,{refresh=false}={}){
+    if(!window.SFCloud?.rights?.enabled)throw Error('请先登录');
+    if(!window.SFCloud.rights.little_fox){
+      if(['data/series-list.json','data/littlefox-episode-pdfs.json'].includes(path))return [];
+      if(path==='data/search-index.json')return {items:[]};
+    }
     if(!refresh&&this.cache[path])return this.cache[path];
     // Concurrent homepage cards, movie directory and course widgets may
     // request the same R2 JSON. One in-flight request is enough.
@@ -47,21 +52,12 @@ const App = {
     window.SFFamily?.init(this);
     window.SFMedals?.init(this);
     this.updateUtilityNav();
-    // On phone/tablet, initialize the cloud catalogue before the first render.
-    // This avoids painting an incomplete homepage and then visibly rendering it again.
-    const [firstPage,firstArg]=this.route();
-    // Public mobile home has no private/entitlement content; show it while restoring the session.
-    // Other mobile routes retain the existing identity gate.
-    const publicMobileHome=window.MobileApp?.active&&firstPage==='home'&&!firstArg;
-    const needsCloudBeforeRender=!publicMobileHome&&(window.MobileApp?.active||['movie','movie-series','series','lesson','reader','magazine-reader','series-books','video-study'].includes(firstPage));
-    const cloudInit=publicMobileHome?window.SFCloud?.init(this):null;
-    if(needsCloudBeforeRender&&window.SFCloud) await window.SFCloud.init(this);
-    await this.render();
-    if(cloudInit)await cloudInit;
-    else if(window.SFCloud&&!needsCloudBeforeRender){
-      await window.SFCloud.init(this);
-      if(['movies','movie-hub','announcements','announcement-admin'].includes(this.route()[0])) await this.render();
+    await window.SFCloud.init(this);
+    if(!window.SFCloud.rights){
+      if(document.getElementById('accountDialog').hidden)window.SFCloud.open();
+      return;
     }
+    await this.render();
     window.SiteAnnouncements?.mount();
   },
   normalizeSearch(value){return String(value??'').normalize('NFKC').trim().toLowerCase();},
@@ -127,6 +123,13 @@ const App = {
     box.hidden=false; input.setAttribute('aria-expanded','true');
   },
   async render(){
+    if(!window.SFCloud?.rights?.enabled)return;
+    if(!window.SFCloud.rights.little_fox){
+      const [route,key]=this.route();
+      if((['series','lesson','series-books'].includes(route)&&!String(key).startsWith('movie-'))||
+        (route==='home'&&(key||!window.MobileApp?.active))||['search','records','bookshelf'].includes(route)||
+        (route==='reader'&&/^littlefox-/i.test(key))){location.hash='#/movies';return}
+    }
     window.YQXAnimationStudyContext=null;
     const [page, a, b] = this.route();
     window.MovieClassroom?.trackRoute?.(location.hash||'#/home');
@@ -2179,7 +2182,7 @@ addPoints(n=1){
       const rows=this.storage(kind)||[],selected=categoryFilter.value,categories=[...new Set(rows.filter(row=>!row.deletedAt).map(row=>row.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
       categoryFilter.innerHTML='<option value="">全部分类</option><option value="__uncategorized">未分类</option>'+categories.map(name=>`<option value="${e(name)}">${e(name)}</option>`).join('');if([...categoryFilter.options].some(option=>option.value===selected))categoryFilter.value=selected;
       const query=search.value.trim().toLowerCase();
-      const filtered=rows.map((row,index)=>{const type=row.sourceType||(String(row.seriesId||'').startsWith('movie-')?'movie':'animation'),title=row.sourceTitle||titles.get(row.seriesId)||row.seriesId||labels[type]||'收藏',href=row.sourceHref||(row.seriesId&&row.episodeId?`#/lesson/${encodeURIComponent(row.seriesId)}/${Number(row.episodeId)}`:'');return {row,index,type,title,href};}).filter(({row,type,title})=>!row.deletedAt&&(!sourceFilter.value||type===sourceFilter.value)&&(!categoryFilter.value||(categoryFilter.value==='__uncategorized'?!row.category:row.category===categoryFilter.value))&&(!query||[row.word,row.meaning,row.sentence,row.translation,title,row.category].join(' ').toLowerCase().includes(query))).reverse();
+      const filtered=rows.map((row,index)=>{const type=row.sourceType||(String(row.seriesId||'').startsWith('movie-')?'movie':'animation'),title=row.sourceTitle||titles.get(row.seriesId)||row.seriesId||labels[type]||'收藏',href=row.sourceHref||(row.seriesId&&row.episodeId?`#/lesson/${encodeURIComponent(row.seriesId)}/${Number(row.episodeId)}`:'');return {row,index,type,title,href};}).filter(({row,type,title})=>!row.deletedAt&&(window.SFCloud.rights?.little_fox||type!=='animation'&&!String(row.sourceId||'').startsWith('littlefox-'))&&(!sourceFilter.value||type===sourceFilter.value)&&(!categoryFilter.value||(categoryFilter.value==='__uncategorized'?!row.category:row.category===categoryFilter.value))&&(!query||[row.word,row.meaning,row.sentence,row.translation,title,row.category].join(' ').toLowerCase().includes(query))).reverse();
       host.querySelector('#studyCollectionCount').textContent=`${filtered.length} ${word?'条单词 / 短语':'条句子'}`;
       host.querySelector('#studyCollectionItems').innerHTML=filtered.map(({row,index,type,title,href})=>`<article class="mini-card study-collection-card"><${word?'h3':'p'}>${e(word?row.word:row.sentence)}</${word?'h3':'p'}>${row.meaning||row.translation?`<div class="meaning">${e(row.meaning||row.translation)}</div>`:''}${row.example?`<div class="example">${e(row.example)}</div>`:''}<p class="muted">${e(labels[type])} · ${e(title)}${row.page?' · 第 '+Number(row.page)+' 页':row.episodeId?' · 第 '+Number(row.episodeId)+' 集':''}${row.category?' · '+e(row.category):''}</p><div class="study-collection-actions">${href.startsWith('#/')?`<a href="${e(href)}">查看来源</a>`:''}<button type="button" data-study-speak="${index}">朗读</button><button type="button" data-study-category="${index}">分类</button><button type="button" data-study-remove="${index}">移除</button></div></article>`).join('')||'<div class="empty">暂无匹配收藏。在动画阅读或绘本、期刊的可选文字中选中英文，即可收藏。</div>';
       host.querySelectorAll('[data-study-speak]').forEach(button=>button.onclick=()=>{const row=rows[Number(button.dataset.studySpeak)];this.speakText(row.word||row.sentence);});

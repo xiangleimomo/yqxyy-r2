@@ -75,6 +75,7 @@ window.SFCloud = {
     const host=document.getElementById('rememberedAccounts');if(!host)return;
     host.replaceChildren();
     const add=(label,action,disabled=false)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled||this.switchingAccount;b.onclick=action;return b;};
+    if(this.user)return;
     const rows=this.remembered();
     for(const row of Object.values(rows)){
       if(!row?.id)continue;
@@ -264,14 +265,13 @@ window.SFCloud = {
       const c=window.STORYFOX_SUPABASE;
       this.client=window.supabase.createClient(c.url,c.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
       this.client.auth.onAuthStateChange((event, session)=>{
-        if(event==='TOKEN_REFRESHED'&&session?.access_token)fetch('/_admission',{method:'POST',headers:{Authorization:'Bearer '+session.access_token}}).then(r=>{if(!r.ok)location.replace('/')});
         if(event==='SIGNED_OUT'){if(!this.switchingAccount){const uid=this.user?.id;if(uid)this.forgetAccount(uid);this.onSignedOut();}}
         else if(this.switchingAccount)return;
         else if(event==='PASSWORD_RECOVERY') { this.open();this.mode('newPassword');this.setMessage('请设置一个新密码。'); }
         else if(['SIGNED_IN','INITIAL_SESSION','TOKEN_REFRESHED','USER_UPDATED'].includes(event) && session?.user){
           // Auth calls must run after the callback releases the SDK's session lock.
           this.rememberSession(session);
-          setTimeout(async()=>{if(this.switchingAccount)return;const current=await this.client.auth.getSession();if(current.data?.session?.user?.id===session.user.id)await this.onSession(current.data.session.user);},0);
+          setTimeout(async()=>{if(this.switchingAccount)return;const current=await this.client.auth.getSession();if(current.data?.session?.user?.id===session.user.id)await this.onSession(current.data.session.user).catch(()=>{});},0);
         }
       });
       const {data,error}=await this.client.auth.getSession();
@@ -282,7 +282,41 @@ window.SFCloud = {
       else if(openAccountFromArchive)this.open();
     }catch(e){this.setMessage('云端连接失败：'+e.message,true);this.updateHeader();}
   },
+  async admit(user){
+    const {data}=await this.client.auth.getSession();
+    if(!user?.id||user.id!==data.session?.user?.id)throw Error('请重新登录');
+    const app=!!window.YQXYYAndroidApp;
+    const r=await fetch(app?'/_app-session':'/_admission',{method:'POST',cache:'no-store',signal:AbortSignal.timeout(12000),headers:{Authorization:'Bearer '+data.session.access_token}});
+    if(!r.ok)throw Error(r.status===403?'账号未授权或已到期，请联系管理员。':'暂时无法验证权限，请重新登录。');
+    const rights=app?await r.json():{uid:user.id,enabled:true,little_fox:true};
+    if(!rights.enabled||rights.uid!==user.id||(await this.client.auth.getSession()).data.session?.user.id!==user.id)throw Error('身份验证失败');
+    if(this.rights&&(this.rights.uid!==rights.uid||this.rights.little_fox!==rights.little_fox)){
+      document.documentElement.classList.add('locked');location.reload();throw Error('正在更新访问权限');
+    }
+    this.rights=rights;
+    document.documentElement.classList.toggle('limited',!rights.little_fox);
+    document.documentElement.classList.remove('locked');
+    if(!this.admissionTimer){
+      const refresh=async()=>{
+        if(!this.user||this.switchingAccount||this.checking||document.hidden)return;
+        this.checking=true;
+        try{await this.admit(this.user)}catch{this.lock()}finally{this.checking=false}
+      };
+      this.admissionTimer=setInterval(refresh,60000);
+      document.addEventListener('visibilitychange',refresh);
+    }
+  },
+  lock(){
+    this.rights=null;
+    document.documentElement.classList.add('locked');
+    document.querySelectorAll('video,audio').forEach(el=>el.pause());
+    fetch('/_admission',{method:'POST',signal:AbortSignal.timeout(4000)}).catch(()=>{}).finally(()=>location.replace('/'));
+  },
   async onSession(user){
+    try{await this.admit(user)}catch(e){
+      if(this.user){this.lock();return}
+      this.open();this.setMessage(e.message,true);throw e;
+    }
     if(this.user?.id===user.id && this.active){this.user=user;const before=this.isAdmin();await this.verifyAdmin(user);this.updateHeader();if(before!==this.isAdmin()){this.app?.windowLayer?.replaceChildren();this.app?.updateUtilityNav();await this.app?.render();}return;}
     if(this.loginTask) return this.loginTask;
     this.loginTask=this.enterAccount(user).finally(()=>{this.loginTask=null;});
@@ -331,8 +365,7 @@ window.SFCloud = {
     if(this.ready&&this.shiguangReturn&&this.user?.id===user.id){this.shiguangReturn=false;location.replace('/shiguang/');}
   },
   onSignedOut(){
-    document.body.hidden=true;
-    fetch('/_admission',{method:'POST'}).finally(()=>location.replace('/'));
+    this.lock();
     window.SFMedals?.identitySwitch();
     window.SFFamily?.reset();
     this.adminCheckVersion++;this.adminVerified=false;this.adminUserId=null;
@@ -393,7 +426,7 @@ window.SFCloud = {
     const modal=document.getElementById('accountDialog');if(!modal)return;
     modal.hidden=false;this.mode(this.user?'account':'login');
   },
-  close(){this.shiguangReturn=false;window.SFMembership?.reset();const modal=document.getElementById('accountDialog');if(modal)modal.hidden=true;if(window.SFFamily)window.SFFamily.settingsVersion++;},
+  close(){if(!this.rights)return;this.shiguangReturn=false;window.SFMembership?.reset();const modal=document.getElementById('accountDialog');if(modal)modal.hidden=true;if(window.SFFamily)window.SFFamily.settingsVersion++;},
   mode(mode){
     this.authMode=mode;document.querySelector('.account-modes').hidden=mode==='account';
     document.getElementById('authNicknameRow').hidden=mode!=='signup';
@@ -474,3 +507,4 @@ window.SFCloud = {
     this.app.updateUtilityNav();this.app.render();this.schedule();this.setMessage('已导入本地游客记录，正在同步。');
   }
 };
+

@@ -120,7 +120,7 @@ public class MainActivity extends Activity {
 
 
     // Serve the GitHub main snapshot bundled at build time under the trusted
-    // yqxxyy website origin. R2 /data/* is resolved by R2PublicDataProxy;
+    // yqxxyy website origin. R2 /data/* uses the private gateway;
     // Supabase and other remote APIs remain online. Only public static assets
     // are packaged, so a site-origin change requires a new APK release.
     private WebResourceResponse bundledWebsiteFile(WebResourceRequest request) {
@@ -245,7 +245,7 @@ public class MainActivity extends Activity {
                         new ByteArrayInputStream(new byte[0]));
                 }
                 if(movieHandoff!=null)movieHandoff.observe(request);
-                // Serve course catalogue and media straight from public R2,
+                // Use locally bundled covers when available,
                 // preserving same-origin URLs for the bundled Android website.
                 String artworkPath = request.getUrl().getPath();
                 if (artworkPath != null &&
@@ -253,11 +253,9 @@ public class MainActivity extends Activity {
                     WebResourceResponse localArtwork = bundledWebsiteFile(request);
                     if (localArtwork != null) return localArtwork;
                 }
-                WebResourceResponse directR2 = R2PublicDataProxy.intercept(
-                    request, Uri.parse(BuildConfig.APP_URL).getHost(), r2DiskCache);
-                if (directR2 != null) return directR2;
-                WebResourceResponse bookPdf = R2BookPdfProxy.intercept(request, Uri.parse(BuildConfig.APP_URL).getHost());
-                if (bookPdf != null) return bookPdf;
+                // The WebView sends its HttpOnly session to the protected same-origin gateway.
+                if (artworkPath != null && (artworkPath.startsWith("/data/") ||
+                        artworkPath.startsWith("/book-download/"))) return null;
                 // TMDB landscape backdrop metadata is resolved by the APK,
                 // not by Netlify, while retaining the webpage's same-origin
                 // request URL and avoiding browser CORS restrictions.

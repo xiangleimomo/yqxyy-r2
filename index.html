@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="locked">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -44,7 +44,9 @@
   <link rel="stylesheet" href="css/reanime-sources.css?v=20261202-1">
   <link rel="stylesheet" href="css/landscape-navigation.css?v=20261204-1" />
   <link rel="stylesheet" href="css/video-study-integration.css?v=20261214-landscape-viewport" />
-</head>
+<style>
+html.locked body>*:not(#accountDialog):not(script):not(style),html.locked #accountClose,html.locked .remembered-accounts,html.limited [data-home-shelf="stories"],html.limited a[href^="#/home/"],html.limited .main-tab[href="#/home"],html.limited a[href^="#/series-books/"],html.limited a[href^="#/reader/littlefox-"]{display:none!important}
+</style></head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
@@ -109,7 +111,7 @@
         <div id="authPasswordConfirmRow" hidden><label for="accountPasswordConfirm">确认密码</label><input id="accountPasswordConfirm" type="password" minlength="8" autocomplete="new-password" placeholder="再次输入密码"></div><button class="account-primary" id="accountSubmit" type="submit">登录</button>
       </form>
       <div id="accountActions" hidden><p id="accountEmailLabel"></p><form id="accountNicknameForm"><label for="accountProfileNickname">账号昵称</label><input id="accountProfileNickname" required minlength="2" maxlength="40" autocomplete="nickname" placeholder="设置公开昵称"><button type="submit">保存昵称</button></form><p class="account-library-links"><a href="#/reading/mine/uploads" id="accountMyBooks">管理我的绘本</a><a href="#/magazines/mine/uploads" id="accountMyMagazines">管理我的期刊</a></p><div id="admissionPanel"></div><div id="membershipAccountSettings"></div><div id="familyAccountSettings"></div><div class="account-data-actions"><button type="button" id="accountSync">立即同步</button><button type="button" id="accountImport">导入本设备游客记录</button><button type="button" id="accountLogout">退出账户</button></div></div>
-      <small class="account-footnote">登录后同步学习进度、测验、收藏和积分。</small>
+      <small class="account-footnote">仅限已授权账号使用，开通请联系管理员。</small>
     </section>
   </div>
   <script defer src="js/supabase-config.js"></script>
@@ -161,3 +163,4 @@
 <div id="readingPopup" class="reading-popup"></div>
 </body>
 </html>
+
