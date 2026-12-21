@@ -1,4 +1,4 @@
-import { normalizeTravelMedia, MAX_TRAVEL_MEDIA } from '../../js/travel-media.js';
+import { normalizeTravelMedia, MAX_TRAVEL_MEDIA } from '../../../shiguang/js/travel-media.js';
 import { parseWechatLink, articleBody, decodeHTML } from './wechat-html.mjs';
 function attr(tag,name) { return decodeHTML(tag.match(new RegExp(`(?:^|\\s)${name}\\s*=\\s*["']([^"']*)["']`,'i'))?.[1] || ''); }
 function mediaURL(value, video = false) {
