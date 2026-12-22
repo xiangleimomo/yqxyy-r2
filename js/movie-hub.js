@@ -49,7 +49,7 @@ window.MovieHub={
       app.el().querySelectorAll('[data-hub-provider]').forEach(b=>b.setAttribute('aria-pressed','false'));
       document.getElementById('hubStop').disabled=true;
     };
-    const select=provider=>{
+    const select=(provider,compatibility=false)=>{
       if(!provider)return;
       reset();selected=provider;
       const frame=document.createElement('iframe');
@@ -58,7 +58,7 @@ window.MovieHub={
       frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;
       frame.referrerPolicy='no-referrer';
       const guard=window.SFWebEmbedGuard,desktop=guard?.desktop()!==false;
-      if(desktop&&!guard?.secure(frame,provider.url,window.location.origin,{strict:guard.strictMode()})){
+      if(desktop&&!guard?.secure(frame,provider.url,window.location.origin,{strict:guard.strictMode(),compatibility:compatibility===true})){
         this.frame=null;report('已阻止不安全的播放地址，请切换平台。');return;
       }
       const button=app.el().querySelector(`[data-hub-provider="${provider.id}"]`),state=app.el().querySelector(`[data-hub-state="${provider.id}"]`);
@@ -80,7 +80,7 @@ window.MovieHub={
       };
       window.addEventListener('message',this.listener);
       document.getElementById('hubPlayer').replaceChildren(frame);
-      if(desktop)guardBar=guard.addControls(document.getElementById('hubPlayer'),frame,()=>select(provider));
+      if(desktop)guardBar=guard.addControls(document.getElementById('hubPlayer'),frame,()=>select(provider,compatibility),null,{compatibility,onCompatibility:enabled=>select(provider,enabled)});
       report(`正在加载 ${provider.name}，请稍候…`);
       this.timer=setTimeout(()=>{if(current()&&!playing)report('尚未确认播放。若持续转圈或提示无资源，可切换下一条嵌入线路。');},20000);
        document.getElementById('hubRetry').disabled=false;document.getElementById('hubStop').disabled=false;

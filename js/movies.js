@@ -159,6 +159,27 @@ window.MovieClassroom = {
     }));
   },
 
+  // PC ordinary viewing uses configured embed pages directly, without the
+  // Android playback roster, local extraction assistant or study protocols.
+  desktopWatchSources(movie){
+    const originals=movie.originalEmbedSources||[];
+    const dub=originals.filter(s=>/\bDUB\b/i.test(s.label||''));
+    const configured=dub.length?[...dub].sort((a,b)=>Number(/HD-2/i.test(b.label||''))-Number(/HD-2/i.test(a.label||''))):[
+      ...originals,...(movie.embeddedSources||[]),
+      ...(movie.embedUrl?[{url:movie.embedUrl,label:movie.sourceLabel}]:[]),
+      ...(movie.backupSources||[]).filter(s=>s.embedded)
+    ];
+    const seen=new Set();
+    return configured.flatMap(s=>{
+      const u=window.SFWebEmbedGuard?.validUrl(s.url);
+      if(!u||seen.has(u.href))return [];
+      // A historic movie-only default is not a valid episode source.
+      if(movie.mediaType==='tv'&&u.hostname==='dulo.mov'&&u.pathname.startsWith('/watch/movie/'))return [];
+      seen.add(u.href);
+      return [{url:u.href,label:s.label||'第三方播放器',embedded:true,autoHandoff:false,englishDub:dub.length>0,playbackMode:'embed'}];
+    });
+  },
+
   // The local browser assistant uses the existing source pages as entry
   // points, once per URL. It does not grant new media access or change Android.
   localBrowserSources(movie,group){
@@ -583,12 +604,16 @@ window.MovieClassroom = {
     const sharedLesson=this.activeMovieLesson(id,resourceId,location.hash);
     if(window.GuestContent?.guest()&&!sharedLesson&&!window.GuestContent.movieAllowed(resourceId,library,group))return window.GuestContent.gate(app);
     const androidApp=/YQXYYAndroid\//i.test(navigator.userAgent||'');
+    const pcWatch=desktopWeb&&!sharedLesson;
+    if(pcWatch)classicWeb=true;
     const ordinaryAndroid=androidApp&&!sharedLesson;
     const productionSources=androidApp&&sharedLesson?this.androidProductionSources(movie,group):null;
     const production=productionSources!==null;
     const ordinarySources=ordinaryAndroid?this.androidOrdinarySources(movie,group):null;
     if(ordinaryAndroid&&!ordinarySources.length){app.el().innerHTML='<div class="empty">本片暂无已配置的第三方嵌入线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;}
-    const browserSources=desktopWeb&&!production?this.browserProductionSources(movie,group):null;
+    const browserSources=desktopWeb&&!production&&!pcWatch?this.browserProductionSources(movie,group):null;
+    const pcSources=pcWatch?this.desktopWatchSources(movie):null;
+    const pcDub=pcWatch&&(movie.originalEmbedSources||[]).some(s=>/\bDUB\b/i.test(s.label||''));
     // Retain an existing configured browser catalogue if none of the curated
     // lines are present; never make a previously playable title disappear.
     const browserCurated=Array.isArray(browserSources)&&browserSources.length>0;
@@ -600,8 +625,8 @@ window.MovieClassroom = {
     const localCandidates=localWeb?this.localBrowserSources(movie,group):[];
     const localIndex=/^local-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(6)):0;
     const localSelected=localCandidates[localIndex]||null;
-    const directSources=production||browserDub||ordinaryAndroid?[]:movie.directSources||[];
-    const embeddedAlternatives=ordinaryAndroid?ordinarySources:production?productionSources:browserCurated?browserSources:movie.embeddedSources||[];
+    const directSources=production||browserDub||ordinaryAndroid||pcDub?[]:pcWatch?(movie.directSources||[]).filter(s=>window.SFWebEmbedGuard?.validUrl(s.url)):movie.directSources||[];
+    const embeddedAlternatives=pcWatch?pcSources:ordinaryAndroid?ordinarySources:production?productionSources:browserCurated?browserSources:movie.embeddedSources||[];
     let providerIndex=/^provider-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(9)):-1;
     if(ordinaryAndroid){
       if(providerIndex<0||providerIndex>=embeddedAlternatives.length)providerIndex=0;
@@ -625,6 +650,19 @@ window.MovieClassroom = {
       embeddedOnly=!requestNativeHandoff;
       sourceChoice='provider-'+providerIndex;transportChoice=requestNativeHandoff?'native-handoff':'embed-only';
     }
+    if(pcWatch){
+      requestNativeHandoff=false;
+      const requestedDirect=/^direct-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(7)):-1;
+      if(directSources[requestedDirect]||!pcSources.length&&directSources.length){
+        sourceChoice='direct-'+(directSources[requestedDirect]?requestedDirect:0);
+        providerIndex=-1;embeddedOnly=false;transportChoice='auto';
+      }else if(pcSources.length){
+        if(providerIndex<0||providerIndex>=pcSources.length)providerIndex=0;
+        sourceChoice='provider-'+providerIndex;transportChoice='embed-only';embeddedOnly=true;
+      }else{
+        app.el().innerHTML='<div class="empty">本片暂无可用的已配置网页播放源。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;
+      }
+    }
     if(browserCurated&&!localWaiting&&!localPlayback&&(browserDub||transportChoice!=="cloud"&&transportChoice!=="dulo-direct"&&!/^direct-\d+$/.test(sourceChoice))){
       if(providerIndex<0||providerIndex>=embeddedAlternatives.length||embeddedAlternatives[providerIndex].webUnavailable){
         let saved=null;try{saved=JSON.parse(localStorage.getItem("yqx-web-movie-playback-mode")||"null")}catch{}
@@ -638,7 +676,7 @@ window.MovieClassroom = {
     const webviewIndex=production&&selectedProvider?.playbackMode==="native"?embeddedAlternatives.findIndex(s=>s.number===selectedProvider.number&&s.playbackMode==="webview"):-1;
     const fallbackProviderIndex=webviewIndex>=0?webviewIndex:providerIndex;
     if((transportChoice==='embed'||embeddedOnly||requestNativeHandoff)&&embeddedAlternatives[providerIndex])movie={...movie,embedUrl:embeddedAlternatives[providerIndex].url,sourceLabel:embeddedAlternatives[providerIndex].label,backupSources:[],playerMode:'embed-fallback'};
-    const embedSources=(production||browserCurated||ordinaryAndroid?[]:movie.backupSources||[]).map((source,index)=>({...source,index})).filter(source=>source.embedded);
+    const embedSources=(production||browserCurated||ordinaryAndroid||pcWatch?[]:movie.backupSources||[]).map((source,index)=>({...source,index})).filter(source=>source.embedded);
     const directIndex=/^direct-\d+$/.test(sourceChoice)?Number(sourceChoice.slice(7)):0;
     const direct=!localWaiting&&!localPlayback&&transportChoice!=='embed'&&!embeddedOnly&&!requestNativeHandoff&&transportChoice!=='dulo-direct'&&transportChoice!=='cloud'&&directSources[directIndex];
     if(direct)movie={...movie,embedUrl:'',hlsUrl:direct.url,backupHlsUrl:'',backupSources:[],playerMode:'catalog-direct',sourceLabel:direct.label};
@@ -748,9 +786,9 @@ window.MovieClassroom = {
     const embedButton=document.createElement('button');embedButton.type='button';embedButton.className='btn secondary';embedButton.textContent='第三方播放器';embedButton.setAttribute('aria-pressed',String(embedded&&!usingBackup&&providerIndex<0));
     embedButton.onclick=()=>{this.cleanup();this.renderWatch(app,id,'primary','embed');};
     const primaryDirect=lines.querySelector(':scope > button');
-    if(!production&&!browserCurated&&!ordinaryAndroid)(primaryDirect||heading).after(embedButton);
+    if(!production&&!browserCurated&&!ordinaryAndroid&&!pcWatch)(primaryDirect||heading).after(embedButton);
     const cloudTmdb = Number(movie.tmdbId || movie.directRuleMetadata?.tmdb_id);
-    if(desktopWeb&&!localWeb&&!browserCurated&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv'&&Number.isSafeInteger(cloudTmdb)&&cloudTmdb>0){
+    if(desktopWeb&&!pcWatch&&!localWeb&&!browserCurated&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv'&&Number.isSafeInteger(cloudTmdb)&&cloudTmdb>0){
       const cloudButton=document.createElement('button');cloudButton.type='button';cloudButton.className='btn secondary';cloudButton.textContent='云端解析源';cloudButton.dataset.movieCloudSource='true';
       cloudButton.setAttribute('aria-pressed',String(transportChoice==='cloud'));
       cloudButton.onclick=()=>this.selectCloudSource(app,id,movie,cloudButton);
@@ -882,7 +920,7 @@ window.MovieClassroom = {
         if(generation!==this.generation||!frame.isConnected)return;
         frameLoaded=true;
         if(this.nativeStartTimer){clearTimeout(this.nativeStartTimer);this.nativeStartTimer=null;}
-        report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路${desktopWeb?'（PC端弹窗、顶层跳转和下载受限；第三方画面内部广告仍可能出现）':''}。`);
+        report(`${usingBackup?(backups[index].label||'备用线路'):movie.sourceLabel}页面已打开，请在画面内播放。若无法播放，请使用“播放源”切换线路${desktopWeb?(webCompatibility?'（兼容播放已开启，请留意第三方弹窗与跳转）':'（安全隔离已开启；如播放器提示 Sandbox 拒播，可选择其他线路或使用下方兼容播放）'):''}。`);
         if(generation===this.generation)window.MediaShelf.record('film-'+id,watchMetadata);
       });
       frame.addEventListener('error',()=>{if(frame.isConnected)nextEmbeddedSource();});
