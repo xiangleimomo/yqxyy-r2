@@ -18,12 +18,23 @@ concurrency:
 
 jobs:
   deploy:
-    # Maintenance freeze: restore only after R2 single-source acceptance.
-    if: ${{ false }}
+    # Release branch only: the main branch maintenance freeze is unchanged.
+    if: ${{ github.ref == 'refs/heads/release/pc-movie-view-20261222' && inputs.owner_approved == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify only PC player files changed
+        run: |
+          set -euo pipefail
+          git diff --name-only a18a1aac400c8188b1b54d1cfaf86484fd893d68 HEAD | while IFS= read -r file; do
+            case "$file" in
+              js/movies.js|js/movie-hub.js|index.html|tests/web-embed-guard.test.cjs|tests/pc-movie-view.test.cjs|.github/workflows/deploy.yml) ;;
+              *) echo "Unexpected file: $file"; exit 1 ;;
+            esac
+          done
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -36,7 +47,7 @@ jobs:
           node --check js/web-embed-guard.js
           node --check js/movies.js
           node --check js/movie-hub.js
-          node --test tests/web-embed-guard.test.cjs
+          node --test tests/web-embed-guard.test.cjs tests/pc-movie-view.test.cjs
       - name: Verify yqxxyy site target and deploy credential
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
@@ -59,11 +70,17 @@ jobs:
           node --test assets/video-study/v1-admin-core.test.cjs tests/video-study-bundle.test.mjs
       - name: Build static site
         run: npm run build
+      - name: Verify production has not changed since PC release preparation
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
+        run: |
+          curl -fsS -H "Authorization: Bearer $NETLIFY_AUTH_TOKEN" https://api.netlify.com/api/v1/sites/502e6053-5171-454d-8806-2a5b7b3481ee -o /tmp/site.json
+          node -e 'const site=require("/tmp/site.json");if(site.published_deploy?.id!=="6b291f8a1737e9176e5450f4"){console.error("Production changed; stop to avoid publishing an outdated baseline.");process.exit(1)}'
       - name: Deploy to yqxxyy production
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN_YQXXYY }}
           NETLIFY_SITE_ID: '502e6053-5171-454d-8806-2a5b7b3481ee'
-        run: npx --yes netlify-cli@27.16.2 deploy --prod --build --context production --site "$NETLIFY_SITE_ID"
+        run: npx --yes netlify-cli@27.16.2 deploy --prod --build --context production --site "$NETLIFY_SITE_ID" --message "PC-only movie viewing $GITHUB_SHA"
 
       - name: Verify deployed video study assets and upload endpoint
         run: |

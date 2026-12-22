@@ -28,9 +28,11 @@ test('both PC player entry points use guard before assigning source; native HLS 
   assert.ok(html.indexOf('js/web-embed-guard.js')<html.indexOf('js/movie-hub.js'));
 });
 
-test('PC full film uses unified subtitle workspace while retaining pre-navigation guard and classic fallback',()=>{
+test('PC ordinary viewing uses classic player; explicit lessons retain the guarded subtitle workspace',()=>{
  const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
  const movies=read('js/movies.js'),study=read('assets/video-study/v1-app.js');
+ assert.match(movies,/const pcWatch=desktopWeb&&!sharedLesson;/);
+ assert.match(movies,/if\(pcWatch\)classicWeb=true;/);
  assert.match(movies,/!requestNativeHandoff&&!classicWeb&&\(desktopWeb\|\|/);
  assert.match(movies,/secureEmbed:desktopWeb\?/);
  assert.match(movies,/classicPlayback:desktopWeb&&!sharedLesson\?\(\)=>reopen\(true\)/);
