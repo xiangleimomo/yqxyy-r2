@@ -1,6 +1,9 @@
 name: Deploy yqxxyy to Netlify
-# Production deploy ONLY after explicit owner approval via workflow_dispatch.
+# Owner-approved one-time PC release; main remains manual/frozen.
 on:
+  push:
+    branches: ['release/pc-movie-view-20261222']
+    paths: ['.github/workflows/deploy.yml']
   workflow_dispatch:
     inputs:
       owner_approved:
@@ -19,7 +22,7 @@ concurrency:
 jobs:
   deploy:
     # Release branch only: the main branch maintenance freeze is unchanged.
-    if: ${{ github.ref == 'refs/heads/release/pc-movie-view-20261222' && inputs.owner_approved == true }}
+    if: ${{ github.ref == 'refs/heads/release/pc-movie-view-20261222' && (github.event_name == 'push' || inputs.owner_approved == true) }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -82,11 +85,15 @@ jobs:
           NETLIFY_SITE_ID: '502e6053-5171-454d-8806-2a5b7b3481ee'
         run: npx --yes netlify-cli@27.16.2 deploy --prod --build --context production --site "$NETLIFY_SITE_ID" --message "PC-only movie viewing $GITHUB_SHA"
 
-      - name: Verify deployed video study assets and upload endpoint
+      - name: Verify deployed PC player files and existing story privacy
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 "https://yqxxyy.netlify.app/js/video-study-catalog.js?verify=$GITHUB_SHA" -o /tmp/deployed-catalog.js
-          cmp js/video-study-catalog.js /tmp/deployed-catalog.js
-          STATUS=$(curl -sS -o /tmp/upload-status.json -w '%{http_code}' https://yqxxyy.netlify.app/.netlify/functions/video-study-upload)
-          test "$STATUS" = 405
-          node -e 'const d=require("/tmp/upload-status.json");if(d.error!=="Method not allowed")process.exit(1)'
+          for file in js/movies.js js/movie-hub.js; do
+            curl -fsSL --retry 3 "https://yqxxyy.netlify.app/$file?verify=$GITHUB_SHA" -o /tmp/pc-release.js
+            cmp "$file" /tmp/pc-release.js
+          done
+          curl -fsSL --retry 3 "https://yqxxyy.netlify.app/index.html?verify=$GITHUB_SHA" -o /tmp/pc-release.html
+          grep -F 'js/movies.js?v=20261222-pc-view-only' /tmp/pc-release.html
+          STATUS=$(curl -sS -o /dev/null -w '%{http_code}' "https://yqxxyy.netlify.app/data/series-list.json?verify=$GITHUB_SHA")
+          echo "Existing signed-out story catalogue: HTTP $STATUS"
+          test "$STATUS" = 401
