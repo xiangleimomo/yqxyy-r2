@@ -1,0 +1,3062 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "72b4425abf3b82c41c076c3d4563083509e9498a3376142292147934e8e5f06a",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p774",
+  "source_sha256": "f76ad7e77cc96830a34cd8f843391e2cfc6c7ec2ddb54a63a286f3b03b4d2dd3",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "72b4425abf3b82c41c076c3d4563083509e9498a3376142292147934e8e5f06a",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p774",
+      "title_zh": "如何进行人体组织的3D生物打印？",
+      "title_en": "How to 3D print human tissue",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 312,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=774",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 774
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/qybszajh.json",
+        "sha256": "4433ca68523e7b54acb5c6fd727166e0f3c6db8faa952a046cb2116534cba2dc",
+        "count": 77
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zuibwswr.json",
+        "sha256": "d32056a057a8004e0d2fb88be1192f81b4320e2c4b40fb92d8fec40ee00bf8c8",
+        "count": 78
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "如何进行人体组织的3D生物打印？",
+  "title_en": "How to 3D print human tissue",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 774,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户授权RAR同P774 CID281448198、312秒、2019-09-25，EN77/ZH78。原文件保留、中文明显错误和史实口径校订。原片研究原型、体内实验与临床产品不得混同；Atala 2006 Lancet临床细胞接种膀胱形支架，非完整器官3D打印 https://pubmed.ncbi.nlm.nih.gov/16631879/；半月板原型原始研究 https://pmc.ncbi.nlm.nih.gov/articles/PMC6397325/；ARPA-H PRINT计划仍以复杂器官生物制造为研究目标 https://arpa-h.gov/news-and-events/arpa-h-launches-program-bioprint-organs-demand；NIH NCATS体外组织模型目标 https://ncats.nih.gov/research/research-activities/bioprinting/program-goals。课程不提供临床/实验操作步骤、医疗建议、参数选取或疗效保证，未来想象不当既定事实。",
+  "words": [
+    {
+      "lemma": "organ",
+      "cefr": "B2",
+      "ipa": "/ˈɔːrɡən/",
+      "pos": "n.",
+      "meaning_zh": "器官",
+      "surface": "organs",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "tissue",
+      "cefr": "B2",
+      "ipa": "/ˈtɪʃuː/",
+      "pos": "n.",
+      "meaning_zh": "组织",
+      "surface": "tissues",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00011"
+    },
+    {
+      "lemma": "material",
+      "cefr": "A2",
+      "ipa": "/məˈtɪriəl/",
+      "pos": "n.",
+      "meaning_zh": "材料",
+      "surface": "material",
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00015"
+    },
+    {
+      "lemma": "cell",
+      "cefr": "B1",
+      "ipa": "/sel/",
+      "pos": "n.",
+      "meaning_zh": "细胞",
+      "surface": "cells",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00019"
+    },
+    {
+      "lemma": "bioink",
+      "cefr": "C2",
+      "ipa": "/ˈbaɪoʊɪŋk/",
+      "pos": "n.",
+      "meaning_zh": "生物墨水；可打印生物材料",
+      "surface": "bioink",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00018"
+    },
+    {
+      "lemma": "hydrogel",
+      "cefr": "C2",
+      "ipa": "/ˈhaɪdrədʒel/",
+      "pos": "n.",
+      "meaning_zh": "水凝胶；富含水的聚合物网络",
+      "surface": "hydrogels",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00020"
+    },
+    {
+      "lemma": "structure",
+      "cefr": "A2",
+      "ipa": "/ˈstrʌktʃər/",
+      "pos": "n.",
+      "meaning_zh": "结构",
+      "surface": "structures",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00024"
+    },
+    {
+      "lemma": "challenge",
+      "cefr": "A2",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "pos": "n.",
+      "meaning_zh": "挑战",
+      "surface": "challenge",
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00058"
+    },
+    {
+      "lemma": "oxygen",
+      "cefr": "B1",
+      "ipa": "/ˈɑːksɪdʒən/",
+      "pos": "n.",
+      "meaning_zh": "氧气",
+      "surface": "oxygen",
+      "cue_ids": [
+        "cue_00063"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00063"
+    },
+    {
+      "lemma": "potential",
+      "cefr": "B1",
+      "ipa": "/pəˈtenʃəl/",
+      "pos": "n.",
+      "meaning_zh": "潜力",
+      "surface": "potential",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00068"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "is made up of 为被动/组成结构。",
+      "cue_ids": [
+        "cue_00028"
+      ]
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "Researchers have created 为现在完成时，仅指研究模型。",
+      "cue_ids": [
+        "cue_00055"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "organ",
+          "zh": "器官"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "tissue",
+          "zh": "组织"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "material",
+          "zh": "材料"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "cell",
+          "zh": "细胞"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "What does bioprinting aim to create according to the opening?",
+      "options": [
+        {
+          "id": "A",
+          "text": "New tissue and organ structures."
+        },
+        {
+          "id": "B",
+          "text": "New roads."
+        },
+        {
+          "id": "C",
+          "text": "Music tracks."
+        },
+        {
+          "id": "D",
+          "text": "School uniforms."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "本片讨论构建生物组织和器官模型的研究设想。",
+      "word_ids": [
+        "w01",
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00006",
+        "cue_00007",
+        "cue_00008",
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "What is one major challenge for full-size engineered organs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choosing a color."
+        },
+        {
+          "id": "B",
+          "text": "Supplying oxygen and nutrients to all cells."
+        },
+        {
+          "id": "C",
+          "text": "Finding a shorter name."
+        },
+        {
+          "id": "D",
+          "text": "Making louder sounds."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "氧和养分供应是核心研究难点。",
+      "word_ids": [
+        "w04",
+        "w08",
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00062",
+        "cue_00063",
+        "cue_00064"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "器官"
+        },
+        {
+          "id": "B",
+          "text": "血管"
+        },
+        {
+          "id": "C",
+          "text": "水凝胶"
+        },
+        {
+          "id": "D",
+          "text": "打印机"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "hydrogel为富含水的聚合物网络。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "hydrogel",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "structures"
+        },
+        {
+          "id": "B",
+          "text": "strangers"
+        },
+        {
+          "id": "C",
+          "text": "stations"
+        },
+        {
+          "id": "D",
+          "text": "stories"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "structures表示结构。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "while others combine several different  kinds to produce more complex structures.",
+        "answer": "structures",
+        "start_char": 70,
+        "end_char": 80
+      },
+      "clip": {
+        "start_ms": 89850,
+        "end_ms": 95370
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "It’s made up ___ cells called chondrocytes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "to"
+        },
+        {
+          "id": "B",
+          "text": "for"
+        },
+        {
+          "id": "C",
+          "text": "with"
+        },
+        {
+          "id": "D",
+          "text": "of"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "made up of表示由……构成。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "Researchers have created... 属于什么时态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般过去时"
+        },
+        {
+          "id": "B",
+          "text": "现在完成时"
+        },
+        {
+          "id": "C",
+          "text": "一般将来时"
+        },
+        {
+          "id": "D",
+          "text": "现在进行时"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "have+过去分词created。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“from scratch” 的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "从零开始"
+        },
+        {
+          "id": "B",
+          "text": "在旁边"
+        },
+        {
+          "id": "C",
+          "text": "早已结束"
+        },
+        {
+          "id": "D",
+          "text": "经常"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "from scratch是从最初开始。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "What is bioink in the video?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A type of metal."
+        },
+        {
+          "id": "B",
+          "text": "A finished transplant organ."
+        },
+        {
+          "id": "C",
+          "text": "A printable material containing living cells."
+        },
+        {
+          "id": "D",
+          "text": "A computer screen."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "原片定义为含活细胞的可打印材料。",
+      "word_ids": [
+        "w04",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00018",
+        "cue_00019"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "challenge表示挑战。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "challenge",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "challenge",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "challenge 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "挑战"
+        },
+        {
+          "id": "B",
+          "text": "组织"
+        },
+        {
+          "id": "C",
+          "text": "养分"
+        },
+        {
+          "id": "D",
+          "text": "结构"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "challenge表示挑战。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00058"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "currently",
+        "cefr": "B1",
+        "ipa": "/ˈkɜːrəntli/",
+        "pos": "adv.",
+        "meaning_zh": "当前（原片2019年的口径）",
+        "surface": "currently",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "thousand",
+        "cefr": "A1",
+        "ipa": "/ˈθaʊzənd/",
+        "pos": "num.",
+        "meaning_zh": "千",
+        "surface": "thousands",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "transplant",
+        "cefr": "B2",
+        "ipa": "/ˈtrænsplænt/",
+        "pos": "n.",
+        "meaning_zh": "移植",
+        "surface": "transplant",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "critical",
+        "cefr": "B2",
+        "ipa": "/ˈkrɪtɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "至关重要的",
+        "surface": "critical",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "organ",
+        "cefr": "B2",
+        "ipa": "/ˈɔːrɡən/",
+        "pos": "n.",
+        "meaning_zh": "器官",
+        "surface": "organs",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "kidney",
+        "cefr": "B2",
+        "ipa": "/ˈkɪdni/",
+        "pos": "n.",
+        "meaning_zh": "肾脏",
+        "surface": "kidneys",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "heart",
+        "cefr": "A1",
+        "ipa": "/hɑːrt/",
+        "pos": "n.",
+        "meaning_zh": "心脏",
+        "surface": "hearts",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "liver",
+        "cefr": "B2",
+        "ipa": "/ˈlɪvər/",
+        "pos": "n.",
+        "meaning_zh": "肝脏",
+        "surface": "livers",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "save",
+        "cefr": "A2",
+        "ipa": "/seɪv/",
+        "pos": "v.",
+        "meaning_zh": "挽救",
+        "surface": "save",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "unfortunately",
+        "cefr": "A2",
+        "ipa": "/ʌnˈfɔːrtʃənətli/",
+        "pos": "adv.",
+        "meaning_zh": "遗憾地",
+        "surface": "Unfortunately",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "donor",
+        "cefr": "B2",
+        "ipa": "/ˈdoʊnər/",
+        "pos": "n.",
+        "meaning_zh": "捐赠者",
+        "surface": "donor",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "available",
+        "cefr": "A2",
+        "ipa": "/əˈveɪləbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可获得的",
+        "surface": "available",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "demand",
+        "cefr": "B1",
+        "ipa": "/dɪˈmænd/",
+        "pos": "n.",
+        "meaning_zh": "需求",
+        "surface": "demand",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "create",
+        "cefr": "A1",
+        "ipa": "/kriˈeɪt/",
+        "pos": "v.",
+        "meaning_zh": "创造",
+        "surface": "create",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "brand-new",
+        "cefr": "B1",
+        "ipa": "/ˌbrænd ˈnuː/",
+        "pos": "adj.",
+        "meaning_zh": "全新的",
+        "surface": "brand-new",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "customized",
+        "cefr": "B2",
+        "ipa": "/ˈkʌstəmaɪzd/",
+        "pos": "adj.",
+        "meaning_zh": "定制的",
+        "surface": "customized",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "scratch",
+        "cefr": "B2",
+        "ipa": "/skrætʃ/",
+        "pos": "n.",
+        "meaning_zh": "起点（习语）",
+        "surface": "scratch",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "bioprinting",
+        "cefr": "C2",
+        "ipa": "/ˌbaɪoʊˈprɪntɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "生物打印；用可打印生物材料构建组织模型",
+        "surface": "bioprinting",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "branch",
+        "cefr": "A2",
+        "ipa": "/bræntʃ/",
+        "pos": "n.",
+        "meaning_zh": "分支",
+        "surface": "branch",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "regenerative",
+        "cefr": "C2",
+        "ipa": "/rɪˈdʒenərətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "再生的",
+        "surface": "regenerative",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "medicine",
+        "cefr": "A2",
+        "ipa": "/ˈmedɪsən/",
+        "pos": "n.",
+        "meaning_zh": "医学",
+        "surface": "medicine",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "development",
+        "cefr": "A2",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "meaning_zh": "发展",
+        "surface": "development",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "complex",
+        "cefr": "B1",
+        "ipa": "/kəmˈpleks/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的",
+        "surface": "complex",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "tissue",
+        "cefr": "B2",
+        "ipa": "/ˈtɪʃuː/",
+        "pos": "n.",
+        "meaning_zh": "组织",
+        "surface": "tissues",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "vessel",
+        "cefr": "C1",
+        "ipa": "/ˈvesəl/",
+        "pos": "n.",
+        "meaning_zh": "血管；容器",
+        "surface": "vessels",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "tube",
+        "cefr": "A2",
+        "ipa": "/tuːb/",
+        "pos": "n.",
+        "meaning_zh": "管",
+        "surface": "tubes",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "nutrient",
+        "cefr": "C1",
+        "ipa": "/ˈnuːtriənt/",
+        "pos": "n.",
+        "meaning_zh": "营养物质",
+        "surface": "nutrient",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "waste",
+        "cefr": "A2",
+        "ipa": "/weɪst/",
+        "pos": "n.",
+        "meaning_zh": "废物",
+        "surface": "waste",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "exchange",
+        "cefr": "B1",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "交换",
+        "surface": "exchange",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "grasp",
+        "cefr": "B2",
+        "ipa": "/ɡræsp/",
+        "pos": "n.",
+        "meaning_zh": "掌控；理解",
+        "surface": "grasp",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "biological",
+        "cefr": "B2",
+        "ipa": "/ˌbaɪəˈlɑːdʒɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "生物学的",
+        "surface": "biological",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "cousin",
+        "cefr": "A1",
+        "ipa": "/ˈkʌzən/",
+        "pos": "n.",
+        "meaning_zh": "表亲；比喻相似事物",
+        "surface": "cousin",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "technique",
+        "cefr": "B1",
+        "ipa": "/tekˈniːk/",
+        "pos": "n.",
+        "meaning_zh": "技术",
+        "surface": "technique",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "deposit",
+        "cefr": "B2",
+        "ipa": "/dɪˈpɑːzɪt/",
+        "pos": "v.",
+        "meaning_zh": "沉积；放置",
+        "surface": "deposits",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "layer",
+        "cefr": "B1",
+        "ipa": "/ˈleɪər/",
+        "pos": "n.",
+        "meaning_zh": "层",
+        "surface": "layers",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "material",
+        "cefr": "A2",
+        "ipa": "/məˈtɪriəl/",
+        "pos": "n.",
+        "meaning_zh": "材料",
+        "surface": "material",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "construct",
+        "cefr": "B2",
+        "ipa": "/kənˈstrʌkt/",
+        "pos": "v.",
+        "meaning_zh": "构建",
+        "surface": "construct",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "three-dimensional",
+        "cefr": "B2",
+        "ipa": "/ˌθriː dɪˈmenʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "三维的",
+        "surface": "three-dimensional",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "object",
+        "cefr": "A1",
+        "ipa": "/ˈɑːbdʒekt/",
+        "pos": "n.",
+        "meaning_zh": "物体",
+        "surface": "object",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "slice",
+        "cefr": "A2",
+        "ipa": "/slaɪs/",
+        "pos": "n.",
+        "meaning_zh": "薄片；层",
+        "surface": "slice",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "metal",
+        "cefr": "A2",
+        "ipa": "/ˈmetəl/",
+        "pos": "n.",
+        "meaning_zh": "金属",
+        "surface": "metal",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "plastic",
+        "cefr": "A2",
+        "ipa": "/ˈplæstɪk/",
+        "pos": "n.",
+        "meaning_zh": "塑料",
+        "surface": "plastic",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "ceramic",
+        "cefr": "B2",
+        "ipa": "/səˈræmɪk/",
+        "pos": "n.",
+        "meaning_zh": "陶瓷",
+        "surface": "ceramic",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "printer",
+        "cefr": "A2",
+        "ipa": "/ˈprɪntər/",
+        "pos": "n.",
+        "meaning_zh": "打印机",
+        "surface": "printer",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "bioink",
+        "cefr": "C2",
+        "ipa": "/ˈbaɪoʊɪŋk/",
+        "pos": "n.",
+        "meaning_zh": "生物墨水；可打印生物材料",
+        "surface": "bioink",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "printable",
+        "cefr": "B2",
+        "ipa": "/ˈprɪntəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可打印的",
+        "surface": "printable",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "contain",
+        "cefr": "B1",
+        "ipa": "/kənˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "包含",
+        "surface": "contains",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "cell",
+        "cefr": "B1",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "细胞",
+        "surface": "cells",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "bulk",
+        "cefr": "B2",
+        "ipa": "/bʌlk/",
+        "pos": "n.",
+        "meaning_zh": "主体；大部分",
+        "surface": "bulk",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "hydrogel",
+        "cefr": "C2",
+        "ipa": "/ˈhaɪdrədʒel/",
+        "pos": "n.",
+        "meaning_zh": "水凝胶；富含水的聚合物网络",
+        "surface": "hydrogels",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "molecule",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːlɪkjuːl/",
+        "pos": "n.",
+        "meaning_zh": "分子",
+        "surface": "molecules",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "living",
+        "cefr": "A2",
+        "ipa": "/ˈlɪvɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "有生命的",
+        "surface": "living",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "chemical",
+        "cefr": "B1",
+        "ipa": "/ˈkemɪkəl/",
+        "pos": "n.",
+        "meaning_zh": "化学物质",
+        "surface": "chemicals",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "encourage",
+        "cefr": "A2",
+        "ipa": "/ɪnˈkɜːrɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "促进",
+        "surface": "encourage",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "communicate",
+        "cefr": "A2",
+        "ipa": "/kəˈmjuːnɪkeɪt/",
+        "pos": "v.",
+        "meaning_zh": "交流",
+        "surface": "communicate",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "grow",
+        "cefr": "A1",
+        "ipa": "/ɡroʊ/",
+        "pos": "v.",
+        "meaning_zh": "生长",
+        "surface": "grow",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "single",
+        "cefr": "A2",
+        "ipa": "/ˈsɪŋɡəl/",
+        "pos": "adj.",
+        "meaning_zh": "单一的",
+        "surface": "single",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "combine",
+        "cefr": "B1",
+        "ipa": "/kəmˈbaɪn/",
+        "pos": "v.",
+        "meaning_zh": "结合",
+        "surface": "combine",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "structure",
+        "cefr": "A2",
+        "ipa": "/ˈstrʌktʃər/",
+        "pos": "n.",
+        "meaning_zh": "结构",
+        "surface": "structures",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "meniscus",
+        "cefr": "C2",
+        "ipa": "/məˈnɪskəs/",
+        "pos": "n.",
+        "meaning_zh": "半月板（此处指研究原型）",
+        "surface": "meniscus",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "cartilage",
+        "cefr": "C1",
+        "ipa": "/ˈkɑːrtəlɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "软骨",
+        "surface": "cartilage",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "knee",
+        "cefr": "A1",
+        "ipa": "/niː/",
+        "pos": "n.",
+        "meaning_zh": "膝盖",
+        "surface": "knee",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "shinbone",
+        "cefr": "C1",
+        "ipa": "/ˈʃɪnboʊn/",
+        "pos": "n.",
+        "meaning_zh": "胫骨",
+        "surface": "shinbone",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "thighbone",
+        "cefr": "C1",
+        "ipa": "/ˈθaɪboʊn/",
+        "pos": "n.",
+        "meaning_zh": "股骨",
+        "surface": "thighbone",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "chondrocyte",
+        "cefr": "C2",
+        "ipa": "/ˈkɑːndrəsaɪt/",
+        "pos": "n.",
+        "meaning_zh": "软骨细胞",
+        "surface": "chondrocytes",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "supply",
+        "cefr": "B1",
+        "ipa": "/səˈplaɪ/",
+        "pos": "n.",
+        "meaning_zh": "供应",
+        "surface": "supply",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "replicate",
+        "cefr": "C1",
+        "ipa": "/ˈreplɪkeɪt/",
+        "pos": "v.",
+        "meaning_zh": "复制；扩增",
+        "surface": "replicated",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "originate",
+        "cefr": "B2",
+        "ipa": "/əˈrɪdʒəneɪt/",
+        "pos": "v.",
+        "meaning_zh": "源自",
+        "surface": "originate",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "patient",
+        "cefr": "A2",
+        "ipa": "/ˈpeɪʃənt/",
+        "pos": "n.",
+        "meaning_zh": "患者",
+        "surface": "patient’s",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "personalized",
+        "cefr": "B2",
+        "ipa": "/ˈpɜːrsənəlaɪzd/",
+        "pos": "adj.",
+        "meaning_zh": "个体化的",
+        "surface": "personalized",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "reject",
+        "cefr": "B1",
+        "ipa": "/rɪˈdʒekt/",
+        "pos": "v.",
+        "meaning_zh": "排斥；拒绝",
+        "surface": "rejected",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "several",
+        "cefr": "A1",
+        "ipa": "/ˈsevərəl/",
+        "pos": "determiner",
+        "meaning_zh": "几个",
+        "surface": "several",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "extrusion-based",
+        "cefr": "C2",
+        "ipa": "/ɪkˈstruːʒən beɪst/",
+        "pos": "adj.",
+        "meaning_zh": "基于挤出的（术语辨识）",
+        "surface": "extrusion-based",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "chamber",
+        "cefr": "B2",
+        "ipa": "/ˈtʃeɪmbər/",
+        "pos": "n.",
+        "meaning_zh": "腔室",
+        "surface": "chamber",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "nozzle",
+        "cefr": "C1",
+        "ipa": "/ˈnɑːzəl/",
+        "pos": "n.",
+        "meaning_zh": "喷嘴",
+        "surface": "nozzle",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "printhead",
+        "cefr": "C2",
+        "ipa": "/ˈprɪnthed/",
+        "pos": "n.",
+        "meaning_zh": "打印头",
+        "surface": "printhead",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "diameter",
+        "cefr": "B2",
+        "ipa": "/daɪˈæmətər/",
+        "pos": "n.",
+        "meaning_zh": "直径",
+        "surface": "diameter",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "continuous",
+        "cefr": "B1",
+        "ipa": "/kənˈtɪnjuəs/",
+        "pos": "adj.",
+        "meaning_zh": "连续的",
+        "surface": "continuous",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "filament",
+        "cefr": "C1",
+        "ipa": "/ˈfɪləmənt/",
+        "pos": "n.",
+        "meaning_zh": "细丝",
+        "surface": "filament",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "thickness",
+        "cefr": "B2",
+        "ipa": "/ˈθɪknəs/",
+        "pos": "n.",
+        "meaning_zh": "厚度",
+        "surface": "thickness",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "fingernail",
+        "cefr": "B1",
+        "ipa": "/ˈfɪŋɡərneɪl/",
+        "pos": "n.",
+        "meaning_zh": "手指甲",
+        "surface": "fingernail",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "computerized",
+        "cefr": "B2",
+        "ipa": "/kəmˈpjuːtəraɪzd/",
+        "pos": "adj.",
+        "meaning_zh": "计算机化的",
+        "surface": "computerized",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "placement",
+        "cefr": "B2",
+        "ipa": "/ˈpleɪsmənt/",
+        "pos": "n.",
+        "meaning_zh": "布置；放置",
+        "surface": "placement",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "strand",
+        "cefr": "C1",
+        "ipa": "/strænd/",
+        "pos": "n.",
+        "meaning_zh": "线丝；股",
+        "surface": "strands",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "surface",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrfɪs/",
+        "pos": "n.",
+        "meaning_zh": "表面",
+        "surface": "surface",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "liquid",
+        "cefr": "A2",
+        "ipa": "/ˈlɪkwɪd/",
+        "pos": "adj.",
+        "meaning_zh": "液态的",
+        "surface": "liquid",
+        "cue_ids": [
+          "cue_00041",
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "stabilize",
+        "cefr": "B2",
+        "ipa": "/ˈsteɪbəlaɪz/",
+        "pos": "v.",
+        "meaning_zh": "稳定",
+        "surface": "stabilizes",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "stiffen",
+        "cefr": "C1",
+        "ipa": "/ˈstɪfən/",
+        "pos": "v.",
+        "meaning_zh": "变硬",
+        "surface": "stiffen",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "additional",
+        "cefr": "B1",
+        "ipa": "/əˈdɪʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "额外的",
+        "surface": "additional",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "physical",
+        "cefr": "A2",
+        "ipa": "/ˈfɪzɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "物理的",
+        "surface": "physical",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "process",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːses/",
+        "pos": "n.",
+        "meaning_zh": "过程",
+        "surface": "process",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "successful",
+        "cefr": "A2",
+        "ipa": "/səkˈsesfəl/",
+        "pos": "adj.",
+        "meaning_zh": "成功的",
+        "surface": "successful",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "synthetic",
+        "cefr": "C1",
+        "ipa": "/sɪnˈθetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "人造的；合成的",
+        "surface": "synthetic",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "behave",
+        "cefr": "B1",
+        "ipa": "/bɪˈheɪv/",
+        "pos": "v.",
+        "meaning_zh": "表现；活动",
+        "surface": "behave",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "signal",
+        "cefr": "B1",
+        "ipa": "/ˈsɪɡnəl/",
+        "pos": "v.",
+        "meaning_zh": "发出信号",
+        "surface": "signaling",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "multiply",
+        "cefr": "B1",
+        "ipa": "/ˈmʌltɪplaɪ/",
+        "pos": "v.",
+        "meaning_zh": "增殖",
+        "surface": "multiplying",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "relatively",
+        "cefr": "B1",
+        "ipa": "/ˈrelətɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "相对地",
+        "surface": "relatively",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "bladder",
+        "cefr": "B2",
+        "ipa": "/ˈblædər/",
+        "pos": "n.",
+        "meaning_zh": "膀胱；原片关于生物打印膀胱植入说法需区分2006年细胞接种支架研究，非完整器官直接打印。",
+        "surface": "bladders",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "implant",
+        "cefr": "C1",
+        "ipa": "/ɪmˈplænt/",
+        "pos": "v.",
+        "meaning_zh": "植入",
+        "surface": "implanted",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "promote",
+        "cefr": "B1",
+        "ipa": "/prəˈmoʊt/",
+        "pos": "v.",
+        "meaning_zh": "促进",
+        "surface": "promoted",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "facial",
+        "cefr": "B2",
+        "ipa": "/ˈfeɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "面部的",
+        "surface": "facial",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "nerve",
+        "cefr": "B1",
+        "ipa": "/nɜːrv/",
+        "pos": "n.",
+        "meaning_zh": "神经",
+        "surface": "nerve",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "regeneration",
+        "cefr": "C1",
+        "ipa": "/rɪˌdʒenəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "再生",
+        "surface": "regeneration",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "researcher",
+        "cefr": "A2",
+        "ipa": "/rɪˈsɜːrtʃər/",
+        "pos": "n.",
+        "meaning_zh": "研究人员",
+        "surface": "Researchers",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "lung",
+        "cefr": "A2",
+        "ipa": "/lʌŋ/",
+        "pos": "n.",
+        "meaning_zh": "肺",
+        "surface": "lung",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "skin",
+        "cefr": "A1",
+        "ipa": "/skɪn/",
+        "pos": "n.",
+        "meaning_zh": "皮肤",
+        "surface": "skin",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "miniature",
+        "cefr": "B2",
+        "ipa": "/ˈmɪniətʃər/",
+        "pos": "adj.",
+        "meaning_zh": "微型的",
+        "surface": "miniature",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "semi-functional",
+        "cefr": "C2",
+        "ipa": "/ˌsemiˈfʌŋkʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "部分功能的；不是完整临床器官",
+        "surface": "semi-functional",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "biochemical",
+        "cefr": "C1",
+        "ipa": "/ˌbaɪoʊˈkemɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "生物化学的",
+        "surface": "biochemical",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "environment",
+        "cefr": "A2",
+        "ipa": "/ɪnˈvaɪrənmənt/",
+        "pos": "n.",
+        "meaning_zh": "环境",
+        "surface": "environment",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "steep",
+        "cefr": "B1",
+        "ipa": "/stiːp/",
+        "pos": "adj.",
+        "meaning_zh": "艰巨的",
+        "surface": "steep",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "challenge",
+        "cefr": "A2",
+        "ipa": "/ˈtʃælɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "挑战",
+        "surface": "challenge",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "destroy",
+        "cefr": "A2",
+        "ipa": "/dɪˈstrɔɪ/",
+        "pos": "v.",
+        "meaning_zh": "破坏",
+        "surface": "destroy",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "significant",
+        "cefr": "B2",
+        "ipa": "/sɪɡˈnɪfɪkənt/",
+        "pos": "adj.",
+        "meaning_zh": "显著的",
+        "surface": "significant",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "percentage",
+        "cefr": "B1",
+        "ipa": "/pərˈsentɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "百分比；比例",
+        "surface": "percentage",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "pressure",
+        "cefr": "A2",
+        "ipa": "/ˈpreʃər/",
+        "pos": "n.",
+        "meaning_zh": "压力",
+        "surface": "pressure",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "formidable",
+        "cefr": "C1",
+        "ipa": "/ˈfɔːrmɪdəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "艰巨的",
+        "surface": "formidable",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "oxygen",
+        "cefr": "B1",
+        "ipa": "/ˈɑːksɪdʒən/",
+        "pos": "n.",
+        "meaning_zh": "氧气",
+        "surface": "oxygen",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "full-size",
+        "cefr": "B2",
+        "ipa": "/ˌfʊlˈsaɪz/",
+        "pos": "adj.",
+        "meaning_zh": "完整尺寸的",
+        "surface": "full-size",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "hollow",
+        "cefr": "B2",
+        "ipa": "/ˈhɑːloʊ/",
+        "pos": "adj.",
+        "meaning_zh": "中空的",
+        "surface": "hollow",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "incorporate",
+        "cefr": "B2",
+        "ipa": "/ɪnˈkɔːrpəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "纳入",
+        "surface": "incorporate",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "tremendous",
+        "cefr": "B2",
+        "ipa": "/trəˈmendəs/",
+        "pos": "adj.",
+        "meaning_zh": "巨大的",
+        "surface": "tremendous",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "potential",
+        "cefr": "B1",
+        "ipa": "/pəˈtenʃəl/",
+        "pos": "n.",
+        "meaning_zh": "潜力",
+        "surface": "potential",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "advance",
+        "cefr": "B1",
+        "ipa": "/ədˈvæns/",
+        "pos": "v.",
+        "meaning_zh": "促进；推进",
+        "surface": "advance",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "function",
+        "cefr": "B1",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "v.",
+        "meaning_zh": "运作",
+        "surface": "function",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "dizzying",
+        "cefr": "C1",
+        "ipa": "/ˈdɪziɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "令人眼花缭乱的",
+        "surface": "dizzying",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "array",
+        "cefr": "B2",
+        "ipa": "/əˈreɪ/",
+        "pos": "n.",
+        "meaning_zh": "一系列",
+        "surface": "array",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "possibility",
+        "cefr": "A2",
+        "ipa": "/ˌpɑːsəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "可能性",
+        "surface": "possibilities",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "embedded",
+        "cefr": "B2",
+        "ipa": "/ɪmˈbedɪd/",
+        "pos": "adj.",
+        "meaning_zh": "嵌入式的",
+        "surface": "embedded",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "electronics",
+        "cefr": "B2",
+        "ipa": "/ɪˌlekˈtrɑːnɪks/",
+        "pos": "n.",
+        "meaning_zh": "电子设备",
+        "surface": "electronics",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "engineer",
+        "cefr": "B2",
+        "ipa": "/ˌendʒəˈnɪr/",
+        "pos": "v.",
+        "meaning_zh": "设计制造",
+        "surface": "engineer",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "exceed",
+        "cefr": "B2",
+        "ipa": "/ɪkˈsiːd/",
+        "pos": "v.",
+        "meaning_zh": "超过",
+        "surface": "exceed",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "capability",
+        "cefr": "B2",
+        "ipa": "/ˌkeɪpəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "能力",
+        "surface": "capability",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "extend",
+        "cefr": "B1",
+        "ipa": "/ɪkˈstend/",
+        "pos": "v.",
+        "meaning_zh": "延长",
+        "surface": "extend",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "replace",
+        "cefr": "A2",
+        "ipa": "/rɪˈpleɪs/",
+        "pos": "v.",
+        "meaning_zh": "替代",
+        "surface": "replacing",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "exactly",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzæktli/",
+        "pos": "adv.",
+        "meaning_zh": "确切地",
+        "surface": "exactly",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "access",
+        "cefr": "B1",
+        "ipa": "/ˈækses/",
+        "pos": "n.",
+        "meaning_zh": "获得机会；访问权",
+        "surface": "access",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "output",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtpʊt/",
+        "pos": "n.",
+        "meaning_zh": "产出；成果",
+        "surface": "output",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "hundreds of thousands of",
+        "school_level": "初中",
+        "surface": "hundreds of thousands of people",
+        "explanation_zh": "数十万人，原片2019年的历史措辞，不作为当前等待名单数字。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "on transplant lists",
+        "school_level": "高中",
+        "surface": "on transplant lists",
+        "explanation_zh": "在器官移植等待名单上。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "like kidneys",
+        "school_level": "小学",
+        "surface": "like kidneys",
+        "explanation_zh": "例如肾脏；like用于举例。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "fill the demand",
+        "school_level": "高中",
+        "surface": "fill that demand",
+        "explanation_zh": "满足需求。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "instead of doing",
+        "school_level": "初中",
+        "surface": "instead of waiting",
+        "explanation_zh": "代替等待。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "from scratch",
+        "school_level": "高中",
+        "surface": "from scratch",
+        "explanation_zh": "从零开始。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "the idea behind",
+        "school_level": "初中",
+        "surface": "the idea behind bioprinting",
+        "explanation_zh": "生物打印背后的理念。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "a branch of",
+        "school_level": "初中",
+        "surface": "a branch of regenerative medicine",
+        "explanation_zh": "再生医学的一个分支。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "under development",
+        "school_level": "高中",
+        "surface": "currently under development",
+        "explanation_zh": "目前在研究发展中，而非临床常规；ARPA-H PRINT计划仍以复杂器官为研究目标，https://arpa-h.gov/news-and-events/arpa-h-launches-program-bioprint-organs-demand。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "not ... just yet",
+        "school_level": "初中",
+        "surface": "not able to print complex organs just yet",
+        "explanation_zh": "目前尚不能打印复杂器官，原片时间为2019。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "responsible for",
+        "school_level": "初中",
+        "surface": "responsible for nutrient and waste exchange",
+        "explanation_zh": "负责营养物质和废物交换。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "in our grasp",
+        "school_level": "高中",
+        "surface": "in our grasp",
+        "explanation_zh": "在掌握中，指研究原型非临床产品。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "on top of",
+        "school_level": "小学",
+        "surface": "on top of each other",
+        "explanation_zh": "彼此堆叠。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "one slice at a time",
+        "school_level": "初中",
+        "surface": "one slice at a time",
+        "explanation_zh": "每次一层。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "contain living cells",
+        "school_level": "初中",
+        "surface": "contains living cells",
+        "explanation_zh": "含有活细胞。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "the bulk of",
+        "school_level": "高中",
+        "surface": "The bulk of many bioinks",
+        "explanation_zh": "许多生物墨水的主体。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "as well as",
+        "school_level": "初中",
+        "surface": "as well as various chemicals",
+        "explanation_zh": "以及。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "communicate and grow",
+        "school_level": "初中",
+        "surface": "communicate and grow",
+        "explanation_zh": "交流和生长。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "a single type of",
+        "school_level": "初中",
+        "surface": "a single type of cell",
+        "explanation_zh": "单一细胞类型。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "combine several different kinds",
+        "school_level": "高中",
+        "surface": "combine several different kinds",
+        "explanation_zh": "结合多种类型。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "let’s say",
+        "school_level": "初中",
+        "surface": "Let’s say you want to print",
+        "explanation_zh": "假设……，提出研究原型的情境。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "keep ... from",
+        "school_level": "初中",
+        "surface": "keeps the shinbone and thighbone from grinding against each other",
+        "explanation_zh": "防止胫骨和股骨彼此摩擦。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "be made up of",
+        "school_level": "初中",
+        "surface": "made up of cells",
+        "explanation_zh": "由细胞构成。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "a healthy supply of",
+        "school_level": "高中",
+        "surface": "a healthy supply of them",
+        "explanation_zh": "充足且状态良好的供应。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "originate from",
+        "school_level": "高中",
+        "surface": "originate from a patient’s own tissue",
+        "explanation_zh": "源自患者自身组织；理论研究不保证疗效。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "less likely to",
+        "school_level": "初中",
+        "surface": "less likely to be rejected",
+        "explanation_zh": "较不容易被排斥，不代表排斥为零。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "printing techniques",
+        "school_level": "初中",
+        "surface": "printing techniques",
+        "explanation_zh": "打印技术。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "attached to",
+        "school_level": "初中",
+        "surface": "attached to a printhead",
+        "explanation_zh": "连接在打印头上；词汇辨识。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "roughly the thickness of",
+        "school_level": "高中",
+        "surface": "roughly the thickness of a human fingernail",
+        "explanation_zh": "大约与指甲厚度相当，原片示例，不作设计参数。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "guide the placement",
+        "school_level": "高中",
+        "surface": "guides the placement of the strands",
+        "explanation_zh": "引导线丝布局。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "hold ... in place",
+        "school_level": "初中",
+        "surface": "hold the structure in place",
+        "explanation_zh": "帮助维持结构的位置。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "one thin strand at a time",
+        "school_level": "高中",
+        "surface": "one thin strand at a time",
+        "explanation_zh": "每次一根细丝，语言释义。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "stabilize the structure",
+        "school_level": "高中",
+        "surface": "stabilize the structure",
+        "explanation_zh": "使结构稳定。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "printing process",
+        "school_level": "初中",
+        "surface": "the printing process",
+        "explanation_zh": "打印过程。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "the same way",
+        "school_level": "初中",
+        "surface": "the same way cells do in real tissue",
+        "explanation_zh": "像天然组织细胞一样，指部分研究行为。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "exchange nutrients",
+        "school_level": "高中",
+        "surface": "exchanging nutrients",
+        "explanation_zh": "交换养分。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "relatively simple",
+        "school_level": "初中",
+        "surface": "relatively simple structures",
+        "explanation_zh": "相对简单的结构。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "be successfully implanted",
+        "school_level": "高中",
+        "surface": "successfully implanted",
+        "explanation_zh": "成功植入是原片说法；2006年膀胱临床案例为细胞接种可降解支架，不能当成打印完整器官的证据。原研究 https://pubmed.ncbi.nlm.nih.gov/16631879/。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "semi-functional versions",
+        "school_level": "高中",
+        "surface": "semi-functional versions",
+        "explanation_zh": "具有部分功能的模型，不是常规临床替代器官。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "a steep challenge",
+        "school_level": "高中",
+        "surface": "a steep challenge",
+        "explanation_zh": "艰巨的挑战。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "a significant percentage of",
+        "school_level": "高中",
+        "surface": "a significant percentage of cells",
+        "explanation_zh": "显著比例的细胞；不作设备参数建议。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "one of the most",
+        "school_level": "初中",
+        "surface": "One of the most formidable challenges",
+        "explanation_zh": "最艰巨的挑战之一。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "supply oxygen and nutrients",
+        "school_level": "高中",
+        "surface": "supply oxygen and nutrients",
+        "explanation_zh": "氧与营养物质供应是生物制造研究中的限制。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "that’s why",
+        "school_level": "初中",
+        "surface": "That’s why the greatest successes so far",
+        "explanation_zh": "这就是为什么，截至原片2019年的说法。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "be busy doing",
+        "school_level": "初中",
+        "surface": "researchers are busy developing ways",
+        "explanation_zh": "研究人员正忙于探索。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "incorporate ... into",
+        "school_level": "高中",
+        "surface": "incorporate blood vessels into bioprinted tissue",
+        "explanation_zh": "将血管纳入生物打印组织的研究目标。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "expression": "tremendous potential",
+        "school_level": "高中",
+        "surface": "tremendous potential",
+        "explanation_zh": "巨大潜力，非已经实现的疗效。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "advance our understanding",
+        "school_level": "高中",
+        "surface": "advance our understanding",
+        "explanation_zh": "增进理解。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "in the first place",
+        "school_level": "初中",
+        "surface": "in the first place",
+        "explanation_zh": "最初；从根本上。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "open up",
+        "school_level": "初中",
+        "surface": "opens up a dizzying array of possibilities",
+        "explanation_zh": "开启很多潜在可能性。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "an array of",
+        "school_level": "高中",
+        "surface": "a dizzying array of possibilities",
+        "explanation_zh": "一系列令人眼花缭乱的可能性。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "exceed capability",
+        "school_level": "高中",
+        "surface": "exceed current human capability",
+        "explanation_zh": "超过当前人体能力；原片未来设想非事实。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "expression": "have access to",
+        "school_level": "初中",
+        "surface": "have access to this technology",
+        "explanation_zh": "有机会使用该技术。",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "there be",
+        "school_level": "小学",
+        "surface": "There are currently hundreds of thousands of people",
+        "explanation_zh": "there are引出存在；历史数据不考。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "like举例",
+        "school_level": "初中",
+        "surface": "like kidneys, hearts, and livers",
+        "explanation_zh": "like引出举例。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "that could save their lives",
+        "explanation_zh": "that修饰器官。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "there be否定",
+        "school_level": "初中",
+        "surface": "there aren’t nearly enough donor organs",
+        "explanation_zh": "aren’t表示不足。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "不定式表目的",
+        "school_level": "初中",
+        "surface": "to fill that demand",
+        "explanation_zh": "to do说明目的。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "what if设想",
+        "school_level": "高中",
+        "surface": "What if instead of waiting",
+        "explanation_zh": "what if引出假设。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "could表示设想",
+        "school_level": "初中",
+        "surface": "we could create brand-new, customized organs from scratch?",
+        "explanation_zh": "could表达可能的设想。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "同位语",
+        "school_level": "高中",
+        "surface": "a branch of regenerative medicine",
+        "explanation_zh": "说明前文bioprinting。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "be able to否定",
+        "school_level": "初中",
+        "surface": "We’re not able to print complex organs just yet",
+        "explanation_zh": "be able to+原形；历史研究状态。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "including举例",
+        "school_level": "初中",
+        "surface": "including blood vessels and tubes",
+        "explanation_zh": "including引出例子。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "形容词短语后置修饰",
+        "school_level": "高中",
+        "surface": "responsible for nutrient and waste exchange",
+        "explanation_zh": "responsible for短语后置修饰tubes。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "that定语从句2",
+        "school_level": "初中",
+        "surface": "a technique that deposits layers of material",
+        "explanation_zh": "that引出修饰technique的从句。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "one ... at a time",
+        "school_level": "初中",
+        "surface": "one slice at a time",
+        "explanation_zh": "表示逐层。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "instead of加动名词",
+        "school_level": "初中",
+        "surface": "Instead of starting with metal, plastic, or ceramic",
+        "explanation_zh": "instead of后接动名词。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "关系从句",
+        "school_level": "初中",
+        "surface": "a printable material that contains living cells",
+        "explanation_zh": "that修饰material。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "过去分词作后置定语",
+        "school_level": "高中",
+        "surface": "molecules called hydrogels",
+        "explanation_zh": "called hydrogels修饰molecules。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "过去分词引起倒装",
+        "school_level": "高中",
+        "surface": "Mixed into those are millions of living cells",
+        "explanation_zh": "表语前置，正常主语为millions of living cells。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "encourage宾语+不定式",
+        "school_level": "初中",
+        "surface": "encourage cells to communicate and grow",
+        "explanation_zh": "encourage+人或事物+to do。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "some...others",
+        "school_level": "初中",
+        "surface": "Some bioinks include",
+        "explanation_zh": "some引出一部分，后以others对比。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "while对比",
+        "school_level": "初中",
+        "surface": "while others combine several different kinds",
+        "explanation_zh": "while在此表对照。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "which非限制性定语",
+        "school_level": "高中",
+        "surface": "which is a piece of cartilage in the knee",
+        "explanation_zh": "which补充说明meniscus。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "keep宾语from doing",
+        "school_level": "初中",
+        "surface": "keeps the shinbone and thighbone from grinding against each other",
+        "explanation_zh": "防止某事发生。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "surface": "It’s made up of cells called chondrocytes",
+        "explanation_zh": "is+made up of。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "whose定语从句",
+        "school_level": "高中",
+        "surface": "whose cell lines are replicated in a lab",
+        "explanation_zh": "whose表示所属关系。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "不定式被动",
+        "school_level": "高中",
+        "surface": "less likely to be rejected",
+        "explanation_zh": "to be+过去分词；可能降低而非保证无排斥。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "get被动",
+        "school_level": "高中",
+        "surface": "bioink gets loaded",
+        "explanation_zh": "get+过去分词表达被动；不作步骤教学。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "过去分词后置",
+        "school_level": "高中",
+        "surface": "a round nozzle attached to a printhead",
+        "explanation_zh": "attached修饰nozzle。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "roughly程度副词",
+        "school_level": "初中",
+        "surface": "roughly the thickness of a human fingernail",
+        "explanation_zh": "roughly表示约略估计。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "either ... or",
+        "school_level": "初中",
+        "surface": "either onto a flat surface or into a liquid bath",
+        "explanation_zh": "either/or连接两个选择。",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "until时间从句",
+        "school_level": "初中",
+        "surface": "until it stabilizes",
+        "explanation_zh": "until表示直到。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "will将来时",
+        "school_level": "小学",
+        "surface": "some bioinks will stiffen immediately",
+        "explanation_zh": "will后用原形。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "if条件状语从句",
+        "school_level": "初中",
+        "surface": "If the printing process is successful",
+        "explanation_zh": "if说明条件，并非保证结果。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "the same way比较从句",
+        "school_level": "高中",
+        "surface": "the same way cells do in real tissue",
+        "explanation_zh": "cells do代替前文behave。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "point_name": "现在完成时被动",
+        "school_level": "高中",
+        "surface": "Bioprinted bladders have also been successfully implanted",
+        "explanation_zh": "have been+过去分词；仅分析语法，原片的临床叙述应区分2006年组织工程支架研究。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "school_level": "初中",
+        "surface": "Researchers have created lung tissue, skin, and cartilage",
+        "explanation_zh": "have+created；研究模型非完整器官。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "动名词作主语",
+        "school_level": "高中",
+        "surface": "replicating the complex biochemical environment",
+        "explanation_zh": "replicating短语作主语。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "point_name": "may表示可能",
+        "school_level": "初中",
+        "surface": "Extrusion-based bioprinting may destroy",
+        "explanation_zh": "may表达可能。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "if条件从句2",
+        "school_level": "初中",
+        "surface": "if the nozzle is too small",
+        "explanation_zh": "if表示条件，原片概述并非给出操作参数。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "最高级之一",
+        "school_level": "初中",
+        "surface": "One of the most formidable challenges",
+        "explanation_zh": "one of the+最高级+复数名词。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "how加不定式",
+        "school_level": "高中",
+        "surface": "how to supply oxygen and nutrients",
+        "explanation_zh": "how to表示怎样做，原片提出科学挑战。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "why表语从句",
+        "school_level": "高中",
+        "surface": "That’s why the greatest successes so far",
+        "explanation_zh": "why说明原因。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "point_name": "be busy doing",
+        "school_level": "初中",
+        "surface": "researchers are busy developing ways",
+        "explanation_zh": "be busy+doing。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "there is+不可数名词",
+        "school_level": "小学",
+        "surface": "There’s tremendous potential to use bioprinting",
+        "explanation_zh": "There’s=There is。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "how宾语从句",
+        "school_level": "初中",
+        "surface": "how our organs function in the first place",
+        "explanation_zh": "how引出of后的从句。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "过去分词定语",
+        "school_level": "高中",
+        "surface": "embedded electronics",
+        "explanation_zh": "embedded修饰electronics。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "could疑问句",
+        "school_level": "初中",
+        "surface": "Could we one day engineer organs",
+        "explanation_zh": "could表未来设想。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "by动名词",
+        "school_level": "高中",
+        "surface": "by printing and replacing our organs",
+        "explanation_zh": "by+动名词表示设想中的方式，不作为医学建议。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "will一般将来时",
+        "school_level": "小学",
+        "surface": "will have access to this technology",
+        "explanation_zh": "will+动词原形。",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      }
+    ]
+  }
+}
