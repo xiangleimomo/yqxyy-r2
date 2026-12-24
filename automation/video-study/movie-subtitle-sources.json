@@ -1847,5 +1847,56 @@
     "en_count": 1252,
     "zh_count": 1252,
     "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb128",
+    "episode_number": 1,
+    "segment_start_ms": 16160,
+    "segment_end_ms": 7801754,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-128",
+    "course_id": "vs-tmdb-movie-128-full-subtitle-source",
+    "task_id": "d5ae272c930e4c53a06a69e2950ea76f90d6ff56699f93a2b1b6ff07176670cf",
+    "source_sha256": "5581cd140d4a6abe03257fd31fd619da7ff62cefce408689cc8adc81289a7d42",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "d5ae272c930e4c53a06a69e2950ea76f90d6ff56699f93a2b1b6ff07176670cf",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-128-full-subtitle-source",
+        "title_zh": "幽灵公主",
+        "title_en": "Princess Mononoke",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+        "duration_seconds": 7802,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-128"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/pnysurmc.json",
+          "sha256": "5c84dba8d61300f7f57035755780ea6e412b84867b97c40bcd9ab97e15fc5f67",
+          "count": 1547
+        },
+        "zh": {
+          "url": "https://u.pone.rs/gushqzpz.json",
+          "sha256": "efa07dff9801324c8670cdea621a9b0bfea292c38a7e2a9458494107965739fb",
+          "count": 1547
+        }
+      }
+    },
+    "en_count": 1547,
+    "zh_count": 1547,
+    "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
   }
 ]
