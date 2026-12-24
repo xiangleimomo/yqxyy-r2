@@ -1643,8 +1643,7 @@
     "en_count": 1985,
     "zh_count": 1985,
     "coverage": "feature_dialogue_credits_song_and_midcredits_scene_as_in_authorized_timed_en"
-  }
-,
+  },
   {
     "schemaVersion": 2,
     "catalog_metadata": {
@@ -1694,6 +1693,57 @@
     },
     "en_count": 1403,
     "zh_count": 1403,
+    "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb8392",
+    "episode_number": 1,
+    "segment_start_ms": 31120,
+    "segment_end_ms": 5168384,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-8392",
+    "course_id": "vs-tmdb-movie-8392-full-subtitle-source",
+    "task_id": "aef715549d41227b3157b8cdacff2861c7fa92ef0c9d8827498666bf38cfa121",
+    "source_sha256": "fd7ab2df0e0e309cac103368d7b04541d68bf4f3e20b290df6bb7703c0ead457",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "aef715549d41227b3157b8cdacff2861c7fa92ef0c9d8827498666bf38cfa121",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-8392-full-subtitle-source",
+        "title_zh": "龙猫",
+        "title_en": "My Neighbor Totoro",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+        "duration_seconds": 5169,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-8392"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/dqrtukgz.json",
+          "sha256": "71c7a66bee75f36c57dc78b35ac03813a33df80363302f00c426f2fea1f298b9",
+          "count": 837
+        },
+        "zh": {
+          "url": "https://u.pone.rs/keftzcsh.json",
+          "sha256": "f2b8f6e3c55163ec5315ec824e4c48c3cb1135dc114db5188875655790c1aa2b",
+          "count": 837
+        }
+      }
+    },
+    "en_count": 837,
+    "zh_count": 837,
     "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
   }
 ]
