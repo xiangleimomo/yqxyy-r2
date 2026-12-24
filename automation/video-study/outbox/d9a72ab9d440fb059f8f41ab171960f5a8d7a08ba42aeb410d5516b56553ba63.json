@@ -1,0 +1,1378 @@
+{
+  "schemaVersion": 2,
+  "authorized": true,
+  "reviewStatus": "approved",
+  "task_id": "d9a72ab9d440fb059f8f41ab171960f5a8d7a08ba42aeb410d5516b56553ba63",
+  "course_id": "vs-film-tmdb8392-ep02",
+  "source_sha256": "5077fc3c430c5d0f7b8f8ccaa4a05637079e44fa8e81f93b6db03e93db835d2b",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "d9a72ab9d440fb059f8f41ab171960f5a8d7a08ba42aeb410d5516b56553ba63",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb8392-ep02",
+      "title_zh": "橡子与煤灰精灵",
+      "title_en": "Acorns and Soot Gremlins",
+      "category": "动画",
+      "cefr_hint": "A2",
+      "cover_url": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+      "duration_seconds": 5169,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-8392"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/dqrtukgz.json",
+        "sha256": "71c7a66bee75f36c57dc78b35ac03813a33df80363302f00c426f2fea1f298b9",
+        "count": 837
+      },
+      "zh": {
+        "url": "https://u.pone.rs/keftzcsh.json",
+        "sha256": "f2b8f6e3c55163ec5315ec824e4c48c3cb1135dc114db5188875655790c1aa2b",
+        "count": 837
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "A2",
+  "title_zh": "橡子与煤灰精灵",
+  "title_en": "Acorns and Soot Gremlins",
+  "series_id": "film-tmdb8392",
+  "series_title_zh": "龙猫",
+  "series_title_en": "My Neighbor Totoro",
+  "episode_number": 2,
+  "movie_resource_id": "tmdb-movie-8392",
+  "segment_start_ms": 391536,
+  "segment_end_ms": 571284,
+  "grammar_reference_version": 1,
+  "reviewNotes": "原始AI英配及对应中文cue61–109；用户已确认时间轴一致，未改原字幕。保留真实剧情及情态推测，不把幻想角色作为现实事实。",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "acorn",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "橡子",
+      "frequency": "unknown",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "acorn"
+    },
+    {
+      "id": "w02",
+      "lemma": "ceiling",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "天花板",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00008",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "surface": "ceiling"
+    },
+    {
+      "id": "w03",
+      "lemma": "squirrel",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "松鼠",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "squirrels"
+    },
+    {
+      "id": "w04",
+      "lemma": "rat",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "老鼠",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00013",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "surface": "rats"
+    },
+    {
+      "id": "w05",
+      "lemma": "radio",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "收音机",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "radio"
+    },
+    {
+      "id": "w06",
+      "lemma": "bath",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "浴室；洗澡",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "bath"
+    },
+    {
+      "id": "w07",
+      "lemma": "soot",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "煤灰",
+      "frequency": "unknown",
+      "cefr": "C1",
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "soot"
+    },
+    {
+      "id": "w08",
+      "lemma": "gremlin",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "小妖怪；精灵",
+      "frequency": "unknown",
+      "cefr": "C2",
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "gremlins"
+    },
+    {
+      "id": "w09",
+      "lemma": "ghost",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "鬼魂",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00043",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "surface": "ghosts"
+    },
+    {
+      "id": "w10",
+      "lemma": "glimpse",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "一瞥",
+      "frequency": "unknown",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00046",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "surface": "glimpse"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "Can you find the back door? can 后接动词原形，疑问句将 can 提到主语之前。",
+      "cue_ids": [
+        "cue_00022"
+      ]
+    },
+    {
+      "point_id": "L2-06",
+      "point_name": "现在进行时",
+      "curriculum_point_id": "L2-06",
+      "curriculum_point_name": "现在进行时",
+      "explanation_zh": "Acorns are falling 使用 be + 动词-ing 表示正在发生。",
+      "cue_ids": [
+        "cue_00008"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "配对本集四个与房子及小动物有关的词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "橡子、天花板、松鼠、老鼠都出现在探索新家的场景。",
+      "cue_ids": [],
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "acorn",
+          "zh": "橡子"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "ceiling",
+          "zh": "天花板"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "squirrel",
+          "zh": "松鼠"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "rat",
+          "zh": "老鼠"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“Out of the way” 在此表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "让一下"
+        },
+        {
+          "id": "B",
+          "text": "向外走"
+        },
+        {
+          "id": "C",
+          "text": "关上窗户"
+        },
+        {
+          "id": "D",
+          "text": "把书放在桌上"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "小梅坐在门边挡住关门的动作。",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "What is falling from the ceiling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Water"
+        },
+        {
+          "id": "B",
+          "text": "Books"
+        },
+        {
+          "id": "C",
+          "text": "Acorns"
+        },
+        {
+          "id": "D",
+          "text": "Shoes"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "孩子们发现橡子从天花板落下。",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范，选择这个名词的汉语意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "浴室"
+        },
+        {
+          "id": "B",
+          "text": "收音机"
+        },
+        {
+          "id": "C",
+          "text": "小虫"
+        },
+        {
+          "id": "D",
+          "text": "窗户"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "radio 表示收音机。",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "radio",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听原声并选择缺失的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "seat"
+        },
+        {
+          "id": "B",
+          "text": "suit"
+        },
+        {
+          "id": "C",
+          "text": "soot"
+        },
+        {
+          "id": "D",
+          "text": "shout"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "soot 表煤灰。",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "it was probably just some soot gremlins.",
+        "answer": "soot",
+        "start_char": 26,
+        "end_char": 30
+      },
+      "clip": {
+        "start_ms": 542430,
+        "end_ms": 544670
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "Can you ___ the back door?",
+      "options": [
+        {
+          "id": "A",
+          "text": "finds"
+        },
+        {
+          "id": "B",
+          "text": "finding"
+        },
+        {
+          "id": "C",
+          "text": "found"
+        },
+        {
+          "id": "D",
+          "text": "find"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "情态动词 can 后用动词原形。",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "Acorns are falling 中的动词采用什么时态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般过去时"
+        },
+        {
+          "id": "B",
+          "text": "现在进行时"
+        },
+        {
+          "id": "C",
+          "text": "一般将来时"
+        },
+        {
+          "id": "D",
+          "text": "现在完成时"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "are + falling 表示动作正在发生。",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-06"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“all over the place” 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "仅此一处"
+        },
+        {
+          "id": "B",
+          "text": "在屋外"
+        },
+        {
+          "id": "C",
+          "text": "到处都是"
+        },
+        {
+          "id": "D",
+          "text": "在远方"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "黑色小东西到处都是。",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "When might the girls catch a glimpse of the soot gremlins?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When they go from a bright place to a dark one."
+        },
+        {
+          "id": "B",
+          "text": "When they eat acorns."
+        },
+        {
+          "id": "C",
+          "text": "When they climb onto the ceiling."
+        },
+        {
+          "id": "D",
+          "text": "When they turn on the radio."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "爸爸说从亮处进入暗处时偶尔能瞥见它们。",
+      "cue_ids": [
+        "cue_00045",
+        "cue_00046"
+      ],
+      "word_ids": [
+        "w07",
+        "w08",
+        "w10"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本集重点词（不能录音可做备用题）。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "ceiling 指天花板。",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "ceiling",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ceiling",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "ceiling 在家里指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "地板"
+        },
+        {
+          "id": "B",
+          "text": "窗户"
+        },
+        {
+          "id": "C",
+          "text": "天花板"
+        },
+        {
+          "id": "D",
+          "text": "楼梯"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "ceiling 指天花板。",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "acorn",
+        "cefr": "B2",
+        "ipa": "/ˈeɪkɔːrn/",
+        "pos": "n.",
+        "meaning_zh": "橡子",
+        "surface": "acorn",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "another",
+        "cefr": "A1",
+        "ipa": "/əˈnʌðər/",
+        "pos": "det.",
+        "meaning_zh": "又一个",
+        "surface": "Another",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "close",
+        "cefr": "A1",
+        "ipa": "/kloʊz/",
+        "pos": "v.",
+        "meaning_zh": "关上",
+        "surface": "close",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "sit",
+        "cefr": "A1",
+        "ipa": "/sɪt/",
+        "pos": "v.",
+        "meaning_zh": "坐",
+        "surface": "sitting",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "fall",
+        "cefr": "A1",
+        "ipa": "/fɔːl/",
+        "pos": "v.",
+        "meaning_zh": "掉落",
+        "surface": "falling",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "ceiling",
+        "cefr": "A2",
+        "ipa": "/ˈsiːlɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "天花板",
+        "surface": "ceiling",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "maybe",
+        "cefr": "A1",
+        "ipa": "/ˈmeɪbi/",
+        "pos": "adv.",
+        "meaning_zh": "或许",
+        "surface": "Maybe",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "squirrel",
+        "cefr": "B1",
+        "ipa": "/ˈskwɜːrəl/",
+        "pos": "n.",
+        "meaning_zh": "松鼠",
+        "surface": "squirrels",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "live",
+        "cefr": "A1",
+        "ipa": "/lɪv/",
+        "pos": "v.",
+        "meaning_zh": "居住",
+        "surface": "live",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "rat",
+        "cefr": "A2",
+        "ipa": "/ræt/",
+        "pos": "n.",
+        "meaning_zh": "老鼠",
+        "surface": "rats",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "better",
+        "cefr": "A1",
+        "ipa": "/ˈbetər/",
+        "pos": "adj.",
+        "meaning_zh": "更好的",
+        "surface": "better",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "radio",
+        "cefr": "A1",
+        "ipa": "/ˈreɪdioʊ/",
+        "pos": "n.",
+        "meaning_zh": "收音机",
+        "surface": "radio",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "guess",
+        "cefr": "A2",
+        "ipa": "/ɡes/",
+        "pos": "v.",
+        "meaning_zh": "猜想",
+        "surface": "guess",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "open",
+        "cefr": "A1",
+        "ipa": "/ˈoʊpən/",
+        "pos": "v.",
+        "meaning_zh": "打开",
+        "surface": "open",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "find",
+        "cefr": "A1",
+        "ipa": "/faɪnd/",
+        "pos": "v.",
+        "meaning_zh": "找到",
+        "surface": "find",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "wait",
+        "cefr": "A1",
+        "ipa": "/weɪt/",
+        "pos": "v.",
+        "meaning_zh": "等待",
+        "surface": "wait",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "bath",
+        "cefr": "A1",
+        "ipa": "/bæθ/",
+        "pos": "n.",
+        "meaning_zh": "浴室；洗澡",
+        "surface": "bath",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "yep",
+        "cefr": "A2",
+        "ipa": "/jep/",
+        "pos": "interj.",
+        "meaning_zh": "是的（口语）",
+        "surface": "Yep",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "gone",
+        "cefr": "A2",
+        "ipa": "/ɡɔːn/",
+        "pos": "adj.",
+        "meaning_zh": "离开的；不见了的",
+        "surface": "gone",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "something",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmθɪŋ/",
+        "pos": "pron.",
+        "meaning_zh": "某种东西",
+        "surface": "something's",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "bug",
+        "cefr": "A2",
+        "ipa": "/bʌɡ/",
+        "pos": "n.",
+        "meaning_zh": "小虫",
+        "surface": "bugs",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "mouse",
+        "cefr": "A1",
+        "ipa": "/maʊs/",
+        "pos": "n.",
+        "meaning_zh": "老鼠",
+        "surface": "mice",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "either",
+        "cefr": "A2",
+        "ipa": "/ˈiːðər/",
+        "pos": "adv.",
+        "meaning_zh": "也（用于否定句）",
+        "surface": "either",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "black",
+        "cefr": "A1",
+        "ipa": "/blæk/",
+        "pos": "adj.",
+        "meaning_zh": "黑色的",
+        "surface": "black",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "probably",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːbəbli/",
+        "pos": "adv.",
+        "meaning_zh": "很可能",
+        "surface": "probably",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "soot",
+        "cefr": "C1",
+        "ipa": "/sʊt/",
+        "pos": "n.",
+        "meaning_zh": "煤灰",
+        "surface": "soot",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "gremlin",
+        "cefr": "C2",
+        "ipa": "/ˈɡremlɪn/",
+        "pos": "n.",
+        "meaning_zh": "小妖怪；精灵",
+        "surface": "gremlins",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "ghost",
+        "cefr": "A2",
+        "ipa": "/ɡoʊst/",
+        "pos": "n.",
+        "meaning_zh": "鬼魂",
+        "surface": "ghosts",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "usually",
+        "cefr": "A1",
+        "ipa": "/ˈjuːʒuəli/",
+        "pos": "adv.",
+        "meaning_zh": "通常",
+        "surface": "usually",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "normally",
+        "cefr": "A2",
+        "ipa": "/ˈnɔːrməli/",
+        "pos": "adv.",
+        "meaning_zh": "通常；正常情况下",
+        "surface": "Normally",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "bright",
+        "cefr": "A2",
+        "ipa": "/braɪt/",
+        "pos": "adj.",
+        "meaning_zh": "明亮的",
+        "surface": "bright",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "dark",
+        "cefr": "A1",
+        "ipa": "/dɑːrk/",
+        "pos": "adj.",
+        "meaning_zh": "黑暗的",
+        "surface": "dark",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "glimpse",
+        "cefr": "B2",
+        "ipa": "/ɡlɪmps/",
+        "pos": "n.",
+        "meaning_zh": "一瞥",
+        "surface": "glimpse",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "wherever",
+        "cefr": "B1",
+        "ipa": "/werˈevər/",
+        "pos": "conj.",
+        "meaning_zh": "无论在哪里",
+        "surface": "wherever",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "let me see",
+        "school_level": "小学",
+        "surface": "Let me see",
+        "explanation_zh": "让我看看。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "out of the way",
+        "school_level": "初中",
+        "surface": "Out of the way",
+        "explanation_zh": "请让开；别挡住路。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "with someone doing",
+        "school_level": "高中",
+        "surface": "with you sitting there",
+        "explanation_zh": "你坐在那里这种伴随情况。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "fall from",
+        "school_level": "小学",
+        "surface": "falling from the ceiling",
+        "explanation_zh": "从某处掉落。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "live here",
+        "school_level": "小学",
+        "surface": "live here",
+        "explanation_zh": "住在这里。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "I guess",
+        "school_level": "初中",
+        "surface": "I guess",
+        "explanation_zh": "我想，表示不完全确定。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "the back of",
+        "school_level": "小学",
+        "surface": "the back of the house",
+        "explanation_zh": "房子的后面。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "of course",
+        "school_level": "小学",
+        "surface": "Of course",
+        "explanation_zh": "当然。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "come on",
+        "school_level": "小学",
+        "surface": "Come on",
+        "explanation_zh": "来吧，催促。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "wait for",
+        "school_level": "小学",
+        "surface": "wait for me",
+        "explanation_zh": "等待某人。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "let’s go",
+        "school_level": "小学",
+        "surface": "Let's go",
+        "explanation_zh": "咱们走吧。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "run around",
+        "school_level": "小学",
+        "surface": "running around",
+        "explanation_zh": "到处跑。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "I don’t think so",
+        "school_level": "初中",
+        "surface": "I don't think so",
+        "explanation_zh": "我不这么认为。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "all over the place",
+        "school_level": "初中",
+        "surface": "all over the place",
+        "explanation_zh": "到处都是。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "have a look",
+        "school_level": "小学",
+        "surface": "have a look",
+        "explanation_zh": "看一看。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "what do you mean",
+        "school_level": "初中",
+        "surface": "What do you mean",
+        "explanation_zh": "你说的是什么意思？",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "expression": "come out",
+        "school_level": "小学",
+        "surface": "come out",
+        "explanation_zh": "出来，出现。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "expression": "on nice days like this",
+        "school_level": "初中",
+        "surface": "on nice days like this",
+        "explanation_zh": "在像这样天气好的日子里。",
+        "cue_ids": [
+          "cue_00043",
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "every once in a while",
+        "school_level": "高中",
+        "surface": "every once in a while",
+        "explanation_zh": "偶尔，有时。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "go from one place to another",
+        "school_level": "初中",
+        "surface": "go from a bright place to a dark one",
+        "explanation_zh": "从亮处走到暗处。",
+        "cue_ids": [
+          "cue_00045",
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "catch a glimpse of",
+        "school_level": "高中",
+        "surface": "catch a glimpse of",
+        "explanation_zh": "短暂地看见；瞥见。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "that’s it",
+        "school_level": "小学",
+        "surface": "that's it",
+        "explanation_zh": "就是这样；原来如此。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "wherever you are",
+        "school_level": "高中",
+        "surface": "wherever you are",
+        "explanation_zh": "不管你身在何处。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "let + 宾语 + 动词原形",
+        "school_level": "小学",
+        "surface": "Let me see",
+        "explanation_zh": "let 后接 me 和不带 to 的动词原形。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "can否定句",
+        "school_level": "小学",
+        "surface": "I can't close the door",
+        "explanation_zh": "can’t 后接 close 原形，表示不能关门。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "with 复合结构",
+        "school_level": "高中",
+        "surface": "with you sitting there",
+        "explanation_zh": "with + 宾语 + 现在分词，说明伴随状态。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "小学",
+        "surface": "Acorns are falling",
+        "explanation_zh": "are falling 表正在掉落。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "think 后的宾语从句",
+        "school_level": "初中",
+        "surface": "I think rats eat acorns",
+        "explanation_zh": "think 后接完整陈述句，可以省略 that。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "比较级单独作表语",
+        "school_level": "初中",
+        "surface": "Squirrels are better",
+        "explanation_zh": "better 是 good 的比较级，比较对象由前文提供。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "where 引导特殊疑问句",
+        "school_level": "小学",
+        "surface": "where do you want your radio?",
+        "explanation_zh": "where 询问位置，do 辅助构成问句。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "will 表请求",
+        "school_level": "初中",
+        "surface": "will you open the back of the house?",
+        "explanation_zh": "will you 用来礼貌提出请求。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "can 一般疑问句",
+        "school_level": "小学",
+        "surface": "Can you find the back door?",
+        "explanation_zh": "can 提到主语前，询问是否能找到。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "let’s 建议式",
+        "school_level": "小学",
+        "surface": "Let's go",
+        "explanation_zh": "let us 的缩写，用来提议一起做某事。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "be gone 表状态",
+        "school_level": "初中",
+        "surface": "they're gone",
+        "explanation_zh": "be gone 表已经离开或不在，并非此处现在完成时。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "不定代词作主语",
+        "school_level": "初中",
+        "surface": "something's running around",
+        "explanation_zh": "something 是单数不定代词，谓语用 is running。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "不规则名词复数",
+        "school_level": "小学",
+        "surface": "mice",
+        "explanation_zh": "mice 是 mouse 的复数。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "否定句中的 either",
+        "school_level": "初中",
+        "surface": "They're not bugs or mice either",
+        "explanation_zh": "either 置于否定句尾，表示也不。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "一般过去时 be",
+        "school_level": "小学",
+        "surface": "it was probably",
+        "explanation_zh": "was 为 is 的过去式。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "ones 替代名词",
+        "school_level": "初中",
+        "surface": "the ones in my book",
+        "explanation_zh": "ones 替代复数名词，in my book 限定范围。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "could 表可能性",
+        "school_level": "初中",
+        "surface": "it could be ghosts",
+        "explanation_zh": "could be 表推测而非能力。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "like to do",
+        "school_level": "小学",
+        "surface": "like to come out",
+        "explanation_zh": "like 后接不定式表示喜欢做某事。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "when 引导时间状语从句",
+        "school_level": "初中",
+        "surface": "when you go from a bright place to a dark one",
+        "explanation_zh": "when 引出瞥见精灵的时间条件。",
+        "cue_ids": [
+          "cue_00045",
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "wherever 引导让步从句",
+        "school_level": "高中",
+        "surface": "wherever you are",
+        "explanation_zh": "wherever 表无论在哪里。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      }
+    ]
+  }
+}
