@@ -1,10 +1,20 @@
 // Publish an explicitly registered original full-film bilingual source, never join lessons.
 import {readFile} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {selectMovieRegistrations} from './movie-track-selection.mjs';
 import {makeR2} from '../littlefox-daily/core.mjs';
-import {fetchSource,fetchPackageSource,parseIndex,INDEX,checkPublicMovie} from './publish.mjs';
-import {sha,boundedText} from '../../supabase/functions/video-study-source/protocol.mjs';
+import {fetchSource,fetchPackageSource,parseIndex,INDEX,checkPublicMovie,verifyCourseReadback} from './publish.mjs';
+import {sha} from '../../supabase/functions/video-study-source/protocol.mjs';
 import {packageMovieId} from './course-package.mjs';
-const registrations=JSON.parse(await readFile(new URL('./movie-subtitle-sources.json',import.meta.url),'utf8'));
+const allRegistrations=JSON.parse(await readFile(new URL('./movie-subtitle-sources.json',import.meta.url),'utf8'));
+let prior=null;
+if(process.env.GITHUB_EVENT_NAME==='push'){
+ const event=JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
+ if(!/^[a-f0-9]{40}$/.test(event.before||''))throw Error('Missing preceding movie subtitle registry revision');
+ prior=JSON.parse(execFileSync('git',['show',event.before+':automation/video-study/movie-subtitle-sources.json'],{encoding:'utf8',maxBuffer:8*1024*1024}));
+}
+const registrations=selectMovieRegistrations(allRegistrations,prior,process.env.MOVIE_RESOURCE_ID||'');
+if(!registrations.length){console.log('No changed movie subtitle registrations');process.exit(0)}
 const store=await makeR2(process.env,fetch);
 const index=parseIndex(await store.get(INDEX));
 for(const item of registrations){
@@ -28,8 +38,7 @@ for(const item of registrations){
  if(before!==null&&before!==body){const backup='data/video-study/movie-tracks/'+id+'/backup-'+sha(before).slice(0,20)+'.json';if(await store.get(backup)===null)await store.put(backup,before);if(await store.get(backup)!==before)throw Error('Backup verification failed')}
  if(before!==body)await store.put(key,body);
  if(await store.get(key)!==body)throw Error('Signed R2 readback mismatch');
- let ok=false;
- for(let i=0;i<3;i++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+sha(body).slice(0,20),{redirect:'error',signal:AbortSignal.timeout(20000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body){ok=true;break}}catch{}}
- if(!ok)throw Error('Public R2 readback mismatch');
+ await verifyCourseReadback(key,body);
  console.log(JSON.stringify({status:'full_film_subtitles_verified',movie_resource_id:id,path:'/'+key,en_count:en.length,zh_count:zh.length,start_ms:start,end_ms:end,sha256:sha(body)}));
 }
+

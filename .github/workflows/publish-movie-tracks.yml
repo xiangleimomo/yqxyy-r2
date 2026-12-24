@@ -5,6 +5,11 @@ on:
     paths:
       - 'automation/video-study/movie-subtitle-sources.json'
   workflow_dispatch:
+    inputs:
+      movie_resource_id:
+        description: Optional exact movie resource ID for targeted retry
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -17,15 +22,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
+      MOVIE_RESOURCE_ID: ${{ inputs.movie_resource_id }}
       R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
       R2_BUCKET: ${{ secrets.R2_BUCKET }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Ensure previous registry revision is available
+        if: github.event_name == 'push'
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: git cat-file -e "$BEFORE_SHA^{commit}" || git fetch --depth=1 origin "$BEFORE_SHA"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
       - run: npm ci --omit=dev
       - run: node automation/video-study/publish-movie-tracks.mjs
+

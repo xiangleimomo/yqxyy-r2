@@ -80,7 +80,7 @@ export function buildCourse(out,source){
 export async function checkPublicMovie(id,{fetcher=fetch}={}){
  if(!C.movieResourceId(id))throw Error('Invalid movie resource ID');
  try{
-  const response=await fetcher('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/data/movie-library/v2/index.json',{redirect:'error',signal:AbortSignal.timeout(20000),cache:'no-store'});
+  const response=await fetcher('https://yqxxyy.netlify.app/data/movie-library/v2/index.json',{redirect:'error',signal:AbortSignal.timeout(20000),cache:'no-store'});
   if(!response.ok)return {ready:false,reason:'movie_lookup_unavailable'};
   const v=JSON.parse(await boundedText(response,8*1024*1024));
   if(v?.schemaVersion!==2||!/^[a-f0-9]{64}$/.test(v.version||'')||!Array.isArray(v.rows))return {ready:false,reason:'movie_lookup_unavailable'};
@@ -162,7 +162,7 @@ async function outboxPaths(manual){
 // data gateway, in addition to the authenticated R2 store readback in publish().
 // Do not turn the public bucket back on, or weaken the byte comparison.
 export async function verifyCourseReadback(key,body,http=fetch,wait=ms=>new Promise(r=>setTimeout(r,ms))){
- if(key!==INDEX&&!/^data\/video-study\/published\/vs-[a-z0-9_-]{1,97}\/[a-f0-9]{20}\/(?:en|zh|course)\.json$/.test(key))throw Error('Invalid course readback key');
+ if(key!==INDEX&&!/^data\/video-study\/published\/vs-[a-z0-9_-]{1,97}\/[a-f0-9]{20}\/(?:en|zh|course)\.json$/.test(key)&&!/^data\/video-study\/movie-tracks\/tmdb-movie-[1-9][0-9]*\/bundle\.json$/.test(key))throw Error('Invalid course readback key');
  const url='https://yqxxyy.netlify.app/'+key+'?verify='+sha(body).slice(0,20);
  for(let i=0;i<3;i++){try{const r=await http(url,{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}if(i<2)await wait(1500)}
  throw Error('Application R2 readback failed for '+key);
@@ -207,3 +207,4 @@ async function main(){
  finally{await writeFile('/tmp/video-study-publish-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report))}
 }
 if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await main();
+

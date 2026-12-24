@@ -1644,4 +1644,56 @@
     "zh_count": 1985,
     "coverage": "feature_dialogue_credits_song_and_midcredits_scene_as_in_authorized_timed_en"
   }
+,
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb129",
+    "episode_number": 1,
+    "segment_start_ms": 14000,
+    "segment_end_ms": 7465260,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-129",
+    "course_id": "vs-tmdb-movie-129-full-subtitle-source",
+    "task_id": "ed87c5c9b6652f36a03fb022a2259183f01e4c0bfd0816ddbea1f5fce5e79b91",
+    "source_sha256": "1f5622fa7d4e5e1e158db9f7ce1d161039d7aad298c4626c43845d245b3989d1",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "ed87c5c9b6652f36a03fb022a2259183f01e4c0bfd0816ddbea1f5fce5e79b91",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-129-full-subtitle-source",
+        "title_zh": "千与千寻",
+        "title_en": "Spirited Away",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+        "duration_seconds": 7466,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-129"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/sqrfyciw.json",
+          "sha256": "97c2eb62958a2114b5410af3fca9ce68e669b099637d3e9e86ad0b064d67dc08",
+          "count": 1403
+        },
+        "zh": {
+          "url": "https://u.pone.rs/xzzwycpm.json",
+          "sha256": "a8c2f1d3452b37a02161143b3413087fdf6c4b4d826de7ba736d98de91e703e7",
+          "count": 1403
+        }
+      }
+    },
+    "en_count": 1403,
+    "zh_count": 1403,
+    "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  }
 ]

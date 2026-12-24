@@ -107,7 +107,7 @@ test('unpublished movie stages verified objects without exposing it in catalogue
 });
 test('public movie readiness reads only the unified R2 catalogue and not Supabase',async()=>{
  const id='tmdb-movie-269149',hash='a'.repeat(64),row={id,published:true,media_type:'movie',tmdb_id:269149,detail_path:'/data/movie-library/v2/objects/'+hash+'.json'};
- const lookup=rows=>checkPublicMovie(id,{fetcher:async u=>{assert.match(u,/\.r2\.dev\/data\/movie-library\/v2\/index\.json$/);return Response.json({schemaVersion:2,version:hash,rows})}});
+ const lookup=rows=>checkPublicMovie(id,{fetcher:async u=>{assert.match(u,/yqxxyy\.netlify\.app\/data\/movie-library\/v2\/index\.json$/);return Response.json({schemaVersion:2,version:hash,rows})}});
  assert.deepEqual(await lookup([]),{ready:false,reason:'movie_not_published_or_not_visible'});
  assert.deepEqual(await lookup([{...row,published:false}]),{ready:false,reason:'movie_not_published_or_not_visible'});
  assert.deepEqual(await lookup([{...row,media_type:'tv'}]),{ready:false,reason:'movie_not_published_or_not_visible'});
@@ -242,3 +242,4 @@ test('private R2 readback uses the deployed data gateway and exact verified body
  await fail(401,'unauthorized');await fail(200,'wrong bytes');await fail(302,'redirect');
  await assert.rejects(()=>verifyCourseReadback('data/../other.json',body,async()=>{throw Error('must not request')},async()=>{}),/Invalid course readback key/);
 });
+
