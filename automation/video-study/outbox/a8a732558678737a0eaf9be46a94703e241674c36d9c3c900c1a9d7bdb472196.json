@@ -1,0 +1,1417 @@
+{
+  "schemaVersion": 2,
+  "authorized": true,
+  "reviewStatus": "approved",
+  "task_id": "a8a732558678737a0eaf9be46a94703e241674c36d9c3c900c1a9d7bdb472196",
+  "course_id": "vs-film-tmdb16859-ep03",
+  "source_sha256": "d386eb42bd5bbca50d14d5213816fcd797c4147581b4599484ec62bcbbf9e406",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "a8a732558678737a0eaf9be46a94703e241674c36d9c3c900c1a9d7bdb472196",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb16859-ep03",
+      "title_zh": "启程与母亲的扫帚",
+      "title_en": "The Farewell and Mother’s Broom",
+      "category": "动画",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
+      "duration_seconds": 6169,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-16859"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hhunoyfp.json",
+        "sha256": "ef7509b466550cbbb62081a889deec48c69b46f8720250afb5fb5cdc43471df9",
+        "count": 1386
+      },
+      "zh": {
+        "url": "https://u.pone.rs/erujzqtd.json",
+        "sha256": "fc5339d77899073d6b8f6822088c5613a9e4338f0a0aa096db81bc06defff408",
+        "count": 1386
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B1",
+  "title_zh": "启程与母亲的扫帚",
+  "title_en": "The Farewell and Mother’s Broom",
+  "series_id": "film-tmdb16859",
+  "series_title_zh": "魔女宅急便",
+  "series_title_en": "Kiki's Delivery Service",
+  "episode_number": 3,
+  "movie_resource_id": "tmdb-movie-16859",
+  "segment_start_ms": 340004,
+  "segment_end_ms": 473910,
+  "grammar_reference_version": 1,
+  "reviewNotes": "原始AI英配及对应中文cue104–141；用户已确认时间轴一致，未改原字幕。第110条识别不清保持原轨、不作教学；第134条魔法扫帚起飞属幻想，不作操作指导。原轨cue142–149非英文歌曲AI转写，完整整片轨保留但不列为精学英语剧情，不教授歌词。，不把幻想角色作为现实事实。",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "worried",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "担心的",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "worried"
+    },
+    {
+      "id": "w02",
+      "lemma": "ocean",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "海洋",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "ocean"
+    },
+    {
+      "id": "w03",
+      "lemma": "broom",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "扫帚",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00014",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "surface": "broom"
+    },
+    {
+      "id": "w04",
+      "lemma": "safe",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "安全的",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00017",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "surface": "safe"
+    },
+    {
+      "id": "w05",
+      "lemma": "rely",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "依靠；信任",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "rely"
+    },
+    {
+      "id": "w06",
+      "lemma": "weather",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "天气",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00022",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "surface": "weather"
+    },
+    {
+      "id": "w07",
+      "lemma": "careful",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "小心的",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00028",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "surface": "careful"
+    },
+    {
+      "id": "w08",
+      "lemma": "trip",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "旅程",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "trip"
+    },
+    {
+      "id": "w09",
+      "lemma": "bell",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "铃声；铃",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00033",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "surface": "bells"
+    },
+    {
+      "id": "w10",
+      "lemma": "handle",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "应付；处理",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00037",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "surface": "handle"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "You can rely on it. can 后接动词原形。",
+      "cue_ids": [
+        "cue_00022"
+      ]
+    },
+    {
+      "point_id": "L3-20",
+      "point_name": "时间状语从句",
+      "curriculum_point_id": "L3-20",
+      "curriculum_point_name": "时间状语从句",
+      "explanation_zh": "when you get settled down. when 引出安顿好以后发生事情的时间。",
+      "cue_ids": [
+        "cue_00027"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "配对本集四个有关启程与家人叮嘱的词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词汇来自离家前的家庭与朋友对白。",
+      "cue_ids": [],
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "worried",
+          "zh": "担心的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "ocean",
+          "zh": "海洋"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "broom",
+          "zh": "扫帚"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "safe",
+          "zh": "安全的"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“rely on it” 表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "依靠它"
+        },
+        {
+          "id": "B",
+          "text": "扔掉它"
+        },
+        {
+          "id": "C",
+          "text": "记住它的名字"
+        },
+        {
+          "id": "D",
+          "text": "用它画画"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "妈妈希望琪琪用可靠的旧扫帚。",
+      "cue_ids": [
+        "cue_00021",
+        "cue_00022"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "Which broom does Kiki’s mother prefer in the fantasy story?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiki’s new broom."
+        },
+        {
+          "id": "B",
+          "text": "Her own old broom."
+        },
+        {
+          "id": "C",
+          "text": "A broom from a shop."
+        },
+        {
+          "id": "D",
+          "text": "No broom at all."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "妈妈觉得自己的旧扫帚更可靠。",
+      "cue_ids": [
+        "cue_00017",
+        "cue_00018",
+        "cue_00019"
+      ],
+      "word_ids": [
+        "w03"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听示范并选择形容词的意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "困倦的"
+        },
+        {
+          "id": "B",
+          "text": "安全的"
+        },
+        {
+          "id": "C",
+          "text": "小心的"
+        },
+        {
+          "id": "D",
+          "text": "便宜的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "careful 表小心的。",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "word_ids": [
+        "w07"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "careful",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听原声并选择缺失的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "bells"
+        },
+        {
+          "id": "B",
+          "text": "bills"
+        },
+        {
+          "id": "C",
+          "text": "balls"
+        },
+        {
+          "id": "D",
+          "text": "bears"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "bells 表铃。",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "I'm going to miss the wonderful sound of those bells.",
+        "answer": "bells",
+        "start_char": 47,
+        "end_char": 52
+      },
+      "clip": {
+        "start_ms": 449830,
+        "end_ms": 452950
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "Choose: You can ___ on it.",
+      "options": [
+        {
+          "id": "A",
+          "text": "relies"
+        },
+        {
+          "id": "B",
+          "text": "relying"
+        },
+        {
+          "id": "C",
+          "text": "relied"
+        },
+        {
+          "id": "D",
+          "text": "rely"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "can 后接动词原形。",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“when you get settled down” 表什么关系？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因果"
+        },
+        {
+          "id": "B",
+          "text": "转折"
+        },
+        {
+          "id": "C",
+          "text": "时间"
+        },
+        {
+          "id": "D",
+          "text": "让步"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "when 引出安顿下来的时间。",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L3-20"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“all by myself” 在对话中意味着什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "很久以前"
+        },
+        {
+          "id": "B",
+          "text": "完全靠自己"
+        },
+        {
+          "id": "C",
+          "text": "和妈妈一起"
+        },
+        {
+          "id": "D",
+          "text": "没有时间"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "琪琪说自己做了扫帚。",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "What sound does Kiki say she will miss?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The sound of bells."
+        },
+        {
+          "id": "B",
+          "text": "A train whistle."
+        },
+        {
+          "id": "C",
+          "text": "A classroom bell every morning."
+        },
+        {
+          "id": "D",
+          "text": "The sound of a car engine."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "她说会想念镇上的美妙铃声。",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "word_ids": [
+        "w09"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读重点词（不能录音时做备用题）。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "ocean 表海洋。",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "ocean",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ocean",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "ocean 的中文意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "湖泊"
+        },
+        {
+          "id": "B",
+          "text": "山脉"
+        },
+        {
+          "id": "C",
+          "text": "海洋"
+        },
+        {
+          "id": "D",
+          "text": "道路"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "ocean 表海洋。",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "worried",
+        "cefr": "A2",
+        "ipa": "/ˈwɜːrid/",
+        "pos": "adj.",
+        "meaning_zh": "担心的",
+        "surface": "worried",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "city",
+        "cefr": "A1",
+        "ipa": "/ˈsɪti/",
+        "pos": "n.",
+        "meaning_zh": "城市",
+        "surface": "city",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "alone",
+        "cefr": "A2",
+        "ipa": "/əˈloʊn/",
+        "pos": "adv.",
+        "meaning_zh": "独自",
+        "surface": "alone",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "fine",
+        "cefr": "A1",
+        "ipa": "/faɪn/",
+        "pos": "adj.",
+        "meaning_zh": "没事的",
+        "surface": "fine",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "ocean",
+        "cefr": "A2",
+        "ipa": "/ˈoʊʃən/",
+        "pos": "n.",
+        "meaning_zh": "海洋",
+        "surface": "ocean",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "town",
+        "cefr": "A1",
+        "ipa": "/taʊn/",
+        "pos": "n.",
+        "meaning_zh": "城镇",
+        "surface": "town",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "hope",
+        "cefr": "A1",
+        "ipa": "/hoʊp/",
+        "pos": "v.",
+        "meaning_zh": "希望",
+        "surface": "hoping",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "anyway",
+        "cefr": "A2",
+        "ipa": "/ˈeniweɪ/",
+        "pos": "adv.",
+        "meaning_zh": "反正；无论如何",
+        "surface": "anyway",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "fun",
+        "cefr": "A1",
+        "ipa": "/fʌn/",
+        "pos": "n.",
+        "meaning_zh": "乐趣",
+        "surface": "fun",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "train",
+        "cefr": "A2",
+        "ipa": "/treɪn/",
+        "pos": "v.",
+        "meaning_zh": "训练；修行",
+        "surface": "train",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "broom",
+        "cefr": "A2",
+        "ipa": "/bruːm/",
+        "pos": "n.",
+        "meaning_zh": "扫帚",
+        "surface": "broom",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "myself",
+        "cefr": "A1",
+        "ipa": "/maɪˈself/",
+        "pos": "pron.",
+        "meaning_zh": "我自己",
+        "surface": "myself",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "honey",
+        "cefr": "A2",
+        "ipa": "/ˈhʌni/",
+        "pos": "n.",
+        "meaning_zh": "亲爱的（称呼）",
+        "surface": "Honey",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "safe",
+        "cefr": "A1",
+        "ipa": "/seɪf/",
+        "pos": "adj.",
+        "meaning_zh": "安全的",
+        "surface": "safe",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "rather",
+        "cefr": "B1",
+        "ipa": "/ˈræðər/",
+        "pos": "adv.",
+        "meaning_zh": "宁愿（would rather）",
+        "surface": "rather",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "better",
+        "cefr": "A1",
+        "ipa": "/ˈbetər/",
+        "pos": "adv.",
+        "meaning_zh": "更好地",
+        "surface": "better",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "old",
+        "cefr": "A1",
+        "ipa": "/oʊld/",
+        "pos": "adj.",
+        "meaning_zh": "旧的",
+        "surface": "old",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "rely",
+        "cefr": "B1",
+        "ipa": "/rɪˈlaɪ/",
+        "pos": "v.",
+        "meaning_zh": "依靠；信任",
+        "surface": "rely",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "weather",
+        "cefr": "A1",
+        "ipa": "/ˈweðər/",
+        "pos": "n.",
+        "meaning_zh": "天气",
+        "surface": "weather",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "work",
+        "cefr": "A1",
+        "ipa": "/wɜːrk/",
+        "pos": "n.",
+        "meaning_zh": "努力；工作",
+        "surface": "work",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "settle",
+        "cefr": "B1",
+        "ipa": "/ˈsetəl/",
+        "pos": "v.",
+        "meaning_zh": "安顿",
+        "surface": "settled",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "careful",
+        "cefr": "A1",
+        "ipa": "/ˈkerfəl/",
+        "pos": "adj.",
+        "meaning_zh": "小心的",
+        "surface": "careful",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "strong",
+        "cefr": "A1",
+        "ipa": "/strɔːŋ/",
+        "pos": "adj.",
+        "meaning_zh": "坚强的",
+        "surface": "strong",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "aim",
+        "cefr": "B1",
+        "ipa": "/eɪm/",
+        "pos": "v.",
+        "meaning_zh": "对准；瞄准（魔法飞行设定）",
+        "surface": "Aim",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "broomstick",
+        "cefr": "B2",
+        "ipa": "/ˈbruːmstɪk/",
+        "pos": "n.",
+        "meaning_zh": "扫帚柄；扫帚",
+        "surface": "broomstick",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "trip",
+        "cefr": "A1",
+        "ipa": "/trɪp/",
+        "pos": "n.",
+        "meaning_zh": "旅程",
+        "surface": "trip",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "miss",
+        "cefr": "A1",
+        "ipa": "/mɪs/",
+        "pos": "v.",
+        "meaning_zh": "想念",
+        "surface": "miss",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "wonderful",
+        "cefr": "A1",
+        "ipa": "/ˈwʌndərfəl/",
+        "pos": "adj.",
+        "meaning_zh": "美妙的",
+        "surface": "wonderful",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "sound",
+        "cefr": "A1",
+        "ipa": "/saʊnd/",
+        "pos": "n.",
+        "meaning_zh": "声音",
+        "surface": "sound",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "bell",
+        "cefr": "A1",
+        "ipa": "/bel/",
+        "pos": "n.",
+        "meaning_zh": "铃声；铃",
+        "surface": "bells",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "head",
+        "cefr": "A2",
+        "ipa": "/hed/",
+        "pos": "v.",
+        "meaning_zh": "前往",
+        "surface": "headed",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "south",
+        "cefr": "A1",
+        "ipa": "/saʊθ/",
+        "pos": "adv.",
+        "meaning_zh": "向南",
+        "surface": "south",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "climb",
+        "cefr": "A1",
+        "ipa": "/klaɪm/",
+        "pos": "v.",
+        "meaning_zh": "爬",
+        "surface": "climb",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "radio",
+        "cefr": "A1",
+        "ipa": "/ˈreɪdioʊ/",
+        "pos": "n.",
+        "meaning_zh": "收音机",
+        "surface": "radio",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "handle",
+        "cefr": "B1",
+        "ipa": "/ˈhændəl/",
+        "pos": "v.",
+        "meaning_zh": "应付；处理",
+        "surface": "handle",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "be worried about",
+        "school_level": "初中",
+        "surface": "worried about Kiki living",
+        "explanation_zh": "担心琪琪的生活（后接名词及动名词）。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "all alone",
+        "school_level": "初中",
+        "surface": "all alone",
+        "explanation_zh": "独自一人。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "be just fine",
+        "school_level": "小学",
+        "surface": "will be just fine",
+        "explanation_zh": "会没事的。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "by the ocean",
+        "school_level": "小学",
+        "surface": "by the ocean",
+        "explanation_zh": "在海边。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "that is what I hope",
+        "school_level": "初中",
+        "surface": "That's what I'm hoping",
+        "explanation_zh": "那正是我希望的。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "have so much fun",
+        "school_level": "小学",
+        "surface": "have so much fun",
+        "explanation_zh": "玩得很开心。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "for a good time",
+        "school_level": "初中",
+        "surface": "for a good time",
+        "explanation_zh": "为了过得愉快。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "in order to",
+        "school_level": "初中",
+        "surface": "In order to be a good witch",
+        "explanation_zh": "为了成为好魔女（虚构设定）。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "away from home",
+        "school_level": "小学",
+        "surface": "away from home",
+        "explanation_zh": "离家在外。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "be sure to",
+        "school_level": "小学",
+        "surface": "be sure to tell",
+        "explanation_zh": "一定要说。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "it’s time",
+        "school_level": "小学",
+        "surface": "it's time",
+        "explanation_zh": "到时间了。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "all by myself",
+        "school_level": "小学",
+        "surface": "all by myself",
+        "explanation_zh": "全靠我自己。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "too small to",
+        "school_level": "初中",
+        "surface": "too small to be really safe",
+        "explanation_zh": "太小而不能保证安全。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "would rather",
+        "school_level": "高中",
+        "surface": "I'd rather you took my broom",
+        "explanation_zh": "我更希望你用我的扫帚。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "rely on",
+        "school_level": "初中",
+        "surface": "rely on it",
+        "explanation_zh": "依靠它。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "time after time",
+        "school_level": "初中",
+        "surface": "time after time",
+        "explanation_zh": "一次又一次。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "in any kind of weather",
+        "school_level": "小学",
+        "surface": "in any kind of weather",
+        "explanation_zh": "在任何天气情况下。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "put work into",
+        "school_level": "初中",
+        "surface": "put so much work into this one",
+        "explanation_zh": "在这个上付出了很多努力。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "get settled down",
+        "school_level": "初中",
+        "surface": "get settled down",
+        "explanation_zh": "安顿下来。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "be careful",
+        "school_level": "小学",
+        "surface": "Be careful",
+        "explanation_zh": "小心些。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "have a safe trip",
+        "school_level": "小学",
+        "surface": "have a safe trip",
+        "explanation_zh": "一路平安。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "miss the sound of",
+        "school_level": "小学",
+        "surface": "miss the wonderful sound of those bells",
+        "explanation_zh": "想念美妙的铃声。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "head south",
+        "school_level": "初中",
+        "surface": "headed south",
+        "explanation_zh": "向南方去。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "turn on",
+        "school_level": "小学",
+        "surface": "turn on the radio",
+        "explanation_zh": "打开收音机。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "handle it",
+        "school_level": "初中",
+        "surface": "handle it",
+        "explanation_zh": "应付这件事。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "否定一般疑问句",
+        "school_level": "初中",
+        "surface": "Aren't you worried",
+        "explanation_zh": "aren’t 提前，常用于询问某种担心。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "介词about+名词+动名词",
+        "school_level": "高中",
+        "surface": "about Kiki living in a big city",
+        "explanation_zh": "说明担忧的对象与事情。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "will表预测",
+        "school_level": "小学",
+        "surface": "Kiki will be just fine",
+        "explanation_zh": "will 表对将来的判断。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "be going to 口语形式",
+        "school_level": "小学",
+        "surface": "You're gonna find a city",
+        "explanation_zh": "gonna 是 going to。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "what引导表语从句",
+        "school_level": "高中",
+        "surface": "That's what I'm hoping",
+        "explanation_zh": "what 从句作表语。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在进行时表示正在考虑的行动",
+        "school_level": "初中",
+        "surface": "I'm not going just for a good time",
+        "explanation_zh": "be going 结合语境表示出发的计划。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "in order to + 原形",
+        "school_level": "初中",
+        "surface": "In order to be a good witch",
+        "explanation_zh": "不定式短语作目的状语。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "have to + 动词原形",
+        "school_level": "小学",
+        "surface": "I have to train",
+        "explanation_zh": "have to 表必须。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "省略关系代词定语从句",
+        "school_level": "高中",
+        "surface": "the broom you're going to be leaving on",
+        "explanation_zh": "后面的从句修饰 broom，省略关系词。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "一般过去时与just",
+        "school_level": "小学",
+        "surface": "I just made it",
+        "explanation_zh": "made 为 make 的过去式。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "反身代词by myself",
+        "school_level": "小学",
+        "surface": "all by myself",
+        "explanation_zh": "强调独立做成某事。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "too + 形容词 + to do",
+        "school_level": "初中",
+        "surface": "too small to be really safe",
+        "explanation_zh": "太小而不能保证安全。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "would rather + 从句过去式",
+        "school_level": "高中",
+        "surface": "I'd rather you took my broom",
+        "explanation_zh": "would rather 后接不同主语，从句用过去式表达偏好。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "can + 动词原形",
+        "school_level": "小学",
+        "surface": "You can rely on it",
+        "explanation_zh": "can 表可以、信得过。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "when引导时间状语从句",
+        "school_level": "初中",
+        "surface": "when you get settled down",
+        "explanation_zh": "when 指安顿好以后。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "be祈使句",
+        "school_level": "小学",
+        "surface": "Be careful",
+        "explanation_zh": "以 be 原形开头，叮嘱小心。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "may + 主语 + 动词原形表示祝愿",
+        "school_level": "高中",
+        "surface": "May our little Baby be well",
+        "explanation_zh": "may 位于句首表祝愿。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "be going to表将来感受",
+        "school_level": "初中",
+        "surface": "I'm going to miss",
+        "explanation_zh": "表达以后会想念。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "be headed表示方向",
+        "school_level": "初中",
+        "surface": "I'm headed south",
+        "explanation_zh": "headed 作表语，表示向南前进。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "连词and连接祈使动词",
+        "school_level": "小学",
+        "surface": "climb up and turn on the radio",
+        "explanation_zh": "两个动词原形并列。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "think + can宾语从句",
+        "school_level": "初中",
+        "surface": "I don't think I can handle it",
+        "explanation_zh": "think 后接省略 that 的从句，否定转移到 think 前。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      }
+    ]
+  }
+}
