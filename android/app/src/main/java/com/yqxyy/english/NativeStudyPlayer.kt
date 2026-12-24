@@ -38,6 +38,9 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     var movieHandoff: MovieNativeHandoff? = null
     private val quarkDrive = QuarkPersonalDrive(activity)
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    private val quarkWeb = QuarkWebDrive(activity,scope)
+    private var quarkMethod: String? = null
+    private var quarkMethodDialog: android.app.AlertDialog? = null
     private val handler = Handler(Looper.getMainLooper())
     private var player: ExoPlayer? = null
     private var view: PlayerView? = null
@@ -134,6 +137,22 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         val route=browser.url.orEmpty()
         fun current()=generation==jobGeneration&&movieRoute()&&browser.url==route
         fun fail(message:String){if(current())error(message)}
+        fun playWeb(result:QuarkWebDrive.Playback){
+            if(!current())return
+            val media=ProgressiveMediaSource.Factory(OkHttpDataSource.Factory(result.client))
+                .createMediaSource(MediaItem.fromUri(result.url.toString()))
+            lastLayout=android.os.SystemClock.elapsedRealtime()
+            loadDirect("https://quark-session.invalid/video.mp4","MP4",false,false,privateMedia=media)
+        }
+        fun runWeb(){
+            fun choose(){if(current())quarkWeb.select(target,
+                {fail("已取消网盘影片匹配")},
+                {fail("夸克网页接口未返回可播放视频，请重新授权或改用 WebDAV")},
+                ::playWeb)}
+            if(quarkWeb.isVerified()&&!reset)choose()
+            else quarkWeb.login({fail("已取消夸克官网登录")},::choose)
+        }
+        fun runDav(){
         if(reset)quarkDrive.clear()
         quarkDrive.configure(reset,{fail("已取消个人网盘连接")}) { session ->
             if(current()) task=scope.launch {
@@ -154,6 +173,22 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                         }
                     }
                 }catch(e:CancellationException){throw e}catch(_:Exception){fail("网盘目录读取失败，请检查 HTTPS WebDAV、授权或目录范围")}
+            }
+        }
+        }
+        if(reset)quarkMethod=null
+        when(quarkMethod){
+            "website"->runWeb()
+            "dav"->runDav()
+            else->{
+                quarkMethodDialog=android.app.AlertDialog.Builder(activity).setTitle("连接自己的夸克网盘")
+                    .setItems(arrayOf("夸克官网登录（实验）","个人 WebDAV（备用）")){_,which->
+                        if(current()){
+                            quarkMethod=if(which==0)"website" else "dav"
+                            if(which==0)runWeb() else runDav()
+                        }
+                    }.setNegativeButton("取消"){_,_->fail("已取消网盘连接")}
+                    .setOnCancelListener{fail("已取消网盘连接")}.show()
             }
         }
     }
@@ -415,6 +450,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     fun pause(){visibleAllowed=false;player?.pause();view?.visibility=View.INVISIBLE}
     fun resume(){visibleAllowed=true;lastLayout=android.os.SystemClock.elapsedRealtime()}
-    fun close(){quarkDrive.closeDialog();removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;visibleAllowed=true}
+    fun close(){quarkMethodDialog?.dismiss();quarkMethodDialog=null;quarkWeb.close();quarkDrive.closeDialog();removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;visibleAllowed=true}
     fun destroy(){attached=false;handler.removeCallbacks(tick);close();quarkDrive.clear();scope.cancel()}
 }

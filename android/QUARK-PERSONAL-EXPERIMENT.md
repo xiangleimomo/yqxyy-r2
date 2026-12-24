@@ -11,3 +11,10 @@
 - 真实账号及授权 MP4/MKV 测试长视频、前中后段 seek、单句循环、跟读、正片/分集时间轴、切回旧线路。
 - 本实验不直接登录 Quark，不提供实际影视资源，不新增任何分享链接。
 - 实验 APK 不得发到正式 moving tag，不通过正式 workflow 发布。建议 local debug 构建：先准备原项目的静态前端快照，再运行 cd android && gradle assembleDebug。需要 Android SDK/JDK/Gradle；本次未构建。
+
+## 第二阶段：直接官网登录实验
+- 第一选择为应用内打开 https://pan.quark.cn/ 官方网站，由用户自行完成网页所提供的登录方式；APP 不接收密码或验证码，不注入登录脚本，也没有复制其他应用的 Cookie。
+- 点击完成登录，实际请求只读目录进行验证；成功才进入目录选择。官网会话仅在本 APP WebView 配置中，原生请求只取目标夸克域名自身的 Cookie。不会把会话、个人文件 ID、资源地址写入 JS、R2 或 Supabase。
+- 登录后选择目录，递归扫描并根据电影 TMDB 编号/标题排序、确认，进程内使用已确认 FID 和大小绑定。网页授权返回可读取链接且 Range 预检成功才进入原生播放器。不伪装为官方桌面/TV 客户端，不绕开清晰度、会员或下载限制。
+- 第三方网页接口没有官方面向 Android SDK 的可用性保证。若登录、列表或读取接口拒绝，需要重新连接或选择原来的个人 WebDAV 备用方案，不自动改用其他身份。首次登录页面实际提供的验证码/扫码方式及视频播放需真机确认。
+- 参考项目（未复制代码）：Clearplay https://github.com/wei1260/clearplay（公开代码但未发现许可声明）；夸克官方 Skill https://github.com/quark-clouddrive/quarkclouddrive_offical（Apache-2.0，OAuth CLI 支持桌面平台，未公开 Android SDK）；GoQuark（AGPL-3.0），Venera-Plus（GPL-3.0）。

@@ -1,0 +1,53 @@
+name: Quark personal drive experiment APK
+on:
+  push:
+    branches: [experiment/quark-personal-drive]
+    paths:
+      - '.github/workflows/quark-personal-experiment.yml'
+      - 'android/app/src/main/java/com/yqxyy/english/Quark*.kt'
+      - 'android/app/src/main/java/com/yqxyy/english/NativeStudyPlayer.kt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: quark-personal-experiment
+  cancel-in-progress: true
+jobs:
+  debug-apk:
+    if: github.ref == 'refs/heads/experiment/quark-personal-drive'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Install Android platform
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Prepare app snapshot
+        run: |
+          node --check js/movies.js
+          node --check assets/video-study/v1-app.js
+          node scripts/build-android-slim.cjs
+      - name: Compile and run matching tests
+        working-directory: android
+        run: gradle --no-daemon testDebugUnitTest assembleDebug -PbuildSha="$GITHUB_SHA"
+      - name: Verify and upload a separate debug-only APK
+        run: |
+          mkdir -p candidate
+          cp android/app/build/outputs/apk/debug/app-debug.apk candidate/YQXYY-Quark-Experiment.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify candidate/YQXYY-Quark-Experiment.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YQXYY-Quark-Experiment
+          path: candidate/YQXYY-Quark-Experiment.apk
+          retention-days: 7
