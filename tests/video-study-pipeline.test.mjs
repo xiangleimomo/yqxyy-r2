@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {sourceTask,makeManifest,sha,validateManifest} from '../supabase/functions/video-study-source/protocol.mjs';
 import {makeHandler} from '../supabase/functions/video-study-source/handler.mjs';
-import {publish,INDEX,buildCourse,selectSeries,checkPublicMovie} from '../automation/video-study/publish.mjs';
+import {publish,INDEX,buildCourse,selectSeries,checkPublicMovie,verifyCourseReadback} from '../automation/video-study/publish.mjs';
 const input={authorized:true,course_id:'vs-test',title_zh:'示例',title_en:'Sample',category:'英语学习',cefr_hint:'A2',cover_url:'',duration_seconds:2,video:{type:'bilibili',url:'https://www.bilibili.com/video/BV1234567890/?p=1'},en:[{start_ms:0,end_ms:1000,text:'Hello'}],zh:[]};
 const task=sourceTask(input),manifest=makeManifest(task,{en:'https://u.pone.rs/eng.json',zh:null}),raw=JSON.stringify(manifest);
 const out={schemaVersion:1,reviewStatus:'approved',authorized:true,task_id:task.task_id,course_id:'vs-test',source_url:'https://u.pone.rs/source.json',source_sha256:sha(raw),cefr:'A1',reviewNotes:'Checked original source and teaching references',zh_by_cue:{cue_00001:'你好'},words:[{id:'w1',lemma:'hello',meaning_zh:'你好',frequency:'unknown',primary_cue_id:'cue_00001',cue_ids:['cue_00001']}],grammar:[{point_id:'g1',point_name:'Greeting',cue_ids:['cue_00001']}],quiz:[{id:'q1',type:'meaning_mcq',prompt:'Choose the greeting meaning',cue_ids:['cue_00001'],options:[{id:'a',text:'你好'},{id:'b',text:'再见'},{id:'c',text:'谢谢'},{id:'d',text:'晚安'}],correct_option_ids:['a']}]};
@@ -230,4 +230,15 @@ test('enrichment cannot change older questions, translations, media, or track by
  values.set(en,values.get(en)+'\n');
  await assert.rejects(publish(upgrade,{http,store}),/immutable/);
  assert.equal(writes.length,before);
+});
+
+test('private R2 readback uses the deployed data gateway and exact verified body',async()=>{
+ const body='{"verified":true}',key='data/video-study/published/vs-test/0123456789abcdef0123/en.json',calls=[];
+ await verifyCourseReadback(key,body,async(url,opts)=>{calls.push({url,opts});return new Response(body) },async()=>{});
+ assert.equal(calls.length,1);
+ assert.equal(calls[0].url,'https://yqxxyy.netlify.app/'+key+'?verify='+sha(body).slice(0,20));
+ assert.equal(calls[0].opts.redirect,'error');
+ const fail=async(status,payload)=>{let n=0;await assert.rejects(()=>verifyCourseReadback(key,body,async()=>{n++;return new Response(payload,{status})},async()=>{}),/Application R2 readback failed/);assert.equal(n,3)};
+ await fail(401,'unauthorized');await fail(200,'wrong bytes');await fail(302,'redirect');
+ await assert.rejects(()=>verifyCourseReadback('data/../other.json',body,async()=>{throw Error('must not request')},async()=>{}),/Invalid course readback key/);
 });

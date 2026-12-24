@@ -158,6 +158,15 @@ async function outboxPaths(manual){
  let before='HEAD^';if(process.env.GITHUB_EVENT_NAME==='push'&&process.env.GITHUB_EVENT_PATH){const event=JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));if(/^[a-f0-9]{40}$/.test(event.before||'')&&!/^0+$/.test(event.before))before=event.before;}
  return execFileSync('git',['diff','--name-only','--diff-filter=AM',before,'HEAD','--',dir],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
 }
+// R2 is private: verify the very same bytes through the existing application
+// data gateway, in addition to the authenticated R2 store readback in publish().
+// Do not turn the public bucket back on, or weaken the byte comparison.
+export async function verifyCourseReadback(key,body,http=fetch,wait=ms=>new Promise(r=>setTimeout(r,ms))){
+ if(key!==INDEX&&!/^data\/video-study\/published\/vs-[a-z0-9_-]{1,97}\/[a-f0-9]{20}\/(?:en|zh|course)\.json$/.test(key))throw Error('Invalid course readback key');
+ const url='https://yqxxyy.netlify.app/'+key+'?verify='+sha(body).slice(0,20);
+ for(let i=0;i<3;i++){try{const r=await http(url,{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}if(i<2)await wait(1500)}
+ throw Error('Application R2 readback failed for '+key);
+}
 async function main(){
  const report={status:'started',items:[]};
  try{
@@ -180,7 +189,7 @@ async function main(){
    report.selected_count=paths.length;
    if(!paths.length){report.status=report.exceptions.length?'blocked_needs_attention':'no_pending_publication';if(report.exceptions.length)process.exitCode=1;return;}
   }
-  const publicRead=async (key,body)=>{for(let i=0;i<3;i++){try{const r=await fetch('https://pub-bf9dac62ea094bcdae4eca9e743f9b61.r2.dev/'+key+'?verify='+sha(body).slice(0,20),{redirect:'error',signal:AbortSignal.timeout(15000),cache:'no-store'});if(await boundedText(r,8*1024*1024)===body)return}catch{}await new Promise(r=>setTimeout(r,1500))}throw Error('Public R2 readback failed for '+key)};
+  const publicRead=verifyCourseReadback;
   for(const path of paths){
    if(!/^automation\/video-study\/outbox\/[a-f0-9]{64}\.json$/.test(path))throw Error('Invalid outbox path');
    const out=JSON.parse(await readFile(path,'utf8'));if(!path.endsWith('/'+out.task_id+'.json'))throw Error('Outbox filename does not match task');
