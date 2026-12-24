@@ -1,0 +1,2779 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "39d3cb642a15b1526159beca50093d014063c26db1469ec5aee8e3f865a4e970",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p161",
+  "source_sha256": "543c69fa2808648635af7e2c74b4d4c43ffa82945ef0006e07e0cf96c03d6450",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "39d3cb642a15b1526159beca50093d014063c26db1469ec5aee8e3f865a4e970",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p161",
+      "title_zh": "如何减少煤炭使用的污染？",
+      "title_en": "How to create cleaner coal?",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 354,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=161",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 161
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/mlthdfxg.json",
+        "sha256": "d5ef018945a599fb99cacd7ecbe81bb313c3ad24cf5de9f6de52a3940040881a",
+        "count": 111
+      },
+      "zh": {
+        "url": "https://u.pone.rs/mdbntcia.json",
+        "sha256": "8079b3bb7ad9c5677c391ad262accdaf12b2fcc767a4fd8cc7fd08dfaa9a9982",
+        "count": 112
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "如何减少煤炭使用的污染？",
+  "title_en": "How to create cleaner coal?",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 161,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户授权TED RAR同集EN111/ZH112，BV1Gf4y1y7wc P161 CID281054475，2014-11-10，中文明显误译及易误导处校订，原字幕保留。英语学习不是工业操作指导。IEA Global Energy Review 2025 Coal https://www.iea.org/reports/global-energy-review-2025/coal 和 Coal 2025 https://www.iea.org/reports/coal-2025/investments-in-coal-projects-and-emissions-abatement 核实2024历史数据；EPA Basics of Climate Change https://www.epa.gov/climatechange-science/basics-climate-change 温室气体机制；IPCC AR6 WGIII C.4.6 https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/ 及IMO伦敦议定书海底地质封存说明、IPCC SRCCS 净减排依条件。旧2012/2014数字、预测、技术应用率及CO₂海洋封存简化表述在对应可见V3和中译加注，不设为考题；不讲工业化学操作、危险实验，不把煤炭负面比喻当成科学事实。",
+  "words": [
+    {
+      "lemma": "electricity",
+      "cefr": "A2",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "pos": "n.",
+      "meaning_zh": "电力",
+      "surface": "electricity",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004"
+    },
+    {
+      "lemma": "fuel",
+      "cefr": "A2",
+      "ipa": "/ˈfjuːəl/",
+      "pos": "n.",
+      "meaning_zh": "燃料",
+      "surface": "fuel",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "coal",
+      "cefr": "A2",
+      "ipa": "/koʊl/",
+      "pos": "n.",
+      "meaning_zh": "煤炭",
+      "surface": "coal",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00010"
+    },
+    {
+      "lemma": "pollutant",
+      "cefr": "B2",
+      "ipa": "/pəˈluːtənt/",
+      "pos": "n.",
+      "meaning_zh": "污染物",
+      "surface": "pollutants",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00011"
+    },
+    {
+      "lemma": "damage",
+      "cefr": "A2",
+      "ipa": "/ˈdæmɪdʒ/",
+      "pos": "n.",
+      "meaning_zh": "破坏",
+      "surface": "damage",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00016"
+    },
+    {
+      "lemma": "climate change",
+      "cefr": "B1",
+      "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+      "pos": "n.",
+      "meaning_zh": "气候变化",
+      "surface": "climate change",
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00028"
+    },
+    {
+      "lemma": "emission",
+      "cefr": "B2",
+      "ipa": "/iˈmɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "排放",
+      "surface": "emissions",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00030"
+    },
+    {
+      "lemma": "energy",
+      "cefr": "A1",
+      "ipa": "/ˈenərdʒi/",
+      "pos": "n.",
+      "meaning_zh": "能量",
+      "surface": "energy",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00044"
+    },
+    {
+      "lemma": "renewable",
+      "cefr": "B2",
+      "ipa": "/rɪˈnuːəbəl/",
+      "pos": "adj.",
+      "meaning_zh": "可再生的",
+      "surface": "renewable",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00053"
+    },
+    {
+      "lemma": "regulation",
+      "cefr": "B2",
+      "ipa": "/ˌreɡjəˈleɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "规章；监管",
+      "surface": "regulation",
+      "cue_ids": [
+        "cue_00103"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00103"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "is called是be+过去分词。",
+      "cue_ids": [
+        "cue_00010"
+      ]
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "have deployed是现在完成时。",
+      "cue_ids": [
+        "cue_00021"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "electricity",
+          "zh": "电力"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "fuel",
+          "zh": "燃料"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "coal",
+          "zh": "煤炭"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "pollutant",
+          "zh": "污染物"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Which environmental problem is mentioned in the video?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acid rain."
+        },
+        {
+          "id": "B",
+          "text": "A broken chair."
+        },
+        {
+          "id": "C",
+          "text": "A lost bag."
+        },
+        {
+          "id": "D",
+          "text": "A traffic light."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "字幕提到酸雨是环境破坏的例子。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "What does the video discuss trying to reduce?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The number of clocks."
+        },
+        {
+          "id": "B",
+          "text": "The environmental effects of coal use."
+        },
+        {
+          "id": "C",
+          "text": "The size of books."
+        },
+        {
+          "id": "D",
+          "text": "The number of vegetables."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "本片主要介绍如何减少煤炭使用的负面影响。",
+      "word_ids": [
+        "w03",
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00034",
+        "cue_00035"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词，选择中文释义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "温度"
+        },
+        {
+          "id": "B",
+          "text": "家园"
+        },
+        {
+          "id": "C",
+          "text": "能源"
+        },
+        {
+          "id": "D",
+          "text": "书包"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "energy 表能量；能源。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "energy",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "pollutants"
+        },
+        {
+          "id": "B",
+          "text": "politeness"
+        },
+        {
+          "id": "C",
+          "text": "population"
+        },
+        {
+          "id": "D",
+          "text": "politics"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "pollutants 表污染物。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "But coal also releases  pollutants into the air,",
+        "answer": "pollutants",
+        "start_char": 24,
+        "end_char": 34
+      },
+      "clip": {
+        "start_ms": 34470,
+        "end_ms": 37170
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "It's ___ coal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "call"
+        },
+        {
+          "id": "B",
+          "text": "calling"
+        },
+        {
+          "id": "C",
+          "text": "called"
+        },
+        {
+          "id": "D",
+          "text": "calls"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "is + called 为被动语态。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "Since then, many countries have deployed technology. 使用什么时态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般过去时"
+        },
+        {
+          "id": "B",
+          "text": "现在完成时"
+        },
+        {
+          "id": "C",
+          "text": "一般将来时"
+        },
+        {
+          "id": "D",
+          "text": "现在进行时"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "have+deployed表从过去至今的变化。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“renewable sources” 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "可再生的能源来源"
+        },
+        {
+          "id": "B",
+          "text": "旧式电线"
+        },
+        {
+          "id": "C",
+          "text": "潮湿的衣服"
+        },
+        {
+          "id": "D",
+          "text": "奇怪的画面"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "renewable 表可再生的。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "What does “regulation” refer to in this lesson?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A kind of fruit."
+        },
+        {
+          "id": "B",
+          "text": "A type of screen."
+        },
+        {
+          "id": "C",
+          "text": "Rules restricting emissions."
+        },
+        {
+          "id": "D",
+          "text": "A musical instrument."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "regulation 指对排放的规章监管。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00103",
+        "cue_00104"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读表示排放的单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "emission 指排放。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "emission",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "emission",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "emission 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "排放"
+        },
+        {
+          "id": "B",
+          "text": "食品"
+        },
+        {
+          "id": "C",
+          "text": "商店"
+        },
+        {
+          "id": "D",
+          "text": "距离"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "emission 表排放。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "screen",
+        "cefr": "A1",
+        "ipa": "/skriːn/",
+        "pos": "n.",
+        "meaning_zh": "屏幕",
+        "surface": "screen",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "light",
+        "cefr": "A1",
+        "ipa": "/laɪt/",
+        "pos": "v.",
+        "meaning_zh": "点亮",
+        "surface": "lights",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "battery",
+        "cefr": "A2",
+        "ipa": "/ˈbætəri/",
+        "pos": "n.",
+        "meaning_zh": "电池",
+        "surface": "battery",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "charger",
+        "cefr": "A2",
+        "ipa": "/ˈtʃɑːrdʒər/",
+        "pos": "n.",
+        "meaning_zh": "充电器",
+        "surface": "chargers",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "cord",
+        "cefr": "B1",
+        "ipa": "/kɔːrd/",
+        "pos": "n.",
+        "meaning_zh": "电线",
+        "surface": "cords",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "electrical",
+        "cefr": "A2",
+        "ipa": "/ɪˈlektrɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "电气的",
+        "surface": "electrical",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "outlet",
+        "cefr": "B1",
+        "ipa": "/ˈaʊtlet/",
+        "pos": "n.",
+        "meaning_zh": "插座",
+        "surface": "outlet",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "provide",
+        "cefr": "A2",
+        "ipa": "/prəˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "提供",
+        "surface": "providing",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "access",
+        "cefr": "B1",
+        "ipa": "/ˈækses/",
+        "pos": "n.",
+        "meaning_zh": "获得或使用的途径",
+        "surface": "access",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "reliable",
+        "cefr": "B1",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可靠的",
+        "surface": "reliable",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "electricity",
+        "cefr": "A2",
+        "ipa": "/ɪˌlekˈtrɪsəti/",
+        "pos": "n.",
+        "meaning_zh": "电力",
+        "surface": "electricity",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "beyond",
+        "cefr": "B1",
+        "ipa": "/bɪˈjɑːnd/",
+        "pos": "prep.",
+        "meaning_zh": "在……之外",
+        "surface": "beyond",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "messy",
+        "cefr": "B1",
+        "ipa": "/ˈmesi/",
+        "pos": "adj.",
+        "meaning_zh": "杂乱的；复杂的",
+        "surface": "messier",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "fuel",
+        "cefr": "A2",
+        "ipa": "/ˈfjuːəl/",
+        "pos": "n.",
+        "meaning_zh": "燃料",
+        "surface": "fuel",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "heat",
+        "cefr": "A2",
+        "ipa": "/hiːt/",
+        "pos": "v.",
+        "meaning_zh": "加热",
+        "surface": "heat",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "preserve",
+        "cefr": "B1",
+        "ipa": "/prɪˈzɜːrv/",
+        "pos": "v.",
+        "meaning_zh": "保存",
+        "surface": "preserve",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "gadget",
+        "cefr": "B1",
+        "ipa": "/ˈɡædʒɪt/",
+        "pos": "n.",
+        "meaning_zh": "小型电子设备",
+        "surface": "gadgets",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "cheap",
+        "cefr": "A1",
+        "ipa": "/tʃiːp/",
+        "pos": "adj.",
+        "meaning_zh": "廉价的",
+        "surface": "cheap",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "plentiful",
+        "cefr": "B2",
+        "ipa": "/ˈplentɪfəl/",
+        "pos": "adj.",
+        "meaning_zh": "充足的",
+        "surface": "plentiful",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "coal",
+        "cefr": "A2",
+        "ipa": "/koʊl/",
+        "pos": "n.",
+        "meaning_zh": "煤炭",
+        "surface": "coal",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "release",
+        "cefr": "B1",
+        "ipa": "/rɪˈliːs/",
+        "pos": "v.",
+        "meaning_zh": "释放",
+        "surface": "releases",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "pollutant",
+        "cefr": "B2",
+        "ipa": "/pəˈluːtənt/",
+        "pos": "n.",
+        "meaning_zh": "污染物",
+        "surface": "pollutants",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "sulfur dioxide",
+        "cefr": "C1",
+        "ipa": "/ˈsʌlfər daɪˈɑːksaɪd/",
+        "pos": "n.",
+        "meaning_zh": "二氧化硫",
+        "surface": "sulfur dioxide",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "nitrogen oxides",
+        "cefr": "C1",
+        "ipa": "/ˈnaɪtrədʒən ˈɑːksaɪdz/",
+        "pos": "n.",
+        "meaning_zh": "氮氧化物",
+        "surface": "nitrogen oxides",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "soot",
+        "cefr": "C1",
+        "ipa": "/sʊt/",
+        "pos": "n.",
+        "meaning_zh": "烟尘（煤烟）",
+        "surface": "soot",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "toxic",
+        "cefr": "B2",
+        "ipa": "/ˈtɑːksɪk/",
+        "pos": "adj.",
+        "meaning_zh": "有毒的",
+        "surface": "toxic",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "mercury",
+        "cefr": "C1",
+        "ipa": "/ˈmɜːrkjəri/",
+        "pos": "n.",
+        "meaning_zh": "汞",
+        "surface": "mercury",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "environmental",
+        "cefr": "B1",
+        "ipa": "/ɪnˌvaɪrənˈmentəl/",
+        "pos": "adj.",
+        "meaning_zh": "环境的",
+        "surface": "environmental",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "damage",
+        "cefr": "A2",
+        "ipa": "/ˈdæmɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "破坏",
+        "surface": "damage",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "acid rain",
+        "cefr": "B2",
+        "ipa": "/ˌæsɪd ˈreɪn/",
+        "pos": "n.",
+        "meaning_zh": "酸雨",
+        "surface": "acid rain",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "serious",
+        "cefr": "A2",
+        "ipa": "/ˈsɪriəs/",
+        "pos": "adj.",
+        "meaning_zh": "严重的",
+        "surface": "serious",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "smog",
+        "cefr": "B2",
+        "ipa": "/smɑːɡ/",
+        "pos": "n.",
+        "meaning_zh": "烟雾",
+        "surface": "smog",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "burning",
+        "cefr": "B1",
+        "ipa": "/ˈbɜːrnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "燃烧",
+        "surface": "burning",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "pedestrian",
+        "cefr": "B2",
+        "ipa": "/pəˈdestriən/",
+        "pos": "n.",
+        "meaning_zh": "行人",
+        "surface": "pedestrians",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "deploy",
+        "cefr": "B2",
+        "ipa": "/dɪˈplɔɪ/",
+        "pos": "v.",
+        "meaning_zh": "部署；采用",
+        "surface": "deployed",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "technology",
+        "cefr": "A2",
+        "ipa": "/tekˈnɑːlədʒi/",
+        "pos": "n.",
+        "meaning_zh": "技术",
+        "surface": "technology",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "remove",
+        "cefr": "A2",
+        "ipa": "/rɪˈmuːv/",
+        "pos": "v.",
+        "meaning_zh": "去除",
+        "surface": "remove",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "reach",
+        "cefr": "A1",
+        "ipa": "/riːtʃ/",
+        "pos": "v.",
+        "meaning_zh": "到达",
+        "surface": "reach",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "pollution",
+        "cefr": "A2",
+        "ipa": "/pəˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "污染",
+        "surface": "pollution",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "rise",
+        "cefr": "A2",
+        "ipa": "/raɪz/",
+        "pos": "v.",
+        "meaning_zh": "上升",
+        "surface": "rising",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "flood",
+        "cefr": "A2",
+        "ipa": "/flʌd/",
+        "pos": "n.",
+        "meaning_zh": "洪水",
+        "surface": "floods",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "heat wave",
+        "cefr": "B1",
+        "ipa": "/ˈhiːt weɪv/",
+        "pos": "n.",
+        "meaning_zh": "热浪",
+        "surface": "heat waves",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "global",
+        "cefr": "A2",
+        "ipa": "/ˈɡloʊbəl/",
+        "pos": "adj.",
+        "meaning_zh": "全球的",
+        "surface": "global",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "climate change",
+        "cefr": "B1",
+        "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "气候变化",
+        "surface": "climate change",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "culprit",
+        "cefr": "B2",
+        "ipa": "/ˈkʌlprɪt/",
+        "pos": "n.",
+        "meaning_zh": "罪魁祸首；原因，比喻",
+        "surface": "culprit",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "responsible",
+        "cefr": "A2",
+        "ipa": "/rɪˈspɑːnsəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "对……负有责任",
+        "surface": "responsible",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "carbon dioxide",
+        "cefr": "B2",
+        "ipa": "/ˌkɑːrbən daɪˈɑːksaɪd/",
+        "pos": "n.",
+        "meaning_zh": "二氧化碳",
+        "surface": "carbon dioxide",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "emission",
+        "cefr": "B2",
+        "ipa": "/iˈmɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "排放",
+        "surface": "emissions",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "trap",
+        "cefr": "B1",
+        "ipa": "/træp/",
+        "pos": "v.",
+        "meaning_zh": "截留；使困住",
+        "surface": "trap",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "atmosphere",
+        "cefr": "B1",
+        "ipa": "/ˈætməsfɪr/",
+        "pos": "n.",
+        "meaning_zh": "大气",
+        "surface": "atmosphere",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "escape",
+        "cefr": "A2",
+        "ipa": "/ɪˈskeɪp/",
+        "pos": "v.",
+        "meaning_zh": "逃离；散失",
+        "surface": "escape",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "contain",
+        "cefr": "B1",
+        "ipa": "/kənˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "抑制；控制",
+        "surface": "contain",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "effect",
+        "cefr": "A2",
+        "ipa": "/ɪˈfekt/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "effects",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "acceptable",
+        "cefr": "B1",
+        "ipa": "/əkˈseptəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可接受的",
+        "surface": "acceptable",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "intriguing",
+        "cefr": "C1",
+        "ipa": "/ɪnˈtriːɡɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "引人入胜的",
+        "surface": "intriguing",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "superhero",
+        "cefr": "B1",
+        "ipa": "/ˈsuːpərhɪroʊ/",
+        "pos": "n.",
+        "meaning_zh": "超级英雄",
+        "surface": "superheroes",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "overcome",
+        "cefr": "B1",
+        "ipa": "/ˌoʊvərˈkʌm/",
+        "pos": "v.",
+        "meaning_zh": "克服",
+        "surface": "overcome",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "negative",
+        "cefr": "A2",
+        "ipa": "/ˈneɡətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "负面的",
+        "surface": "negative",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "effort",
+        "cefr": "A2",
+        "ipa": "/ˈefərt/",
+        "pos": "n.",
+        "meaning_zh": "努力；功夫",
+        "surface": "effort",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "valuable",
+        "cefr": "A2",
+        "ipa": "/ˈvæljuəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "有价值的",
+        "surface": "valuable",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "compress",
+        "cefr": "B2",
+        "ipa": "/kəmˈpres/",
+        "pos": "v.",
+        "meaning_zh": "压缩",
+        "surface": "Compressed",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "chemical",
+        "cefr": "B1",
+        "ipa": "/ˈkemɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "化学的",
+        "surface": "chemical",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "energy",
+        "cefr": "A1",
+        "ipa": "/ˈenərdʒi/",
+        "pos": "n.",
+        "meaning_zh": "能量",
+        "surface": "energy",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "evolve",
+        "cefr": "B2",
+        "ipa": "/ɪˈvɑːlv/",
+        "pos": "v.",
+        "meaning_zh": "演化",
+        "surface": "evolved",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "dense",
+        "cefr": "B2",
+        "ipa": "/dens/",
+        "pos": "adj.",
+        "meaning_zh": "密集的",
+        "surface": "dense",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "ignore",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈnɔːr/",
+        "pos": "v.",
+        "meaning_zh": "忽略",
+        "surface": "ignore",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "cost",
+        "cefr": "A1",
+        "ipa": "/kɔːst/",
+        "pos": "n.",
+        "meaning_zh": "成本",
+        "surface": "costs",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "infrastructure",
+        "cefr": "C1",
+        "ipa": "/ˈɪnfrəstrʌktʃər/",
+        "pos": "n.",
+        "meaning_zh": "基础设施",
+        "surface": "infrastructure",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "harness",
+        "cefr": "C1",
+        "ipa": "/ˈhɑːrnɪs/",
+        "pos": "v.",
+        "meaning_zh": "利用",
+        "surface": "harnessing",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "globally",
+        "cefr": "B2",
+        "ipa": "/ˈɡloʊbəli/",
+        "pos": "adv.",
+        "meaning_zh": "在全球范围内",
+        "surface": "globally",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "renewable",
+        "cefr": "B2",
+        "ipa": "/rɪˈnuːəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可再生的",
+        "surface": "renewable",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "source",
+        "cefr": "A2",
+        "ipa": "/sɔːrs/",
+        "pos": "n.",
+        "meaning_zh": "来源",
+        "surface": "sources",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "sign",
+        "cefr": "A2",
+        "ipa": "/saɪn/",
+        "pos": "n.",
+        "meaning_zh": "迹象",
+        "surface": "sign",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "propose",
+        "cefr": "B1",
+        "ipa": "/prəˈpoʊz/",
+        "pos": "v.",
+        "meaning_zh": "提出",
+        "surface": "proposed",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "expert",
+        "cefr": "A2",
+        "ipa": "/ˈekspɜːrt/",
+        "pos": "n.",
+        "meaning_zh": "专家",
+        "surface": "experts",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "reduce",
+        "cefr": "A2",
+        "ipa": "/rɪˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "减少",
+        "surface": "reduce",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "impact",
+        "cefr": "B1",
+        "ipa": "/ˈɪmpækt/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "impact",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "creative",
+        "cefr": "A2",
+        "ipa": "/kriˈeɪtɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有创意的",
+        "surface": "creative",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "destructive",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrʌktɪv/",
+        "pos": "adj.",
+        "meaning_zh": "破坏性的",
+        "surface": "destructive",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "havoc",
+        "cefr": "C1",
+        "ipa": "/ˈhævək/",
+        "pos": "n.",
+        "meaning_zh": "大混乱、破坏",
+        "surface": "havoc",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "store",
+        "cefr": "A2",
+        "ipa": "/stɔːr/",
+        "pos": "v.",
+        "meaning_zh": "储存",
+        "surface": "store",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "mission",
+        "cefr": "B1",
+        "ipa": "/ˈmɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "任务",
+        "surface": "mission",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "capture",
+        "cefr": "B2",
+        "ipa": "/ˈkæptʃər/",
+        "pos": "n.",
+        "meaning_zh": "捕获",
+        "surface": "capture",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "sequestration",
+        "cefr": "C2",
+        "ipa": "/ˌsiːkwəˈstreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "封存（气候语境）",
+        "surface": "sequestration",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "genie",
+        "cefr": "B2",
+        "ipa": "/ˈdʒiːni/",
+        "pos": "n.",
+        "meaning_zh": "精灵（比喻）",
+        "surface": "genie",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "separate",
+        "cefr": "A2",
+        "ipa": "/ˈsepəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "分离",
+        "surface": "separated",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "devise",
+        "cefr": "C1",
+        "ipa": "/dɪˈvaɪz/",
+        "pos": "v.",
+        "meaning_zh": "设计；想出",
+        "surface": "devised",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "underground",
+        "cefr": "A2",
+        "ipa": "/ˌʌndərˈɡraʊnd/",
+        "pos": "adv.",
+        "meaning_zh": "地下",
+        "surface": "underground",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "element",
+        "cefr": "A2",
+        "ipa": "/ˈelɪmənt/",
+        "pos": "n.",
+        "meaning_zh": "成分；因素",
+        "surface": "elements",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "commonly",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːmənli/",
+        "pos": "adv.",
+        "meaning_zh": "通常",
+        "surface": "commonly",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "separately",
+        "cefr": "B1",
+        "ipa": "/ˈsepərətli/",
+        "pos": "adv.",
+        "meaning_zh": "分别地",
+        "surface": "separately",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "method",
+        "cefr": "A2",
+        "ipa": "/ˈmeθəd/",
+        "pos": "n.",
+        "meaning_zh": "方法",
+        "surface": "method",
+        "cue_ids": [
+          "cue_00079"
+        ]
+      },
+      {
+        "lemma": "chance",
+        "cefr": "A2",
+        "ipa": "/tʃæns/",
+        "pos": "n.",
+        "meaning_zh": "机会",
+        "surface": "chance",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "leftover",
+        "cefr": "B2",
+        "ipa": "/ˈleftoʊvər/",
+        "pos": "adj.",
+        "meaning_zh": "剩余的",
+        "surface": "leftover",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "lemma": "bonus",
+        "cefr": "B1",
+        "ipa": "/ˈboʊnəs/",
+        "pos": "n.",
+        "meaning_zh": "额外好处",
+        "surface": "bonus",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "lemma": "technique",
+        "cefr": "B1",
+        "ipa": "/tekˈniːk/",
+        "pos": "n.",
+        "meaning_zh": "技术；方法",
+        "surface": "technique",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "lemma": "power plant",
+        "cefr": "B1",
+        "ipa": "/ˈpaʊər plænt/",
+        "pos": "n.",
+        "meaning_zh": "发电厂",
+        "surface": "power plant",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "lemma": "struggle",
+        "cefr": "B1",
+        "ipa": "/ˈstrʌɡəl/",
+        "pos": "v.",
+        "meaning_zh": "努力应对",
+        "surface": "struggling",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "lemma": "positive",
+        "cefr": "A2",
+        "ipa": "/ˈpɑːzətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "积极的",
+        "surface": "positive",
+        "cue_ids": [
+          "cue_00096"
+        ]
+      },
+      {
+        "lemma": "available",
+        "cefr": "A2",
+        "ipa": "/əˈveɪləbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可获得的",
+        "surface": "available",
+        "cue_ids": [
+          "cue_00096",
+          "cue_00097"
+        ]
+      },
+      {
+        "lemma": "commercial",
+        "cefr": "B2",
+        "ipa": "/kəˈmɜːrʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "商业的",
+        "surface": "commercial",
+        "cue_ids": [
+          "cue_00098"
+        ]
+      },
+      {
+        "lemma": "ultimately",
+        "cefr": "B2",
+        "ipa": "/ˈʌltɪmətli/",
+        "pos": "adv.",
+        "meaning_zh": "最终",
+        "surface": "ultimately",
+        "cue_ids": [
+          "cue_00100"
+        ]
+      },
+      {
+        "lemma": "emit",
+        "cefr": "B2",
+        "ipa": "/iˈmɪt/",
+        "pos": "v.",
+        "meaning_zh": "排放",
+        "surface": "emitting",
+        "cue_ids": [
+          "cue_00101"
+        ]
+      },
+      {
+        "lemma": "tempting",
+        "cefr": "B2",
+        "ipa": "/ˈtemptɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "引人心动的",
+        "surface": "tempting",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "lemma": "regulation",
+        "cefr": "B2",
+        "ipa": "/ˌreɡjəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "规章；监管",
+        "surface": "regulation",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "lemma": "restrict",
+        "cefr": "B2",
+        "ipa": "/rɪˈstrɪkt/",
+        "pos": "v.",
+        "meaning_zh": "限制",
+        "surface": "restrict",
+        "cue_ids": [
+          "cue_00104"
+        ]
+      },
+      {
+        "lemma": "amount",
+        "cefr": "A2",
+        "ipa": "/əˈmaʊnt/",
+        "pos": "n.",
+        "meaning_zh": "数量",
+        "surface": "amount",
+        "cue_ids": [
+          "cue_00104"
+        ]
+      },
+      {
+        "lemma": "company",
+        "cefr": "A1",
+        "ipa": "/ˈkʌmpəni/",
+        "pos": "n.",
+        "meaning_zh": "公司",
+        "surface": "companies",
+        "cue_ids": [
+          "cue_00106"
+        ]
+      },
+      {
+        "lemma": "wary",
+        "cefr": "C1",
+        "ipa": "/ˈweri/",
+        "pos": "adj.",
+        "meaning_zh": "谨慎的",
+        "surface": "wary",
+        "cue_ids": [
+          "cue_00107"
+        ]
+      },
+      {
+        "lemma": "flick",
+        "cefr": "B2",
+        "ipa": "/flɪk/",
+        "pos": "v.",
+        "meaning_zh": "轻弹；拨动",
+        "surface": "flick",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "lemma": "switch",
+        "cefr": "A2",
+        "ipa": "/swɪtʃ/",
+        "pos": "n.",
+        "meaning_zh": "开关",
+        "surface": "switch",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "lemma": "lurk",
+        "cefr": "C1",
+        "ipa": "/lɜːrk/",
+        "pos": "v.",
+        "meaning_zh": "潜伏",
+        "surface": "lurking",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "lemma": "background",
+        "cefr": "A2",
+        "ipa": "/ˈbækɡraʊnd/",
+        "pos": "n.",
+        "meaning_zh": "背景；背后",
+        "surface": "background",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "light up",
+        "school_level": "初中",
+        "surface": "lights up the screen",
+        "explanation_zh": "点亮屏幕。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "right now",
+        "school_level": "小学",
+        "surface": "right now",
+        "explanation_zh": "此刻。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "trace back",
+        "school_level": "高中",
+        "surface": "Trace back",
+        "explanation_zh": "追溯。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "end up at",
+        "school_level": "初中",
+        "surface": "you'll end up at an electrical outlet",
+        "explanation_zh": "最终来到。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "access to",
+        "school_level": "初中",
+        "surface": "access  to reliable electricity",
+        "explanation_zh": "获得可靠用电的途径。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "it takes ... to do",
+        "school_level": "初中",
+        "surface": "It takes a lot of fuel to heat our homes",
+        "explanation_zh": "做某事需要……。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "around the clock",
+        "school_level": "高中",
+        "surface": "around the clock",
+        "explanation_zh": "昼夜不停。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "40% of the world",
+        "school_level": "高中",
+        "surface": "for 40% of the world",
+        "explanation_zh": "2014年视频中的历史概略，不是当前份额。IEA《全球能源回顾2025》：2024煤电占全球发电量约35%。不将不同统计口径等同。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "release ... into",
+        "school_level": "初中",
+        "surface": "releases  pollutants into the air",
+        "explanation_zh": "向空气排放污染物。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "cause environmental damage",
+        "school_level": "初中",
+        "surface": "cause environmental damage",
+        "explanation_zh": "造成环境破坏。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "in fact",
+        "school_level": "小学",
+        "surface": "In fact",
+        "explanation_zh": "事实上。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "such ... that",
+        "school_level": "初中",
+        "surface": "such heavy smog in London that pedestrians  couldn't even see their feet",
+        "explanation_zh": "如此……以至于……；历史例子。",
+        "cue_ids": [
+          "cue_00018",
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "since then",
+        "school_level": "初中",
+        "surface": "Since then",
+        "explanation_zh": "从那时起。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "on our hands",
+        "school_level": "高中",
+        "surface": "problem on our hands",
+        "explanation_zh": "要面对的问题。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "show up",
+        "school_level": "初中",
+        "surface": "show up",
+        "explanation_zh": "出现；显现。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "global climate change",
+        "school_level": "高中",
+        "surface": "global climate change",
+        "explanation_zh": "全球气候变化。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "be responsible for",
+        "school_level": "初中",
+        "surface": "It's responsible for 44% of global carbon dioxide emissions",
+        "explanation_zh": "对……负有责任。44%是2014年原片历史数字；IEA Coal 2025 报告2024燃煤占能源相关CO₂排放超40%，口径与全球排放不同。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "trap the sun’s heat",
+        "school_level": "高中",
+        "surface": "trap the sun's heat  in the Earth's atmosphere",
+        "explanation_zh": "科普简写；温室气体主要吸收并再辐射地球发出的红外能量，见 EPA Basics of Climate Change。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "instead of doing",
+        "school_level": "初中",
+        "surface": "instead of letting it escape",
+        "explanation_zh": "而不是……。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "the idea behind",
+        "school_level": "初中",
+        "surface": "the idea behind cleaner coal",
+        "explanation_zh": "某事背后的理念。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "be about doing",
+        "school_level": "初中",
+        "surface": "really about  trying to contain its ill effects",
+        "explanation_zh": "在于设法控制不良影响。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "with the help of",
+        "school_level": "小学",
+        "surface": "with the help of special technologies",
+        "explanation_zh": "借助……帮助。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "keep ... in check",
+        "school_level": "高中",
+        "surface": "keep  coal's negative forces in check",
+        "explanation_zh": "限制负面作用。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "easy to come by",
+        "school_level": "高中",
+        "surface": "easy to come by",
+        "explanation_zh": "容易获得。煤炭成本还应考虑污染与地区。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "last through",
+        "school_level": "高中",
+        "surface": "last us  through the end of the 21st century",
+        "explanation_zh": "2014年视频中的预测；储量与消耗、政策和经济条件变化，不应作确定结论。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "in place",
+        "school_level": "初中",
+        "surface": "in place",
+        "explanation_zh": "已经到位。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "renewable sources",
+        "school_level": "高中",
+        "surface": "renewable sources",
+        "explanation_zh": "可再生能源来源。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "no sign ... slowing down",
+        "school_level": "高中",
+        "surface": "there's no sign yet  that coal use is slowing down",
+        "explanation_zh": "原视频2014年时的观察，不是2026年事实；IEA记录煤电份额下降，各地区需求趋势不一。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "expression": "as of",
+        "school_level": "高中",
+        "surface": "as of 2012",
+        "explanation_zh": "截至2012年，历史时间锚。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "for the time being",
+        "school_level": "初中",
+        "surface": "for the time being",
+        "explanation_zh": "暂时。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "here to stay",
+        "school_level": "高中",
+        "surface": "coal is here to stay",
+        "explanation_zh": "短期仍然存在；并非永久不可替代。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "impact on",
+        "school_level": "初中",
+        "surface": "its emissions' impact on the atmosphere",
+        "explanation_zh": "对大气的影响。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "slow down",
+        "school_level": "小学",
+        "surface": "slow down climate change",
+        "explanation_zh": "减缓气候变化。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "creative ways of doing",
+        "school_level": "初中",
+        "surface": "creative ways  of reducing",
+        "explanation_zh": "富有创意的减少……的办法。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "cause havoc",
+        "school_level": "高中",
+        "surface": "causes havoc in the atmosphere",
+        "explanation_zh": "造成严重破坏。CO₂在一般大气浓度不是毒物，此处强调温室效应与高浓度危害。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "carbon capture and sequestration",
+        "school_level": "拓展",
+        "surface": "carbon capture and sequestration",
+        "explanation_zh": "碳捕集与封存CCS。当前主流为有监管的地质封存；IPCC AR6 C.4.6，并非无风险。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "under the ocean’s surface",
+        "school_level": "高中",
+        "surface": "deep  under the ocean's surface",
+        "explanation_zh": "原视频的简化说法；IMO伦敦议定书允许符合要求的海底地质构造封存，不等于直接将CO₂排入海水。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "an added bonus",
+        "school_level": "初中",
+        "surface": "an added bonus",
+        "explanation_zh": "额外好处。",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "expression": "up to",
+        "school_level": "初中",
+        "surface": "up to 90%",
+        "explanation_zh": "高达。这是特定捕集方案的原片示例，净减排取决于全生命周期、能耗、泄漏；IPCC SRCCS，不是所有项目的保证值。",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "expression": "struggle with",
+        "school_level": "初中",
+        "surface": "struggling with their destructive powers",
+        "explanation_zh": "努力克服困难（比喻）。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "expression": "switch over from",
+        "school_level": "高中",
+        "surface": "switch over from the dark side",
+        "explanation_zh": "转变；比喻。",
+        "cue_ids": [
+          "cue_00095"
+        ]
+      },
+      {
+        "expression": "barely been used",
+        "school_level": "高中",
+        "surface": "have barely been used",
+        "explanation_zh": "原视频时代实际应用少；IEA 2025煤炭报告列出多处商业CCS项目，勿当现状断言。",
+        "cue_ids": [
+          "cue_00098"
+        ]
+      },
+      {
+        "expression": "keep doing",
+        "school_level": "初中",
+        "surface": "keep emitting carbon dioxide",
+        "explanation_zh": "持续排放CO₂。",
+        "cue_ids": [
+          "cue_00101"
+        ]
+      },
+      {
+        "expression": "tempting to do",
+        "school_level": "初中",
+        "surface": "tempting  to completely ignore",
+        "explanation_zh": "让人容易想忽略。",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "expression": "force for good",
+        "school_level": "高中",
+        "surface": "force for good",
+        "explanation_zh": "促进正面变化的力量。",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "expression": "restrict the amount of",
+        "school_level": "初中",
+        "surface": "restrict  the amount of carbon dioxide",
+        "explanation_zh": "限制数量。",
+        "cue_ids": [
+          "cue_00104"
+        ]
+      },
+      {
+        "expression": "be wary of",
+        "school_level": "高中",
+        "surface": "wary of what they put into the air",
+        "explanation_zh": "警惕、谨慎对待。",
+        "cue_ids": [
+          "cue_00107"
+        ]
+      },
+      {
+        "expression": "turn on",
+        "school_level": "小学",
+        "surface": "turn on a screen",
+        "explanation_zh": "开启屏幕。",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "expression": "flick a light switch",
+        "school_level": "初中",
+        "surface": "flick a light switch",
+        "explanation_zh": "拨动电灯开关。",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "expression": "in the background",
+        "school_level": "初中",
+        "surface": "in the background",
+        "explanation_zh": "在背后。",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what主语疑问",
+        "school_level": "小学",
+        "surface": "What lights up the screen",
+        "explanation_zh": "what作主语。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "that you're looking at right now",
+        "explanation_zh": "that 修饰screen。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "动词原形祈使",
+        "school_level": "小学",
+        "surface": "Trace back",
+        "explanation_zh": "以动词原形开头。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "will表结果",
+        "school_level": "初中",
+        "surface": "you'll end up at an electrical outlet",
+        "explanation_zh": "will+原形。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "现在分词伴随",
+        "school_level": "高中",
+        "surface": "providing easy, safe access",
+        "explanation_zh": "providing 补充说明。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "get加比较级",
+        "school_level": "初中",
+        "surface": "the picture gets messier",
+        "explanation_zh": "get+形容词比较级表变化。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "it takes形式主语",
+        "school_level": "初中",
+        "surface": "It takes a lot of fuel to heat our homes",
+        "explanation_zh": "不定式说明所需资源的用途。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "surface": "it's called coal",
+        "explanation_zh": "is called 为被动语态。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "第三人称单数",
+        "school_level": "小学",
+        "surface": "coal also releases",
+        "explanation_zh": "coal作单数主语。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "like举例",
+        "school_level": "小学",
+        "surface": "like acid rain",
+        "explanation_zh": "如……。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "such that结果从句",
+        "school_level": "初中",
+        "surface": "such heavy smog in London that pedestrians  couldn't even see their feet",
+        "explanation_zh": "such+名词+that。",
+        "cue_ids": [
+          "cue_00018",
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "could否定过去能力",
+        "school_level": "初中",
+        "surface": "couldn't even see their feet",
+        "explanation_zh": "couldn’t+原形。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "school_level": "初中",
+        "surface": "have deployed technology",
+        "explanation_zh": "have+过去分词。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "before时间从句",
+        "school_level": "初中",
+        "surface": "before they reach the air",
+        "explanation_zh": "before=在……之前。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "not ... but并列转折",
+        "school_level": "初中",
+        "surface": "doesn't show up  in a cloud of dark smog, but in rising seas",
+        "explanation_zh": "否定一项、转向另一项。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "which非限制性从句",
+        "school_level": "高中",
+        "surface": "which trap the sun's heat",
+        "explanation_zh": "which 补充说明前项；热量机制见词组注释。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "介词of后动名词",
+        "school_level": "初中",
+        "surface": "instead of letting it escape",
+        "explanation_zh": "of 后接 doing。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "动名词作主语",
+        "school_level": "初中",
+        "surface": "Creating cleaner coal",
+        "explanation_zh": "动名词短语作主语。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "make宾语补足语",
+        "school_level": "初中",
+        "surface": "make the end product more acceptable",
+        "explanation_zh": "make+名词+形容词。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "不定式后置定语",
+        "school_level": "初中",
+        "surface": "dark powers  to overcome",
+        "explanation_zh": "to overcome 修饰 powers。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "keep宾补结构",
+        "school_level": "初中",
+        "surface": "keep  coal's negative forces in check",
+        "explanation_zh": "keep+宾语+状态补语。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "why don’t we建议疑问",
+        "school_level": "初中",
+        "surface": "why don't we just exterminate coal",
+        "explanation_zh": "表示提出问题，不代表建议破坏。",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "if条件状语",
+        "school_level": "初中",
+        "surface": "if it takes that much effort to clean it up",
+        "explanation_zh": "if引出条件。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "it作形式主语",
+        "school_level": "初中",
+        "surface": "it's easy to come by",
+        "explanation_zh": "it is easy to do 表容易做。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "过去分词状语",
+        "school_level": "高中",
+        "surface": "Compressed underground for ages",
+        "explanation_zh": "修饰后续主语 coal。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "before时间连词",
+        "school_level": "初中",
+        "surface": "before humans evolved",
+        "explanation_zh": "before 引出时间。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "现在分词说明",
+        "school_level": "高中",
+        "surface": "meaning it can be burned",
+        "explanation_zh": "meaning 补充说明结果。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "条件if",
+        "school_level": "初中",
+        "surface": "if you ignore the pollution costs",
+        "explanation_zh": "如果忽略成本；不鼓励忽略。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "although让步从句",
+        "school_level": "初中",
+        "surface": "although countries are making a move",
+        "explanation_zh": "虽然……。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "that同位语从句",
+        "school_level": "高中",
+        "surface": "that coal use is slowing down",
+        "explanation_zh": "that 解释 sign 的内容。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "现在完成时被动",
+        "school_level": "高中",
+        "surface": "have been proposed",
+        "explanation_zh": "have been+过去分词。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "since原因从句",
+        "school_level": "初中",
+        "surface": "Since for the time being  coal is here to stay",
+        "explanation_zh": "since 表由于；原片历史语境。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "point_name": "of后动名词",
+        "school_level": "初中",
+        "surface": "ways  of reducing coal's destructive power",
+        "explanation_zh": "of reducing 修饰 ways。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "be called被动语态",
+        "school_level": "初中",
+        "surface": "This mission is called  carbon capture and sequestration",
+        "explanation_zh": "is called=被称为。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "point_name": "as if虚拟语气",
+        "school_level": "高中",
+        "surface": "as if carbon dioxide were some  evil genie",
+        "explanation_zh": "as if+were表比喻假设。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "once时间条件连词",
+        "school_level": "初中",
+        "surface": "once it has been separated from coal",
+        "explanation_zh": "once 表一旦。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "不定式作定语",
+        "school_level": "初中",
+        "surface": "ways  to banish it underground",
+        "explanation_zh": "to do修饰ways；技术背景见注释。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "there be存在句",
+        "school_level": "小学",
+        "surface": "there's an added bonus",
+        "explanation_zh": "there is+名词。",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "point_name": "can表可能",
+        "school_level": "小学",
+        "surface": "can reduce emissions",
+        "explanation_zh": "can 后接原形；具体数据具条件。",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "point_name": "现在分词作后置定语",
+        "school_level": "高中",
+        "surface": "superhero  struggling with their destructive powers",
+        "explanation_zh": "struggling 修饰 superhero。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "point_name": "although让步",
+        "school_level": "初中",
+        "surface": "although they're available",
+        "explanation_zh": "although 表虽然。",
+        "cue_ids": [
+          "cue_00096",
+          "cue_00097"
+        ]
+      },
+      {
+        "point_name": "barely限制程度",
+        "school_level": "初中",
+        "surface": "have barely been used",
+        "explanation_zh": "barely 表几乎不；原片历史语境。",
+        "cue_ids": [
+          "cue_00098"
+        ]
+      },
+      {
+        "point_name": "that表语从句",
+        "school_level": "高中",
+        "surface": "the bigger problem  is that in most parts of the world",
+        "explanation_zh": "that引出所说问题。",
+        "cue_ids": [
+          "cue_00100"
+        ]
+      },
+      {
+        "point_name": "make it形容词不定式",
+        "school_level": "高中",
+        "surface": "makes it tempting  to completely ignore",
+        "explanation_zh": "it 作形式宾语，to ignore是真正内容。",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "point_name": "that限制性定语从句",
+        "school_level": "初中",
+        "surface": "the rules that can restrict",
+        "explanation_zh": "that 修饰 rules。",
+        "cue_ids": [
+          "cue_00104"
+        ]
+      },
+      {
+        "point_name": "过去分词后置定语",
+        "school_level": "高中",
+        "surface": "emitted from power plants",
+        "explanation_zh": "emitted 补充说明排放来源。",
+        "cue_ids": [
+          "cue_00104",
+          "cue_00105"
+        ]
+      },
+      {
+        "point_name": "what宾语从句",
+        "school_level": "高中",
+        "surface": "what they put into the air",
+        "explanation_zh": "what从句作of宾语。",
+        "cue_ids": [
+          "cue_00107"
+        ]
+      },
+      {
+        "point_name": "every time时间连词",
+        "school_level": "初中",
+        "surface": "every time you turn on a screen",
+        "explanation_zh": "每当……。",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "小学",
+        "surface": "coal is lurking in the background",
+        "explanation_zh": "is+doing，拟人比喻。",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "point_name": "wherever让步地点",
+        "school_level": "高中",
+        "surface": "wherever it goes",
+        "explanation_zh": "无论它去哪。",
+        "cue_ids": [
+          "cue_00111"
+        ]
+      }
+    ]
+  }
+}
