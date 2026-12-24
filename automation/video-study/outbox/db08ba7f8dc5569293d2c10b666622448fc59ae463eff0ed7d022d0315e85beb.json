@@ -1,0 +1,1531 @@
+{
+  "schemaVersion": 2,
+  "authorized": true,
+  "reviewStatus": "approved",
+  "task_id": "db08ba7f8dc5569293d2c10b666622448fc59ae463eff0ed7d022d0315e85beb",
+  "course_id": "vs-film-tmdb372058-ep06",
+  "source_sha256": "db24fe532881729e40ed7e200b5e85944d2a4b7c46f04af7acb27946280e5723",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "db08ba7f8dc5569293d2c10b666622448fc59ae463eff0ed7d022d0315e85beb",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb372058-ep06",
+      "title_zh": "东京的清晨与同学午餐",
+      "title_en": "A Morning in Tokyo and Lunch with Friends",
+      "category": "动画",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+      "duration_seconds": 6370,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-372058"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/dpfgnynm.json",
+        "sha256": "f31206c85fca84a15ef46ffa6530a07d408d1916a25f5f2d2b02781c3e876c4d",
+        "count": 1406
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uqwhvfvf.json",
+        "sha256": "3b3b9517118a458b42bf988fd55a1194b6690a703012ae113779b91ba5785e1a",
+        "count": 1406
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B1",
+  "title_zh": "东京的清晨与同学午餐",
+  "title_en": "A Morning in Tokyo and Lunch with Friends",
+  "series_id": "film-tmdb372058",
+  "series_title_zh": "你的名字。",
+  "series_title_en": "Your Name.",
+  "episode_number": 6,
+  "movie_resource_id": "tmdb-movie-372058",
+  "segment_start_ms": 1073349,
+  "segment_end_ms": 1323484,
+  "grammar_reference_version": 1,
+  "reviewNotes": "241–299原轨，家庭早晨、上学、朋友午餐和咖啡馆。241–242、261–263截断/疑似识别错误不教学，256–257身体隐私相关不教学。",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "breakfast",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "早餐",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00003",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "surface": "breakfast"
+    },
+    {
+      "id": "w02",
+      "lemma": "strange",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "奇怪的",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "strange"
+    },
+    {
+      "id": "w03",
+      "lemma": "dream",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "梦",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00012",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "surface": "dream"
+    },
+    {
+      "id": "w04",
+      "lemma": "noon",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "中午",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00025",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "surface": "noon"
+    },
+    {
+      "id": "w05",
+      "lemma": "lunch",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "午餐",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00026",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "surface": "lunch"
+    },
+    {
+      "id": "w06",
+      "lemma": "ignore",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "忽视",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00027",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "surface": "ignored"
+    },
+    {
+      "id": "w07",
+      "lemma": "lost",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "迷路的",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00032",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "surface": "lost"
+    },
+    {
+      "id": "w08",
+      "lemma": "share",
+      "type": "word",
+      "pos": "v.",
+      "meaning_zh": "分享",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00049",
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "surface": "share"
+    },
+    {
+      "id": "w09",
+      "lemma": "croquette",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "炸丸子；可乐饼",
+      "frequency": "unknown",
+      "cefr": "C1",
+      "primary_cue_id": "cue_00050",
+      "cue_ids": [
+        "cue_00050"
+      ],
+      "surface": "croquette"
+    },
+    {
+      "id": "w10",
+      "lemma": "cafe",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "咖啡馆",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00053",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "surface": "cafe"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-07",
+      "point_name": "一般过去时",
+      "curriculum_point_id": "L2-07",
+      "curriculum_point_name": "一般过去时",
+      "explanation_zh": "Did you sleep in? 是一般过去时疑问句。",
+      "cue_ids": [
+        "cue_00004"
+      ]
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "that you go to school 作make sure的宾语。",
+      "cue_ids": [
+        "cue_00009"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "配对四个本集词条。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "根据真实字幕。",
+      "cue_ids": [],
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04",
+        "w08"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "breakfast",
+          "zh": "早餐"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "strange",
+          "zh": "奇怪的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w04",
+          "en": "noon",
+          "zh": "中午"
+        },
+        {
+          "id": "p4",
+          "word_id": "w08",
+          "en": "share",
+          "zh": "分享"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "What was Taki supposed to cook?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Breakfast."
+        },
+        {
+          "id": "B",
+          "text": "Dinner."
+        },
+        {
+          "id": "C",
+          "text": "A cake."
+        },
+        {
+          "id": "D",
+          "text": "A snack."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "家人问他是否轮到他做早饭。",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "word_ids": [
+        "w01"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "What do his friends suggest doing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Having lunch."
+        },
+        {
+          "id": "B",
+          "text": "Going home."
+        },
+        {
+          "id": "C",
+          "text": "Running a race."
+        },
+        {
+          "id": "D",
+          "text": "Taking a test."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "朋友邀请一起吃午餐。",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "word_ids": [
+        "w05"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "清晨"
+        },
+        {
+          "id": "B",
+          "text": "中午"
+        },
+        {
+          "id": "C",
+          "text": "夜晚"
+        },
+        {
+          "id": "D",
+          "text": "黄昏"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "noon指正午。",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "noon",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听原声并选择缺失的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "share"
+        },
+        {
+          "id": "B",
+          "text": "shear"
+        },
+        {
+          "id": "C",
+          "text": "shower"
+        },
+        {
+          "id": "D",
+          "text": "show"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "share指分享。",
+      "cue_ids": [
+        "cue_00049"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "We could share something.",
+        "answer": "share",
+        "start_char": 9,
+        "end_char": 14
+      },
+      "clip": {
+        "start_ms": 1305639,
+        "end_ms": 1306839
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "Did you ___ in?",
+      "options": [
+        {
+          "id": "A",
+          "text": "slept"
+        },
+        {
+          "id": "B",
+          "text": "sleep"
+        },
+        {
+          "id": "C",
+          "text": "sleeps"
+        },
+        {
+          "id": "D",
+          "text": "sleeping"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "Did后接动词原形。",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-07"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“Make sure that you go to school” 中that引导什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "宾语从句"
+        },
+        {
+          "id": "B",
+          "text": "定语从句"
+        },
+        {
+          "id": "C",
+          "text": "时间状语从句"
+        },
+        {
+          "id": "D",
+          "text": "并列句"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "that引出make sure的内容。",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“on the way to school” 表示？",
+      "options": [
+        {
+          "id": "A",
+          "text": "放学后"
+        },
+        {
+          "id": "B",
+          "text": "在去学校的路上"
+        },
+        {
+          "id": "C",
+          "text": "在学校里面"
+        },
+        {
+          "id": "D",
+          "text": "在家门口"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "表示前往学校途中。",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "What does the friend offer to share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Something to eat."
+        },
+        {
+          "id": "B",
+          "text": "A textbook."
+        },
+        {
+          "id": "C",
+          "text": "A phone."
+        },
+        {
+          "id": "D",
+          "text": "A bus ticket."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "朋友提议分享食物。",
+      "cue_ids": [
+        "cue_00046",
+        "cue_00049",
+        "cue_00050"
+      ],
+      "word_ids": [
+        "w08"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本集单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "strange表示奇怪的。",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "strange",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "strange",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "strange 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "奇怪的"
+        },
+        {
+          "id": "B",
+          "text": "相同的"
+        },
+        {
+          "id": "C",
+          "text": "温暖的"
+        },
+        {
+          "id": "D",
+          "text": "早到的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "strange表示奇怪的。",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "word_ids": [
+        "w02"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "turn",
+        "cefr": "A1",
+        "ipa": "/tɜːrn/",
+        "pos": "n.",
+        "meaning_zh": "轮到的机会",
+        "surface": "turn",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "cook",
+        "cefr": "A1",
+        "ipa": "/kʊk/",
+        "pos": "v.",
+        "meaning_zh": "做饭",
+        "surface": "cook",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "breakfast",
+        "cefr": "A1",
+        "ipa": "/ˈbrekfəst/",
+        "pos": "n.",
+        "meaning_zh": "早餐",
+        "surface": "breakfast",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "sleep",
+        "cefr": "A1",
+        "ipa": "/sliːp/",
+        "pos": "v.",
+        "meaning_zh": "睡觉",
+        "surface": "sleep",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "sorry",
+        "cefr": "A1",
+        "ipa": "/ˈsɑːri/",
+        "pos": "adj.",
+        "meaning_zh": "抱歉的",
+        "surface": "sorry",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "head",
+        "cefr": "A2",
+        "ipa": "/hed/",
+        "pos": "v.",
+        "meaning_zh": "朝某方向走",
+        "surface": "heading",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "finish",
+        "cefr": "A1",
+        "ipa": "/ˈfɪnɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "完成；吃完",
+        "surface": "finish",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "miso",
+        "cefr": "B2",
+        "ipa": "/ˈmiːsoʊ/",
+        "pos": "n.",
+        "meaning_zh": "味噌（这里指味噌汤）",
+        "surface": "miso",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "sure",
+        "cefr": "A1",
+        "ipa": "/ʃʊr/",
+        "pos": "adj.",
+        "meaning_zh": "确定的",
+        "surface": "sure",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "school",
+        "cefr": "A1",
+        "ipa": "/skuːl/",
+        "pos": "n.",
+        "meaning_zh": "学校",
+        "surface": "school",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "late",
+        "cefr": "A1",
+        "ipa": "/leɪt/",
+        "pos": "adj.",
+        "meaning_zh": "迟到的",
+        "surface": "late",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "nice",
+        "cefr": "A1",
+        "ipa": "/naɪs/",
+        "pos": "adj.",
+        "meaning_zh": "美好的",
+        "surface": "nice",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "strange",
+        "cefr": "A2",
+        "ipa": "/streɪndʒ/",
+        "pos": "adj.",
+        "meaning_zh": "奇怪的",
+        "surface": "strange",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "dream",
+        "cefr": "A1",
+        "ipa": "/driːm/",
+        "pos": "n.",
+        "meaning_zh": "梦",
+        "surface": "dream",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "get",
+        "cefr": "A1",
+        "ipa": "/ɡet/",
+        "pos": "v.",
+        "meaning_zh": "得到",
+        "surface": "get",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "second",
+        "cefr": "A1",
+        "ipa": "/ˈsekənd/",
+        "pos": "n.",
+        "meaning_zh": "秒；片刻",
+        "surface": "second",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "believe",
+        "cefr": "A1",
+        "ipa": "/bɪˈliːv/",
+        "pos": "v.",
+        "meaning_zh": "相信",
+        "surface": "believe",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "noon",
+        "cefr": "A2",
+        "ipa": "/nuːn/",
+        "pos": "n.",
+        "meaning_zh": "中午",
+        "surface": "noon",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "grab",
+        "cefr": "A2",
+        "ipa": "/ɡræb/",
+        "pos": "v.",
+        "meaning_zh": "随意吃；快速拿取",
+        "surface": "grab",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "lunch",
+        "cefr": "A1",
+        "ipa": "/lʌntʃ/",
+        "pos": "n.",
+        "meaning_zh": "午餐",
+        "surface": "lunch",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "ignore",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈnɔːr/",
+        "pos": "v.",
+        "meaning_zh": "忽视",
+        "surface": "ignored",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "text",
+        "cefr": "A2",
+        "ipa": "/tekst/",
+        "pos": "n.",
+        "meaning_zh": "短信",
+        "surface": "text",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "mister",
+        "cefr": "A2",
+        "ipa": "/ˈmɪstər/",
+        "pos": "n.",
+        "meaning_zh": "先生",
+        "surface": "mister",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "far",
+        "cefr": "A1",
+        "ipa": "/fɑːr/",
+        "pos": "adv.",
+        "meaning_zh": "远；程度深",
+        "surface": "far",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "lost",
+        "cefr": "A2",
+        "ipa": "/lɔːst/",
+        "pos": "adj.",
+        "meaning_zh": "迷路的",
+        "surface": "lost",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "wind",
+        "cefr": "B2",
+        "ipa": "/waɪnd/",
+        "pos": "v.",
+        "meaning_zh": "最终处于（wind up）",
+        "surface": "wind",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "way",
+        "cefr": "A1",
+        "ipa": "/weɪ/",
+        "pos": "n.",
+        "meaning_zh": "路",
+        "surface": "way",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "gal",
+        "cefr": "B2",
+        "ipa": "/ɡæl/",
+        "pos": "n.",
+        "meaning_zh": "女孩（非正式）",
+        "surface": "gal",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "guy",
+        "cefr": "A2",
+        "ipa": "/ɡaɪ/",
+        "pos": "n.",
+        "meaning_zh": "男孩；家伙",
+        "surface": "guy",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "fun",
+        "cefr": "A1",
+        "ipa": "/fʌn/",
+        "pos": "n.",
+        "meaning_zh": "乐趣",
+        "surface": "fun",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "festival",
+        "cefr": "A2",
+        "ipa": "/ˈfestəvəl/",
+        "pos": "n.",
+        "meaning_zh": "节日",
+        "surface": "festival",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "live",
+        "cefr": "A1",
+        "ipa": "/lɪv/",
+        "pos": "v.",
+        "meaning_zh": "居住",
+        "surface": "living",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "sound",
+        "cefr": "A2",
+        "ipa": "/saʊnd/",
+        "pos": "v.",
+        "meaning_zh": "听起来",
+        "surface": "sound",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "funny",
+        "cefr": "A1",
+        "ipa": "/ˈfʌni/",
+        "pos": "adj.",
+        "meaning_zh": "奇怪的；好笑的",
+        "surface": "funny",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "seriously",
+        "cefr": "A2",
+        "ipa": "/ˈsɪriəsli/",
+        "pos": "adv.",
+        "meaning_zh": "认真地；真的？",
+        "surface": "seriously",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "share",
+        "cefr": "A1",
+        "ipa": "/ʃer/",
+        "pos": "v.",
+        "meaning_zh": "分享",
+        "surface": "share",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "something",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmθɪŋ/",
+        "pos": "pron.",
+        "meaning_zh": "某物",
+        "surface": "something",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "croquette",
+        "cefr": "C1",
+        "ipa": "/kroʊˈket/",
+        "pos": "n.",
+        "meaning_zh": "炸丸子；可乐饼",
+        "surface": "croquette",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "egg",
+        "cefr": "A1",
+        "ipa": "/eɡ/",
+        "pos": "n.",
+        "meaning_zh": "鸡蛋",
+        "surface": "egg",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "sandwich",
+        "cefr": "A1",
+        "ipa": "/ˈsænwɪtʃ/",
+        "pos": "n.",
+        "meaning_zh": "三明治",
+        "surface": "sandwich",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "thank",
+        "cefr": "A1",
+        "ipa": "/θæŋk/",
+        "pos": "v.",
+        "meaning_zh": "感谢",
+        "surface": "thank",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "hit",
+        "cefr": "B1",
+        "ipa": "/hɪt/",
+        "pos": "v.",
+        "meaning_zh": "去（口语）",
+        "surface": "hit",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "cafe",
+        "cefr": "A1",
+        "ipa": "/kæˈfeɪ/",
+        "pos": "n.",
+        "meaning_zh": "咖啡馆",
+        "surface": "cafe",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "later",
+        "cefr": "A1",
+        "ipa": "/ˈleɪtər/",
+        "pos": "adv.",
+        "meaning_zh": "稍后",
+        "surface": "later",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "your turn to cook",
+        "school_level": "小学",
+        "surface": "your turn to cook breakfast",
+        "explanation_zh": "轮到你做早餐。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "sleep in",
+        "school_level": "初中",
+        "surface": "Did you sleep in?",
+        "explanation_zh": "你睡过头了吗？",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "head out",
+        "school_level": "初中",
+        "surface": "I'm heading out.",
+        "explanation_zh": "我出门了。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "make sure",
+        "school_level": "初中",
+        "surface": "Make sure that you go to school",
+        "explanation_zh": "确保去学校。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "even if",
+        "school_level": "高中",
+        "surface": "even if you're late",
+        "explanation_zh": "即使迟到。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "see ya",
+        "school_level": "小学",
+        "surface": "See ya.",
+        "explanation_zh": "再见，see you的口语形式。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "have a nice day",
+        "school_level": "小学",
+        "surface": "Have a nice day.",
+        "explanation_zh": "祝你今天愉快。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "what a strange dream",
+        "school_level": "小学",
+        "surface": "What a strange dream.",
+        "explanation_zh": "多奇怪的梦啊。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "where did you get",
+        "school_level": "小学",
+        "surface": "Where did you get this?",
+        "explanation_zh": "你从哪儿得到的？",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "at noon",
+        "school_level": "小学",
+        "surface": "at noon",
+        "explanation_zh": "中午。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "come on",
+        "school_level": "小学",
+        "surface": "Come on",
+        "explanation_zh": "来吧。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "grab lunch",
+        "school_level": "初中",
+        "surface": "let's grab lunch",
+        "explanation_zh": "一起简单吃点午饭。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "ignore my text",
+        "school_level": "初中",
+        "surface": "ignored my text",
+        "explanation_zh": "没理我的短信。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "go that far",
+        "school_level": "初中",
+        "surface": "go that far",
+        "explanation_zh": "做到那种程度。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "get lost",
+        "school_level": "小学",
+        "surface": "You got lost.",
+        "explanation_zh": "你迷路了。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "wait a second",
+        "school_level": "小学",
+        "surface": "Wait a second.",
+        "explanation_zh": "等一下。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "wind up doing",
+        "school_level": "高中",
+        "surface": "wind up getting lost",
+        "explanation_zh": "最终迷路了。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "on the way to",
+        "school_level": "初中",
+        "surface": "on the way to school",
+        "explanation_zh": "在去学校的路上。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "I mean",
+        "school_level": "小学",
+        "surface": "I mean, a guy.",
+        "explanation_zh": "我是说……，用于自我纠正。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "have fun",
+        "school_level": "小学",
+        "surface": "have fun",
+        "explanation_zh": "玩得开心。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "sound funny",
+        "school_level": "小学",
+        "surface": "you sound funny",
+        "explanation_zh": "你听起来怪怪的。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "what is up with",
+        "school_level": "初中",
+        "surface": "What is up with you?",
+        "explanation_zh": "你怎么了？",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "share something",
+        "school_level": "小学",
+        "surface": "We could share something.",
+        "explanation_zh": "我们可以一起分享些食物。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "wanna hit the cafe",
+        "school_level": "高中",
+        "surface": "Wanna hit the cafe later?",
+        "explanation_zh": "稍后想去咖啡馆吗？wanna=want to。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "you in",
+        "school_level": "初中",
+        "surface": "You in, Taki?",
+        "explanation_zh": "你要参加吗？口语省略Are。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "it is one’s turn to",
+        "school_level": "初中",
+        "surface": "It was your turn to cook breakfast, wasn't it?",
+        "explanation_zh": "it was your turn to do表示轮到某人做。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "反意疑问句",
+        "school_level": "初中",
+        "surface": "wasn't it?",
+        "explanation_zh": "肯定陈述后接否定疑问以确认。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "did一般过去时问句",
+        "school_level": "小学",
+        "surface": "Did you sleep in?",
+        "explanation_zh": "Did+主语+动词原形。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "现在进行时表即将动作",
+        "school_level": "初中",
+        "surface": "I'm heading out.",
+        "explanation_zh": "be+doing表示马上开始的动作。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "祈使句",
+        "school_level": "小学",
+        "surface": "Finish the Miso.",
+        "explanation_zh": "动词原形开头。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "that宾语从句",
+        "school_level": "初中",
+        "surface": "Make sure that you go to school",
+        "explanation_zh": "that引出make sure的内容。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "even if让步从句",
+        "school_level": "高中",
+        "surface": "even if you're late",
+        "explanation_zh": "即使……仍然……。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "祝愿用祈使形式",
+        "school_level": "小学",
+        "surface": "Have a nice day.",
+        "explanation_zh": "have+名词短语表示祝愿。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "what感叹句",
+        "school_level": "初中",
+        "surface": "What a strange dream.",
+        "explanation_zh": "What+a+形容词+名词。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "from介词",
+        "school_level": "小学",
+        "surface": "It's from Tsukasa?",
+        "explanation_zh": "from表示来源，口语陈述句升调询问。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "where特殊疑问句",
+        "school_level": "小学",
+        "surface": "Where did you get this?",
+        "explanation_zh": "where+did+主语+动词原形。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "省略主语及that",
+        "school_level": "初中",
+        "surface": "Can't believe he got in at noon.",
+        "explanation_zh": "口语省略I，believe后省略that。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "let’s建议句",
+        "school_level": "小学",
+        "surface": "let's grab lunch",
+        "explanation_zh": "Let’s+动词原形。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "too句末",
+        "school_level": "小学",
+        "surface": "You ignored my text, too.",
+        "explanation_zh": "too表示也。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "don’t have to",
+        "school_level": "初中",
+        "surface": "You don't have to go that far.",
+        "explanation_zh": "不必做某事，不同于禁止。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "get加形容词",
+        "school_level": "初中",
+        "surface": "You got lost.",
+        "explanation_zh": "get+形容词表示状态变化。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "wind up动名词",
+        "school_level": "高中",
+        "surface": "wind up getting lost",
+        "explanation_zh": "wind up后用动名词。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "want to不定式",
+        "school_level": "小学",
+        "surface": "guys just want to have fun",
+        "explanation_zh": "want to+动词原形。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "when时间状语从句",
+        "school_level": "初中",
+        "surface": "when you're living in Tokyo",
+        "explanation_zh": "when引出时间情境。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "sound系动词",
+        "school_level": "初中",
+        "surface": "you sound funny",
+        "explanation_zh": "sound后接形容词作表语。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "could提议",
+        "school_level": "初中",
+        "surface": "We could share something.",
+        "explanation_zh": "could在此用于语气委婉的提议。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "省略主语和助动词",
+        "school_level": "初中",
+        "surface": "Wanna hit the cafe later?",
+        "explanation_zh": "口语省略Do you，wanna为want to。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "be动词省略",
+        "school_level": "初中",
+        "surface": "You in, Taki?",
+        "explanation_zh": "口语省略Are。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      }
+    ]
+  }
+}
