@@ -1,0 +1,2636 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "5c5eb81bda5a090d0c0fae6ea328ca64e29806f9a0bae47562a1e9281274b8b0",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p126",
+  "source_sha256": "e1ababc9015cf0b0a44d6ba44915933a1e6ff5d95b672072cf1190e4ddd555d1",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "5c5eb81bda5a090d0c0fae6ea328ca64e29806f9a0bae47562a1e9281274b8b0",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p126",
+      "title_zh": "我们为什么会排气？",
+      "title_en": "Why do we pass gas?",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 298,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=126",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 126
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/vqjpvbjb.json",
+        "sha256": "c87f3558dd2dd8faf286fabd60190a1e2f7afc591e10805985468d5e45ebf390",
+        "count": 70
+      },
+      "zh": {
+        "url": "https://u.pone.rs/nhzcfkvx.json",
+        "sha256": "d45480f355c78ff06547ae57b95e96342cee51624e816feac432949d0f55c807",
+        "count": 70
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "我们为什么会排气？",
+  "title_en": "Why do we pass gas?",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 126,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户提供原始双语字幕，BV1Gf4y1y7wc P126 CID281052995，2014-08-25，EN70/ZH70，8处译文校订。NIDDK https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes 核实普通消化产气、菌群和碳水消化机制；旧视频中的数值、饮食建议及“产气表明健康”不应当作普遍诊断或饮食建议，V3显式说明。无需按视频自行改变饮食；仅讲英语及基础生理，不考旧数值、病因推断或细菌实验。",
+  "words": [
+    {
+      "lemma": "gas",
+      "cefr": "A2",
+      "ipa": "/ɡæs/",
+      "pos": "n.",
+      "meaning_zh": "气体",
+      "surface": "gas",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "phenomenon",
+      "cefr": "B2",
+      "ipa": "/fəˈnɑːmɪnən/",
+      "pos": "n.",
+      "meaning_zh": "现象",
+      "surface": "phenomenon",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "bacteria",
+      "cefr": "B2",
+      "ipa": "/bækˈtɪriə/",
+      "pos": "n.",
+      "meaning_zh": "细菌（复数）",
+      "surface": "bacteria",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00007"
+    },
+    {
+      "lemma": "digest",
+      "cefr": "B1",
+      "ipa": "/daɪˈdʒest/",
+      "pos": "v.",
+      "meaning_zh": "消化",
+      "surface": "digest",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00008"
+    },
+    {
+      "lemma": "provide",
+      "cefr": "A2",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v.",
+      "meaning_zh": "提供",
+      "surface": "provide",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00011"
+    },
+    {
+      "lemma": "energy",
+      "cefr": "A2",
+      "ipa": "/ˈenərdʒi/",
+      "pos": "n.",
+      "meaning_zh": "能量",
+      "surface": "energy",
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00012"
+    },
+    {
+      "lemma": "nutrition",
+      "cefr": "B2",
+      "ipa": "/nuˈtrɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "营养",
+      "surface": "nutrition",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00017"
+    },
+    {
+      "lemma": "carbohydrate",
+      "cefr": "B2",
+      "ipa": "/ˌkɑːrboʊˈhaɪdreɪt/",
+      "pos": "n.",
+      "meaning_zh": "碳水化合物",
+      "surface": "carbohydrates",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00018"
+    },
+    {
+      "lemma": "interaction",
+      "cefr": "B2",
+      "ipa": "/ˌɪntərˈækʃən/",
+      "pos": "n.",
+      "meaning_zh": "相互作用",
+      "surface": "interaction",
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00055"
+    },
+    {
+      "lemma": "vary",
+      "cefr": "B1",
+      "ipa": "/ˈveri/",
+      "pos": "v.",
+      "meaning_zh": "变化",
+      "surface": "vary",
+      "cue_ids": [
+        "cue_00044"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00044"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "is produced by 是 be + 过去分词。",
+      "cue_ids": [
+        "cue_00007"
+      ]
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "can 后接动词原形。",
+      "cue_ids": [
+        "cue_00068"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个英语词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "各词均来自实际字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "gas",
+          "zh": "气体"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "phenomenon",
+          "zh": "现象"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "bacteria",
+          "zh": "细菌（复数）"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "digest",
+          "zh": "消化"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "Where does much of the gas in the digestive tract come from?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bacteria in the intestines."
+        },
+        {
+          "id": "B",
+          "text": "The hair."
+        },
+        {
+          "id": "C",
+          "text": "The bones."
+        },
+        {
+          "id": "D",
+          "text": "The eyes."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "字幕介绍肠道细菌参与产气的基本生理过程。",
+      "word_ids": [
+        "w01",
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00007",
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "meaning_mcq",
+      "prompt": "What do humans provide for gut bacteria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Light and shoes."
+        },
+        {
+          "id": "B",
+          "text": "A place to stay and food."
+        },
+        {
+          "id": "C",
+          "text": "A road and a car."
+        },
+        {
+          "id": "D",
+          "text": "A book and a pen."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "本片用共生关系介绍栖息地和食物。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q04",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词，选择中文意思。",
+      "options": [
+        {
+          "id": "A",
+          "text": "时间"
+        },
+        {
+          "id": "B",
+          "text": "形状"
+        },
+        {
+          "id": "C",
+          "text": "营养"
+        },
+        {
+          "id": "D",
+          "text": "声音"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "nutrition 表营养。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "nutrition",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "energy"
+        },
+        {
+          "id": "B",
+          "text": "enemy"
+        },
+        {
+          "id": "C",
+          "text": "entry"
+        },
+        {
+          "id": "D",
+          "text": "every"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "energy 表能量。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "In exchange, they help us extract energy from our food,",
+        "answer": "energy",
+        "start_char": 34,
+        "end_char": 40
+      },
+      "clip": {
+        "start_ms": 50980,
+        "end_ms": 54540
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "Gas is ___ by bacteria in our intestines.",
+      "options": [
+        {
+          "id": "A",
+          "text": "produce"
+        },
+        {
+          "id": "B",
+          "text": "producing"
+        },
+        {
+          "id": "C",
+          "text": "produced"
+        },
+        {
+          "id": "D",
+          "text": "produces"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "is + 过去分词构成被动语态。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "The amount and type can vary. 中 can 后的 vary 使用什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "过去分词"
+        },
+        {
+          "id": "B",
+          "text": "原形"
+        },
+        {
+          "id": "C",
+          "text": "现在分词"
+        },
+        {
+          "id": "D",
+          "text": "过去式"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "情态动词 can 后用原形。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“in exchange” 的含义是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "作为交换"
+        },
+        {
+          "id": "B",
+          "text": "在晚上"
+        },
+        {
+          "id": "C",
+          "text": "偶然"
+        },
+        {
+          "id": "D",
+          "text": "单独"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "in exchange 表示作为交换。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "Which word means 相互作用?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Energy."
+        },
+        {
+          "id": "B",
+          "text": "Nutrition."
+        },
+        {
+          "id": "C",
+          "text": "Interaction."
+        },
+        {
+          "id": "D",
+          "text": "Gas."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "interaction 表相互作用。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00055"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读表示消化的动词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "digest 表消化。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "digest",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "digest",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "digest 的中文意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "消化"
+        },
+        {
+          "id": "B",
+          "text": "忘记"
+        },
+        {
+          "id": "C",
+          "text": "跳跃"
+        },
+        {
+          "id": "D",
+          "text": "倾听"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "digest 表消化。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "flatulence",
+        "cefr": "C2",
+        "ipa": "/ˈflætʃələns/",
+        "pos": "n.",
+        "meaning_zh": "肠道排气；胀气",
+        "surface": "Flatulence",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "pass",
+        "cefr": "A1",
+        "ipa": "/pæs/",
+        "pos": "v.",
+        "meaning_zh": "排出",
+        "surface": "passing",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "gas",
+        "cefr": "A2",
+        "ipa": "/ɡæs/",
+        "pos": "n.",
+        "meaning_zh": "气体",
+        "surface": "gas",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "normal",
+        "cefr": "A2",
+        "ipa": "/ˈnɔːrməl/",
+        "pos": "adj.",
+        "meaning_zh": "正常的",
+        "surface": "normal",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "daily",
+        "cefr": "A2",
+        "ipa": "/ˈdeɪli/",
+        "pos": "adj.",
+        "meaning_zh": "每天的",
+        "surface": "daily",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "phenomenon",
+        "cefr": "B2",
+        "ipa": "/fəˈnɑːmɪnən/",
+        "pos": "n.",
+        "meaning_zh": "现象",
+        "surface": "phenomenon",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "individual",
+        "cefr": "B1",
+        "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+        "pos": "n.",
+        "meaning_zh": "个体",
+        "surface": "individuals",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "include",
+        "cefr": "A2",
+        "ipa": "/ɪnˈkluːd/",
+        "pos": "v.",
+        "meaning_zh": "包括",
+        "surface": "includes",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "milliliter",
+        "cefr": "B2",
+        "ipa": "/ˈmɪlɪˌliːtər/",
+        "pos": "n.",
+        "meaning_zh": "毫升",
+        "surface": "milliliters",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "bodily",
+        "cefr": "C1",
+        "ipa": "/ˈbɑːdɪli/",
+        "pos": "adj.",
+        "meaning_zh": "身体的",
+        "surface": "bodily",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "proportion",
+        "cefr": "B2",
+        "ipa": "/prəˈpɔːrʃən/",
+        "pos": "n.",
+        "meaning_zh": "比例；部分",
+        "surface": "proportion",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "ingest",
+        "cefr": "C1",
+        "ipa": "/ɪnˈdʒest/",
+        "pos": "v.",
+        "meaning_zh": "摄入",
+        "surface": "ingesting",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "majority",
+        "cefr": "B2",
+        "ipa": "/məˈdʒɔːrəti/",
+        "pos": "n.",
+        "meaning_zh": "大多数",
+        "surface": "majority",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "produce",
+        "cefr": "A2",
+        "ipa": "/prəˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "产生",
+        "surface": "produced",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "bacteria",
+        "cefr": "B2",
+        "ipa": "/bækˈtɪriə/",
+        "pos": "n.",
+        "meaning_zh": "细菌（复数）",
+        "surface": "bacteria",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "intestine",
+        "cefr": "B2",
+        "ipa": "/ɪnˈtestɪn/",
+        "pos": "n.",
+        "meaning_zh": "肠道",
+        "surface": "intestines",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "digest",
+        "cefr": "B1",
+        "ipa": "/daɪˈdʒest/",
+        "pos": "v.",
+        "meaning_zh": "消化",
+        "surface": "digest",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "trillion",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪljən/",
+        "pos": "n.",
+        "meaning_zh": "万亿",
+        "surface": "trillions",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "symbiotic",
+        "cefr": "C1",
+        "ipa": "/ˌsɪmbaɪˈɑːtɪk/",
+        "pos": "adj.",
+        "meaning_zh": "共生的",
+        "surface": "symbiotic",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "relationship",
+        "cefr": "A2",
+        "ipa": "/rɪˈleɪʃənʃɪp/",
+        "pos": "n.",
+        "meaning_zh": "关系",
+        "surface": "relationship",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "provide",
+        "cefr": "A2",
+        "ipa": "/prəˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "提供",
+        "surface": "provide",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "safe",
+        "cefr": "A1",
+        "ipa": "/seɪf/",
+        "pos": "adj.",
+        "meaning_zh": "安全的",
+        "surface": "safe",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "exchange",
+        "cefr": "B1",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "交换",
+        "surface": "exchange",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "extract",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstrækt/",
+        "pos": "v.",
+        "meaning_zh": "提取",
+        "surface": "extract",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "energy",
+        "cefr": "A2",
+        "ipa": "/ˈenərdʒi/",
+        "pos": "n.",
+        "meaning_zh": "能量",
+        "surface": "energy",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "vitamin",
+        "cefr": "B1",
+        "ipa": "/ˈvaɪtəmɪn/",
+        "pos": "n.",
+        "meaning_zh": "维生素",
+        "surface": "vitamins",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "boost",
+        "cefr": "B2",
+        "ipa": "/buːst/",
+        "pos": "v.",
+        "meaning_zh": "增强",
+        "surface": "boost",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "immune",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːn/",
+        "pos": "adj.",
+        "meaning_zh": "免疫的",
+        "surface": "immune",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "gastrointestinal",
+        "cefr": "C2",
+        "ipa": "/ˌɡæstroʊɪnˈtestɪnəl/",
+        "pos": "adj.",
+        "meaning_zh": "胃肠的",
+        "surface": "gastrointestinal",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "barrier",
+        "cefr": "B2",
+        "ipa": "/ˈbæriər/",
+        "pos": "n.",
+        "meaning_zh": "屏障",
+        "surface": "barrier",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "function",
+        "cefr": "B1",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "n.",
+        "meaning_zh": "功能",
+        "surface": "function",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "motility",
+        "cefr": "C2",
+        "ipa": "/moʊˈtɪləti/",
+        "pos": "n.",
+        "meaning_zh": "运动性；蠕动能力",
+        "surface": "motility",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "development",
+        "cefr": "B1",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "meaning_zh": "发展",
+        "surface": "development",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "various",
+        "cefr": "B1",
+        "ipa": "/ˈveriəs/",
+        "pos": "adj.",
+        "meaning_zh": "各种各样的",
+        "surface": "various",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "organ",
+        "cefr": "B2",
+        "ipa": "/ˈɔːrɡən/",
+        "pos": "n.",
+        "meaning_zh": "器官",
+        "surface": "organ",
+        "cue_ids": [
+          "cue_00014",
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "clearly",
+        "cefr": "A2",
+        "ipa": "/ˈklɪrli/",
+        "pos": "adv.",
+        "meaning_zh": "显然",
+        "surface": "Clearly",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "gut",
+        "cefr": "B2",
+        "ipa": "/ɡʌt/",
+        "pos": "n.",
+        "meaning_zh": "肠道",
+        "surface": "Gut",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "nutrition",
+        "cefr": "B2",
+        "ipa": "/nuˈtrɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "营养",
+        "surface": "nutrition",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "primarily",
+        "cefr": "B2",
+        "ipa": "/praɪˈmerəli/",
+        "pos": "adv.",
+        "meaning_zh": "主要地",
+        "surface": "primarily",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "undigested",
+        "cefr": "C1",
+        "ipa": "/ˌʌndaɪˈdʒestɪd/",
+        "pos": "adj.",
+        "meaning_zh": "未消化的",
+        "surface": "undigested",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "carbohydrate",
+        "cefr": "B2",
+        "ipa": "/ˌkɑːrboʊˈhaɪdreɪt/",
+        "pos": "n.",
+        "meaning_zh": "碳水化合物",
+        "surface": "carbohydrates",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "protein",
+        "cefr": "B1",
+        "ipa": "/ˈproʊtiːn/",
+        "pos": "n.",
+        "meaning_zh": "蛋白质",
+        "surface": "proteins",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "ferment",
+        "cefr": "C1",
+        "ipa": "/fərˈment/",
+        "pos": "v.",
+        "meaning_zh": "发酵",
+        "surface": "ferment",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "compound",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "pos": "n.",
+        "meaning_zh": "化合物",
+        "surface": "compounds",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "fatty acid",
+        "cefr": "C1",
+        "ipa": "/ˌfæti ˈæsɪd/",
+        "pos": "n.",
+        "meaning_zh": "脂肪酸",
+        "surface": "fatty acids",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "hydrogen",
+        "cefr": "B2",
+        "ipa": "/ˈhaɪdrədʒən/",
+        "pos": "n.",
+        "meaning_zh": "氢",
+        "surface": "Hydrogen",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "carbon dioxide",
+        "cefr": "B2",
+        "ipa": "/ˌkɑːrbən daɪˈɑːksaɪd/",
+        "pos": "n.",
+        "meaning_zh": "二氧化碳",
+        "surface": "carbon dioxide",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "gaseous",
+        "cefr": "C1",
+        "ipa": "/ˈɡæsiəs/",
+        "pos": "adj.",
+        "meaning_zh": "气态的",
+        "surface": "gaseous",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "bacterial",
+        "cefr": "C1",
+        "ipa": "/bækˈtɪriəl/",
+        "pos": "adj.",
+        "meaning_zh": "细菌的",
+        "surface": "bacterial",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "fermentation",
+        "cefr": "C1",
+        "ipa": "/ˌfɜːrmenˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "发酵",
+        "surface": "fermentation",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "odorless",
+        "cefr": "C1",
+        "ipa": "/ˈoʊdərləs/",
+        "pos": "adj.",
+        "meaning_zh": "无气味的",
+        "surface": "odorless",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "methane",
+        "cefr": "C1",
+        "ipa": "/ˈmeθeɪn/",
+        "pos": "n.",
+        "meaning_zh": "甲烷（自然产生的气体之一）",
+        "surface": "methane",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "specific",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "pos": "adj.",
+        "meaning_zh": "特定的",
+        "surface": "specific",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "microbe",
+        "cefr": "C1",
+        "ipa": "/ˈmaɪkroʊb/",
+        "pos": "n.",
+        "meaning_zh": "微生物",
+        "surface": "microbes",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "stink",
+        "cefr": "B2",
+        "ipa": "/stɪŋk/",
+        "pos": "v.",
+        "meaning_zh": "发臭",
+        "surface": "stinks",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "foul",
+        "cefr": "B2",
+        "ipa": "/faʊl/",
+        "pos": "adj.",
+        "meaning_zh": "难闻的",
+        "surface": "foul",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "volatile",
+        "cefr": "C1",
+        "ipa": "/ˈvɑːlətəl/",
+        "pos": "adj.",
+        "meaning_zh": "易挥发的",
+        "surface": "volatile",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "sulfur",
+        "cefr": "B2",
+        "ipa": "/ˈsʌlfər/",
+        "pos": "n.",
+        "meaning_zh": "硫",
+        "surface": "sulfur",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "constitute",
+        "cefr": "C1",
+        "ipa": "/ˈkɑːnstətuːt/",
+        "pos": "v.",
+        "meaning_zh": "构成",
+        "surface": "constitute",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "volume",
+        "cefr": "B2",
+        "ipa": "/ˈvɑːljuːm/",
+        "pos": "n.",
+        "meaning_zh": "体积",
+        "surface": "volume",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "ingestion",
+        "cefr": "C2",
+        "ipa": "/ɪnˈdʒestʃən/",
+        "pos": "n.",
+        "meaning_zh": "摄入",
+        "surface": "ingestion",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "amino acid",
+        "cefr": "C1",
+        "ipa": "/əˌmiːnoʊ ˈæsɪd/",
+        "pos": "n.",
+        "meaning_zh": "氨基酸",
+        "surface": "amino acids",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "diet",
+        "cefr": "A2",
+        "ipa": "/ˈdaɪət/",
+        "pos": "n.",
+        "meaning_zh": "饮食",
+        "surface": "diets",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "passage",
+        "cefr": "B2",
+        "ipa": "/ˈpæsɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "通过；排出",
+        "surface": "passage",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "indigestible",
+        "cefr": "C1",
+        "ipa": "/ˌɪndaɪˈdʒestəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "难消化的",
+        "surface": "indigestible",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "bean",
+        "cefr": "A1",
+        "ipa": "/biːn/",
+        "pos": "n.",
+        "meaning_zh": "豆",
+        "surface": "beans",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "lentil",
+        "cefr": "B2",
+        "ipa": "/ˈlentəl/",
+        "pos": "n.",
+        "meaning_zh": "扁豆",
+        "surface": "lentils",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "dairy",
+        "cefr": "B1",
+        "ipa": "/ˈderi/",
+        "pos": "adj.",
+        "meaning_zh": "乳制品的",
+        "surface": "dairy",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "onion",
+        "cefr": "A1",
+        "ipa": "/ˈʌnjən/",
+        "pos": "n.",
+        "meaning_zh": "洋葱",
+        "surface": "onions",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "garlic",
+        "cefr": "A2",
+        "ipa": "/ˈɡɑːrlɪk/",
+        "pos": "n.",
+        "meaning_zh": "大蒜",
+        "surface": "garlic",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "leek",
+        "cefr": "B2",
+        "ipa": "/liːk/",
+        "pos": "n.",
+        "meaning_zh": "韭葱",
+        "surface": "leeks",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "radish",
+        "cefr": "B2",
+        "ipa": "/ˈrædɪʃ/",
+        "pos": "n.",
+        "meaning_zh": "萝卜",
+        "surface": "radishes",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "potato",
+        "cefr": "A1",
+        "ipa": "/pəˈteɪtoʊ/",
+        "pos": "n.",
+        "meaning_zh": "土豆",
+        "surface": "potatoes",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "oats",
+        "cefr": "B1",
+        "ipa": "/oʊts/",
+        "pos": "n.",
+        "meaning_zh": "燕麦",
+        "surface": "oats",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "wheat",
+        "cefr": "A2",
+        "ipa": "/wiːt/",
+        "pos": "n.",
+        "meaning_zh": "小麦",
+        "surface": "wheat",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "cauliflower",
+        "cefr": "B2",
+        "ipa": "/ˈkɔːlɪflaʊər/",
+        "pos": "n.",
+        "meaning_zh": "菜花",
+        "surface": "cauliflower",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "broccoli",
+        "cefr": "A2",
+        "ipa": "/ˈbrɑːkəli/",
+        "pos": "n.",
+        "meaning_zh": "西兰花",
+        "surface": "broccoli",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "cabbage",
+        "cefr": "A2",
+        "ipa": "/ˈkæbɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "卷心菜",
+        "surface": "cabbage",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "enzyme",
+        "cefr": "B2",
+        "ipa": "/ˈenzaɪm/",
+        "pos": "n.",
+        "meaning_zh": "酶",
+        "surface": "enzymes",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "lack",
+        "cefr": "B1",
+        "ipa": "/læk/",
+        "pos": "v.",
+        "meaning_zh": "缺乏",
+        "surface": "lack",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "complex",
+        "cefr": "B1",
+        "ipa": "/kəmˈpleks/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的",
+        "surface": "complex",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "uncomfortable",
+        "cefr": "A2",
+        "ipa": "/ʌnˈkʌmftəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "不舒服的",
+        "surface": "uncomfortable",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "bloated",
+        "cefr": "C1",
+        "ipa": "/ˈbloʊtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "感觉腹胀的",
+        "surface": "bloated",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "distended",
+        "cefr": "C2",
+        "ipa": "/dɪˈstendɪd/",
+        "pos": "adj.",
+        "meaning_zh": "膨胀的",
+        "surface": "distended",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "indicate",
+        "cefr": "B1",
+        "ipa": "/ˈɪndɪkeɪt/",
+        "pos": "v.",
+        "meaning_zh": "表明（可能性，不等于诊断）",
+        "surface": "indicate",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "impaired",
+        "cefr": "C1",
+        "ipa": "/ɪmˈperd/",
+        "pos": "adj.",
+        "meaning_zh": "受损的；受阻的",
+        "surface": "impaired",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "blame",
+        "cefr": "B1",
+        "ipa": "/bleɪm/",
+        "pos": "v.",
+        "meaning_zh": "归咎于",
+        "surface": "blame",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "avoid",
+        "cefr": "A2",
+        "ipa": "/əˈvɔɪd/",
+        "pos": "v.",
+        "meaning_zh": "避免",
+        "surface": "avoid",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "starve",
+        "cefr": "B2",
+        "ipa": "/stɑːrv/",
+        "pos": "v.",
+        "meaning_zh": "使挨饿（此处为比喻）",
+        "surface": "starve",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "mucus",
+        "cefr": "C2",
+        "ipa": "/ˈmjuːkəs/",
+        "pos": "n.",
+        "meaning_zh": "黏液",
+        "surface": "mucus",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "lining",
+        "cefr": "B2",
+        "ipa": "/ˈlaɪnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "内层",
+        "surface": "lining",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "vary",
+        "cefr": "B1",
+        "ipa": "/ˈveri/",
+        "pos": "v.",
+        "meaning_zh": "变化",
+        "surface": "vary",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "example",
+        "cefr": "A1",
+        "ipa": "/ɪɡˈzæmpəl/",
+        "pos": "n.",
+        "meaning_zh": "例子",
+        "surface": "example",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "web",
+        "cefr": "B1",
+        "ipa": "/web/",
+        "pos": "n.",
+        "meaning_zh": "网状关系",
+        "surface": "web",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "intestinal",
+        "cefr": "C1",
+        "ipa": "/ɪnˈtestɪnəl/",
+        "pos": "adj.",
+        "meaning_zh": "肠道的",
+        "surface": "intestinal",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "flourish",
+        "cefr": "C1",
+        "ipa": "/ˈflɜːrɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "繁盛",
+        "surface": "flourish",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "consume",
+        "cefr": "B2",
+        "ipa": "/kənˈsuːm/",
+        "pos": "v.",
+        "meaning_zh": "消耗",
+        "surface": "consuming",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "interaction",
+        "cefr": "B2",
+        "ipa": "/ˌɪntərˈækʃən/",
+        "pos": "n.",
+        "meaning_zh": "相互作用",
+        "surface": "interaction",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "largely",
+        "cefr": "B2",
+        "ipa": "/ˈlɑːrdʒli/",
+        "pos": "adv.",
+        "meaning_zh": "在很大程度上",
+        "surface": "largely",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "determine",
+        "cefr": "B1",
+        "ipa": "/dɪˈtɜːrmɪn/",
+        "pos": "v.",
+        "meaning_zh": "决定",
+        "surface": "determines",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "amount",
+        "cefr": "A2",
+        "ipa": "/əˈmaʊnt/",
+        "pos": "n.",
+        "meaning_zh": "数量",
+        "surface": "amount",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "sign",
+        "cefr": "A2",
+        "ipa": "/saɪn/",
+        "pos": "n.",
+        "meaning_zh": "迹象（仅指正常生理活动之一，不能用于自行诊断）",
+        "surface": "sign",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "instance",
+        "cefr": "B2",
+        "ipa": "/ˈɪnstəns/",
+        "pos": "n.",
+        "meaning_zh": "情况",
+        "surface": "instances",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "abnormal",
+        "cefr": "B2",
+        "ipa": "/æbˈnɔːrməl/",
+        "pos": "adj.",
+        "meaning_zh": "异常的",
+        "surface": "abnormal",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "lactose intolerance",
+        "cefr": "C2",
+        "ipa": "/ˈlæktoʊs ɪnˈtɑːlərəns/",
+        "pos": "n.",
+        "meaning_zh": "乳糖不耐受",
+        "surface": "lactose intolerance",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "lactose",
+        "cefr": "C1",
+        "ipa": "/ˈlæktoʊs/",
+        "pos": "n.",
+        "meaning_zh": "乳糖",
+        "surface": "lactose",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "milk-derived",
+        "cefr": "C1",
+        "ipa": "/ˈmɪlk dɪˌraɪvd/",
+        "pos": "adj.",
+        "meaning_zh": "来源于牛奶的",
+        "surface": "milk-derived",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "entirely",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtaɪərli/",
+        "pos": "adv.",
+        "meaning_zh": "完全地",
+        "surface": "entirely",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "infection",
+        "cefr": "B2",
+        "ipa": "/ɪnˈfekʃən/",
+        "pos": "n.",
+        "meaning_zh": "感染",
+        "surface": "infection",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "cramping",
+        "cefr": "C1",
+        "ipa": "/ˈkræmpɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "痉挛；绞痛",
+        "surface": "cramping",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "natural",
+        "cefr": "A2",
+        "ipa": "/ˈnætʃərəl/",
+        "pos": "adj.",
+        "meaning_zh": "自然的",
+        "surface": "natural",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "healthy",
+        "cefr": "A1",
+        "ipa": "/ˈhelθi/",
+        "pos": "adj.",
+        "meaning_zh": "健康的",
+        "surface": "healthy",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "courtesy",
+        "cefr": "C1",
+        "ipa": "/ˈkɜːrtəsi/",
+        "pos": "n.",
+        "meaning_zh": "礼貌",
+        "surface": "courtesy",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "forgive",
+        "cefr": "A2",
+        "ipa": "/fərˈɡɪv/",
+        "pos": "v.",
+        "meaning_zh": "原谅",
+        "surface": "forgive",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "helpful",
+        "cefr": "A2",
+        "ipa": "/ˈhelpfəl/",
+        "pos": "adj.",
+        "meaning_zh": "有帮助的",
+        "surface": "helpful",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "pass gas",
+        "school_level": "初中",
+        "surface": "passing gas",
+        "explanation_zh": "排气，正常生理现象。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "anywhere from ... to ...",
+        "school_level": "高中",
+        "surface": "anywhere from 500-1500 milliliters",
+        "explanation_zh": "表范围；原视频数字仅作示例，个体差异大，不设为考点。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "come from",
+        "school_level": "小学",
+        "surface": "come from",
+        "explanation_zh": "来自。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "a small proportion",
+        "school_level": "初中",
+        "surface": "A small proportion",
+        "explanation_zh": "一小部分。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "the majority of",
+        "school_level": "初中",
+        "surface": "the majority of gas",
+        "explanation_zh": "大部分。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "be home to",
+        "school_level": "初中",
+        "surface": "is home to",
+        "explanation_zh": "是……的栖息地。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "trillions of",
+        "school_level": "拓展",
+        "surface": "trillions of bacteria",
+        "explanation_zh": "数万亿的细菌。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "symbiotic relationship",
+        "school_level": "拓展",
+        "surface": "a symbiotic relationship with us",
+        "explanation_zh": "与人类形成共生关系。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "provide someone with",
+        "school_level": "初中",
+        "surface": "provide them with a safe place",
+        "explanation_zh": "为某人提供。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "in exchange",
+        "school_level": "初中",
+        "surface": "In exchange",
+        "explanation_zh": "作为交换。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "extract something from",
+        "school_level": "高中",
+        "surface": "extract energy from our food",
+        "explanation_zh": "从食物中获取能量。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "immune system",
+        "school_level": "高中",
+        "surface": "immune system",
+        "explanation_zh": "免疫系统。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "play an important role in",
+        "school_level": "初中",
+        "surface": "play an important role in",
+        "explanation_zh": "在……中起重要作用。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "in our best interest",
+        "school_level": "高中",
+        "surface": "in our best interest",
+        "explanation_zh": "符合我们的利益。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "get nutrition from",
+        "school_level": "高中",
+        "surface": "get their nutrition primarily from",
+        "explanation_zh": "主要从……获取营养。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "such as",
+        "school_level": "小学",
+        "surface": "such as carbohydrates and proteins",
+        "explanation_zh": "例如。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "a wide range of",
+        "school_level": "初中",
+        "surface": "a wide range of compounds",
+        "explanation_zh": "多种多样的。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "of course",
+        "school_level": "小学",
+        "surface": "of course",
+        "explanation_zh": "当然。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "due to",
+        "school_level": "初中",
+        "surface": "due to specific microbes",
+        "explanation_zh": "由于。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "foul smell",
+        "school_level": "高中",
+        "surface": "foul smell",
+        "explanation_zh": "难闻的气味。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "less than",
+        "school_level": "小学",
+        "surface": "less than 1%",
+        "explanation_zh": "少于；原数字不作为个体诊断依据。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "after eating",
+        "school_level": "初中",
+        "surface": "after eating foods",
+        "explanation_zh": "吃完食物后。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "high amounts of",
+        "school_level": "高中",
+        "surface": "high amounts of indigestible carbohydrates",
+        "explanation_zh": "含量较高。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "take over",
+        "school_level": "初中",
+        "surface": "take over",
+        "explanation_zh": "接手；承担作用。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "lead to",
+        "school_level": "初中",
+        "surface": "leads to more gas",
+        "explanation_zh": "导致。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "than usual",
+        "school_level": "初中",
+        "surface": "more gas than usual",
+        "explanation_zh": "比平常多。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "blame something for something",
+        "school_level": "初中",
+        "surface": "blame certain foods for gas and bloating",
+        "explanation_zh": "将某事归咎于某物；不要把本片当作饮食处方，持续症状应由专业人员判断。NIDDK https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ]
+      },
+      {
+        "expression": "based on",
+        "school_level": "初中",
+        "surface": "based on what you eat",
+        "explanation_zh": "根据。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "for example",
+        "school_level": "小学",
+        "surface": "For example",
+        "explanation_zh": "例如。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "at the same time",
+        "school_level": "小学",
+        "surface": "At the same time",
+        "explanation_zh": "与此同时。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "use up",
+        "school_level": "初中",
+        "surface": "using up",
+        "explanation_zh": "用完；耗尽。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "a complex web",
+        "school_level": "高中",
+        "surface": "a complex web",
+        "explanation_zh": "复杂的网络。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "allow someone to do",
+        "school_level": "初中",
+        "surface": "allowing them to flourish",
+        "explanation_zh": "使得它们能够繁盛。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "at work",
+        "school_level": "初中",
+        "surface": "are at work",
+        "explanation_zh": "在起作用；正常产气本身不能证明胃肠健康。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "in some instances",
+        "school_level": "高中",
+        "surface": "in some instances",
+        "explanation_zh": "在某些情况下。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "expression": "break down",
+        "school_level": "初中",
+        "surface": "breaking down lactose",
+        "explanation_zh": "分解。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "be unable to",
+        "school_level": "初中",
+        "surface": "they're unable to digest lactose products",
+        "explanation_zh": "不能够。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "along with",
+        "school_level": "初中",
+        "surface": "along with increased flatulence",
+        "explanation_zh": "连同；伴随。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "as a natural result of",
+        "school_level": "高中",
+        "surface": "as a natural result of bacterial fermentation",
+        "explanation_zh": "作为细菌发酵的自然结果。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "vary based on",
+        "school_level": "高中",
+        "surface": "vary based on your diet",
+        "explanation_zh": "随饮食变化。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "social courtesy",
+        "school_level": "高中",
+        "surface": "social courtesy",
+        "explanation_zh": "社交礼貌。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "or表示同义说明",
+        "school_level": "初中",
+        "surface": "Flatulence, or passing gas",
+        "explanation_zh": "or 用于解释术语。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "一般现在时",
+        "school_level": "小学",
+        "surface": "is a normal daily phenomenon",
+        "explanation_zh": "表示一般事实。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "will表一般预测",
+        "school_level": "初中",
+        "surface": "will make",
+        "explanation_zh": "will + 原形。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "where特殊疑问",
+        "school_level": "小学",
+        "surface": "where does this bodily gas come from?",
+        "explanation_zh": "does 后用主语和动词原形。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "may表可能",
+        "school_level": "初中",
+        "surface": "may come from",
+        "explanation_zh": "may + 原形。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "被动语态",
+        "school_level": "初中",
+        "surface": "gas is produced by bacteria",
+        "explanation_zh": "be + 过去分词。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "which引导定语从句",
+        "school_level": "高中",
+        "surface": "food which we cannot",
+        "explanation_zh": "which修饰food；cannot 后省略 digest。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "现在分词作后置定语",
+        "school_level": "高中",
+        "surface": "living in a symbiotic relationship with us",
+        "explanation_zh": "living 修饰细菌。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "不定式作后置定语",
+        "school_level": "初中",
+        "surface": "a safe place to stay",
+        "explanation_zh": "to stay 修饰 place。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "provide+宾语+with",
+        "school_level": "初中",
+        "surface": "provide them with a safe place",
+        "explanation_zh": "及物动词搭配。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "help+宾语+动词原形",
+        "school_level": "初中",
+        "surface": "help us extract energy",
+        "explanation_zh": "help 后接宾语与动词原形。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "it作形式主语",
+        "school_level": "高中",
+        "surface": "it's in our best interest to keep these bacteria happy",
+        "explanation_zh": "真正的内容由不定式表达。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "keep+宾语+形容词",
+        "school_level": "初中",
+        "surface": "keep these bacteria happy",
+        "explanation_zh": "happy 作宾语补足语。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "非限制性定语从句",
+        "school_level": "高中",
+        "surface": "which come to the large intestine",
+        "explanation_zh": "which 提供补充信息。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "不定式表目的",
+        "school_level": "初中",
+        "surface": "to produce a wide range of compounds",
+        "explanation_zh": "说明作用。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "最高级",
+        "school_level": "初中",
+        "surface": "the most common gaseous products",
+        "explanation_zh": "most common 为最高级。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "形容词短语作后置定语",
+        "school_level": "高中",
+        "surface": "microbes present in their gut",
+        "explanation_zh": "present in ... 修饰 microbes。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "what作主语",
+        "school_level": "小学",
+        "surface": "what stinks?",
+        "explanation_zh": "what 是疑问句主语。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "however表示转折",
+        "school_level": "初中",
+        "surface": "These gases, however",
+        "explanation_zh": "however 作插入语表转折。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "现在分词后置定语",
+        "school_level": "高中",
+        "surface": "amino acids containing sulfur",
+        "explanation_zh": "containing 修饰 amino acids。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "which补充说明",
+        "school_level": "高中",
+        "surface": "which may explain",
+        "explanation_zh": "which 引出补充信息。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "介词after+动名词",
+        "school_level": "初中",
+        "surface": "after eating foods",
+        "explanation_zh": "after 后接动名词。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "so表结果",
+        "school_level": "初中",
+        "surface": "so the bacteria able to ferment complex carbohydrates take over",
+        "explanation_zh": "so 引出结果。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "比较级more than",
+        "school_level": "初中",
+        "surface": "more gas than usual",
+        "explanation_zh": "表示比平常更多。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "if条件状语从句",
+        "school_level": "初中",
+        "surface": "if you feel uncomfortable",
+        "explanation_zh": "if 表条件；不据此自诊。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "may表不确定",
+        "school_level": "初中",
+        "surface": "this may indicate",
+        "explanation_zh": "may 表可能，不等于确定。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "否定不定式",
+        "school_level": "初中",
+        "surface": "not to just blame certain foods for gas and bloating",
+        "explanation_zh": "not to + 原形表否定。",
+        "cue_ids": [
+          "cue_00040",
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "what引导宾语从句",
+        "school_level": "高中",
+        "surface": "what you eat",
+        "explanation_zh": "what 从句作介词 on 的宾语。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "while对比",
+        "school_level": "高中",
+        "surface": "while propionibacterium can produce",
+        "explanation_zh": "while 表对比。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "by+动名词表方式",
+        "school_level": "初中",
+        "surface": "by either directly consuming undigested food",
+        "explanation_zh": "by + 动名词表示方式。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "either...or...",
+        "school_level": "初中",
+        "surface": "either directly consuming undigested food, or using what other bacteria produce",
+        "explanation_zh": "either...or...连接两种并列方式。",
+        "cue_ids": [
+          "cue_00053",
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "过去分词作后置定语",
+        "school_level": "高中",
+        "surface": "type of gas produced",
+        "explanation_zh": "produced 修饰 gas。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "that同位语从句",
+        "school_level": "高中",
+        "surface": "a sign that your gut bacteria are at work",
+        "explanation_zh": "that 从句解释 sign 的内容。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "介词for+动名词",
+        "school_level": "初中",
+        "surface": "for breaking down lactose",
+        "explanation_zh": "for 后接动名词说明用途。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "名词同位语",
+        "school_level": "高中",
+        "surface": "a sugar present in milk and milk-derived products",
+        "explanation_zh": "补充解释 lactose。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "either...or...并列谓语",
+        "school_level": "初中",
+        "surface": "either lack it entirely, or have a reduced amount",
+        "explanation_zh": "并列两种状态。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "be unable to+原形",
+        "school_level": "初中",
+        "surface": "they're unable to digest lactose products",
+        "explanation_zh": "unable 后接不定式。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "can表可能性",
+        "school_level": "初中",
+        "surface": "can vary based on your diet",
+        "explanation_zh": "can 表可能。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "while+动名词",
+        "school_level": "高中",
+        "surface": "while passing gas",
+        "explanation_zh": "while 后省略同主语及 be。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "do强调祈使句",
+        "school_level": "高中",
+        "surface": "do try to forgive",
+        "explanation_zh": "do 加强语气。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "try to+不定式",
+        "school_level": "初中",
+        "surface": "They're only trying to be helpful",
+        "explanation_zh": "try to 表努力做。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      }
+    ]
+  }
+}
