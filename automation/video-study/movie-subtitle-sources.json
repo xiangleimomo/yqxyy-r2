@@ -1898,5 +1898,56 @@
     "en_count": 1547,
     "zh_count": 1547,
     "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb4935",
+    "episode_number": 1,
+    "segment_start_ms": 100978,
+    "segment_end_ms": 6970304,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-4935",
+    "course_id": "vs-tmdb-movie-4935-full-subtitle-source",
+    "task_id": "346364e489d1b8085f2fbe243a005ab22dd1f128b7463563a040003b66486813",
+    "source_sha256": "164f8cad253813caddc4b4c114f2a2cf297ec9d0d1fcef22e2ce9dc1d541f6bb",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "346364e489d1b8085f2fbe243a005ab22dd1f128b7463563a040003b66486813",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-4935-full-subtitle-source",
+        "title_zh": "哈尔的移动城堡",
+        "title_en": "Howls Moving Castle",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+        "duration_seconds": 6971,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-4935"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/eatlbpvm.json",
+          "sha256": "8661302fbf6ef60bc48cb91f590631e161e09a30e10ac361a6e5f735957b42ea",
+          "count": 1373
+        },
+        "zh": {
+          "url": "https://u.pone.rs/rqnwimka.json",
+          "sha256": "26a903a888a2f516a7f1a07c24ae118d99ff47019f2b99744f917c86e958d9b2",
+          "count": 1373
+        }
+      }
+    },
+    "en_count": 1373,
+    "zh_count": 1373,
+    "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
   }
 ]
