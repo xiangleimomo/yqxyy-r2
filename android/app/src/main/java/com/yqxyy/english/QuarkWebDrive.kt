@@ -39,6 +39,72 @@ internal class QuarkWebDrive(private val activity: Activity, private val scope: 
     private val bindings=mutableMapOf<String,Entry>()
     fun isVerified()=verified
     private var userAgent:String?=null
+    // Only the WebView owns persistent cookies. Local matching metadata is scoped
+    // to a salted fingerprint of the verified session and never contains raw credentials or media URLs.
+    private val prefs=activity.getSharedPreferences("quark_personal_index",android.content.Context.MODE_PRIVATE)
+    private var profileKey:String?=null
+    private var indexedFolder:String?=null
+    private var indexedAt=0L
+    private var index=emptyList<Entry>()
+    private fun invalidateIndex(){indexedFolder=null;indexedAt=0;index=emptyList()}
+    private fun clearProfile(){
+        selectedFolder=null;bindings.clear();profileKey=null;invalidateIndex()
+        prefs.edit().remove("profile").remove("folder").remove("bindings").apply()
+    }
+    private fun currentProfile():String? {
+        val session=cookies.getCookie("https://drive.quark.cn/1/clouddrive/file/sort")
+        if(session.isNullOrBlank())return null
+        val salt=prefs.getString("salt",null)?:java.util.UUID.randomUUID().toString().also{
+            prefs.edit().putString("salt",it).apply()
+        }
+        return QuarkSessionPolicy.fingerprint(salt,session)
+    }
+    private fun restoreProfile(){
+        val key=currentProfile()
+        selectedFolder=null;bindings.clear();invalidateIndex();profileKey=key
+        if(key==null||prefs.getString("profile",null)!=key){
+            prefs.edit().remove("profile").remove("folder").remove("bindings").apply()
+            return
+        }
+        val folder=prefs.getString("folder",null)
+        if(!QuarkSessionPolicy.validId(folder))return
+        selectedFolder=folder
+        val json=try{JSONObject(prefs.getString("bindings","{}")?:"{}")}catch(_:Exception){JSONObject()}
+        for(id in json.keys()){
+            if(bindings.size>=500)break
+            val item=json.optJSONObject(id)?:continue
+            val fid=item.optString("fid");val name=item.optString("name");val size=item.optLong("size",-1)
+            if(QuarkSessionPolicy.validId(fid)&&name.isNotBlank()&&name.length<=512&&size>0)
+                bindings[id]=Entry(fid,name,size,false)
+        }
+    }
+    private fun remember(){
+        val key=currentProfile()
+        if(key==null || profileKey!=key){clearProfile();return}
+        val folder=selectedFolder?:return
+        val json=JSONObject()
+        bindings.entries.take(500).forEach{(id,e)->
+            if(e.size>0)json.put(id,JSONObject().put("fid",e.id).put("name",e.name).put("size",e.size))
+        }
+        prefs.edit().putString("profile",key).putString("folder",folder).putString("bindings",json.toString()).apply()
+    }
+    fun resumeOrLogin(onCancel:()->Unit,onVerified:()->Unit){
+        close()
+        userAgent=android.webkit.WebSettings.getDefaultUserAgent(activity)
+        scanJob=scope.launch{
+            try{
+                if(currentProfile()==null)error("No stored first-party session")
+                withContext(Dispatchers.IO){list("0",1)}
+                restoreProfile()
+                verified=true
+                onVerified()
+            }catch(e:CancellationException){throw e}catch(_:Exception){
+                verified=false
+                login(onCancel,onVerified)
+            }
+        }
+    }
+
 
     internal fun quark(host:String)=host=="quark.cn"||host.endsWith(".quark.cn")
     private fun official(url:Uri)=url.scheme=="https"&&url.host?.let(::quark)==true&&url.userInfo==null
@@ -52,7 +118,7 @@ internal class QuarkWebDrive(private val activity: Activity, private val scope: 
     fun close(){scanJob?.cancel();dialog?.dismiss();dialog=null;disposeLogin()}
 
     fun login(onCancel:()->Unit,onVerified:()->Unit) {
-        close();verified=false;selectedFolder=null;bindings.clear()
+        close();verified=false;clearProfile()
         val root=LinearLayout(activity).apply{orientation=LinearLayout.VERTICAL}
         val status=TextView(activity).apply{
             text="请在夸克官方网站完成登录，再点下方验证。"
@@ -95,7 +161,7 @@ internal class QuarkWebDrive(private val activity: Activity, private val scope: 
                     try{
                         withContext(Dispatchers.IO){list("0",1)}
                         if(!d.isShowing)return@launch
-                        selectedFolder=null;bindings.clear();verified=true;d.dismiss();onVerified()
+                        profileKey=currentProfile();verified=true;d.dismiss();onVerified()
                     }catch(e:CancellationException){throw e}catch(_:Exception){
                         if(d.isShowing){
                             status.text="未验证成功。请先完成官网登录；如果仍失败，可能是网站不开放此会话的目录读取。"
@@ -177,22 +243,32 @@ internal class QuarkWebDrive(private val activity: Activity, private val scope: 
         fun match(folder:String){
             scanJob=scope.launch{
                 try{
-                    val files=withContext(Dispatchers.IO){collect(folder)}
+                    val fresh=QuarkSessionPolicy.cacheFresh(indexedFolder,folder,indexedAt,android.os.SystemClock.elapsedRealtime())
+                    val files=if(fresh)index else withContext(Dispatchers.IO){collect(folder)}.also{
+                        indexedFolder=folder;indexedAt=android.os.SystemClock.elapsedRealtime();index=it
+                    }
                     val saved=bindings[target.id]
                     val cached=files.firstOrNull{it==saved&&it.size>0}
-                    if(cached!=null){val result=withContext(Dispatchers.IO){resolve(cached)};onPlay(result);return@launch}
+                    if(cached!=null){
+                        try{
+                            val result=withContext(Dispatchers.IO){resolve(cached)}
+                            remember();onPlay(result);return@launch
+                        }catch(e:CancellationException){throw e}catch(_:Exception){
+                            bindings.remove(target.id);invalidateIndex();remember();onError();return@launch
+                        }
+                    }
+                    if(files.isEmpty()){invalidateIndex();onError();return@launch}
                     val ranked=files.filter{QuarkPersonalDrive.score(target,it.name)>0}
                         .sortedByDescending{QuarkPersonalDrive.score(target,it.name)}
                     val rows=ranked.ifEmpty{files}.take(120)
+                    if(ranked.isEmpty()&&fresh){invalidateIndex();match(folder);return@launch}
                     if(rows.isEmpty()){onError();return@launch}
                     var picked=0
                     dialog=AlertDialog.Builder(activity).setTitle("确认同版本视频")
                         .setSingleChoiceItems(rows.map{it.name}.toTypedArray(),0){_,i->picked=i}
                         .setPositiveButton("播放"){_,_->
-                            selectedFolder=folder
-                            bindings[target.id]=rows[picked]
                             scanJob=scope.launch{
-                                try{val result=withContext(Dispatchers.IO){resolve(rows[picked])};onPlay(result)}
+                                try{val result=withContext(Dispatchers.IO){resolve(rows[picked])};selectedFolder=folder;bindings[target.id]=rows[picked];remember();onPlay(result)}
                                 catch(e:CancellationException){throw e}catch(_:Exception){onError()}
                             }
                         }.setNegativeButton("取消"){_,_->onCancel()}.setOnCancelListener{onCancel()}.show()
@@ -210,6 +286,7 @@ internal class QuarkWebDrive(private val activity: Activity, private val scope: 
                 }catch(e:CancellationException){throw e}catch(_:Exception){onError()}
             }
         }
+        if(profileKey!=currentProfile())restoreProfile()
         selectedFolder?.let{match(it);return}
         browse("0")
     }

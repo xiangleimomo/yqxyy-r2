@@ -39,7 +39,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     private val quarkDrive = QuarkPersonalDrive(activity)
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private val quarkWeb = QuarkWebDrive(activity,scope)
-    private var quarkMethod: String? = null
+    private val quarkConnectionPrefs=activity.getSharedPreferences("quark_connection",android.content.Context.MODE_PRIVATE)
+    private var quarkMethod: String? = quarkConnectionPrefs.getString("method",null)?.takeIf{it=="website"||it=="dav"}
     private var quarkMethodDialog: android.app.AlertDialog? = null
     private val handler = Handler(Looper.getMainLooper())
     private var player: ExoPlayer? = null
@@ -150,7 +151,8 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 {fail("夸克网页接口未返回可播放视频，请重新授权或改用 WebDAV")},
                 ::playWeb)}
             if(quarkWeb.isVerified()&&!reset)choose()
-            else quarkWeb.login({fail("已取消夸克官网登录")},::choose)
+            else if(reset)quarkWeb.login({fail("已取消夸克官网登录")},::choose)
+            else quarkWeb.resumeOrLogin({fail("已取消夸克官网登录")},::choose)
         }
         fun runDav(){
         if(reset)quarkDrive.clear()
@@ -176,7 +178,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             }
         }
         }
-        if(reset)quarkMethod=null
+        if(reset){quarkMethod=null;quarkConnectionPrefs.edit().remove("method").apply()}
         when(quarkMethod){
             "website"->runWeb()
             "dav"->runDav()
@@ -185,6 +187,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     .setItems(arrayOf("夸克官网登录（实验）","个人 WebDAV（备用）")){_,which->
                         if(current()){
                             quarkMethod=if(which==0)"website" else "dav"
+                            quarkConnectionPrefs.edit().putString("method",quarkMethod).apply()
                             if(which==0)runWeb() else runDav()
                         }
                     }.setNegativeButton("取消"){_,_->fail("已取消网盘连接")}
