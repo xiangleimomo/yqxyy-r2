@@ -1796,5 +1796,56 @@
     "en_count": 1386,
     "zh_count": 1386,
     "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb11621",
+    "episode_number": 1,
+    "segment_start_ms": 102545,
+    "segment_end_ms": 5575765,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-11621",
+    "course_id": "vs-tmdb-movie-11621-full-subtitle-source",
+    "task_id": "daa7f6aadee38bd7dab86912bfeabd57f25e7e749476f7a71445b04ef38014b4",
+    "source_sha256": "beaf22b3b74504979cb1f11309aa1ddab47dadc6c4d662a3e6a681dd73fd40bf",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "daa7f6aadee38bd7dab86912bfeabd57f25e7e749476f7a71445b04ef38014b4",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-11621-full-subtitle-source",
+        "title_zh": "红猪",
+        "title_en": "Porco Rosso",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/8mIvSvnVBApfORL9N6S38Q7wD6A.jpg",
+        "duration_seconds": 5576,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-11621"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/wmukuylw.json",
+          "sha256": "0d180c71b5e29f3f4f9b1e93554f2ffad391338429d35a63dc8e4b99f9d716cf",
+          "count": 1252
+        },
+        "zh": {
+          "url": "https://u.pone.rs/qnwobqey.json",
+          "sha256": "4d9584bd6c2dc8af391597093f718c467449ea31752ff1cce339271aaebaf49c",
+          "count": 1252
+        }
+      }
+    },
+    "en_count": 1252,
+    "zh_count": 1252,
+    "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
   }
 ]
