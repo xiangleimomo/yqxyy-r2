@@ -36,6 +36,7 @@ import kotlin.math.roundToInt
 @UnstableApi
 class NativeStudyPlayer(private val activity: Activity, private val browser: WebView, private val root: FrameLayout) {
     var movieHandoff: MovieNativeHandoff? = null
+    private val quarkDrive = QuarkPersonalDrive(activity)
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private val handler = Handler(Looper.getMainLooper())
     private var player: ExoPlayer? = null
@@ -85,7 +86,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             val d=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
             val action=d.optString("action")
             if(action!="load_direct"&&action!="layout"&&raw.length>2048)return@addWebMessageListener
-            if((movieRoute()||animationRoute())&&(isMainFrame||action !in setOf("load_direct","layout","command","close","direct_cc")))return@addWebMessageListener
+            if((movieRoute()||animationRoute())&&(isMainFrame||action !in setOf("load_direct","load_quark","layout","command","close","direct_cc")))return@addWebMessageListener
             if(action in setOf("login","logout","cc") || action.startsWith("admin_"))return@addWebMessageListener
             if(isMainFrame&&adminRoute())return@addWebMessageListener
             when(d.optString("action")){
@@ -97,6 +98,15 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                     if(lastRequest!=0L&&now-lastRequest<1000)return@addWebMessageListener
                     lastRequest=now
                     close();reply=proxy;lastLayout=now;load(bv,part)
+                }
+                "load_quark" -> {
+                    if(isMainFrame||!movieRoute())return@addWebMessageListener
+                    val id=d.optString("resourceId")
+                    val zh=d.optString("zh").take(180)
+                    val en=d.optString("en").take(180)
+                    if(id.isBlank()||id.length>160||(zh.isBlank()&&en.isBlank()))return@addWebMessageListener
+                    close();reply=proxy;lastLayout=android.os.SystemClock.elapsedRealtime()
+                    startQuark(QuarkPersonalDrive.Target(id,d.optLong("tmdb",0),zh,en),d.optBoolean("reset"))
                 }
                 "load_direct" -> {
                     if(isMainFrame||adminRoute())return@addWebMessageListener
@@ -119,10 +129,38 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
         }
         attached=true;handler.post(tick)
     }
+    private fun startQuark(target:QuarkPersonalDrive.Target, reset:Boolean) {
+        val jobGeneration=generation
+        val route=browser.url.orEmpty()
+        fun current()=generation==jobGeneration&&movieRoute()&&browser.url==route
+        fun fail(message:String){if(current())error(message)}
+        if(reset)quarkDrive.clear()
+        quarkDrive.configure(reset,{fail("已取消个人网盘连接")}) { session ->
+            if(current()) task=scope.launch {
+                try {
+                    val files=withContext(Dispatchers.IO){quarkDrive.scan(session)}
+                    if(!current())return@launch
+                    quarkDrive.choose(session,target,files,{fail("已取消网盘影片匹配")}) { selected ->
+                        if(current()) task=scope.launch {
+                            try {
+                                withContext(Dispatchers.IO){quarkDrive.checkRange(selected)}
+                                if(current()){
+                                    val media=ProgressiveMediaSource.Factory(OkHttpDataSource.Factory(selected.session.client()))
+                                        .createMediaSource(MediaItem.fromUri(selected.file.url.toString()))
+                                    lastLayout=android.os.SystemClock.elapsedRealtime()
+                                    loadDirect("https://quark-session.invalid/video.mp4","MP4",false,false,privateMedia=media)
+                                }
+                            }catch(e:CancellationException){throw e}catch(_:Exception){fail("网盘视频不可读取或不支持 Range 跳转，请检查授权目录")}
+                        }
+                    }
+                }catch(e:CancellationException){throw e}catch(_:Exception){fail("网盘目录读取失败，请检查 HTTPS WebDAV、授权或目录范围")}
+            }
+        }
+    }
     // Direct, authorized HTTP media uses the same PlayerView and clock as Bilibili.
     // Do not share the Bilibili OkHttp client, credentials or request headers.
-    private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean,prepared:ExoPlayer?=null){
-        directMode=true;directRouteKey=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'));directUrl=url;directHls=kind=="HLS";mediaAllowed=true;castMediaUrl=if(DlnaCast.validMedia(url))url else ""
+    private fun loadDirect(url:String,kind:String,englishDub:Boolean,autoplay:Boolean,prepared:ExoPlayer?=null,privateMedia:androidx.media3.exoplayer.source.MediaSource?=null){
+        directMode=true;directRouteKey=MovieLabPolicy.directSessionKey(browser.url.orEmpty().substringAfter('#'));directUrl=url;directHls=kind=="HLS";mediaAllowed=true;castMediaUrl=if(privateMedia==null&&DlnaCast.validMedia(url))url else ""
         val token=++generation
         val p=prepared?:ExoPlayer.Builder(activity).build();player=p
         val v=activity.layoutInflater.inflate(R.layout.study_native_player,root,false) as PlayerView
@@ -144,6 +182,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
                 if(!p.currentTracks.isTypeSelected(C.TRACK_TYPE_VIDEO)){
                     p.pause();error("媒体没有可播放的视频轨道");return
                 }
+                if(privateMedia!=null&&!p.isCurrentMediaItemSeekable){p.pause();error("网盘媒体不可精确跳转，请更换文件");return}
                 if(englishDub){
                     val english=p.currentTracks.groups.any{group->
                         group.type==C.TRACK_TYPE_AUDIO&&(0 until group.length).any{i->
@@ -170,7 +209,7 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
             directListener.onPlaybackStateChanged(p.playbackState)
         }else{
             val mime=if(kind=="HLS")MimeTypes.APPLICATION_M3U8 else MimeTypes.VIDEO_MP4
-            p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
+            if(privateMedia!=null)p.setMediaSource(privateMedia) else p.setMediaItem(MediaItem.Builder().setUri(url).setMimeType(mime).build())
             p.prepare()
         }
     }
@@ -376,6 +415,6 @@ class NativeStudyPlayer(private val activity: Activity, private val browser: Web
     }
     fun pause(){visibleAllowed=false;player?.pause();view?.visibility=View.INVISIBLE}
     fun resume(){visibleAllowed=true;lastLayout=android.os.SystemClock.elapsedRealtime()}
-    fun close(){removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;visibleAllowed=true}
-    fun destroy(){attached=false;handler.removeCallbacks(tick);close();scope.cancel()}
+    fun close(){quarkDrive.closeDialog();removeFloatingCaptions();nativeSettingsVisible=false;landscapeControlsMode=false;mediaAllowed=false;directMode=false;directRouteKey="";directUrl="";directHls=false;castMediaUrl="";generation++;task?.cancel();ccTask?.cancel();view?.player=null;view?.let{root.removeView(it)};view=null;player?.release();player=null;reply=null;visibleAllowed=true}
+    fun destroy(){attached=false;handler.removeCallbacks(tick);close();quarkDrive.clear();scope.cancel()}
 }

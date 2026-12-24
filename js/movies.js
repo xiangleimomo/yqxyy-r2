@@ -604,20 +604,41 @@ window.MovieClassroom = {
     const sharedLesson=this.activeMovieLesson(id,resourceId,location.hash);
     if(window.GuestContent?.guest()&&!sharedLesson&&!window.GuestContent.movieAllowed(resourceId,library,group))return window.GuestContent.gate(app);
     const androidApp=/YQXYYAndroid\//i.test(navigator.userAgent||'');
+    // Experiment only: an authorized per-device Quark mount, never site/backend credentials.
+    const quarkAvailable=androidApp&&!!window.YQXStudyNative&&!group.dynamicTv&&(movie.mediaType||movie.directRuleMetadata?.media_type||'movie')!=='tv';
+    const openQuark=(reset=false)=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'quark',reset?'quark-reset':'quark').catch(()=>{});};
+    const quarkRow=()=>quarkAvailable?[{label:'夸克网盘（个人资源 · 实验）',mode:'native',group:'个人网盘',selected:false,capability:()=> '原生字幕交互',select:()=>openQuark()}]:[];
+    if(quarkAvailable&&(transportChoice==='quark'||transportChoice==='quark-reset')){
+      const child=document.createElement('iframe');child.className='video-study-frame';child.title='个人夸克网盘 · 视频精学';child.allow='autoplay; fullscreen; picture-in-picture; microphone';child.allowFullscreen=true;
+      const fallback=()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id).catch(()=>{});};
+      const reportFailure=()=>{if(generation!==this.generation)return;const panel=document.createElement('section');panel.className='empty';
+        const msg=document.createElement('p');msg.textContent='个人网盘未能完成播放。请检查授权目录、匹配的影片版本及网盘跳转能力。';panel.append(msg);
+        for(const [label,action] of [['重试匹配',()=>openQuark()],['重新配置网盘',()=>openQuark(true)],['返回原播放源',fallback]]){const b=document.createElement('button');b.className='btn secondary';b.textContent=label;b.onclick=action;panel.append(b);}
+        this.disposeHandoff?.();app.el().replaceChildren(panel);
+      };
+      const context={frame:child,url:'https://quark-session.invalid/video.mp4',quark:{resourceId,tmdb:Number(movie.tmdbId||movie.directRuleMetadata?.tmdb_id)||0,zh:movie.titleZh||'',en:movie.title||'',reset:transportChoice==='quark-reset'},
+        duration:null,position:0,movieResourceId:resourceId,offsetSource:'quark-personal',lessonPack:sharedLesson?.pack||null,
+        meta:{id:'movie-study-'+String(id).replace(/[^a-zA-Z0-9_-]/g,'-'),title_en:movie.title||'',title_zh:movie.titleZh||movie.title||'',series:'光影课堂',tmdb_id:movie.tmdbId,source_label:'个人夸克网盘'},
+        sources:[{...quarkRow()[0],selected:true,select:()=>openQuark()},{label:'重新配置个人网盘',select:()=>openQuark(true)},{label:'原有播放源',select:fallback}],
+        ready:()=>generation===this.generation,failed:reportFailure,back:()=>{location.hash=sharedLesson?.back||this.watchReturn||'#/movies';}};
+      this.movieStudyContext=context;this.disposeHandoff=()=>{if(this.movieStudyContext===context)this.movieStudyContext=null;child.remove();app.el().classList.remove('video-study-shell','vs-study-landscape-shell');};
+      child.src='/assets/video-study/?embed=1&movie=1';app.el().classList.add('video-study-shell');app.el().replaceChildren(child);window.MediaShelf.record('film-'+id,watchMetadata);return;
+    }
+    const offerQuark=()=>{if(!quarkAvailable)return;const b=document.createElement('button');b.className='btn secondary';b.textContent='个人夸克网盘（实验）';b.onclick=()=>openQuark();app.el().append(b);};
     const pcWatch=desktopWeb&&!sharedLesson;
     if(pcWatch)classicWeb=true;
     const ordinaryAndroid=androidApp&&!sharedLesson;
     const productionSources=androidApp&&sharedLesson?this.androidProductionSources(movie,group):null;
     const production=productionSources!==null;
     const ordinarySources=ordinaryAndroid?this.androidOrdinarySources(movie,group):null;
-    if(ordinaryAndroid&&!ordinarySources.length){app.el().innerHTML='<div class="empty">本片暂无已配置的第三方嵌入线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;}
+    if(ordinaryAndroid&&!ordinarySources.length){app.el().innerHTML='<div class="empty">本片暂无已配置的第三方嵌入线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';offerQuark();return;}
     const browserSources=desktopWeb&&!production&&!pcWatch?this.browserProductionSources(movie,group):null;
     const pcSources=pcWatch?this.desktopWatchSources(movie):null;
     const pcDub=pcWatch&&(movie.originalEmbedSources||[]).some(s=>/\bDUB\b/i.test(s.label||''));
     // Retain an existing configured browser catalogue if none of the curated
     // lines are present; never make a previously playable title disappear.
     const browserCurated=Array.isArray(browserSources)&&browserSources.length>0;
-    if(production&&!productionSources.length){app.el().innerHTML='<div class="empty">本片尚无已配置的新版播放线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';return;}
+    if(production&&!productionSources.length){app.el().innerHTML='<div class="empty">本片尚无已配置的新版播放线路。<p><a class="btn" href="#/movies">返回光影课堂</a></p></div>';offerQuark();return;}
     const browserDub=browserCurated&&browserSources.some(s=>s.englishDub);
     const localWeb=desktopWeb&&!production&&!classicWeb;
     const localWaiting=localWeb&&(transportChoice==='local-wait'||sourceChoice==='primary'&&transportChoice==='auto');
@@ -717,13 +738,13 @@ window.MovieClassroom = {
      const switchProvider=(n)=>{if(generation!==this.generation)return;const chosen=embeddedAlternatives[n];if(!chosen||chosen.webUnavailable)return;
       if((production||browserCurated)&&!chosen.englishDub){try{localStorage.setItem(browserCurated?"yqx-web-movie-playback-mode":"yqx-movie-playback-mode",JSON.stringify({mode:chosen.playbackMode,number:chosen.number}));}catch{}}
       this.cleanup();this.renderWatch(app,id,'provider-'+n,'embed-only').catch(()=>{});};
-    const modeSources=(current,observed=()=> "待检测")=>embeddedAlternatives.map((s,n)=>({
+    const modeSources=(current,observed=()=> "待检测")=>[...quarkRow(),...embeddedAlternatives.map((s,n)=>({
       label:s.englishDub?s.label:s.label.replace(/ · (原生播放器|WebView控制|专用接口)$/,""),
       selected:n===current,mode:s.englishDub?"dub":s.playbackMode,
       disabled:!!s.webUnavailable,hint:s.webHint||"",
       group:s.englishDub?"英配线路":s.playbackMode==="native"?"原生播放":s.playbackMode==="webview"?"通用交互":s.playbackMode==="embed"?"网页嵌入":"专用接口",
       capability:()=>s.playbackMode==="native"?"原生模式":observed(s.url,s.playbackMode),select:()=>switchProvider(n)
-    }));
+    }))];
     // Full films and formal lessons use one subtitle workspace. The existing
     // browser guard remains mandatory; Android native handoff stays separate.
     const webDirectRows=()=>directSources.map((s,n)=>({label:s.label,mode:"direct",group:"网页直链",selected:!localWaiting&&!localPlayback&&!embedded&&directIndex===n,select:()=>{if(generation!==this.generation)return;this.cleanup();this.renderWatch(app,id,'direct-'+n,'auto').catch(()=>{});}}));
@@ -796,6 +817,7 @@ window.MovieClassroom = {
     }
     embedSources.forEach(source=>{const button=document.createElement('button');button.type='button';button.textContent=source.label||`第三方备用 ${source.index+1}`;button.setAttribute('aria-pressed',String(embedded&&index===source.index));button.onclick=()=>{this.cleanup();this.renderWatch(app,id,source.index===0?'backup':`backup-${source.index}`,'embed');};lines.append(button);});
     embeddedAlternatives.forEach((source,n)=>{const button=document.createElement('button');button.type='button';button.textContent=(source.label||`第三方线路 ${n+1}`)+(source.webHint?" · "+source.webHint:"");button.disabled=!!source.webUnavailable;button.setAttribute('aria-pressed',String(embedded&&providerIndex===n));button.onclick=()=>switchProvider(n);lines.append(button);});
+    if(quarkAvailable){const b=document.createElement('button');b.type='button';b.textContent='夸克网盘（个人资源 · 实验）';b.onclick=()=>openQuark();lines.append(b);}
     window.MediaShelf.bindCards(app);
     const report = (message, failed=false) => { if (generation !== this.generation) return; const status = document.getElementById('moviePlayerStatus'); if (status) { status.textContent = message; status.classList.toggle('failed', failed); } };
     if (embedded) {

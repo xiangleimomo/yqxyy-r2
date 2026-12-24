@@ -17,12 +17,12 @@ android {
   namespace 'com.yqxyy.english'
   compileSdk 35
   defaultConfig {
-    applicationId 'com.yqxyy.english'
+    applicationId 'com.yqxyy.english.quarklab'
     minSdk 24
     targetSdk 34
     // v1.8.38: Use same-origin sessions for Little Fox private R2 access.
     versionCode 85
-    versionName '1.8.38'
+    versionName '1.8.38-quark-lab'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'
@@ -61,6 +61,7 @@ android {
   packaging { resources { excludes += '/META-INF/{AL2.0,LGPL2.1}' } }
 }
 dependencies {
+  testImplementation 'junit:junit:4.13.2'
   implementation 'androidx.webkit:webkit:1.12.1'
   implementation 'androidx.media3:media3-exoplayer:1.4.1'
   implementation 'androidx.media3:media3-exoplayer-hls:1.4.1'
