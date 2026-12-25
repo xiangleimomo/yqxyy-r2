@@ -2357,5 +2357,56 @@
     "en_count": 496,
     "zh_count": 496,
     "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb12477",
+    "episode_number": 1,
+    "segment_start_ms": 20000,
+    "segment_end_ms": 5119855,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-12477",
+    "course_id": "vs-tmdb-movie-12477-full-subtitle-source",
+    "task_id": "6f96774488edf6154b78a186a22c8e64a5f885fd976974427eb79fd527ac8e8d",
+    "source_sha256": "b75ffb6b90d29301bdb87384b23679d11cb169f18ba9f77aa8cd18b00657b70d",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "6f96774488edf6154b78a186a22c8e64a5f885fd976974427eb79fd527ac8e8d",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-12477-full-subtitle-source",
+        "title_zh": "萤火虫之墓",
+        "title_en": "Grave of the Fireflies",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg",
+        "duration_seconds": 5120,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-12477"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/cmkssamc.json",
+          "sha256": "23b99b17ffe63291419a72fdd79534ba0af04275ae729c0d04abd68d37ab5fe8",
+          "count": 722
+        },
+        "zh": {
+          "url": "https://u.pone.rs/uvckmbba.json",
+          "sha256": "5cf48347bf1efd83e2f390c4e71ee0c5c4de09e8e25f2c2444b3839a825d4ab7",
+          "count": 722
+        }
+      }
+    },
+    "en_count": 722,
+    "zh_count": 722,
+    "coverage": "user_provided_english_dub_AI_full_track_preserved_timing_with_specific_sensitive_details_omitted_in_english_and_chinese"
   }
 ]
