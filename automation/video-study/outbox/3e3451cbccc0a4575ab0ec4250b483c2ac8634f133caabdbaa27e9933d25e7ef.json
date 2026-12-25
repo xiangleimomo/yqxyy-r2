@@ -1,0 +1,3459 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "3e3451cbccc0a4575ab0ec4250b483c2ac8634f133caabdbaa27e9933d25e7ef",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p897",
+  "source_sha256": "e371a2d8a6d18eedfb223c91c036fbb2593aa19da5aef6b244820d6046f55dfb",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "3e3451cbccc0a4575ab0ec4250b483c2ac8634f133caabdbaa27e9933d25e7ef",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p897",
+      "title_zh": "耳朵里的声音从哪里来？（听觉科学）",
+      "title_en": "What’s that ringing in your ears",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 340,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=897",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 897
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/pzuvdolp.json",
+        "sha256": "a0a4be09d66d971b4a0d638bf419154806f30c2d457ec51b8d4199c3a08d55f5",
+        "count": 81
+      },
+      "zh": {
+        "url": "https://u.pone.rs/myxntfbu.json",
+        "sha256": "2921598143d92bacff0fb3df1ede1865d5489a2a21ab82bfa4287e84a0301591",
+        "count": 82
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "耳朵里的声音从哪里来？（听觉科学）",
+  "title_en": "What’s that ringing in your ears",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 897,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权同集81英文/82中文；原英、原始文件和绝对轴保留。原片为2020听觉科普，中文显式更正成人流行率、耳蜗感受毛细胞不可再生、听觉通路机制为研究模型而非单一诊断、耳鸣可能明显影响生活、部分病因可处理、声音干预非固定频率占据神经元或保证疗效。仅语言/基础听觉知识，不提供个案判断、音频刺激、治疗步骤或用药。NIDCD https://www.nidcd.nih.gov/health/tinnitus https://www.nidcd.nih.gov/health/noise-induced-hearing-loss https://www.nidcd.nih.gov/research/labs/section-sensory-cell-development-and-function ；成人流行率汇总 https://pubmed.ncbi.nlm.nih.gov/35939312/ ，成人欧洲研究 https://pubmed.ncbi.nlm.nih.gov/34950918/ 。",
+  "words": [
+    {
+      "lemma": "auditory",
+      "cefr": "C1",
+      "ipa": "/ˈɔːdətɔːri/",
+      "pos": "adj.",
+      "meaning_zh": "听觉的",
+      "surface": "auditory",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00010"
+    },
+    {
+      "lemma": "vibration",
+      "cefr": "B2",
+      "ipa": "/vaɪˈbreɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "振动",
+      "surface": "vibrations",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00013"
+    },
+    {
+      "lemma": "fluid",
+      "cefr": "B2",
+      "ipa": "/ˈfluːɪd/",
+      "pos": "n.",
+      "meaning_zh": "流体",
+      "surface": "fluid",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00013"
+    },
+    {
+      "lemma": "cochlea",
+      "cefr": "C2",
+      "ipa": "/ˈkɑːkliə/",
+      "pos": "n.",
+      "meaning_zh": "耳蜗",
+      "surface": "cochlea",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00013"
+    },
+    {
+      "lemma": "signal",
+      "cefr": "B1",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "n.",
+      "meaning_zh": "信号",
+      "surface": "signals",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00016"
+    },
+    {
+      "lemma": "distinguish",
+      "cefr": "B2",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "pos": "v.",
+      "meaning_zh": "区分",
+      "surface": "distinguish",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00031"
+    },
+    {
+      "lemma": "background",
+      "cefr": "A2",
+      "ipa": "/ˈbækɡraʊnd/",
+      "pos": "n.",
+      "meaning_zh": "背景",
+      "surface": "background",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00032"
+    },
+    {
+      "lemma": "modify",
+      "cefr": "B2",
+      "ipa": "/ˈmɑːdɪfaɪ/",
+      "pos": "v.",
+      "meaning_zh": "调整",
+      "surface": "modifies",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00043"
+    },
+    {
+      "lemma": "frequency",
+      "cefr": "B2",
+      "ipa": "/ˈfriːkwənsi/",
+      "pos": "n.",
+      "meaning_zh": "频率",
+      "surface": "frequency",
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00071"
+    },
+    {
+      "lemma": "conversation",
+      "cefr": "A2",
+      "ipa": "/ˌkɑːnvərˈseɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "谈话",
+      "surface": "conversation",
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00081"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "are+过去分词构成一般现在时被动。",
+      "cue_ids": [
+        "cue_00017"
+      ]
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "explanation_zh": "if引出条件从句。",
+      "cue_ids": [
+        "cue_00014"
+      ]
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "explanation_zh": "allow+宾语+to do。",
+      "cue_ids": [
+        "cue_00031"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "auditory",
+          "zh": "听觉的"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "vibration",
+          "zh": "振动"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "fluid",
+          "zh": "流体"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "cochlea",
+          "zh": "耳蜗"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“Instead of”表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "而不是"
+        },
+        {
+          "id": "B",
+          "text": "因为"
+        },
+        {
+          "id": "C",
+          "text": "在……之间"
+        },
+        {
+          "id": "D",
+          "text": "与此同时"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "instead of意为而不是。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "环境"
+        },
+        {
+          "id": "B",
+          "text": "信号"
+        },
+        {
+          "id": "C",
+          "text": "振动"
+        },
+        {
+          "id": "D",
+          "text": "对话"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "vibration表示振动。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "vibration",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“Distinguish between”意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "混合"
+        },
+        {
+          "id": "B",
+          "text": "区分"
+        },
+        {
+          "id": "C",
+          "text": "再次"
+        },
+        {
+          "id": "D",
+          "text": "遗漏"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "distinguish between A and B指区分A、B。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "rain"
+        },
+        {
+          "id": "B",
+          "text": "ratio"
+        },
+        {
+          "id": "C",
+          "text": "radio"
+        },
+        {
+          "id": "D",
+          "text": "road"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "radio为收音机，原片以旋钮作比喻。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Just like you might adjust the knobs of a radio,",
+        "answer": "radio",
+        "start_char": 42,
+        "end_char": 47
+      },
+      "clip": {
+        "start_ms": 165640,
+        "end_ms": 168990
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "When a sound does appear, this activity ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "change"
+        },
+        {
+          "id": "B",
+          "text": "changing"
+        },
+        {
+          "id": "C",
+          "text": "changes"
+        },
+        {
+          "id": "D",
+          "text": "changed"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "activity为单数名词，陈述一般现象用changes。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“Are then relayed”采用何种语态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "被动语态"
+        },
+        {
+          "id": "B",
+          "text": "主动语态"
+        },
+        {
+          "id": "C",
+          "text": "祈使句"
+        },
+        {
+          "id": "D",
+          "text": "感叹句"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "are+过去分词。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“No longer”表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "更久"
+        },
+        {
+          "id": "B",
+          "text": "还没有"
+        },
+        {
+          "id": "C",
+          "text": "不再"
+        },
+        {
+          "id": "D",
+          "text": "从来"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "no longer表示不再。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00048"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "According to the video, what is set into motion inside the cochlea when sound is heard?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A mirror."
+        },
+        {
+          "id": "B",
+          "text": "A pencil."
+        },
+        {
+          "id": "C",
+          "text": "Fluid."
+        },
+        {
+          "id": "D",
+          "text": "A clock."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "字幕讲到耳蜗内液体随声波引起的振动发生位移。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00012",
+        "cue_00013"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "conversation表示对话。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "conversation",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "conversation",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "conversation 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "对话"
+        },
+        {
+          "id": "B",
+          "text": "振动"
+        },
+        {
+          "id": "C",
+          "text": "背景"
+        },
+        {
+          "id": "D",
+          "text": "流体"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "conversation表示对话。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00081"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "arrive",
+        "cefr": "A1",
+        "ipa": "/əˈraɪv/",
+        "pos": "v.",
+        "meaning_zh": "到达",
+        "surface": "Arriving",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "settle",
+        "cefr": "B1",
+        "ipa": "/ˈsetəl/",
+        "pos": "v.",
+        "meaning_zh": "安顿",
+        "surface": "settle",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "quiet",
+        "cefr": "A1",
+        "ipa": "/ˈkwaɪət/",
+        "pos": "adj.",
+        "meaning_zh": "安静的",
+        "surface": "quiet",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "evening",
+        "cefr": "A1",
+        "ipa": "/ˈiːvnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "晚上",
+        "surface": "evening",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "alone",
+        "cefr": "A2",
+        "ipa": "/əˈloʊn/",
+        "pos": "adv.",
+        "meaning_zh": "独自",
+        "surface": "alone",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "silence",
+        "cefr": "A2",
+        "ipa": "/ˈsaɪləns/",
+        "pos": "n.",
+        "meaning_zh": "寂静",
+        "surface": "silence",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "constant",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːnstənt/",
+        "pos": "adj.",
+        "meaning_zh": "持续的",
+        "surface": "constant",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "ringing",
+        "cefr": "B1",
+        "ipa": "/ˈrɪŋɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "铃响声",
+        "surface": "ringing",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "noise",
+        "cefr": "A1",
+        "ipa": "/nɔɪz/",
+        "pos": "n.",
+        "meaning_zh": "噪声",
+        "surface": "noise",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "experience",
+        "cefr": "A2",
+        "ipa": "/ɪkˈspɪriəns/",
+        "pos": "v.",
+        "meaning_zh": "经历、感受到",
+        "surface": "experiencing",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "tinnitus",
+        "cefr": "C1",
+        "ipa": "/ˈtɪnɪtəs/",
+        "pos": "n.",
+        "meaning_zh": "耳鸣",
+        "surface": "tinnitus",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "perception",
+        "cefr": "B2",
+        "ipa": "/pərˈsepʃən/",
+        "pos": "n.",
+        "meaning_zh": "感知",
+        "surface": "perception",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "buzzing",
+        "cefr": "B2",
+        "ipa": "/ˈbʌzɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "嗡嗡声",
+        "surface": "buzzing",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "hissing",
+        "cefr": "B2",
+        "ipa": "/ˈhɪsɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "嘶嘶声",
+        "surface": "hissing",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "clicking",
+        "cefr": "B1",
+        "ipa": "/ˈklɪkɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "咔嗒声",
+        "surface": "clicking",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "occur",
+        "cefr": "B1",
+        "ipa": "/əˈkɜːr/",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "surface": "occurs",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "external",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstɜːrnəl/",
+        "pos": "adj.",
+        "meaning_zh": "外部的",
+        "surface": "external",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "source",
+        "cefr": "A2",
+        "ipa": "/sɔːrs/",
+        "pos": "n.",
+        "meaning_zh": "来源",
+        "surface": "source",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "bother",
+        "cefr": "B1",
+        "ipa": "/ˈbɑːðər/",
+        "pos": "v.",
+        "meaning_zh": "困扰",
+        "surface": "bothering",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "humanity",
+        "cefr": "B2",
+        "ipa": "/hjuːˈmænəti/",
+        "pos": "n.",
+        "meaning_zh": "人类",
+        "surface": "humanity",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "ancient",
+        "cefr": "A2",
+        "ipa": "/ˈeɪnʃənt/",
+        "pos": "adj.",
+        "meaning_zh": "古代的",
+        "surface": "Ancient",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "plague",
+        "cefr": "C1",
+        "ipa": "/pleɪɡ/",
+        "pos": "v.",
+        "meaning_zh": "困扰",
+        "surface": "plaguing",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "roughly",
+        "cefr": "B1",
+        "ipa": "/ˈrʌfli/",
+        "pos": "adv.",
+        "meaning_zh": "大约",
+        "surface": "roughly",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "worldwide",
+        "cefr": "B1",
+        "ipa": "/ˌwɜːrldˈwaɪd/",
+        "pos": "adv.",
+        "meaning_zh": "全球范围",
+        "surface": "worldwide",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "auditory",
+        "cefr": "C1",
+        "ipa": "/ˈɔːdətɔːri/",
+        "pos": "adj.",
+        "meaning_zh": "听觉的",
+        "surface": "auditory",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "sensation",
+        "cefr": "B2",
+        "ipa": "/senˈseɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "感觉",
+        "surface": "sensation",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "persistent",
+        "cefr": "B2",
+        "ipa": "/pərˈsɪstənt/",
+        "pos": "adj.",
+        "meaning_zh": "持续的",
+        "surface": "persistent",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "normally",
+        "cefr": "A2",
+        "ipa": "/ˈnɔːrməli/",
+        "pos": "adv.",
+        "meaning_zh": "通常",
+        "surface": "normally",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "wave",
+        "cefr": "A2",
+        "ipa": "/weɪv/",
+        "pos": "n.",
+        "meaning_zh": "波",
+        "surface": "waves",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "various",
+        "cefr": "A2",
+        "ipa": "/ˈveriəs/",
+        "pos": "adj.",
+        "meaning_zh": "各种各样的",
+        "surface": "various",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "area",
+        "cefr": "A1",
+        "ipa": "/ˈeriə/",
+        "pos": "n.",
+        "meaning_zh": "区域",
+        "surface": "areas",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "vibration",
+        "cefr": "B2",
+        "ipa": "/vaɪˈbreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "振动",
+        "surface": "vibrations",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "displace",
+        "cefr": "C1",
+        "ipa": "/dɪsˈpleɪs/",
+        "pos": "v.",
+        "meaning_zh": "使移位",
+        "surface": "displace",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "fluid",
+        "cefr": "B2",
+        "ipa": "/ˈfluːɪd/",
+        "pos": "n.",
+        "meaning_zh": "流体",
+        "surface": "fluid",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "cochlea",
+        "cefr": "C2",
+        "ipa": "/ˈkɑːkliə/",
+        "pos": "n.",
+        "meaning_zh": "耳蜗",
+        "surface": "cochlea",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "elicit",
+        "cefr": "C1",
+        "ipa": "/ɪˈlɪsɪt/",
+        "pos": "v.",
+        "meaning_zh": "引发",
+        "surface": "elicit",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "chemical",
+        "cefr": "B1",
+        "ipa": "/ˈkemɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "化学的",
+        "surface": "chemical",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "response",
+        "cefr": "B1",
+        "ipa": "/rɪˈspɑːns/",
+        "pos": "n.",
+        "meaning_zh": "反应",
+        "surface": "response",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "transform",
+        "cefr": "B2",
+        "ipa": "/trænsˈfɔːrm/",
+        "pos": "v.",
+        "meaning_zh": "转化",
+        "surface": "transforms",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "bioelectrical",
+        "cefr": "C2",
+        "ipa": "/ˌbaɪoʊɪˈlektrɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "生物电的",
+        "surface": "bioelectrical",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "signal",
+        "cefr": "B1",
+        "ipa": "/ˈsɪɡnəl/",
+        "pos": "n.",
+        "meaning_zh": "信号",
+        "surface": "signals",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "nerve",
+        "cefr": "B2",
+        "ipa": "/nɜːrv/",
+        "pos": "n.",
+        "meaning_zh": "神经",
+        "surface": "nerve",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "impulse",
+        "cefr": "B2",
+        "ipa": "/ˈɪmpʌls/",
+        "pos": "n.",
+        "meaning_zh": "冲动、脉冲",
+        "surface": "impulses",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "relay",
+        "cefr": "C1",
+        "ipa": "/rɪˈleɪ/",
+        "pos": "v.",
+        "meaning_zh": "传递",
+        "surface": "relayed",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "pathway",
+        "cefr": "B2",
+        "ipa": "/ˈpæθweɪ/",
+        "pos": "n.",
+        "meaning_zh": "通路",
+        "surface": "pathway",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "brain",
+        "cefr": "A1",
+        "ipa": "/breɪn/",
+        "pos": "n.",
+        "meaning_zh": "大脑",
+        "surface": "brain",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "perceive",
+        "cefr": "B2",
+        "ipa": "/pərˈsiːv/",
+        "pos": "v.",
+        "meaning_zh": "感知",
+        "surface": "perceive",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "vast",
+        "cefr": "B2",
+        "ipa": "/væst/",
+        "pos": "adj.",
+        "meaning_zh": "巨大的",
+        "surface": "vast",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "majority",
+        "cefr": "B1",
+        "ipa": "/məˈdʒɔːrəti/",
+        "pos": "n.",
+        "meaning_zh": "多数",
+        "surface": "majority",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "mysterious",
+        "cefr": "B1",
+        "ipa": "/mɪˈstɪriəs/",
+        "pos": "adj.",
+        "meaning_zh": "神秘的",
+        "surface": "mysterious",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "generate",
+        "cefr": "B2",
+        "ipa": "/ˈdʒenəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "产生",
+        "surface": "generated",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "internally",
+        "cefr": "B2",
+        "ipa": "/ɪnˈtɜːrnəli/",
+        "pos": "adv.",
+        "meaning_zh": "在内部",
+        "surface": "internally",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "central nervous system",
+        "cefr": "C1",
+        "ipa": "/ˈsentrəl ˈnɜːrvəs ˈsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "中枢神经系统",
+        "surface": "central nervous system",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "circumstance",
+        "cefr": "B2",
+        "ipa": "/ˈsɜːrkəmstæns/",
+        "pos": "n.",
+        "meaning_zh": "情况",
+        "surface": "circumstances",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "self-produced",
+        "cefr": "B2",
+        "ipa": "/ˌself prəˈduːst/",
+        "pos": "adj.",
+        "meaning_zh": "自身产生的",
+        "surface": "self-produced",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "essential",
+        "cefr": "B1",
+        "ipa": "/ɪˈsenʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "必要的",
+        "surface": "essential",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "mammal",
+        "cefr": "B2",
+        "ipa": "/ˈmæməl/",
+        "pos": "n.",
+        "meaning_zh": "哺乳动物",
+        "surface": "mammals",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "demonstrate",
+        "cefr": "B2",
+        "ipa": "/ˈdemənstreɪt/",
+        "pos": "v.",
+        "meaning_zh": "显示",
+        "surface": "demonstrate",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "on-going",
+        "cefr": "B2",
+        "ipa": "/ˈɑːnˌɡoʊɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "持续的",
+        "surface": "on-going",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "neural",
+        "cefr": "C1",
+        "ipa": "/ˈnʊrəl/",
+        "pos": "adj.",
+        "meaning_zh": "神经的",
+        "surface": "neural",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "activity",
+        "cefr": "A2",
+        "ipa": "/ækˈtɪvəti/",
+        "pos": "n.",
+        "meaning_zh": "活动",
+        "surface": "activity",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "throughout",
+        "cefr": "B1",
+        "ipa": "/θruːˈaʊt/",
+        "pos": "prep.",
+        "meaning_zh": "遍及",
+        "surface": "throughout",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "present",
+        "cefr": "B1",
+        "ipa": "/ˈprezənt/",
+        "pos": "adj.",
+        "meaning_zh": "存在的",
+        "surface": "present",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "baseline",
+        "cefr": "B2",
+        "ipa": "/ˈbeɪslaɪn/",
+        "pos": "n.",
+        "meaning_zh": "基线",
+        "surface": "baseline",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "establish",
+        "cefr": "B2",
+        "ipa": "/ɪˈstæblɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "建立",
+        "surface": "establishes",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "code",
+        "cefr": "B1",
+        "ipa": "/koʊd/",
+        "pos": "n.",
+        "meaning_zh": "编码",
+        "surface": "code",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "appear",
+        "cefr": "A2",
+        "ipa": "/əˈpɪr/",
+        "pos": "v.",
+        "meaning_zh": "出现",
+        "surface": "appear",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "allow",
+        "cefr": "A2",
+        "ipa": "/əˈlaʊ/",
+        "pos": "v.",
+        "meaning_zh": "使能够",
+        "surface": "allowing",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "distinguish",
+        "cefr": "B2",
+        "ipa": "/dɪˈstɪŋɡwɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "区分",
+        "surface": "distinguish",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "affect",
+        "cefr": "B1",
+        "ipa": "/əˈfekt/",
+        "pos": "v.",
+        "meaning_zh": "影响",
+        "surface": "affect",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "background",
+        "cefr": "A2",
+        "ipa": "/ˈbækɡraʊnd/",
+        "pos": "n.",
+        "meaning_zh": "背景",
+        "surface": "background",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "disease",
+        "cefr": "A2",
+        "ipa": "/dɪˈziːz/",
+        "pos": "n.",
+        "meaning_zh": "疾病",
+        "surface": "diseases",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "toxin",
+        "cefr": "C1",
+        "ipa": "/ˈtɑːksɪn/",
+        "pos": "n.",
+        "meaning_zh": "毒素",
+        "surface": "toxins",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "aging",
+        "cefr": "B2",
+        "ipa": "/ˈeɪdʒɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "衰老",
+        "surface": "aging",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "damage",
+        "cefr": "B1",
+        "ipa": "/ˈdæmɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "损伤",
+        "surface": "damage",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "cochlear",
+        "cefr": "C2",
+        "ipa": "/ˈkɑːkliər/",
+        "pos": "adj.",
+        "meaning_zh": "耳蜗的",
+        "surface": "cochlear",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "cell",
+        "cefr": "A2",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "细胞",
+        "surface": "cells",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "heal",
+        "cefr": "B1",
+        "ipa": "/hiːl/",
+        "pos": "v.",
+        "meaning_zh": "愈合（原片表述须区分暂时性变化与不可再生的感受毛细胞）",
+        "surface": "heal",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "sensitive",
+        "cefr": "B1",
+        "ipa": "/ˈsensətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "敏感的",
+        "surface": "sensitive",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "information",
+        "cefr": "A1",
+        "ipa": "/ˌɪnfərˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "信息",
+        "surface": "information",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "incoming",
+        "cefr": "B2",
+        "ipa": "/ˈɪnkʌmɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "传入的",
+        "surface": "incoming",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "weak",
+        "cefr": "A2",
+        "ipa": "/wiːk/",
+        "pos": "adj.",
+        "meaning_zh": "微弱的",
+        "surface": "weaker",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "environmental",
+        "cefr": "B1",
+        "ipa": "/ɪnˌvaɪrənˈmentəl/",
+        "pos": "adj.",
+        "meaning_zh": "环境的",
+        "surface": "environmental",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "completely",
+        "cefr": "A2",
+        "ipa": "/kəmˈpliːtli/",
+        "pos": "adv.",
+        "meaning_zh": "完全地",
+        "surface": "completely",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "compensate",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpənseɪt/",
+        "pos": "v.",
+        "meaning_zh": "补偿",
+        "surface": "compensate",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "devote",
+        "cefr": "B2",
+        "ipa": "/dɪˈvoʊt/",
+        "pos": "v.",
+        "meaning_zh": "投入",
+        "surface": "devotes",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "monitor",
+        "cefr": "B1",
+        "ipa": "/ˈmɑːnɪtər/",
+        "pos": "v.",
+        "meaning_zh": "监测",
+        "surface": "monitoring",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "adjust",
+        "cefr": "B1",
+        "ipa": "/əˈdʒʌst/",
+        "pos": "v.",
+        "meaning_zh": "调整",
+        "surface": "adjust",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "knob",
+        "cefr": "B2",
+        "ipa": "/nɑːb/",
+        "pos": "n.",
+        "meaning_zh": "旋钮",
+        "surface": "knobs",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "radio",
+        "cefr": "A1",
+        "ipa": "/ˈreɪdioʊ/",
+        "pos": "n.",
+        "meaning_zh": "收音机",
+        "surface": "radio",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "modify",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːdɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "调整",
+        "surface": "modifies",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "tweak",
+        "cefr": "C1",
+        "ipa": "/twiːk/",
+        "pos": "v.",
+        "meaning_zh": "微调",
+        "surface": "tweaking",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "tuning",
+        "cefr": "B2",
+        "ipa": "/ˈtuːnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "调谐",
+        "surface": "tuning",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "intend",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtend/",
+        "pos": "v.",
+        "meaning_zh": "旨在",
+        "surface": "intended",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "process",
+        "cefr": "B1",
+        "ipa": "/ˈprɑːses/",
+        "pos": "v.",
+        "meaning_zh": "加工、处理",
+        "surface": "process",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "input",
+        "cefr": "B2",
+        "ipa": "/ˈɪnpʊt/",
+        "pos": "n.",
+        "meaning_zh": "输入",
+        "surface": "inputs",
+        "cue_ids": [
+          "cue_00045",
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "lack",
+        "cefr": "B1",
+        "ipa": "/læk/",
+        "pos": "n.",
+        "meaning_zh": "缺少",
+        "surface": "lack",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "silent",
+        "cefr": "A2",
+        "ipa": "/ˈsaɪlənt/",
+        "pos": "adj.",
+        "meaning_zh": "寂静的",
+        "surface": "silent",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "subjective",
+        "cefr": "B2",
+        "ipa": "/səbˈdʒektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "主观的",
+        "surface": "subjective",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "symptom",
+        "cefr": "B1",
+        "ipa": "/ˈsɪmptəm/",
+        "pos": "n.",
+        "meaning_zh": "症状",
+        "surface": "symptom",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "associate",
+        "cefr": "B2",
+        "ipa": "/əˈsoʊʃieɪt/",
+        "pos": "v.",
+        "meaning_zh": "关联",
+        "surface": "associated",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "practically",
+        "cefr": "B2",
+        "ipa": "/ˈpræktɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "几乎",
+        "surface": "practically",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "disorder",
+        "cefr": "B2",
+        "ipa": "/dɪsˈɔːrdər/",
+        "pos": "n.",
+        "meaning_zh": "障碍",
+        "surface": "disorder",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "necessarily",
+        "cefr": "B1",
+        "ipa": "/ˌnesəˈserəli/",
+        "pos": "adv.",
+        "meaning_zh": "必然地",
+        "surface": "necessarily",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "appearance",
+        "cefr": "B1",
+        "ipa": "/əˈpɪrəns/",
+        "pos": "n.",
+        "meaning_zh": "出现",
+        "surface": "appearance",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "inherently",
+        "cefr": "C1",
+        "ipa": "/ɪnˈherəntli/",
+        "pos": "adv.",
+        "meaning_zh": "本质上",
+        "surface": "inherently",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "negative",
+        "cefr": "A2",
+        "ipa": "/ˈneɡətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "负面的",
+        "surface": "negative",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "consequence",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːnsəkwens/",
+        "pos": "n.",
+        "meaning_zh": "后果",
+        "surface": "consequences",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "episode",
+        "cefr": "B2",
+        "ipa": "/ˈepɪsoʊd/",
+        "pos": "n.",
+        "meaning_zh": "一次发作",
+        "surface": "episodes",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "trigger",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪɡər/",
+        "pos": "v.",
+        "meaning_zh": "引起",
+        "surface": "trigger",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "traumatic",
+        "cefr": "C1",
+        "ipa": "/trɔːˈmætɪk/",
+        "pos": "adj.",
+        "meaning_zh": "创伤性的",
+        "surface": "traumatic",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "distressing",
+        "cefr": "B2",
+        "ipa": "/dɪˈstresɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "令人困扰的",
+        "surface": "distressing",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "intrusiveness",
+        "cefr": "C2",
+        "ipa": "/ɪnˈtruːsɪvnəs/",
+        "pos": "n.",
+        "meaning_zh": "侵扰性",
+        "surface": "intrusiveness",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "psychological",
+        "cefr": "B2",
+        "ipa": "/ˌsaɪkəˈlɑːdʒɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "心理的",
+        "surface": "psychological",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "loop",
+        "cefr": "B2",
+        "ipa": "/luːp/",
+        "pos": "n.",
+        "meaning_zh": "循环",
+        "surface": "loop",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "bothersome",
+        "cefr": "C1",
+        "ipa": "/ˈbɑːðərsəm/",
+        "pos": "adj.",
+        "meaning_zh": "令人困扰的",
+        "surface": "bothersome",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "condition",
+        "cefr": "B1",
+        "ipa": "/kənˈdɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "状况",
+        "surface": "condition",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "exacerbate",
+        "cefr": "C1",
+        "ipa": "/ɪɡˈzæsərbeɪt/",
+        "pos": "v.",
+        "meaning_zh": "加剧",
+        "surface": "exacerbate",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "insomnia",
+        "cefr": "C1",
+        "ipa": "/ɪnˈsɑːmniə/",
+        "pos": "n.",
+        "meaning_zh": "失眠",
+        "surface": "insomnia",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "anxiety",
+        "cefr": "B2",
+        "ipa": "/æŋˈzaɪəti/",
+        "pos": "n.",
+        "meaning_zh": "焦虑",
+        "surface": "anxiety",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "depression",
+        "cefr": "B2",
+        "ipa": "/dɪˈpreʃən/",
+        "pos": "n.",
+        "meaning_zh": "抑郁",
+        "surface": "depression",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "cure",
+        "cefr": "B1",
+        "ipa": "/kjʊr/",
+        "pos": "n.",
+        "meaning_zh": "治愈方法",
+        "surface": "cure",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "event",
+        "cefr": "A1",
+        "ipa": "/ɪˈvent/",
+        "pos": "n.",
+        "meaning_zh": "现象、事件",
+        "surface": "event",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "neutral",
+        "cefr": "B2",
+        "ipa": "/ˈnuːtrəl/",
+        "pos": "adj.",
+        "meaning_zh": "中性的",
+        "surface": "neutral",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "association",
+        "cefr": "B2",
+        "ipa": "/əˌsoʊsiˈeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "联想、关联",
+        "surface": "associations",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "therapy",
+        "cefr": "B2",
+        "ipa": "/ˈθerəpi/",
+        "pos": "n.",
+        "meaning_zh": "疗法",
+        "surface": "therapy",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "birdsong",
+        "cefr": "B2",
+        "ipa": "/ˈbɜːrdsɔːŋ/",
+        "pos": "n.",
+        "meaning_zh": "鸟鸣",
+        "surface": "birdsong",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "mask",
+        "cefr": "B2",
+        "ipa": "/mæsk/",
+        "pos": "v.",
+        "meaning_zh": "遮蔽",
+        "surface": "mask",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "reduce",
+        "cefr": "A2",
+        "ipa": "/rɪˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "减少",
+        "surface": "reduce",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "stress",
+        "cefr": "B1",
+        "ipa": "/stres/",
+        "pos": "n.",
+        "meaning_zh": "压力",
+        "surface": "stress",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "informational",
+        "cefr": "C1",
+        "ipa": "/ˌɪnfərˈmeɪʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "信息性的",
+        "surface": "informational",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "soothing",
+        "cefr": "B2",
+        "ipa": "/ˈsuːðɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "舒缓的",
+        "surface": "soothing",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "complex",
+        "cefr": "B1",
+        "ipa": "/kəmˈpleks/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的",
+        "surface": "complex",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "distract",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrækt/",
+        "pos": "v.",
+        "meaning_zh": "分散注意力",
+        "surface": "distract",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "energetic",
+        "cefr": "B1",
+        "ipa": "/ˌenərˈdʒetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "能量的（术语中）",
+        "surface": "energetic",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "frequency",
+        "cefr": "B2",
+        "ipa": "/ˈfriːkwənsi/",
+        "pos": "n.",
+        "meaning_zh": "频率",
+        "surface": "frequency",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "patient",
+        "cefr": "A2",
+        "ipa": "/ˈpeɪʃənt/",
+        "pos": "n.",
+        "meaning_zh": "患者",
+        "surface": "patient’s",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "occupy",
+        "cefr": "B2",
+        "ipa": "/ˈɑːkjəpaɪ/",
+        "pos": "v.",
+        "meaning_zh": "占据（原片比喻，非证实机制）",
+        "surface": "occupy",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "neuron",
+        "cefr": "C1",
+        "ipa": "/ˈnʊrɑːn/",
+        "pos": "n.",
+        "meaning_zh": "神经元",
+        "surface": "neurons",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "otherwise",
+        "cefr": "B1",
+        "ipa": "/ˈʌðərwaɪz/",
+        "pos": "adv.",
+        "meaning_zh": "否则",
+        "surface": "otherwise",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "deliver",
+        "cefr": "B1",
+        "ipa": "/dɪˈlɪvər/",
+        "pos": "v.",
+        "meaning_zh": "传递",
+        "surface": "deliver",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "alongside",
+        "cefr": "B2",
+        "ipa": "/əˈlɔːŋsaɪd/",
+        "pos": "prep.",
+        "meaning_zh": "与……一起",
+        "surface": "alongside",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "counseling",
+        "cefr": "B2",
+        "ipa": "/ˈkaʊnsəlɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "咨询、辅导",
+        "surface": "counseling",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "intervention",
+        "cefr": "C1",
+        "ipa": "/ˌɪntərˈvenʃən/",
+        "pos": "n.",
+        "meaning_zh": "干预",
+        "surface": "interventions",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "re-evaluate",
+        "cefr": "C1",
+        "ipa": "/ˌriːɪˈvæljueɪt/",
+        "pos": "v.",
+        "meaning_zh": "重新评估",
+        "surface": "re-evaluate",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "relationship",
+        "cefr": "A2",
+        "ipa": "/rɪˈleɪʃənʃɪp/",
+        "pos": "n.",
+        "meaning_zh": "关系",
+        "surface": "relationship",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "troubling",
+        "cefr": "B2",
+        "ipa": "/ˈtrʌbəlɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "令人困扰的",
+        "surface": "troubling",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "reveal",
+        "cefr": "B1",
+        "ipa": "/rɪˈviːl/",
+        "pos": "v.",
+        "meaning_zh": "揭示",
+        "surface": "reveals",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "constantly",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːnstəntli/",
+        "pos": "adv.",
+        "meaning_zh": "持续地",
+        "surface": "constantly",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "analyze",
+        "cefr": "B1",
+        "ipa": "/ˈænəlaɪz/",
+        "pos": "v.",
+        "meaning_zh": "分析",
+        "surface": "analyzing",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "filter",
+        "cefr": "B1",
+        "ipa": "/ˈfɪltər/",
+        "pos": "v.",
+        "meaning_zh": "过滤",
+        "surface": "filter",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "internal",
+        "cefr": "B2",
+        "ipa": "/ɪnˈtɜːrnəl/",
+        "pos": "adj.",
+        "meaning_zh": "内部的",
+        "surface": "internal",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "eavesdrop",
+        "cefr": "C1",
+        "ipa": "/ˈiːvzdrɑːp/",
+        "pos": "v.",
+        "meaning_zh": "偷听",
+        "surface": "eavesdropping",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "conversation",
+        "cefr": "A2",
+        "ipa": "/ˌkɑːnvərˈseɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "谈话",
+        "surface": "conversation",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "settle in",
+        "school_level": "初中",
+        "surface": "settle in for a quiet evening",
+        "explanation_zh": "安顿下来享受安静夜晚。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "instead of",
+        "school_level": "初中",
+        "surface": "instead of the sound of silence",
+        "explanation_zh": "而不是……。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "even though",
+        "school_level": "初中",
+        "surface": "even though",
+        "explanation_zh": "即使。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "be called",
+        "school_level": "小学",
+        "surface": "is called tinnitus",
+        "explanation_zh": "被称为耳鸣。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "external source of sound",
+        "school_level": "高中",
+        "surface": "external source of sound",
+        "explanation_zh": "外界声源。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "bother humanity",
+        "school_level": "高中",
+        "surface": "bothering humanity",
+        "explanation_zh": "困扰人类。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "from...to...",
+        "school_level": "小学",
+        "surface": "from Leonardo da Vinci to Charles Darwin",
+        "explanation_zh": "从……到……。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "one in seven",
+        "school_level": "初中",
+        "surface": "one in seven people",
+        "explanation_zh": "约七人中一人，成人研究汇总约14%，不同人群有差异，非所有年龄固定概率。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "come from",
+        "school_level": "小学",
+        "surface": "come from",
+        "explanation_zh": "来自。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "sound waves",
+        "school_level": "初中",
+        "surface": "sound waves",
+        "explanation_zh": "声波。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "create vibrations",
+        "school_level": "初中",
+        "surface": "creating vibrations",
+        "explanation_zh": "产生振动。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "inside the cochlea",
+        "school_level": "高中",
+        "surface": "inside the cochlea",
+        "explanation_zh": "耳蜗内部。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "large enough",
+        "school_level": "小学",
+        "surface": "large enough",
+        "explanation_zh": "足够大。实际听觉转导涉及感受毛细胞与神经活动。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "transform into",
+        "school_level": "高中",
+        "surface": "transforms them into bioelectrical signals",
+        "explanation_zh": "转换为生物电信号。",
+        "cue_ids": [
+          "cue_00015",
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "nerve impulses",
+        "school_level": "高中",
+        "surface": "nerve impulses",
+        "explanation_zh": "神经冲动。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "be relayed through",
+        "school_level": "高中",
+        "surface": "relayed through the hearing pathway",
+        "explanation_zh": "经听觉通路传递。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "result in",
+        "school_level": "初中",
+        "surface": "result in the sounds",
+        "explanation_zh": "产生、导致。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "the vast majority of",
+        "school_level": "高中",
+        "surface": "the vast majority of tinnitus cases",
+        "explanation_zh": "绝大多数；具体病因和机制因人而异。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "not at all",
+        "school_level": "小学",
+        "surface": "at all",
+        "explanation_zh": "在否定句中强调完全不。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "central nervous system",
+        "school_level": "拓展",
+        "surface": "central nervous system",
+        "explanation_zh": "中枢神经系统；耳鸣机制可能涉及多脑区，不可据此确定病因。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "under usual circumstances",
+        "school_level": "高中",
+        "surface": "Under usual circumstances",
+        "explanation_zh": "通常情况下。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "an essential part of",
+        "school_level": "初中",
+        "surface": "an essential part of hearing",
+        "explanation_zh": "听觉的重要组成部分。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "neural activity",
+        "school_level": "高中",
+        "surface": "neural activity",
+        "explanation_zh": "神经活动。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "at a baseline",
+        "school_level": "高中",
+        "surface": "at a baseline",
+        "explanation_zh": "处于基线状态。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "appear",
+        "school_level": "小学",
+        "surface": "does appear",
+        "explanation_zh": "确实出现，does强调动作。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "distinguish between",
+        "school_level": "高中",
+        "surface": "distinguish between silence and sound",
+        "explanation_zh": "区分寂静与声音。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "background signal",
+        "school_level": "高中",
+        "surface": "background signal",
+        "explanation_zh": "背景信号。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "natural aging",
+        "school_level": "高中",
+        "surface": "natural aging",
+        "explanation_zh": "自然衰老。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "in a matter of hours",
+        "school_level": "高中",
+        "surface": "in a matter of hours",
+        "explanation_zh": "短短几小时；原片此处把暂时听觉变化与毛细胞恢复混淆，人类死亡的听觉毛细胞无法自然再生。https://www.nidcd.nih.gov/research/labs/section-sensory-cell-development-and-function",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "over time",
+        "school_level": "初中",
+        "surface": "over time",
+        "explanation_zh": "随时间推移。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "all at once",
+        "school_level": "初中",
+        "surface": "all at once",
+        "explanation_zh": "同时、一下子。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "relay information",
+        "school_level": "高中",
+        "surface": "relaying information",
+        "explanation_zh": "传递信息。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "expression": "be lost completely",
+        "school_level": "初中",
+        "surface": "be lost completely",
+        "explanation_zh": "可能完全丧失。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "devote energy to",
+        "school_level": "高中",
+        "surface": "devotes more energy to monitoring",
+        "explanation_zh": "投入更多精力于……；这是神经补偿假说的比喻。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "expression": "adjust the knobs",
+        "school_level": "初中",
+        "surface": "adjust the knobs of a radio",
+        "explanation_zh": "调节收音机旋钮，仅用作比喻。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "get a clearer signal",
+        "school_level": "初中",
+        "surface": "get a clearer signal",
+        "explanation_zh": "获得更清晰信号。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "expression": "be intended to",
+        "school_level": "高中",
+        "surface": "is intended to help",
+        "explanation_zh": "旨在帮助，此处说明研究模型。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "a lack of",
+        "school_level": "初中",
+        "surface": "a lack of sound",
+        "explanation_zh": "缺少声音。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "no longer",
+        "school_level": "初中",
+        "surface": "no longer sounds silent",
+        "explanation_zh": "不再听起来寂静。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "account for",
+        "school_level": "高中",
+        "surface": "accounts for the vast majority",
+        "explanation_zh": "占……比例。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "be associated with",
+        "school_level": "初中",
+        "surface": "associated with",
+        "explanation_zh": "与……有关，不表示确定因果。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "not necessarily",
+        "school_level": "高中",
+        "surface": "isn’t necessarily",
+        "explanation_zh": "不一定。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "negative consequences",
+        "school_level": "高中",
+        "surface": "negative consequences",
+        "explanation_zh": "负面影响；更正：部分耳鸣明显影响生活，不能说没有后果。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "for some",
+        "school_level": "初中",
+        "surface": "for some",
+        "explanation_zh": "对一些人来说。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "lead to",
+        "school_level": "初中",
+        "surface": "leads to",
+        "explanation_zh": "导致、与……相关，此处非必然因果。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "no known cure",
+        "school_level": "高中",
+        "surface": "no known cure",
+        "explanation_zh": "没有适用于所有人的通用治愈方式；部分明确原因可处理。NIDCD https://www.nidcd.nih.gov/health/tinnitus 。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "develop neutral associations",
+        "school_level": "拓展",
+        "surface": "develop neutral associations",
+        "explanation_zh": "建立较中性的联想，仅概述支持目标。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "sound therapy",
+        "school_level": "拓展",
+        "surface": "sound therapy",
+        "explanation_zh": "声音相关疗法；需要专业评估，不提供自行播放频率或音量指导。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "distract from",
+        "school_level": "高中",
+        "surface": "distract the brain from",
+        "explanation_zh": "使注意力离开。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "otherwise deliver",
+        "school_level": "高中",
+        "surface": "would otherwise deliver",
+        "explanation_zh": "否则本会传递；原片“占据神经元”解释过度简化，不是确认的治疗机制。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "alongside counseling",
+        "school_level": "高中",
+        "surface": "alongside counseling",
+        "explanation_zh": "与专业咨询结合。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "expression": "allow someone to do",
+        "school_level": "初中",
+        "surface": "allow people to re-evaluate",
+        "explanation_zh": "使某人能够重新评估。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "expression": "to say the least",
+        "school_level": "高中",
+        "surface": "to say the least",
+        "explanation_zh": "至少可以这么说，委婉强调。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "expression": "the world around you",
+        "school_level": "小学",
+        "surface": "the world around you",
+        "explanation_zh": "你周围的世界。",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "expression": "fail to do",
+        "school_level": "初中",
+        "surface": "fails to filter",
+        "explanation_zh": "未能过滤；只是原片比喻，机制仍需研究。",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "expression": "in a sense",
+        "school_level": "初中",
+        "surface": "In a sense",
+        "explanation_zh": "从某种意义上。",
+        "cue_ids": [
+          "cue_00079"
+        ]
+      },
+      {
+        "expression": "eavesdrop on",
+        "school_level": "高中",
+        "surface": "eavesdropping on",
+        "explanation_zh": "偷听；原片拟人比喻。",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "现在分词作状语",
+        "school_level": "高中",
+        "surface": "Arriving home after a long day",
+        "explanation_zh": "分词短语补充时间和背景。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "after介词",
+        "school_level": "小学",
+        "surface": "after a long day",
+        "explanation_zh": "after加名词短语。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "instead of介词短语",
+        "school_level": "初中",
+        "surface": "instead of the sound of silence",
+        "explanation_zh": "instead of后接名词。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "even though让步从句",
+        "school_level": "初中",
+        "surface": "even though there’s nothing",
+        "explanation_zh": "即使没有……。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "there be存在句",
+        "school_level": "小学",
+        "surface": "there’s nothing",
+        "explanation_zh": "there is表示存在，nothing表示没有。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "what主语从句",
+        "school_level": "高中",
+        "surface": "What you’re experiencing",
+        "explanation_zh": "what引导主语从句。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "surface": "is called tinnitus",
+        "explanation_zh": "is+过去分词。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "of介词修饰",
+        "school_level": "小学",
+        "surface": "the perception of a noise",
+        "explanation_zh": "of说明感知的内容。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "that occurs without any external source of sound",
+        "explanation_zh": "that修饰noise。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在完成进行时",
+        "school_level": "高中",
+        "surface": "has been bothering",
+        "explanation_zh": "has been+动词ing。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "from...to范围",
+        "school_level": "小学",
+        "surface": "from Leonardo da Vinci to Charles Darwin",
+        "explanation_zh": "介词结构表示范围。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "roughly修饰数量",
+        "school_level": "初中",
+        "surface": "roughly one in seven",
+        "explanation_zh": "roughly说明约数。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "第三人称单数",
+        "school_level": "小学",
+        "surface": "experiences this auditory sensation",
+        "explanation_zh": "one in seven作单数概念，experiences。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "where特殊疑问句",
+        "school_level": "小学",
+        "surface": "where does this persistent sound come from",
+        "explanation_zh": "does后跟原形。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "when时间从句",
+        "school_level": "初中",
+        "surface": "When you normally hear something",
+        "explanation_zh": "when说明时间或情形。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "现在分词后接从句",
+        "school_level": "高中",
+        "surface": "creating vibrations that displace fluid",
+        "explanation_zh": "creating补充过程。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "if条件从句",
+        "school_level": "初中",
+        "surface": "If the vibrations are large enough",
+        "explanation_zh": "if引出条件。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "形容词加enough",
+        "school_level": "小学",
+        "surface": "are large enough",
+        "explanation_zh": "enough在形容词后。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "transform宾语into",
+        "school_level": "初中",
+        "surface": "transforms them",
+        "explanation_zh": "与下一cue into连用。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "被动语态",
+        "school_level": "初中",
+        "surface": "are then relayed",
+        "explanation_zh": "are+过去分词。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "where非限制性定语从句",
+        "school_level": "高中",
+        "surface": "where they result in",
+        "explanation_zh": "where补充说明大脑中发生的过程。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "省略关系代词",
+        "school_level": "高中",
+        "surface": "the sounds we perceive",
+        "explanation_zh": "sounds后省略作宾语的关系代词。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "do not加原形",
+        "school_level": "小学",
+        "surface": "don’t travel",
+        "explanation_zh": "don’t后用动词原形。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "by引出施事",
+        "school_level": "初中",
+        "surface": "by your own central nervous system",
+        "explanation_zh": "by说明发出动作的事物；原文机制是概括。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "不定冠词an",
+        "school_level": "小学",
+        "surface": "an essential part",
+        "explanation_zh": "essential开头是元音音素。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "all修饰复数",
+        "school_level": "小学",
+        "surface": "All mammals",
+        "explanation_zh": "all+可数名词复数。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "there are否定",
+        "school_level": "小学",
+        "surface": "there are no sounds present",
+        "explanation_zh": "no修饰复数名词。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "that定语修饰baseline",
+        "school_level": "初中",
+        "surface": "a baseline that establishes",
+        "explanation_zh": "that修饰前面名词。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "do强调谓语",
+        "school_level": "高中",
+        "surface": "does appear",
+        "explanation_zh": "does强调appear。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "allow宾语加不定式",
+        "school_level": "初中",
+        "surface": "allowing the brain to distinguish",
+        "explanation_zh": "allow+宾语+to do。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "can情态动词",
+        "school_level": "小学",
+        "surface": "can affect",
+        "explanation_zh": "can+动词原形。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "may表示可能",
+        "school_level": "初中",
+        "surface": "may heal",
+        "explanation_zh": "may表达可能；原片此句需校订不可再生毛细胞。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "either...or...",
+        "school_level": "初中",
+        "surface": "either over time or all at once",
+        "explanation_zh": "或……或……。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "比较级less",
+        "school_level": "初中",
+        "surface": "becomes less sensitive",
+        "explanation_zh": "less构成比较级。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "with复合结构",
+        "school_level": "高中",
+        "surface": "With fewer cochlear cells relaying information",
+        "explanation_zh": "with+宾语+现在分词，说明伴随情况。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "比较级weaker",
+        "school_level": "小学",
+        "surface": "weaker nerve signals",
+        "explanation_zh": "weak的比较级。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "情态动词被动",
+        "school_level": "高中",
+        "surface": "can be lost completely",
+        "explanation_zh": "can+be+过去分词。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "不定式目的状语",
+        "school_level": "初中",
+        "surface": "To compensate",
+        "explanation_zh": "不定式解释目的。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "devote...to加动名词",
+        "school_level": "高中",
+        "surface": "devotes more energy to monitoring",
+        "explanation_zh": "to为介词。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "just like比喻",
+        "school_level": "初中",
+        "surface": "Just like you might adjust",
+        "explanation_zh": "就像……，不是实际操作指令。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "while加分词",
+        "school_level": "高中",
+        "surface": "while also tweaking",
+        "explanation_zh": "while后可接简化的分词结构。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "比较级clearer",
+        "school_level": "小学",
+        "surface": "a clearer signal",
+        "explanation_zh": "clear的比较级。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "初中",
+        "surface": "Increasing this background neural activity",
+        "explanation_zh": "动名词短语作主语。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "被动不定式结构",
+        "school_level": "高中",
+        "surface": "is intended to help",
+        "explanation_zh": "be intended to表达旨在做。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "such that结果结构",
+        "school_level": "高中",
+        "surface": "such that a lack of sound",
+        "explanation_zh": "such that引出结果。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "sound系动词",
+        "school_level": "小学",
+        "surface": "sounds silent",
+        "explanation_zh": "sound加形容词。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "account第三人称",
+        "school_level": "小学",
+        "surface": "it accounts for",
+        "explanation_zh": "it作主语，谓语加s。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "point_name": "过去分词定语",
+        "school_level": "高中",
+        "surface": "a symptom associated with",
+        "explanation_zh": "associated后置修饰symptom。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "not necessarily副词",
+        "school_level": "初中",
+        "surface": "isn’t necessarily a bad thing",
+        "explanation_zh": "necessarily修饰判断，表示并非必然。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "while让步从句",
+        "school_level": "高中",
+        "surface": "While its appearance can be surprising",
+        "explanation_zh": "while在此表让步。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "have no名词",
+        "school_level": "小学",
+        "surface": "has no inherently negative consequences",
+        "explanation_zh": "has no表示没有；原片结论不可当普遍事实。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "which补充说明",
+        "school_level": "高中",
+        "surface": "which increase the sound’s intrusiveness",
+        "explanation_zh": "which补充说明前面两类情况。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "point_name": "what宾语从句",
+        "school_level": "高中",
+        "surface": "what’s known as",
+        "explanation_zh": "what引导to后的宾语从句。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "that修饰condition",
+        "school_level": "初中",
+        "surface": "a condition that can exacerbate",
+        "explanation_zh": "that补充限定condition。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "there is加no",
+        "school_level": "小学",
+        "surface": "There’s no known cure",
+        "explanation_zh": "表示没有通用方法，具体病因需专业评估。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "最高级most important",
+        "school_level": "初中",
+        "surface": "the most important thing",
+        "explanation_zh": "most构成最高级。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "并列不定式省略",
+        "school_level": "高中",
+        "surface": "and develop neutral associations",
+        "explanation_zh": "与前一分句help人理解并建立联想。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "point_name": "called插入过去分词",
+        "school_level": "高中",
+        "surface": "called informational masking",
+        "explanation_zh": "called补充描述form。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "distract...from搭配",
+        "school_level": "初中",
+        "surface": "distract the brain from",
+        "explanation_zh": "distract +宾语+from。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "as比较结构",
+        "school_level": "初中",
+        "surface": "the same frequency as",
+        "explanation_zh": "the same...as，与……相同；仅词义，不给治疗方案。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "point_name": "would表示假设",
+        "school_level": "初中",
+        "surface": "would otherwise deliver",
+        "explanation_zh": "would表示假设。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "过去分词条件说明",
+        "school_level": "高中",
+        "surface": "Practiced alongside counseling",
+        "explanation_zh": "分词描述条件；原片专业干预语境。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "allow...to不定式",
+        "school_level": "初中",
+        "surface": "allow people to re-evaluate",
+        "explanation_zh": "allow+宾语+to do。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "point_name": "can be加形容词",
+        "school_level": "小学",
+        "surface": "can be troubling",
+        "explanation_zh": "可能令人困扰。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "point_name": "that宾语从句",
+        "school_level": "初中",
+        "surface": "reveals that your brain",
+        "explanation_zh": "that引导reveals后内容。",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "小学",
+        "surface": "is constantly analyzing",
+        "explanation_zh": "is+现在分词，constantly表示持续。",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "point_name": "fail加不定式",
+        "school_level": "初中",
+        "surface": "fails to filter",
+        "explanation_zh": "未能做某事，作者比喻。",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "point_name": "like加动名词",
+        "school_level": "初中",
+        "surface": "like eavesdropping",
+        "explanation_zh": "like后接动名词。",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "point_name": "though让步连接",
+        "school_level": "初中",
+        "surface": "though it may not be",
+        "explanation_zh": "though引出让步。",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ]
+  }
+}
