@@ -1,0 +1,2648 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "1ca3c209408c01da59a357ae664fb5b87f00093e576c2bf59a83317ed346c412",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p243",
+  "source_sha256": "8bebe0f7b2cbae036102d2f123e1421f8ee4809f122314639c145d6ada476f73",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "1ca3c209408c01da59a357ae664fb5b87f00093e576c2bf59a83317ed346c412",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p243",
+      "title_zh": "为什么血型重要？（基础生物学批判阅读）",
+      "title_en": "Why do blood types matter",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 282,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=243",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 243
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/znwpnset.json",
+        "sha256": "381f7d41f4e6e50a9e581425a14a84d03062b835640841152a6e4a997e73721b",
+        "count": 73
+      },
+      "zh": {
+        "url": "https://u.pone.rs/uuxnupvc.json",
+        "sha256": "1a62324f78a909527c07c3cc5200968b4a94c4402e25a933ca32529a3c6ad438",
+        "count": 74
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "为什么血型重要？（基础生物学批判阅读）",
+  "title_en": "Why do blood types matter",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 243,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权同集英73、中74。原英轨不改，中文按原时间轴校订误译并明确标记科学更正；仅基础生物学与语言学习，不作为临床输血、判断孕产风险或亲子关系的依据。ABO实际抗原为糖链非蛋白；通用供受者仅有特定红细胞制品及条件的含义，需专业检测；Rh疾病需既往致敏，非必然。参考 NCBI https://www.ncbi.nlm.nih.gov/books/NBK2267/table/ch05ABO.T1/ 、American Red Cross https://www.redcrossblood.org/donate-blood/blood-types.html 、NHS https://www.nhs.uk/conditions/rhesus-disease-hdfn/ 。",
+  "words": [
+    {
+      "lemma": "hemoglobin",
+      "cefr": "C1",
+      "ipa": "/ˌhiːməˈɡloʊbɪn/",
+      "pos": "n.",
+      "meaning_zh": "血红蛋白",
+      "surface": "hemoglobin",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "oxygen",
+      "cefr": "B1",
+      "ipa": "/ˈɑːksɪdʒən/",
+      "pos": "n.",
+      "meaning_zh": "氧",
+      "surface": "oxygen",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "antigen",
+      "cefr": "C1",
+      "ipa": "/ˈæntɪdʒən/",
+      "pos": "n.",
+      "meaning_zh": "抗原",
+      "surface": "antigens",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00010"
+    },
+    {
+      "lemma": "allele",
+      "cefr": "C1",
+      "ipa": "/əˈliːl/",
+      "pos": "n.",
+      "meaning_zh": "等位基因",
+      "surface": "alleles",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00017"
+    },
+    {
+      "lemma": "gene",
+      "cefr": "B2",
+      "ipa": "/dʒiːn/",
+      "pos": "n.",
+      "meaning_zh": "基因",
+      "surface": "gene",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00018"
+    },
+    {
+      "lemma": "inherit",
+      "cefr": "B2",
+      "ipa": "/ɪnˈherɪt/",
+      "pos": "v.",
+      "meaning_zh": "遗传、继承",
+      "surface": "inherit",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00021"
+    },
+    {
+      "lemma": "dominant",
+      "cefr": "B2",
+      "ipa": "/ˈdɑːmɪnənt/",
+      "pos": "adj.",
+      "meaning_zh": "显性的",
+      "surface": "dominant",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00025"
+    },
+    {
+      "lemma": "recessive",
+      "cefr": "C1",
+      "ipa": "/rɪˈsesɪv/",
+      "pos": "adj.",
+      "meaning_zh": "隐性的",
+      "surface": "recessive",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00025"
+    },
+    {
+      "lemma": "probability",
+      "cefr": "B2",
+      "ipa": "/ˌprɑːbəˈbɪləti/",
+      "pos": "n.",
+      "meaning_zh": "概率",
+      "surface": "probability",
+      "cue_ids": [
+        "cue_00037"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00037"
+    },
+    {
+      "lemma": "species",
+      "cefr": "B1",
+      "ipa": "/ˈspiːʃiːz/",
+      "pos": "n.",
+      "meaning_zh": "物种",
+      "surface": "species",
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00071"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "be+过去分词构成被动语态。",
+      "cue_ids": [
+        "cue_00017"
+      ]
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "explanation_zh": "if表示条件。",
+      "cue_ids": [
+        "cue_00027"
+      ]
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "explanation_zh": "let加宾语加动词原形。",
+      "cue_ids": [
+        "cue_00037"
+      ]
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "why引导宾语从句。",
+      "cue_ids": [
+        "cue_00068"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "hemoglobin",
+          "zh": "血红蛋白"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "oxygen",
+          "zh": "氧"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "antigen",
+          "zh": "抗原"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "allele",
+          "zh": "等位基因"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“In fact”表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "实际上"
+        },
+        {
+          "id": "B",
+          "text": "另一方面"
+        },
+        {
+          "id": "C",
+          "text": "也许"
+        },
+        {
+          "id": "D",
+          "text": "至少"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "in fact表示事实或补充真实情况。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等位基因"
+        },
+        {
+          "id": "B",
+          "text": "氧气"
+        },
+        {
+          "id": "C",
+          "text": "抗原"
+        },
+        {
+          "id": "D",
+          "text": "物种"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "allele意为等位基因。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "allele",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“Serve as”在原句中的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "充当"
+        },
+        {
+          "id": "B",
+          "text": "拒绝"
+        },
+        {
+          "id": "C",
+          "text": "预测"
+        },
+        {
+          "id": "D",
+          "text": "离开"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "serve as表示担任或发挥……作用。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00012"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "oxygen"
+        },
+        {
+          "id": "B",
+          "text": "protein"
+        },
+        {
+          "id": "C",
+          "text": "blood"
+        },
+        {
+          "id": "D",
+          "text": "gene"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "oxygen指氧。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "that binds to oxygen,",
+        "answer": "oxygen",
+        "start_char": 14,
+        "end_char": 20
+      },
+      "clip": {
+        "start_ms": 25270,
+        "end_ms": 27110
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "If you ___ one of each, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "inherit"
+        },
+        {
+          "id": "B",
+          "text": "inherits"
+        },
+        {
+          "id": "C",
+          "text": "inherited"
+        },
+        {
+          "id": "D",
+          "text": "inheriting"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "if条件从句中you后用一般现在时原形。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "grammar_point_ids": [
+        "L3-21"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“Are coded for by three different alleles”使用什么语态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "被动语态"
+        },
+        {
+          "id": "B",
+          "text": "主动语态"
+        },
+        {
+          "id": "C",
+          "text": "疑问语气"
+        },
+        {
+          "id": "D",
+          "text": "祈使句"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "are+过去分词构成被动语态。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“Vary between”表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在……之间变化"
+        },
+        {
+          "id": "B",
+          "text": "完全一致"
+        },
+        {
+          "id": "C",
+          "text": "逐一排除"
+        },
+        {
+          "id": "D",
+          "text": "成为一体"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "vary表示变化。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "According to the video, is the idea that blood type determines personality supported by science?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No."
+        },
+        {
+          "id": "B",
+          "text": "Yes, always."
+        },
+        {
+          "id": "C",
+          "text": "Only for animals."
+        },
+        {
+          "id": "D",
+          "text": "The video never discusses it."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "字幕明确指出该观点缺乏科学依据。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00064",
+        "cue_00065"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "species指物种。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "species",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "species",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "species 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "物种"
+        },
+        {
+          "id": "B",
+          "text": "抗原"
+        },
+        {
+          "id": "C",
+          "text": "蛋白质"
+        },
+        {
+          "id": "D",
+          "text": "概率"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "species指物种。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "despite",
+        "cefr": "B1",
+        "ipa": "/dɪˈspaɪt/",
+        "pos": "prep.",
+        "meaning_zh": "尽管",
+        "surface": "despite",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "humanity",
+        "cefr": "B2",
+        "ipa": "/hjuːˈmænəti/",
+        "pos": "n.",
+        "meaning_zh": "人类",
+        "surface": "humanity's",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "conflict",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːnflɪkt/",
+        "pos": "n.",
+        "meaning_zh": "冲突",
+        "surface": "conflicts",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "bleed",
+        "cefr": "B1",
+        "ipa": "/bliːd/",
+        "pos": "v.",
+        "meaning_zh": "流血",
+        "surface": "bleed",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "blood",
+        "cefr": "A1",
+        "ipa": "/blʌd/",
+        "pos": "n.",
+        "meaning_zh": "血液",
+        "surface": "blood",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "thought",
+        "cefr": "A2",
+        "ipa": "/θɔːt/",
+        "pos": "n.",
+        "meaning_zh": "想法",
+        "surface": "thought",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "accurate",
+        "cefr": "B1",
+        "ipa": "/ˈækjərət/",
+        "pos": "adj.",
+        "meaning_zh": "准确的",
+        "surface": "accurate",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "variety",
+        "cefr": "B1",
+        "ipa": "/vəˈraɪəti/",
+        "pos": "n.",
+        "meaning_zh": "种类",
+        "surface": "varieties",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "red blood cell",
+        "cefr": "B1",
+        "ipa": "/red blʌd sel/",
+        "pos": "n.",
+        "meaning_zh": "红细胞",
+        "surface": "red blood cells",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "contain",
+        "cefr": "B1",
+        "ipa": "/kənˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "包含",
+        "surface": "contain",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "protein",
+        "cefr": "B1",
+        "ipa": "/ˈproʊtiːn/",
+        "pos": "n.",
+        "meaning_zh": "蛋白质",
+        "surface": "protein",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "hemoglobin",
+        "cefr": "C1",
+        "ipa": "/ˌhiːməˈɡloʊbɪn/",
+        "pos": "n.",
+        "meaning_zh": "血红蛋白",
+        "surface": "hemoglobin",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "bind",
+        "cefr": "B2",
+        "ipa": "/baɪnd/",
+        "pos": "v.",
+        "meaning_zh": "结合",
+        "surface": "binds",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "oxygen",
+        "cefr": "B1",
+        "ipa": "/ˈɑːksɪdʒən/",
+        "pos": "n.",
+        "meaning_zh": "氧",
+        "surface": "oxygen",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "allow",
+        "cefr": "A2",
+        "ipa": "/əˈlaʊ/",
+        "pos": "v.",
+        "meaning_zh": "允许、使能够",
+        "surface": "allowing",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "transport",
+        "cefr": "B1",
+        "ipa": "/trænˈspɔːrt/",
+        "pos": "v.",
+        "meaning_zh": "运输",
+        "surface": "transport",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "throughout",
+        "cefr": "B1",
+        "ipa": "/θruːˈaʊt/",
+        "pos": "prep.",
+        "meaning_zh": "遍及",
+        "surface": "throughout",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "complex",
+        "cefr": "B1",
+        "ipa": "/kəmˈpleks/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的",
+        "surface": "complex",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "outside",
+        "cefr": "A2",
+        "ipa": "/ˈaʊtsaɪd/",
+        "pos": "n.",
+        "meaning_zh": "外侧",
+        "surface": "outside",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "membrane",
+        "cefr": "C1",
+        "ipa": "/ˈmembreɪn/",
+        "pos": "n.",
+        "meaning_zh": "膜",
+        "surface": "membrane",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "antigen",
+        "cefr": "C1",
+        "ipa": "/ˈæntɪdʒən/",
+        "pos": "n.",
+        "meaning_zh": "抗原",
+        "surface": "antigens",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "communicate",
+        "cefr": "B1",
+        "ipa": "/kəˈmjuːnɪkeɪt/",
+        "pos": "v.",
+        "meaning_zh": "交流",
+        "surface": "communicate",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "white blood cell",
+        "cefr": "B1",
+        "ipa": "/waɪt blʌd sel/",
+        "pos": "n.",
+        "meaning_zh": "白细胞",
+        "surface": "white blood cells",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "immune",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːn/",
+        "pos": "adj.",
+        "meaning_zh": "免疫的",
+        "surface": "immune",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "protect",
+        "cefr": "A2",
+        "ipa": "/prəˈtekt/",
+        "pos": "v.",
+        "meaning_zh": "保护",
+        "surface": "protect",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "infection",
+        "cefr": "B2",
+        "ipa": "/ɪnˈfekʃən/",
+        "pos": "n.",
+        "meaning_zh": "感染",
+        "surface": "infection",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "identify",
+        "cefr": "B1",
+        "ipa": "/aɪˈdentɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "识别",
+        "surface": "identifying",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "marker",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːrkər/",
+        "pos": "n.",
+        "meaning_zh": "标记",
+        "surface": "markers",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "recognize",
+        "cefr": "B1",
+        "ipa": "/ˈrekəɡnaɪz/",
+        "pos": "v.",
+        "meaning_zh": "识别",
+        "surface": "recognize",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "attack",
+        "cefr": "A2",
+        "ipa": "/əˈtæk/",
+        "pos": "v.",
+        "meaning_zh": "攻击",
+        "surface": "attacking",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "foreign",
+        "cefr": "A2",
+        "ipa": "/ˈfɔːrən/",
+        "pos": "adj.",
+        "meaning_zh": "外来的",
+        "surface": "foreign",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "determine",
+        "cefr": "B1",
+        "ipa": "/dɪˈtɜːrmɪn/",
+        "pos": "v.",
+        "meaning_zh": "决定",
+        "surface": "determine",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "type",
+        "cefr": "A1",
+        "ipa": "/taɪp/",
+        "pos": "n.",
+        "meaning_zh": "类型",
+        "surface": "types",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "code",
+        "cefr": "B2",
+        "ipa": "/koʊd/",
+        "pos": "v.",
+        "meaning_zh": "编码",
+        "surface": "coded",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "allele",
+        "cefr": "C1",
+        "ipa": "/əˈliːl/",
+        "pos": "n.",
+        "meaning_zh": "等位基因",
+        "surface": "alleles",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "particular",
+        "cefr": "B1",
+        "ipa": "/pərˈtɪkjələr/",
+        "pos": "adj.",
+        "meaning_zh": "特定的",
+        "surface": "particular",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "gene",
+        "cefr": "B2",
+        "ipa": "/dʒiːn/",
+        "pos": "n.",
+        "meaning_zh": "基因",
+        "surface": "gene",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "neither",
+        "cefr": "A2",
+        "ipa": "/ˈniːðər/",
+        "pos": "pron.",
+        "meaning_zh": "两者都不",
+        "surface": "neither",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "inherit",
+        "cefr": "B2",
+        "ipa": "/ɪnˈherɪt/",
+        "pos": "v.",
+        "meaning_zh": "遗传、继承",
+        "surface": "inherit",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "copy",
+        "cefr": "A2",
+        "ipa": "/ˈkɑːpi/",
+        "pos": "n.",
+        "meaning_zh": "副本",
+        "surface": "copy",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "parent",
+        "cefr": "A1",
+        "ipa": "/ˈperənt/",
+        "pos": "n.",
+        "meaning_zh": "父母之一",
+        "surface": "parent",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "individual",
+        "cefr": "B1",
+        "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+        "pos": "n.",
+        "meaning_zh": "个体",
+        "surface": "individual",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "override",
+        "cefr": "C1",
+        "ipa": "/ˌoʊvərˈraɪd/",
+        "pos": "v.",
+        "meaning_zh": "覆盖、优先于",
+        "surface": "overrides",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "relative",
+        "cefr": "B2",
+        "ipa": "/ˈrelətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "相对的",
+        "surface": "relative",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "dominance",
+        "cefr": "C1",
+        "ipa": "/ˈdɑːmɪnəns/",
+        "pos": "n.",
+        "meaning_zh": "显性、优势",
+        "surface": "dominance",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "dominant",
+        "cefr": "B2",
+        "ipa": "/ˈdɑːmɪnənt/",
+        "pos": "adj.",
+        "meaning_zh": "显性的",
+        "surface": "dominant",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "recessive",
+        "cefr": "C1",
+        "ipa": "/rɪˈsesɪv/",
+        "pos": "adj.",
+        "meaning_zh": "隐性的",
+        "surface": "recessive",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "resulting",
+        "cefr": "B2",
+        "ipa": "/rɪˈzʌltɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "由此产生的",
+        "surface": "resulting",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "codominance",
+        "cefr": "C2",
+        "ipa": "/ˌkoʊˈdɑːmɪnəns/",
+        "pos": "n.",
+        "meaning_zh": "共显性",
+        "surface": "codominance",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "produce",
+        "cefr": "A2",
+        "ipa": "/prəˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "产生",
+        "surface": "produce",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "either",
+        "cefr": "A2",
+        "ipa": "/ˈiːðər/",
+        "pos": "pron.",
+        "meaning_zh": "两者中的任一个",
+        "surface": "either",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "pair",
+        "cefr": "A2",
+        "ipa": "/per/",
+        "pos": "v.",
+        "meaning_zh": "配对",
+        "surface": "paired",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "instruction",
+        "cefr": "A2",
+        "ipa": "/ɪnˈstrʌkʃən/",
+        "pos": "n.",
+        "meaning_zh": "指令",
+        "surface": "instructions",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "express",
+        "cefr": "B1",
+        "ipa": "/ɪkˈspres/",
+        "pos": "v.",
+        "meaning_zh": "表达",
+        "surface": "expressed",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "interaction",
+        "cefr": "B2",
+        "ipa": "/ˌɪntərˈækʃən/",
+        "pos": "n.",
+        "meaning_zh": "相互作用",
+        "surface": "interactions",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "predict",
+        "cefr": "B1",
+        "ipa": "/prɪˈdɪkt/",
+        "pos": "v.",
+        "meaning_zh": "预测",
+        "surface": "predict",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑːbəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "概率",
+        "surface": "probability",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "matter",
+        "cefr": "A2",
+        "ipa": "/ˈmætər/",
+        "pos": "v.",
+        "meaning_zh": "重要",
+        "surface": "matter",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "transfusion",
+        "cefr": "C1",
+        "ipa": "/trænsˈfjuːʒən/",
+        "pos": "n.",
+        "meaning_zh": "输血",
+        "surface": "transfusions",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "correct",
+        "cefr": "A1",
+        "ipa": "/kəˈrekt/",
+        "pos": "adj.",
+        "meaning_zh": "正确的",
+        "surface": "correct",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "antibody",
+        "cefr": "C1",
+        "ipa": "/ˈæntibɑːdi/",
+        "pos": "n.",
+        "meaning_zh": "抗体",
+        "surface": "antibodies",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "reject",
+        "cefr": "B1",
+        "ipa": "/rɪˈdʒekt/",
+        "pos": "v.",
+        "meaning_zh": "排斥",
+        "surface": "reject",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "potentially",
+        "cefr": "B2",
+        "ipa": "/pəˈtenʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "可能地",
+        "surface": "potentially",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "clot",
+        "cefr": "C1",
+        "ipa": "/klɑːt/",
+        "pos": "v.",
+        "meaning_zh": "凝集（原片用词，医学上须区分凝血和凝集）",
+        "surface": "clot",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "universal",
+        "cefr": "B2",
+        "ipa": "/ˌjuːnɪˈvɜːrsəl/",
+        "pos": "adj.",
+        "meaning_zh": "通用的",
+        "surface": "universal",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "recipient",
+        "cefr": "C1",
+        "ipa": "/rɪˈsɪpiənt/",
+        "pos": "n.",
+        "meaning_zh": "接受者",
+        "surface": "recipients",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "donor",
+        "cefr": "B2",
+        "ipa": "/ˈdoʊnər/",
+        "pos": "n.",
+        "meaning_zh": "捐献者",
+        "surface": "donors",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "match",
+        "cefr": "A2",
+        "ipa": "/mætʃ/",
+        "pos": "v.",
+        "meaning_zh": "匹配",
+        "surface": "matching",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "complicated",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːmplɪkeɪtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的",
+        "surface": "complicated",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "additional",
+        "cefr": "B1",
+        "ipa": "/əˈdɪʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "额外的",
+        "surface": "additional",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "factor",
+        "cefr": "B1",
+        "ipa": "/ˈfæktər/",
+        "pos": "n.",
+        "meaning_zh": "因素、因子",
+        "surface": "factor",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "isolate",
+        "cefr": "B2",
+        "ipa": "/ˈaɪsəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "分离",
+        "surface": "isolated",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "presence",
+        "cefr": "B1",
+        "ipa": "/ˈprezəns/",
+        "pos": "n.",
+        "meaning_zh": "存在",
+        "surface": "presence",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "absence",
+        "cefr": "B1",
+        "ipa": "/ˈæbsəns/",
+        "pos": "n.",
+        "meaning_zh": "缺失",
+        "surface": "absence",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "impede",
+        "cefr": "C1",
+        "ipa": "/ɪmˈpiːd/",
+        "pos": "v.",
+        "meaning_zh": "阻碍",
+        "surface": "impeding",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "severe",
+        "cefr": "B2",
+        "ipa": "/sɪˈvɪr/",
+        "pos": "adj.",
+        "meaning_zh": "严重的",
+        "surface": "severe",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "complication",
+        "cefr": "B2",
+        "ipa": "/ˌkɑːmplɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "并发症",
+        "surface": "complications",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "pregnancy",
+        "cefr": "B2",
+        "ipa": "/ˈpreɡnənsi/",
+        "pos": "n.",
+        "meaning_zh": "妊娠",
+        "surface": "pregnancy",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "placenta",
+        "cefr": "C1",
+        "ipa": "/pləˈsentə/",
+        "pos": "n.",
+        "meaning_zh": "胎盘",
+        "surface": "placenta",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "fetus",
+        "cefr": "C1",
+        "ipa": "/ˈfiːtəs/",
+        "pos": "n.",
+        "meaning_zh": "胎儿",
+        "surface": "fetus",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "hemolytic",
+        "cefr": "C2",
+        "ipa": "/ˌhiːməˈlɪtɪk/",
+        "pos": "adj.",
+        "meaning_zh": "溶血的",
+        "surface": "hemolytic",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "newborn",
+        "cefr": "B1",
+        "ipa": "/ˈnuːbɔːrn/",
+        "pos": "n.",
+        "meaning_zh": "新生儿",
+        "surface": "newborn",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "culture",
+        "cefr": "A2",
+        "ipa": "/ˈkʌltʃər/",
+        "pos": "n.",
+        "meaning_zh": "文化",
+        "surface": "cultures",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "associate",
+        "cefr": "B2",
+        "ipa": "/əˈsoʊʃieɪt/",
+        "pos": "v.",
+        "meaning_zh": "联系",
+        "surface": "associated",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "personality",
+        "cefr": "B1",
+        "ipa": "/ˌpɜːrsəˈnæləti/",
+        "pos": "n.",
+        "meaning_zh": "个性",
+        "surface": "personality",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "support",
+        "cefr": "A2",
+        "ipa": "/səˈpɔːrt/",
+        "pos": "v.",
+        "meaning_zh": "支持",
+        "surface": "supported",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "proportion",
+        "cefr": "B2",
+        "ipa": "/prəˈpɔːrʃən/",
+        "pos": "n.",
+        "meaning_zh": "比例",
+        "surface": "proportions",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "vary",
+        "cefr": "B2",
+        "ipa": "/ˈveri/",
+        "pos": "v.",
+        "meaning_zh": "变化",
+        "surface": "vary",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "population",
+        "cefr": "B1",
+        "ipa": "/ˌpɑːpjəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "种群、人群",
+        "surface": "populations",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "evolve",
+        "cefr": "B2",
+        "ipa": "/ɪˈvɑːlv/",
+        "pos": "v.",
+        "meaning_zh": "演化",
+        "surface": "evolved",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "perhaps",
+        "cefr": "A2",
+        "ipa": "/pərˈhæps/",
+        "pos": "adv.",
+        "meaning_zh": "或许",
+        "surface": "perhaps",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "protection",
+        "cefr": "B1",
+        "ipa": "/prəˈtekʃən/",
+        "pos": "n.",
+        "meaning_zh": "保护",
+        "surface": "protection",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "random",
+        "cefr": "B2",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "随机的",
+        "surface": "random",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "genetic",
+        "cefr": "B2",
+        "ipa": "/dʒəˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "遗传的",
+        "surface": "genetic",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "drift",
+        "cefr": "C1",
+        "ipa": "/drɪft/",
+        "pos": "n.",
+        "meaning_zh": "漂变",
+        "surface": "drift",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "species",
+        "cefr": "B1",
+        "ipa": "/ˈspiːʃiːz/",
+        "pos": "n.",
+        "meaning_zh": "物种",
+        "surface": "species",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "ape",
+        "cefr": "B2",
+        "ipa": "/eɪp/",
+        "pos": "n.",
+        "meaning_zh": "类人猿",
+        "surface": "apes",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "paltry",
+        "cefr": "C2",
+        "ipa": "/ˈpɔːltri/",
+        "pos": "adj.",
+        "meaning_zh": "微不足道的",
+        "surface": "paltry",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "comparison",
+        "cefr": "B1",
+        "ipa": "/kəmˈpærɪsən/",
+        "pos": "n.",
+        "meaning_zh": "比较",
+        "surface": "comparison",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "despite conflicts",
+        "school_level": "初中",
+        "surface": "despite humanity's many conflicts",
+        "explanation_zh": "despite+名词，尽管。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "the same blood",
+        "school_level": "小学",
+        "surface": "the same blood.",
+        "explanation_zh": "相同的血（比喻语境）。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "not quite accurate",
+        "school_level": "初中",
+        "surface": "not quite accurate.",
+        "explanation_zh": "不完全准确。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "in fact",
+        "school_level": "小学",
+        "surface": "In fact",
+        "explanation_zh": "实际上。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "come in varieties",
+        "school_level": "初中",
+        "surface": "comes in a few different varieties.",
+        "explanation_zh": "有几种不同类型。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "be called",
+        "school_level": "小学",
+        "surface": "called hemoglobin",
+        "explanation_zh": "被称为。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "bind to",
+        "school_level": "高中",
+        "surface": "binds to oxygen",
+        "explanation_zh": "与氧结合。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "throughout the body",
+        "school_level": "初中",
+        "surface": "throughout the body.",
+        "explanation_zh": "遍及身体。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "another kind of",
+        "school_level": "小学",
+        "surface": "another kind of complex protein",
+        "explanation_zh": "另一种……。原片对ABO抗原分子性质表述过度简化。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "on the outside of",
+        "school_level": "初中",
+        "surface": "on the outside of the cell membrane.",
+        "explanation_zh": "在……的外侧。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "known as",
+        "school_level": "初中",
+        "surface": "known as antigens",
+        "explanation_zh": "称为抗原；ABO A/B主要是糖链，不是蛋白质（NCBI https://www.ncbi.nlm.nih.gov/books/NBK2267/table/ch05ABO.T1/）。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "communicate with",
+        "school_level": "初中",
+        "surface": "communicate with white blood cells",
+        "explanation_zh": "与……交流，此处比喻免疫识别。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "protect against",
+        "school_level": "初中",
+        "surface": "protect against infection.",
+        "explanation_zh": "抵御感染。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "serve as",
+        "school_level": "初中",
+        "surface": "serve as identifying markers",
+        "explanation_zh": "充当识别标记。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "allow someone to do",
+        "school_level": "初中",
+        "surface": "allowing the immune system to recognize",
+        "explanation_zh": "使某人或事物能够做。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "as foreign bodies",
+        "school_level": "初中",
+        "surface": "as foreign bodies.",
+        "explanation_zh": "作为外来物。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "blood type",
+        "school_level": "小学",
+        "surface": "your blood type.",
+        "explanation_zh": "血型，此处专指ABO系统。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "how do we get",
+        "school_level": "小学",
+        "surface": "how do we get four blood types",
+        "explanation_zh": "如何得到。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "be coded for by",
+        "school_level": "高中",
+        "surface": "coded for by three different alleles",
+        "explanation_zh": "由等位基因决定。严格说ABO等位基因编码相应酶。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "varieties of",
+        "school_level": "初中",
+        "surface": "varieties of a particular gene.",
+        "explanation_zh": "某个基因的不同版本。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "code for",
+        "school_level": "高中",
+        "surface": "code for A and B antigens",
+        "explanation_zh": "编码；此处概括ABO酶作用。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "one copy of",
+        "school_level": "小学",
+        "surface": "one copy of each gene",
+        "explanation_zh": "一份基因。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "happen to be",
+        "school_level": "初中",
+        "surface": "happen to be different",
+        "explanation_zh": "碰巧不同。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "depend on",
+        "school_level": "小学",
+        "surface": "depending on their relative dominance.",
+        "explanation_zh": "取决于。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "produce both A and B",
+        "school_level": "初中",
+        "surface": "produce both A and B antigens",
+        "explanation_zh": "同时表现A与B抗原，基础遗传概念。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "either of the others",
+        "school_level": "初中",
+        "surface": "either of the others",
+        "explanation_zh": "另外两个中的任一个。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "result in",
+        "school_level": "初中",
+        "surface": "resulting in either type A or type B.",
+        "explanation_zh": "导致、产生。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "happen to inherit",
+        "school_level": "初中",
+        "surface": "happen to inherit two Os",
+        "explanation_zh": "恰好遗传两个O。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "because of",
+        "school_level": "小学",
+        "surface": "Because of these interactions",
+        "explanation_zh": "因为这些相互作用。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "relative probability",
+        "school_level": "高中",
+        "surface": "relative probability",
+        "explanation_zh": "相对概率；血型仅能估计可能性，不可作亲子判断。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "a matter of",
+        "school_level": "初中",
+        "surface": "a matter of life and death.",
+        "explanation_zh": "关系到……的事；是英语习语而非临床指引。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "vice versa",
+        "school_level": "高中",
+        "surface": "or vice versa",
+        "explanation_zh": "反之亦然。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "expression": "universal recipients",
+        "school_level": "拓展",
+        "surface": "universal recipients.",
+        "explanation_zh": "原片简略术语；只在特定红细胞及Rh条件下适用，不是所有血液成分均可，实际输血由专业人员检测（American Red Cross https://www.redcrossblood.org/donate-blood/blood-types.html）。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "on the other hand",
+        "school_level": "初中",
+        "surface": "On the other hand",
+        "explanation_zh": "另一方面。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "do not produce either",
+        "school_level": "初中",
+        "surface": "do not produce either antigen",
+        "explanation_zh": "两种A/B抗原都不产生；并非没有任何抗原。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "universal donors",
+        "school_level": "拓展",
+        "surface": "universal donors",
+        "explanation_zh": "原片简略说法；只在特定条件下O阴性红细胞有此称呼，不能用于实际输血自行判断。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "match donors and recipients",
+        "school_level": "高中",
+        "surface": "matching donors and recipients",
+        "explanation_zh": "供受者匹配；临床必须专业检测，不作为实践指引。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "due to",
+        "school_level": "初中",
+        "surface": "due to additional antigen systems",
+        "explanation_zh": "由于。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "named after",
+        "school_level": "初中",
+        "surface": "named after the Rhesus monkeys",
+        "explanation_zh": "以……命名。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "refer to",
+        "school_level": "初中",
+        "surface": "refers to the presence or absence",
+        "explanation_zh": "指的是。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "presence or absence of",
+        "school_level": "高中",
+        "surface": "the presence or absence of the D antigen",
+        "explanation_zh": "有无某物；RhD只是Rh系统的一部分。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "in addition to",
+        "school_level": "初中",
+        "surface": "in addition to impeding",
+        "explanation_zh": "除……之外。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "may cross",
+        "school_level": "高中",
+        "surface": "may cross the placenta",
+        "explanation_zh": "可能穿过；原片过于绝对，需致敏后才可能发生，并非必然（NHS https://www.nhs.uk/conditions/rhesus-disease-hdfn/）。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "condition known as",
+        "school_level": "初中",
+        "surface": "known as hemolytic disease of the newborn.",
+        "explanation_zh": "被称为；现在常称胎儿及新生儿溶血病。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "be associated with",
+        "school_level": "初中",
+        "surface": "be associated with personality",
+        "explanation_zh": "与……有关；血型决定性格的观点缺乏科学依据。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "supported by science",
+        "school_level": "初中",
+        "surface": "supported by science.",
+        "explanation_zh": "得到科学证据支持。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "the proportions of",
+        "school_level": "高中",
+        "surface": "the proportions of different blood types",
+        "explanation_zh": "不同血型的比例。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "vary between",
+        "school_level": "初中",
+        "surface": "vary between human populations",
+        "explanation_zh": "在不同人群间变化。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "expression": "aren’t sure why",
+        "school_level": "初中",
+        "surface": "aren't sure why they evolved",
+        "explanation_zh": "不确定为何演化。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "genetic drift",
+        "school_level": "拓展",
+        "surface": "random genetic drift.",
+        "explanation_zh": "随机遗传漂变。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "different sets of",
+        "school_level": "初中",
+        "surface": "different sets of antigens.",
+        "explanation_zh": "不同的一组组抗原。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "in comparison to",
+        "school_level": "初中",
+        "surface": "in comparison to the thirteen types found in dogs.",
+        "explanation_zh": "与……相比；数目受分类口径影响，非固定结论。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "it is said that",
+        "school_level": "初中",
+        "surface": "It's often said that",
+        "explanation_zh": "形式主语it，that从句为内容。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "despite介词结构",
+        "school_level": "初中",
+        "surface": "despite humanity's many conflicts",
+        "explanation_zh": "despite后接名词而非完整句。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "一般现在时",
+        "school_level": "小学",
+        "surface": "we all bleed the same blood.",
+        "explanation_zh": "主语we，动词原形。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "but并列转折",
+        "school_level": "小学",
+        "surface": "a nice thought but not quite accurate.",
+        "explanation_zh": "but表示转折。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "come in第三人称",
+        "school_level": "小学",
+        "surface": "our blood comes",
+        "explanation_zh": "不可数名词blood视为单数。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "过去分词修饰名词",
+        "school_level": "初中",
+        "surface": "a protein called hemoglobin",
+        "explanation_zh": "called为后置修饰。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "that binds to oxygen",
+        "explanation_zh": "修饰protein，that作主语。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "现在分词表结果",
+        "school_level": "高中",
+        "surface": "allowing the cells to transport it throughout the body.",
+        "explanation_zh": "分词短语说明结果。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "allow宾语加不定式",
+        "school_level": "初中",
+        "surface": "allowing the cells to transport",
+        "explanation_zh": "allow+宾语+to do。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "another修饰单数",
+        "school_level": "小学",
+        "surface": "another kind of complex protein",
+        "explanation_zh": "another后接单数名词。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "known as分词短语",
+        "school_level": "初中",
+        "surface": "known as antigens",
+        "explanation_zh": "非谓语修饰these proteins。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "定语从句that",
+        "school_level": "初中",
+        "surface": "immune cells that protect against infection.",
+        "explanation_zh": "that限制修饰cells。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "名词性用途修饰",
+        "school_level": "初中",
+        "surface": "identifying markers",
+        "explanation_zh": "identifying修饰markers。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "所有格",
+        "school_level": "小学",
+        "surface": "your body's own cells",
+        "explanation_zh": "body’s为名词所有格。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "without加动名词",
+        "school_level": "初中",
+        "surface": "without attacking them",
+        "explanation_zh": "without后用动名词。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "how特殊疑问句",
+        "school_level": "小学",
+        "surface": "how do we get four blood types",
+        "explanation_zh": "how+助动词do+主语+原形。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "被动语态",
+        "school_level": "初中",
+        "surface": "are coded for by three different alleles",
+        "explanation_zh": "be+过去分词。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "while对照",
+        "school_level": "初中",
+        "surface": "While the A and B alleles code for A and B antigens",
+        "explanation_zh": "while对比两情况。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "because原因从句",
+        "school_level": "初中",
+        "surface": "because we inherit one copy of each gene from each parent",
+        "explanation_zh": "because引出原因。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "every加单数",
+        "school_level": "小学",
+        "surface": "every individual has two alleles",
+        "explanation_zh": "every individual作单数。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "现在分词后置定语",
+        "school_level": "高中",
+        "surface": "two alleles determining blood type.",
+        "explanation_zh": "determining修饰alleles。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "when时间或条件语义",
+        "school_level": "初中",
+        "surface": "When these happen to be different",
+        "explanation_zh": "when引出情况。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "one...the other",
+        "school_level": "初中",
+        "surface": "one overrides the other",
+        "explanation_zh": "一个……另一个。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "while并列对比",
+        "school_level": "初中",
+        "surface": "are both dominant, while O is recessive.",
+        "explanation_zh": "while表对照。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "if条件从句",
+        "school_level": "初中",
+        "surface": "If you inherit one of each",
+        "explanation_zh": "if引出假设。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "will将来时",
+        "school_level": "小学",
+        "surface": "will produce both A and B antigens",
+        "explanation_zh": "will+动词原形。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "which非限制性定语",
+        "school_level": "高中",
+        "surface": "which is type AB.",
+        "explanation_zh": "which补充说明前面内容。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "when被动从句",
+        "school_level": "高中",
+        "surface": "when they're paired",
+        "explanation_zh": "when+主语+be+过去分词。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "分词结果状语",
+        "school_level": "高中",
+        "surface": "resulting in either type A or type B.",
+        "explanation_zh": "resulting表结果。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "将来时被动",
+        "school_level": "高中",
+        "surface": "instructions will be expressed",
+        "explanation_zh": "will be+过去分词。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "without介词结构",
+        "school_level": "小学",
+        "surface": "without the A or the B antigen.",
+        "explanation_zh": "without后跟名词。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "动名词作主语",
+        "school_level": "初中",
+        "surface": "knowing both parents' blood types",
+        "explanation_zh": "knowing短语作主语，接单数谓语。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "let宾语加原形",
+        "school_level": "初中",
+        "surface": "lets us predict",
+        "explanation_zh": "let+人+动词原形。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "why特殊疑问",
+        "school_level": "小学",
+        "surface": "Why do blood types matter?",
+        "explanation_zh": "why询问原因。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "will并列谓语",
+        "school_level": "初中",
+        "surface": "will reject the foreign antigens and attack them",
+        "explanation_zh": "will后两并列原形。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "现在分词表可能结果",
+        "school_level": "高中",
+        "surface": "potentially causing",
+        "explanation_zh": "表示可能的结果。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "固定转折连接语",
+        "school_level": "初中",
+        "surface": "On the other hand",
+        "explanation_zh": "连接对比。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "do not否定",
+        "school_level": "小学",
+        "surface": "do not produce either antigen",
+        "explanation_zh": "do not+原形。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "初中",
+        "surface": "matching donors and recipients is",
+        "explanation_zh": "matching短语作主语。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "过去分词与介词定语从句",
+        "school_level": "高中",
+        "surface": "in which it was first isolated.",
+        "explanation_zh": "介词in+which，引导定语从句。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "or并列名词",
+        "school_level": "小学",
+        "surface": "the presence or absence",
+        "explanation_zh": "or表示二选一。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "介词to后动名词",
+        "school_level": "初中",
+        "surface": "in addition to impeding",
+        "explanation_zh": "to为介词，后用动名词。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "point_name": "can表示可能性",
+        "school_level": "小学",
+        "surface": "it can cause severe complications",
+        "explanation_zh": "can+动词原形表示可能。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "may表示可能性",
+        "school_level": "初中",
+        "surface": "may cross the placenta",
+        "explanation_zh": "may后接原形，强调不确定。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "believe宾语和不定式",
+        "school_level": "高中",
+        "surface": "believe blood type to be associated with personality",
+        "explanation_zh": "believe+宾语+to be。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "point_name": "though让步",
+        "school_level": "初中",
+        "surface": "though this is not supported by science.",
+        "explanation_zh": "though引出让步从句。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "point_name": "why宾语从句",
+        "school_level": "初中",
+        "surface": "why they evolved",
+        "explanation_zh": "陈述语序。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "due to介词短语",
+        "school_level": "初中",
+        "surface": "due to random genetic drift.",
+        "explanation_zh": "due to加名词。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "过去分词后置",
+        "school_level": "初中",
+        "surface": "blood types shared by us apes",
+        "explanation_zh": "shared by修饰types。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "seem系动词",
+        "school_level": "初中",
+        "surface": "seem paltry in comparison",
+        "explanation_zh": "seem后接形容词。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ]
+  }
+}
