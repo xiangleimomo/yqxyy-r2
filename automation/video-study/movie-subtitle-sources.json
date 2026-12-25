@@ -2255,5 +2255,56 @@
     "en_count": 1900,
     "zh_count": 1900,
     "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb12429",
+    "episode_number": 1,
+    "segment_start_ms": 105416,
+    "segment_end_ms": 6049230,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-12429",
+    "course_id": "vs-tmdb-movie-12429-full-subtitle-source",
+    "task_id": "0f4326307000d4eca97af92b1524515975f9e3f8982efa4e44057f6b6816c3cd",
+    "source_sha256": "1ceb4a16ebde2f4a50ad1a1ff6832730fd65df27f7c33d8d7427850de97dd602",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "0f4326307000d4eca97af92b1524515975f9e3f8982efa4e44057f6b6816c3cd",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-12429-full-subtitle-source",
+        "title_zh": "崖上的波妞",
+        "title_en": "Ponyo",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/yp8vEZflGynlEylxEesbYasc06i.jpg",
+        "duration_seconds": 6050,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-12429"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/dbmlclzc.json",
+          "sha256": "73c3237171ee536ec8632661da124bd5870d165a5fe2a6b0d13999189ac8f3ab",
+          "count": 997
+        },
+        "zh": {
+          "url": "https://u.pone.rs/tpkceqyk.json",
+          "sha256": "0a12a8034453be60734a9d2a72e9f64c27a61fed4701ef586ff42eb82eee8e5e",
+          "count": 997
+        }
+      }
+    },
+    "en_count": 997,
+    "zh_count": 997,
+    "coverage": "user_provided_english_dub_AI_original_full_track_and_aligned_chinese_translation"
   }
 ]
