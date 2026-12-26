@@ -2408,5 +2408,56 @@
     "en_count": 722,
     "zh_count": 722,
     "coverage": "user_provided_english_dub_AI_full_track_preserved_timing_with_specific_sensitive_details_omitted_in_english_and_chinese"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb573699",
+    "episode_number": 1,
+    "segment_start_ms": 81847,
+    "segment_end_ms": 5795345,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-573699",
+    "course_id": "vs-tmdb-movie-573699-full-subtitle-source",
+    "task_id": "9c01db67e194984b8a3caa6f7ddcc25ecf6078c770173ec2ce8d701d3296d97e",
+    "source_sha256": "4d15d720df443480aade7462ed93a8f8166bf9e5aed9cdd83be77951676a75dc",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "9c01db67e194984b8a3caa6f7ddcc25ecf6078c770173ec2ce8d701d3296d97e",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-573699-full-subtitle-source",
+        "title_zh": "白蛇：缘起",
+        "title_en": "White Snake",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/30SLnoKmYNyRPkKCYowsrGLRnJA.jpg",
+        "duration_seconds": 5796,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-573699"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/yyipgdiz.json",
+          "sha256": "f41b9f53a69848e04ca6b3fbab06bc3c95994b9b817ecb4a233214b36811049a",
+          "count": 877
+        },
+        "zh": {
+          "url": "https://u.pone.rs/kizzvkng.json",
+          "sha256": "13443b8e18aa7ad6d437569c79b916cd65bc13c8885947341375acdbffd78034",
+          "count": 877
+        }
+      }
+    },
+    "en_count": 877,
+    "zh_count": 877,
+    "coverage": "user_provided_english_dub_AI_full_track_and_aligned_chinese_translation_credits_unintelligible_marked"
   }
 ]
