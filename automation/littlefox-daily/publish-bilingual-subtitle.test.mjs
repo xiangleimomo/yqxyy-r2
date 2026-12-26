@@ -39,3 +39,6 @@ test('retry accepts only add-only original manifests rejected before writes',()=
  assert.throws(()=>validateBilingualRetry(r,q,a+'\n'+b.replace(/^A/,'M')));
  assert.throws(()=>validateBilingualRetry(r,q,a+'\n'+b+'\nA\tother'));
 });
+
+// Run the opt-in paired-row regression suite before any reviewed publication.
+import './paired-official-subtitle-rows.test.mjs';
