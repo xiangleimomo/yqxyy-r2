@@ -2816,5 +2816,56 @@
     "en_count": 1912,
     "zh_count": 1912,
     "coverage": "user_provided_english_dub_extracted_track_00h01m43s958_to_01h49m37s250_chinese_aligned_music_marked"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb1047041",
+    "episode_number": 1,
+    "segment_start_ms": 20626,
+    "segment_end_ms": 6571052,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-1047041",
+    "course_id": "vs-tmdb-movie-1047041-full-subtitle-source",
+    "task_id": "96a0bf111b92e3d144dac68d42202b285e4976465029aa77eb3d714a4aaeb36e",
+    "source_sha256": "922566bb1af28f110ce491b34b227450ecb96b614855c78f0bb2d0a062410bb6",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "96a0bf111b92e3d144dac68d42202b285e4976465029aa77eb3d714a4aaeb36e",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-1047041-full-subtitle-source",
+        "title_zh": "名侦探柯南：黑铁的鱼影",
+        "title_en": "Detective Conan: Black Iron Submarine",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/ksQ8uNgoWsVH6a0oPB6zx08pOwU.jpg",
+        "duration_seconds": 6572,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-1047041"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/urqenldm.json",
+          "sha256": "c856c3281c0ec0c0446690d45f17d8b82885408d4fee9bf6fc3b3fa2182c5b77",
+          "count": 1884
+        },
+        "zh": {
+          "url": "https://u.pone.rs/picwbglm.json",
+          "sha256": "d6d50144925efb739d9b9e2123eb693f3c31aac3c14adcbe1105511c556a4ec5",
+          "count": 1516
+        }
+      }
+    },
+    "en_count": 1884,
+    "zh_count": 1516,
+    "coverage": "user_provided_extracted_english_dub_and_original_traditional_chinese_independent_absolute_timeline_00h00m20s626_to_01h49m31s052_only_ass_position_markers_removed"
   }
 ]
