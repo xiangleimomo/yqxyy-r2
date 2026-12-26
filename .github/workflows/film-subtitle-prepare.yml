@@ -1,0 +1,57 @@
+name: Authorized film subtitle preparation
+on:
+  pull_request:
+    paths:
+      - 'scripts/film-subtitles.mjs'
+      - 'tests/film-subtitles.test.mjs'
+      - '.github/workflows/film-subtitle-prepare.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Upload validated versioned files to verified R2 movie directory
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: film-subtitle-preparation-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check scripts/film-subtitles.mjs
+          node --test tests/film-subtitles.test.mjs
+  prepare:
+    needs: test
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - name: Process reviewed authorized source and verify R2 mapping
+        env:
+          FILM_SUBTITLE_JOB_JSON: ${{ secrets.FILM_SUBTITLE_JOB_JSON }}
+          FILM_SUBTITLE_PUBLISH: ${{ inputs.publish }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: node scripts/film-subtitles.mjs
+      - name: Retain sanitized per-film result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: film-subtitle-result
+          path: subtitle-report/
+          retention-days: 7
+          if-no-files-found: warn
