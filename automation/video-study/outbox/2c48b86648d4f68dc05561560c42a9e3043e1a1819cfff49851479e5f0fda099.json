@@ -1,0 +1,2166 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "2c48b86648d4f68dc05561560c42a9e3043e1a1819cfff49851479e5f0fda099",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p118",
+  "source_sha256": "4c07e5d546c0fd3fc69cfe98c174c9697aa53e2ad9a1a361de525bb47d69e782",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "2c48b86648d4f68dc05561560c42a9e3043e1a1819cfff49851479e5f0fda099",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p118",
+      "title_zh": "抗生素耐药性：自然选择与公共卫生（科学批判阅读）",
+      "title_en": "What causes antibiotic resistance",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 275,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=118",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 118
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/hliqnrnc.json",
+        "sha256": "11145cfdf06e5bb876e464e57d73dd714c4492f721e85f6ba848243e5421bc8e",
+        "count": 81
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ortguxgh.json",
+        "sha256": "386de3427d2a08e753559934697d58d5969e102b73d205deb2540a2adde13fc0",
+        "count": 73
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "抗生素耐药性：自然选择与公共卫生（科学批判阅读）",
+  "title_en": "What causes antibiotic resistance",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 118,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户所供同BV/P两轨81 EN/73 ZH，原英文及两轨时间轴保留，原译者署名保留。2014科普存在生物量、人体细胞比例、抗生素副作用、遗传与耐药机制的简化/错误，已在对应中文字幕明确订正。2018全球生物量估计植物占主导，并非细菌多于动植物合计；2016人体细菌与人体细胞数同数量级，因个体而异；抗生素可有副作用，不治病毒；耐药是微生物特征、自然选择与遗传等作用，不能简单归于单个基因突变，不把医院或特定病原耐药机制当实验指引；噬菌体疗法为研究方向，疫苗可预防某些感染；避免不必要用药，但不自行判断感染或更改处方，需专业医护判断。依据 https://pmc.ncbi.nlm.nih.gov/articles/PMC6016768/ https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.1002533 https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance https://www.cdc.gov/antibiotic-use/about/index.html 。课程专注生态、生物学与普通英语，不教细菌筛选、耐药性增强、病原操控、培养或医疗操作，不展示具体抗生素配方或用法，不把旧片生物量与数值错误作考点。",
+  "words": [
+    {
+      "lemma": "biomass",
+      "cefr": "C1",
+      "ipa": "/ˈbaɪoʊmæs/",
+      "pos": "n.",
+      "meaning_zh": "生物量（原片比较有误，见科学订正）",
+      "surface": "biomass",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "microorganism",
+      "cefr": "C1",
+      "ipa": "/ˌmaɪkroʊˈɔːrɡənɪzəm/",
+      "pos": "n.",
+      "meaning_zh": "微生物",
+      "surface": "Microorganisms",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "beneficial",
+      "cefr": "B2",
+      "ipa": "/ˌbenɪˈfɪʃl/",
+      "pos": "adj.",
+      "meaning_zh": "有益的",
+      "surface": "beneficial",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00014"
+    },
+    {
+      "lemma": "infection",
+      "cefr": "B1",
+      "ipa": "/ɪnˈfekʃən/",
+      "pos": "n.",
+      "meaning_zh": "感染",
+      "surface": "infections",
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00016"
+    },
+    {
+      "lemma": "antibiotic",
+      "cefr": "B2",
+      "ipa": "/ˌæntibaɪˈɑːtɪk/",
+      "pos": "n.",
+      "meaning_zh": "抗生素",
+      "surface": "antibiotics",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00020"
+    },
+    {
+      "lemma": "organism",
+      "cefr": "B2",
+      "ipa": "/ˈɔːrɡənɪzəm/",
+      "pos": "n.",
+      "meaning_zh": "生物体",
+      "surface": "organisms",
+      "cue_ids": [
+        "cue_00031",
+        "cue_00032"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00031"
+    },
+    {
+      "lemma": "mutation",
+      "cefr": "B2",
+      "ipa": "/mjuːˈteɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "突变（基础遗传概念）",
+      "surface": "mutations",
+      "cue_ids": [
+        "cue_00032"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00032"
+    },
+    {
+      "lemma": "effective",
+      "cefr": "B1",
+      "ipa": "/ɪˈfektɪv/",
+      "pos": "adj.",
+      "meaning_zh": "有效的",
+      "surface": "effective",
+      "cue_ids": [
+        "cue_00027"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00027"
+    },
+    {
+      "lemma": "priority",
+      "cefr": "B2",
+      "ipa": "/praɪˈɔːrəti/",
+      "pos": "n.",
+      "meaning_zh": "优先事项",
+      "surface": "priority",
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00071"
+    },
+    {
+      "lemma": "solution",
+      "cefr": "A2",
+      "ipa": "/səˈluːʃən/",
+      "pos": "n.",
+      "meaning_zh": "解决办法",
+      "surface": "solutions",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00072"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "has rendered表示现在完成时。",
+      "cue_ids": [
+        "cue_00024",
+        "cue_00025"
+      ]
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "can cause用情态动词can。",
+      "cue_ids": [
+        "cue_00016"
+      ]
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "explanation_zh": "consist of表示组成关系。",
+      "cue_ids": [
+        "cue_00005"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "biomass",
+          "zh": "生物量（原片比较有误，见科学订正）"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "microorganism",
+          "zh": "微生物"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "beneficial",
+          "zh": "有益的"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "infection",
+          "zh": "感染"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“beneficial”意思是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "有益的"
+        },
+        {
+          "id": "B",
+          "text": "有害的"
+        },
+        {
+          "id": "C",
+          "text": "偶然的"
+        },
+        {
+          "id": "D",
+          "text": "最近的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "beneficial意为有益的。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "生物体"
+        },
+        {
+          "id": "B",
+          "text": "地面"
+        },
+        {
+          "id": "C",
+          "text": "房间"
+        },
+        {
+          "id": "D",
+          "text": "新闻"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "organism表示生物体。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "organism",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“virtually everywhere”是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "几乎到处"
+        },
+        {
+          "id": "B",
+          "text": "从未出现"
+        },
+        {
+          "id": "C",
+          "text": "仅在室内"
+        },
+        {
+          "id": "D",
+          "text": "很久以前"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "virtually表示几乎。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "single"
+        },
+        {
+          "id": "B",
+          "text": "double"
+        },
+        {
+          "id": "C",
+          "text": "many"
+        },
+        {
+          "id": "D",
+          "text": "several"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "single为单一的。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Though they consist of only a single cell,",
+        "answer": "single",
+        "start_char": 30,
+        "end_char": 36
+      },
+      "clip": {
+        "start_ms": 18530,
+        "end_ms": 20830
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "There ___ good news.",
+      "options": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "be"
+        },
+        {
+          "id": "D",
+          "text": "were"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "news是不可数名词，使用is。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00067"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“can cause”中can之后接什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "动词原形"
+        },
+        {
+          "id": "B",
+          "text": "过去分词"
+        },
+        {
+          "id": "C",
+          "text": "动词过去式"
+        },
+        {
+          "id": "D",
+          "text": "动名词"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "情态动词之后接动词原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00016"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“make it a priority”表示？",
+      "options": [
+        {
+          "id": "A",
+          "text": "将某事列为优先事项"
+        },
+        {
+          "id": "B",
+          "text": "取消某事"
+        },
+        {
+          "id": "C",
+          "text": "忘记某事"
+        },
+        {
+          "id": "D",
+          "text": "拖延某事"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "priority意为优先事项。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "Which statement is accurate according to the updated scientific note?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plants dominate global biomass estimates."
+        },
+        {
+          "id": "B",
+          "text": "Bacteria exceed all plants and animals combined."
+        },
+        {
+          "id": "C",
+          "text": "Humans consist only of bacteria."
+        },
+        {
+          "id": "D",
+          "text": "All bacteria cause infection."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "2018年全球生物量研究估计植物占主导，原片的比较已作中文订正。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "solution表示解决方法。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "solution",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "solution",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "solution 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "解决办法"
+        },
+        {
+          "id": "B",
+          "text": "生物体"
+        },
+        {
+          "id": "C",
+          "text": "抗生素"
+        },
+        {
+          "id": "D",
+          "text": "优先事项"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "solution表示解决方法。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "trillion",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪljən/",
+        "pos": "n.",
+        "meaning_zh": "万亿",
+        "surface": "trillions",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "tiny",
+        "cefr": "A2",
+        "ipa": "/ˈtaɪni/",
+        "pos": "adj.",
+        "meaning_zh": "极小的",
+        "surface": "tiny",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "bacteria",
+        "cefr": "B1",
+        "ipa": "/bækˈtɪriə/",
+        "pos": "n.",
+        "meaning_zh": "细菌",
+        "surface": "bacteria",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "around",
+        "cefr": "A1",
+        "ipa": "/əˈraʊnd/",
+        "pos": "prep.",
+        "meaning_zh": "在周围",
+        "surface": "around",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "true",
+        "cefr": "A1",
+        "ipa": "/truː/",
+        "pos": "adj.",
+        "meaning_zh": "真实的",
+        "surface": "true",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "microorganism",
+        "cefr": "C1",
+        "ipa": "/ˌmaɪkroʊˈɔːrɡənɪzəm/",
+        "pos": "n.",
+        "meaning_zh": "微生物",
+        "surface": "Microorganisms",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "form",
+        "cefr": "A2",
+        "ipa": "/fɔːrm/",
+        "pos": "n.",
+        "meaning_zh": "形态",
+        "surface": "forms",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "appear",
+        "cefr": "A2",
+        "ipa": "/əˈpɪr/",
+        "pos": "v.",
+        "meaning_zh": "出现",
+        "surface": "appear",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "Earth",
+        "cefr": "A1",
+        "ipa": "/ɜːrθ/",
+        "pos": "n.",
+        "meaning_zh": "地球",
+        "surface": "Earth",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "consist",
+        "cefr": "B1",
+        "ipa": "/kənˈsɪst/",
+        "pos": "v.",
+        "meaning_zh": "由……组成",
+        "surface": "consist",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "single",
+        "cefr": "A2",
+        "ipa": "/ˈsɪŋɡl/",
+        "pos": "adj.",
+        "meaning_zh": "单一的",
+        "surface": "single",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "cell",
+        "cefr": "A2",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "细胞",
+        "surface": "cell",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "total",
+        "cefr": "A2",
+        "ipa": "/ˈtoʊtl/",
+        "pos": "adj.",
+        "meaning_zh": "总的",
+        "surface": "total",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "biomass",
+        "cefr": "C1",
+        "ipa": "/ˈbaɪoʊmæs/",
+        "pos": "n.",
+        "meaning_zh": "生物量（原片比较有误，见科学订正）",
+        "surface": "biomass",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "greater",
+        "cefr": "A2",
+        "ipa": "/ˈɡreɪtər/",
+        "pos": "adj.",
+        "meaning_zh": "更大的",
+        "surface": "greater",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "plant",
+        "cefr": "A1",
+        "ipa": "/plænt/",
+        "pos": "n.",
+        "meaning_zh": "植物",
+        "surface": "plants",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "animal",
+        "cefr": "A1",
+        "ipa": "/ˈænɪml/",
+        "pos": "n.",
+        "meaning_zh": "动物",
+        "surface": "animals",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "combine",
+        "cefr": "B1",
+        "ipa": "/kəmˈbaɪn/",
+        "pos": "v.",
+        "meaning_zh": "合并",
+        "surface": "combined",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "virtually",
+        "cefr": "B2",
+        "ipa": "/ˈvɜːrtʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "几乎",
+        "surface": "virtually",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "everywhere",
+        "cefr": "A2",
+        "ipa": "/ˈevriwer/",
+        "pos": "adv.",
+        "meaning_zh": "到处",
+        "surface": "everywhere",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "ground",
+        "cefr": "A1",
+        "ipa": "/ɡraʊnd/",
+        "pos": "n.",
+        "meaning_zh": "地面",
+        "surface": "ground",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "water",
+        "cefr": "A1",
+        "ipa": "/ˈwɔːtər/",
+        "pos": "n.",
+        "meaning_zh": "水",
+        "surface": "water",
+        "cue_ids": [
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "kitchen",
+        "cefr": "A1",
+        "ipa": "/ˈkɪtʃɪn/",
+        "pos": "n.",
+        "meaning_zh": "厨房",
+        "surface": "kitchen",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "skin",
+        "cefr": "A2",
+        "ipa": "/skɪn/",
+        "pos": "n.",
+        "meaning_zh": "皮肤",
+        "surface": "skin",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "inside",
+        "cefr": "A1",
+        "ipa": "/ˌɪnˈsaɪd/",
+        "pos": "prep.",
+        "meaning_zh": "在……内部",
+        "surface": "inside",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "panic",
+        "cefr": "B2",
+        "ipa": "/ˈpænɪk/",
+        "pos": "n.",
+        "meaning_zh": "恐慌",
+        "surface": "panic",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "harmless",
+        "cefr": "B1",
+        "ipa": "/ˈhɑːrmləs/",
+        "pos": "adj.",
+        "meaning_zh": "无害的",
+        "surface": "harmless",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "beneficial",
+        "cefr": "B2",
+        "ipa": "/ˌbenɪˈfɪʃl/",
+        "pos": "adj.",
+        "meaning_zh": "有益的",
+        "surface": "beneficial",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "digestion",
+        "cefr": "B2",
+        "ipa": "/daɪˈdʒestʃən/",
+        "pos": "n.",
+        "meaning_zh": "消化",
+        "surface": "digestion",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "immunity",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːnəti/",
+        "pos": "n.",
+        "meaning_zh": "免疫力",
+        "surface": "immunity",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "infection",
+        "cefr": "B1",
+        "ipa": "/ɪnˈfekʃən/",
+        "pos": "n.",
+        "meaning_zh": "感染",
+        "surface": "infections",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "harmful",
+        "cefr": "B1",
+        "ipa": "/ˈhɑːrmfl/",
+        "pos": "adj.",
+        "meaning_zh": "有害的",
+        "surface": "harmful",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "minor",
+        "cefr": "B1",
+        "ipa": "/ˈmaɪnər/",
+        "pos": "adj.",
+        "meaning_zh": "较轻的",
+        "surface": "minor",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "inconvenience",
+        "cefr": "B2",
+        "ipa": "/ˌɪnkənˈviːniəns/",
+        "pos": "n.",
+        "meaning_zh": "不适、不便",
+        "surface": "inconveniences",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "epidemic",
+        "cefr": "B2",
+        "ipa": "/ˌepɪˈdemɪk/",
+        "pos": "n.",
+        "meaning_zh": "流行病",
+        "surface": "epidemics",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "fortunately",
+        "cefr": "B1",
+        "ipa": "/ˈfɔːrtʃənətli/",
+        "pos": "adv.",
+        "meaning_zh": "幸运的是",
+        "surface": "Fortunately",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "medicine",
+        "cefr": "A2",
+        "ipa": "/ˈmedɪsn/",
+        "pos": "n.",
+        "meaning_zh": "药物",
+        "surface": "medicines",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "naturally",
+        "cefr": "B1",
+        "ipa": "/ˈnætʃrəli/",
+        "pos": "adv.",
+        "meaning_zh": "自然地",
+        "surface": "naturally",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "antibiotic",
+        "cefr": "B2",
+        "ipa": "/ˌæntibaɪˈɑːtɪk/",
+        "pos": "n.",
+        "meaning_zh": "抗生素",
+        "surface": "antibiotics",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "deployment",
+        "cefr": "C1",
+        "ipa": "/dɪˈplɔɪmənt/",
+        "pos": "n.",
+        "meaning_zh": "应用",
+        "surface": "deployment",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "century",
+        "cefr": "A2",
+        "ipa": "/ˈsentʃəri/",
+        "pos": "n.",
+        "meaning_zh": "世纪",
+        "surface": "century",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "render",
+        "cefr": "C1",
+        "ipa": "/ˈrendər/",
+        "pos": "v.",
+        "meaning_zh": "使得",
+        "surface": "rendered",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "previously",
+        "cefr": "B1",
+        "ipa": "/ˈpriːviəsli/",
+        "pos": "adv.",
+        "meaning_zh": "先前",
+        "surface": "previously",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "treatable",
+        "cefr": "B2",
+        "ipa": "/ˈtriːtəbl/",
+        "pos": "adj.",
+        "meaning_zh": "可治疗的",
+        "surface": "treatable",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "disease",
+        "cefr": "A2",
+        "ipa": "/dɪˈziːz/",
+        "pos": "n.",
+        "meaning_zh": "疾病",
+        "surface": "diseases",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "effective",
+        "cefr": "B1",
+        "ipa": "/ɪˈfektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有效的",
+        "surface": "effective",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "wrong",
+        "cefr": "A1",
+        "ipa": "/rɔːŋ/",
+        "pos": "adj.",
+        "meaning_zh": "不对的",
+        "surface": "wrong",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "problem",
+        "cefr": "A1",
+        "ipa": "/ˈprɑːbləm/",
+        "pos": "n.",
+        "meaning_zh": "问题",
+        "surface": "problem",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "reason",
+        "cefr": "A2",
+        "ipa": "/ˈriːzn/",
+        "pos": "n.",
+        "meaning_zh": "原因",
+        "surface": "reason",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "theory",
+        "cefr": "B1",
+        "ipa": "/ˈθɪri/",
+        "pos": "n.",
+        "meaning_zh": "理论",
+        "surface": "theory",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "natural selection",
+        "cefr": "B2",
+        "ipa": "/ˈnætʃrəl sɪˈlekʃən/",
+        "pos": "n.",
+        "meaning_zh": "自然选择",
+        "surface": "natural selection",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "organism",
+        "cefr": "B2",
+        "ipa": "/ˈɔːrɡənɪzəm/",
+        "pos": "n.",
+        "meaning_zh": "生物体",
+        "surface": "organisms",
+        "cue_ids": [
+          "cue_00031",
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "individual",
+        "cefr": "B1",
+        "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+        "pos": "adj.",
+        "meaning_zh": "个别的",
+        "surface": "individual",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "undergo",
+        "cefr": "B2",
+        "ipa": "/ˌʌndərˈɡoʊ/",
+        "pos": "v.",
+        "meaning_zh": "经历",
+        "surface": "undergo",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "random",
+        "cefr": "B1",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "随机的",
+        "surface": "random",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "mutation",
+        "cefr": "B2",
+        "ipa": "/mjuːˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "突变（基础遗传概念）",
+        "surface": "mutations",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "useless",
+        "cefr": "A2",
+        "ipa": "/ˈjuːsləs/",
+        "pos": "adj.",
+        "meaning_zh": "无用的",
+        "surface": "useless",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "survival",
+        "cefr": "B2",
+        "ipa": "/sərˈvaɪvl/",
+        "pos": "n.",
+        "meaning_zh": "生存",
+        "surface": "survival",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "resistant",
+        "cefr": "B2",
+        "ipa": "/rɪˈzɪstənt/",
+        "pos": "adj.",
+        "meaning_zh": "具有抵抗能力的",
+        "surface": "resistant",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "certain",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrtn/",
+        "pos": "adj.",
+        "meaning_zh": "某一特定的",
+        "surface": "certain",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "good",
+        "cefr": "A1",
+        "ipa": "/ɡʊd/",
+        "pos": "adj.",
+        "meaning_zh": "好的",
+        "surface": "good",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "news",
+        "cefr": "A1",
+        "ipa": "/nuːz/",
+        "pos": "n.",
+        "meaning_zh": "消息",
+        "surface": "news",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "scientist",
+        "cefr": "A2",
+        "ipa": "/ˈsaɪəntɪst/",
+        "pos": "n.",
+        "meaning_zh": "科学家",
+        "surface": "Scientists",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "development",
+        "cefr": "B1",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "meaning_zh": "开发、发展",
+        "surface": "development",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "slow",
+        "cefr": "A2",
+        "ipa": "/sloʊ/",
+        "pos": "v.",
+        "meaning_zh": "减慢",
+        "surface": "slowed",
+        "cue_ids": [
+          "cue_00069",
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "recent",
+        "cefr": "A2",
+        "ipa": "/ˈriːsnt/",
+        "pos": "adj.",
+        "meaning_zh": "最近的",
+        "surface": "recent",
+        "cue_ids": [
+          "cue_00069",
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "priority",
+        "cefr": "B2",
+        "ipa": "/praɪˈɔːrəti/",
+        "pos": "n.",
+        "meaning_zh": "优先事项",
+        "surface": "priority",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "develop",
+        "cefr": "A2",
+        "ipa": "/dɪˈveləp/",
+        "pos": "v.",
+        "meaning_zh": "开发、发展",
+        "surface": "develop",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "novel",
+        "cefr": "B2",
+        "ipa": "/ˈnɑːvl/",
+        "pos": "adj.",
+        "meaning_zh": "新的",
+        "surface": "novel",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "treatment",
+        "cefr": "B1",
+        "ipa": "/ˈtriːtmənt/",
+        "pos": "n.",
+        "meaning_zh": "治疗方法",
+        "surface": "treatments",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "investigate",
+        "cefr": "B1",
+        "ipa": "/ɪnˈvestɪɡeɪt/",
+        "pos": "v.",
+        "meaning_zh": "研究",
+        "surface": "investigating",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "alternate",
+        "cefr": "B2",
+        "ipa": "/ˈɔːltərnət/",
+        "pos": "adj.",
+        "meaning_zh": "替代的",
+        "surface": "alternate",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "solution",
+        "cefr": "A2",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "解决办法",
+        "surface": "solutions",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "vaccine",
+        "cefr": "B2",
+        "ipa": "/vækˈsiːn/",
+        "pos": "n.",
+        "meaning_zh": "疫苗",
+        "surface": "vaccines",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "prevent",
+        "cefr": "A2",
+        "ipa": "/prɪˈvent/",
+        "pos": "v.",
+        "meaning_zh": "预防",
+        "surface": "prevent",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "curb",
+        "cefr": "C1",
+        "ipa": "/kɜːrb/",
+        "pos": "v.",
+        "meaning_zh": "遏制",
+        "surface": "curbing",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "excessive",
+        "cefr": "B2",
+        "ipa": "/ɪkˈsesɪv/",
+        "pos": "adj.",
+        "meaning_zh": "过量的",
+        "surface": "excessive",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "unnecessary",
+        "cefr": "B1",
+        "ipa": "/ʌnˈnesəseri/",
+        "pos": "adj.",
+        "meaning_zh": "不必要的",
+        "surface": "unnecessary",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "practice",
+        "cefr": "B1",
+        "ipa": "/ˈpræktɪs/",
+        "pos": "n.",
+        "meaning_zh": "实践",
+        "surface": "practice",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "major",
+        "cefr": "B1",
+        "ipa": "/ˈmeɪdʒər/",
+        "pos": "adj.",
+        "meaning_zh": "重大的",
+        "surface": "major",
+        "cue_ids": [
+          "cue_00076",
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "impact",
+        "cefr": "B1",
+        "ipa": "/ˈɪmpækt/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "impact",
+        "cue_ids": [
+          "cue_00076",
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "deescalation",
+        "cefr": "C1",
+        "ipa": "/diːˌeskəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "缓和（比喻）",
+        "surface": "deescalation",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "evolutionary",
+        "cefr": "B2",
+        "ipa": "/ˌevəˈluːʃəneri/",
+        "pos": "adj.",
+        "meaning_zh": "进化的",
+        "surface": "evolutionary",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "what if I told you",
+        "school_level": "初中",
+        "surface": "What if I told you",
+        "explanation_zh": "如果我告诉你……，用于引出话题。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "all around you",
+        "school_level": "小学",
+        "surface": "all around you?",
+        "explanation_zh": "在你周围。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "first life forms to appear",
+        "school_level": "高中",
+        "surface": "first life forms to appear on Earth.",
+        "explanation_zh": "最早出现的生命形式。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "consist of",
+        "school_level": "初中",
+        "surface": "consist of only a single cell",
+        "explanation_zh": "由单一细胞构成。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "total biomass",
+        "school_level": "拓展",
+        "surface": "total biomass",
+        "explanation_zh": "生物量总量，原视频比较错误见中文科学订正。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "greater than",
+        "school_level": "初中",
+        "surface": "greater than",
+        "explanation_zh": "表示比较：大于；不把原文数字作为正确事实。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "virtually everywhere",
+        "school_level": "初中",
+        "surface": "virtually everywhere:",
+        "explanation_zh": "几乎无处不在。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "on your skin",
+        "school_level": "小学",
+        "surface": "on your skin,",
+        "explanation_zh": "在皮肤上。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "reach for the panic button",
+        "school_level": "拓展",
+        "surface": "reach for the panic button",
+        "explanation_zh": "比喻急于惊慌。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "harmless or beneficial",
+        "school_level": "初中",
+        "surface": "are harmless or even beneficial,",
+        "explanation_zh": "无害甚至有益，修饰很多细菌而非所有。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "help digestion",
+        "school_level": "初中",
+        "surface": "helping digestion",
+        "explanation_zh": "帮助消化。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "a few bad apples",
+        "school_level": "高中",
+        "surface": "a few bad apples",
+        "explanation_zh": "少数有害的个体，比喻。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "designed to",
+        "school_level": "初中",
+        "surface": "designed to fight bacterial infections.",
+        "explanation_zh": "设计或用于治疗某些细菌感染，不代表适用所有情况。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "over the course of",
+        "school_level": "高中",
+        "surface": "over the course of the 20th century",
+        "explanation_zh": "在整个20世纪期间。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "render...treatable",
+        "school_level": "高中",
+        "surface": "rendered many previously dangerous diseases easily treatable.",
+        "explanation_zh": "使疾病可治疗；原片“容易”不能一概而论。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "more and more",
+        "school_level": "初中",
+        "surface": "more and more",
+        "explanation_zh": "越来越多。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "go wrong",
+        "school_level": "初中",
+        "surface": "go wrong",
+        "explanation_zh": "出问题。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "lie in",
+        "school_level": "高中",
+        "surface": "lies in Darwin's theory",
+        "explanation_zh": "原因在于……。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "just like",
+        "school_level": "小学",
+        "surface": "Just like any other organisms,",
+        "explanation_zh": "正如其他生物。",
+        "cue_ids": [
+          "cue_00031",
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "every now and then",
+        "school_level": "高中",
+        "surface": "every now and then,",
+        "explanation_zh": "偶尔。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "there is good news",
+        "school_level": "小学",
+        "surface": "there is good news.",
+        "explanation_zh": "有好消息。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "expression": "stay one step ahead",
+        "school_level": "高中",
+        "surface": "stay one step ahead of the bacteria,",
+        "explanation_zh": "比喻研究保持前瞻。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "in recent years",
+        "school_level": "初中",
+        "surface": "in recent years,",
+        "explanation_zh": "近几年，原视频发布于2014年。",
+        "cue_ids": [
+          "cue_00069",
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "make it a priority",
+        "school_level": "高中",
+        "surface": "made it a priority to develop novel treatments.",
+        "explanation_zh": "把开发新疗法作为优先事项。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "alternate solutions",
+        "school_level": "初中",
+        "surface": "alternate solutions,",
+        "explanation_zh": "替代性解决思路。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "prevent infections",
+        "school_level": "初中",
+        "surface": "prevent infections.",
+        "explanation_zh": "预防感染，疫苗只对某些感染有效。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "expression": "excessive and unnecessary use",
+        "school_level": "高中",
+        "surface": "excessive and unnecessary use of antibiotics,",
+        "explanation_zh": "过度和不必要使用抗生素，医疗用药由专业人员判断。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "expression": "have a major impact",
+        "school_level": "初中",
+        "surface": "have a major impact",
+        "explanation_zh": "产生重大影响。",
+        "cue_ids": [
+          "cue_00076",
+          "cue_00077"
+        ]
+      },
+      {
+        "expression": "work better than",
+        "school_level": "初中",
+        "surface": "work better than an evolutionary arms race.",
+        "explanation_zh": "比另一种方式更有效；此处为比喻，不是治疗规则。",
+        "cue_ids": [
+          "cue_00080",
+          "cue_00081"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "what if疑问构式",
+        "school_level": "高中",
+        "surface": "What if I told you",
+        "explanation_zh": "what if引出假设和问题。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "there were存在句",
+        "school_level": "初中",
+        "surface": "there were trillions",
+        "explanation_zh": "there were+复数名词。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "过去分词作后置定语",
+        "school_level": "高中",
+        "surface": "called bacteria",
+        "explanation_zh": "called修饰microorganisms。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "不定式修饰序数/first",
+        "school_level": "高中",
+        "surface": "first life forms to appear on Earth.",
+        "explanation_zh": "to appear作后置定语。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "though让步从句",
+        "school_level": "初中",
+        "surface": "Though they consist of only a single cell,",
+        "explanation_zh": "though引出让步背景。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "only修饰数量",
+        "school_level": "小学",
+        "surface": "only a single cell",
+        "explanation_zh": "强调仅一个。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "形容词比较级than",
+        "school_level": "初中",
+        "surface": "greater than",
+        "explanation_zh": "比较级+than；事实比较须参考订正。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "过去分词combined后置修饰",
+        "school_level": "高中",
+        "surface": "all plants and animals combined.",
+        "explanation_zh": "combined后置修饰合并的整体。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "副词virtually程度",
+        "school_level": "高中",
+        "surface": "virtually everywhere",
+        "explanation_zh": "virtually修饰everywhere表示几乎。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "介词on地点",
+        "school_level": "小学",
+        "surface": "on your skin,",
+        "explanation_zh": "on用于表面。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "even强调",
+        "school_level": "初中",
+        "surface": "even inside you.",
+        "explanation_zh": "even加强语气。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "否定祈使句",
+        "school_level": "小学",
+        "surface": "Don't reach for the panic button",
+        "explanation_zh": "Don’t+原形。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "并列形容词",
+        "school_level": "小学",
+        "surface": "harmless or even beneficial,",
+        "explanation_zh": "or并列两个形容词。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "现在分词表示伴随说明",
+        "school_level": "高中",
+        "surface": "helping digestion and immunity.",
+        "explanation_zh": "helping说明有益影响。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "高中",
+        "surface": "that can cause harmful infections,",
+        "explanation_zh": "that修饰前面的少数对象。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "情态动词can",
+        "school_level": "小学",
+        "surface": "can cause",
+        "explanation_zh": "can后接原形。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "过去分词修饰名词",
+        "school_level": "高中",
+        "surface": "designed to fight bacterial infections.",
+        "explanation_zh": "designed修饰medicines。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "of介词短语修饰名词",
+        "school_level": "初中",
+        "surface": "of antibiotics",
+        "explanation_zh": "of说明药物的应用。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "现在完成时has rendered",
+        "school_level": "高中",
+        "surface": "has rendered",
+        "explanation_zh": "has+过去分词说明过去产生的影响。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "render宾语补足语",
+        "school_level": "高中",
+        "surface": "rendered many previously dangerous diseases easily treatable.",
+        "explanation_zh": "使某物具有某种状态；科学事实以订正为准。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "现在进行时becoming",
+        "school_level": "初中",
+        "surface": "are becoming less effective.",
+        "explanation_zh": "are+doing描述变化。",
+        "cue_ids": [
+          "cue_00026",
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "did一般疑问句",
+        "school_level": "初中",
+        "surface": "Did something go wrong",
+        "explanation_zh": "did后动词原形。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "不定式表结果或目的",
+        "school_level": "高中",
+        "surface": "to make them stop working?",
+        "explanation_zh": "to引出结果性说明。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "make宾语加原形",
+        "school_level": "初中",
+        "surface": "make them stop working?",
+        "explanation_zh": "make+宾语+原形。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "not...but...并列对照",
+        "school_level": "高中",
+        "surface": "not with the antibiotics but the bacteria",
+        "explanation_zh": "用not...but...对比。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "一般现在时单三",
+        "school_level": "小学",
+        "surface": "reason lies in",
+        "explanation_zh": "主语reason单数，lie加s。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "can undergo情态动词",
+        "school_level": "初中",
+        "surface": "can undergo random mutations.",
+        "explanation_zh": "can后用原形undergo。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "of介词表示范围",
+        "school_level": "初中",
+        "surface": "Many of these mutations",
+        "explanation_zh": "many of+复数名词。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "or并列形容词",
+        "school_level": "小学",
+        "surface": "harmful or useless,",
+        "explanation_zh": "or连接两种可能状态。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "there be单数",
+        "school_level": "小学",
+        "surface": "there is good news.",
+        "explanation_zh": "news不可数，用is。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "初中",
+        "surface": "Scientists are working",
+        "explanation_zh": "are+doing。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "although让步与完成时",
+        "school_level": "高中",
+        "surface": "although development of new antibiotics has slowed",
+        "explanation_zh": "although引出让步，has slowed为现在完成时。",
+        "cue_ids": [
+          "cue_00069",
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "it形式宾语",
+        "school_level": "高中",
+        "surface": "made it a priority to develop novel treatments.",
+        "explanation_zh": "it形式宾语，不定式是真正宾语。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "point_name": "现在进行时investigating",
+        "school_level": "初中",
+        "surface": "scientists are investigating",
+        "explanation_zh": "are+doing。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "不定式表目的",
+        "school_level": "初中",
+        "surface": "to prevent infections.",
+        "explanation_zh": "不定式表示目的。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "动名词作主语成分",
+        "school_level": "高中",
+        "surface": "curbing the excessive and unnecessary use of antibiotics,",
+        "explanation_zh": "curbing是动名词短语；此处只讲句法。",
+        "cue_ids": [
+          "cue_00074",
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "can have情态",
+        "school_level": "小学",
+        "surface": "can have a major impact",
+        "explanation_zh": "can+原形have。",
+        "cue_ids": [
+          "cue_00076",
+          "cue_00077"
+        ]
+      },
+      {
+        "point_name": "may表可能性",
+        "school_level": "初中",
+        "surface": "may sometimes work better",
+        "explanation_zh": "may表示可能而非必然。",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      }
+    ]
+  }
+}
