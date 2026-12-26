@@ -1,0 +1,2817 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "0b021a3347409e35a9128be255e476c8a9450d79ed4d237b5dfb0888c8b830fc",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p178",
+  "source_sha256": "4ca77607cc7081811b1e27fd80637a855d467155638ce6c379beaac5140da472",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "0b021a3347409e35a9128be255e476c8a9450d79ed4d237b5dfb0888c8b830fc",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p178",
+      "title_zh": "疫苗如何发挥作用（免疫学基础）",
+      "title_en": "How do vaccines work?",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 276,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=178",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 178
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/dgqexlfi.json",
+        "sha256": "9dc4d218ed1e7ed11866e1b1bbdf13da5b24a9a4fd5524ce12efd34a88be16df",
+        "count": 77
+      },
+      "zh": {
+        "url": "https://u.pone.rs/wmhocdug.json",
+        "sha256": "ff1bb128ff1f8cb04eab7c19b21a0e252cdf6ef907428dfa35caa9c9841a731d",
+        "count": 74
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "疫苗如何发挥作用（免疫学基础）",
+  "title_en": "How do vaccines work?",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 178,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户提供2014年TED-Ed原片授权同P双轨，EN77/ZH74。英语原轨和原SRT保留，中文可见科学和医学伦理校订。1796年历史事件不作为可操作示范；现代研究要求伦理审查和知情同意。先天及适应性免疫可以共同作用；咳嗽发热不是免疫有效的必要指标；减毒疫苗适用限制因患者和产品而异，非活疫苗也能产生持久保护；预防与治疗不同，2014展望与当前进展明确区分。仅基础生物学和语言，不讲历史实验操作、病原体处理、疫苗制造、给药步骤或医学个案。WHO https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/ebola-disease https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-1-principles-of-vaccination.html https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-preventive-hiv-vaccine",
+  "words": [
+    {
+      "lemma": "vaccine",
+      "cefr": "B2",
+      "ipa": "/vækˈsiːn/",
+      "pos": "n.",
+      "meaning_zh": "疫苗",
+      "surface": "vaccine",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00007"
+    },
+    {
+      "lemma": "immune",
+      "cefr": "B2",
+      "ipa": "/ɪˈmjuːn/",
+      "pos": "adj.",
+      "meaning_zh": "免疫的",
+      "surface": "immune",
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00010"
+    },
+    {
+      "lemma": "response",
+      "cefr": "B1",
+      "ipa": "/rɪˈspɑːns/",
+      "pos": "n.",
+      "meaning_zh": "应答；反应",
+      "surface": "responses",
+      "cue_ids": [
+        "cue_00013"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00013"
+    },
+    {
+      "lemma": "memory",
+      "cefr": "A2",
+      "ipa": "/ˈmeməri/",
+      "pos": "n.",
+      "meaning_zh": "记忆；这里指免疫记忆",
+      "surface": "memory",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00022"
+    },
+    {
+      "lemma": "pathogen",
+      "cefr": "C1",
+      "ipa": "/ˈpæθədʒən/",
+      "pos": "n.",
+      "meaning_zh": "病原体",
+      "surface": "pathogen",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00025"
+    },
+    {
+      "lemma": "identify",
+      "cefr": "B1",
+      "ipa": "/aɪˈdentɪfaɪ/",
+      "pos": "v.",
+      "meaning_zh": "识别",
+      "surface": "identify",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00014"
+    },
+    {
+      "lemma": "protection",
+      "cefr": "B1",
+      "ipa": "/prəˈtekʃən/",
+      "pos": "n.",
+      "meaning_zh": "保护",
+      "surface": "protection",
+      "cue_ids": [
+        "cue_00003"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00003"
+    },
+    {
+      "lemma": "adaptive",
+      "cefr": "C1",
+      "ipa": "/əˈdæptɪv/",
+      "pos": "adj.",
+      "meaning_zh": "适应性的",
+      "surface": "adaptive",
+      "cue_ids": [
+        "cue_00019"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00019"
+    },
+    {
+      "lemma": "antigen",
+      "cefr": "C1",
+      "ipa": "/ˈæntɪdʒən/",
+      "pos": "n.",
+      "meaning_zh": "抗原；可被免疫系统识别的物质",
+      "surface": "antigen",
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00053"
+    },
+    {
+      "lemma": "discovery",
+      "cefr": "A2",
+      "ipa": "/dɪˈskʌvəri/",
+      "pos": "n.",
+      "meaning_zh": "发现",
+      "surface": "discovery",
+      "cue_ids": [
+        "cue_00072"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00072"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "are recruited为一般现在时被动。",
+      "cue_ids": [
+        "cue_00020"
+      ]
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "has resulted为现在完成时。",
+      "cue_ids": [
+        "cue_00038"
+      ]
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "how vaccines function为宾语从句。",
+      "cue_ids": [
+        "cue_00009"
+      ]
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "explanation_zh": "if引导条件从句。",
+      "cue_ids": [
+        "cue_00025"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "vaccine",
+          "zh": "疫苗"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "immune",
+          "zh": "免疫的"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "response",
+          "zh": "应答；反应"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "memory",
+          "zh": "记忆；这里指免疫记忆"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“pathogen”是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "信息"
+        },
+        {
+          "id": "B",
+          "text": "病原体"
+        },
+        {
+          "id": "C",
+          "text": "科学猜想"
+        },
+        {
+          "id": "D",
+          "text": "防线"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "pathogen表示病原体。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "识别"
+        },
+        {
+          "id": "B",
+          "text": "提供"
+        },
+        {
+          "id": "C",
+          "text": "发展"
+        },
+        {
+          "id": "D",
+          "text": "保护"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "identify是识别。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "identify",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "grammar_mcq",
+      "prompt": "“in an attempt to identify”中的to identify是什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "过去式"
+        },
+        {
+          "id": "B",
+          "text": "现在分词"
+        },
+        {
+          "id": "C",
+          "text": "动词不定式"
+        },
+        {
+          "id": "D",
+          "text": "从句"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "to加动词原形构成不定式。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "response"
+        },
+        {
+          "id": "B",
+          "text": "vaccine"
+        },
+        {
+          "id": "C",
+          "text": "system"
+        },
+        {
+          "id": "D",
+          "text": "memory"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "memory表示记忆。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "creating a memory of what the invaders look like,",
+        "answer": "memory",
+        "start_char": 11,
+        "end_char": 17
+      },
+      "clip": {
+        "start_ms": 78330,
+        "end_ms": 81480
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "The immune system ___ us against infections.",
+      "options": [
+        {
+          "id": "A",
+          "text": "defend"
+        },
+        {
+          "id": "B",
+          "text": "defends"
+        },
+        {
+          "id": "C",
+          "text": "defending"
+        },
+        {
+          "id": "D",
+          "text": "defended"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "第三人称单数主语配defends。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“This has resulted in…”使用何种时态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般现在时"
+        },
+        {
+          "id": "B",
+          "text": "一般过去时"
+        },
+        {
+          "id": "C",
+          "text": "现在完成时"
+        },
+        {
+          "id": "D",
+          "text": "一般将来时"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "has+过去分词为现在完成时。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00038"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "What does the phrase “in the first place” mean here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "First of all."
+        },
+        {
+          "id": "B",
+          "text": "At a hospital."
+        },
+        {
+          "id": "C",
+          "text": "Eventually."
+        },
+        {
+          "id": "D",
+          "text": "In a race."
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "in the first place表示首先。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00010",
+        "cue_00011"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "“A vaccine can help the immune system recognize a pathogen.”说明什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "疫苗一定能治疗所有感染"
+        },
+        {
+          "id": "B",
+          "text": "接种一定会发热"
+        },
+        {
+          "id": "C",
+          "text": "免疫记忆与大脑记忆相同"
+        },
+        {
+          "id": "D",
+          "text": "疫苗可以帮助免疫系统识别相应病原体"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "疫苗帮助形成针对相应抗原的免疫应答或记忆，不保证100%保护，也不等于治疗已感染。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00022",
+        "cue_00023",
+        "cue_00024",
+        "cue_00025"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "antigen表示抗原。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "antigen",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "antigen",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "antigen 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "记忆"
+        },
+        {
+          "id": "B",
+          "text": "蛋白质"
+        },
+        {
+          "id": "C",
+          "text": "抗原"
+        },
+        {
+          "id": "D",
+          "text": "风险"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "antigen表示抗原。",
+      "word_ids": [
+        "w09"
+      ],
+      "cue_ids": [
+        "cue_00053"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "scientist",
+        "cefr": "A2",
+        "ipa": "/ˈsaɪəntɪst/",
+        "pos": "n.",
+        "meaning_zh": "科学家",
+        "surface": "scientist",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "hunch",
+        "cefr": "C1",
+        "ipa": "/hʌntʃ/",
+        "pos": "n.",
+        "meaning_zh": "直觉；尚无充分证据的猜想",
+        "surface": "hunch",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "provide",
+        "cefr": "A2",
+        "ipa": "/prəˈvaɪd/",
+        "pos": "v.",
+        "meaning_zh": "提供",
+        "surface": "provide",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "protection",
+        "cefr": "B1",
+        "ipa": "/prəˈtekʃən/",
+        "pos": "n.",
+        "meaning_zh": "保护",
+        "surface": "protection",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "outbreak",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtbreɪk/",
+        "pos": "n.",
+        "meaning_zh": "暴发",
+        "surface": "outbreaks",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "related",
+        "cefr": "B1",
+        "ipa": "/rɪˈleɪtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "有关联的",
+        "surface": "related",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "virus",
+        "cefr": "B1",
+        "ipa": "/ˈvaɪrəs/",
+        "pos": "n.",
+        "meaning_zh": "病毒",
+        "surface": "virus",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "success",
+        "cefr": "A2",
+        "ipa": "/səkˈses/",
+        "pos": "n.",
+        "meaning_zh": "成功",
+        "surface": "success",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "vaccine",
+        "cefr": "B2",
+        "ipa": "/vækˈsiːn/",
+        "pos": "n.",
+        "meaning_zh": "疫苗",
+        "surface": "vaccine",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "work",
+        "cefr": "A1",
+        "ipa": "/wɜːrk/",
+        "pos": "v.",
+        "meaning_zh": "起作用",
+        "surface": "work",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "understand",
+        "cefr": "A2",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "理解",
+        "surface": "understand",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "function",
+        "cefr": "B1",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "v.",
+        "meaning_zh": "发挥作用",
+        "surface": "function",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "immune",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːn/",
+        "pos": "adj.",
+        "meaning_zh": "免疫的",
+        "surface": "immune",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "system",
+        "cefr": "A2",
+        "ipa": "/ˈsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "系统",
+        "surface": "system",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "defend",
+        "cefr": "B1",
+        "ipa": "/dɪˈfend/",
+        "pos": "v.",
+        "meaning_zh": "防御；保护",
+        "surface": "defends",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "contagious",
+        "cefr": "C1",
+        "ipa": "/kənˈteɪdʒəs/",
+        "pos": "adj.",
+        "meaning_zh": "具有传染性的",
+        "surface": "contagious",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "disease",
+        "cefr": "A2",
+        "ipa": "/dɪˈziːz/",
+        "pos": "n.",
+        "meaning_zh": "疾病",
+        "surface": "diseases",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "foreign",
+        "cefr": "A2",
+        "ipa": "/ˈfɔːrən/",
+        "pos": "adj.",
+        "meaning_zh": "外来的",
+        "surface": "foreign",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "microbe",
+        "cefr": "C1",
+        "ipa": "/ˈmaɪkroʊb/",
+        "pos": "n.",
+        "meaning_zh": "微生物",
+        "surface": "microbes",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "invade",
+        "cefr": "B2",
+        "ipa": "/ɪnˈveɪd/",
+        "pos": "v.",
+        "meaning_zh": "侵入",
+        "surface": "invade",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "trigger",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪɡər/",
+        "pos": "v.",
+        "meaning_zh": "触发",
+        "surface": "triggers",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "series",
+        "cefr": "B1",
+        "ipa": "/ˈsɪriːz/",
+        "pos": "n.",
+        "meaning_zh": "系列",
+        "surface": "series",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "response",
+        "cefr": "B1",
+        "ipa": "/rɪˈspɑːns/",
+        "pos": "n.",
+        "meaning_zh": "应答；反应",
+        "surface": "responses",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "attempt",
+        "cefr": "B1",
+        "ipa": "/əˈtempt/",
+        "pos": "n.",
+        "meaning_zh": "尝试",
+        "surface": "attempt",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "identify",
+        "cefr": "B1",
+        "ipa": "/aɪˈdentɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "识别",
+        "surface": "identify",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "remove",
+        "cefr": "A2",
+        "ipa": "/rɪˈmuːv/",
+        "pos": "v.",
+        "meaning_zh": "去除",
+        "surface": "remove",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "sign",
+        "cefr": "A2",
+        "ipa": "/saɪn/",
+        "pos": "n.",
+        "meaning_zh": "迹象",
+        "surface": "signs",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "cough",
+        "cefr": "A2",
+        "ipa": "/kɔːf/",
+        "pos": "v.",
+        "meaning_zh": "咳嗽",
+        "surface": "coughing",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "sneeze",
+        "cefr": "B1",
+        "ipa": "/sniːz/",
+        "pos": "v.",
+        "meaning_zh": "打喷嚏",
+        "surface": "sneezing",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "inflammation",
+        "cefr": "C1",
+        "ipa": "/ˌɪnfləˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "炎症",
+        "surface": "inflammation",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "fever",
+        "cefr": "A2",
+        "ipa": "/ˈfiːvər/",
+        "pos": "n.",
+        "meaning_zh": "发热",
+        "surface": "fever",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "experience",
+        "cefr": "A2",
+        "ipa": "/ɪkˈspɪriəns/",
+        "pos": "v.",
+        "meaning_zh": "经历",
+        "surface": "experience",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "trap",
+        "cefr": "B1",
+        "ipa": "/træp/",
+        "pos": "v.",
+        "meaning_zh": "困住",
+        "surface": "trap",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "deter",
+        "cefr": "C1",
+        "ipa": "/dɪˈtɜːr/",
+        "pos": "v.",
+        "meaning_zh": "阻止",
+        "surface": "deter",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "rid",
+        "cefr": "B2",
+        "ipa": "/rɪd/",
+        "pos": "v.",
+        "meaning_zh": "使摆脱",
+        "surface": "rid",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "threatening",
+        "cefr": "B2",
+        "ipa": "/ˈθretənɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "构成威胁的",
+        "surface": "threatening",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "bacteria",
+        "cefr": "B2",
+        "ipa": "/bækˈtɪriə/",
+        "pos": "n.",
+        "meaning_zh": "细菌（复数）",
+        "surface": "bacteria",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "innate",
+        "cefr": "C1",
+        "ipa": "/ɪˈneɪt/",
+        "pos": "adj.",
+        "meaning_zh": "先天的",
+        "surface": "innate",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "defense",
+        "cefr": "B1",
+        "ipa": "/dɪˈfens/",
+        "pos": "n.",
+        "meaning_zh": "防御",
+        "surface": "defense",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "adaptive",
+        "cefr": "C1",
+        "ipa": "/əˈdæptɪv/",
+        "pos": "adj.",
+        "meaning_zh": "适应性的",
+        "surface": "adaptive",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "immunity",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːnəti/",
+        "pos": "n.",
+        "meaning_zh": "免疫；免疫力",
+        "surface": "immunity",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "special",
+        "cefr": "A1",
+        "ipa": "/ˈspeʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "特殊的",
+        "surface": "special",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "cell",
+        "cefr": "A2",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "细胞",
+        "surface": "cells",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "recruit",
+        "cefr": "C1",
+        "ipa": "/rɪˈkruːt/",
+        "pos": "v.",
+        "meaning_zh": "招募；此处指动员免疫细胞",
+        "surface": "recruited",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "fight",
+        "cefr": "A2",
+        "ipa": "/faɪt/",
+        "pos": "v.",
+        "meaning_zh": "抵抗",
+        "surface": "fight",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "record",
+        "cefr": "B1",
+        "ipa": "/rɪˈkɔːrd/",
+        "pos": "v.",
+        "meaning_zh": "记录",
+        "surface": "record",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "information",
+        "cefr": "A1",
+        "ipa": "/ˌɪnfərˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "信息",
+        "surface": "information",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "create",
+        "cefr": "A2",
+        "ipa": "/kriˈeɪt/",
+        "pos": "v.",
+        "meaning_zh": "形成",
+        "surface": "creating",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "memory",
+        "cefr": "A2",
+        "ipa": "/ˈmeməri/",
+        "pos": "n.",
+        "meaning_zh": "记忆；这里指免疫记忆",
+        "surface": "memory",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "invader",
+        "cefr": "C1",
+        "ipa": "/ɪnˈveɪdər/",
+        "pos": "n.",
+        "meaning_zh": "入侵者",
+        "surface": "invaders",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "know-how",
+        "cefr": "B2",
+        "ipa": "/ˈnoʊ haʊ/",
+        "pos": "n.",
+        "meaning_zh": "知识与经验",
+        "surface": "know-how",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "handy",
+        "cefr": "B1",
+        "ipa": "/ˈhændi/",
+        "pos": "adj.",
+        "meaning_zh": "有用的；方便的",
+        "surface": "handy",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "pathogen",
+        "cefr": "C1",
+        "ipa": "/ˈpæθədʒən/",
+        "pos": "n.",
+        "meaning_zh": "病原体",
+        "surface": "pathogen",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "despite",
+        "cefr": "B1",
+        "ipa": "/dɪˈspaɪt/",
+        "pos": "prep.",
+        "meaning_zh": "尽管",
+        "surface": "despite",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "risk",
+        "cefr": "A2",
+        "ipa": "/rɪsk/",
+        "pos": "n.",
+        "meaning_zh": "风险",
+        "surface": "risk",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "involve",
+        "cefr": "B1",
+        "ipa": "/ɪnˈvɑːlv/",
+        "pos": "v.",
+        "meaning_zh": "涉及",
+        "surface": "involved",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "respond",
+        "cefr": "B1",
+        "ipa": "/rɪˈspɑːnd/",
+        "pos": "v.",
+        "meaning_zh": "作出反应",
+        "surface": "respond",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "build",
+        "cefr": "A1",
+        "ipa": "/bɪld/",
+        "pos": "v.",
+        "meaning_zh": "建立",
+        "surface": "build",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "weak",
+        "cefr": "A2",
+        "ipa": "/wiːk/",
+        "pos": "adj.",
+        "meaning_zh": "虚弱的",
+        "surface": "weak",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "serious",
+        "cefr": "A2",
+        "ipa": "/ˈsɪriəs/",
+        "pos": "adj.",
+        "meaning_zh": "严重的",
+        "surface": "serious",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "particularly",
+        "cefr": "B1",
+        "ipa": "/pərˈtɪkjələrli/",
+        "pos": "adv.",
+        "meaning_zh": "尤其",
+        "surface": "particularly",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "severe",
+        "cefr": "B2",
+        "ipa": "/sɪˈvɪr/",
+        "pos": "adj.",
+        "meaning_zh": "严重的",
+        "surface": "severe",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "prepare",
+        "cefr": "A2",
+        "ipa": "/prɪˈper/",
+        "pos": "v.",
+        "meaning_zh": "准备",
+        "surface": "prepare",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "ill",
+        "cefr": "A2",
+        "ipa": "/ɪl/",
+        "pos": "adj.",
+        "meaning_zh": "生病的",
+        "surface": "ill",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "principle",
+        "cefr": "B2",
+        "ipa": "/ˈprɪnsəpəl/",
+        "pos": "n.",
+        "meaning_zh": "原理",
+        "surface": "principles",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "itself",
+        "cefr": "A2",
+        "ipa": "/ɪtˈself/",
+        "pos": "pron.",
+        "meaning_zh": "它自身",
+        "surface": "itself",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "expose",
+        "cefr": "B2",
+        "ipa": "/ɪkˈspoʊz/",
+        "pos": "v.",
+        "meaning_zh": "使接触",
+        "surface": "exposing",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "strength",
+        "cefr": "A2",
+        "ipa": "/streŋθ/",
+        "pos": "n.",
+        "meaning_zh": "强度",
+        "surface": "strength",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "result",
+        "cefr": "B1",
+        "ipa": "/rɪˈzʌlt/",
+        "pos": "v.",
+        "meaning_zh": "产生结果",
+        "surface": "resulted",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "uniquely",
+        "cefr": "B2",
+        "ipa": "/juˈniːkli/",
+        "pos": "adv.",
+        "meaning_zh": "独特地",
+        "surface": "uniquely",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "separate",
+        "cefr": "B1",
+        "ipa": "/ˈsepəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "划分",
+        "surface": "separated",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "type",
+        "cefr": "A2",
+        "ipa": "/taɪp/",
+        "pos": "n.",
+        "meaning_zh": "类型",
+        "surface": "types",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "attenuated",
+        "cefr": "C2",
+        "ipa": "/əˈtenjueɪtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "减毒的（疫苗类别术语）",
+        "surface": "attenuated",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "inactive",
+        "cefr": "B2",
+        "ipa": "/ɪnˈæktɪv/",
+        "pos": "adj.",
+        "meaning_zh": "失去活性的",
+        "surface": "inactive",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "immune response",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːn rɪˈspɑːns/",
+        "pos": "n.",
+        "meaning_zh": "免疫应答",
+        "surface": "immune response",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "recognize",
+        "cefr": "A2",
+        "ipa": "/ˈrekəɡnaɪz/",
+        "pos": "v.",
+        "meaning_zh": "识别",
+        "surface": "recognize",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "profile",
+        "cefr": "B2",
+        "ipa": "/ˈproʊfaɪl/",
+        "pos": "n.",
+        "meaning_zh": "描述；此处为比喻",
+        "surface": "profile",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "preparation",
+        "cefr": "B1",
+        "ipa": "/ˌprepəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "准备",
+        "surface": "preparation",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "downside",
+        "cefr": "C1",
+        "ipa": "/ˈdaʊnsaɪd/",
+        "pos": "n.",
+        "meaning_zh": "不利之处",
+        "surface": "downside",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "long-lasting",
+        "cefr": "B2",
+        "ipa": "/ˌlɔːŋ ˈlæstɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "持久的；并非所有非活疫苗都不能产生持久免疫",
+        "surface": "long-lasting",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "subunit",
+        "cefr": "C2",
+        "ipa": "/ˈsʌbjuːnɪt/",
+        "pos": "n.",
+        "meaning_zh": "亚单位",
+        "surface": "subunit",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "antigen",
+        "cefr": "C1",
+        "ipa": "/ˈæntɪdʒən/",
+        "pos": "n.",
+        "meaning_zh": "抗原；可被免疫系统识别的物质",
+        "surface": "antigen",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "ingredient",
+        "cefr": "B1",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "meaning_zh": "成分",
+        "surface": "ingredient",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "actually",
+        "cefr": "A2",
+        "ipa": "/ˈæktʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "实际上",
+        "surface": "actually",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "protein",
+        "cefr": "B1",
+        "ipa": "/ˈproʊtiːn/",
+        "pos": "n.",
+        "meaning_zh": "蛋白质",
+        "surface": "proteins",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "polysaccharide",
+        "cefr": "C2",
+        "ipa": "/ˌpɑːliˈsækəraɪd/",
+        "pos": "n.",
+        "meaning_zh": "多糖",
+        "surface": "polysaccharides",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "prompt",
+        "cefr": "B2",
+        "ipa": "/prɑːmpt/",
+        "pos": "v.",
+        "meaning_zh": "促使",
+        "surface": "prompt",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "specific",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "pos": "adj.",
+        "meaning_zh": "特定的",
+        "surface": "specific",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "range",
+        "cefr": "B1",
+        "ipa": "/reɪndʒ/",
+        "pos": "n.",
+        "meaning_zh": "系列；范围",
+        "surface": "range",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "DNA",
+        "cefr": "B2",
+        "ipa": "/ˌdiː en ˈeɪ/",
+        "pos": "n.",
+        "meaning_zh": "脱氧核糖核酸",
+        "surface": "DNA",
+        "cue_ids": [
+          "cue_00058",
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "strong",
+        "cefr": "A1",
+        "ipa": "/strɔːŋ/",
+        "pos": "adj.",
+        "meaning_zh": "强的",
+        "surface": "stronger",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "future",
+        "cefr": "A1",
+        "ipa": "/ˈfjuːtʃər/",
+        "pos": "adj.",
+        "meaning_zh": "未来的",
+        "surface": "future",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "threat",
+        "cefr": "B1",
+        "ipa": "/θret/",
+        "pos": "n.",
+        "meaning_zh": "威胁",
+        "surface": "threats",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "genetic",
+        "cefr": "B2",
+        "ipa": "/dʒəˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "遗传的",
+        "surface": "genetic",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "patient",
+        "cefr": "A2",
+        "ipa": "/ˈpeɪʃənt/",
+        "pos": "n.",
+        "meaning_zh": "患者",
+        "surface": "patient",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "effective",
+        "cefr": "B1",
+        "ipa": "/ɪˈfektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有效的",
+        "surface": "effective",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "treatment",
+        "cefr": "B1",
+        "ipa": "/ˈtriːtmənt/",
+        "pos": "n.",
+        "meaning_zh": "治疗",
+        "surface": "treatments",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "invasive",
+        "cefr": "C1",
+        "ipa": "/ɪnˈveɪsɪv/",
+        "pos": "adj.",
+        "meaning_zh": "侵入性的",
+        "surface": "invasive",
+        "cue_ids": [
+          "cue_00070",
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "discovery",
+        "cefr": "A2",
+        "ipa": "/dɪˈskʌvəri/",
+        "pos": "n.",
+        "meaning_zh": "发现",
+        "surface": "discovery",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "spur",
+        "cefr": "C1",
+        "ipa": "/spɜːr/",
+        "pos": "v.",
+        "meaning_zh": "推动；激励",
+        "surface": "spurred",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "medicine",
+        "cefr": "A2",
+        "ipa": "/ˈmedɪsən/",
+        "pos": "n.",
+        "meaning_zh": "医学",
+        "surface": "medicine",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "decade",
+        "cefr": "B1",
+        "ipa": "/ˈdekeɪd/",
+        "pos": "n.",
+        "meaning_zh": "十年",
+        "surface": "decades",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "development",
+        "cefr": "B1",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "meaning_zh": "发展",
+        "surface": "development",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "allow",
+        "cefr": "A2",
+        "ipa": "/əˈlaʊ/",
+        "pos": "v.",
+        "meaning_zh": "使能够",
+        "surface": "allow",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "treat",
+        "cefr": "A2",
+        "ipa": "/triːt/",
+        "pos": "v.",
+        "meaning_zh": "治疗；此处为2014年研究展望，不等于现有预防疫苗能治疗已感染者",
+        "surface": "treat",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "with a hunch",
+        "school_level": "高中",
+        "surface": "with a hunch",
+        "explanation_zh": "带着一种直觉；科学猜想需验证。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "provide protection",
+        "school_level": "初中",
+        "surface": "provide the protection needed to save people",
+        "explanation_zh": "提供所需保护；仅概念。",
+        "cue_ids": [
+          "cue_00003",
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "why did it work",
+        "school_level": "小学",
+        "surface": "why did it work?",
+        "explanation_zh": "为什么奏效？",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "how vaccines function",
+        "school_level": "初中",
+        "surface": "how vaccines function",
+        "explanation_zh": "疫苗如何发挥作用。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "immune system",
+        "school_level": "初中",
+        "surface": "immune system",
+        "explanation_zh": "免疫系统；由免疫细胞、组织和分子等组成。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "defend against",
+        "school_level": "初中",
+        "surface": "defends us against contagious diseases",
+        "explanation_zh": "防御传染病。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "in the first place",
+        "school_level": "高中",
+        "surface": "in the first place.",
+        "explanation_zh": "首先；原本。",
+        "cue_ids": [
+          "cue_00010",
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "a series of",
+        "school_level": "初中",
+        "surface": "a series of responses",
+        "explanation_zh": "一系列应答。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "in an attempt to",
+        "school_level": "高中",
+        "surface": "in an attempt to identify",
+        "explanation_zh": "试图识别。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "remove from",
+        "school_level": "初中",
+        "surface": "remove them from our bodies.",
+        "explanation_zh": "从体内清除。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "signs that",
+        "school_level": "初中",
+        "surface": "The signs that this immune response is working",
+        "explanation_zh": "表示……的迹象。发热或咳嗽不是免疫效果的必要证据。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "rid of",
+        "school_level": "高中",
+        "surface": "rid the body of threatening things",
+        "explanation_zh": "使身体摆脱威胁；症状不等于防御的充分或必要条件。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "line of defense",
+        "school_level": "初中",
+        "surface": "second line of defense",
+        "explanation_zh": "防线；先天及适应性免疫可同时协同。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "adaptive immunity",
+        "school_level": "拓展",
+        "surface": "adaptive immunity",
+        "explanation_zh": "适应性免疫；有针对性并能形成免疫记忆。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "be recruited",
+        "school_level": "高中",
+        "surface": "are recruited",
+        "explanation_zh": "被动员；讲解免疫细胞参与应答。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "record information",
+        "school_level": "初中",
+        "surface": "record information about them",
+        "explanation_zh": "记录信息；此处为免疫记忆比喻。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "create a memory",
+        "school_level": "初中",
+        "surface": "creating a memory",
+        "explanation_zh": "形成记忆；指免疫系统的持久记忆而非大脑记忆。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "how best to",
+        "school_level": "高中",
+        "surface": "how best to fight them.",
+        "explanation_zh": "怎样最有效地应对。",
+        "cue_ids": [
+          "cue_00022",
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "come in handy",
+        "school_level": "初中",
+        "surface": "becomes handy",
+        "explanation_zh": "变得有用；常见表达come in handy。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "the same pathogen",
+        "school_level": "初中",
+        "surface": "the same pathogen",
+        "explanation_zh": "相同病原体；针对相应抗原形成免疫记忆。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "despite this",
+        "school_level": "初中",
+        "surface": "despite this smart response",
+        "explanation_zh": "尽管有这种应答。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "risk involved",
+        "school_level": "初中",
+        "surface": "a risk involved",
+        "explanation_zh": "涉及的风险。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "take time to",
+        "school_level": "初中",
+        "surface": "takes time to learn",
+        "explanation_zh": "需要时间学习；免疫应答建立需要一定时间。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "respond to",
+        "school_level": "初中",
+        "surface": "respond to pathogens",
+        "explanation_zh": "对病原体产生应答。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "build up",
+        "school_level": "初中",
+        "surface": "build up these defenses.",
+        "explanation_zh": "逐渐建立防御。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "even then",
+        "school_level": "初中",
+        "surface": "even then",
+        "explanation_zh": "即便如此。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "what if",
+        "school_level": "初中",
+        "surface": "what if we could prepare",
+        "explanation_zh": "如果……会怎样？引出假设。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "come in",
+        "school_level": "初中",
+        "surface": "vaccines come in.",
+        "explanation_zh": "疫苗发挥作用。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "use the same principles",
+        "school_level": "初中",
+        "surface": "Using the same principles",
+        "explanation_zh": "使用相同原理。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "adaptive immune system",
+        "school_level": "拓展",
+        "surface": "the body's adaptive immune system",
+        "explanation_zh": "身体的适应性免疫系统。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "without doing",
+        "school_level": "初中",
+        "surface": "without exposing humans",
+        "explanation_zh": "在不使人接触……的情况下；疫苗不以造成完整疾病为目标。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "result in",
+        "school_level": "初中",
+        "surface": "resulted in many vaccines",
+        "explanation_zh": "产生许多疫苗。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "expression": "separate into",
+        "school_level": "初中",
+        "surface": "separated into many different types.",
+        "explanation_zh": "分为不同类别。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "trigger an immune response",
+        "school_level": "拓展",
+        "surface": "trigger an immune response",
+        "explanation_zh": "诱发免疫应答；无个案操作建议。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "teach the body",
+        "school_level": "高中",
+        "surface": "teaching the body to recognize",
+        "explanation_zh": "使身体学会识别；这是免疫记忆的比喻。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "in preparation",
+        "school_level": "高中",
+        "surface": "in preparation.",
+        "explanation_zh": "作为准备。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "the downside is that",
+        "school_level": "高中",
+        "surface": "The downside is that",
+        "explanation_zh": "不足之处是……。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "long-lasting immunity",
+        "school_level": "拓展",
+        "surface": "long-lasting immunity.",
+        "explanation_zh": "持久免疫；原片的绝对说法不准确，各产品的保护期不同。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "another type",
+        "school_level": "小学",
+        "surface": "Another type",
+        "explanation_zh": "另一类型。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "called an antigen",
+        "school_level": "拓展",
+        "surface": "called an antigen",
+        "explanation_zh": "称为抗原；抗原能被免疫系统识别。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "prompt specific responses",
+        "school_level": "高中",
+        "surface": "prompt specific responses.",
+        "explanation_zh": "促使特异性应答。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "expression": "a whole new range of",
+        "school_level": "高中",
+        "surface": "a whole new range of vaccines",
+        "explanation_zh": "一整系列新疫苗；片源为2014年的研发展望。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "prepare for",
+        "school_level": "初中",
+        "surface": "prepares the body for any future threats",
+        "explanation_zh": "为未来相应威胁做好准备；不保证对所有疾病有效。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "genetic material",
+        "school_level": "拓展",
+        "surface": "specific genetic material",
+        "explanation_zh": "特定遗传物质；仅学习概念。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "become a success",
+        "school_level": "初中",
+        "surface": "become a success",
+        "explanation_zh": "取得成功。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "might be able to",
+        "school_level": "初中",
+        "surface": "might be able to build",
+        "explanation_zh": "可能能够发展……，表达不确定性。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "in years to come",
+        "school_level": "高中",
+        "surface": "in years to come.",
+        "explanation_zh": "未来几年。",
+        "cue_ids": [
+          "cue_00070",
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "spur on",
+        "school_level": "高中",
+        "surface": "spurred on modern medicine",
+        "explanation_zh": "推动现代医学发展。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "expression": "continuing the development",
+        "school_level": "高中",
+        "surface": "continuing the development of vaccines",
+        "explanation_zh": "持续开展疫苗研发；现今已有针对疟疾和扎伊尔型埃博拉病毒的预防性疫苗，尚无获批HIV疫苗。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "expression": "allow us to",
+        "school_level": "初中",
+        "surface": "allow us to treat",
+        "explanation_zh": "使我们能治疗……；原片为预测，疫苗预防与治疗概念不同。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "时间介词in",
+        "school_level": "小学",
+        "surface": "In 1796",
+        "explanation_zh": "in用于年份。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "一般过去时",
+        "school_level": "小学",
+        "surface": "It was a success.",
+        "explanation_zh": "was为is过去式。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "become过去式",
+        "school_level": "初中",
+        "surface": "this became",
+        "explanation_zh": "became是become过去式。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "why一般过去疑问",
+        "school_level": "小学",
+        "surface": "why did it work?",
+        "explanation_zh": "did提前，work使用原形。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "不定式作目的状语",
+        "school_level": "初中",
+        "surface": "To understand how vaccines function",
+        "explanation_zh": "to understand说明目的。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "how宾语从句",
+        "school_level": "高中",
+        "surface": "how vaccines function",
+        "explanation_zh": "understand后的how从句为陈述语序。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "need to不定式",
+        "school_level": "小学",
+        "surface": "we need to know",
+        "explanation_zh": "need to+原形。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "第三人称单数",
+        "school_level": "小学",
+        "surface": "the immune system defends",
+        "explanation_zh": "system单数，谓语defends。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "when时间状语从句",
+        "school_level": "初中",
+        "surface": "When foreign microbes invade us",
+        "explanation_zh": "when引入时间条件。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "a series of修饰复数",
+        "school_level": "初中",
+        "surface": "a series of responses",
+        "explanation_zh": "of后接复数名词。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "并列不定式",
+        "school_level": "初中",
+        "surface": "to identify and remove",
+        "explanation_zh": "to支配并列原形identify和remove。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "that同位内容描述",
+        "school_level": "高中",
+        "surface": "The signs that this immune response is working",
+        "explanation_zh": "that描述迹象相关的内容。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "小学",
+        "surface": "this immune response is working",
+        "explanation_zh": "is+working表示正在发生。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "并列动名词及名词列举",
+        "school_level": "初中",
+        "surface": "coughing, sneezing, inflammation and fever",
+        "explanation_zh": "列举可能伴随免疫反应的症状。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "省略关系代词定语从句",
+        "school_level": "高中",
+        "surface": "fever we experience",
+        "explanation_zh": "we experience修饰fever，宾语关系词可省略。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "which非限制性定语从句",
+        "school_level": "高中",
+        "surface": "which work to trap",
+        "explanation_zh": "which补充前述成分。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "like表示举例",
+        "school_level": "小学",
+        "surface": "like bacteria.",
+        "explanation_zh": "like此处表示例如。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "also修饰谓语",
+        "school_level": "小学",
+        "surface": "also trigger",
+        "explanation_zh": "also表示也。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "过去分词作后置定语",
+        "school_level": "高中",
+        "surface": "called adaptive immunity.",
+        "explanation_zh": "called描述前述防线名称。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动语态",
+        "school_level": "初中",
+        "surface": "are recruited",
+        "explanation_zh": "are+过去分词。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "过去分词短语修饰名词",
+        "school_level": "高中",
+        "surface": "Special cells called B cells and T cells",
+        "explanation_zh": "called修饰cells。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "and连接并列谓语",
+        "school_level": "初中",
+        "surface": "and also record information",
+        "explanation_zh": "and连接前述动作；原片口语表达。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "现在分词结果状语",
+        "school_level": "高中",
+        "surface": "creating a memory",
+        "explanation_zh": "creating表示伴随或结果。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "what宾语从句陈述语序",
+        "school_level": "高中",
+        "surface": "what the invaders look like",
+        "explanation_zh": "what从句内部为陈述语序。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "疑问词加不定式",
+        "school_level": "初中",
+        "surface": "how best to fight them.",
+        "explanation_zh": "how+不定式表示如何应对。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "become系动词加形容词",
+        "school_level": "初中",
+        "surface": "becomes handy",
+        "explanation_zh": "handy为表语。",
+        "cue_ids": [
+          "cue_00024",
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "if引导条件状语从句",
+        "school_level": "初中",
+        "surface": "if the same pathogen invades the body again.",
+        "explanation_zh": "if表达条件。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "despite接名词短语",
+        "school_level": "高中",
+        "surface": "despite this smart response",
+        "explanation_zh": "despite是介词，后接名词短语。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "there be结构",
+        "school_level": "小学",
+        "surface": "there's still a risk involved.",
+        "explanation_zh": "there’s=there is。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "take time to不定式",
+        "school_level": "初中",
+        "surface": "takes time to learn",
+        "explanation_zh": "描述完成事情需要时间。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "how to不定式",
+        "school_level": "初中",
+        "surface": "how to respond to pathogens",
+        "explanation_zh": "how+不定式表示怎么做。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "too…to结构",
+        "school_level": "初中",
+        "surface": "too weak or young to fight back",
+        "explanation_zh": "too+形容词+to原形表示程度；原句为概括，实际因个体和疾病而异。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "might表可能",
+        "school_level": "初中",
+        "surface": "it might face",
+        "explanation_zh": "might后接原形。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "if再次引入条件",
+        "school_level": "初中",
+        "surface": "if the pathogen is particularly severe.",
+        "explanation_zh": "if引出假设条件。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "what if虚拟提议",
+        "school_level": "高中",
+        "surface": "what if we could prepare",
+        "explanation_zh": "could引入假设的可能性。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "before时间从句",
+        "school_level": "初中",
+        "surface": "before someone even got ill?",
+        "explanation_zh": "before引入时间关系。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "where表语从句",
+        "school_level": "高中",
+        "surface": "This is where vaccines come in.",
+        "explanation_zh": "where引出表语从句。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "using现在分词作状语",
+        "school_level": "高中",
+        "surface": "Using the same principles",
+        "explanation_zh": "现在分词引出方式。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "反身代词itself",
+        "school_level": "初中",
+        "surface": "the body uses to defend itself",
+        "explanation_zh": "itself指the body。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "use…to目的结构",
+        "school_level": "初中",
+        "surface": "use vaccines to trigger",
+        "explanation_zh": "use+宾语+to不定式。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "without加动名词",
+        "school_level": "初中",
+        "surface": "without exposing humans",
+        "explanation_zh": "without后接动名词。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "school_level": "初中",
+        "surface": "This has resulted in",
+        "explanation_zh": "has+过去分词。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "which非限制性从句",
+        "school_level": "高中",
+        "surface": "which each work uniquely",
+        "explanation_zh": "which补充说明vaccines。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "过去分词作补充说明",
+        "school_level": "高中",
+        "surface": "separated into many different types.",
+        "explanation_zh": "separated描述划分成类别。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "just like类比",
+        "school_level": "初中",
+        "surface": "just like a disease",
+        "explanation_zh": "like引入类比，非指疫苗必须引起疾病。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "teach宾语to不定式",
+        "school_level": "初中",
+        "surface": "teaching the body to recognize",
+        "explanation_zh": "teach+宾语+to不定式。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "that表语从句",
+        "school_level": "高中",
+        "surface": "The downside is that",
+        "explanation_zh": "that引入表语从句。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "while表对比",
+        "school_level": "高中",
+        "surface": "while inactive vaccines don't create long-lasting immunity.",
+        "explanation_zh": "while可表对比；本句科学结论需订正，非活疫苗也可产生持久保护。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "同位语",
+        "school_level": "高中",
+        "surface": "Another type, the subunit vaccine,",
+        "explanation_zh": "the subunit vaccine补充解释another type。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "过去分词短语called",
+        "school_level": "高中",
+        "surface": "called an antigen",
+        "explanation_zh": "called描述名称。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "the ingredient定语从句",
+        "school_level": "高中",
+        "surface": "the ingredient that actually triggers the immune response.",
+        "explanation_zh": "that作从句主语、修饰ingredient。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "can表能力或可能",
+        "school_level": "小学",
+        "surface": "these vaccines can prompt specific responses.",
+        "explanation_zh": "can后接原形。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "point_name": "进行时描述研发状态",
+        "school_level": "初中",
+        "surface": "Scientists are now building",
+        "explanation_zh": "are+building；now指2014片源当时。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "point_name": "prepare…for介词补语",
+        "school_level": "初中",
+        "surface": "prepares the body for any future threats",
+        "explanation_zh": "prepare+宾语+for介词短语；保护有特异性和限度。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "point_name": "only限定副词",
+        "school_level": "初中",
+        "surface": "only includes specific genetic material",
+        "explanation_zh": "only限制包含成分。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "could关系从句推测",
+        "school_level": "高中",
+        "surface": "that could develop into the disease",
+        "explanation_zh": "that引入定语从句；仅语言，当前安全性不能仅凭此绝对断言。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "if开放条件",
+        "school_level": "初中",
+        "surface": "If these vaccines become a success",
+        "explanation_zh": "if引出条件，主句用might表示可能。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "比较级more effective",
+        "school_level": "初中",
+        "surface": "more effective treatments",
+        "explanation_zh": "多音节形容词effective用more构成比较级。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "名词所有格",
+        "school_level": "小学",
+        "surface": "Edward Jenner's amazing discovery",
+        "explanation_zh": "Jenner’s表示所有关系。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "ago过去时间状语",
+        "school_level": "小学",
+        "surface": "all those decades ago",
+        "explanation_zh": "ago表示距某过去时间。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "高中",
+        "surface": "continuing the development of vaccines",
+        "explanation_zh": "continuing短语作为主语。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "point_name": "allow宾语加不定式",
+        "school_level": "初中",
+        "surface": "allow us to treat",
+        "explanation_zh": "allow+宾语+to不定式。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      }
+    ]
+  }
+}
