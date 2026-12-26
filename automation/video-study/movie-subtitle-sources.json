@@ -2765,5 +2765,56 @@
     "en_count": 1994,
     "zh_count": 1994,
     "coverage": "user_provided_english_dub_AI_extracted_track_00h00m16s160_to_01h39m08s354_aligned_chinese_credits_and_unintelligible_marked"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb615453",
+    "episode_number": 1,
+    "segment_start_ms": 103958,
+    "segment_end_ms": 6577250,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-615453",
+    "course_id": "vs-tmdb-movie-615453-full-subtitle-source",
+    "task_id": "6a072685c488e7161be25fe6d53f8bc4c284b3ee67ffc074596843eeedb43a09",
+    "source_sha256": "731a2d3a34bda9cfb5896b189bd057dc4053465a48964321e8e18e101066dc00",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "6a072685c488e7161be25fe6d53f8bc4c284b3ee67ffc074596843eeedb43a09",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-615453-full-subtitle-source",
+        "title_zh": "哪吒之魔童降世",
+        "title_en": "Ne Zha",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/phM9bb6s9c60LA8qwsdk7U1N2cS.jpg",
+        "duration_seconds": 6578,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-615453"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/reuxxldw.json",
+          "sha256": "58fdbc7bdf2e06c797f1f0e3070bec8a298358739499dc0b806d1c8ddaa6a72c",
+          "count": 1912
+        },
+        "zh": {
+          "url": "https://u.pone.rs/tdhuydde.json",
+          "sha256": "e3f78798deebfdcebb6d1a80beb95e9e65c960a97f7e3f5d736ceb9743b0b4e1",
+          "count": 1912
+        }
+      }
+    },
+    "en_count": 1912,
+    "zh_count": 1912,
+    "coverage": "user_provided_english_dub_extracted_track_00h01m43s958_to_01h49m37s250_chinese_aligned_music_marked"
   }
 ]
