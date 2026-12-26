@@ -2969,5 +2969,56 @@
     "en_count": 2655,
     "zh_count": 2655,
     "coverage": "user_provided_english_dub_extracted_track_00h00m13s801_to_01h50m02s915_chinese_aligned_complete"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb635389",
+    "episode_number": 1,
+    "segment_start_ms": 88065,
+    "segment_end_ms": 6194523,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-635389",
+    "course_id": "vs-tmdb-movie-635389-full-subtitle-source",
+    "task_id": "e0e7eca5d2add2a8244123abfbbd4c22929d47261024392dea07f858cae8146f",
+    "source_sha256": "7d8a899da153060542bcdbcc4581580ddb2f69097fe913cca565d1d07897b14d",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "e0e7eca5d2add2a8244123abfbbd4c22929d47261024392dea07f858cae8146f",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-635389-full-subtitle-source",
+        "title_zh": "姜子牙",
+        "title_en": "Jiang Ziya",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/eDq4dGgNHxPbT3Y5S6mfymsQ0rQ.jpg",
+        "duration_seconds": 6195,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-635389"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/majtvyfw.json",
+          "sha256": "7fad88dd71c8d47294fb39e69ced282454f8f68afd848c72297be9c798b035e2",
+          "count": 1113
+        },
+        "zh": {
+          "url": "https://u.pone.rs/ifcpdsna.json",
+          "sha256": "5ce95bef50bb42ad39adfedbd2bfbf21e38529b614126504afa75f1876999ec7",
+          "count": 1113
+        }
+      }
+    },
+    "en_count": 1113,
+    "zh_count": 1113,
+    "coverage": "user_provided_english_dub_extracted_track_00h01m28s065_to_01h43m14s523_chinese_aligned_complete"
   }
 ]
