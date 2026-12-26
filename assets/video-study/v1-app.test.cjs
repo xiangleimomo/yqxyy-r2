@@ -89,7 +89,7 @@ test("same movie next uses the same native player and falls back only if needed"
  assert.match(app,/playRange\(range\[0\],range\[1\]\)/);
  assert.match(native,/directRouteKey!=MovieLabPolicy\.directSessionKey/);
  assert.match(policy,/route\.substring\(0,route\.lastIndexOf\('\/'\)\+1\)/);
- assert.match(movies,/retryNative\?'embed':'embed-only'/);
+ assert.match(movies,/retryNative\?'native-handoff':'embed-only'/);
 });
 
 test("arbitrary film episode list excludes offline, other films and legacy rows; supports backward and forward jumps",async()=>{
@@ -99,7 +99,7 @@ test("arbitrary film episode list excludes offline, other films and legacy rows;
  const pack=r=>({status:"published",course:{id:r.id,series_id:series,episode_number:r.episode_number},media:{movie_resource_id:film,segment_start_ms:r.segment_start_ms,segment_end_ms:r.segment_end_ms},subtitles:[{id:"cue",en:"Hello",start_ms:r.segment_start_ms+100,end_ms:r.segment_end_ms-100}],words:[],grammar:[],quiz:[]});
  const items=[nine,{...mk(5),status:"offline"},one,{...mk(2),movie_resource_id:"other"},four,{...mk(3),registry:"legacy"},{...mk(6),series_id:"other"}];
  const loc={hash:"#/movie/"+film+"/"+four.id},ctx={frame:{isConnected:true},lessonPack:pack(four)},old={route:loc.hash,id:film,pack:ctx.lessonPack,back:"#/video-study/series/s-"+series};
- const win={MovieClassroom:{movieLesson:old,movieStudyContext:ctx},VSCore:C,VSStorage:{readCatalog:async()=>items,readPack:async path=>pack(items.find(r=>r.course_path===path))}};
+ const win={SFCloud:{user:{id:"test-authorized-user"}},MovieClassroom:{movieLesson:old,movieStudyContext:ctx},VSCore:C,VSStorage:{readCatalog:async()=>items,readPack:async path=>pack(items.find(r=>r.course_path===path))}};
  vm.runInNewContext(read("js/video-study-catalog.js"),{window:win,location:loc,history:{state:null,replaceState(_s,_t,target){loc.hash=target}},sessionStorage:{setItem(){}},localStorage:{setItem(){},getItem(){return null}},console});
  const api=win.VideoStudyCatalog;
  assert.equal((await api.movieEpisodes(ctx)).map(x=>x.episode_number).join(","),"1,4,9");
