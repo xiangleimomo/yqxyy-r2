@@ -2612,5 +2612,56 @@
     "en_count": 1251,
     "zh_count": 1251,
     "coverage": "user_provided_english_dub_AI_full_track_and_aligned_chinese_translation_credits_unintelligible_marked"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb620249",
+    "episode_number": 1,
+    "segment_start_ms": 442748,
+    "segment_end_ms": 6007840,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-620249",
+    "course_id": "vs-tmdb-movie-620249-full-subtitle-source",
+    "task_id": "b7e825c07f5165ac1c5a17b21d4a401564e497f1d870d612a3f4576e54e96e5b",
+    "source_sha256": "133e7bac76aeee438ec1b2345f26a03cf06916f5184c4af4e2b1c5385861eb5f",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "b7e825c07f5165ac1c5a17b21d4a401564e497f1d870d612a3f4576e54e96e5b",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-620249-full-subtitle-source",
+        "title_zh": "罗小黑战记",
+        "title_en": "The Legend of Hei",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/nWdES36hGwADWWBGzvgT1Z3Xn86.jpg",
+        "duration_seconds": 6008,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-620249"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/pcqwcjms.json",
+          "sha256": "8d77f5969d1b3e2dc9855fecc37b60fb4bbb45aed6bf74b55bc0fbb219dd437e",
+          "count": 985
+        },
+        "zh": {
+          "url": "https://u.pone.rs/pjvufgwe.json",
+          "sha256": "8be770138dcabfc0409a92a47516fb26ccdcd9a0b7b46a48d15afcc38bb6dfcf",
+          "count": 985
+        }
+      }
+    },
+    "en_count": 985,
+    "zh_count": 985,
+    "coverage": "user_provided_english_dub_AI_extracted_track_00h07m22s748_to_01h40m07s840_aligned_chinese_no_invented_missing_dialogue_credits_marked"
   }
 ]
