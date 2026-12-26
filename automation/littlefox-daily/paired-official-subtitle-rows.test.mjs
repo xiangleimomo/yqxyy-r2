@@ -85,3 +85,24 @@ test('merged policy uses exact hash approval and versioned readback without touc
  const done=await applyReviewedBilingual({m:mm,...f,publish:true,allowPublish:true});assert.equal(done.status,'bilingual_subtitles_published_verified');assert.equal(f.data.get(enKey).text,vtt);assert.equal(f.writes.length,4);
  const g=fixture();g.http=f.http;await assert.rejects(applyReviewedBilingual({m:{...mm,translationRowsSha256:'0'.repeat(64)},...g,publish:true,allowPublish:true}));assert.equal(g.writes.length,0);
 });
+
+import {alignSymmetricEmptyOfficialRows,symmetricEmptyRowsProfile} from './paired-official-subtitle-rows.mjs';
+const campMeta={translationProfile:symmetricEmptyRowsProfile,fc_id:'C0013281',seriesId:'little-fox-camp-evergreen-fs0178',episodeNumber:21};
+const blankTrans=panel('e',[enRows[0],'',...enRows.slice(1)])+panel('k',[zhRows[0],'',...zhRows.slice(1)]);
+test('narrow opt-in Camp profile ignores one genuinely empty symmetric row and nothing else',()=>{
+ assert.throws(()=>alignPairedOfficialRows(org,blankTrans,vtt));
+ assert.deepEqual(alignSymmetricEmptyOfficialRows(campMeta,org,blankTrans,vtt),rows);
+ for(const bad of [trans,blankTrans.replace('<span></span>','<span>***</span>'),blankTrans.replace('<span></span>','<span>extra</span>'),blankTrans.replace('<span></span>','<span>译文</span>'),blankTrans.replace('<span></span>','<span> [n@ </span>'),panel('e',['',...enRows,''])+panel('k',['',...zhRows,'']),blankTrans.replace('Good night.','Good evening.')])
+ assert.throws(()=>alignSymmetricEmptyOfficialRows(campMeta,org,bad,vtt));
+ for(const change of [{fc_id:'C0013261'},{episodeNumber:20},{seriesId:'other'},{translationProfile:undefined}])assert.throws(()=>alignSymmetricEmptyOfficialRows({...campMeta,...change},org,blankTrans,vtt));
+ assert.throws(()=>alignSymmetricEmptyOfficialRows(campMeta,org,blankTrans,vtt.replace('today.','tomorrow.')));
+});
+test('Camp symmetric profile requires actual English hash and source row hash and does not change English',async()=>{
+ const metadata={...m,...campMeta};
+ const ek='data/'+metadata.seriesId+'/subtitles/021.vtt',ik='data/'+metadata.seriesId+'/episodes.json';
+ const f=fixture();f.data.set(ek,{text:vtt,etag:'"en"'});f.data.set(ik,{text:JSON.stringify([{episodeId:21,sourceContentId:metadata.fc_id,modules:{watch:true},video:{source:'hls',hlsUrl:'https://example.com/video.m3u8'}}]),etag:'"index"'});
+ f.http=async u=>({ok:true,text:async()=>u.includes('/org/')?org:blankTrans});
+ assert.equal((await applyReviewedBilingual({m:metadata,...f})).status,'bilingual_subtitle_dry_run_passed');assert.equal(f.writes.length,0);
+ const done=await applyReviewedBilingual({m:metadata,...f,publish:true,allowPublish:true});assert.equal(done.status,'bilingual_subtitles_published_verified');assert.equal(f.data.get(ek).text,vtt);assert(!f.writes.includes(ek));
+ const before=f.writes.length;await assert.rejects(applyReviewedBilingual({m:{...metadata,englishSha256:'0'.repeat(64)},...f,publish:true,allowPublish:true}),/no longer current/);assert.equal(f.writes.length,before);
+});
