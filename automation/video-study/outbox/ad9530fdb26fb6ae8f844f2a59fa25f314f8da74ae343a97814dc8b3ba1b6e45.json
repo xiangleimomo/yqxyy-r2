@@ -1,0 +1,1379 @@
+{
+  "schemaVersion": 2,
+  "authorized": true,
+  "reviewStatus": "approved",
+  "task_id": "ad9530fdb26fb6ae8f844f2a59fa25f314f8da74ae343a97814dc8b3ba1b6e45",
+  "course_id": "vs-film-tmdb1209217-ep23",
+  "source_sha256": "6b18bf6f19b2950a4d526a2cb2ddbb739d4da81429c4e15bdbaa536c5dcedc71",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "ad9530fdb26fb6ae8f844f2a59fa25f314f8da74ae343a97814dc8b3ba1b6e45",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-film-tmdb1209217-ep23",
+      "title_zh": "夜景出游计划与天气预报",
+      "title_en": "Planning a Night-View Trip and Checking the Weather",
+      "category": "动画",
+      "cefr_hint": "B1",
+      "cover_url": "https://image.tmdb.org/t/p/w500/ctboIRYQHYJMge6M6fgcwrhREsj.jpg",
+      "duration_seconds": 6633,
+      "video": {
+        "type": "movie",
+        "movie_resource_id": "tmdb-movie-1209217"
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/pvzdgivq.json",
+        "sha256": "a8bba604f8d286170406a7b8b9c9015ffd28458b197828a8e8d4e90ec3327e6e",
+        "count": 1897
+      },
+      "zh": {
+        "url": "https://u.pone.rs/tqhzjvsy.json",
+        "sha256": "fb0f1b5be803a432afbffd0c32dcbf5357bc8adeea2fb54fbe59bc317307c8c4",
+        "count": 1897
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B1",
+  "title_zh": "夜景出游计划与天气预报",
+  "title_en": "Planning a Night-View Trip and Checking the Weather",
+  "series_id": "film-tmdb1209217",
+  "series_title_zh": "名侦探柯南：百万美元的五棱星",
+  "series_title_en": "Detective Conan: The Million-Dollar Pentagram",
+  "episode_number": 23,
+  "movie_resource_id": "tmdb-movie-1209217",
+  "segment_start_ms": 3433919,
+  "segment_end_ms": 3551914,
+  "grammar_reference_version": 1,
+  "reviewNotes": "原轨1076–1120。旅行、天气、照片、普通酒店服务词义及隐私保护。青少年表白、谋杀、武器检查、指纹/血迹/规避及案件技术不作教学/测验。1110酒店不能泄露住客信息仅用一般隐私词义，不教授绕开隐私限制。",
+  "words": [
+    {
+      "id": "w01",
+      "lemma": "photo",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "照片",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00001",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "surface": "photo"
+    },
+    {
+      "id": "w02",
+      "lemma": "scenic",
+      "type": "word",
+      "pos": "adj.",
+      "meaning_zh": "风景优美的",
+      "frequency": "unknown",
+      "cefr": "B2",
+      "primary_cue_id": "cue_00007",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "surface": "scenic"
+    },
+    {
+      "id": "w03",
+      "lemma": "cable",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "缆绳",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00011",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "surface": "cable"
+    },
+    {
+      "id": "w04",
+      "lemma": "forecast",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "预报",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "forecast"
+    },
+    {
+      "id": "w05",
+      "lemma": "rain",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "雨",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00020",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "surface": "rain"
+    },
+    {
+      "id": "w06",
+      "lemma": "weather",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "天气",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00023",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "surface": "weather"
+    },
+    {
+      "id": "w07",
+      "lemma": "guest",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "客人",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00035",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "surface": "guest's"
+    },
+    {
+      "id": "w08",
+      "lemma": "hotel",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "旅馆",
+      "frequency": "unknown",
+      "cefr": "A1",
+      "primary_cue_id": "cue_00040",
+      "cue_ids": [
+        "cue_00040"
+      ],
+      "surface": "hotel"
+    },
+    {
+      "id": "w09",
+      "lemma": "package",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "包裹",
+      "frequency": "unknown",
+      "cefr": "A2",
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "package"
+    },
+    {
+      "id": "w10",
+      "lemma": "sender",
+      "type": "word",
+      "pos": "n.",
+      "meaning_zh": "寄件人",
+      "frequency": "unknown",
+      "cefr": "B1",
+      "primary_cue_id": "cue_00042",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "surface": "sender"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L2-10",
+      "point_name": "形容词比较等级",
+      "curriculum_point_id": "L2-10",
+      "curriculum_point_name": "形容词比较等级",
+      "explanation_zh": "best为good最高级。",
+      "cue_ids": [
+        "cue_00002"
+      ]
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "explanation_zh": "If you take...为条件。",
+      "cue_ids": [
+        "cue_00011"
+      ]
+    },
+    {
+      "point_id": "L2-08",
+      "point_name": "一般将来时",
+      "curriculum_point_id": "L2-08",
+      "curriculum_point_name": "一般将来时",
+      "explanation_zh": "there will be描述未来。",
+      "cue_ids": [
+        "cue_00020"
+      ]
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "Have you received为现在完成时。",
+      "cue_ids": [
+        "cue_00041"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "配对四个本集词条。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "根据真实字幕。",
+      "cue_ids": [],
+      "word_ids": [
+        "w01",
+        "w04",
+        "w06",
+        "w09"
+      ],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "photo",
+          "zh": "照片"
+        },
+        {
+          "id": "p2",
+          "word_id": "w04",
+          "en": "forecast",
+          "zh": "预报"
+        },
+        {
+          "id": "p3",
+          "word_id": "w06",
+          "en": "weather",
+          "zh": "天气"
+        },
+        {
+          "id": "p4",
+          "word_id": "w09",
+          "en": "package",
+          "zh": "包裹"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“forecast”表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "照片"
+        },
+        {
+          "id": "B",
+          "text": "预报"
+        },
+        {
+          "id": "C",
+          "text": "旅馆"
+        },
+        {
+          "id": "D",
+          "text": "包裹"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "forecast表示预报。",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "word_ids": [
+        "w04"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "寄件人"
+        },
+        {
+          "id": "B",
+          "text": "旅馆"
+        },
+        {
+          "id": "C",
+          "text": "景点"
+        },
+        {
+          "id": "D",
+          "text": "经理"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "sender指寄件人。",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "word_ids": [
+        "w10"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "sender",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“clear up”在天气语境表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "雨变大"
+        },
+        {
+          "id": "B",
+          "text": "放晴"
+        },
+        {
+          "id": "C",
+          "text": "更冷"
+        },
+        {
+          "id": "D",
+          "text": "天黑"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "clear up表示天气转晴。",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听原声并选择缺失的词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "bike"
+        },
+        {
+          "id": "B",
+          "text": "cable"
+        },
+        {
+          "id": "C",
+          "text": "bus"
+        },
+        {
+          "id": "D",
+          "text": "train"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "cable car是缆车。",
+      "cue_ids": [
+        "cue_00011"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "If you take the cable car to the top, the\nnight view is said to be worth a million",
+        "answer": "cable",
+        "start_char": 16,
+        "end_char": 21
+      },
+      "clip": {
+        "start_ms": 3458799,
+        "end_ms": 3463039
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "There ___ be heavy rain tonight.",
+      "options": [
+        {
+          "id": "A",
+          "text": "is"
+        },
+        {
+          "id": "B",
+          "text": "has"
+        },
+        {
+          "id": "C",
+          "text": "will"
+        },
+        {
+          "id": "D",
+          "text": "was"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "there will be表示将来有。",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-08"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“the best shot”中best是什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "原级"
+        },
+        {
+          "id": "B",
+          "text": "比较级"
+        },
+        {
+          "id": "C",
+          "text": "过去式"
+        },
+        {
+          "id": "D",
+          "text": "最高级"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "best为good最高级。",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "word_ids": [],
+      "grammar_point_ids": [
+        "L2-10"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“disclose guest’s information”中的disclose是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "披露"
+        },
+        {
+          "id": "B",
+          "text": "保管"
+        },
+        {
+          "id": "C",
+          "text": "听见"
+        },
+        {
+          "id": "D",
+          "text": "记录"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "disclose意为披露；客人信息应受保护。",
+      "cue_ids": [
+        "cue_00035"
+      ],
+      "word_ids": [
+        "w07"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "When does the forecast suggest the weather may clear?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tonight."
+        },
+        {
+          "id": "B",
+          "text": "Tomorrow evening."
+        },
+        {
+          "id": "C",
+          "text": "Next week."
+        },
+        {
+          "id": "D",
+          "text": "This morning."
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "1098提到明天傍晚。",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "word_ids": [
+        "w06"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本集单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "package表示包裹。",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "word_ids": [
+        "w09"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "package",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "package",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "package 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "包裹"
+        },
+        {
+          "id": "B",
+          "text": "景点"
+        },
+        {
+          "id": "C",
+          "text": "预报"
+        },
+        {
+          "id": "D",
+          "text": "照片"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "package表示包裹。",
+      "cue_ids": [
+        "cue_00042"
+      ],
+      "word_ids": [
+        "w09"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "photo",
+        "cefr": "A1",
+        "ipa": "/ˈfoʊtoʊ/",
+        "pos": "n.",
+        "meaning_zh": "照片",
+        "surface": "photo",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "believe",
+        "cefr": "A1",
+        "ipa": "/bɪˈliːv/",
+        "pos": "v.",
+        "meaning_zh": "认为",
+        "surface": "believe",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "shot",
+        "cefr": "A2",
+        "ipa": "/ʃɑːt/",
+        "pos": "n.",
+        "meaning_zh": "照片；镜头（拍照语境）",
+        "surface": "shot",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "kind",
+        "cefr": "A1",
+        "ipa": "/kaɪnd/",
+        "pos": "adj.",
+        "meaning_zh": "友善的",
+        "surface": "kind",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "forget",
+        "cefr": "A1",
+        "ipa": "/fərˈɡet/",
+        "pos": "v.",
+        "meaning_zh": "忘记",
+        "surface": "forgot",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "mention",
+        "cefr": "A2",
+        "ipa": "/ˈmenʃən/",
+        "pos": "v.",
+        "meaning_zh": "提到",
+        "surface": "mention",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "scenic",
+        "cefr": "B2",
+        "ipa": "/ˈsiːnɪk/",
+        "pos": "adj.",
+        "meaning_zh": "风景优美的",
+        "surface": "scenic",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "spot",
+        "cefr": "A2",
+        "ipa": "/spɑːt/",
+        "pos": "n.",
+        "meaning_zh": "地点",
+        "surface": "spot",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "right",
+        "cefr": "A1",
+        "ipa": "/raɪt/",
+        "pos": "n.",
+        "meaning_zh": "右边",
+        "surface": "right",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "cable",
+        "cefr": "B1",
+        "ipa": "/ˈkeɪbəl/",
+        "pos": "n.",
+        "meaning_zh": "缆绳",
+        "surface": "cable",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "top",
+        "cefr": "A1",
+        "ipa": "/tɑːp/",
+        "pos": "n.",
+        "meaning_zh": "顶部",
+        "surface": "top",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "night",
+        "cefr": "A1",
+        "ipa": "/naɪt/",
+        "pos": "n.",
+        "meaning_zh": "夜晚",
+        "surface": "night",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "view",
+        "cefr": "A2",
+        "ipa": "/vjuː/",
+        "pos": "n.",
+        "meaning_zh": "景色",
+        "surface": "view",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "worth",
+        "cefr": "A2",
+        "ipa": "/wɜːrθ/",
+        "pos": "adj.",
+        "meaning_zh": "价值……的",
+        "surface": "worth",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "million",
+        "cefr": "A1",
+        "ipa": "/ˈmɪljən/",
+        "pos": "num.",
+        "meaning_zh": "百万",
+        "surface": "million",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "rather",
+        "cefr": "A2",
+        "ipa": "/ˈræðər/",
+        "pos": "adv.",
+        "meaning_zh": "相当",
+        "surface": "rather",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "cheap",
+        "cefr": "A1",
+        "ipa": "/tʃiːp/",
+        "pos": "adj.",
+        "meaning_zh": "便宜的",
+        "surface": "cheap",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "forecast",
+        "cefr": "B1",
+        "ipa": "/ˈfɔːrkæst/",
+        "pos": "n.",
+        "meaning_zh": "预报",
+        "surface": "forecast",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "heavy",
+        "cefr": "A1",
+        "ipa": "/ˈhevi/",
+        "pos": "adj.",
+        "meaning_zh": "大的（雨）",
+        "surface": "heavy",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "rain",
+        "cefr": "A1",
+        "ipa": "/reɪn/",
+        "pos": "n.",
+        "meaning_zh": "雨",
+        "surface": "rain",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "tonight",
+        "cefr": "A1",
+        "ipa": "/təˈnaɪt/",
+        "pos": "adv.",
+        "meaning_zh": "今晚",
+        "surface": "tonight",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "appear",
+        "cefr": "A2",
+        "ipa": "/əˈpɪr/",
+        "pos": "v.",
+        "meaning_zh": "看来",
+        "surface": "appears",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "weather",
+        "cefr": "A1",
+        "ipa": "/ˈweðər/",
+        "pos": "n.",
+        "meaning_zh": "天气",
+        "surface": "weather",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "clear",
+        "cefr": "A2",
+        "ipa": "/klɪr/",
+        "pos": "v.",
+        "meaning_zh": "放晴",
+        "surface": "clear",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "tomorrow",
+        "cefr": "A1",
+        "ipa": "/təˈmɑːroʊ/",
+        "pos": "adv.",
+        "meaning_zh": "明天",
+        "surface": "tomorrow",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "evening",
+        "cefr": "A1",
+        "ipa": "/ˈiːvnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "傍晚",
+        "surface": "evening",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "mistake",
+        "cefr": "A1",
+        "ipa": "/mɪˈsteɪk/",
+        "pos": "n.",
+        "meaning_zh": "错误",
+        "surface": "mistake",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "understand",
+        "cefr": "A1",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "理解",
+        "surface": "understand",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "disclose",
+        "cefr": "B2",
+        "ipa": "/dɪsˈkloʊz/",
+        "pos": "v.",
+        "meaning_zh": "披露",
+        "surface": "disclose",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "guest",
+        "cefr": "A2",
+        "ipa": "/ɡest/",
+        "pos": "n.",
+        "meaning_zh": "客人",
+        "surface": "guest's",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "information",
+        "cefr": "A1",
+        "ipa": "/ˌɪnfərˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "信息",
+        "surface": "information",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "manager",
+        "cefr": "A2",
+        "ipa": "/ˈmænɪdʒər/",
+        "pos": "n.",
+        "meaning_zh": "经理",
+        "surface": "Manager",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "stay",
+        "cefr": "A1",
+        "ipa": "/steɪ/",
+        "pos": "v.",
+        "meaning_zh": "住；停留",
+        "surface": "staying",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "hotel",
+        "cefr": "A1",
+        "ipa": "/hoʊˈtel/",
+        "pos": "n.",
+        "meaning_zh": "旅馆",
+        "surface": "hotel",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "receive",
+        "cefr": "A2",
+        "ipa": "/rɪˈsiːv/",
+        "pos": "v.",
+        "meaning_zh": "收到",
+        "surface": "received",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "delivery",
+        "cefr": "A2",
+        "ipa": "/dɪˈlɪvəri/",
+        "pos": "n.",
+        "meaning_zh": "递送件",
+        "surface": "deliveries",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "package",
+        "cefr": "A2",
+        "ipa": "/ˈpækɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "包裹",
+        "surface": "package",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "possession",
+        "cefr": "B2",
+        "ipa": "/pəˈzeʃən/",
+        "pos": "n.",
+        "meaning_zh": "持有",
+        "surface": "possession",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "sender",
+        "cefr": "B1",
+        "ipa": "/ˈsendər/",
+        "pos": "n.",
+        "meaning_zh": "寄件人",
+        "surface": "sender",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "get a good photo",
+        "school_level": "小学",
+        "surface": "get a good photo?",
+        "explanation_zh": "拍到好照片。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "best shot",
+        "school_level": "初中",
+        "surface": "best shot.",
+        "explanation_zh": "最好的照片。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "forget to mention",
+        "school_level": "初中",
+        "surface": "forgot to mention",
+        "explanation_zh": "忘了提到。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "scenic spot",
+        "school_level": "初中",
+        "surface": "scenic spot",
+        "explanation_zh": "景点。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "on your right",
+        "school_level": "小学",
+        "surface": "on your right",
+        "explanation_zh": "在你的右边。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "take the cable car",
+        "school_level": "小学",
+        "surface": "take the cable car",
+        "explanation_zh": "乘缆车。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "to the top",
+        "school_level": "小学",
+        "surface": "to the top",
+        "explanation_zh": "到顶部。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "night view",
+        "school_level": "小学",
+        "surface": "night view",
+        "explanation_zh": "夜景。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "rather cheap",
+        "school_level": "初中",
+        "surface": "rather cheap,",
+        "explanation_zh": "相当便宜。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "be on our way",
+        "school_level": "初中",
+        "surface": "be on our way now.",
+        "explanation_zh": "现在动身。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "according to the forecast",
+        "school_level": "初中",
+        "surface": "According to the forecast",
+        "explanation_zh": "根据预报。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "heavy rain",
+        "school_level": "小学",
+        "surface": "heavy rain tonight.",
+        "explanation_zh": "今晚大雨。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "clear up",
+        "school_level": "初中",
+        "surface": "clear up tomorrow evening.",
+        "explanation_zh": "明天傍晚放晴。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "some kind of mistake",
+        "school_level": "初中",
+        "surface": "some kind of mistake.",
+        "explanation_zh": "某种误会或错误。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "guest’s information",
+        "school_level": "初中",
+        "surface": "guest's information.",
+        "explanation_zh": "客人信息，注意保护隐私。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "plan on staying",
+        "school_level": "初中",
+        "surface": "planning\non staying at this hotel.",
+        "explanation_zh": "计划住在这家旅馆。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "in our possession",
+        "school_level": "高中",
+        "surface": "in our possession,",
+        "explanation_zh": "在我们持有之中。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "expression": "take a look",
+        "school_level": "小学",
+        "surface": "take a look?",
+        "explanation_zh": "看一看。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "did一般疑问",
+        "school_level": "小学",
+        "surface": "did you get a good photo?",
+        "explanation_zh": "did后接get原形。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "believe宾语从句",
+        "school_level": "初中",
+        "surface": "I believe this is the best shot.",
+        "explanation_zh": "believe后接陈述从句。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "最高级best",
+        "school_level": "小学",
+        "surface": "the best shot",
+        "explanation_zh": "best是good最高级。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "forget接不定式",
+        "school_level": "初中",
+        "surface": "forgot to mention",
+        "explanation_zh": "表示忘记做某事。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "on表示方位",
+        "school_level": "小学",
+        "surface": "on your right",
+        "explanation_zh": "on your right表示在右侧。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "if条件从句",
+        "school_level": "初中",
+        "surface": "If you take the cable car to the top",
+        "explanation_zh": "if引导条件。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "be said to do",
+        "school_level": "高中",
+        "surface": "is said to be worth",
+        "explanation_zh": "据说……，表示转述评价。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "反意疑问句",
+        "school_level": "初中",
+        "surface": "That's rather cheap, isn't it?",
+        "explanation_zh": "前肯定后否定。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "let us加原形",
+        "school_level": "小学",
+        "surface": "Let us be on our way now.",
+        "explanation_zh": "let us表示一起动身的建议。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "there will be将来",
+        "school_level": "初中",
+        "surface": "there\nwill be heavy rain tonight.",
+        "explanation_zh": "表示将有……。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "will加动词原形",
+        "school_level": "小学",
+        "surface": "will\nclear up tomorrow evening.",
+        "explanation_zh": "will后接clear。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "what宾语从句",
+        "school_level": "初中",
+        "surface": "I understand what you're saying",
+        "explanation_zh": "what引出理解的内容。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "can否定式",
+        "school_level": "小学",
+        "surface": "we can't disclose",
+        "explanation_zh": "can’t+原形。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "plan on加动名词",
+        "school_level": "初中",
+        "surface": "planning\non staying at this hotel.",
+        "explanation_zh": "on作介词，后接动名词。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "现在完成时疑问",
+        "school_level": "初中",
+        "surface": "Have you received any",
+        "explanation_zh": "have+主语+过去分词。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "there is单数",
+        "school_level": "小学",
+        "surface": "there's one package",
+        "explanation_zh": "one package用is。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "may礼貌疑问",
+        "school_level": "小学",
+        "surface": "May I take a look?",
+        "explanation_zh": "May I+原形请求许可。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      }
+    ]
+  }
+}
