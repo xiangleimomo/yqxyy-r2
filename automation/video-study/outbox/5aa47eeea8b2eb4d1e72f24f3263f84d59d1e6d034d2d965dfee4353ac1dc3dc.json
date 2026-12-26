@@ -1,0 +1,2699 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "5aa47eeea8b2eb4d1e72f24f3263f84d59d1e6d034d2d965dfee4353ac1dc3dc",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p128",
+  "source_sha256": "d7c700d4bbc6a5ff28356cf88e46aa444e59cc6f80032b5c9e25f932eabdd256",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "5aa47eeea8b2eb4d1e72f24f3263f84d59d1e6d034d2d965dfee4353ac1dc3dc",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p128",
+      "title_zh": "冷包为何会降温（基础化学批判阅读）",
+      "title_en": "The chemistry of cold packs",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 272,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=128",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 128
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/knwkimae.json",
+        "sha256": "c0d19a4eb122bbfa4ff1153b2f964bab0df8453b82d8d642eb94662c5f315db2",
+        "count": 73
+      },
+      "zh": {
+        "url": "https://u.pone.rs/zbmzoxgy.json",
+        "sha256": "07fa590e9a4c7382034b30ccd051248699a1c3a7c724ba50639325b780cf8b04",
+        "count": 74
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "冷包为何会降温（基础化学批判阅读）",
+  "title_en": "The chemistry of cold packs",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 128,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户授权同P原73EN/74ZH，原英、原文件及绝对轴保留；中文明确标记科学更正：热是因温差而传递的能量，不是物质的运动本身；温度不是总动能，理想气体温度与粒子平均平动动能相关；溶解可伴随吸热或放热，不一定是化学反应；自发性取决于条件及焓和熵等因素，在恒温恒压下以Gibbs自由能判别；熵并非单纯杂乱，随机运动不保证所有组分混合，溶解可逆，不能将受伤归因于熵。仅教一般热学、物质及英语，不教化学品使用/配方、冷包拆卸、制作或治疗操作。权威 IUPAC https://goldbook.iupac.org/terms/view/H02752 https://goldbook.iupac.org/terms/view/E02149 ; OpenStax https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process https://openstax.org/books/chemistry/pages/16-4-free-energy 。",
+  "words": [
+    {
+      "lemma": "temperature",
+      "cefr": "A2",
+      "ipa": "/ˈtemprətʃər/",
+      "pos": "n.",
+      "meaning_zh": "温度",
+      "surface": "temperature",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "energy",
+      "cefr": "A2",
+      "ipa": "/ˈenərdʒi/",
+      "pos": "n.",
+      "meaning_zh": "能量",
+      "surface": "energy",
+      "cue_ids": [
+        "cue_00018"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00018"
+    },
+    {
+      "lemma": "particle",
+      "cefr": "B2",
+      "ipa": "/ˈpɑːrtɪkəl/",
+      "pos": "n.",
+      "meaning_zh": "粒子",
+      "surface": "particles",
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00020"
+    },
+    {
+      "lemma": "entropy",
+      "cefr": "C2",
+      "ipa": "/ˈentrəpi/",
+      "pos": "n.",
+      "meaning_zh": "熵",
+      "surface": "entropy",
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00017"
+    },
+    {
+      "lemma": "molecule",
+      "cefr": "B2",
+      "ipa": "/ˈmɑːlɪkjuːl/",
+      "pos": "n.",
+      "meaning_zh": "分子",
+      "surface": "molecules",
+      "cue_ids": [
+        "cue_00021"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00021"
+    },
+    {
+      "lemma": "motion",
+      "cefr": "B1",
+      "ipa": "/ˈmoʊʃən/",
+      "pos": "n.",
+      "meaning_zh": "运动",
+      "surface": "motion",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00025"
+    },
+    {
+      "lemma": "probability",
+      "cefr": "B2",
+      "ipa": "/ˌprɑːbəˈbɪləti/",
+      "pos": "n.",
+      "meaning_zh": "概率",
+      "surface": "probability",
+      "cue_ids": [
+        "cue_00059"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00059"
+    },
+    {
+      "lemma": "chemistry",
+      "cefr": "A2",
+      "ipa": "/ˈkemɪstri/",
+      "pos": "n.",
+      "meaning_zh": "化学",
+      "surface": "chemistry",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00009"
+    },
+    {
+      "lemma": "solution",
+      "cefr": "B1",
+      "ipa": "/səˈluːʃən/",
+      "pos": "n.",
+      "meaning_zh": "溶液",
+      "surface": "solution",
+      "cue_ids": [
+        "cue_00046"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00046"
+    },
+    {
+      "lemma": "interaction",
+      "cefr": "B2",
+      "ipa": "/ˌɪntərˈækʃən/",
+      "pos": "n.",
+      "meaning_zh": "相互作用",
+      "surface": "interactions",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00030"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "how引导宾语从句，使用陈述语序。",
+      "cue_ids": [
+        "cue_00015"
+      ]
+    },
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "are + 过去分词构成被动语态。",
+      "cue_ids": [
+        "cue_00051"
+      ]
+    },
+    {
+      "point_id": "L3-21",
+      "point_name": "条件状语从句",
+      "curriculum_point_id": "L3-21",
+      "curriculum_point_name": "条件状语从句",
+      "explanation_zh": "if引导条件状语从句。",
+      "cue_ids": [
+        "cue_00052"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "temperature",
+          "zh": "温度"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "energy",
+          "zh": "能量"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "particle",
+          "zh": "粒子"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "entropy",
+          "zh": "熵"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“At room temperature” 表示？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在室温下"
+        },
+        {
+          "id": "B",
+          "text": "在极高温度下"
+        },
+        {
+          "id": "C",
+          "text": "在房间外面"
+        },
+        {
+          "id": "D",
+          "text": "在冰点以下"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "at room temperature表示室温下。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分子排列"
+        },
+        {
+          "id": "B",
+          "text": "温度"
+        },
+        {
+          "id": "C",
+          "text": "粒子"
+        },
+        {
+          "id": "D",
+          "text": "概率"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "particle指粒子。",
+      "word_ids": [
+        "w03"
+      ],
+      "cue_ids": [
+        "cue_00020"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "particle",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“Vice versa” 的含义？",
+      "options": [
+        {
+          "id": "A",
+          "text": "与此同时"
+        },
+        {
+          "id": "B",
+          "text": "反之亦然"
+        },
+        {
+          "id": "C",
+          "text": "突然发生"
+        },
+        {
+          "id": "D",
+          "text": "绝无可能"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "vice versa表示反过来也一样。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00028"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "energy"
+        },
+        {
+          "id": "B",
+          "text": "entropy"
+        },
+        {
+          "id": "C",
+          "text": "entry"
+        },
+        {
+          "id": "D",
+          "text": "industry"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声为entropy（熵）。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00017"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "energetics and entropy.",
+        "answer": "entropy",
+        "start_char": 15,
+        "end_char": 22
+      },
+      "clip": {
+        "start_ms": 64540,
+        "end_ms": 67190
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "The flow of heat depends ___ many factors.",
+      "options": [
+        {
+          "id": "A",
+          "text": "at"
+        },
+        {
+          "id": "B",
+          "text": "to"
+        },
+        {
+          "id": "C",
+          "text": "on"
+        },
+        {
+          "id": "D",
+          "text": "by"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "depend on表示取决于。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00029",
+        "cue_00030"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“How this works” 在understand后是什么结构？",
+      "options": [
+        {
+          "id": "A",
+          "text": "祈使句"
+        },
+        {
+          "id": "B",
+          "text": "直接疑问句"
+        },
+        {
+          "id": "C",
+          "text": "时间状语"
+        },
+        {
+          "id": "D",
+          "text": "宾语从句"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "how引导宾语从句，陈述语序。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "单词“heat”的科学含义是什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "由温差引起的能量传递"
+        },
+        {
+          "id": "B",
+          "text": "所有分子运动速度的总和"
+        },
+        {
+          "id": "C",
+          "text": "任何物体的质量"
+        },
+        {
+          "id": "D",
+          "text": "粒子的种类"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "热是由温差引起的能量传递，不是运动本身。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00038",
+        "cue_00039"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "grammar_mcq",
+      "prompt": "“Are distributed”使用什么语态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "主动语态"
+        },
+        {
+          "id": "B",
+          "text": "被动语态"
+        },
+        {
+          "id": "C",
+          "text": "祈使句"
+        },
+        {
+          "id": "D",
+          "text": "虚拟语气"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "are加过去分词构成被动。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00051"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "chemistry是化学。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "chemistry",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "chemistry",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "chemistry 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "化学"
+        },
+        {
+          "id": "B",
+          "text": "生物体"
+        },
+        {
+          "id": "C",
+          "text": "运动"
+        },
+        {
+          "id": "D",
+          "text": "植物"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "chemistry是化学。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "strain",
+        "cefr": "B2",
+        "ipa": "/streɪn/",
+        "pos": "v.",
+        "meaning_zh": "拉伤",
+        "surface": "strained",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "muscle",
+        "cefr": "A2",
+        "ipa": "/ˈmʌsəl/",
+        "pos": "n.",
+        "meaning_zh": "肌肉",
+        "surface": "muscle",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "inflammation",
+        "cefr": "C1",
+        "ipa": "/ˌɪnfləˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "炎症",
+        "surface": "inflammation",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "unbearable",
+        "cefr": "B2",
+        "ipa": "/ʌnˈberəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "难以忍受的",
+        "surface": "unbearable",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "ice-cold",
+        "cefr": "B1",
+        "ipa": "/ˈaɪs koʊld/",
+        "pos": "adj.",
+        "meaning_zh": "冰冷的",
+        "surface": "ice-cold",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "dull",
+        "cefr": "B2",
+        "ipa": "/dʌl/",
+        "pos": "v.",
+        "meaning_zh": "减轻、使感觉迟钝",
+        "surface": "dull",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "pain",
+        "cefr": "A2",
+        "ipa": "/peɪn/",
+        "pos": "n.",
+        "meaning_zh": "疼痛",
+        "surface": "pain",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "freezer",
+        "cefr": "A2",
+        "ipa": "/ˈfriːzər/",
+        "pos": "n.",
+        "meaning_zh": "冷冻室",
+        "surface": "freezer",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "fortunately",
+        "cefr": "B1",
+        "ipa": "/ˈfɔːrtʃənətli/",
+        "pos": "adv.",
+        "meaning_zh": "幸运的是",
+        "surface": "Fortunately",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "option",
+        "cefr": "B1",
+        "ipa": "/ˈɑːpʃən/",
+        "pos": "n.",
+        "meaning_zh": "选择",
+        "surface": "option",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "temperature",
+        "cefr": "A2",
+        "ipa": "/ˈtemprətʃər/",
+        "pos": "n.",
+        "meaning_zh": "温度",
+        "surface": "temperature",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "moment",
+        "cefr": "A2",
+        "ipa": "/ˈmoʊmənt/",
+        "pos": "n.",
+        "meaning_zh": "时刻",
+        "surface": "moment",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "freezing",
+        "cefr": "B1",
+        "ipa": "/ˈfriːzɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "冻结",
+        "surface": "freezing",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "short",
+        "cefr": "A1",
+        "ipa": "/ʃɔːrt/",
+        "pos": "adj.",
+        "meaning_zh": "短的",
+        "surface": "short",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "chemistry",
+        "cefr": "A2",
+        "ipa": "/ˈkemɪstri/",
+        "pos": "n.",
+        "meaning_zh": "化学",
+        "surface": "chemistry",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "lie",
+        "cefr": "B1",
+        "ipa": "/laɪ/",
+        "pos": "v.",
+        "meaning_zh": "在于",
+        "surface": "lies",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "contain",
+        "cefr": "B1",
+        "ipa": "/kənˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "包含",
+        "surface": "contains",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "solid",
+        "cefr": "B1",
+        "ipa": "/ˈsɑːlɪd/",
+        "pos": "adj.",
+        "meaning_zh": "固态的",
+        "surface": "solid",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "compound",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "pos": "n.",
+        "meaning_zh": "化合物",
+        "surface": "compound",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "endothermic",
+        "cefr": "C2",
+        "ipa": "/ˌendoʊˈθɜːrmɪk/",
+        "pos": "adj.",
+        "meaning_zh": "吸热的",
+        "surface": "endothermic",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "reaction",
+        "cefr": "B1",
+        "ipa": "/riˈækʃən/",
+        "pos": "n.",
+        "meaning_zh": "反应",
+        "surface": "reaction",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "absorb",
+        "cefr": "B2",
+        "ipa": "/əbˈzɔːrb/",
+        "pos": "v.",
+        "meaning_zh": "吸收",
+        "surface": "absorbs",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "heat",
+        "cefr": "A2",
+        "ipa": "/hiːt/",
+        "pos": "n.",
+        "meaning_zh": "热；因温差传递的能量",
+        "surface": "heat",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "surroundings",
+        "cefr": "B2",
+        "ipa": "/səˈraʊndɪŋz/",
+        "pos": "n.",
+        "meaning_zh": "周围环境",
+        "surface": "surroundings",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "understand",
+        "cefr": "A1",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "理解",
+        "surface": "understand",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "driving",
+        "cefr": "B2",
+        "ipa": "/ˈdraɪvɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "起推动作用的",
+        "surface": "driving",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "force",
+        "cefr": "B1",
+        "ipa": "/fɔːrs/",
+        "pos": "n.",
+        "meaning_zh": "力",
+        "surface": "forces",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "process",
+        "cefr": "B1",
+        "ipa": "/ˈprɑːses/",
+        "pos": "n.",
+        "meaning_zh": "过程",
+        "surface": "processes",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "chemical",
+        "cefr": "B1",
+        "ipa": "/ˈkemɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "化学的",
+        "surface": "chemical",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "energetics",
+        "cefr": "C2",
+        "ipa": "/ˌenərˈdʒetɪks/",
+        "pos": "n.",
+        "meaning_zh": "能量学",
+        "surface": "energetics",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "entropy",
+        "cefr": "C2",
+        "ipa": "/ˈentrəpi/",
+        "pos": "n.",
+        "meaning_zh": "熵",
+        "surface": "entropy",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "determine",
+        "cefr": "B1",
+        "ipa": "/dɪˈtɜːrmɪn/",
+        "pos": "v.",
+        "meaning_zh": "决定",
+        "surface": "determine",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "whether",
+        "cefr": "B1",
+        "ipa": "/ˈweðər/",
+        "pos": "conj.",
+        "meaning_zh": "是否",
+        "surface": "whether",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "occur",
+        "cefr": "B1",
+        "ipa": "/əˈkɜːr/",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "surface": "occurs",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "system",
+        "cefr": "A2",
+        "ipa": "/ˈsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "系统",
+        "surface": "system",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "energy",
+        "cefr": "A2",
+        "ipa": "/ˈenərdʒi/",
+        "pos": "n.",
+        "meaning_zh": "能量",
+        "surface": "energy",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "flow",
+        "cefr": "B1",
+        "ipa": "/floʊ/",
+        "pos": "v.",
+        "meaning_zh": "流动",
+        "surface": "flows",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "attractive",
+        "cefr": "B2",
+        "ipa": "/əˈtræktɪv/",
+        "pos": "adj.",
+        "meaning_zh": "吸引的",
+        "surface": "attractive",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "repulsive",
+        "cefr": "C1",
+        "ipa": "/rɪˈpʌlsɪv/",
+        "pos": "adj.",
+        "meaning_zh": "排斥的",
+        "surface": "repulsive",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "particle",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːrtɪkəl/",
+        "pos": "n.",
+        "meaning_zh": "粒子",
+        "surface": "particles",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "molecular",
+        "cefr": "B2",
+        "ipa": "/məˈlekjələr/",
+        "pos": "adj.",
+        "meaning_zh": "分子的",
+        "surface": "molecular",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "level",
+        "cefr": "A2",
+        "ipa": "/ˈlevəl/",
+        "pos": "n.",
+        "meaning_zh": "层面",
+        "surface": "level",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "scale",
+        "cefr": "B1",
+        "ipa": "/skeɪl/",
+        "pos": "n.",
+        "meaning_zh": "尺度",
+        "surface": "scale",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "molecule",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːlɪkjuːl/",
+        "pos": "n.",
+        "meaning_zh": "分子",
+        "surface": "molecules",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "single",
+        "cefr": "A2",
+        "ipa": "/ˈsɪŋɡəl/",
+        "pos": "adj.",
+        "meaning_zh": "单个的",
+        "surface": "single",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "universe",
+        "cefr": "B1",
+        "ipa": "/ˈjuːnɪvɜːrs/",
+        "pos": "n.",
+        "meaning_zh": "宇宙",
+        "surface": "universe",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "known",
+        "cefr": "A2",
+        "ipa": "/noʊn/",
+        "pos": "adj.",
+        "meaning_zh": "已知的",
+        "surface": "known",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "trillion",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪljən/",
+        "pos": "n.",
+        "meaning_zh": "万亿",
+        "surface": "trillions",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "constantly",
+        "cefr": "B1",
+        "ipa": "/ˈkɑːnstəntli/",
+        "pos": "adv.",
+        "meaning_zh": "不断地",
+        "surface": "constantly",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "vibrate",
+        "cefr": "B2",
+        "ipa": "/ˈvaɪbreɪt/",
+        "pos": "v.",
+        "meaning_zh": "振动",
+        "surface": "vibrating",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "rotate",
+        "cefr": "B2",
+        "ipa": "/ˈroʊteɪt/",
+        "pos": "v.",
+        "meaning_zh": "旋转",
+        "surface": "rotating",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "rate",
+        "cefr": "B1",
+        "ipa": "/reɪt/",
+        "pos": "n.",
+        "meaning_zh": "速率",
+        "surface": "rates",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "measurement",
+        "cefr": "B1",
+        "ipa": "/ˈmeʒərmənt/",
+        "pos": "n.",
+        "meaning_zh": "测量、度量",
+        "surface": "measurement",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "average",
+        "cefr": "A2",
+        "ipa": "/ˈævərɪdʒ/",
+        "pos": "adj.",
+        "meaning_zh": "平均的",
+        "surface": "average",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "motion",
+        "cefr": "B1",
+        "ipa": "/ˈmoʊʃən/",
+        "pos": "n.",
+        "meaning_zh": "运动",
+        "surface": "motion",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "kinetic",
+        "cefr": "C1",
+        "ipa": "/kɪˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "运动的",
+        "surface": "kinetic",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "increase",
+        "cefr": "A2",
+        "ipa": "/ˈɪnkriːs/",
+        "pos": "n.",
+        "meaning_zh": "增加",
+        "surface": "increase",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "movement",
+        "cefr": "A2",
+        "ipa": "/ˈmuːvmənt/",
+        "pos": "n.",
+        "meaning_zh": "运动",
+        "surface": "movement",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "transformation",
+        "cefr": "B2",
+        "ipa": "/ˌtrænsfərˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "转变",
+        "surface": "transformation",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "relative",
+        "cefr": "B2",
+        "ipa": "/ˈrelətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "相对的",
+        "surface": "relative",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "strength",
+        "cefr": "B1",
+        "ipa": "/streŋθ/",
+        "pos": "n.",
+        "meaning_zh": "强度",
+        "surface": "strength",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "interaction",
+        "cefr": "B2",
+        "ipa": "/ˌɪntərˈækʃən/",
+        "pos": "n.",
+        "meaning_zh": "相互作用",
+        "surface": "interactions",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "substance",
+        "cefr": "B1",
+        "ipa": "/ˈsʌbstəns/",
+        "pos": "n.",
+        "meaning_zh": "物质",
+        "surface": "substance's",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "state",
+        "cefr": "B1",
+        "ipa": "/steɪt/",
+        "pos": "n.",
+        "meaning_zh": "状态",
+        "surface": "states",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "mutual",
+        "cefr": "B2",
+        "ipa": "/ˈmjuːtʃuəl/",
+        "pos": "adj.",
+        "meaning_zh": "相互的",
+        "surface": "mutual",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "rapidly",
+        "cefr": "B1",
+        "ipa": "/ˈræpɪdli/",
+        "pos": "adv.",
+        "meaning_zh": "迅速地",
+        "surface": "rapidly",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "push",
+        "cefr": "A1",
+        "ipa": "/pʊʃ/",
+        "pos": "v.",
+        "meaning_zh": "推",
+        "surface": "push",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "initial",
+        "cefr": "B2",
+        "ipa": "/ɪˈnɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "最初的",
+        "surface": "initial",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "attraction",
+        "cefr": "B2",
+        "ipa": "/əˈtrækʃən/",
+        "pos": "n.",
+        "meaning_zh": "吸引",
+        "surface": "attraction",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "essentially",
+        "cefr": "B2",
+        "ipa": "/ɪˈsenʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "本质上；原句观点需科学校订",
+        "surface": "essentially",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "change",
+        "cefr": "A1",
+        "ipa": "/tʃeɪndʒ/",
+        "pos": "v.",
+        "meaning_zh": "变化",
+        "surface": "changes",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "opposite",
+        "cefr": "A2",
+        "ipa": "/ˈɑːpəzɪt/",
+        "pos": "n.",
+        "meaning_zh": "相反的情况",
+        "surface": "opposite",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "lemma": "dissolve",
+        "cefr": "B2",
+        "ipa": "/dɪˈzɑːlv/",
+        "pos": "v.",
+        "meaning_zh": "溶解",
+        "surface": "dissolves",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "separate",
+        "cefr": "A2",
+        "ipa": "/ˈsepərət/",
+        "pos": "adj.",
+        "meaning_zh": "分开的",
+        "surface": "separate",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "exist",
+        "cefr": "A2",
+        "ipa": "/ɪɡˈzɪst/",
+        "pos": "v.",
+        "meaning_zh": "存在",
+        "surface": "existed",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "type",
+        "cefr": "A2",
+        "ipa": "/taɪp/",
+        "pos": "n.",
+        "meaning_zh": "类型",
+        "surface": "types",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "solution",
+        "cefr": "B1",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "溶液",
+        "surface": "solution",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "preexisting",
+        "cefr": "C1",
+        "ipa": "/ˌpriːɪɡˈzɪstɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "预先存在的",
+        "surface": "preexisting",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "basically",
+        "cefr": "B1",
+        "ipa": "/ˈbeɪsɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "基本上",
+        "surface": "basically",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "describe",
+        "cefr": "A2",
+        "ipa": "/dɪˈskraɪb/",
+        "pos": "v.",
+        "meaning_zh": "描述",
+        "surface": "describes",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "object",
+        "cefr": "A2",
+        "ipa": "/ˈɑːbdʒɪkt/",
+        "pos": "n.",
+        "meaning_zh": "物体",
+        "surface": "objects",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "distribute",
+        "cefr": "B2",
+        "ipa": "/dɪˈstrɪbjuːt/",
+        "pos": "v.",
+        "meaning_zh": "分布",
+        "surface": "distributed",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "random",
+        "cefr": "B2",
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning_zh": "随机的",
+        "surface": "random",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "arrangement",
+        "cefr": "B1",
+        "ipa": "/əˈreɪndʒmənt/",
+        "pos": "n.",
+        "meaning_zh": "排列",
+        "surface": "arrangements",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "compose",
+        "cefr": "B2",
+        "ipa": "/kəmˈpoʊz/",
+        "pos": "v.",
+        "meaning_zh": "组成",
+        "surface": "compose",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "oxygen",
+        "cefr": "B1",
+        "ipa": "/ˈɑːksɪdʒən/",
+        "pos": "n.",
+        "meaning_zh": "氧",
+        "surface": "oxygen",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "area",
+        "cefr": "A1",
+        "ipa": "/ˈeriə/",
+        "pos": "n.",
+        "meaning_zh": "区域",
+        "surface": "area",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "nitrogen",
+        "cefr": "B2",
+        "ipa": "/ˈnaɪtrədʒən/",
+        "pos": "n.",
+        "meaning_zh": "氮",
+        "surface": "nitrogen",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "mix",
+        "cefr": "A2",
+        "ipa": "/mɪks/",
+        "pos": "v.",
+        "meaning_zh": "混合",
+        "surface": "mixed",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "strong",
+        "cefr": "A1",
+        "ipa": "/strɔːŋ/",
+        "pos": "adj.",
+        "meaning_zh": "强的",
+        "surface": "strong",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "probability",
+        "cefr": "B2",
+        "ipa": "/ˌprɑːbəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "概率",
+        "surface": "probability",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "configuration",
+        "cefr": "C1",
+        "ipa": "/kənˌfɪɡjəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "构型",
+        "surface": "configurations",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "odds",
+        "cefr": "B2",
+        "ipa": "/ɑːdz/",
+        "pos": "n.",
+        "meaning_zh": "可能性",
+        "surface": "odds",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "favor",
+        "cefr": "B2",
+        "ipa": "/ˈfeɪvər/",
+        "pos": "v.",
+        "meaning_zh": "有利于",
+        "surface": "favor",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "certain",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrtən/",
+        "pos": "adj.",
+        "meaning_zh": "某些",
+        "surface": "certain",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "oil",
+        "cefr": "A1",
+        "ipa": "/ɔɪl/",
+        "pos": "n.",
+        "meaning_zh": "油",
+        "surface": "oil",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "example",
+        "cefr": "A1",
+        "ipa": "/ɪɡˈzæmpəl/",
+        "pos": "n.",
+        "meaning_zh": "例子",
+        "surface": "example",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "simply",
+        "cefr": "A2",
+        "ipa": "/ˈsɪmpli/",
+        "pos": "adv.",
+        "meaning_zh": "简单地",
+        "surface": "simply",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "create",
+        "cefr": "A2",
+        "ipa": "/kriˈeɪt/",
+        "pos": "v.",
+        "meaning_zh": "产生",
+        "surface": "creates",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "overall",
+        "cefr": "B2",
+        "ipa": "/ˌoʊvərˈɔːl/",
+        "pos": "adj.",
+        "meaning_zh": "总体的",
+        "surface": "overall",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "disorder",
+        "cefr": "B2",
+        "ipa": "/dɪsˈɔːrdər/",
+        "pos": "n.",
+        "meaning_zh": "无序（熵不能简单等同无序）",
+        "surface": "disorder",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "injury",
+        "cefr": "B1",
+        "ipa": "/ˈɪndʒəri/",
+        "pos": "n.",
+        "meaning_zh": "伤害",
+        "surface": "injury",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "responsible",
+        "cefr": "B1",
+        "ipa": "/rɪˈspɑːnsəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "造成……的",
+        "surface": "responsible",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "comforting",
+        "cefr": "B2",
+        "ipa": "/ˈkʌmfərtɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "令人安慰的",
+        "surface": "comforting",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "soothe",
+        "cefr": "C1",
+        "ipa": "/suːð/",
+        "pos": "v.",
+        "meaning_zh": "缓解",
+        "surface": "soothes",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "dull the pain",
+        "school_level": "高中",
+        "surface": "dull the pain",
+        "explanation_zh": "减轻痛感；语言含义，不构成治疗建议。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "there's another option",
+        "school_level": "初中",
+        "surface": "there's another option",
+        "explanation_zh": "还有一种选择。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "at room temperature",
+        "school_level": "初中",
+        "surface": "at room temperature",
+        "explanation_zh": "在室温下；不代表精确固定温度。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "in such a short time",
+        "school_level": "初中",
+        "surface": "in such a short time",
+        "explanation_zh": "在如此短的时间里。",
+        "cue_ids": [
+          "cue_00007",
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "the answer lies in",
+        "school_level": "高中",
+        "surface": "The answer lies in",
+        "explanation_zh": "答案在于……。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "what's known as",
+        "school_level": "高中",
+        "surface": "what's known as",
+        "explanation_zh": "被称为……的事物。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "endothermic reaction",
+        "school_level": "拓展",
+        "surface": "endothermic reaction",
+        "explanation_zh": "吸热反应；本视频举例实际属于吸热溶解，不一定是发生新化学物质的反应。参见OpenStax https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process 。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "absorb heat from",
+        "school_level": "高中",
+        "surface": "absorbs heat from",
+        "explanation_zh": "从……吸收热量；热是温差引起的能量交换。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "understand how this works",
+        "school_level": "初中",
+        "surface": "understand how this works",
+        "explanation_zh": "理解其工作原理。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "expression": "look at",
+        "school_level": "小学",
+        "surface": "look at",
+        "explanation_zh": "观察、考察。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "driving forces behind",
+        "school_level": "高中",
+        "surface": "driving forces behind",
+        "explanation_zh": "促进某过程的因素；恒温恒压下过程是否自发取决于吉布斯自由能变化，并不表示速度。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "deal with",
+        "school_level": "初中",
+        "surface": "deals with",
+        "explanation_zh": "处理、涉及。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "at the molecular level",
+        "school_level": "高中",
+        "surface": "at the molecular level",
+        "explanation_zh": "在分子层面。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "in a single glass",
+        "school_level": "小学",
+        "surface": "in a single glass",
+        "explanation_zh": "在一个杯子里。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "at different rates",
+        "school_level": "初中",
+        "surface": "at different rates",
+        "explanation_zh": "以不同速率。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "think of ... as",
+        "school_level": "初中",
+        "surface": "think of temperature as",
+        "explanation_zh": "把……看作……。科学校订：温度并不等同于总动能。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "kinetic energy",
+        "school_level": "高中",
+        "surface": "kinetic energy",
+        "explanation_zh": "动能；理想气体的温度与平均平动动能相关。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "an increase in",
+        "school_level": "初中",
+        "surface": "an increase in",
+        "explanation_zh": "……的增加。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "expression": "vice versa",
+        "school_level": "高中",
+        "surface": "vice versa",
+        "explanation_zh": "反之亦然。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "flow of heat",
+        "school_level": "高中",
+        "surface": "flow of heat",
+        "explanation_zh": "热传递。IUPAC https://goldbook.iupac.org/terms/view/H02752 将热定义为由温差引起的能量传递，并非物质运动本身。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "depend on",
+        "school_level": "初中",
+        "surface": "depends on",
+        "explanation_zh": "取决于。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "relative strength",
+        "school_level": "高中",
+        "surface": "relative strength",
+        "explanation_zh": "相对强弱。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "towards one another",
+        "school_level": "初中",
+        "surface": "towards one another",
+        "explanation_zh": "朝向彼此。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "expression": "back and forth",
+        "school_level": "初中",
+        "surface": "back and forth",
+        "explanation_zh": "来回地。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "do the opposite",
+        "school_level": "初中",
+        "surface": "do the opposite",
+        "explanation_zh": "做相反的事。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "expression": "on average",
+        "school_level": "初中",
+        "surface": "on average",
+        "explanation_zh": "平均而言；原片机理为简化说明。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "keep ... from doing",
+        "school_level": "初中",
+        "surface": "keep the solid from dissolving",
+        "explanation_zh": "阻止……做……。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "come in",
+        "school_level": "高中",
+        "surface": "comes in",
+        "explanation_zh": "开始发挥作用；此处引入熵概念。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "objects and energy are distributed",
+        "school_level": "高中",
+        "surface": "objects and energy are distributed",
+        "explanation_zh": "物质和能量的分布。熵是状态函数，统计热力学与微观状态数有关。参见 IUPAC https://goldbook.iupac.org/terms/view/E02149 。",
+        "cue_ids": [
+          "cue_00050",
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "based on",
+        "school_level": "初中",
+        "surface": "based on",
+        "explanation_zh": "基于。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "random motion",
+        "school_level": "高中",
+        "surface": "random motion",
+        "explanation_zh": "随机运动。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "think of the air",
+        "school_level": "小学",
+        "surface": "think of the air",
+        "explanation_zh": "想象房间内的空气。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "particles that compose it",
+        "school_level": "高中",
+        "surface": "particles that compose it",
+        "explanation_zh": "构成它的粒子。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "in one area",
+        "school_level": "小学",
+        "surface": "in one area",
+        "explanation_zh": "在一个区域中。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "expression": "mixed together",
+        "school_level": "初中",
+        "surface": "mixed together",
+        "explanation_zh": "混合在一起。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "in this state",
+        "school_level": "初中",
+        "surface": "in this state",
+        "explanation_zh": "处于该状态。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "expression": "to the point where",
+        "school_level": "高中",
+        "surface": "to the point where",
+        "explanation_zh": "达到……的程度。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "oil and water not mixing",
+        "school_level": "高中",
+        "surface": "Oil and water not mixing",
+        "explanation_zh": "油和水有限互溶的例子。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "to put it simply",
+        "school_level": "高中",
+        "surface": "To put it simply",
+        "explanation_zh": "简单来说；用于简明解释。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "result from",
+        "school_level": "高中",
+        "surface": "result from",
+        "explanation_zh": "由……导致；注意熵不直接造成伤害，勿把原片修辞当因果结论。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "in the first place",
+        "school_level": "高中",
+        "surface": "in the first place",
+        "explanation_zh": "起初、原本。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "be responsible for",
+        "school_level": "初中",
+        "surface": "responsible for",
+        "explanation_zh": "对……负责、是……的原因；原片因果解释不严谨。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "一般过去时",
+        "school_level": "小学",
+        "surface": "strained a muscle",
+        "explanation_zh": "过去时描述假设叙事中的事件。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "wish后虚拟式",
+        "school_level": "高中",
+        "surface": "wish you had",
+        "explanation_zh": "wish后过去式表示与当前愿望相关。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "不定式表目的",
+        "school_level": "初中",
+        "surface": "to dull the pain",
+        "explanation_zh": "表示目的；仅语言分析。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "过去虚拟完成式",
+        "school_level": "高中",
+        "surface": "would have had to",
+        "explanation_zh": "would have + 过去分词描述过去假设结果。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "there be缩写",
+        "school_level": "小学",
+        "surface": "there's another option",
+        "explanation_zh": "there is的缩写。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "情态动词被动",
+        "school_level": "初中",
+        "surface": "can be left",
+        "explanation_zh": "can be + 过去分词。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "until时间介词",
+        "school_level": "初中",
+        "surface": "until the moment",
+        "explanation_zh": "until后接时间名词。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "how特殊疑问",
+        "school_level": "初中",
+        "surface": "how can something go",
+        "explanation_zh": "how加情态动词及主语。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "from...to",
+        "school_level": "小学",
+        "surface": "from room temperature to near freezing",
+        "explanation_zh": "表示从一种状态到另一状态。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "such修饰名词短语",
+        "school_level": "初中",
+        "surface": "such a short time",
+        "explanation_zh": "such+a+形容词+可数名词。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "第三人称单数",
+        "school_level": "小学",
+        "surface": "pack contains",
+        "explanation_zh": "主语单数，动词加s。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "what名词性从句",
+        "school_level": "高中",
+        "surface": "what's known as",
+        "explanation_zh": "what引导名词性从句。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "关系代词that",
+        "school_level": "初中",
+        "surface": "one that absorbs heat",
+        "explanation_zh": "that引导定语从句。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "how宾语从句",
+        "school_level": "初中",
+        "surface": "how this works",
+        "explanation_zh": "how引导从句用陈述语序。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "need to不定式",
+        "school_level": "小学",
+        "surface": "need to look",
+        "explanation_zh": "need to do表示需要做某事。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "point_name": "and并列",
+        "school_level": "小学",
+        "surface": "energetics and entropy",
+        "explanation_zh": "and连接两个名词。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "whether宾语从句",
+        "school_level": "高中",
+        "surface": "whether a change occurs",
+        "explanation_zh": "whether引导是否发生的从句。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "if条件状语",
+        "school_level": "初中",
+        "surface": "if it does",
+        "explanation_zh": "if说明条件，does代替occurs。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "介词短语作范围说明",
+        "school_level": "初中",
+        "surface": "In chemistry",
+        "explanation_zh": "说明学科语境。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "between复数名词",
+        "school_level": "小学",
+        "surface": "between particles",
+        "explanation_zh": "表示在粒子之间。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "so...that结果状语",
+        "school_level": "高中",
+        "surface": "so small that there are more water molecules",
+        "explanation_zh": "so加形容词，that引导结果。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "more...than比较结构",
+        "school_level": "初中",
+        "surface": "more water molecules in a single glass than there are known stars",
+        "explanation_zh": "more...than用于数量比较；原片仅作数量级比喻。",
+        "cue_ids": [
+          "cue_00021",
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "过去分词作前置定语",
+        "school_level": "高中",
+        "surface": "known stars",
+        "explanation_zh": "known修饰stars。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "进行时并列",
+        "school_level": "初中",
+        "surface": "are constantly moving, vibrating and rotating",
+        "explanation_zh": "be + 并列现在分词表示持续运动。",
+        "cue_ids": [
+          "cue_00023",
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "不同的复数名词",
+        "school_level": "小学",
+        "surface": "different rates",
+        "explanation_zh": "different后接复数名词。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "as介词作补充",
+        "school_level": "初中",
+        "surface": "as a measurement",
+        "explanation_zh": "as后为名词短语，表示看作。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "with复合结构",
+        "school_level": "高中",
+        "surface": "with an increase in movement meaning an increase in temperature",
+        "explanation_zh": "with+名词+分词表达伴随关系，科学适用范围见校订。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "主语跨行与单数谓语",
+        "school_level": "高中",
+        "surface": "The flow of heat in any chemical transformation depends",
+        "explanation_zh": "中心词flow为单数，因此用depends。",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "on介词宾语",
+        "school_level": "初中",
+        "surface": "on the relative strength",
+        "explanation_zh": "depend on后接名词短语。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "each of结构",
+        "school_level": "初中",
+        "surface": "each of a substance's chemical states",
+        "explanation_zh": "each of强调各个状态。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "when时间条件背景",
+        "school_level": "初中",
+        "surface": "When particles have a strong mutual attractive force",
+        "explanation_zh": "when说明条件背景。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "until时间从句",
+        "school_level": "初中",
+        "surface": "until they get so close",
+        "explanation_zh": "until引出时间界限。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "宾语代词",
+        "school_level": "小学",
+        "surface": "push them away",
+        "explanation_zh": "them指代粒子。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "enough形容词后置",
+        "school_level": "初中",
+        "surface": "strong enough",
+        "explanation_zh": "enough跟在形容词后。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "keep加动名词",
+        "school_level": "初中",
+        "surface": "keep vibrating",
+        "explanation_zh": "keep doing持续做。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "the more...the more",
+        "school_level": "高中",
+        "surface": "The stronger the attraction, the faster their movement",
+        "explanation_zh": "两个比较级表示相关变化；原片科学说法不普遍成立。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "in which定语从句",
+        "school_level": "高中",
+        "surface": "a state in which these interactions are stronger",
+        "explanation_zh": "介词+关系代词引导定语从句。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "which引导非限定性定语从句",
+        "school_level": "高中",
+        "surface": "which means that",
+        "explanation_zh": "which指代前面情况，that引出宾语从句。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "比较级weaker",
+        "school_level": "初中",
+        "surface": "weaker than",
+        "explanation_zh": "表示相对较弱。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "interactions that existed before",
+        "explanation_zh": "that修饰interactions。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "make宾语加动词原形",
+        "school_level": "初中",
+        "surface": "makes both types of particles slow down",
+        "explanation_zh": "make sb/sth do使其做某事；科学机制不能简单归为减速。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "where定语从句",
+        "school_level": "高中",
+        "surface": "a state where the interactions were weaker",
+        "explanation_zh": "where从句修饰state。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "否定疑问句",
+        "school_level": "初中",
+        "surface": "Wouldn't the stronger preexisting interactions",
+        "explanation_zh": "用否定情态动词提问。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "how引导宾语从句含被动",
+        "school_level": "高中",
+        "surface": "how objects and energy are distributed",
+        "explanation_zh": "how从句陈述语序，are distributed是被动。",
+        "cue_ids": [
+          "cue_00050",
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "if条件从句",
+        "school_level": "初中",
+        "surface": "If you think of the air in a room",
+        "explanation_zh": "if引出假设。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "there be复数",
+        "school_level": "小学",
+        "surface": "there are many different possible arrangements",
+        "explanation_zh": "there are用于复数主语。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "that作主语的定语从句",
+        "school_level": "初中",
+        "surface": "particles that compose it",
+        "explanation_zh": "that在定语从句中作主语。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "some of代词结构",
+        "school_level": "初中",
+        "surface": "Some of these",
+        "explanation_zh": "表示其中一些。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "one...another",
+        "school_level": "初中",
+        "surface": "in one area, and all the nitrogen molecules in another",
+        "explanation_zh": "one和another对应不同区域。",
+        "cue_ids": [
+          "cue_00054",
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "have宾语加分词",
+        "school_level": "高中",
+        "surface": "have them mixed together",
+        "explanation_zh": "mixed为宾补，说明状态。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "why引导表语从句",
+        "school_level": "高中",
+        "surface": "which is why air is always found in this state",
+        "explanation_zh": "why说明原因，is found为被动。普通条件下的统计规律。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "point_name": "can表示可能",
+        "school_level": "小学",
+        "surface": "can change",
+        "explanation_zh": "can后接动词原形。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "don't一般现在时否定",
+        "school_level": "小学",
+        "surface": "don't favor",
+        "explanation_zh": "复数主语搭配don't。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "高中",
+        "surface": "Oil and water not mixing is an example",
+        "explanation_zh": "not mixing形成动名词结构，整个情况作单数主语。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "不定式作插入语",
+        "school_level": "高中",
+        "surface": "To put it simply",
+        "explanation_zh": "用来引入简化说明。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "where修饰抽象名词",
+        "school_level": "高中",
+        "surface": "configurations where the solid and water mix together",
+        "explanation_zh": "where引出构型的具体情况。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "that引导定语从句",
+        "school_level": "高中",
+        "surface": "disorder that can result from entropy",
+        "explanation_zh": "用that修饰名词，原片科学因果需区分。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "point_name": "may have done",
+        "school_level": "高中",
+        "surface": "may have caused",
+        "explanation_zh": "对过去的可能性推测，不代表确定因果。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "that定语从句修饰cold",
+        "school_level": "初中",
+        "surface": "cold that soothes your pain",
+        "explanation_zh": "that引导限定性定语从句；不构成医疗建议。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      }
+    ]
+  }
+}
