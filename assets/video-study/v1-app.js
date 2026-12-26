@@ -703,33 +703,40 @@ async function openMovieEpisodePicker(){
 }
 $("movieEpisodePicker").onclick=openMovieEpisodePicker;
 function nextStudyEpisode(){try{return (embeddedLesson||movieContext?.lessonPack)&&parent!==window&&parent.location.origin===location.origin?parent.VideoStudyCatalog?.nextEpisode(course.course.id):null}catch{return null}}
+function movieEpisodeReuseReady(){
+ if(nativeActive)return nativeReady&&(!movieContext||movieActivated)&&mediaType==="native-direct";
+ if(thirdParty())return embedFullControl();
+ return mediaType==="direct"&&video.readyState>=1&&!!(video.currentSrc||video.getAttribute("src"));
+}
 async function goStudyEpisode(next,trigger){
- if(!next||switchingEpisode)return;
+ if(!next||switchingEpisode||next.id===course?.course?.id)return;
  if(running||VSAuto.active())return notify("请先结束跟读");
  const catalog=parent.VideoStudyCatalog;
- if(!movieContext?.lessonPack||!nativeActive||!nativeReady||!movieActivated||mediaType!=="native-direct"||!catalog.sameMovieEpisode(course,next)){
+ if(!movieContext?.lessonPack||!catalog.sameMovieEpisode(course,next)){
   parent.location.hash=catalog.lessonHref(next);return;
  }
+ // Same movie: never navigate away or tear down its active media session.
+ if(!movieEpisodeReuseReady())return notify(thirdParty()?"当前线路尚不能自动跳转，请使用支持时间轴控制的播放器":"影片正在加载，请稍后选集");
  switchingEpisode=true;updateMovieEpisodeBar();if(trigger)trigger.disabled=true;
- const previous=course;let committed=false;
+ const previous=course;
  try{
-  pauseMedia();void VSState.sync();
   const prepared=await catalog.prepareMovieEpisode(movieContext,next.id);
   if(course!==previous||!window.frameElement?.isConnected)return;
   if(!prepared)throw Error("所选分集尚未可用，请刷新选集");
-  if(!nativeActive||!nativeReady){parent.location.hash=catalog.lessonHref(next);return}
-  const p=JSON.parse(JSON.stringify(prepared.pack)),range=C.episodeBounds(p),adjusted=range&&shiftedRange(...range);
-  if(!adjusted||!Number.isFinite(landscapeDuration)||landscapeDuration<=0||adjusted[1]<=adjusted[0]||range[1]+subtitleOffset*1000>landscapeDuration*1000+1000)throw Error("所选分集时间超出当前影片版本，请核验字幕");
-  p.media={...p.media,video_url:previous.media.video_url};
+  if(!movieEpisodeReuseReady())throw Error("当前播放器暂未就绪，请稍后重试");
+  const p=JSON.parse(JSON.stringify(prepared.pack)),range=C.episodeBounds(p),adjusted=range&&shiftedRange(...range),duration=playbackDuration();
+  if(!adjusted||!Number.isFinite(duration)||duration<=0||adjusted[1]<=adjusted[0]||range[1]+subtitleOffset*1000>duration*1000+1000)throw Error("所选分集时间超出当前影片版本，请核验字幕");
+  if(previous.media?.video_url)p.media={...p.media,video_url:previous.media.video_url};
+  void VSState.sync();
   if(!prepared.commit())return;
-  committed=true;++episodePickerToken;if($("studySheet").open)$("studySheet").close();cleanupQuizVideo();if($("quiz").open)$("quiz").close();if($("dictionary").open)$("dictionary").close();
+  pauseMedia();++episodePickerToken;if($("studySheet").open)$("studySheet").close();cleanupQuizVideo();if($("quiz").open)$("quiz").close();if($("dictionary").open)$("dictionary").close();
   ++dictToken;matchSession=null;savedReview=null;stopAt=null;loop=false;nativeSeekPending=null;mediaPlaying=false;
-  // Keep ExoPlayer and the same iframe: install teaching data only.
+  // Keep the media object, decoder, session headers and buffering intact.
   install(p,false,true);content.scrollTop=0;
-  if(!playRange(range[0],range[1]))throw Error("原生播放器未就绪");
+  if(!playRange(range[0],range[1]))throw Error("时间轴暂未就绪，请点击播放重试");
   notify("已切换至"+(p.course.title_zh||"下一集"));
  }catch(e){
-  if(committed){nativeClose();movieContext.failed()}else notify(e.message||"下一集加载失败，请重试");
+  notify(e.message||"下一集加载失败，请重试");
  }finally{switchingEpisode=false;if(trigger)trigger.disabled=false;updateMovieEpisodeBar()}
 }
 function summary(){let st=C.stats(session,course.quiz.length),root=$("quizBody"),u=user();root.append(el("h2","","本课练习完成"),el("div","score",`${st.passed}/${st.total}`));let g=el("div","summary-grid");g.append(el("div","card",`首次正确率 ${st.firstRate}%`),el("div","card",`最终完成率 ${st.finalRate}%`),el("div","card",`重练 ${st.retries} 次`));root.append(g,el("h3","","需要巩固的内容"));for(const id of session.missed){let q=course.quiz.find(x=>x.id===id);if(q)root.append(el("article","card",q.prompt+" · "+q.explanation_zh))}let wids=new Set(course.quiz.filter(q=>session.missed.includes(q.id)).flatMap(q=>q.word_ids||[])),gids=new Set(course.quiz.filter(q=>session.missed.includes(q.id)).flatMap(q=>q.grammar_point_ids||[]));for(const w of course.words.filter(w=>wids.has(w.id)))root.append(el("div","card",w.lemma+" · "+w.meaning_zh));for(const g of course.grammar.filter(g=>gids.has(g.point_id)))root.append(el("div","card",g.point_id+" "+g.point_name+" · "+g.explanation_zh));if(!session.missed.length)root.append(note("全部首次答对"));local.set(key()+":lastSummary",{...st,date:Date.now(),missed:session.missed});$("quizFooter").append(button("完成学习",()=>{$("quiz").close();render()},"primary"));const next=nextStudyEpisode();if(next)$("quizFooter").append(button("学习下一集",e=>goStudyEpisode(next,e.currentTarget),"primary"));if(movieContext?.lessonPack)$("quizFooter").append(button("全部分集",()=>{$("quiz").close();openMovieEpisodePicker()}))}

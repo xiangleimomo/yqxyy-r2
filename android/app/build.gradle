@@ -20,9 +20,9 @@ android {
     applicationId 'com.yqxyy.english'
     minSdk 24
     targetSdk 34
-    // v1.8.38: Use same-origin sessions for Little Fox private R2 access.
-    versionCode 85
-    versionName '1.8.38'
+    // v1.8.39: Reuse the movie player across study episodes.
+    versionCode 86
+    versionName '1.8.39'
     buildConfigField 'String', 'APP_URL', '"' + websiteUrl + '"'
     buildConfigField 'String', 'R2_DATA_ORIGIN', '"' + r2DataOrigin + '"'
     buildConfigField 'String', 'APP_BUILD_SHA', '"' + buildSha + '"'

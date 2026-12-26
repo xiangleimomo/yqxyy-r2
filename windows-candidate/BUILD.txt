@@ -1,0 +1,12 @@
+Source snapshot based on xiangleimomo/yqxyy-r2 main; Windows-only adaptations.
+Build with .NET SDK 8 Roslyn csc.dll, target .NET Framework 4.7.2 x64.
+References: Microsoft.NETFramework.ReferenceAssemblies.net472 1.0.3, Microsoft.Web.WebView2 1.0.4402.50 net462.
+csc /nostdlib /langversion:7.3 /target:winexe /platform:x64 /optimize+ /deterministic+ /out:YQXYY.exe /win32icon:icon.ico /resource:site.zip,YQXYY.site.zip /reference:<net472 mscorlib,System,System.Core,System.Drawing,System.Windows.Forms,System.IO.Compression,System.IO.Compression.FileSystem,System.Configuration,System.Net.Http,System.Web,System.Web.Extensions DLLs> /reference:<WebView2.Core>/reference:<WebView2.WinForms> Program.cs MediaBroker.cs MovieHandoff.cs
+Distribute with WebView2 Core, WinForms and x64 Loader DLLs plus redistribution notices.
+The embedded site.zip contains the exact runtime snapshot. Editable modified JS/HTML are included separately.
+
+0.11 HLS regression: create a silent synthetic HLS test stream (no external media):
+mkdir -p silent-qa
+ffmpeg -v error -f lavfi -i testsrc2=size=160x90:rate=5 -t 190 -an -c:v libx264 -pix_fmt yuv420p -g 20 -sc_threshold 0 -preset ultrafast -f hls -hls_time 4 -hls_playlist_type vod -hls_segment_filename silent-qa/seg%03d.ts silent-qa/index.m3u8
+CHROMIUM_PATH=/path/to/chromium node hls-playback-test.cjs
+The browser test mocks only app host messages/HTTP responses and runs the actual bundled Hls.js with silent synthetic data.
