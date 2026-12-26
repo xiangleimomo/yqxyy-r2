@@ -1,0 +1,2915 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f3c7ebcacb987ecc3bda839a6bcab0cdb2259cfe2d76de213d63609079cefd0d",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p450",
+  "source_sha256": "1eb79b92ab227ef502b235c2fff75d2a686acde4653fc46298f402d59e82428c",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f3c7ebcacb987ecc3bda839a6bcab0cdb2259cfe2d76de213d63609079cefd0d",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p450",
+      "title_zh": "肠道微生物群与食物（科学证据阅读）",
+      "title_en": "How the food you eat affects your gut",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 310,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=450",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 450
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/nzyykvdc.json",
+        "sha256": "1f05755686d4bc83d6cb87716511951130342eb940889c06c12731f715b06106",
+        "count": 98
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ehrxjmqo.json",
+        "sha256": "50a22cdc288ddc9f24c1e5ce82bb8297de77632f36e94f874da754f3fec47e7e",
+        "count": 99
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "肠道微生物群与食物（科学证据阅读）",
+  "title_en": "How the food you eat affects your gut",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 450,
+  "grammar_reference_version": 1,
+  "reviewNotes": "真实用户提供同BV P450 2017-03-16/Shilpa Ravella，CID281141798，EN98/ZH99，全原英语、署名及原时间轴保留。中文科学校订清晰区别视频原述与当前证据：肠道微生物群特指消化道微生物，并非全身；个人菌群高度差异，物种多样性不是单一健康评分；膳食纤维可提供特定微生物底物，短链脂肪酸与宿主功能相关但不保证防癌；2015两周交叉饮食研究测的是风险相关生物指标而非癌症发生率，不能推广为族群属性或个体饮食方案。2018系统评价纤维的微生物影响不一致且未发现α多样性统一增加；小鼠/模型黏液现象不泛化；观察性食物关联不等因果，酒精有健康风险，未成年人不饮酒，不作为词汇、跟读、试题或健康建议。发酵食品并非全部活菌或已验证益生菌，具体菌株、剂量与适用性由研究确认；不作自制发酵、食品排名、菌群改造、饮食限制、减重、个案临床/抗生素使用或治疗指导。重点生态、微生物、发酵的传统历史与辨析科学相关性。资料：2015原研究 https://pubmed.ncbi.nlm.nih.gov/25919227/ 2018系统评价 https://pubmed.ncbi.nlm.nih.gov/29757343/ ISAPP发酵共识 https://pubmed.ncbi.nlm.nih.gov/33398112/ WHO酒精 https://www.who.int/news-room/fact-sheets/detail/alcohol/ 。",
+  "words": [
+    {
+      "lemma": "ecosystem",
+      "cefr": "B2",
+      "ipa": "/ˈiːkoʊsɪstəm/",
+      "pos": "n.",
+      "meaning_zh": "生态系统",
+      "surface": "ecosystem",
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00005"
+    },
+    {
+      "lemma": "digest",
+      "cefr": "B1",
+      "ipa": "/daɪˈdʒest/",
+      "pos": "v.",
+      "meaning_zh": "消化",
+      "surface": "digest",
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00006"
+    },
+    {
+      "lemma": "nutrient",
+      "cefr": "B2",
+      "ipa": "/ˈnuːtriənt/",
+      "pos": "n.",
+      "meaning_zh": "营养物质",
+      "surface": "nutrients",
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00007"
+    },
+    {
+      "lemma": "diversity",
+      "cefr": "B1",
+      "ipa": "/daɪˈvɜːrsəti/",
+      "pos": "n.",
+      "meaning_zh": "多样性",
+      "surface": "diversity",
+      "cue_ids": [
+        "cue_00043"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00043"
+    },
+    {
+      "lemma": "microbiome",
+      "cefr": "C2",
+      "ipa": "/ˌmaɪkroʊˈbaɪoʊm/",
+      "pos": "n.",
+      "meaning_zh": "微生物群",
+      "surface": "microbiome",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004"
+    },
+    {
+      "lemma": "factor",
+      "cefr": "A2",
+      "ipa": "/ˈfæktər/",
+      "pos": "n.",
+      "meaning_zh": "因素",
+      "surface": "factors",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00014"
+    },
+    {
+      "lemma": "correlation",
+      "cefr": "B2",
+      "ipa": "/ˌkɔːrəˈleɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "相关性",
+      "surface": "correlations",
+      "cue_ids": [
+        "cue_00088"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00088"
+    },
+    {
+      "lemma": "fermentation",
+      "cefr": "C1",
+      "ipa": "/ˌfɜːrmenˈteɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "发酵",
+      "surface": "fermentation",
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00075"
+    },
+    {
+      "lemma": "observation",
+      "cefr": "B1",
+      "ipa": "/ˌɑːbzərˈveɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "观察",
+      "surface": "observations",
+      "cue_ids": [
+        "cue_00089"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00089"
+    },
+    {
+      "lemma": "barrier",
+      "cefr": "B1",
+      "ipa": "/ˈbæriər/",
+      "pos": "n.",
+      "meaning_zh": "屏障",
+      "surface": "barrier",
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00026"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "can后接动词原形break。",
+      "cue_ids": [
+        "cue_00006"
+      ]
+    },
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "were correlated使用过去时被动结构。",
+      "cue_ids": [
+        "cue_00054"
+      ]
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "what we eat是宾语从句。",
+      "cue_ids": [
+        "cue_00022"
+      ]
+    },
+    {
+      "point_id": "L2-16",
+      "point_name": "动词搭配入门",
+      "curriculum_point_id": "L2-16",
+      "curriculum_point_name": "动词搭配入门",
+      "explanation_zh": "pay attention to为固定用法。",
+      "cue_ids": [
+        "cue_00022"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "ecosystem",
+          "zh": "生态系统"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "digest",
+          "zh": "消化"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "nutrient",
+          "zh": "营养物质"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "diversity",
+          "zh": "多样性"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“microbiome”指什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "肠道肌肉"
+        },
+        {
+          "id": "B",
+          "text": "微生物群"
+        },
+        {
+          "id": "C",
+          "text": "食物种类"
+        },
+        {
+          "id": "D",
+          "text": "显微镜"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "microbiome表示特定环境中的微生物群。",
+      "word_ids": [
+        "w05"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "消化"
+        },
+        {
+          "id": "B",
+          "text": "发酵"
+        },
+        {
+          "id": "C",
+          "text": "观察"
+        },
+        {
+          "id": "D",
+          "text": "分解"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "fermentation指发酵这一传统过程。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00075"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "fermentation",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“be correlated with”是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "与……有关联"
+        },
+        {
+          "id": "B",
+          "text": "完全证明导致"
+        },
+        {
+          "id": "C",
+          "text": "没有关系"
+        },
+        {
+          "id": "D",
+          "text": "在……里面"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "correlation意味着统计关联而非因果。",
+      "word_ids": [
+        "w07"
+      ],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "species"
+        },
+        {
+          "id": "B",
+          "text": "functions"
+        },
+        {
+          "id": "C",
+          "text": "factors"
+        },
+        {
+          "id": "D",
+          "text": "nutrients"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "factors表示影响因素。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Many factors affect our microbiomes,",
+        "answer": "factors",
+        "start_char": 5,
+        "end_char": 12
+      },
+      "clip": {
+        "start_ms": 47510,
+        "end_ms": 49710
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "The bacteria in our guts can ___ down food.",
+      "options": [
+        {
+          "id": "A",
+          "text": "break"
+        },
+        {
+          "id": "B",
+          "text": "breaking"
+        },
+        {
+          "id": "C",
+          "text": "broke"
+        },
+        {
+          "id": "D",
+          "text": "breaks"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "can后用动词原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00006"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“were correlated with…”中的were correlated是什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "一般将来时"
+        },
+        {
+          "id": "B",
+          "text": "过去时被动结构"
+        },
+        {
+          "id": "C",
+          "text": "现在进行时"
+        },
+        {
+          "id": "D",
+          "text": "祈使句"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "were+过去分词。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00054"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“More research is needed.”表示什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "不需要研究"
+        },
+        {
+          "id": "B",
+          "text": "研究已完成"
+        },
+        {
+          "id": "C",
+          "text": "还需要更多研究"
+        },
+        {
+          "id": "D",
+          "text": "所有结论已证明"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "研究仍需继续，不能将观察关联等同因果。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00086"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "What historical purpose did fermentation serve before refrigeration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Making microscopes."
+        },
+        {
+          "id": "B",
+          "text": "Predicting weather."
+        },
+        {
+          "id": "C",
+          "text": "Counting species."
+        },
+        {
+          "id": "D",
+          "text": "Preserving foods."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "73–75谈到冷藏发明前用于保存食物的历史，未要求实践。",
+      "word_ids": [
+        "w08"
+      ],
+      "cue_ids": [
+        "cue_00073",
+        "cue_00074"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "ecosystem是生态系统。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "ecosystem",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "ecosystem",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "ecosystem 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "生态系统"
+        },
+        {
+          "id": "B",
+          "text": "营养物质"
+        },
+        {
+          "id": "C",
+          "text": "多样性"
+        },
+        {
+          "id": "D",
+          "text": "屏障"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "ecosystem是生态系统。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00005"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "trillion",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪljən/",
+        "pos": "num.",
+        "meaning_zh": "万亿",
+        "surface": "Trillions",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "bacterium",
+        "cefr": "B2",
+        "ipa": "/bækˈtɪriəm/",
+        "pos": "n.",
+        "meaning_zh": "细菌（复数bacteria）",
+        "surface": "bacteria",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "virus",
+        "cefr": "B1",
+        "ipa": "/ˈvaɪrəs/",
+        "pos": "n.",
+        "meaning_zh": "病毒",
+        "surface": "viruses",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "fungus",
+        "cefr": "C1",
+        "ipa": "/ˈfʌŋɡəs/",
+        "pos": "n.",
+        "meaning_zh": "真菌（复数fungi）",
+        "surface": "fungi",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "inside",
+        "cefr": "A1",
+        "ipa": "/ɪnˈsaɪd/",
+        "pos": "prep.",
+        "meaning_zh": "在……之内",
+        "surface": "inside",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "live",
+        "cefr": "A1",
+        "ipa": "/lɪv/",
+        "pos": "v.",
+        "meaning_zh": "生活；生存",
+        "surface": "live",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "maintain",
+        "cefr": "B1",
+        "ipa": "/meɪnˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "保持",
+        "surface": "maintaining",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "balanced",
+        "cefr": "B1",
+        "ipa": "/ˈbælənst/",
+        "pos": "adj.",
+        "meaning_zh": "平衡的",
+        "surface": "balanced",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "advantage",
+        "cefr": "A2",
+        "ipa": "/ədˈvæntɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "优势",
+        "surface": "advantage",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "form",
+        "cefr": "A2",
+        "ipa": "/fɔːrm/",
+        "pos": "v.",
+        "meaning_zh": "形成",
+        "surface": "form",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "gut",
+        "cefr": "B2",
+        "ipa": "/ɡʌt/",
+        "pos": "n.",
+        "meaning_zh": "肠道",
+        "surface": "gut",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "microbiome",
+        "cefr": "C2",
+        "ipa": "/ˌmaɪkroʊˈbaɪoʊm/",
+        "pos": "n.",
+        "meaning_zh": "微生物群",
+        "surface": "microbiome",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "rich",
+        "cefr": "A2",
+        "ipa": "/rɪtʃ/",
+        "pos": "adj.",
+        "meaning_zh": "丰富的",
+        "surface": "rich",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "ecosystem",
+        "cefr": "B2",
+        "ipa": "/ˈiːkoʊsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "生态系统",
+        "surface": "ecosystem",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "perform",
+        "cefr": "A2",
+        "ipa": "/pərˈfɔːrm/",
+        "pos": "v.",
+        "meaning_zh": "发挥；执行",
+        "surface": "performs",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "variety",
+        "cefr": "B1",
+        "ipa": "/vəˈraɪəti/",
+        "pos": "n.",
+        "meaning_zh": "多样性；多种",
+        "surface": "variety",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "function",
+        "cefr": "B1",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "n.",
+        "meaning_zh": "功能",
+        "surface": "functions",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "digest",
+        "cefr": "B1",
+        "ipa": "/daɪˈdʒest/",
+        "pos": "v.",
+        "meaning_zh": "消化",
+        "surface": "digest",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "produce",
+        "cefr": "A2",
+        "ipa": "/prəˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "产生",
+        "surface": "produce",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "nutrient",
+        "cefr": "B2",
+        "ipa": "/ˈnuːtriənt/",
+        "pos": "n.",
+        "meaning_zh": "营养物质",
+        "surface": "nutrients",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "regulate",
+        "cefr": "B2",
+        "ipa": "/ˈreɡjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "调节",
+        "surface": "regulate",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "immune",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːn/",
+        "pos": "adj.",
+        "meaning_zh": "免疫的",
+        "surface": "immune",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "protect",
+        "cefr": "A2",
+        "ipa": "/prəˈtekt/",
+        "pos": "v.",
+        "meaning_zh": "保护",
+        "surface": "protect",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "harmful",
+        "cefr": "A2",
+        "ipa": "/ˈhɑːrmfəl/",
+        "pos": "adj.",
+        "meaning_zh": "有害的",
+        "surface": "harmful",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "germ",
+        "cefr": "B1",
+        "ipa": "/dʒɜːrm/",
+        "pos": "n.",
+        "meaning_zh": "微生物；病菌",
+        "surface": "germs",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "blueprint",
+        "cefr": "B2",
+        "ipa": "/ˈbluːprɪnt/",
+        "pos": "n.",
+        "meaning_zh": "蓝图；详细方案",
+        "surface": "blueprint",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "robust",
+        "cefr": "B2",
+        "ipa": "/roʊˈbʌst/",
+        "pos": "adj.",
+        "meaning_zh": "强健的",
+        "surface": "robust",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "species",
+        "cefr": "B1",
+        "ipa": "/ˈspiːʃiːz/",
+        "pos": "n.",
+        "meaning_zh": "物种",
+        "surface": "species",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "factor",
+        "cefr": "A2",
+        "ipa": "/ˈfæktər/",
+        "pos": "n.",
+        "meaning_zh": "因素",
+        "surface": "factors",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "affect",
+        "cefr": "A2",
+        "ipa": "/əˈfekt/",
+        "pos": "v.",
+        "meaning_zh": "影响",
+        "surface": "affect",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "environment",
+        "cefr": "A2",
+        "ipa": "/ɪnˈvaɪrənmənt/",
+        "pos": "n.",
+        "meaning_zh": "环境",
+        "surface": "environment",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "medication",
+        "cefr": "B1",
+        "ipa": "/ˌmedɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "药物",
+        "surface": "medications",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "antibiotic",
+        "cefr": "B2",
+        "ipa": "/ˌæntibaɪˈɑːtɪk/",
+        "pos": "n.",
+        "meaning_zh": "抗生素",
+        "surface": "antibiotics",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "diet",
+        "cefr": "A2",
+        "ipa": "/ˈdaɪət/",
+        "pos": "n.",
+        "meaning_zh": "饮食（日常食物构成，非节食）",
+        "surface": "Diet",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "emerge",
+        "cefr": "B1",
+        "ipa": "/ɪˈmɜːrdʒ/",
+        "pos": "v.",
+        "meaning_zh": "显现",
+        "surface": "emerging",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "influence",
+        "cefr": "A2",
+        "ipa": "/ˈɪnfluəns/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "influences",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "manipulate",
+        "cefr": "B2",
+        "ipa": "/məˈnɪpjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "影响；操控（非精确控制）",
+        "surface": "manipulate",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "microbe",
+        "cefr": "C1",
+        "ipa": "/ˈmaɪkroʊb/",
+        "pos": "n.",
+        "meaning_zh": "微生物",
+        "surface": "microbes",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "dietary",
+        "cefr": "B2",
+        "ipa": "/ˈdaɪəteri/",
+        "pos": "adj.",
+        "meaning_zh": "膳食的",
+        "surface": "Dietary",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "fiber",
+        "cefr": "B1",
+        "ipa": "/ˈfaɪbər/",
+        "pos": "n.",
+        "meaning_zh": "纤维",
+        "surface": "fiber",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "fruit",
+        "cefr": "A1",
+        "ipa": "/fruːt/",
+        "pos": "n.",
+        "meaning_zh": "水果",
+        "surface": "fruits",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "vegetable",
+        "cefr": "A1",
+        "ipa": "/ˈvedʒtəbəl/",
+        "pos": "n.",
+        "meaning_zh": "蔬菜",
+        "surface": "vegetables",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "nut",
+        "cefr": "A2",
+        "ipa": "/nʌt/",
+        "pos": "n.",
+        "meaning_zh": "坚果",
+        "surface": "nuts",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "legume",
+        "cefr": "C1",
+        "ipa": "/ˈleɡjuːm/",
+        "pos": "n.",
+        "meaning_zh": "豆类",
+        "surface": "legumes",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "grain",
+        "cefr": "A2",
+        "ipa": "/ɡreɪn/",
+        "pos": "n.",
+        "meaning_zh": "谷物",
+        "surface": "grains",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "fuel",
+        "cefr": "A2",
+        "ipa": "/ˈfjuːəl/",
+        "pos": "n.",
+        "meaning_zh": "燃料；底物（比喻）",
+        "surface": "fuel",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "nourish",
+        "cefr": "B2",
+        "ipa": "/ˈnɜːrɪʃ/",
+        "pos": "v.",
+        "meaning_zh": "滋养",
+        "surface": "nourish",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "barrier",
+        "cefr": "B1",
+        "ipa": "/ˈbæriər/",
+        "pos": "n.",
+        "meaning_zh": "屏障",
+        "surface": "barrier",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "inflammation",
+        "cefr": "C1",
+        "ipa": "/ˌɪnfləˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "炎症",
+        "surface": "inflammation",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "ingest",
+        "cefr": "C1",
+        "ipa": "/ɪnˈdʒest/",
+        "pos": "v.",
+        "meaning_zh": "摄入",
+        "surface": "ingest",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "colonize",
+        "cefr": "C1",
+        "ipa": "/ˈkɑːlənaɪz/",
+        "pos": "v.",
+        "meaning_zh": "定植",
+        "surface": "colonize",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "recent",
+        "cefr": "A2",
+        "ipa": "/ˈriːsənt/",
+        "pos": "adj.",
+        "meaning_zh": "近期的（视频2017）",
+        "surface": "recent",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "exchange",
+        "cefr": "B1",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "pos": "v.",
+        "meaning_zh": "交换",
+        "surface": "exchanged",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "regular",
+        "cefr": "A2",
+        "ipa": "/ˈreɡjələr/",
+        "pos": "adj.",
+        "meaning_zh": "平常的",
+        "surface": "regular",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "rural",
+        "cefr": "B1",
+        "ipa": "/ˈrʊrəl/",
+        "pos": "adj.",
+        "meaning_zh": "农村的",
+        "surface": "rural",
+        "cue_ids": [
+          "cue_00031",
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "colon",
+        "cefr": "C1",
+        "ipa": "/ˈkoʊlən/",
+        "pos": "n.",
+        "meaning_zh": "结肠",
+        "surface": "colon",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "decrease",
+        "cefr": "A2",
+        "ipa": "/ˈdiːkriːs/",
+        "pos": "n.",
+        "meaning_zh": "减少",
+        "surface": "decrease",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "butyrate",
+        "cefr": "C2",
+        "ipa": "/ˈbjuːtəreɪt/",
+        "pos": "n.",
+        "meaning_zh": "丁酸盐",
+        "surface": "butyrate",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "meanwhile",
+        "cefr": "B1",
+        "ipa": "/ˈmiːnwaɪl/",
+        "pos": "adv.",
+        "meaning_zh": "与此同时",
+        "surface": "Meanwhile",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "switch",
+        "cefr": "A2",
+        "ipa": "/swɪtʃ/",
+        "pos": "v.",
+        "meaning_zh": "转换",
+        "surface": "switched",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "opposite",
+        "cefr": "A2",
+        "ipa": "/ˈɑːpəzət/",
+        "pos": "adj.",
+        "meaning_zh": "相反的",
+        "surface": "opposite",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "result",
+        "cefr": "A1",
+        "ipa": "/rɪˈzʌlt/",
+        "pos": "n.",
+        "meaning_zh": "结果",
+        "surface": "result",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "processed",
+        "cefr": "B1",
+        "ipa": "/ˈprɑːsest/",
+        "pos": "adj.",
+        "meaning_zh": "经加工的",
+        "surface": "processed",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "essentially",
+        "cefr": "B2",
+        "ipa": "/ɪˈsenʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "本质上",
+        "surface": "essentially",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "diversity",
+        "cefr": "B1",
+        "ipa": "/daɪˈvɜːrsəti/",
+        "pos": "n.",
+        "meaning_zh": "多样性",
+        "surface": "diversity",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "mucus",
+        "cefr": "C1",
+        "ipa": "/ˈmjuːkəs/",
+        "pos": "n.",
+        "meaning_zh": "黏液",
+        "surface": "mucus",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "lining",
+        "cefr": "B2",
+        "ipa": "/ˈlaɪnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "内层",
+        "surface": "lining",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "specific",
+        "cefr": "B1",
+        "ipa": "/spəˈsɪfɪk/",
+        "pos": "adj.",
+        "meaning_zh": "特定的",
+        "surface": "specific",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "study",
+        "cefr": "A1",
+        "ipa": "/ˈstʌdi/",
+        "pos": "n.",
+        "meaning_zh": "研究",
+        "surface": "study",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "correlate",
+        "cefr": "B2",
+        "ipa": "/ˈkɔːrəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "相关联（非因果）",
+        "surface": "correlated",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "polyphenol",
+        "cefr": "C2",
+        "ipa": "/ˌpɑːliˈfiːnɔːl/",
+        "pos": "n.",
+        "meaning_zh": "多酚",
+        "surface": "polyphenols",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "naturally",
+        "cefr": "A2",
+        "ipa": "/ˈnætʃərəli/",
+        "pos": "adv.",
+        "meaning_zh": "天然地",
+        "surface": "naturally",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "antioxidant",
+        "cefr": "C1",
+        "ipa": "/ˌæntiˈɑːksɪdənt/",
+        "pos": "adj.",
+        "meaning_zh": "抗氧化的",
+        "surface": "antioxidant",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "compound",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "pos": "n.",
+        "meaning_zh": "化合物",
+        "surface": "compounds",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "prepare",
+        "cefr": "A2",
+        "ipa": "/prɪˈper/",
+        "pos": "v.",
+        "meaning_zh": "制备",
+        "surface": "prepared",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "minimally",
+        "cefr": "C1",
+        "ipa": "/ˈmɪnɪməli/",
+        "pos": "adv.",
+        "meaning_zh": "最低限度地",
+        "surface": "Minimally",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "fresh",
+        "cefr": "A1",
+        "ipa": "/freʃ/",
+        "pos": "adj.",
+        "meaning_zh": "新鲜的",
+        "surface": "fresh",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "lightly",
+        "cefr": "B1",
+        "ipa": "/ˈlaɪtli/",
+        "pos": "adv.",
+        "meaning_zh": "轻微地",
+        "surface": "lightly",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "steam",
+        "cefr": "A2",
+        "ipa": "/stiːm/",
+        "pos": "v.",
+        "meaning_zh": "蒸",
+        "surface": "steamed",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "sauté",
+        "cefr": "C1",
+        "ipa": "/soʊˈteɪ/",
+        "pos": "v.",
+        "meaning_zh": "快炒",
+        "surface": "sautéed",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "raw",
+        "cefr": "A2",
+        "ipa": "/rɔː/",
+        "pos": "adj.",
+        "meaning_zh": "未经烹调的",
+        "surface": "raw",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "typically",
+        "cefr": "B1",
+        "ipa": "/ˈtɪpɪkəli/",
+        "pos": "adv.",
+        "meaning_zh": "通常",
+        "surface": "typically",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "beneficial",
+        "cefr": "B2",
+        "ipa": "/ˌbenɪˈfɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "有益的（需具体证据）",
+        "surface": "beneficial",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "introduce",
+        "cefr": "A2",
+        "ipa": "/ˌɪntrəˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "引入",
+        "surface": "introduce",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "probiotic",
+        "cefr": "C1",
+        "ipa": "/ˌproʊbaɪˈɑːtɪk/",
+        "pos": "n.",
+        "meaning_zh": "益生菌（有具体证据支持的活微生物）",
+        "surface": "probiotics",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "fermented",
+        "cefr": "B2",
+        "ipa": "/fərˈmentɪd/",
+        "pos": "adj.",
+        "meaning_zh": "发酵的",
+        "surface": "Fermented",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "teem",
+        "cefr": "C1",
+        "ipa": "/tiːm/",
+        "pos": "v.",
+        "meaning_zh": "充满",
+        "surface": "teeming",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "lactobacillus",
+        "cefr": "C2",
+        "ipa": "/ˌlæktoʊbəˈsɪləs/",
+        "pos": "n.",
+        "meaning_zh": "乳杆菌",
+        "surface": "lactobacillus",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "bifidobacteria",
+        "cefr": "C2",
+        "ipa": "/ˌbɪfɪdoʊbækˈtɪriə/",
+        "pos": "n.",
+        "meaning_zh": "双歧杆菌",
+        "surface": "bifidobacteria",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "originally",
+        "cefr": "B1",
+        "ipa": "/əˈrɪdʒənəli/",
+        "pos": "adv.",
+        "meaning_zh": "最初",
+        "surface": "Originally",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "preserve",
+        "cefr": "B1",
+        "ipa": "/prɪˈzɜːrv/",
+        "pos": "v.",
+        "meaning_zh": "保存",
+        "surface": "preserving",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "invention",
+        "cefr": "A2",
+        "ipa": "/ɪnˈvenʃən/",
+        "pos": "n.",
+        "meaning_zh": "发明",
+        "surface": "invention",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "refrigeration",
+        "cefr": "C1",
+        "ipa": "/rɪˌfrɪdʒəˈreɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "冷藏；制冷",
+        "surface": "refrigeration",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "fermentation",
+        "cefr": "C1",
+        "ipa": "/ˌfɜːrmenˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "发酵",
+        "surface": "fermentation",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "traditional",
+        "cefr": "A2",
+        "ipa": "/trəˈdɪʃənəl/",
+        "pos": "adj.",
+        "meaning_zh": "传统的",
+        "surface": "traditional",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "practice",
+        "cefr": "A2",
+        "ipa": "/ˈpræktɪs/",
+        "pos": "n.",
+        "meaning_zh": "惯例；做法",
+        "surface": "practice",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "kimchi",
+        "cefr": "B2",
+        "ipa": "/ˈkɪmtʃi/",
+        "pos": "n.",
+        "meaning_zh": "韩国泡菜",
+        "surface": "kimchi",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "sauerkraut",
+        "cefr": "C1",
+        "ipa": "/ˈsaʊərkraʊt/",
+        "pos": "n.",
+        "meaning_zh": "德国酸菜",
+        "surface": "sauerkraut",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "tempeh",
+        "cefr": "C1",
+        "ipa": "/ˈtempeɪ/",
+        "pos": "n.",
+        "meaning_zh": "天贝（发酵豆制品）",
+        "surface": "tempeh",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "vitality",
+        "cefr": "C1",
+        "ipa": "/vaɪˈtæləti/",
+        "pos": "n.",
+        "meaning_zh": "活力",
+        "surface": "vitality",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "yogurt",
+        "cefr": "A1",
+        "ipa": "/ˈjoʊɡərt/",
+        "pos": "n.",
+        "meaning_zh": "酸奶",
+        "surface": "Yogurt",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      },
+      {
+        "lemma": "necessarily",
+        "cefr": "B1",
+        "ipa": "/ˌnesəˈserəli/",
+        "pos": "adv.",
+        "meaning_zh": "必然地",
+        "surface": "necessarily",
+        "cue_ids": [
+          "cue_00082"
+        ]
+      },
+      {
+        "lemma": "guideline",
+        "cefr": "B1",
+        "ipa": "/ˈɡaɪdlaɪn/",
+        "pos": "n.",
+        "meaning_zh": "一般原则",
+        "surface": "guidelines",
+        "cue_ids": [
+          "cue_00085"
+        ]
+      },
+      {
+        "lemma": "research",
+        "cefr": "A2",
+        "ipa": "/rɪˈsɜːrtʃ/",
+        "pos": "n.",
+        "meaning_zh": "研究",
+        "surface": "research",
+        "cue_ids": [
+          "cue_00086"
+        ]
+      },
+      {
+        "lemma": "interact",
+        "cefr": "B1",
+        "ipa": "/ˌɪntərˈækt/",
+        "pos": "v.",
+        "meaning_zh": "相互作用",
+        "surface": "interact",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "lemma": "correlation",
+        "cefr": "B2",
+        "ipa": "/ˌkɔːrəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "相关性",
+        "surface": "correlations",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "lemma": "observation",
+        "cefr": "B1",
+        "ipa": "/ˌɑːbzərˈveɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "观察",
+        "surface": "observations",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "lemma": "responsible",
+        "cefr": "B1",
+        "ipa": "/rɪˈspɑːnsəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "对……负责；导致",
+        "surface": "responsible",
+        "cue_ids": [
+          "cue_00091"
+        ]
+      },
+      {
+        "lemma": "complicated",
+        "cefr": "A2",
+        "ipa": "/ˈkɑːmplɪkeɪtɪd/",
+        "pos": "adj.",
+        "meaning_zh": "复杂的",
+        "surface": "complicated",
+        "cue_ids": [
+          "cue_00092"
+        ]
+      },
+      {
+        "lemma": "explore",
+        "cefr": "A2",
+        "ipa": "/ɪkˈsplɔːr/",
+        "pos": "v.",
+        "meaning_zh": "探索",
+        "surface": "explore",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "lemma": "vast",
+        "cefr": "B1",
+        "ipa": "/væst/",
+        "pos": "adj.",
+        "meaning_zh": "辽阔的",
+        "surface": "vast",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "lemma": "wilderness",
+        "cefr": "C1",
+        "ipa": "/ˈwɪldərnəs/",
+        "pos": "n.",
+        "meaning_zh": "荒野（此处比喻未知生态）",
+        "surface": "wilderness",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "lemma": "glimpse",
+        "cefr": "B2",
+        "ipa": "/ɡlɪmps/",
+        "pos": "n.",
+        "meaning_zh": "一瞥",
+        "surface": "glimpse",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "lemma": "crucial",
+        "cefr": "B2",
+        "ipa": "/ˈkruːʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "至关重要的",
+        "surface": "crucial",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "lemma": "digestive",
+        "cefr": "B2",
+        "ipa": "/daɪˈdʒestɪv/",
+        "pos": "adj.",
+        "meaning_zh": "消化的",
+        "surface": "digestive",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "live on or inside",
+        "school_level": "初中",
+        "surface": "live on or inside of us",
+        "explanation_zh": "生活在体表或体内。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "to our advantage",
+        "school_level": "高中",
+        "surface": "is to our advantage.",
+        "explanation_zh": "对我们有利。",
+        "cue_ids": [
+          "cue_00002",
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "form the gut microbiome",
+        "school_level": "高中",
+        "surface": "form the gut microbiome",
+        "explanation_zh": "形成肠道微生物群（不同于全身微生物）。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "a variety of",
+        "school_level": "初中",
+        "surface": "a variety\nof functions",
+        "explanation_zh": "各种各样的。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "break down",
+        "school_level": "初中",
+        "surface": "break down food",
+        "explanation_zh": "分解食物成分。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "produce nutrients",
+        "school_level": "初中",
+        "surface": "produce important nutrients",
+        "explanation_zh": "产生重要营养物质。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "regulate the immune system",
+        "school_level": "高中",
+        "surface": "regulate the immune system",
+        "explanation_zh": "参与免疫调节。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "protect against",
+        "school_level": "初中",
+        "surface": "protect against harmful germs",
+        "explanation_zh": "抵御有害微生物。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "not yet",
+        "school_level": "初中",
+        "surface": "don't yet have",
+        "explanation_zh": "尚未。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "a robust gut",
+        "school_level": "高中",
+        "surface": "a robust gut",
+        "explanation_zh": "健康的肠道（并非统一菌群指标）。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "expression": "bacterial species",
+        "school_level": "高中",
+        "surface": "bacterial species",
+        "explanation_zh": "细菌物种。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "many factors affect",
+        "school_level": "初中",
+        "surface": "Many factors affect",
+        "explanation_zh": "多种因素影响。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "like antibiotics",
+        "school_level": "初中",
+        "surface": "like antibiotics",
+        "explanation_zh": "例如抗生素；仅作术语，不是用药指导。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "emerge as",
+        "school_level": "高中",
+        "surface": "emerging as one",
+        "explanation_zh": "逐渐成为。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "can’t control all",
+        "school_level": "初中",
+        "surface": "we can't control all",
+        "explanation_zh": "不能控制所有因素。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "expression": "the balance of",
+        "school_level": "初中",
+        "surface": "the balance\nof our microbes",
+        "explanation_zh": "微生物群的平衡；不意味着能精确调控。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "pay attention to",
+        "school_level": "初中",
+        "surface": "paying attention to what we eat.",
+        "explanation_zh": "关注饮食；不提供个体方案。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "dietary fiber",
+        "school_level": "高中",
+        "surface": "Dietary fiber",
+        "explanation_zh": "膳食纤维。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "whole grains",
+        "school_level": "初中",
+        "surface": "whole grains",
+        "explanation_zh": "全谷物。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "short chain fatty acids",
+        "school_level": "拓展",
+        "surface": "short chain fatty acids",
+        "explanation_zh": "短链脂肪酸，如丁酸。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "gut barrier",
+        "school_level": "高中",
+        "surface": "gut barrier",
+        "explanation_zh": "肠道屏障。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "in a recent study",
+        "school_level": "初中",
+        "surface": "In a recent study",
+        "explanation_zh": "在一项当时的近期研究中（2015研究）。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "increased inflammation",
+        "school_level": "高中",
+        "surface": "increased inflammation",
+        "explanation_zh": "炎症指标增加；该研究未直接检测癌症发病率。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "a decrease of",
+        "school_level": "高中",
+        "surface": "a decrease of butyrate.",
+        "explanation_zh": "丁酸盐的减少。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "switch to",
+        "school_level": "初中",
+        "surface": "switched\nto",
+        "explanation_zh": "转换为。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "expression": "the opposite result",
+        "school_level": "初中",
+        "surface": "the opposite result.",
+        "explanation_zh": "相反结果。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "result in",
+        "school_level": "初中",
+        "surface": "results in less diversity",
+        "explanation_zh": "导致多样性减少（视频原述，现代研究结果不一）。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "expression": "feed on",
+        "school_level": "初中",
+        "surface": "feed\non the mucus lining.",
+        "explanation_zh": "以黏液层某些成分为底物（模型观察）。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "specific foods",
+        "school_level": "初中",
+        "surface": "specific foods",
+        "explanation_zh": "特定食物。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "be correlated with",
+        "school_level": "高中",
+        "surface": "were correlated with",
+        "explanation_zh": "与……有相关性，不等于因果。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "expression": "contain polyphenols",
+        "school_level": "高中",
+        "surface": "contain polyphenols",
+        "explanation_zh": "含有多酚。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "naturally occurring",
+        "school_level": "高中",
+        "surface": "naturally occurring",
+        "explanation_zh": "自然存在的。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "on the other hand",
+        "school_level": "初中",
+        "surface": "On the other hand",
+        "explanation_zh": "另一方面。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "expression": "decreased diversity",
+        "school_level": "高中",
+        "surface": "decreased diversity.",
+        "explanation_zh": "多样性较低（观察关联，不作健康排名）。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "how food is prepared",
+        "school_level": "初中",
+        "surface": "How food is prepared",
+        "explanation_zh": "食物如何制作。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "known as",
+        "school_level": "初中",
+        "surface": "known as probiotics",
+        "explanation_zh": "被称为益生菌；术语需具体菌株证据。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "be teeming with",
+        "school_level": "高中",
+        "surface": "are teeming\nwith",
+        "explanation_zh": "充满；但发酵食品不必然含益生菌。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "a way of preserving",
+        "school_level": "初中",
+        "surface": "a way\nof preserving foods",
+        "explanation_zh": "保存食物的方式。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "expression": "the invention of",
+        "school_level": "初中",
+        "surface": "the invention of refrigeration",
+        "explanation_zh": "制冷的发明。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "expression": "traditional practice",
+        "school_level": "初中",
+        "surface": "traditional\npractice",
+        "explanation_zh": "传统做法。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "expression": "all over the world",
+        "school_level": "小学",
+        "surface": "all over the world.",
+        "explanation_zh": "全世界。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "expression": "doesn’t necessarily mean",
+        "school_level": "高中",
+        "surface": "doesn't necessarily mean",
+        "explanation_zh": "并不必然意味着。",
+        "cue_ids": [
+          "cue_00082"
+        ]
+      },
+      {
+        "expression": "general guidelines",
+        "school_level": "初中",
+        "surface": "general guidelines.",
+        "explanation_zh": "一般原则，并非个体指导。",
+        "cue_ids": [
+          "cue_00085"
+        ]
+      },
+      {
+        "expression": "interact with",
+        "school_level": "初中",
+        "surface": "interact with our microbiomes.",
+        "explanation_zh": "与微生物群相互作用。",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "expression": "positive correlations",
+        "school_level": "高中",
+        "surface": "positive correlations",
+        "explanation_zh": "正相关，非因果。",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "expression": "direct observations",
+        "school_level": "高中",
+        "surface": "direct observations.",
+        "explanation_zh": "直接观察。",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "expression": "for instance",
+        "school_level": "初中",
+        "surface": "For instance",
+        "explanation_zh": "例如。",
+        "cue_ids": [
+          "cue_00090"
+        ]
+      },
+      {
+        "expression": "be responsible for",
+        "school_level": "高中",
+        "surface": "responsible for the changes in diversity",
+        "explanation_zh": "是变化的原因（此处为待研究的问题）。",
+        "cue_ids": [
+          "cue_00091"
+        ]
+      },
+      {
+        "expression": "begin to explore",
+        "school_level": "初中",
+        "surface": "beginning to explore",
+        "explanation_zh": "开始探索。",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "expression": "a glimpse of",
+        "school_level": "高中",
+        "surface": "a glimpse of",
+        "explanation_zh": "初步了解。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "数量词trillions of",
+        "school_level": "高中",
+        "surface": "Trillions of bacteria",
+        "explanation_zh": "复数trillions+of，表示数量级。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "on与inside并列",
+        "school_level": "小学",
+        "surface": "live on or inside of us",
+        "explanation_zh": "on和inside表示不同地点。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "动名词作主语",
+        "school_level": "高中",
+        "surface": "maintaining a good, balanced",
+        "explanation_zh": "maintaining引出动名词主语。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "一般现在时form",
+        "school_level": "小学",
+        "surface": "they form the gut microbiome",
+        "explanation_zh": "they为复数，form用原形。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "ecosystem that performs",
+        "explanation_zh": "that从句修饰ecosystem。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "can加动词原形",
+        "school_level": "小学",
+        "surface": "can break down food",
+        "explanation_zh": "can后用break。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "省略关系词定语从句",
+        "school_level": "高中",
+        "surface": "food the body can't digest",
+        "explanation_zh": "the body can’t digest修饰food。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "并列动词结构",
+        "school_level": "初中",
+        "surface": "can break down food the body can't digest,\nproduce important nutrients,\nregulate the immune system,\nand protect against harmful germs.",
+        "explanation_zh": "can支配break down、produce、regulate和protect等并列动作。",
+        "cue_ids": [
+          "cue_00006",
+          "cue_00007",
+          "cue_00008",
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "yet在否定句中",
+        "school_level": "初中",
+        "surface": "don't yet have the blueprint",
+        "explanation_zh": "yet表示还未。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "which引出从句",
+        "school_level": "高中",
+        "surface": "which good bacteria\na robust gut needs",
+        "explanation_zh": "which引出内容从句，表达仍未明确的问题。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "but连接转折",
+        "school_level": "小学",
+        "surface": "but we do know",
+        "explanation_zh": "but表转折。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "do强调谓语",
+        "school_level": "高中",
+        "surface": "we do know",
+        "explanation_zh": "do加强know语气。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "it形式主语",
+        "school_level": "高中",
+        "surface": "it's important\nfor a healthy microbiome\nto have a variety of bacterial species.",
+        "explanation_zh": "it作形式主语，to have为真正主语。",
+        "cue_ids": [
+          "cue_00012",
+          "cue_00013"
+        ]
+      },
+      {
+        "point_name": "many修饰复数",
+        "school_level": "小学",
+        "surface": "Many factors",
+        "explanation_zh": "many修饰复数名词。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "including非谓语",
+        "school_level": "初中",
+        "surface": "including our environment",
+        "explanation_zh": "including列举因素。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "whether引导从句",
+        "school_level": "高中",
+        "surface": "whether we were delivered",
+        "explanation_zh": "whether表示是否。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "一般过去时被动",
+        "school_level": "高中",
+        "surface": "we were delivered",
+        "explanation_zh": "were加过去分词。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "初中",
+        "surface": "is emerging",
+        "explanation_zh": "is+动词ing。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "one of复数结构",
+        "school_level": "初中",
+        "surface": "one\nof the leading influences",
+        "explanation_zh": "one of后接复数名词。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "while让步从句",
+        "school_level": "高中",
+        "surface": "while we can't control all",
+        "explanation_zh": "while在此表示虽然。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "by加动名词",
+        "school_level": "初中",
+        "surface": "by paying attention",
+        "explanation_zh": "by+动名词表示方式。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "what引出宾语从句",
+        "school_level": "初中",
+        "surface": "what we eat.",
+        "explanation_zh": "what we eat作to的宾语。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "from介词短语修饰fiber",
+        "school_level": "初中",
+        "surface": "Dietary fiber from foods",
+        "explanation_zh": "from说明来源。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "when时间状语从句",
+        "school_level": "初中",
+        "surface": "When bacteria digest fiber",
+        "explanation_zh": "when表示……时。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "that修饰脂肪酸",
+        "school_level": "高中",
+        "surface": "fatty acids\nthat nourish",
+        "explanation_zh": "that引出定语从句。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "which非限制性从句",
+        "school_level": "高中",
+        "surface": "which reduces the risk of cancer.",
+        "explanation_zh": "which指前面内容；此为视频原述，不能推断直接预防。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "point_name": "the more… the more",
+        "school_level": "高中",
+        "surface": "the more fiber you ingest,\nthe more fiber-digesting bacteria",
+        "explanation_zh": "两个比较级结构；视频原述不等于普遍越多越好。",
+        "cue_ids": [
+          "cue_00029",
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "一般过去时exchanged",
+        "school_level": "初中",
+        "surface": "scientists exchanged",
+        "explanation_zh": "exchange加d。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "of表示所属",
+        "school_level": "小学",
+        "surface": "of a group",
+        "explanation_zh": "of表示……的。",
+        "cue_ids": [
+          "cue_00031",
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "showed一般过去时",
+        "school_level": "小学",
+        "surface": "group showed",
+        "explanation_zh": "show过去式showed。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "as well as并列",
+        "school_level": "初中",
+        "surface": "as well as a decrease of butyrate.",
+        "explanation_zh": "as well as表示也。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "过去分词后置",
+        "school_level": "高中",
+        "surface": "fatty acid thought",
+        "explanation_zh": "thought是过去分词，表示被认为；不等同确认。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "that修饰group",
+        "school_level": "初中",
+        "surface": "group that switched",
+        "explanation_zh": "that指group。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "had不规则过去式",
+        "school_level": "小学",
+        "surface": "had the opposite result.",
+        "explanation_zh": "have过去式had。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "point_name": "when时间从句",
+        "school_level": "初中",
+        "surface": "when we eat",
+        "explanation_zh": "when引出背景。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "result in搭配",
+        "school_level": "初中",
+        "surface": "results in less diversity",
+        "explanation_zh": "results与单数This对应。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "point_name": "some代词",
+        "school_level": "小学",
+        "surface": "some can even start",
+        "explanation_zh": "some指前文部分细菌。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "that宾语从句",
+        "school_level": "初中",
+        "surface": "know that specific foods",
+        "explanation_zh": "that从句作know宾语。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "过去时被动描述相关性",
+        "school_level": "高中",
+        "surface": "were correlated with",
+        "explanation_zh": "were+过去分词；表示观察到的相关。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "which非限定定语从句",
+        "school_level": "高中",
+        "surface": "which are naturally occurring",
+        "explanation_zh": "which补充说明polyphenols。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "转折衔接词",
+        "school_level": "初中",
+        "surface": "On the other hand",
+        "explanation_zh": "用于引出另一方面。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "point_name": "how从句作主语",
+        "school_level": "高中",
+        "surface": "How food is prepared also matters.",
+        "explanation_zh": "How food is prepared为主语从句，matters用单数。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "surface": "food is prepared",
+        "explanation_zh": "is+过去分词。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "副词修饰过去分词",
+        "school_level": "高中",
+        "surface": "Minimally processed",
+        "explanation_zh": "minimally修饰processed。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "more beneficial比较级",
+        "school_level": "初中",
+        "surface": "more beneficial",
+        "explanation_zh": "多音节形容词用more；此处只讲语法，不作食物排名。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "there are存在句",
+        "school_level": "小学",
+        "surface": "There are also ways",
+        "explanation_zh": "ways为复数，用are。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "过去分词短语",
+        "school_level": "高中",
+        "surface": "also known as probiotics,",
+        "explanation_zh": "known as补充称谓；科学定义需具体证据。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "teem现在进行式",
+        "school_level": "初中",
+        "surface": "are teeming",
+        "explanation_zh": "are+动词ing。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "过去分词作状语",
+        "school_level": "高中",
+        "surface": "Originally used as a way",
+        "explanation_zh": "used短语说明历史用途。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "remain系动词",
+        "school_level": "初中",
+        "surface": "fermentation remains a traditional",
+        "explanation_zh": "remains后接名词短语。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "that定语从句修饰food",
+        "school_level": "初中",
+        "surface": "food that can",
+        "explanation_zh": "that修饰food。",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      },
+      {
+        "point_name": "that宾语从句与否定",
+        "school_level": "高中",
+        "surface": "doesn't necessarily mean that",
+        "explanation_zh": "not necessarily表示不一定。",
+        "cue_ids": [
+          "cue_00082"
+        ]
+      },
+      {
+        "point_name": "现在时被动",
+        "school_level": "初中",
+        "surface": "More research is needed",
+        "explanation_zh": "is+needed表示需要。",
+        "cue_ids": [
+          "cue_00086"
+        ]
+      },
+      {
+        "point_name": "how宾语从句",
+        "school_level": "高中",
+        "surface": "exactly how any of these foods",
+        "explanation_zh": "how引出尚需研究的内容。",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "point_name": "形容词修饰名词",
+        "school_level": "小学",
+        "surface": "positive correlations",
+        "explanation_zh": "positive修饰correlations。",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "point_name": "不定式作后置定语",
+        "school_level": "高中",
+        "surface": "places to make direct observations.",
+        "explanation_zh": "to make修饰places。",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "point_name": "currently副词",
+        "school_level": "初中",
+        "surface": "don't currently know",
+        "explanation_zh": "currently表示目前。",
+        "cue_ids": [
+          "cue_00090"
+        ]
+      },
+      {
+        "point_name": "whether宾语从句",
+        "school_level": "高中",
+        "surface": "whether these foods are directly",
+        "explanation_zh": "whether表示是否。",
+        "cue_ids": [
+          "cue_00091"
+        ]
+      },
+      {
+        "point_name": "or if并列内容从句",
+        "school_level": "高中",
+        "surface": "or if something more complicated",
+        "explanation_zh": "引出另一种待研究可能。",
+        "cue_ids": [
+          "cue_00092"
+        ]
+      },
+      {
+        "point_name": "while引导让步",
+        "school_level": "高中",
+        "surface": "While we're only beginning to explore",
+        "explanation_zh": "while表示尽管。",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "point_name": "how感叹结构嵌入从句",
+        "school_level": "高中",
+        "surface": "how crucial",
+        "explanation_zh": "how引出程度从句。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      }
+    ]
+  }
+}
