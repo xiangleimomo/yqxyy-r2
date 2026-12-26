@@ -2918,5 +2918,56 @@
     "en_count": 2162,
     "zh_count": 2162,
     "coverage": "user_provided_english_dub_extracted_track_00h00m16s814_to_01h55m53s689_chinese_aligned_complete"
+  },
+  {
+    "schemaVersion": 2,
+    "catalog_metadata": {
+      "featured": false,
+      "sort_order": 0
+    },
+    "series_id": "film-tmdb903939",
+    "episode_number": 1,
+    "segment_start_ms": 13801,
+    "segment_end_ms": 6602915,
+    "authorized": true,
+    "reviewStatus": "approved",
+    "movie_resource_id": "tmdb-movie-903939",
+    "course_id": "vs-tmdb-movie-903939-full-subtitle-source",
+    "task_id": "501e9887d880ac49cd931ec56fe025066f1485d85479715d2b994c50179d52f7",
+    "source_sha256": "a43bfaeb6af37f4440bbaa7f864c613da093730aa1a9661de274bdaa94fc65ec",
+    "source_manifest": {
+      "schemaVersion": 1,
+      "kind": "video_study_source",
+      "task_id": "501e9887d880ac49cd931ec56fe025066f1485d85479715d2b994c50179d52f7",
+      "authorized": true,
+      "meta": {
+        "course_id": "vs-tmdb-movie-903939-full-subtitle-source",
+        "title_zh": "名侦探柯南：万圣节的新娘",
+        "title_en": "Detective Conan: The Bride of Halloween",
+        "category": "动画",
+        "cefr_hint": "B1",
+        "cover_url": "https://image.tmdb.org/t/p/w500/zfsLhI6yAHH9pdhY6EConmUCumX.jpg",
+        "duration_seconds": 6603,
+        "video": {
+          "type": "movie",
+          "movie_resource_id": "tmdb-movie-903939"
+        }
+      },
+      "tracks": {
+        "en": {
+          "url": "https://u.pone.rs/rpzmusaf.json",
+          "sha256": "f8df2c8ed8c35a45d8bf058a42a8380586a87c4c32d617a4b1a4549a67931b8a",
+          "count": 2655
+        },
+        "zh": {
+          "url": "https://u.pone.rs/tqzencjv.json",
+          "sha256": "350cdeebfd7a9744af351e408e510d974e220212bfbdd41b5cd2e416eb4ea295",
+          "count": 2655
+        }
+      }
+    },
+    "en_count": 2655,
+    "zh_count": 2655,
+    "coverage": "user_provided_english_dub_extracted_track_00h00m13s801_to_01h50m02s915_chinese_aligned_complete"
   }
 ]
