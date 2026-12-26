@@ -7,7 +7,10 @@ export const pairedOfficialRowsProfile='paired_official_subtitle_rows_v1';
 const words=s=>s.normalize('NFKC').toLowerCase().match(/[a-z0-9]+/g)||[];
 const flat=xs=>xs.flatMap(words);
 const residue=/[<>\r\n]|\[n3?@|\[[iges]@|@[iges]\]/i;
-export function alignPairedOfficialRows(originalHtml,translatedHtml,enText){
+export const mergedOfficialPanelsProfile='merged_official_subtitle_panels_v1';
+export function alignPairedOfficialRows(originalHtml,translatedHtml,enText){return alignOfficialRows(originalHtml,translatedHtml,enText,false)}
+export function alignMergedOfficialPanels(originalHtml,translatedHtml,enText){return alignOfficialRows(originalHtml,translatedHtml,enText,true)}
+function alignOfficialRows(originalHtml,translatedHtml,enText,mergeUnequal){
  const canon=textParagraphs(originalHtml);
  assert(canon.length>=4&&canon.every(x=>words(x.text).length>0),'Official Read anchors missing');
  const trans=String(translatedHtml).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,'');
@@ -15,16 +18,20 @@ export function alignPairedOfficialRows(originalHtml,translatedHtml,enText){
  const panelStarts=[...trans.matchAll(/<div\b[^>]*\bclass\s*=\s*["'][ek]["'][^>]*>/gi)];
  assert(panels.length>0&&panels.length===panelStarts.length&&panels.length%2===0&&panels.every((p,i)=>p[1].toLowerCase()===(i%2?'k':'e')),'Official bilingual panels are not strictly paired');
  const lines=p=>[...p[2].matchAll(/<span>([\s\S]*?)<\/span>/gi)].map(x=>cleanHtml(x[1]));
- const rows=[];
+ const rows=[];let uneven=0;
  for(let i=0;i<panels.length;i+=2){
   const a=lines(panels[i]),b=lines(panels[i+1]);
-  assert(a.length>0&&a.length===b.length,'Official bilingual panel row counts differ');
-  for(let j=0;j<a.length;j++){
-   assert(words(a[j]).length>0&&!/[\u3400-\u9fff]/u.test(a[j])&&!residue.test(a[j]),'Invalid official English anchor');
-   assert(/[\u3400-\u9fff]/u.test(b[j])&&!residue.test(b[j]),'Invalid official Chinese anchor');
-   rows.push({text:a[j],translation:b[j]});
-  }
+  assert(a.length>0&&b.length>0,'Empty official bilingual panel');
+  for(const x of a)assert(words(x).length>0&&!/[\u3400-\u9fff]/u.test(x)&&!residue.test(x),'Invalid official English anchor');
+  for(const x of b)assert(/[\u3400-\u9fff]/u.test(x)&&!residue.test(x),'Invalid official Chinese anchor');
+  if(a.length!==b.length){
+   assert(mergeUnequal,'Official bilingual panel row counts differ');
+   // Panel boundaries are explicit source boundaries. Preserve every ordered row,
+   // neither infer a row correspondence nor skip, rewrite, or reorder content.
+   ++uneven;rows.push({text:a.join(' '),translation:b.join('')});
+  }else for(let j=0;j<a.length;j++)rows.push({text:a[j],translation:b[j]});
  }
+ if(mergeUnequal)assert(uneven>0,'Merged panel profile requires an unequal official panel');
  assert.deepEqual(flat(rows.map(x=>x.text)),flat(canon.map(x=>x.text)),'Official Read / Trans English mismatch');
  const [head,...blocks]=enText.trimEnd().split('\n\n');
  assert.equal(head,'WEBVTT');
@@ -46,3 +53,4 @@ export function alignPairedOfficialRows(originalHtml,translatedHtml,enText){
  assert.equal(j,cues.length,'English cue coverage differs');
  return grouped;
 }
+

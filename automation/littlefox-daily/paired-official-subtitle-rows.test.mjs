@@ -59,3 +59,29 @@ test('rejects changed source hash, English hash, wrong identity, existing tracks
  const f=fixture();const parsed=JSON.parse(index);parsed[0].subtitleTracks={chinese:'/existing.vtt'};f.data.get(indexKey).text=JSON.stringify(parsed);
  await assert.rejects(applyReviewedBilingual({m,...f,publish:true,allowPublish:true}),/mapping/);assert.equal(f.writes.length,0);
 });
+
+import {alignMergedOfficialPanels,mergedOfficialPanelsProfile} from './paired-official-subtitle-rows.mjs';
+const mergedZh=['我们看到一只鸟。今天。','它是蓝色的。','我们走回家。','晚安。'];
+const mergedTrans=panel('e',enRows.slice(0,2))+panel('k',[mergedZh[0]])+panel('e',enRows.slice(2))+panel('k',mergedZh.slice(1));
+test('explicit merged panel policy keeps unequal panel rows contiguous without inventing pairing',()=>{
+ assert.throws(()=>alignPairedOfficialRows(org,mergedTrans,vtt),/row counts differ/);
+ const grouped=alignMergedOfficialPanels(org,mergedTrans,vtt);
+ assert.deepEqual(grouped.map(x=>x.text),['We see a bird today.','It is blue.','We walk home.','Good night.']);
+ assert.deepEqual(grouped.map(x=>x.translation),mergedZh);
+ const prepared=buildBilingualVtts(vtt,grouped,[[7],[],[],[]]);
+ const axis=x=>x.trim().split('\n\n').slice(1).map(b=>b.split('\n').slice(0,2));
+ assert.deepEqual(axis(prepared.zh),axis(vtt));assert.deepEqual(axis(prepared.bilingual),axis(vtt));
+ assert.equal(prepared.zh.trim().split('\n\n').slice(1).map(b=>b.split('\n').slice(2).join('')).join(''),mergedZh.join(''));
+});
+test('merged policy rejects equal-only, missing or malformed rows and edited cue sequences',()=>{
+ for(const bad of [trans,mergedTrans+mergedTrans,mergedTrans.replace('a bird today.','a dog today.'),mergedTrans.replace('今天。','[n@今天。'),mergedTrans.replace('我们看到一只鸟。今天。',''),mergedTrans.replace('class="k"','class="e"')])assert.throws(()=>alignMergedOfficialPanels(org,bad,vtt));
+ assert.throws(()=>alignMergedOfficialPanels(org,mergedTrans,vtt.replace('today.','tomorrow.')));
+});
+test('merged policy uses exact hash approval and versioned readback without touching English',async()=>{
+ const rr=alignMergedOfficialPanels(org,mergedTrans,vtt),cc=[[7],[],[],[]],o=buildBilingualVtts(vtt,rr,cc);
+ const mm={...m,translationProfile:mergedOfficialPanelsProfile,translationRowsSha256:sha(JSON.stringify(rr)),chineseSha256:sha(o.zh),bilingualSha256:sha(o.bilingual),cuts:cc};
+ const f=fixture();f.http=async u=>({ok:true,text:async()=>u.includes('/org/')?org:mergedTrans});
+ const pre=await applyReviewedBilingual({m:mm,...f});assert.equal(pre.status,'bilingual_subtitle_dry_run_passed');assert.equal(f.writes.length,0);
+ const done=await applyReviewedBilingual({m:mm,...f,publish:true,allowPublish:true});assert.equal(done.status,'bilingual_subtitles_published_verified');assert.equal(f.data.get(enKey).text,vtt);assert.equal(f.writes.length,4);
+ const g=fixture();g.http=f.http;await assert.rejects(applyReviewedBilingual({m:{...mm,translationRowsSha256:'0'.repeat(64)},...g,publish:true,allowPublish:true}));assert.equal(g.writes.length,0);
+});
