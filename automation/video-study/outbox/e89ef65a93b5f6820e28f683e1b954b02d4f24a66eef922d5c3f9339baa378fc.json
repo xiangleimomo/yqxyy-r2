@@ -1,0 +1,2855 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "e89ef65a93b5f6820e28f683e1b954b02d4f24a66eef922d5c3f9339baa378fc",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p378",
+  "source_sha256": "7d86d7ba8797f046b2ff7ad9346efdf8efb7db82d9911238560ffec7753f0955",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "e89ef65a93b5f6820e28f683e1b954b02d4f24a66eef922d5c3f9339baa378fc",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p378",
+      "title_zh": "紫外线、防晒与珊瑚礁：科学证据阅读",
+      "title_en": "Which sunscreen should you choose",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 280,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=378",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 378
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/elonpcrl.json",
+        "sha256": "9467215f3ca1923226c93e4961a43884dd2ef8424fe10aac69d075f994df2bd0",
+        "count": 82
+      },
+      "zh": {
+        "url": "https://u.pone.rs/hqkfmuvn.json",
+        "sha256": "a2423fd44f14302d2bd00a45649f8495fab4532fece58d0a87dfe15f357f75fe",
+        "count": 83
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "紫外线、防晒与珊瑚礁：科学证据阅读",
+  "title_en": "Which sunscreen should you choose",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 378,
+  "grammar_reference_version": 1,
+  "reviewNotes": "用户授权RAR同集原始字幕EN82/ZH83，英语及两轨时间轴保留。2016原片科普与当前指南区别可见注明：UVA/UVB/UVC分波段，矿物滤剂主要吸收紫外线而非仅反射，氧化锌非二氧化锌，SPF是标准条件晒伤相关辐射量比而非户外时间倍数；美国皮肤科学会建议广谱SPF30以上及防晒衣/阴凉，实际防护依使用与环境，不以百分比教无限暴晒；FDA监管不等所有成分永远无疑问。珊瑚白化以共生藻丢失或色素减少为特征，不一定死亡，海洋升温是主要威胁之一，部分UV滤剂研究结果受条件、浓度、配方影响，不能称所有矿物防晒对生态绝对安全。依据 FDA https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun AAD https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen 原始研究 https://pubmed.ncbi.nlm.nih.gov/26431814/ NOAA https://oceanservice.noaa.gov/news/sunscreen-corals-noaa-studies.html https://oceanservice.noaa.gov/facts/coral_bleach.html 。学习科学、环境及语言，不作个体皮肤诊疗或产品比较处方。",
+  "words": [
+    {
+      "lemma": "sunscreen",
+      "cefr": "B1",
+      "ipa": "/ˈsʌnskriːn/",
+      "pos": "n.",
+      "meaning_zh": "防晒产品",
+      "surface": "sunscreen",
+      "cue_ids": [
+        "cue_00001"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00001"
+    },
+    {
+      "lemma": "impact",
+      "cefr": "B1",
+      "ipa": "/ˈɪmpækt/",
+      "pos": "n.",
+      "meaning_zh": "影响",
+      "surface": "impacts",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "environment",
+      "cefr": "A2",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "pos": "n.",
+      "meaning_zh": "环境",
+      "surface": "environment",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "wavelength",
+      "cefr": "B2",
+      "ipa": "/ˈweɪvleŋθ/",
+      "pos": "n.",
+      "meaning_zh": "波长",
+      "surface": "wavelength",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00009"
+    },
+    {
+      "lemma": "radiation",
+      "cefr": "B2",
+      "ipa": "/ˌreɪdiˈeɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "辐射",
+      "surface": "radiation",
+      "cue_ids": [
+        "cue_00008"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00008"
+    },
+    {
+      "lemma": "absorb",
+      "cefr": "B1",
+      "ipa": "/əbˈzɔːrb/",
+      "pos": "v.",
+      "meaning_zh": "吸收",
+      "surface": "absorb",
+      "cue_ids": [
+        "cue_00024"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00024"
+    },
+    {
+      "lemma": "ingredient",
+      "cefr": "B1",
+      "ipa": "/ɪnˈɡriːdiənt/",
+      "pos": "n.",
+      "meaning_zh": "成分",
+      "surface": "ingredients",
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00030"
+    },
+    {
+      "lemma": "protection",
+      "cefr": "B1",
+      "ipa": "/prəˈtekʃən/",
+      "pos": "n.",
+      "meaning_zh": "防护",
+      "surface": "protection",
+      "cue_ids": [
+        "cue_00033"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00033"
+    },
+    {
+      "lemma": "ecosystem",
+      "cefr": "B2",
+      "ipa": "/ˈiːkoʊˌsɪstəm/",
+      "pos": "n.",
+      "meaning_zh": "生态系统",
+      "surface": "ecosystems",
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00062"
+    },
+    {
+      "lemma": "reliable",
+      "cefr": "B1",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "pos": "adj.",
+      "meaning_zh": "可靠的",
+      "surface": "reliable",
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00069"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "is composed为一般现在时被动。",
+      "cue_ids": [
+        "cue_00007"
+      ]
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "that从句是found的宾语。",
+      "cue_ids": [
+        "cue_00032"
+      ]
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "can后接动词原形。",
+      "cue_ids": [
+        "cue_00015"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "sunscreen",
+          "zh": "防晒产品"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "impact",
+          "zh": "影响"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "environment",
+          "zh": "环境"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "wavelength",
+          "zh": "波长"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“be composed of”是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "取决于"
+        },
+        {
+          "id": "B",
+          "text": "由……组成"
+        },
+        {
+          "id": "C",
+          "text": "远离"
+        },
+        {
+          "id": "D",
+          "text": "反对"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "表示组成关系。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "波长"
+        },
+        {
+          "id": "B",
+          "text": "表面"
+        },
+        {
+          "id": "C",
+          "text": "喷雾"
+        },
+        {
+          "id": "D",
+          "text": "栖息地"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "wavelength表示波长。",
+      "word_ids": [
+        "w04"
+      ],
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "wavelength",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "“be home to”表达什么？",
+      "options": [
+        {
+          "id": "A",
+          "text": "更换"
+        },
+        {
+          "id": "B",
+          "text": "从事"
+        },
+        {
+          "id": "C",
+          "text": "是……栖息地"
+        },
+        {
+          "id": "D",
+          "text": "比较"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "用于说明生物栖息地。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00061"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "instruments"
+        },
+        {
+          "id": "B",
+          "text": "ingredients"
+        },
+        {
+          "id": "C",
+          "text": "industries"
+        },
+        {
+          "id": "D",
+          "text": "interests"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "原声为ingredients（成分）。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00030"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "and the active ingredients.",
+        "answer": "ingredients",
+        "start_char": 15,
+        "end_char": 26
+      },
+      "clip": {
+        "start_ms": 99800,
+        "end_ms": 101260
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "Sunlight is ___ of electromagnetic waves.",
+      "options": [
+        {
+          "id": "A",
+          "text": "compose"
+        },
+        {
+          "id": "B",
+          "text": "composing"
+        },
+        {
+          "id": "C",
+          "text": "composes"
+        },
+        {
+          "id": "D",
+          "text": "composed"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "is+过去分词。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“can enter”中enter是什么形式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "动词原形"
+        },
+        {
+          "id": "B",
+          "text": "过去分词"
+        },
+        {
+          "id": "C",
+          "text": "现在分词"
+        },
+        {
+          "id": "D",
+          "text": "第三人称单数"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "情态动词后接原形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00015"
+      ],
+      "grammar_point_ids": [
+        "L1-09"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "“in addition to”是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要"
+        },
+        {
+          "id": "B",
+          "text": "即使"
+        },
+        {
+          "id": "C",
+          "text": "除……之外"
+        },
+        {
+          "id": "D",
+          "text": "除非"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "表示补充。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "How should we interpret claims about sunscreen and marine life?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All mineral formulas have zero environmental effects."
+        },
+        {
+          "id": "B",
+          "text": "One lab result proves every real-world outcome."
+        },
+        {
+          "id": "C",
+          "text": "Read the evidence and consider specific ingredients and environmental conditions."
+        },
+        {
+          "id": "D",
+          "text": "SPF tells us an exact safe time outdoors."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "科学证据应结合具体成分及环境，避免绝对化；SPF不等于安全户外时长。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00043",
+        "cue_00055",
+        "cue_00063",
+        "cue_00065",
+        "cue_00075"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "reliable是可靠的。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "reliable",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "reliable",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "reliable 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "可靠的"
+        },
+        {
+          "id": "B",
+          "text": "可见的"
+        },
+        {
+          "id": "C",
+          "text": "无机的"
+        },
+        {
+          "id": "D",
+          "text": "主要的"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "reliable是可靠的。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00069"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "sunscreen",
+        "cefr": "B1",
+        "ipa": "/ˈsʌnskriːn/",
+        "pos": "n.",
+        "meaning_zh": "防晒产品",
+        "surface": "sunscreen",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "form",
+        "cefr": "A2",
+        "ipa": "/fɔːrm/",
+        "pos": "n.",
+        "meaning_zh": "形式",
+        "surface": "forms",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "impact",
+        "cefr": "B1",
+        "ipa": "/ˈɪmpækt/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "impacts",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "environment",
+        "cefr": "A2",
+        "ipa": "/ɪnˈvaɪrənmənt/",
+        "pos": "n.",
+        "meaning_zh": "环境",
+        "surface": "environment",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "option",
+        "cefr": "A2",
+        "ipa": "/ˈɑːpʃən/",
+        "pos": "n.",
+        "meaning_zh": "选项",
+        "surface": "options",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "choose",
+        "cefr": "A1",
+        "ipa": "/tʃuːz/",
+        "pos": "v.",
+        "meaning_zh": "选择",
+        "surface": "choose",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "answer",
+        "cefr": "A1",
+        "ipa": "/ˈænsər/",
+        "pos": "v.",
+        "meaning_zh": "回答",
+        "surface": "answer",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "understand",
+        "cefr": "A1",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "理解",
+        "surface": "understand",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "sunlight",
+        "cefr": "B1",
+        "ipa": "/ˈsʌnlaɪt/",
+        "pos": "n.",
+        "meaning_zh": "阳光",
+        "surface": "sunlight",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "electromagnetic",
+        "cefr": "C2",
+        "ipa": "/ɪˌlektroʊmæɡˈnetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "电磁的",
+        "surface": "electromagnetic",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "wave",
+        "cefr": "A2",
+        "ipa": "/weɪv/",
+        "pos": "n.",
+        "meaning_zh": "波",
+        "surface": "waves",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "primary",
+        "cefr": "B1",
+        "ipa": "/ˈpraɪmeri/",
+        "pos": "adj.",
+        "meaning_zh": "主要的",
+        "surface": "primary",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "source",
+        "cefr": "A2",
+        "ipa": "/sɔːrs/",
+        "pos": "n.",
+        "meaning_zh": "来源",
+        "surface": "source",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "ultraviolet",
+        "cefr": "C1",
+        "ipa": "/ˌʌltrəˈvaɪələt/",
+        "pos": "adj.",
+        "meaning_zh": "紫外线的",
+        "surface": "ultraviolet",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "radiation",
+        "cefr": "B2",
+        "ipa": "/ˌreɪdiˈeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "辐射",
+        "surface": "radiation",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "wavelength",
+        "cefr": "B2",
+        "ipa": "/ˈweɪvleŋθ/",
+        "pos": "n.",
+        "meaning_zh": "波长",
+        "surface": "wavelength",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "visible",
+        "cefr": "B1",
+        "ipa": "/ˈvɪzəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可见的",
+        "surface": "visible",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "energy",
+        "cefr": "A2",
+        "ipa": "/ˈenərdʒi/",
+        "pos": "n.",
+        "meaning_zh": "能量",
+        "surface": "energy",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "classify",
+        "cefr": "B2",
+        "ipa": "/ˈklæsɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "分类",
+        "surface": "classified",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "lemma": "surface",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrfɪs/",
+        "pos": "n.",
+        "meaning_zh": "表面",
+        "surface": "surface",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "medium",
+        "cefr": "B1",
+        "ipa": "/ˈmiːdiəm/",
+        "pos": "adj.",
+        "meaning_zh": "中等的",
+        "surface": "medium",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "ray",
+        "cefr": "B1",
+        "ipa": "/reɪ/",
+        "pos": "n.",
+        "meaning_zh": "射线",
+        "surface": "rays",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "superficial",
+        "cefr": "C1",
+        "ipa": "/ˌsuːpərˈfɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "表层的",
+        "surface": "superficial",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "layer",
+        "cefr": "B1",
+        "ipa": "/ˈleɪər/",
+        "pos": "n.",
+        "meaning_zh": "层",
+        "surface": "layers",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "penetrate",
+        "cefr": "C1",
+        "ipa": "/ˈpenətreɪt/",
+        "pos": "v.",
+        "meaning_zh": "穿透；进入",
+        "surface": "penetrate",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "deep",
+        "cefr": "A2",
+        "ipa": "/diːp/",
+        "pos": "adj.",
+        "meaning_zh": "深的",
+        "surface": "deeper",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "amount",
+        "cefr": "A2",
+        "ipa": "/əˈmaʊnt/",
+        "pos": "n.",
+        "meaning_zh": "量",
+        "surface": "amounts",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "vitamin",
+        "cefr": "B1",
+        "ipa": "/ˈvaɪtəmɪn/",
+        "pos": "n.",
+        "meaning_zh": "维生素",
+        "surface": "vitamin",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "enable",
+        "cefr": "B1",
+        "ipa": "/ɪˈneɪbəl/",
+        "pos": "v.",
+        "meaning_zh": "使能够",
+        "surface": "enables",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "maintain",
+        "cefr": "B2",
+        "ipa": "/meɪnˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "维持",
+        "surface": "maintain",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "bone",
+        "cefr": "A2",
+        "ipa": "/boʊn/",
+        "pos": "n.",
+        "meaning_zh": "骨骼",
+        "surface": "bones",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "prolonged",
+        "cefr": "B2",
+        "ipa": "/prəˈlɔːŋd/",
+        "pos": "adj.",
+        "meaning_zh": "持续较久的",
+        "surface": "prolonged",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "exposure",
+        "cefr": "B2",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "pos": "n.",
+        "meaning_zh": "暴露",
+        "surface": "exposure",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "damage",
+        "cefr": "A2",
+        "ipa": "/ˈdæmɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "损伤",
+        "surface": "damage",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "age",
+        "cefr": "A2",
+        "ipa": "/eɪdʒ/",
+        "pos": "v.",
+        "meaning_zh": "使老化",
+        "surface": "age",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "promote",
+        "cefr": "B1",
+        "ipa": "/prəˈmoʊt/",
+        "pos": "v.",
+        "meaning_zh": "促使",
+        "surface": "promote",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "development",
+        "cefr": "B1",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "meaning_zh": "发展",
+        "surface": "development",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "potentially",
+        "cefr": "B2",
+        "ipa": "/pəˈtenʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "可能地",
+        "surface": "potentially",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "deadly",
+        "cefr": "B2",
+        "ipa": "/ˈdedli/",
+        "pos": "adj.",
+        "meaning_zh": "致命的",
+        "surface": "deadly",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "cancer",
+        "cefr": "B1",
+        "ipa": "/ˈkænsər/",
+        "pos": "n.",
+        "meaning_zh": "癌症",
+        "surface": "cancer",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "protect",
+        "cefr": "A2",
+        "ipa": "/prəˈtekt/",
+        "pos": "v.",
+        "meaning_zh": "保护",
+        "surface": "protects",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "physically",
+        "cefr": "B1",
+        "ipa": "/ˈfɪzɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "在物理层面",
+        "surface": "physically",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "deflect",
+        "cefr": "C1",
+        "ipa": "/dɪˈflekt/",
+        "pos": "v.",
+        "meaning_zh": "使偏转",
+        "surface": "deflecting",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "inorganic",
+        "cefr": "C1",
+        "ipa": "/ˌɪnɔːrˈɡænɪk/",
+        "pos": "adj.",
+        "meaning_zh": "无机的",
+        "surface": "inorganic",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "zinc",
+        "cefr": "C1",
+        "ipa": "/zɪŋk/",
+        "pos": "n.",
+        "meaning_zh": "锌",
+        "surface": "zinc",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "oxide",
+        "cefr": "C1",
+        "ipa": "/ˈɑːksaɪd/",
+        "pos": "n.",
+        "meaning_zh": "氧化物",
+        "surface": "oxide",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "chemically",
+        "cefr": "B2",
+        "ipa": "/ˈkemɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "在化学层面",
+        "surface": "chemically",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "compound",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "pos": "n.",
+        "meaning_zh": "化合物",
+        "surface": "compounds",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "absorb",
+        "cefr": "B1",
+        "ipa": "/əbˈzɔːrb/",
+        "pos": "v.",
+        "meaning_zh": "吸收",
+        "surface": "absorb",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "photon",
+        "cefr": "C2",
+        "ipa": "/ˈfoʊtɑːn/",
+        "pos": "n.",
+        "meaning_zh": "光子",
+        "surface": "photons",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "dissipate",
+        "cefr": "C1",
+        "ipa": "/ˈdɪsɪpeɪt/",
+        "pos": "v.",
+        "meaning_zh": "消散",
+        "surface": "dissipated",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "harmlessly",
+        "cefr": "B2",
+        "ipa": "/ˈhɑːrmləsli/",
+        "pos": "adv.",
+        "meaning_zh": "不造成伤害地",
+        "surface": "harmlessly",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "differentiate",
+        "cefr": "C1",
+        "ipa": "/ˌdɪfəˈrenʃieɪt/",
+        "pos": "v.",
+        "meaning_zh": "区分",
+        "surface": "differentiates",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "compare",
+        "cefr": "A2",
+        "ipa": "/kəmˈper/",
+        "pos": "v.",
+        "meaning_zh": "比较",
+        "surface": "compare",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "application",
+        "cefr": "B1",
+        "ipa": "/ˌæplɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "使用；涂抹",
+        "surface": "application",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "method",
+        "cefr": "A2",
+        "ipa": "/ˈmeθəd/",
+        "pos": "n.",
+        "meaning_zh": "方法",
+        "surface": "method",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "active",
+        "cefr": "A2",
+        "ipa": "/ˈæktɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有效的；起作用的",
+        "surface": "active",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "ingredient",
+        "cefr": "B1",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "meaning_zh": "成分",
+        "surface": "ingredients",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "spray",
+        "cefr": "B1",
+        "ipa": "/spreɪ/",
+        "pos": "n.",
+        "meaning_zh": "喷雾",
+        "surface": "Sprays",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "convenient",
+        "cefr": "A2",
+        "ipa": "/kənˈviːniənt/",
+        "pos": "adj.",
+        "meaning_zh": "方便的",
+        "surface": "convenient",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "especially",
+        "cefr": "A2",
+        "ipa": "/ɪˈspeʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "尤其",
+        "surface": "especially",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "recent",
+        "cefr": "A2",
+        "ipa": "/ˈriːsənt/",
+        "pos": "adj.",
+        "meaning_zh": "近期的",
+        "surface": "recent",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "apply",
+        "cefr": "B1",
+        "ipa": "/əˈplaɪ/",
+        "pos": "v.",
+        "meaning_zh": "涂抹；使用",
+        "surface": "apply",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "thick",
+        "cefr": "A2",
+        "ipa": "/θɪk/",
+        "pos": "adj.",
+        "meaning_zh": "厚的",
+        "surface": "thick",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "protection",
+        "cefr": "B1",
+        "ipa": "/prəˈtekʃən/",
+        "pos": "n.",
+        "meaning_zh": "防护",
+        "surface": "protection",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "risk",
+        "cefr": "A2",
+        "ipa": "/rɪsk/",
+        "pos": "n.",
+        "meaning_zh": "风险",
+        "surface": "risks",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "inhale",
+        "cefr": "C1",
+        "ipa": "/ɪnˈheɪl/",
+        "pos": "v.",
+        "meaning_zh": "吸入",
+        "surface": "inhaling",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "consider",
+        "cefr": "B1",
+        "ipa": "/kənˈsɪdər/",
+        "pos": "v.",
+        "meaning_zh": "考虑",
+        "surface": "consider",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "lotion",
+        "cefr": "B2",
+        "ipa": "/ˈloʊʃən/",
+        "pos": "n.",
+        "meaning_zh": "乳液",
+        "surface": "lotion",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "opt",
+        "cefr": "B2",
+        "ipa": "/ɑːpt/",
+        "pos": "v.",
+        "meaning_zh": "选择",
+        "surface": "Opt",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "nonlinear",
+        "cefr": "C1",
+        "ipa": "/ˌnɑːnˈlɪniər/",
+        "pos": "adj.",
+        "meaning_zh": "非线性的",
+        "surface": "nonlinear",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "scale",
+        "cefr": "B1",
+        "ipa": "/skeɪl/",
+        "pos": "n.",
+        "meaning_zh": "尺度",
+        "surface": "scale",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "sunburn",
+        "cefr": "B1",
+        "ipa": "/ˈsʌnbɜːrn/",
+        "pos": "n.",
+        "meaning_zh": "晒伤",
+        "surface": "sunburn",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "lemma": "block",
+        "cefr": "A2",
+        "ipa": "/blɑːk/",
+        "pos": "v.",
+        "meaning_zh": "阻挡",
+        "surface": "blocking",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "lemma": "slight",
+        "cefr": "B1",
+        "ipa": "/slaɪt/",
+        "pos": "adj.",
+        "meaning_zh": "轻微的",
+        "surface": "slight",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "increase",
+        "cefr": "A2",
+        "ipa": "/ˈɪnkriːs/",
+        "pos": "n.",
+        "meaning_zh": "增加",
+        "surface": "increase",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "lemma": "quantity",
+        "cefr": "B1",
+        "ipa": "/ˈkwɑːntəti/",
+        "pos": "n.",
+        "meaning_zh": "数量",
+        "surface": "quantity",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "solar",
+        "cefr": "B2",
+        "ipa": "/ˈsoʊlər/",
+        "pos": "adj.",
+        "meaning_zh": "太阳的",
+        "surface": "solar",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "depend",
+        "cefr": "A2",
+        "ipa": "/dɪˈpend/",
+        "pos": "v.",
+        "meaning_zh": "取决于",
+        "surface": "depends",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "factor",
+        "cefr": "B1",
+        "ipa": "/ˈfæktər/",
+        "pos": "n.",
+        "meaning_zh": "因素",
+        "surface": "factors",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "genetics",
+        "cefr": "B2",
+        "ipa": "/dʒəˈnetɪks/",
+        "pos": "n.",
+        "meaning_zh": "遗传因素",
+        "surface": "genetics",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "market",
+        "cefr": "B1",
+        "ipa": "/ˈmɑːrkɪt/",
+        "pos": "v.",
+        "meaning_zh": "销售",
+        "surface": "marketed",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "deem",
+        "cefr": "C1",
+        "ipa": "/diːm/",
+        "pos": "v.",
+        "meaning_zh": "认为",
+        "surface": "deemed",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "research",
+        "cefr": "A2",
+        "ipa": "/rɪˈsɜːrtʃ/",
+        "pos": "v.",
+        "meaning_zh": "研究",
+        "surface": "researching",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "effect",
+        "cefr": "A2",
+        "ipa": "/ɪˈfekt/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "effects",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "potential",
+        "cefr": "B2",
+        "ipa": "/pəˈtenʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "潜在的",
+        "surface": "potential",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "irritant",
+        "cefr": "C1",
+        "ipa": "/ˈɪrɪtənt/",
+        "pos": "n.",
+        "meaning_zh": "刺激物",
+        "surface": "irritants",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "mineral",
+        "cefr": "B1",
+        "ipa": "/ˈmɪnərəl/",
+        "pos": "n.",
+        "meaning_zh": "矿物质",
+        "surface": "mineral",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "formula",
+        "cefr": "B2",
+        "ipa": "/ˈfɔːrmjələ/",
+        "pos": "n.",
+        "meaning_zh": "配方",
+        "surface": "formulas",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "irritating",
+        "cefr": "B2",
+        "ipa": "/ˈɪrɪteɪtɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "刺激性的",
+        "surface": "irritating",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "preferential",
+        "cefr": "C1",
+        "ipa": "/ˌprefəˈrenʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "更受优先考虑的",
+        "surface": "preferential",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "splash",
+        "cefr": "B2",
+        "ipa": "/splæʃ/",
+        "pos": "v.",
+        "meaning_zh": "戏水",
+        "surface": "splashing",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "harm",
+        "cefr": "B1",
+        "ipa": "/hɑːrm/",
+        "pos": "v.",
+        "meaning_zh": "伤害",
+        "surface": "harm",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "marine",
+        "cefr": "B2",
+        "ipa": "/məˈriːn/",
+        "pos": "adj.",
+        "meaning_zh": "海洋的",
+        "surface": "marine",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "coral",
+        "cefr": "B2",
+        "ipa": "/ˈkɔːrəl/",
+        "pos": "n.",
+        "meaning_zh": "珊瑚",
+        "surface": "coral",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "reef",
+        "cefr": "B2",
+        "ipa": "/riːf/",
+        "pos": "n.",
+        "meaning_zh": "礁",
+        "surface": "reefs",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "underwater",
+        "cefr": "B1",
+        "ipa": "/ˌʌndərˈwɔːtər/",
+        "pos": "adj.",
+        "meaning_zh": "水下的",
+        "surface": "underwater",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "species",
+        "cefr": "B1",
+        "ipa": "/ˈspiːʃiːz/",
+        "pos": "n.",
+        "meaning_zh": "物种",
+        "surface": "species",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "diverse",
+        "cefr": "B2",
+        "ipa": "/daɪˈvɜːrs/",
+        "pos": "adj.",
+        "meaning_zh": "多样的",
+        "surface": "diverse",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "productive",
+        "cefr": "B2",
+        "ipa": "/prəˈdʌktɪv/",
+        "pos": "adj.",
+        "meaning_zh": "生产力高的",
+        "surface": "productive",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "ecosystem",
+        "cefr": "B2",
+        "ipa": "/ˈiːkoʊˌsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "生态系统",
+        "surface": "ecosystems",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "contribute",
+        "cefr": "B1",
+        "ipa": "/kənˈtrɪbjuːt/",
+        "pos": "v.",
+        "meaning_zh": "促成",
+        "surface": "contribute",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "stress",
+        "cefr": "B1",
+        "ipa": "/stres/",
+        "pos": "n.",
+        "meaning_zh": "压力；胁迫",
+        "surface": "stress",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "bleaching",
+        "cefr": "C1",
+        "ipa": "/ˈbliːtʃɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "白化",
+        "surface": "bleaching",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "organic",
+        "cefr": "B1",
+        "ipa": "/ɔːrˈɡænɪk/",
+        "pos": "adj.",
+        "meaning_zh": "有机的",
+        "surface": "organic",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "symbiotic",
+        "cefr": "C2",
+        "ipa": "/ˌsɪmbaɪˈɑːtɪk/",
+        "pos": "adj.",
+        "meaning_zh": "共生的",
+        "surface": "symbiotic",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "algae",
+        "cefr": "C1",
+        "ipa": "/ˈældʒiː/",
+        "pos": "n.",
+        "meaning_zh": "藻类",
+        "surface": "algae",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "reliable",
+        "cefr": "B1",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可靠的",
+        "surface": "reliable",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "brilliant",
+        "cefr": "B1",
+        "ipa": "/ˈbrɪljənt/",
+        "pos": "adj.",
+        "meaning_zh": "鲜艳的",
+        "surface": "brilliant",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "rainbow",
+        "cefr": "A2",
+        "ipa": "/ˈreɪnboʊ/",
+        "pos": "n.",
+        "meaning_zh": "彩虹",
+        "surface": "rainbow",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "susceptible",
+        "cefr": "C1",
+        "ipa": "/səˈseptəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "易受影响的",
+        "surface": "susceptible",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "disease",
+        "cefr": "A2",
+        "ipa": "/dɪˈziːz/",
+        "pos": "n.",
+        "meaning_zh": "疾病",
+        "surface": "disease",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "entire",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtaɪər/",
+        "pos": "adj.",
+        "meaning_zh": "整个的",
+        "surface": "entire",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "informed",
+        "cefr": "B2",
+        "ipa": "/ɪnˈfɔːrmd/",
+        "pos": "adj.",
+        "meaning_zh": "有充分信息的",
+        "surface": "informed",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "label",
+        "cefr": "B1",
+        "ipa": "/ˈleɪbəl/",
+        "pos": "v.",
+        "meaning_zh": "标注",
+        "surface": "labeled",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "component",
+        "cefr": "B2",
+        "ipa": "/kəmˈpoʊnənt/",
+        "pos": "n.",
+        "meaning_zh": "成分",
+        "surface": "components",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "present",
+        "cefr": "B1",
+        "ipa": "/ˈprezənt/",
+        "pos": "adj.",
+        "meaning_zh": "存在的",
+        "surface": "present",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "worth",
+        "cefr": "B1",
+        "ipa": "/wɜːrθ/",
+        "pos": "adj.",
+        "meaning_zh": "值得的",
+        "surface": "worth",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "come in many forms",
+        "school_level": "初中",
+        "surface": "comes in many forms",
+        "explanation_zh": "具有多种形式。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "impact on",
+        "school_level": "初中",
+        "surface": "impacts on",
+        "explanation_zh": "对……的影响。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "answer a question",
+        "school_level": "小学",
+        "surface": "answer that question",
+        "explanation_zh": "回答问题。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "be composed of",
+        "school_level": "高中",
+        "surface": "is composed of",
+        "explanation_zh": "由……组成。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "primary source of",
+        "school_level": "高中",
+        "surface": "primary source of",
+        "explanation_zh": "……的主要来源。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "expression": "according to",
+        "school_level": "初中",
+        "surface": "according to",
+        "explanation_zh": "根据。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "expression": "Earth's surface",
+        "school_level": "初中",
+        "surface": "Earth's surface",
+        "explanation_zh": "地球表面。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "penetrate into",
+        "school_level": "高中",
+        "surface": "penetrate into",
+        "explanation_zh": "进入深处。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "in small amounts",
+        "school_level": "初中",
+        "surface": "in small amounts",
+        "explanation_zh": "少量；此处不是鼓励暴晒。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "enable someone to do",
+        "school_level": "高中",
+        "surface": "enables our bodies to build",
+        "explanation_zh": "使……能够做。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "expression": "prolonged exposure to",
+        "school_level": "高中",
+        "surface": "prolonged exposure to",
+        "explanation_zh": "长时间暴露于。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "protect your skin",
+        "school_level": "小学",
+        "surface": "protects your skin",
+        "explanation_zh": "保护皮肤。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "zinc oxide",
+        "school_level": "拓展",
+        "surface": "zinc oxide",
+        "explanation_zh": "氧化锌，不是二氧化锌；矿物防晒也主要吸收紫外线。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "carbon-based compounds",
+        "school_level": "拓展",
+        "surface": "carbon-based compounds",
+        "explanation_zh": "以碳为基础的化合物；此处为有机滤剂。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "as heat",
+        "school_level": "高中",
+        "surface": "as heat",
+        "explanation_zh": "以热的形式。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "differentiate one from another",
+        "school_level": "高中",
+        "surface": "differentiates one sunscreen from another",
+        "explanation_zh": "区分两个对象。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "application method",
+        "school_level": "高中",
+        "surface": "application method",
+        "explanation_zh": "使用方式。",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "expression": "active ingredients",
+        "school_level": "高中",
+        "surface": "active ingredients",
+        "explanation_zh": "有效成分。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "expression": "put on",
+        "school_level": "小学",
+        "surface": "put on",
+        "explanation_zh": "涂抹；穿上。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "a thick enough layer",
+        "school_level": "初中",
+        "surface": "a thick enough layer",
+        "explanation_zh": "足够厚的层。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "health risks",
+        "school_level": "高中",
+        "surface": "health risks",
+        "explanation_zh": "健康风险。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "reach for",
+        "school_level": "高中",
+        "surface": "reaching for",
+        "explanation_zh": "伸手拿取；此处引申选择。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "expression": "opt for",
+        "school_level": "高中",
+        "surface": "Opt for",
+        "explanation_zh": "选择。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "at least",
+        "school_level": "初中",
+        "surface": "at least",
+        "explanation_zh": "至少。原片数字属当时建议，现行AAD建议广谱SPF30以上并结合遮阳。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "do a pretty good job",
+        "school_level": "初中",
+        "surface": "does a pretty good job",
+        "explanation_zh": "表现不错；试验数据不等于任意户外时长。",
+        "cue_ids": [
+          "cue_00039"
+        ]
+      },
+      {
+        "expression": "go up",
+        "school_level": "小学",
+        "surface": "goes up",
+        "explanation_zh": "上升。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "expression": "be based on",
+        "school_level": "初中",
+        "surface": "is based on",
+        "explanation_zh": "以……为基础。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "expression": "depend on",
+        "school_level": "初中",
+        "surface": "depends on",
+        "explanation_zh": "取决于。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "a long list of",
+        "school_level": "初中",
+        "surface": "a long list of",
+        "explanation_zh": "许多。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "be deemed safe",
+        "school_level": "高中",
+        "surface": "been deemed safe",
+        "explanation_zh": "被认为符合安全要求；监管结论有具体适用条件。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "be worried about",
+        "school_level": "初中",
+        "surface": "worried  about",
+        "explanation_zh": "担忧。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "look for",
+        "school_level": "小学",
+        "surface": "look for",
+        "explanation_zh": "寻找。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "less...than",
+        "school_level": "初中",
+        "surface": "less irritating than",
+        "explanation_zh": "不如……刺激；个体和配方差异不可忽视。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "expression": "mineral-based sunscreen",
+        "school_level": "高中",
+        "surface": "mineral-based sunscreens",
+        "explanation_zh": "以矿物滤剂为基础的防晒产品；并非对环境绝对无害。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "catch rays",
+        "school_level": "拓展",
+        "surface": "catching rays",
+        "explanation_zh": "晒太阳的口语表达；不表示鼓励暴晒。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "keep in mind",
+        "school_level": "初中",
+        "surface": "keep in mind",
+        "explanation_zh": "记住。",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "expression": "marine life",
+        "school_level": "高中",
+        "surface": "marine life",
+        "explanation_zh": "海洋生物。",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "expression": "take ... for example",
+        "school_level": "初中",
+        "surface": "Take coral reefs, for example",
+        "explanation_zh": "以珊瑚礁为例。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "be home to",
+        "school_level": "初中",
+        "surface": "they're home to",
+        "explanation_zh": "是……的栖息地。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "contribute to",
+        "school_level": "高中",
+        "surface": "contribute to",
+        "explanation_zh": "促成；表达影响不一定是唯一原因。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "coral bleaching",
+        "school_level": "拓展",
+        "surface": "coral bleaching",
+        "explanation_zh": "珊瑚白化，主要指共生藻或色素减少，不必然死亡。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "expression": "symbiotic algae",
+        "school_level": "拓展",
+        "surface": "coral's symbiotic algae",
+        "explanation_zh": "珊瑚共生藻。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "in addition to",
+        "school_level": "高中",
+        "surface": "In addition to",
+        "explanation_zh": "除……之外。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "be susceptible to",
+        "school_level": "高中",
+        "surface": "susceptible to",
+        "explanation_zh": "易受……影响。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "make an informed choice",
+        "school_level": "高中",
+        "surface": "make an informed choice",
+        "explanation_zh": "依据充分信息作出选择。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "expression": "be clearly labeled",
+        "school_level": "初中",
+        "surface": "is clearly labeled",
+        "explanation_zh": "被清楚标注。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "expression": "be well worth it",
+        "school_level": "高中",
+        "surface": "be well worth it",
+        "explanation_zh": "很值得。",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "独立each短语",
+        "school_level": "高中",
+        "surface": "each with its own impacts",
+        "explanation_zh": "each指每种形式，with短语补充特征。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "with引出背景",
+        "school_level": "初中",
+        "surface": "With so many options",
+        "explanation_zh": "表示在有许多选择的情况下。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "which引导宾语从句",
+        "school_level": "高中",
+        "surface": "which sunscreen is best for you",
+        "explanation_zh": "which引导choose的宾语，采用陈述语序。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "目的不定式",
+        "school_level": "初中",
+        "surface": "To answer that question",
+        "explanation_zh": "to do表示目的。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "have to",
+        "school_level": "小学",
+        "surface": "have to understand",
+        "explanation_zh": "表示必须或需要。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "how宾语从句",
+        "school_level": "高中",
+        "surface": "how sunscreens work",
+        "explanation_zh": "how引导understand的宾语从句。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "surface": "is composed of",
+        "explanation_zh": "be+过去分词。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "which非限制性定语从句",
+        "school_level": "高中",
+        "surface": "which has a shorter wavelength",
+        "explanation_zh": "which补充前述紫外线特征。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "比较级than",
+        "school_level": "初中",
+        "surface": "shorter wavelength than",
+        "explanation_zh": "比较波长长短。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "复数主语与被动",
+        "school_level": "初中",
+        "surface": "are classified",
+        "explanation_zh": "are搭配过去分词。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "do替代前文动词",
+        "school_level": "高中",
+        "surface": "UVB and UVA do",
+        "explanation_zh": "do代替reaches the Earth’s surface相应动词短语。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "can表示可能",
+        "school_level": "初中",
+        "surface": "can enter",
+        "explanation_zh": "can后接动词原形。",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "point_name": "help+宾语+动词原形",
+        "school_level": "初中",
+        "surface": "helps us make",
+        "explanation_zh": "帮助某人做某事。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "enable+宾语+不定式",
+        "school_level": "高中",
+        "surface": "enables our bodies to build",
+        "explanation_zh": "使……能够做。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "and并列原形",
+        "school_level": "小学",
+        "surface": "build and maintain",
+        "explanation_zh": "并列动词共享不定式标记。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "however转折",
+        "school_level": "初中",
+        "surface": "However, prolonged exposure",
+        "explanation_zh": "however引出相反情况。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "副词修饰形容词",
+        "school_level": "初中",
+        "surface": "potentially deadly",
+        "explanation_zh": "potentially修饰deadly。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "either...or并列结构",
+        "school_level": "初中",
+        "surface": "either physically",
+        "explanation_zh": "与后续or chemically对应；原片机制简化，实际均可吸收紫外线。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "by+动名词",
+        "school_level": "初中",
+        "surface": "by deflecting",
+        "explanation_zh": "说明方式。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "that引导定语从句",
+        "school_level": "高中",
+        "surface": "that are then harmlessly",
+        "explanation_zh": "that指前述UV photons。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "what作主语疑问词",
+        "school_level": "初中",
+        "surface": "what differentiates",
+        "explanation_zh": "what作主语，不另加助动词。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "when时间状语从句",
+        "school_level": "初中",
+        "surface": "When we choose a sunscreen",
+        "explanation_zh": "when引出时间或情景。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "形容词后不定式",
+        "school_level": "初中",
+        "surface": "convenient to put on",
+        "explanation_zh": "不定式说明方便之处。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "that宾语从句",
+        "school_level": "高中",
+        "surface": "found that most people",
+        "explanation_zh": "that引出found的宾语。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "形容词+enough",
+        "school_level": "初中",
+        "surface": "thick enough",
+        "explanation_zh": "enough后置修饰形容词。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "介词of+动名词",
+        "school_level": "高中",
+        "surface": "of inhaling",
+        "explanation_zh": "介词后接动名词。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "make+宾语+动词原形",
+        "school_level": "初中",
+        "surface": "make you consider",
+        "explanation_zh": "使某人做某事。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "consider+动名词",
+        "school_level": "初中",
+        "surface": "consider reaching",
+        "explanation_zh": "考虑做某事。",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "point_name": "动词原形开头祈使句",
+        "school_level": "小学",
+        "surface": "Opt for a sunscreen",
+        "explanation_zh": "表达建议；实际参考现行指导。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "how much宾语从句",
+        "school_level": "高中",
+        "surface": "how much UVB radiation is needed",
+        "explanation_zh": "how much修饰不可数名词。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "不定式表目的",
+        "school_level": "初中",
+        "surface": "to give protected skin",
+        "explanation_zh": "描述量的测试目的。",
+        "cue_ids": [
+          "cue_00038"
+        ]
+      },
+      {
+        "point_name": "as引导变化同步从句",
+        "school_level": "高中",
+        "surface": "as SPF goes up",
+        "explanation_zh": "表示随……变化。",
+        "cue_ids": [
+          "cue_00040"
+        ]
+      },
+      {
+        "point_name": "with+宾语+分词",
+        "school_level": "高中",
+        "surface": "with SPF 30 blocking",
+        "explanation_zh": "with结构补充举例；数值是试验近似。",
+        "cue_ids": [
+          "cue_00041"
+        ]
+      },
+      {
+        "point_name": "how much修饰time",
+        "school_level": "初中",
+        "surface": "how much time",
+        "explanation_zh": "time为不可数名词。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "现在时主谓一致",
+        "school_level": "初中",
+        "surface": "really depends on",
+        "explanation_zh": "主语为前文整段疑问概念，动词用第三人称单数。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "including介词",
+        "school_level": "初中",
+        "surface": "including your genetics",
+        "explanation_zh": "用于列举。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "point_name": "Even though让步从句",
+        "school_level": "高中",
+        "surface": "Even though US marketed sunscreens",
+        "explanation_zh": "即使；尽管。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "现在完成时被动",
+        "school_level": "高中",
+        "surface": "have been deemed",
+        "explanation_zh": "have been+过去分词。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "现在进行时",
+        "school_level": "初中",
+        "surface": "are still researching",
+        "explanation_zh": "be+动词ing，still表示仍然。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "if条件从句",
+        "school_level": "初中",
+        "surface": "if you're worried",
+        "explanation_zh": "if表达条件。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "may表可能",
+        "school_level": "初中",
+        "surface": "may go on",
+        "explanation_zh": "may后接原形。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "less构成比较级",
+        "school_level": "初中",
+        "surface": "less irritating than",
+        "explanation_zh": "比较刺激性程度，不作普遍结论。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "point_name": "plan on+动名词",
+        "school_level": "高中",
+        "surface": "plan on catching",
+        "explanation_zh": "表示打算做某事。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "while+动名词",
+        "school_level": "高中",
+        "surface": "while splashing",
+        "explanation_zh": "省略相同主语和be的时间从句。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "Although引导让步从句",
+        "school_level": "高中",
+        "surface": "Although they cover",
+        "explanation_zh": "虽然……。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "nearly修饰数量",
+        "school_level": "初中",
+        "surface": "nearly 25%",
+        "explanation_zh": "表示接近，原片数字是估计而非考点。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "现在分词作结果状语",
+        "school_level": "高中",
+        "surface": "making them",
+        "explanation_zh": "表示结果。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "最高级并列",
+        "school_level": "高中",
+        "surface": "the most diverse and productive",
+        "explanation_zh": "most修饰并列形容词。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "过去分词后置定语",
+        "school_level": "高中",
+        "surface": "condition called coral bleaching",
+        "explanation_zh": "called短语修饰condition。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "point_name": "which指代先行词",
+        "school_level": "高中",
+        "surface": "which are living creatures",
+        "explanation_zh": "which补充说明corals。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "result in+名词",
+        "school_level": "高中",
+        "surface": "results in the death",
+        "explanation_zh": "表示导致；白化并非必然死亡。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "once条件时间从句",
+        "school_level": "高中",
+        "surface": "once the coral dies",
+        "explanation_zh": "一旦……。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "when+现在分词",
+        "school_level": "高中",
+        "surface": "when picking out",
+        "explanation_zh": "省略相同主语和be。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "whether宾语从句",
+        "school_level": "高中",
+        "surface": "find whether zinc oxide",
+        "explanation_zh": "whether表示是否。",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "point_name": "动名词短语作主语",
+        "school_level": "高中",
+        "surface": "Taking a bit more time",
+        "explanation_zh": "整体作主语。",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      },
+      {
+        "point_name": "both...and",
+        "school_level": "初中",
+        "surface": "both you and the environment",
+        "explanation_zh": "并列两个对象。",
+        "cue_ids": [
+          "cue_00082"
+        ]
+      }
+    ]
+  }
+}
