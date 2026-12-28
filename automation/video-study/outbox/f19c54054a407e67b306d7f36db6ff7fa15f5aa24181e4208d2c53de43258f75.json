@@ -1,0 +1,2866 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "f19c54054a407e67b306d7f36db6ff7fa15f5aa24181e4208d2c53de43258f75",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p167",
+  "source_sha256": "0969f83e049d2a021c56d8fa14244cecb0d4fbec5c830a1212474e5e4d9af6e8",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "f19c54054a407e67b306d7f36db6ff7fa15f5aa24181e4208d2c53de43258f75",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p167",
+      "title_zh": "认识埃博拉病与公共卫生应对",
+      "title_en": "What we know (and don’t know) about Ebola",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 241,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=167",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 167
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/uaqnzeqm.json",
+        "sha256": "4adbdcdcb1c5c4d95e5739088c1be0e220094345a46b5f86e496610f841b39eb",
+        "count": 79
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ejprjuxx.json",
+        "sha256": "738a2819012f267709db4229b472780823a426757d49f27d0f343df4fc71ff3c",
+        "count": 80
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "认识埃博拉病与公共卫生应对",
+  "title_en": "What we know (and don’t know) about Ebola",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 167,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权RAR EN79/ZH80，CID281054658，241秒。原英语、绝对时间及署名保留。2014视频用于高阶科学批判阅读与公共卫生素养：1976年最初确认的疫情发生于今南苏丹及刚果民主共和国；埃博拉病由不同病原病毒引起，潜伏期、表现及病死率因病毒、护理、个人和疫情而异；出血并非所有患者均有，也不以单一免疫机制解释。不能按症状自行诊断。对2014年病毒存在范围、恢复后持续感染风险、疫苗及治疗断言校订；2026 WHO确认针对特定埃博拉病毒病已有获批疫苗及特异性治疗，其他埃博拉病的批准情况不同，不能互相套用。强调专业医疗、社区沟通、卫生和公平可及；不教病原传播、采集、实验或临床操作，无药物剂量、具体治疗方法。依据 https://www.who.int/news-room/fact-sheets/detail/ebola-disease https://www.who.int/news-room/questions-and-answers/item/ebola-vaccines https://www.cdc.gov/ebola/outbreaks/ https://www.cdc.gov/ebola/signs-symptoms/ 。",
+  "words": [
+    {
+      "lemma": "epidemic",
+      "cefr": "B2",
+      "ipa": "/ˌepɪˈdemɪk/",
+      "pos": "n.",
+      "meaning_zh": "流行病",
+      "surface": "epidemic",
+      "cue_ids": [
+        "cue_00002"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00002"
+    },
+    {
+      "lemma": "researcher",
+      "cefr": "B1",
+      "ipa": "/rɪˈsɜːrtʃər/",
+      "pos": "n.",
+      "meaning_zh": "研究人员",
+      "surface": "researchers",
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00004"
+    },
+    {
+      "lemma": "disease",
+      "cefr": "A2",
+      "ipa": "/dɪˈziːz/",
+      "pos": "n.",
+      "meaning_zh": "疾病",
+      "surface": "disease",
+      "cue_ids": [
+        "cue_00009"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00009"
+    },
+    {
+      "lemma": "symptom",
+      "cefr": "B2",
+      "ipa": "/ˈsɪmptəm/",
+      "pos": "n.",
+      "meaning_zh": "症状",
+      "surface": "symptoms",
+      "cue_ids": [
+        "cue_00014"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00014"
+    },
+    {
+      "lemma": "organ",
+      "cefr": "B1",
+      "ipa": "/ˈɔːrɡən/",
+      "pos": "n.",
+      "meaning_zh": "器官",
+      "surface": "organs",
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00022"
+    },
+    {
+      "lemma": "care",
+      "cefr": "A2",
+      "ipa": "/ker/",
+      "pos": "n.",
+      "meaning_zh": "护理",
+      "surface": "care",
+      "cue_ids": [
+        "cue_00031"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00031"
+    },
+    {
+      "lemma": "factor",
+      "cefr": "B1",
+      "ipa": "/ˈfæktər/",
+      "pos": "n.",
+      "meaning_zh": "因素",
+      "surface": "factors",
+      "cue_ids": [
+        "cue_00034"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00034"
+    },
+    {
+      "lemma": "infrastructure",
+      "cefr": "B2",
+      "ipa": "/ˈɪnfrəstrʌktʃər/",
+      "pos": "n.",
+      "meaning_zh": "基础设施",
+      "surface": "infrastructure",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00068"
+    },
+    {
+      "lemma": "vaccine",
+      "cefr": "B2",
+      "ipa": "/vækˈsiːn/",
+      "pos": "n.",
+      "meaning_zh": "疫苗",
+      "surface": "vaccine",
+      "cue_ids": [
+        "cue_00074"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00074"
+    },
+    {
+      "lemma": "information",
+      "cefr": "A1",
+      "ipa": "/ˌɪnfərˈmeɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "信息",
+      "surface": "information",
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00079"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "have+过去分词表达截至当时的科研进展。",
+      "cue_ids": [
+        "cue_00073"
+      ]
+    },
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "has been+过去分词是现在完成时被动。",
+      "cue_ids": [
+        "cue_00060"
+      ]
+    },
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "can后接动词原形，表示可能性。",
+      "cue_ids": [
+        "cue_00032"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "epidemic",
+          "zh": "流行病"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "researcher",
+          "zh": "研究人员"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "disease",
+          "zh": "疾病"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "symptom",
+          "zh": "症状"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“named after” 的意思是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "研究某事"
+        },
+        {
+          "id": "B",
+          "text": "以……命名"
+        },
+        {
+          "id": "C",
+          "text": "由……照顾"
+        },
+        {
+          "id": "D",
+          "text": "晚于……"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "named after表示以某人或地点命名。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00007"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "病房"
+        },
+        {
+          "id": "B",
+          "text": "社区"
+        },
+        {
+          "id": "C",
+          "text": "研究人员"
+        },
+        {
+          "id": "D",
+          "text": "疫苗"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "researcher指研究人员。",
+      "word_ids": [
+        "w02"
+      ],
+      "cue_ids": [
+        "cue_00004"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "researcher",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "What does “show promise” mean in a scientific context?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Guarantee a result"
+        },
+        {
+          "id": "B",
+          "text": "Have a promising prospect"
+        },
+        {
+          "id": "C",
+          "text": "Disregard research"
+        },
+        {
+          "id": "D",
+          "text": "End all research"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "show promise表示有前景，不是证明已有效。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00073"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "information"
+        },
+        {
+          "id": "B",
+          "text": "instruction"
+        },
+        {
+          "id": "C",
+          "text": "infrastructure"
+        },
+        {
+          "id": "D",
+          "text": "invention"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "infrastructure表示基础设施。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "suffer from poor infrastructure and sanitation,",
+        "answer": "infrastructure",
+        "start_char": 17,
+        "end_char": 31
+      },
+      "clip": {
+        "start_ms": 193320,
+        "end_ms": 196570
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "Some experimental medicines ___ shown promise.",
+      "options": [
+        {
+          "id": "A",
+          "text": "has"
+        },
+        {
+          "id": "B",
+          "text": "are"
+        },
+        {
+          "id": "C",
+          "text": "will"
+        },
+        {
+          "id": "D",
+          "text": "have"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "复数主语搭配have+过去分词。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00073"
+      ],
+      "grammar_point_ids": [
+        "L3-12"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“an outbreak has been contained” 使用什么结构？",
+      "options": [
+        {
+          "id": "A",
+          "text": "现在完成时的被动语态"
+        },
+        {
+          "id": "B",
+          "text": "现在进行时"
+        },
+        {
+          "id": "C",
+          "text": "祈使句"
+        },
+        {
+          "id": "D",
+          "text": "比较级"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "has been +过去分词为完成时的被动。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00060"
+      ],
+      "grammar_point_ids": [
+        "L3-14"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "Which issue can affect public health support in a region?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The spelling of a city name"
+        },
+        {
+          "id": "B",
+          "text": "Access to healthcare and infrastructure"
+        },
+        {
+          "id": "C",
+          "text": "The shape of letters"
+        },
+        {
+          "id": "D",
+          "text": "The length of the video"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "医疗服务和基础设施的可及性影响公共卫生应对。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00067",
+        "cue_00068",
+        "cue_00070",
+        "cue_00072"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "Why must the statement “as of 2014” be read carefully?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The year is irrelevant."
+        },
+        {
+          "id": "B",
+          "text": "All research has stopped."
+        },
+        {
+          "id": "C",
+          "text": "Every treatment works for every virus."
+        },
+        {
+          "id": "D",
+          "text": "Scientific progress can change what is known or available."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "2014年的知识与今天不同；疫苗、治疗等需参考最新可靠资料。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00073",
+        "cue_00074",
+        "cue_00075",
+        "cue_00076"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "information表示信息。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "information",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "information",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "information 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "信息"
+        },
+        {
+          "id": "B",
+          "text": "器官"
+        },
+        {
+          "id": "C",
+          "text": "疫苗"
+        },
+        {
+          "id": "D",
+          "text": "病例"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "information表示信息。",
+      "word_ids": [
+        "w10"
+      ],
+      "cue_ids": [
+        "cue_00079"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "mysterious",
+        "cefr": "B1",
+        "ipa": "/mɪˈstɪriəs/",
+        "pos": "adj.",
+        "meaning_zh": "神秘的",
+        "surface": "mysterious",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "epidemic",
+        "cefr": "B2",
+        "ipa": "/ˌepɪˈdemɪk/",
+        "pos": "n.",
+        "meaning_zh": "流行病",
+        "surface": "epidemic",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "suddenly",
+        "cefr": "A2",
+        "ipa": "/ˈsʌdənli/",
+        "pos": "adv.",
+        "meaning_zh": "突然",
+        "surface": "suddenly",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "strike",
+        "cefr": "B2",
+        "ipa": "/straɪk/",
+        "pos": "v.",
+        "meaning_zh": "袭来；侵袭",
+        "surface": "struck",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "central",
+        "cefr": "A2",
+        "ipa": "/ˈsentrəl/",
+        "pos": "adj.",
+        "meaning_zh": "中部的",
+        "surface": "central",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "majority",
+        "cefr": "B1",
+        "ipa": "/məˈdʒɔːrəti/",
+        "pos": "n.",
+        "meaning_zh": "大多数",
+        "surface": "majority",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "victim",
+        "cefr": "B1",
+        "ipa": "/ˈvɪktɪm/",
+        "pos": "n.",
+        "meaning_zh": "受害者",
+        "surface": "victims",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "medical",
+        "cefr": "A2",
+        "ipa": "/ˈmedɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "医疗的",
+        "surface": "Medical",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "researcher",
+        "cefr": "B1",
+        "ipa": "/rɪˈsɜːrtʃər/",
+        "pos": "n.",
+        "meaning_zh": "研究人员",
+        "surface": "researchers",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "suspect",
+        "cefr": "B2",
+        "ipa": "/səˈspekt/",
+        "pos": "v.",
+        "meaning_zh": "怀疑；推测",
+        "surface": "suspected",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "lemma": "virus",
+        "cefr": "B1",
+        "ipa": "/ˈvaɪrəs/",
+        "pos": "n.",
+        "meaning_zh": "病毒",
+        "surface": "virus",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "culprit",
+        "cefr": "C1",
+        "ipa": "/ˈkʌlprɪt/",
+        "pos": "n.",
+        "meaning_zh": "原因；元凶",
+        "surface": "culprit",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "microscope",
+        "cefr": "B2",
+        "ipa": "/ˈmaɪkrəskoʊp/",
+        "pos": "n.",
+        "meaning_zh": "显微镜",
+        "surface": "microscope",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "image",
+        "cefr": "A2",
+        "ipa": "/ˈɪmɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "图像",
+        "surface": "images",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "entirely",
+        "cefr": "B1",
+        "ipa": "/ɪnˈtaɪərli/",
+        "pos": "adv.",
+        "meaning_zh": "完全地",
+        "surface": "entirely",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "pathogen",
+        "cefr": "C1",
+        "ipa": "/ˈpæθədʒən/",
+        "pos": "n.",
+        "meaning_zh": "病原体",
+        "surface": "pathogen",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "lemma": "nearby",
+        "cefr": "A2",
+        "ipa": "/ˌnɪrˈbaɪ/",
+        "pos": "adj.",
+        "meaning_zh": "附近的",
+        "surface": "nearby",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "lemma": "fever",
+        "cefr": "B1",
+        "ipa": "/ˈfiːvər/",
+        "pos": "n.",
+        "meaning_zh": "发热",
+        "surface": "fever",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "lemma": "disease",
+        "cefr": "A2",
+        "ipa": "/dɪˈziːz/",
+        "pos": "n.",
+        "meaning_zh": "疾病",
+        "surface": "disease",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "severe",
+        "cefr": "B2",
+        "ipa": "/sɪˈvɪr/",
+        "pos": "adj.",
+        "meaning_zh": "严重的",
+        "surface": "severe",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "hemorrhagic",
+        "cefr": "C2",
+        "ipa": "/ˌheməˈrædʒɪk/",
+        "pos": "adj.",
+        "meaning_zh": "出血性的",
+        "surface": "hemorrhagic",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "immune",
+        "cefr": "B2",
+        "ipa": "/ɪˈmjuːn/",
+        "pos": "adj.",
+        "meaning_zh": "免疫的",
+        "surface": "immune",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "system",
+        "cefr": "A2",
+        "ipa": "/ˈsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "系统",
+        "surface": "system",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "cell",
+        "cefr": "B1",
+        "ipa": "/sel/",
+        "pos": "n.",
+        "meaning_zh": "细胞",
+        "surface": "cells",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "response",
+        "cefr": "B1",
+        "ipa": "/rɪˈspɑːns/",
+        "pos": "n.",
+        "meaning_zh": "反应",
+        "surface": "responses",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "lemma": "contraction",
+        "cefr": "C1",
+        "ipa": "/kənˈtrækʃən/",
+        "pos": "n.",
+        "meaning_zh": "感染（疾病语境）",
+        "surface": "contraction",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "initial",
+        "cefr": "B2",
+        "ipa": "/ɪˈnɪʃəl/",
+        "pos": "adj.",
+        "meaning_zh": "最初的",
+        "surface": "initial",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "symptom",
+        "cefr": "B2",
+        "ipa": "/ˈsɪmptəm/",
+        "pos": "n.",
+        "meaning_zh": "症状",
+        "surface": "symptoms",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "temperature",
+        "cefr": "A2",
+        "ipa": "/ˈtemprətʃər/",
+        "pos": "n.",
+        "meaning_zh": "温度；体温",
+        "surface": "temperature",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "aching",
+        "cefr": "B2",
+        "ipa": "/ˈeɪkɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "酸痛",
+        "surface": "aching",
+        "cue_ids": [
+          "cue_00015"
+        ]
+      },
+      {
+        "lemma": "sore",
+        "cefr": "B1",
+        "ipa": "/sɔːr/",
+        "pos": "adj.",
+        "meaning_zh": "疼痛的",
+        "surface": "sore",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "throat",
+        "cefr": "A2",
+        "ipa": "/θroʊt/",
+        "pos": "n.",
+        "meaning_zh": "喉咙",
+        "surface": "throat",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "lemma": "resemble",
+        "cefr": "B2",
+        "ipa": "/rɪˈzembəl/",
+        "pos": "v.",
+        "meaning_zh": "类似",
+        "surface": "resemble",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "typical",
+        "cefr": "B1",
+        "ipa": "/ˈtɪpɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "典型的",
+        "surface": "typical",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "flu",
+        "cefr": "A2",
+        "ipa": "/fluː/",
+        "pos": "n.",
+        "meaning_zh": "流感",
+        "surface": "flu",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "escalate",
+        "cefr": "C1",
+        "ipa": "/ˈeskəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "加剧",
+        "surface": "escalate",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "vomiting",
+        "cefr": "B2",
+        "ipa": "/ˈvɑːmɪtɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "呕吐",
+        "surface": "vomiting",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "rash",
+        "cefr": "B2",
+        "ipa": "/ræʃ/",
+        "pos": "n.",
+        "meaning_zh": "皮疹",
+        "surface": "rashes",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "diarrhea",
+        "cefr": "B2",
+        "ipa": "/ˌdaɪəˈriːə/",
+        "pos": "n.",
+        "meaning_zh": "腹泻",
+        "surface": "diarrhea",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "lemma": "vital",
+        "cefr": "B2",
+        "ipa": "/ˈvaɪtəl/",
+        "pos": "adj.",
+        "meaning_zh": "重要的",
+        "surface": "vital",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "organ",
+        "cefr": "B1",
+        "ipa": "/ˈɔːrɡən/",
+        "pos": "n.",
+        "meaning_zh": "器官",
+        "surface": "organs",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "kidney",
+        "cefr": "B2",
+        "ipa": "/ˈkɪdni/",
+        "pos": "n.",
+        "meaning_zh": "肾脏",
+        "surface": "kidneys",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "liver",
+        "cefr": "B1",
+        "ipa": "/ˈlɪvər/",
+        "pos": "n.",
+        "meaning_zh": "肝脏",
+        "surface": "liver",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "function",
+        "cefr": "B1",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "n.",
+        "meaning_zh": "功能",
+        "surface": "function",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "mounting",
+        "cefr": "C1",
+        "ipa": "/ˈmaʊntɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "逐渐增多的",
+        "surface": "mounting",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "trigger",
+        "cefr": "B2",
+        "ipa": "/ˈtrɪɡər/",
+        "pos": "v.",
+        "meaning_zh": "引起",
+        "surface": "trigger",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "overload",
+        "cefr": "C1",
+        "ipa": "/ˈoʊvərloʊd/",
+        "pos": "n.",
+        "meaning_zh": "过载",
+        "surface": "overload",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "cytokine",
+        "cefr": "C2",
+        "ipa": "/ˈsaɪtəkaɪn/",
+        "pos": "n.",
+        "meaning_zh": "细胞因子",
+        "surface": "cytokine",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "vessel",
+        "cefr": "B2",
+        "ipa": "/ˈvesəl/",
+        "pos": "n.",
+        "meaning_zh": "血管；容器",
+        "surface": "vessels",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "internal",
+        "cefr": "B2",
+        "ipa": "/ɪnˈtɜːrnəl/",
+        "pos": "adj.",
+        "meaning_zh": "内部的",
+        "surface": "internal",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "external",
+        "cefr": "B2",
+        "ipa": "/ɪkˈstɜːrnəl/",
+        "pos": "adj.",
+        "meaning_zh": "外部的",
+        "surface": "external",
+        "cue_ids": [
+          "cue_00028"
+        ]
+      },
+      {
+        "lemma": "excessive",
+        "cefr": "B2",
+        "ipa": "/ɪkˈsesɪv/",
+        "pos": "adj.",
+        "meaning_zh": "过度的",
+        "surface": "excessive",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "fluid",
+        "cefr": "B2",
+        "ipa": "/ˈfluːɪd/",
+        "pos": "n.",
+        "meaning_zh": "液体",
+        "surface": "fluid",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "complication",
+        "cefr": "B2",
+        "ipa": "/ˌkɑːmplɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "并发症",
+        "surface": "complications",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "fatal",
+        "cefr": "B2",
+        "ipa": "/ˈfeɪtəl/",
+        "pos": "adj.",
+        "meaning_zh": "致命的",
+        "surface": "fatal",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "proper",
+        "cefr": "A2",
+        "ipa": "/ˈprɑːpər/",
+        "pos": "adj.",
+        "meaning_zh": "恰当的",
+        "surface": "proper",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "care",
+        "cefr": "A2",
+        "ipa": "/ker/",
+        "pos": "n.",
+        "meaning_zh": "护理",
+        "surface": "care",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "therapy",
+        "cefr": "B2",
+        "ipa": "/ˈθerəpi/",
+        "pos": "n.",
+        "meaning_zh": "治疗",
+        "surface": "therapy",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "significantly",
+        "cefr": "B2",
+        "ipa": "/sɪɡˈnɪfɪkəntli/",
+        "pos": "adv.",
+        "meaning_zh": "显著地",
+        "surface": "significantly",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "reduce",
+        "cefr": "A2",
+        "ipa": "/rɪˈduːs/",
+        "pos": "v.",
+        "meaning_zh": "减少",
+        "surface": "reduce",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "mortality",
+        "cefr": "C1",
+        "ipa": "/mɔːrˈtæləti/",
+        "pos": "n.",
+        "meaning_zh": "死亡率",
+        "surface": "mortality",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "patient",
+        "cefr": "A2",
+        "ipa": "/ˈpeɪʃənt/",
+        "pos": "n.",
+        "meaning_zh": "患者",
+        "surface": "patients",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "lemma": "fortunately",
+        "cefr": "B1",
+        "ipa": "/ˈfɔːrtʃənətli/",
+        "pos": "adv.",
+        "meaning_zh": "幸运的是",
+        "surface": "Fortunately",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "virulent",
+        "cefr": "C1",
+        "ipa": "/ˈvɪrələnt/",
+        "pos": "adj.",
+        "meaning_zh": "病原致病力强的",
+        "surface": "virulent",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "lemma": "factor",
+        "cefr": "B1",
+        "ipa": "/ˈfæktər/",
+        "pos": "n.",
+        "meaning_zh": "因素",
+        "surface": "factors",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "limit",
+        "cefr": "B1",
+        "ipa": "/ˈlɪmɪt/",
+        "pos": "v.",
+        "meaning_zh": "限制",
+        "surface": "limit",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "contagiousness",
+        "cefr": "C1",
+        "ipa": "/kənˈteɪdʒəsnəs/",
+        "pos": "n.",
+        "meaning_zh": "传染性",
+        "surface": "contagiousness",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "severity",
+        "cefr": "C1",
+        "ipa": "/səˈverəti/",
+        "pos": "n.",
+        "meaning_zh": "严重程度",
+        "surface": "severity",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "lemma": "unlikely",
+        "cefr": "B1",
+        "ipa": "/ʌnˈlaɪkli/",
+        "pos": "adj.",
+        "meaning_zh": "不太可能的",
+        "surface": "unlikely",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "show",
+        "cefr": "A1",
+        "ipa": "/ʃoʊ/",
+        "pos": "v.",
+        "meaning_zh": "表现",
+        "surface": "show",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "lemma": "theoretically",
+        "cefr": "C1",
+        "ipa": "/ˌθiːəˈretɪkli/",
+        "pos": "adv.",
+        "meaning_zh": "理论上",
+        "surface": "theoretically",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "lemma": "virtually",
+        "cefr": "B2",
+        "ipa": "/ˈvɜːrtʃuəli/",
+        "pos": "adv.",
+        "meaning_zh": "几乎",
+        "surface": "virtually",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "lemma": "severely",
+        "cefr": "B2",
+        "ipa": "/sɪˈvɪrli/",
+        "pos": "adv.",
+        "meaning_zh": "严重地",
+        "surface": "severely",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "risk",
+        "cefr": "B1",
+        "ipa": "/rɪsk/",
+        "pos": "n.",
+        "meaning_zh": "风险",
+        "surface": "risk",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "lemma": "relative",
+        "cefr": "A2",
+        "ipa": "/ˈrelətɪv/",
+        "pos": "n.",
+        "meaning_zh": "亲人",
+        "surface": "relatives",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "lemma": "despite",
+        "cefr": "B1",
+        "ipa": "/dɪˈspaɪt/",
+        "pos": "prep.",
+        "meaning_zh": "尽管",
+        "surface": "despite",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "effect",
+        "cefr": "A2",
+        "ipa": "/ɪˈfekt/",
+        "pos": "n.",
+        "meaning_zh": "影响",
+        "surface": "effects",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "overall",
+        "cefr": "B1",
+        "ipa": "/ˌoʊvərˈɔːl/",
+        "pos": "adv.",
+        "meaning_zh": "总体上",
+        "surface": "overall",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "common",
+        "cefr": "A2",
+        "ipa": "/ˈkɑːmən/",
+        "pos": "adj.",
+        "meaning_zh": "常见的",
+        "surface": "common",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "infection",
+        "cefr": "B2",
+        "ipa": "/ɪnˈfekʃən/",
+        "pos": "n.",
+        "meaning_zh": "感染",
+        "surface": "infections",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "lemma": "measles",
+        "cefr": "B2",
+        "ipa": "/ˈmiːzəlz/",
+        "pos": "n.",
+        "meaning_zh": "麻疹",
+        "surface": "measles",
+        "cue_ids": [
+          "cue_00057"
+        ]
+      },
+      {
+        "lemma": "malaria",
+        "cefr": "B2",
+        "ipa": "/məˈleriə/",
+        "pos": "n.",
+        "meaning_zh": "疟疾",
+        "surface": "malaria",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "influenza",
+        "cefr": "B2",
+        "ipa": "/ˌɪnfluˈenzə/",
+        "pos": "n.",
+        "meaning_zh": "流行性感冒",
+        "surface": "influenza",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "outbreak",
+        "cefr": "B2",
+        "ipa": "/ˈaʊtbreɪk/",
+        "pos": "n.",
+        "meaning_zh": "疫情爆发",
+        "surface": "outbreak",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "contain",
+        "cefr": "B2",
+        "ipa": "/kənˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "控制",
+        "surface": "contained",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "exist",
+        "cefr": "B1",
+        "ipa": "/ɪɡˈzɪst/",
+        "pos": "v.",
+        "meaning_zh": "存在",
+        "surface": "exist",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "population",
+        "cefr": "B1",
+        "ipa": "/ˌpɑːpjuˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "人口",
+        "surface": "population",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "undoubtedly",
+        "cefr": "B2",
+        "ipa": "/ʌnˈdaʊtɪdli/",
+        "pos": "adv.",
+        "meaning_zh": "毫无疑问地",
+        "surface": "undoubtedly",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "study",
+        "cefr": "A2",
+        "ipa": "/ˈstʌdi/",
+        "pos": "v.",
+        "meaning_zh": "研究",
+        "surface": "study",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "scientist",
+        "cefr": "A2",
+        "ipa": "/ˈsaɪəntɪst/",
+        "pos": "n.",
+        "meaning_zh": "科学家",
+        "surface": "Scientists",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "natural",
+        "cefr": "A2",
+        "ipa": "/ˈnætʃərəl/",
+        "pos": "adj.",
+        "meaning_zh": "自然的",
+        "surface": "natural",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "carrier",
+        "cefr": "B2",
+        "ipa": "/ˈkæriər/",
+        "pos": "n.",
+        "meaning_zh": "携带者",
+        "surface": "carriers",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "lemma": "remain",
+        "cefr": "B1",
+        "ipa": "/rɪˈmeɪn/",
+        "pos": "v.",
+        "meaning_zh": "仍然",
+        "surface": "remains",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "unknown",
+        "cefr": "B1",
+        "ipa": "/ˌʌnˈnoʊn/",
+        "pos": "adj.",
+        "meaning_zh": "未知的",
+        "surface": "unknown",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "furthermore",
+        "cefr": "B2",
+        "ipa": "/ˌfɜːrðərˈmɔːr/",
+        "pos": "adv.",
+        "meaning_zh": "此外",
+        "surface": "Furthermore",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "occur",
+        "cefr": "B1",
+        "ipa": "/əˈkɜːr/",
+        "pos": "v.",
+        "meaning_zh": "发生",
+        "surface": "occur",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "infrastructure",
+        "cefr": "B2",
+        "ipa": "/ˈɪnfrəstrʌktʃər/",
+        "pos": "n.",
+        "meaning_zh": "基础设施",
+        "surface": "infrastructure",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "sanitation",
+        "cefr": "C1",
+        "ipa": "/ˌsænɪˈteɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "卫生设施；卫生条件",
+        "surface": "sanitation",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "poverty",
+        "cefr": "B2",
+        "ipa": "/ˈpɑːvərti/",
+        "pos": "n.",
+        "meaning_zh": "贫困",
+        "surface": "poverty",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "region",
+        "cefr": "B1",
+        "ipa": "/ˈriːdʒən/",
+        "pos": "n.",
+        "meaning_zh": "地区",
+        "surface": "regions",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "relatively",
+        "cefr": "B2",
+        "ipa": "/ˈrelətɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "相对地",
+        "surface": "relatively",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "case",
+        "cefr": "B1",
+        "ipa": "/keɪs/",
+        "pos": "n.",
+        "meaning_zh": "病例；案例",
+        "surface": "cases",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "economic",
+        "cefr": "B1",
+        "ipa": "/ˌiːkəˈnɑːmɪk/",
+        "pos": "adj.",
+        "meaning_zh": "经济的",
+        "surface": "economic",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "incentive",
+        "cefr": "C1",
+        "ipa": "/ɪnˈsentɪv/",
+        "pos": "n.",
+        "meaning_zh": "激励",
+        "surface": "incentive",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "invest",
+        "cefr": "B1",
+        "ipa": "/ɪnˈvest/",
+        "pos": "v.",
+        "meaning_zh": "投入",
+        "surface": "invest",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "research",
+        "cefr": "B1",
+        "ipa": "/rɪˈsɜːrtʃ/",
+        "pos": "n.",
+        "meaning_zh": "研究",
+        "surface": "research",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "lemma": "experimental",
+        "cefr": "B2",
+        "ipa": "/ɪkˌsperɪˈmentəl/",
+        "pos": "adj.",
+        "meaning_zh": "试验性的",
+        "surface": "experimental",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "medicine",
+        "cefr": "A2",
+        "ipa": "/ˈmedɪsən/",
+        "pos": "n.",
+        "meaning_zh": "药物",
+        "surface": "medicines",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "promise",
+        "cefr": "B1",
+        "ipa": "/ˈprɑːmɪs/",
+        "pos": "n.",
+        "meaning_zh": "希望；前景",
+        "surface": "promise",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "government",
+        "cefr": "A2",
+        "ipa": "/ˈɡʌvərnmənt/",
+        "pos": "n.",
+        "meaning_zh": "政府",
+        "surface": "governments",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "fund",
+        "cefr": "B2",
+        "ipa": "/fʌnd/",
+        "pos": "v.",
+        "meaning_zh": "资助",
+        "surface": "funding",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "development",
+        "cefr": "B1",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "meaning_zh": "发展；研发",
+        "surface": "development",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "vaccine",
+        "cefr": "B2",
+        "ipa": "/vækˈsiːn/",
+        "pos": "n.",
+        "meaning_zh": "疫苗",
+        "surface": "vaccine",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "lemma": "widespread",
+        "cefr": "B2",
+        "ipa": "/ˈwaɪdspred/",
+        "pos": "adj.",
+        "meaning_zh": "广泛的",
+        "surface": "widespread",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "effective",
+        "cefr": "B1",
+        "ipa": "/ɪˈfektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有效的",
+        "surface": "effective",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "solution",
+        "cefr": "A2",
+        "ipa": "/səˈluːʃən/",
+        "pos": "n.",
+        "meaning_zh": "解决方案",
+        "surface": "solutions",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "isolation",
+        "cefr": "B2",
+        "ipa": "/ˌaɪsəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "隔离",
+        "surface": "isolation",
+        "cue_ids": [
+          "cue_00077"
+        ]
+      },
+      {
+        "lemma": "information",
+        "cefr": "A1",
+        "ipa": "/ˌɪnfərˈmeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "信息",
+        "surface": "information",
+        "cue_ids": [
+          "cue_00079"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "in the summer of",
+        "school_level": "小学",
+        "surface": "In the summer of 1976",
+        "explanation_zh": "在某年夏天。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "a mysterious epidemic",
+        "school_level": "高中",
+        "surface": "a mysterious epidemic",
+        "explanation_zh": "一种当时原因未明的疫情。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "the majority of",
+        "school_level": "高中",
+        "surface": "the majority of",
+        "explanation_zh": "大多数。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "expression": "medical researchers",
+        "school_level": "初中",
+        "surface": "Medical researchers",
+        "explanation_zh": "医学研究人员。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "expression": "be the culprit",
+        "school_level": "拓展",
+        "surface": "to be the culprit",
+        "explanation_zh": "是某事的原因。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "an entirely new",
+        "school_level": "高中",
+        "surface": "an entirely new pathogen",
+        "explanation_zh": "全新的，描述当时科研发现。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "expression": "name after",
+        "school_level": "初中",
+        "surface": "named after",
+        "explanation_zh": "以……命名。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "expression": "a severe type of",
+        "school_level": "高中",
+        "surface": "a severe type of",
+        "explanation_zh": "一种严重类型。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "immune system",
+        "school_level": "高中",
+        "surface": "immune system",
+        "explanation_zh": "免疫系统。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "initial symptoms",
+        "school_level": "高中",
+        "surface": "initial symptoms",
+        "explanation_zh": "初期症状，不能自行诊断。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "sore throat",
+        "school_level": "初中",
+        "surface": "sore throat",
+        "explanation_zh": "喉咙痛。",
+        "cue_ids": [
+          "cue_00016"
+        ]
+      },
+      {
+        "expression": "resemble a typical",
+        "school_level": "高中",
+        "surface": "resemble those of a typical flu",
+        "explanation_zh": "类似典型流感表现，需专业鉴别。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "vital organs",
+        "school_level": "高中",
+        "surface": "vital organs",
+        "explanation_zh": "重要器官。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "lose function",
+        "school_level": "高中",
+        "surface": "lose function",
+        "explanation_zh": "丧失功能。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "immune system overload",
+        "school_level": "拓展",
+        "surface": "immune system overload",
+        "explanation_zh": "免疫反应失调的比喻性描述。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "known as",
+        "school_level": "高中",
+        "surface": "known as a cytokine storm",
+        "explanation_zh": "被称为，原文是简化机制。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "fluid loss",
+        "school_level": "高中",
+        "surface": "fluid loss",
+        "explanation_zh": "体液流失。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "resulting complications",
+        "school_level": "高中",
+        "surface": "resulting complications",
+        "explanation_zh": "由此发生的并发症。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "proper care",
+        "school_level": "初中",
+        "surface": "proper care",
+        "explanation_zh": "恰当的护理，具体由医护负责。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "expression": "reduce mortality",
+        "school_level": "高中",
+        "surface": "reduce  mortality rates",
+        "explanation_zh": "降低病死率。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "expression": "several factors",
+        "school_level": "初中",
+        "surface": "several factors",
+        "explanation_zh": "若干因素。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "disease severity",
+        "school_level": "拓展",
+        "surface": "disease's severity",
+        "explanation_zh": "疾病严重程度。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "expression": "be unlikely to",
+        "school_level": "高中",
+        "surface": "is unlikely to",
+        "explanation_zh": "不太可能。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "begin to show",
+        "school_level": "初中",
+        "surface": "begun to show symptoms",
+        "explanation_zh": "开始出现症状。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "expression": "theoretically possible",
+        "school_level": "拓展",
+        "surface": "theoretically possible",
+        "explanation_zh": "理论上可能，不等于已有确证。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "expression": "virtually all",
+        "school_level": "高中",
+        "surface": "virtually all",
+        "explanation_zh": "几乎全部。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "expression": "medical workers",
+        "school_level": "初中",
+        "surface": "medical workers",
+        "explanation_zh": "医疗工作者。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "expression": "friends or relatives",
+        "school_level": "小学",
+        "surface": "friends or relatives",
+        "explanation_zh": "朋友或亲属。",
+        "cue_ids": [
+          "cue_00054"
+        ]
+      },
+      {
+        "expression": "despite its effects",
+        "school_level": "高中",
+        "surface": "despite its horrifying effects",
+        "explanation_zh": "尽管其影响严重。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "more common infections",
+        "school_level": "初中",
+        "surface": "more common infections",
+        "explanation_zh": "更常见的感染。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "expression": "contain an outbreak",
+        "school_level": "高中",
+        "surface": "outbreak has been contained",
+        "explanation_zh": "控制疫情，属公共卫生目标。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "undoubtedly a good thing",
+        "school_level": "高中",
+        "surface": "undoubtedly a good thing",
+        "explanation_zh": "无疑是一件好事。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "expression": "make something difficult",
+        "school_level": "初中",
+        "surface": "makes Ebola difficult to study",
+        "explanation_zh": "使某事难做。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "remain unknown",
+        "school_level": "高中",
+        "surface": "remains unknown",
+        "explanation_zh": "仍不明确。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "suffer from",
+        "school_level": "初中",
+        "surface": "suffer from poor infrastructure",
+        "explanation_zh": "受到……困扰。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "poor infrastructure",
+        "school_level": "高中",
+        "surface": "poor infrastructure",
+        "explanation_zh": "基础设施不足。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "combined with",
+        "school_level": "高中",
+        "surface": "combined with",
+        "explanation_zh": "加上；结合。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "economic incentive",
+        "school_level": "拓展",
+        "surface": "economic incentive",
+        "explanation_zh": "经济激励。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "invest in research",
+        "school_level": "高中",
+        "surface": "invest in research",
+        "explanation_zh": "投入研究。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "show promise",
+        "school_level": "高中",
+        "surface": "shown promise",
+        "explanation_zh": "显示前景，需区分试验与获批。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "expression": "fund development",
+        "school_level": "高中",
+        "surface": "funding development",
+        "explanation_zh": "资助研发。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "expression": "development of a vaccine",
+        "school_level": "高中",
+        "surface": "development of a vaccine",
+        "explanation_zh": "疫苗研发。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "expression": "as of",
+        "school_level": "高中",
+        "surface": "as of 2014",
+        "explanation_zh": "截至某一时点。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "expression": "effective solutions to",
+        "school_level": "高中",
+        "surface": "effective  solutions to",
+        "explanation_zh": "应对……的有效办法。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "in引出年份季节",
+        "school_level": "小学",
+        "surface": "In the summer of 1976",
+        "explanation_zh": "表示时间。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "一般过去时",
+        "school_level": "小学",
+        "surface": "suddenly struck",
+        "explanation_zh": "叙述过去事件。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "the majority of复数名词",
+        "school_level": "初中",
+        "surface": "the majority of its victims",
+        "explanation_zh": "表示大多数。",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "point_name": "过去式suspected",
+        "school_level": "初中",
+        "surface": "researchers suspected",
+        "explanation_zh": "描述当时推测。",
+        "cue_ids": [
+          "cue_00004"
+        ]
+      },
+      {
+        "point_name": "suspect宾语不定式",
+        "school_level": "高中",
+        "surface": "to be the culprit",
+        "explanation_zh": "不定式作宾语补足语。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "what主语从句",
+        "school_level": "高中",
+        "surface": "what they saw",
+        "explanation_zh": "what从句整体作主语。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "entirely修饰形容词",
+        "school_level": "初中",
+        "surface": "entirely new",
+        "explanation_zh": "副词修饰形容词。",
+        "cue_ids": [
+          "cue_00006"
+        ]
+      },
+      {
+        "point_name": "which非限制性定语从句",
+        "school_level": "高中",
+        "surface": "which would be named",
+        "explanation_zh": "which补充说明病毒。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "过去将来时被动",
+        "school_level": "高中",
+        "surface": "would be named",
+        "explanation_zh": "would be+过去分词。",
+        "cue_ids": [
+          "cue_00007"
+        ]
+      },
+      {
+        "point_name": "like介词表示类比",
+        "school_level": "小学",
+        "surface": "Like yellow fever or dengue",
+        "explanation_zh": "like后接名词表示类似。",
+        "cue_ids": [
+          "cue_00008"
+        ]
+      },
+      {
+        "point_name": "过去分词后置定语",
+        "school_level": "高中",
+        "surface": "disease caused by",
+        "explanation_zh": "caused修饰disease。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "of表示类别",
+        "school_level": "初中",
+        "surface": "type of hemorrhagic fever",
+        "explanation_zh": "of说明类别。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "begin by doing",
+        "school_level": "初中",
+        "surface": "begins by attacking",
+        "explanation_zh": "by doing说明原文过程，疾病并非完全依此简化机制。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "its形容词性物主代词",
+        "school_level": "小学",
+        "surface": "its responses",
+        "explanation_zh": "表示所属。",
+        "cue_ids": [
+          "cue_00011"
+        ]
+      },
+      {
+        "point_name": "like举例",
+        "school_level": "初中",
+        "surface": "symptoms like high temperature",
+        "explanation_zh": "like引出例子。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "those代替前文复数名词",
+        "school_level": "高中",
+        "surface": "those of a typical flu",
+        "explanation_zh": "those指症状。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "but连接转折",
+        "school_level": "小学",
+        "surface": "but quickly escalate",
+        "explanation_zh": "but表示转折。",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "point_name": "as引导时间从句",
+        "school_level": "高中",
+        "surface": "as the virus spreads",
+        "explanation_zh": "as在这里表示随过程发生。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "and连接并列名词",
+        "school_level": "小学",
+        "surface": "the lymph nodes  and vital organs",
+        "explanation_zh": "连接两个名词短语。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "such as举例",
+        "school_level": "小学",
+        "surface": "such as kidneys and liver",
+        "explanation_zh": "例如。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "现在分词作结果状语",
+        "school_level": "高中",
+        "surface": "causing them to lose function",
+        "explanation_zh": "说明原片所述结果；医学解读见校订。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "itself强调",
+        "school_level": "初中",
+        "surface": "the virus itself",
+        "explanation_zh": "强调名词本身。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "instead篇章衔接",
+        "school_level": "初中",
+        "surface": "Instead",
+        "explanation_zh": "引出替代说明。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "known as分词短语",
+        "school_level": "高中",
+        "surface": "known as a cytokine storm",
+        "explanation_zh": "修饰前文描述。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "that引导定语从句",
+        "school_level": "高中",
+        "surface": "that damages blood vessels",
+        "explanation_zh": "that修饰responses，原片机制概括过强。",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "point_name": "resulting分词修饰名词",
+        "school_level": "高中",
+        "surface": "resulting complications",
+        "explanation_zh": "resulting作前置定语。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "can be+形容词",
+        "school_level": "初中",
+        "surface": "can be fatal",
+        "explanation_zh": "can表示可能性，原片时间非固定。",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "point_name": "though让步",
+        "school_level": "高中",
+        "surface": "though proper care",
+        "explanation_zh": "though引出让步。",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "point_name": "significantly修饰动词",
+        "school_level": "高中",
+        "surface": "significantly reduce",
+        "explanation_zh": "副词修饰reduce。",
+        "cue_ids": [
+          "cue_00032"
+        ]
+      },
+      {
+        "point_name": "fortunately句首副词",
+        "school_level": "初中",
+        "surface": "Fortunately",
+        "explanation_zh": "引出说话者评价。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "while引导让步从句",
+        "school_level": "高中",
+        "surface": "while Ebola is highly virulent",
+        "explanation_zh": "while表示虽然。",
+        "cue_ids": [
+          "cue_00033"
+        ]
+      },
+      {
+        "point_name": "several修饰复数名词",
+        "school_level": "小学",
+        "surface": "several factors",
+        "explanation_zh": "several接可数名词复数。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "名词所有格",
+        "school_level": "初中",
+        "surface": "disease's severity",
+        "explanation_zh": "所有格修饰名词。",
+        "cue_ids": [
+          "cue_00045"
+        ]
+      },
+      {
+        "point_name": "even副词强调",
+        "school_level": "初中",
+        "surface": "even an infected person",
+        "explanation_zh": "even强调某种情况。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "until引导时间从句",
+        "school_level": "初中",
+        "surface": "until they have begun",
+        "explanation_zh": "until表示直到。",
+        "cue_ids": [
+          "cue_00048"
+        ]
+      },
+      {
+        "point_name": "理论副词修饰形容词",
+        "school_level": "高中",
+        "surface": "theoretically possible",
+        "explanation_zh": "theoretically限定可能性，不等于实际证据。",
+        "cue_ids": [
+          "cue_00050"
+        ]
+      },
+      {
+        "point_name": "virtually修饰all",
+        "school_level": "高中",
+        "surface": "virtually all known cases",
+        "explanation_zh": "几乎所有。",
+        "cue_ids": [
+          "cue_00051"
+        ]
+      },
+      {
+        "point_name": "with复合结构",
+        "school_level": "高中",
+        "surface": "with the greatest risk  posed",
+        "explanation_zh": "with+名词+过去分词表示伴随信息。",
+        "cue_ids": [
+          "cue_00053"
+        ]
+      },
+      {
+        "point_name": "despite介词",
+        "school_level": "高中",
+        "surface": "despite its horrifying effects",
+        "explanation_zh": "despite后接名词短语。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "比较级far less",
+        "school_level": "高中",
+        "surface": "far less deadly overall",
+        "explanation_zh": "far修饰比较级，比较应注意统计口径。",
+        "cue_ids": [
+          "cue_00056"
+        ]
+      },
+      {
+        "point_name": "once引导时间状语",
+        "school_level": "高中",
+        "surface": "Once an outbreak has been contained",
+        "explanation_zh": "once表示在某条件满足后。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "现在完成时被动",
+        "school_level": "高中",
+        "surface": "has been contained",
+        "explanation_zh": "has been+过去分词。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "一般现在时否定",
+        "school_level": "小学",
+        "surface": "does not exist",
+        "explanation_zh": "does not+原形；原句绝对化表达需校订。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "point_name": "while表示让步",
+        "school_level": "高中",
+        "surface": "while this is undoubtedly a good thing",
+        "explanation_zh": "虽然，连接让步内容。",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "point_name": "make+宾语+形容词",
+        "school_level": "高中",
+        "surface": "makes Ebola difficult",
+        "explanation_zh": "使……困难。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "point_name": "believe+宾语+不定式",
+        "school_level": "高中",
+        "surface": "believe fruit bats  to be",
+        "explanation_zh": "表达科学推断。",
+        "cue_ids": [
+          "cue_00065"
+        ]
+      },
+      {
+        "point_name": "how名词性从句",
+        "school_level": "高中",
+        "surface": "how it is transmitted to humans remains unknown",
+        "explanation_zh": "how从句整体作主语，表示未解问题。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "remain系动词",
+        "school_level": "初中",
+        "surface": "remains unknown",
+        "explanation_zh": "remain+形容词。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "where定语从句",
+        "school_level": "高中",
+        "surface": "where Ebola outbreaks occur",
+        "explanation_zh": "where修饰countries。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "poor形容词修饰名词",
+        "school_level": "小学",
+        "surface": "poor infrastructure",
+        "explanation_zh": "形容词放在名词前。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "of表示所属",
+        "school_level": "初中",
+        "surface": "poverty of these regions",
+        "explanation_zh": "说明特定地区。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "combined with分词短语",
+        "school_level": "高中",
+        "surface": "combined with the relatively low amount",
+        "explanation_zh": "补充说明并列因素。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "point_name": "there be结构",
+        "school_level": "初中",
+        "surface": "there is little economic incentive",
+        "explanation_zh": "there is表示存在。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "for sb to do",
+        "school_level": "高中",
+        "surface": "for drug companies to invest",
+        "explanation_zh": "for引出不定式逻辑主语。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "some限定可数名词复数",
+        "school_level": "小学",
+        "surface": "some experimental medicines",
+        "explanation_zh": "some表示一些。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "现在完成时",
+        "school_level": "初中",
+        "surface": "have shown promise",
+        "explanation_zh": "have+过去分词。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "现在进行时复数",
+        "school_level": "初中",
+        "surface": "are funding development",
+        "explanation_zh": "are+动词ing。",
+        "cue_ids": [
+          "cue_00074"
+        ]
+      },
+      {
+        "point_name": "as of时间界限",
+        "school_level": "高中",
+        "surface": "as of 2014",
+        "explanation_zh": "截至某时，不能当成现在。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "the only+形容词和名词",
+        "school_level": "初中",
+        "surface": "the only widespread and effective",
+        "explanation_zh": "only限定范围；原文2014观点需更新。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "point_name": "并列列举末项",
+        "school_level": "小学",
+        "surface": "and information",
+        "explanation_zh": "and连接列举末项。",
+        "cue_ids": [
+          "cue_00079"
+        ]
+      }
+    ]
+  }
+}
