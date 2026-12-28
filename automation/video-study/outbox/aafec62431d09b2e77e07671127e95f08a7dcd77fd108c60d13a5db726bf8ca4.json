@@ -1,0 +1,3632 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "authorized": true,
+  "task_id": "aafec62431d09b2e77e07671127e95f08a7dcd77fd108c60d13a5db726bf8ca4",
+  "course_id": "vs-bili-bv1gf4y1y7wc-p855",
+  "source_sha256": "bbdf8b0a360860a67f12df237f93fbdf70651760eceb47c0f55e9321b3ed573a",
+  "source_manifest": {
+    "schemaVersion": 1,
+    "kind": "video_study_source",
+    "task_id": "aafec62431d09b2e77e07671127e95f08a7dcd77fd108c60d13a5db726bf8ca4",
+    "authorized": true,
+    "meta": {
+      "course_id": "vs-bili-bv1gf4y1y7wc-p855",
+      "title_zh": "认识阿片类药物使用障碍与公共卫生（高中及成人拓展）",
+      "title_en": "What causes opioid addiction, and why is it so tough to combat",
+      "category": "知识科普",
+      "cefr_hint": "B2",
+      "cover_url": "",
+      "duration_seconds": 503,
+      "video": {
+        "type": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Gf4y1y7wc/?p=855",
+        "bvid": "BV1Gf4y1y7wc",
+        "p": 855
+      }
+    },
+    "tracks": {
+      "en": {
+        "url": "https://u.pone.rs/umqazume.json",
+        "sha256": "eaed568b4767d5997efa38b9551032a0faab9bb736fe132b6632eadadc384b92",
+        "count": 129
+      },
+      "zh": {
+        "url": "https://u.pone.rs/ukoccrtd.json",
+        "sha256": "11dbd9b1227b016cf08a2d3569626dc33c158d65effdf6663ff0a5ea93ba35de",
+        "count": 130
+      }
+    }
+  },
+  "catalog_metadata": {
+    "featured": false,
+    "sort_order": 0
+  },
+  "cefr": "B2",
+  "title_zh": "认识阿片类药物使用障碍与公共卫生（高中及成人拓展）",
+  "title_en": "What causes opioid addiction, and why is it so tough to combat",
+  "series_id": "bili-bv1gf4y1y7wc",
+  "series_title_zh": "TED-Ed",
+  "series_title_en": "TED-Ed",
+  "episode_number": 855,
+  "grammar_reference_version": 1,
+  "reviewNotes": "授权RAR原英轨与译者署名、原绝对双轨保留。本课标为高中/成人公共卫生与健康素养，不适低龄启蒙。原2020内容多处过时简化；中文可见注明历史用药叙述不是鼓励，阿片类包含天然、半合成与合成品种，受体及耐受机制非单一，耐受/身体依赖不等于使用障碍，不指导调量或突然停药；戒断及复用风险必须由医护评估，疑似过量应联系当地急救服务。更新2022–2025美国死亡率下降趋势（CDC最终统计2025不等于2020叙述）、服务可及性、药物治疗证据、2022废除特定丁丙诺啡DATA豁免，其他规定仍需遵守、2023 MATE培训，非单独解毒。只教公共卫生、求助、普通语言和科学批判阅读，避免提取药物获得、摄取、加剂量、致效或危险组合原句为教学或练习。权威依据 https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-diagnosis.html https://www.cdc.gov/nchs/products/databriefs/db580.htm https://www.samhsa.gov/substance-use/treatment/resources/mat-act https://www.samhsa.gov/substance-use/treatment/resources/mat-act/training-requirements https://www.samhsa.gov/substance-use/treatment/opioid-treatment-program/42-cfr-part-8/faqs 。",
+  "words": [
+    {
+      "lemma": "community",
+      "cefr": "A2",
+      "ipa": "/kəˈmjuːnəti/",
+      "pos": "n.",
+      "meaning_zh": "群体",
+      "surface": "community",
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "id": "w01",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00023"
+    },
+    {
+      "lemma": "crisis",
+      "cefr": "B1",
+      "ipa": "/ˈkraɪsɪs/",
+      "pos": "n.",
+      "meaning_zh": "危机",
+      "surface": "crisis",
+      "cue_ids": [
+        "cue_00025"
+      ],
+      "id": "w02",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00025"
+    },
+    {
+      "lemma": "tolerance",
+      "cefr": "B2",
+      "ipa": "/ˈtɑːlərəns/",
+      "pos": "n.",
+      "meaning_zh": "耐受性",
+      "surface": "tolerance",
+      "cue_ids": [
+        "cue_00047"
+      ],
+      "id": "w03",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00047"
+    },
+    {
+      "lemma": "dependence",
+      "cefr": "B2",
+      "ipa": "/dɪˈpendəns/",
+      "pos": "n.",
+      "meaning_zh": "依赖",
+      "surface": "dependence",
+      "cue_ids": [
+        "cue_00052"
+      ],
+      "id": "w04",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00052"
+    },
+    {
+      "lemma": "treatment",
+      "cefr": "B1",
+      "ipa": "/ˈtriːtmənt/",
+      "pos": "n.",
+      "meaning_zh": "治疗",
+      "surface": "treatment",
+      "cue_ids": [
+        "cue_00107"
+      ],
+      "id": "w05",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00107"
+    },
+    {
+      "lemma": "affordable",
+      "cefr": "B1",
+      "ipa": "/əˈfɔːrdəbəl/",
+      "pos": "adj.",
+      "meaning_zh": "负担得起的",
+      "surface": "affordable",
+      "cue_ids": [
+        "cue_00105"
+      ],
+      "id": "w06",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00105"
+    },
+    {
+      "lemma": "resource",
+      "cefr": "B1",
+      "ipa": "/ˈriːsɔːrs/",
+      "pos": "n.",
+      "meaning_zh": "资源",
+      "surface": "resources",
+      "cue_ids": [
+        "cue_00124"
+      ],
+      "id": "w07",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00124"
+    },
+    {
+      "lemma": "regulation",
+      "cefr": "B2",
+      "ipa": "/ˌreɡjəˈleɪʃən/",
+      "pos": "n.",
+      "meaning_zh": "监管",
+      "surface": "regulation",
+      "cue_ids": [
+        "cue_00093"
+      ],
+      "id": "w08",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00093"
+    },
+    {
+      "lemma": "symptom",
+      "cefr": "B2",
+      "ipa": "/ˈsɪmptəm/",
+      "pos": "n.",
+      "meaning_zh": "症状",
+      "surface": "symptoms",
+      "cue_ids": [
+        "cue_00068"
+      ],
+      "id": "w09",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00068"
+    },
+    {
+      "lemma": "obstacle",
+      "cefr": "B2",
+      "ipa": "/ˈɑːbstəkəl/",
+      "pos": "n.",
+      "meaning_zh": "障碍",
+      "surface": "obstacles",
+      "cue_ids": [
+        "cue_00110"
+      ],
+      "id": "w10",
+      "type": "word",
+      "frequency": "unknown",
+      "primary_cue_id": "cue_00110"
+    }
+  ],
+  "grammar": [
+    {
+      "point_id": "L1-09",
+      "point_name": "情态动词Can",
+      "curriculum_point_id": "L1-09",
+      "curriculum_point_name": "情态动词Can",
+      "explanation_zh": "can表示可能。",
+      "cue_ids": [
+        "cue_00078"
+      ]
+    },
+    {
+      "point_id": "L3-14",
+      "point_name": "被动语态",
+      "curriculum_point_id": "L3-14",
+      "curriculum_point_name": "被动语态",
+      "explanation_zh": "be加过去分词构成被动。",
+      "cue_ids": [
+        "cue_00062"
+      ]
+    },
+    {
+      "point_id": "L3-12",
+      "point_name": "现在完成时",
+      "curriculum_point_id": "L3-12",
+      "curriculum_point_name": "现在完成时",
+      "explanation_zh": "have加过去分词描述历史至某时间的变化。",
+      "cue_ids": [
+        "cue_00081",
+        "cue_00082"
+      ]
+    },
+    {
+      "point_id": "L3-19",
+      "point_name": "宾语从句",
+      "curriculum_point_id": "L3-19",
+      "curriculum_point_name": "宾语从句",
+      "explanation_zh": "why引出宾语从句。",
+      "cue_ids": [
+        "cue_00026"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "type": "matching",
+      "prompt": "将本课四个词语与中文释义配对。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "词条来自本课字幕。",
+      "word_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "cue_ids": [],
+      "grammar_point_ids": [],
+      "pairs": [
+        {
+          "id": "p1",
+          "word_id": "w01",
+          "en": "community",
+          "zh": "群体"
+        },
+        {
+          "id": "p2",
+          "word_id": "w02",
+          "en": "crisis",
+          "zh": "危机"
+        },
+        {
+          "id": "p3",
+          "word_id": "w03",
+          "en": "tolerance",
+          "zh": "耐受性"
+        },
+        {
+          "id": "p4",
+          "word_id": "w04",
+          "en": "dependence",
+          "zh": "依赖"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "meaning_mcq",
+      "prompt": "“in serious cases” 的含义？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在一般情况下"
+        },
+        {
+          "id": "B",
+          "text": "在严重的情况下"
+        },
+        {
+          "id": "C",
+          "text": "在很久之前"
+        },
+        {
+          "id": "D",
+          "text": "在研究中"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "in serious cases用于说明严重情形。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00071"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q03",
+      "type": "audio_meaning_mcq",
+      "prompt": "听词选中文含义。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有风险的"
+        },
+        {
+          "id": "B",
+          "text": "持续的"
+        },
+        {
+          "id": "C",
+          "text": "负担得起的"
+        },
+        {
+          "id": "D",
+          "text": "紧急的"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "affordable指负担得起。",
+      "word_ids": [
+        "w06"
+      ],
+      "cue_ids": [
+        "cue_00105"
+      ],
+      "grammar_point_ids": [],
+      "audio_prompt": {
+        "type": "tts",
+        "text": "affordable",
+        "lang": "en-US"
+      }
+    },
+    {
+      "id": "q04",
+      "type": "meaning_mcq",
+      "prompt": "What does “downplay” mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To exaggerate a problem"
+        },
+        {
+          "id": "B",
+          "text": "To change a name"
+        },
+        {
+          "id": "C",
+          "text": "To give more support"
+        },
+        {
+          "id": "D",
+          "text": "To make something seem less serious"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "downplay表示淡化严重性。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00022"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q05",
+      "type": "video_cloze",
+      "prompt": "听第 1 段原声，选择听到的单词。",
+      "options": [
+        {
+          "id": "A",
+          "text": "options"
+        },
+        {
+          "id": "B",
+          "text": "objects"
+        },
+        {
+          "id": "C",
+          "text": "obstacles"
+        },
+        {
+          "id": "D",
+          "text": "outcomes"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "obstacles指障碍。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00110"
+      ],
+      "grammar_point_ids": [],
+      "blank": {
+        "sentence": "Opioid maintenance programs aim  to address some of these obstacles",
+        "answer": "obstacles",
+        "start_char": 58,
+        "end_char": 67
+      },
+      "clip": {
+        "start_ms": 420750,
+        "end_ms": 424730
+      }
+    },
+    {
+      "id": "q06",
+      "type": "sentence_cloze",
+      "prompt": "The balance ___ disrupted.",
+      "options": [
+        {
+          "id": "A",
+          "text": "is"
+        },
+        {
+          "id": "B",
+          "text": "are"
+        },
+        {
+          "id": "C",
+          "text": "were"
+        },
+        {
+          "id": "D",
+          "text": "have"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "单数主语的一般现在时被动。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00062"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q07",
+      "type": "grammar_mcq",
+      "prompt": "“why opioids are so addictive” 在原句中是什么结构？",
+      "options": [
+        {
+          "id": "A",
+          "text": "祈使句"
+        },
+        {
+          "id": "B",
+          "text": "宾语从句"
+        },
+        {
+          "id": "C",
+          "text": "并列主句"
+        },
+        {
+          "id": "D",
+          "text": "定语"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation_zh": "why引导understand后的宾语从句。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00026"
+      ],
+      "grammar_point_ids": [
+        "L3-19"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "meaning_mcq",
+      "prompt": "Which statement best distinguishes physical dependence from a use disorder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They always mean exactly the same thing."
+        },
+        {
+          "id": "B",
+          "text": "Dependence is proof of moral failure."
+        },
+        {
+          "id": "C",
+          "text": "They are related but not interchangeable, and diagnosis requires professional evaluation."
+        },
+        {
+          "id": "D",
+          "text": "Anyone who needs medical care should stop medication immediately."
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation_zh": "耐受和依赖不等同于使用障碍，专业评估很重要，不应自行停药。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00047",
+        "cue_00052",
+        "cue_00061",
+        "cue_00062"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q09",
+      "type": "meaning_mcq",
+      "prompt": "What is the most appropriate public health response to this problem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore patients with other health conditions."
+        },
+        {
+          "id": "B",
+          "text": "Rely only on punishment."
+        },
+        {
+          "id": "C",
+          "text": "Assume treatment is impossible."
+        },
+        {
+          "id": "D",
+          "text": "Improve access to evidence-based health services and support people seeking care."
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation_zh": "循证治疗、可及性与心理社会支持重要。遇疑似过量联系当地急救。",
+      "word_ids": [],
+      "cue_ids": [
+        "cue_00099",
+        "cue_00100",
+        "cue_00101",
+        "cue_00102",
+        "cue_00103",
+        "cue_00105",
+        "cue_00109",
+        "cue_00110",
+        "cue_00123",
+        "cue_00124"
+      ],
+      "grammar_point_ids": []
+    },
+    {
+      "id": "q10",
+      "type": "word_speaking",
+      "prompt": "跟读本课单词。",
+      "options": [],
+      "correct_option_ids": [],
+      "explanation_zh": "community表示群体、社区。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": [],
+      "target_text": "community",
+      "fallback_question_id": "q10-alt",
+      "audio_prompt": {
+        "type": "tts",
+        "text": "community",
+        "lang": "en-US"
+      }
+    }
+  ],
+  "quiz_fallbacks": [
+    {
+      "id": "q10-alt",
+      "type": "meaning_mcq",
+      "prompt": "community 是什么意思？",
+      "options": [
+        {
+          "id": "A",
+          "text": "群体"
+        },
+        {
+          "id": "B",
+          "text": "处方"
+        },
+        {
+          "id": "C",
+          "text": "风险"
+        },
+        {
+          "id": "D",
+          "text": "疾病"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation_zh": "community表示群体、社区。",
+      "word_ids": [
+        "w01"
+      ],
+      "cue_ids": [
+        "cue_00023"
+      ],
+      "grammar_point_ids": []
+    }
+  ],
+  "learning_v3": {
+    "version": 3,
+    "words": [
+      {
+        "lemma": "remedy",
+        "cefr": "B2",
+        "ipa": "/ˈremədi/",
+        "pos": "n.",
+        "meaning_zh": "治疗方法；历史药方",
+        "surface": "remedies",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "appear",
+        "cefr": "A2",
+        "ipa": "/əˈpɪr/",
+        "pos": "v.",
+        "meaning_zh": "出现",
+        "surface": "appear",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "lemma": "ancient",
+        "cefr": "A2",
+        "ipa": "/ˈeɪnʃənt/",
+        "pos": "adj.",
+        "meaning_zh": "古代的",
+        "surface": "Ancient",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "medical",
+        "cefr": "A2",
+        "ipa": "/ˈmedɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "医学的",
+        "surface": "medical",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "text",
+        "cefr": "A2",
+        "ipa": "/tekst/",
+        "pos": "n.",
+        "meaning_zh": "文献",
+        "surface": "texts",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "lemma": "Mediterranean",
+        "cefr": "B2",
+        "ipa": "/ˌmedɪtəˈreɪniən/",
+        "pos": "n.",
+        "meaning_zh": "地中海",
+        "surface": "Mediterranean",
+        "cue_ids": [
+          "cue_00003"
+        ]
+      },
+      {
+        "lemma": "civilization",
+        "cefr": "B2",
+        "ipa": "/ˌsɪvələˈzeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "文明",
+        "surface": "civilizations",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "lemma": "century",
+        "cefr": "A2",
+        "ipa": "/ˈsentʃəri/",
+        "pos": "n.",
+        "meaning_zh": "世纪",
+        "surface": "century",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "chemical",
+        "cefr": "B1",
+        "ipa": "/ˈkemɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "化学的",
+        "surface": "chemical",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "compound",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "pos": "n.",
+        "meaning_zh": "化合物",
+        "surface": "compounds",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "lemma": "identify",
+        "cefr": "B1",
+        "ipa": "/aɪˈdentɪfaɪ/",
+        "pos": "v.",
+        "meaning_zh": "鉴定",
+        "surface": "identified",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "isolate",
+        "cefr": "B2",
+        "ipa": "/ˈaɪsəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "分离",
+        "surface": "isolated",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "lemma": "company",
+        "cefr": "A1",
+        "ipa": "/ˈkʌmpəni/",
+        "pos": "n.",
+        "meaning_zh": "公司",
+        "surface": "companies",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "synthetic",
+        "cefr": "B2",
+        "ipa": "/sɪnˈθetɪk/",
+        "pos": "adj.",
+        "meaning_zh": "合成的",
+        "surface": "synthetic",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "substance",
+        "cefr": "B1",
+        "ipa": "/ˈsʌbstəns/",
+        "pos": "n.",
+        "meaning_zh": "物质",
+        "surface": "substances",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "lemma": "similar",
+        "cefr": "A2",
+        "ipa": "/ˈsɪmələr/",
+        "pos": "adj.",
+        "meaning_zh": "相似的",
+        "surface": "similar",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "lemma": "collectively",
+        "cefr": "C1",
+        "ipa": "/kəˈlektɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "统称地",
+        "surface": "collectively",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "opioid",
+        "cefr": "C1",
+        "ipa": "/ˈoʊpiɔɪd/",
+        "pos": "n.",
+        "meaning_zh": "阿片类药物",
+        "surface": "opioids",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "lemma": "natural",
+        "cefr": "A2",
+        "ipa": "/ˈnætʃərəl/",
+        "pos": "adj.",
+        "meaning_zh": "天然的",
+        "surface": "natural",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "legal",
+        "cefr": "B1",
+        "ipa": "/ˈliːɡəl/",
+        "pos": "adj.",
+        "meaning_zh": "合法的",
+        "surface": "legal",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "illicit",
+        "cefr": "C1",
+        "ipa": "/ɪˈlɪsɪt/",
+        "pos": "adj.",
+        "meaning_zh": "非法的",
+        "surface": "illicit",
+        "cue_ids": [
+          "cue_00018"
+        ]
+      },
+      {
+        "lemma": "effective",
+        "cefr": "B1",
+        "ipa": "/ɪˈfektɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有效的",
+        "surface": "effective",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "painkiller",
+        "cefr": "B1",
+        "ipa": "/ˈpeɪnˌkɪlər/",
+        "pos": "n.",
+        "meaning_zh": "止痛药",
+        "surface": "painkillers",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "addictive",
+        "cefr": "B2",
+        "ipa": "/əˈdɪktɪv/",
+        "pos": "adj.",
+        "meaning_zh": "易成瘾的",
+        "surface": "addictive",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "lemma": "pharmaceutical",
+        "cefr": "C1",
+        "ipa": "/ˌfɑːrməˈsuːtɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "制药的",
+        "surface": "pharmaceutical",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "market",
+        "cefr": "B1",
+        "ipa": "/ˈmɑːrkɪt/",
+        "pos": "v.",
+        "meaning_zh": "营销",
+        "surface": "market",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "aggressively",
+        "cefr": "B2",
+        "ipa": "/əˈɡresɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "大力地",
+        "surface": "aggressively",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "lemma": "actively",
+        "cefr": "B1",
+        "ipa": "/ˈæktɪvli/",
+        "pos": "adv.",
+        "meaning_zh": "积极地",
+        "surface": "actively",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "downplay",
+        "cefr": "C1",
+        "ipa": "/ˌdaʊnˈpleɪ/",
+        "pos": "v.",
+        "meaning_zh": "淡化",
+        "surface": "downplaying",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "potential",
+        "cefr": "B1",
+        "ipa": "/pəˈtenʃəl/",
+        "pos": "n.",
+        "meaning_zh": "潜力；可能性",
+        "surface": "potential",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "lemma": "community",
+        "cefr": "A2",
+        "ipa": "/kəˈmjuːnəti/",
+        "pos": "n.",
+        "meaning_zh": "群体",
+        "surface": "community",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "public",
+        "cefr": "A2",
+        "ipa": "/ˈpʌblɪk/",
+        "pos": "n.",
+        "meaning_zh": "公众",
+        "surface": "public",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "lemma": "prescription",
+        "cefr": "B2",
+        "ipa": "/prɪˈskrɪpʃən/",
+        "pos": "n.",
+        "meaning_zh": "处方",
+        "surface": "prescriptions",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "skyrocket",
+        "cefr": "C1",
+        "ipa": "/ˈskaɪrɑːkɪt/",
+        "pos": "v.",
+        "meaning_zh": "猛增",
+        "surface": "skyrocketed",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "lemma": "addiction",
+        "cefr": "B2",
+        "ipa": "/əˈdɪkʃən/",
+        "pos": "n.",
+        "meaning_zh": "成瘾",
+        "surface": "addiction",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "crisis",
+        "cefr": "B1",
+        "ipa": "/ˈkraɪsɪs/",
+        "pos": "n.",
+        "meaning_zh": "危机",
+        "surface": "crisis",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "continue",
+        "cefr": "A2",
+        "ipa": "/kənˈtɪnjuː/",
+        "pos": "v.",
+        "meaning_zh": "持续",
+        "surface": "continues",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "lemma": "understand",
+        "cefr": "A1",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "v.",
+        "meaning_zh": "理解",
+        "surface": "understand",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "lemma": "affect",
+        "cefr": "B1",
+        "ipa": "/əˈfekt/",
+        "pos": "v.",
+        "meaning_zh": "影响",
+        "surface": "affect",
+        "cue_ids": [
+          "cue_00027"
+        ]
+      },
+      {
+        "lemma": "slightly",
+        "cefr": "B1",
+        "ipa": "/ˈslaɪtli/",
+        "pos": "adv.",
+        "meaning_zh": "稍微",
+        "surface": "slightly",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "chemistry",
+        "cefr": "B1",
+        "ipa": "/ˈkemɪstri/",
+        "pos": "n.",
+        "meaning_zh": "化学性质",
+        "surface": "chemistry",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "lemma": "system",
+        "cefr": "A2",
+        "ipa": "/ˈsɪstəm/",
+        "pos": "n.",
+        "meaning_zh": "系统",
+        "surface": "system",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "receptor",
+        "cefr": "C1",
+        "ipa": "/rɪˈseptər/",
+        "pos": "n.",
+        "meaning_zh": "受体",
+        "surface": "receptors",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "brain",
+        "cefr": "A2",
+        "ipa": "/breɪn/",
+        "pos": "n.",
+        "meaning_zh": "大脑",
+        "surface": "brain",
+        "cue_ids": [
+          "cue_00030"
+        ]
+      },
+      {
+        "lemma": "endorphin",
+        "cefr": "C1",
+        "ipa": "/enˈdɔːrfɪn/",
+        "pos": "n.",
+        "meaning_zh": "内啡肽",
+        "surface": "endorphins",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "temper",
+        "cefr": "C1",
+        "ipa": "/ˈtempər/",
+        "pos": "v.",
+        "meaning_zh": "缓和",
+        "surface": "temper",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "signal",
+        "cefr": "B1",
+        "ipa": "/ˈsɪɡnəl/",
+        "pos": "n.",
+        "meaning_zh": "信号",
+        "surface": "signals",
+        "cue_ids": [
+          "cue_00031"
+        ]
+      },
+      {
+        "lemma": "influence",
+        "cefr": "B1",
+        "ipa": "/ˈɪnfluəns/",
+        "pos": "v.",
+        "meaning_zh": "影响",
+        "surface": "influence",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "mood",
+        "cefr": "A2",
+        "ipa": "/muːd/",
+        "pos": "n.",
+        "meaning_zh": "情绪",
+        "surface": "mood",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "bodily",
+        "cefr": "B2",
+        "ipa": "/ˈbɑːdɪli/",
+        "pos": "adj.",
+        "meaning_zh": "身体的",
+        "surface": "bodily",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "function",
+        "cefr": "B1",
+        "ipa": "/ˈfʌŋkʃən/",
+        "pos": "n.",
+        "meaning_zh": "功能",
+        "surface": "functions",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "lemma": "durability",
+        "cefr": "C1",
+        "ipa": "/ˌdʊrəˈbɪləti/",
+        "pos": "n.",
+        "meaning_zh": "持久性",
+        "surface": "durability",
+        "cue_ids": [
+          "cue_00035"
+        ]
+      },
+      {
+        "lemma": "pronounced",
+        "cefr": "C1",
+        "ipa": "/prəˈnaʊnst/",
+        "pos": "adj.",
+        "meaning_zh": "明显的",
+        "surface": "pronounced",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "widespread",
+        "cefr": "B2",
+        "ipa": "/ˈwaɪdspred/",
+        "pos": "adj.",
+        "meaning_zh": "广泛的",
+        "surface": "widespread",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "lemma": "molecule",
+        "cefr": "B2",
+        "ipa": "/ˈmɑːlɪkjuːl/",
+        "pos": "n.",
+        "meaning_zh": "分子",
+        "surface": "molecules",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "lemma": "wakefulness",
+        "cefr": "C1",
+        "ipa": "/ˈweɪkfʊlnəs/",
+        "pos": "n.",
+        "meaning_zh": "清醒状态",
+        "surface": "wakefulness",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "breathing",
+        "cefr": "A2",
+        "ipa": "/ˈbriːðɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "呼吸",
+        "surface": "breathing",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "digestion",
+        "cefr": "B2",
+        "ipa": "/daɪˈdʒestʃən/",
+        "pos": "n.",
+        "meaning_zh": "消化",
+        "surface": "digestion",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "blood pressure",
+        "cefr": "B1",
+        "ipa": "/ˈblʌd preʃər/",
+        "pos": "n.",
+        "meaning_zh": "血压",
+        "surface": "blood pressure",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "lemma": "therapeutic",
+        "cefr": "C1",
+        "ipa": "/ˌθerəˈpjuːtɪk/",
+        "pos": "adj.",
+        "meaning_zh": "治疗的",
+        "surface": "therapeutic",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "side effect",
+        "cefr": "B2",
+        "ipa": "/ˈsaɪd ɪˌfekt/",
+        "pos": "n.",
+        "meaning_zh": "副作用",
+        "surface": "side effects",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "lemma": "constipation",
+        "cefr": "C1",
+        "ipa": "/ˌkɑːnstɪˈpeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "便秘",
+        "surface": "constipation",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "lemma": "consciousness",
+        "cefr": "B2",
+        "ipa": "/ˈkɑːnʃəsnəs/",
+        "pos": "n.",
+        "meaning_zh": "意识",
+        "surface": "consciousness",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "lemma": "develop",
+        "cefr": "A2",
+        "ipa": "/dɪˈveləp/",
+        "pos": "v.",
+        "meaning_zh": "形成；发展",
+        "surface": "develop",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "tolerance",
+        "cefr": "B2",
+        "ipa": "/ˈtɑːlərəns/",
+        "pos": "n.",
+        "meaning_zh": "耐受性",
+        "surface": "tolerance",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "lemma": "responsive",
+        "cefr": "B2",
+        "ipa": "/rɪˈspɑːnsɪv/",
+        "pos": "adj.",
+        "meaning_zh": "有反应的",
+        "surface": "responsive",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "lemma": "cycle",
+        "cefr": "B1",
+        "ipa": "/ˈsaɪkəl/",
+        "pos": "n.",
+        "meaning_zh": "循环",
+        "surface": "cycle",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "physical",
+        "cefr": "A2",
+        "ipa": "/ˈfɪzɪkəl/",
+        "pos": "adj.",
+        "meaning_zh": "身体的",
+        "surface": "physical",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "dependence",
+        "cefr": "B2",
+        "ipa": "/dɪˈpendəns/",
+        "pos": "n.",
+        "meaning_zh": "依赖",
+        "surface": "dependence",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "lemma": "impact",
+        "cefr": "B1",
+        "ipa": "/ɪmˈpækt/",
+        "pos": "v.",
+        "meaning_zh": "影响",
+        "surface": "impact",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "basic",
+        "cefr": "A2",
+        "ipa": "/ˈbeɪsɪk/",
+        "pos": "adj.",
+        "meaning_zh": "基本的",
+        "surface": "basic",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "lemma": "sensitivity",
+        "cefr": "B2",
+        "ipa": "/ˌsensəˈtɪvəti/",
+        "pos": "n.",
+        "meaning_zh": "敏感性",
+        "surface": "sensitivity",
+        "cue_ids": [
+          "cue_00058"
+        ]
+      },
+      {
+        "lemma": "normally",
+        "cefr": "A2",
+        "ipa": "/ˈnɔːrməli/",
+        "pos": "adv.",
+        "meaning_zh": "正常地",
+        "surface": "normally",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "lemma": "dependent",
+        "cefr": "B1",
+        "ipa": "/dɪˈpendənt/",
+        "pos": "adj.",
+        "meaning_zh": "依赖的",
+        "surface": "dependent",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "maintain",
+        "cefr": "B1",
+        "ipa": "/meɪnˈteɪn/",
+        "pos": "v.",
+        "meaning_zh": "维持",
+        "surface": "maintain",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "balance",
+        "cefr": "A2",
+        "ipa": "/ˈbæləns/",
+        "pos": "n.",
+        "meaning_zh": "平衡",
+        "surface": "balance",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "lemma": "abruptly",
+        "cefr": "C1",
+        "ipa": "/əˈbrʌptli/",
+        "pos": "adv.",
+        "meaning_zh": "突然地",
+        "surface": "abruptly",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "lemma": "disrupt",
+        "cefr": "B2",
+        "ipa": "/dɪsˈrʌpt/",
+        "pos": "v.",
+        "meaning_zh": "扰乱",
+        "surface": "disrupted",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "lemma": "cease",
+        "cefr": "B2",
+        "ipa": "/siːs/",
+        "pos": "v.",
+        "meaning_zh": "停止",
+        "surface": "ceasing",
+        "cue_ids": [
+          "cue_00063"
+        ]
+      },
+      {
+        "lemma": "long",
+        "cefr": "A1",
+        "ipa": "/lɔːŋ/",
+        "pos": "adj.",
+        "meaning_zh": "长的",
+        "surface": "longer",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "lemma": "period",
+        "cefr": "A2",
+        "ipa": "/ˈpɪriəd/",
+        "pos": "n.",
+        "meaning_zh": "时期",
+        "surface": "period",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "lemma": "sensitive",
+        "cefr": "B1",
+        "ipa": "/ˈsensətɪv/",
+        "pos": "adj.",
+        "meaning_zh": "敏感的",
+        "surface": "sensitive",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "lemma": "withdrawal",
+        "cefr": "C1",
+        "ipa": "/wɪðˈdrɔːəl/",
+        "pos": "n.",
+        "meaning_zh": "戒断",
+        "surface": "withdrawal",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "symptom",
+        "cefr": "B2",
+        "ipa": "/ˈsɪmptəm/",
+        "pos": "n.",
+        "meaning_zh": "症状",
+        "surface": "symptoms",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "lemma": "ache",
+        "cefr": "A2",
+        "ipa": "/eɪk/",
+        "pos": "n.",
+        "meaning_zh": "疼痛",
+        "surface": "aches",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "fever",
+        "cefr": "A2",
+        "ipa": "/ˈfiːvər/",
+        "pos": "n.",
+        "meaning_zh": "发热",
+        "surface": "fever",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "vomiting",
+        "cefr": "B2",
+        "ipa": "/ˈvɑːmɪtɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "呕吐",
+        "surface": "vomiting",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "lemma": "temporary",
+        "cefr": "B1",
+        "ipa": "/ˈtempəreri/",
+        "pos": "adj.",
+        "meaning_zh": "暂时的",
+        "surface": "temporary",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "debilitating",
+        "cefr": "C1",
+        "ipa": "/dɪˈbɪlɪteɪtɪŋ/",
+        "pos": "adj.",
+        "meaning_zh": "使人虚弱的",
+        "surface": "debilitating",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "lemma": "serious",
+        "cefr": "A2",
+        "ipa": "/ˈsɪriəs/",
+        "pos": "adj.",
+        "meaning_zh": "严重的",
+        "surface": "serious",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "ill",
+        "cefr": "A1",
+        "ipa": "/ɪl/",
+        "pos": "adj.",
+        "meaning_zh": "生病的",
+        "surface": "ill",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "lemma": "necessarily",
+        "cefr": "B1",
+        "ipa": "/ˌnesəˈserəli/",
+        "pos": "adv.",
+        "meaning_zh": "必然地",
+        "surface": "necessarily",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "lemma": "wage",
+        "cefr": "B1",
+        "ipa": "/weɪdʒ/",
+        "pos": "n.",
+        "meaning_zh": "工资",
+        "surface": "wages",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "risk",
+        "cefr": "A2",
+        "ipa": "/rɪsk/",
+        "pos": "v.",
+        "meaning_zh": "面临风险",
+        "surface": "risk",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "lemma": "care",
+        "cefr": "A1",
+        "ipa": "/ker/",
+        "pos": "n.",
+        "meaning_zh": "照顾",
+        "surface": "care",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "lemma": "particularly",
+        "cefr": "B1",
+        "ipa": "/pərˈtɪkjələrli/",
+        "pos": "adv.",
+        "meaning_zh": "特别地",
+        "surface": "particularly",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "overdose",
+        "cefr": "B2",
+        "ipa": "/ˈoʊvərdoʊs/",
+        "pos": "n.",
+        "meaning_zh": "药物过量",
+        "surface": "overdose",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "lemma": "lethal",
+        "cefr": "C1",
+        "ipa": "/ˈliːθəl/",
+        "pos": "adj.",
+        "meaning_zh": "致命的",
+        "surface": "lethal",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "lemma": "accidental",
+        "cefr": "B1",
+        "ipa": "/ˌæksɪˈdentəl/",
+        "pos": "adj.",
+        "meaning_zh": "意外的",
+        "surface": "accidental",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      },
+      {
+        "lemma": "exponentially",
+        "cefr": "C1",
+        "ipa": "/ˌekspəˈnenʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "呈指数式地（原片概括）",
+        "surface": "exponentially",
+        "cue_ids": [
+          "cue_00082"
+        ]
+      },
+      {
+        "lemma": "regulate",
+        "cefr": "B2",
+        "ipa": "/ˈreɡjəleɪt/",
+        "pos": "v.",
+        "meaning_zh": "监管",
+        "surface": "regulated",
+        "cue_ids": [
+          "cue_00084"
+        ]
+      },
+      {
+        "lemma": "case",
+        "cefr": "A2",
+        "ipa": "/keɪs/",
+        "pos": "n.",
+        "meaning_zh": "病例；案例",
+        "surface": "cases",
+        "cue_ids": [
+          "cue_00085"
+        ]
+      },
+      {
+        "lemma": "especially",
+        "cefr": "A2",
+        "ipa": "/ɪˈspeʃəli/",
+        "pos": "adv.",
+        "meaning_zh": "尤其",
+        "surface": "especially",
+        "cue_ids": [
+          "cue_00086"
+        ]
+      },
+      {
+        "lemma": "middle-aged",
+        "cefr": "B1",
+        "ipa": "/ˌmɪdəl ˈeɪdʒd/",
+        "pos": "adj.",
+        "meaning_zh": "中年的",
+        "surface": "middle-aged",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "lemma": "prescribe",
+        "cefr": "B2",
+        "ipa": "/prɪˈskraɪb/",
+        "pos": "v.",
+        "meaning_zh": "开处方",
+        "surface": "prescribed",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "lemma": "family member",
+        "cefr": "A2",
+        "ipa": "/ˈfæməli ˌmembər/",
+        "pos": "n.",
+        "meaning_zh": "家庭成员",
+        "surface": "family members",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "lemma": "regulation",
+        "cefr": "B2",
+        "ipa": "/ˌreɡjəˈleɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "监管",
+        "surface": "regulation",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "lemma": "reverse",
+        "cefr": "B2",
+        "ipa": "/rɪˈvɜːrs/",
+        "pos": "v.",
+        "meaning_zh": "扭转",
+        "surface": "reverse",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "lemma": "rate",
+        "cefr": "A2",
+        "ipa": "/reɪt/",
+        "pos": "n.",
+        "meaning_zh": "比率",
+        "surface": "rates",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "lemma": "defense",
+        "cefr": "B1",
+        "ipa": "/dɪˈfens/",
+        "pos": "n.",
+        "meaning_zh": "防护措施",
+        "surface": "defense",
+        "cue_ids": [
+          "cue_00095"
+        ]
+      },
+      {
+        "lemma": "naloxone",
+        "cefr": "C2",
+        "ipa": "/nəˈlɑːksoʊn/",
+        "pos": "n.",
+        "meaning_zh": "纳洛酮；过量急救药物（非用药指南）",
+        "surface": "naloxone",
+        "cue_ids": [
+          "cue_00095"
+        ]
+      },
+      {
+        "lemma": "stand-alone",
+        "cefr": "C1",
+        "ipa": "/ˈstænd əˌloʊn/",
+        "pos": "adj.",
+        "meaning_zh": "独立存在的",
+        "surface": "stand-alone",
+        "cue_ids": [
+          "cue_00099"
+        ]
+      },
+      {
+        "lemma": "illness",
+        "cefr": "A2",
+        "ipa": "/ˈɪlnəs/",
+        "pos": "n.",
+        "meaning_zh": "疾病",
+        "surface": "illness",
+        "cue_ids": [
+          "cue_00099"
+        ]
+      },
+      {
+        "lemma": "frequently",
+        "cefr": "B1",
+        "ipa": "/ˈfriːkwəntli/",
+        "pos": "adv.",
+        "meaning_zh": "常常",
+        "surface": "frequently",
+        "cue_ids": [
+          "cue_00100"
+        ]
+      },
+      {
+        "lemma": "struggle",
+        "cefr": "B1",
+        "ipa": "/ˈstrʌɡəl/",
+        "pos": "v.",
+        "meaning_zh": "艰难应对",
+        "surface": "struggling",
+        "cue_ids": [
+          "cue_00100"
+        ]
+      },
+      {
+        "lemma": "mental",
+        "cefr": "B1",
+        "ipa": "/ˈmentəl/",
+        "pos": "adj.",
+        "meaning_zh": "心理的",
+        "surface": "mental",
+        "cue_ids": [
+          "cue_00101"
+        ]
+      },
+      {
+        "lemma": "condition",
+        "cefr": "B1",
+        "ipa": "/kənˈdɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "健康状况",
+        "surface": "condition",
+        "cue_ids": [
+          "cue_00101"
+        ]
+      },
+      {
+        "lemma": "inpatient",
+        "cefr": "C1",
+        "ipa": "/ˈɪnpeɪʃənt/",
+        "pos": "adj.",
+        "meaning_zh": "住院的",
+        "surface": "inpatient",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "lemma": "outpatient",
+        "cefr": "C1",
+        "ipa": "/ˈaʊtpeɪʃənt/",
+        "pos": "adj.",
+        "meaning_zh": "门诊的",
+        "surface": "outpatient",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "lemma": "program",
+        "cefr": "A2",
+        "ipa": "/ˈproʊɡræm/",
+        "pos": "n.",
+        "meaning_zh": "项目",
+        "surface": "programs",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "lemma": "medication",
+        "cefr": "B2",
+        "ipa": "/ˌmedɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "药物治疗",
+        "surface": "medication",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "lemma": "service",
+        "cefr": "A2",
+        "ipa": "/ˈsɜːrvɪs/",
+        "pos": "n.",
+        "meaning_zh": "服务",
+        "surface": "services",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "lemma": "psychotherapy",
+        "cefr": "C1",
+        "ipa": "/ˌsaɪkoʊˈθerəpi/",
+        "pos": "n.",
+        "meaning_zh": "心理治疗",
+        "surface": "psychotherapy",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "lemma": "expensive",
+        "cefr": "A1",
+        "ipa": "/ɪkˈspensɪv/",
+        "pos": "adj.",
+        "meaning_zh": "昂贵的",
+        "surface": "expensive",
+        "cue_ids": [
+          "cue_00104"
+        ]
+      },
+      {
+        "lemma": "affordable",
+        "cefr": "B1",
+        "ipa": "/əˈfɔːrdəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "负担得起的",
+        "surface": "affordable",
+        "cue_ids": [
+          "cue_00105"
+        ]
+      },
+      {
+        "lemma": "option",
+        "cefr": "A2",
+        "ipa": "/ˈɑːpʃən/",
+        "pos": "n.",
+        "meaning_zh": "选择",
+        "surface": "options",
+        "cue_ids": [
+          "cue_00105"
+        ]
+      },
+      {
+        "lemma": "waiting list",
+        "cefr": "B1",
+        "ipa": "/ˈweɪtɪŋ lɪst/",
+        "pos": "n.",
+        "meaning_zh": "等候名单",
+        "surface": "waiting lists",
+        "cue_ids": [
+          "cue_00105"
+        ]
+      },
+      {
+        "lemma": "detoxification",
+        "cefr": "C1",
+        "ipa": "/diːˌtɑːksɪfɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "医学戒断管理（原片概括）",
+        "surface": "detoxification",
+        "cue_ids": [
+          "cue_00106"
+        ]
+      },
+      {
+        "lemma": "treatment",
+        "cefr": "B1",
+        "ipa": "/ˈtriːtmənt/",
+        "pos": "n.",
+        "meaning_zh": "治疗",
+        "surface": "treatment",
+        "cue_ids": [
+          "cue_00107"
+        ]
+      },
+      {
+        "lemma": "facility",
+        "cefr": "B1",
+        "ipa": "/fəˈsɪləti/",
+        "pos": "n.",
+        "meaning_zh": "机构",
+        "surface": "facility",
+        "cue_ids": [
+          "cue_00108"
+        ]
+      },
+      {
+        "lemma": "impossible",
+        "cefr": "A2",
+        "ipa": "/ɪmˈpɑːsəbəl/",
+        "pos": "adj.",
+        "meaning_zh": "不可能的",
+        "surface": "impossible",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "lemma": "housing",
+        "cefr": "B1",
+        "ipa": "/ˈhaʊzɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "住房",
+        "surface": "housing",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "lemma": "timeframe",
+        "cefr": "B2",
+        "ipa": "/ˈtaɪmfreɪm/",
+        "pos": "n.",
+        "meaning_zh": "时间范围",
+        "surface": "timeframe",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "lemma": "maintenance",
+        "cefr": "B2",
+        "ipa": "/ˈmeɪntənəns/",
+        "pos": "n.",
+        "meaning_zh": "维持",
+        "surface": "maintenance",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "lemma": "aim",
+        "cefr": "A2",
+        "ipa": "/eɪm/",
+        "pos": "v.",
+        "meaning_zh": "旨在",
+        "surface": "aim",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "lemma": "address",
+        "cefr": "B2",
+        "ipa": "/əˈdres/",
+        "pos": "v.",
+        "meaning_zh": "处理",
+        "surface": "address",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "lemma": "obstacle",
+        "cefr": "B2",
+        "ipa": "/ˈɑːbstəkəl/",
+        "pos": "n.",
+        "meaning_zh": "障碍",
+        "surface": "obstacles",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "lemma": "combination",
+        "cefr": "B1",
+        "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "结合",
+        "surface": "combination",
+        "cue_ids": [
+          "cue_00111"
+        ]
+      },
+      {
+        "lemma": "behavior",
+        "cefr": "A2",
+        "ipa": "/bɪˈheɪvjər/",
+        "pos": "n.",
+        "meaning_zh": "行为",
+        "surface": "behavior",
+        "cue_ids": [
+          "cue_00112"
+        ]
+      },
+      {
+        "lemma": "therapy",
+        "cefr": "B2",
+        "ipa": "/ˈθerəpi/",
+        "pos": "n.",
+        "meaning_zh": "治疗",
+        "surface": "therapy",
+        "cue_ids": [
+          "cue_00112"
+        ]
+      },
+      {
+        "lemma": "primary",
+        "cefr": "B1",
+        "ipa": "/ˈpraɪmeri/",
+        "pos": "adj.",
+        "meaning_zh": "主要的",
+        "surface": "primary",
+        "cue_ids": [
+          "cue_00117"
+        ]
+      },
+      {
+        "lemma": "available",
+        "cefr": "A2",
+        "ipa": "/əˈveɪləbəl/",
+        "pos": "adj.",
+        "meaning_zh": "可获得的",
+        "surface": "available",
+        "cue_ids": [
+          "cue_00117"
+        ]
+      },
+      {
+        "lemma": "waiver",
+        "cefr": "C1",
+        "ipa": "/ˈweɪvər/",
+        "pos": "n.",
+        "meaning_zh": "豁免（旧美国制度）",
+        "surface": "waiver",
+        "cue_ids": [
+          "cue_00118"
+        ]
+      },
+      {
+        "lemma": "training",
+        "cefr": "A2",
+        "ipa": "/ˈtreɪnɪŋ/",
+        "pos": "n.",
+        "meaning_zh": "培训",
+        "surface": "training",
+        "cue_ids": [
+          "cue_00119"
+        ]
+      },
+      {
+        "lemma": "certification",
+        "cefr": "C1",
+        "ipa": "/ˌsɜːrtɪfɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning_zh": "认证",
+        "surface": "certification",
+        "cue_ids": [
+          "cue_00119"
+        ]
+      },
+      {
+        "lemma": "require",
+        "cefr": "B1",
+        "ipa": "/rɪˈkwaɪr/",
+        "pos": "v.",
+        "meaning_zh": "要求",
+        "surface": "required",
+        "cue_ids": [
+          "cue_00120"
+        ]
+      },
+      {
+        "lemma": "scarce",
+        "cefr": "B2",
+        "ipa": "/skers/",
+        "pos": "adj.",
+        "meaning_zh": "稀缺的",
+        "surface": "scarce",
+        "cue_ids": [
+          "cue_00121"
+        ]
+      },
+      {
+        "lemma": "combat",
+        "cefr": "B2",
+        "ipa": "/kəmˈbæt/",
+        "pos": "v.",
+        "meaning_zh": "应对",
+        "surface": "combating",
+        "cue_ids": [
+          "cue_00123"
+        ]
+      },
+      {
+        "lemma": "resource",
+        "cefr": "B1",
+        "ipa": "/ˈriːsɔːrs/",
+        "pos": "n.",
+        "meaning_zh": "资源",
+        "surface": "resources",
+        "cue_ids": [
+          "cue_00124"
+        ]
+      },
+      {
+        "lemma": "someone",
+        "cefr": "A1",
+        "ipa": "/ˈsʌmwʌn/",
+        "pos": "pron.",
+        "meaning_zh": "某人",
+        "surface": "someone",
+        "cue_ids": [
+          "cue_00125"
+        ]
+      },
+      {
+        "lemma": "department",
+        "cefr": "A2",
+        "ipa": "/dɪˈpɑːrtmənt/",
+        "pos": "n.",
+        "meaning_zh": "部门",
+        "surface": "Department",
+        "cue_ids": [
+          "cue_00126"
+        ]
+      },
+      {
+        "lemma": "operate",
+        "cefr": "B1",
+        "ipa": "/ˈɑːpəreɪt/",
+        "pos": "v.",
+        "meaning_zh": "运营",
+        "surface": "operates",
+        "cue_ids": [
+          "cue_00127"
+        ]
+      },
+      {
+        "lemma": "helpline",
+        "cefr": "B1",
+        "ipa": "/ˈhelpˌlaɪn/",
+        "pos": "n.",
+        "meaning_zh": "求助热线",
+        "surface": "helpline",
+        "cue_ids": [
+          "cue_00127"
+        ]
+      },
+      {
+        "lemma": "database",
+        "cefr": "B1",
+        "ipa": "/ˈdeɪtəbeɪs/",
+        "pos": "n.",
+        "meaning_zh": "数据库",
+        "surface": "database",
+        "cue_ids": [
+          "cue_00128"
+        ]
+      }
+    ],
+    "phrases_usage": [
+      {
+        "expression": "more than",
+        "school_level": "初中",
+        "surface": "More than 3,000 years ago",
+        "explanation_zh": "三千多年前。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "expression": "medical texts",
+        "school_level": "高中",
+        "surface": "medical texts",
+        "explanation_zh": "医学文献。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "expression": "ancient civilizations",
+        "school_level": "高中",
+        "surface": "ancient civilizations",
+        "explanation_zh": "古代文明。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "expression": "not until",
+        "school_level": "高中",
+        "surface": "it wasn’t until the 19th century",
+        "explanation_zh": "直到……才。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "expression": "medical use",
+        "school_level": "高中",
+        "surface": "for medical use",
+        "explanation_zh": "用于医疗。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "expression": "a slew of",
+        "school_level": "拓展",
+        "surface": "a slew of synthetic substances",
+        "explanation_zh": "大量某事物。",
+        "cue_ids": [
+          "cue_00013"
+        ]
+      },
+      {
+        "expression": "similar to",
+        "school_level": "初中",
+        "surface": "similar to these opiates",
+        "explanation_zh": "与……相似。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "expression": "be collectively known as",
+        "school_level": "高中",
+        "surface": "are collectively known as opioids",
+        "explanation_zh": "被统称为。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "expression": "highly addictive",
+        "school_level": "高中",
+        "surface": "highly addictive",
+        "explanation_zh": "高度成瘾风险。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "expression": "market aggressively",
+        "school_level": "高中",
+        "surface": "market opioid painkillers aggressively",
+        "explanation_zh": "大力营销，历史批判语境。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "expression": "downplay potential",
+        "school_level": "高中",
+        "surface": "downplaying  their addictive potential",
+        "explanation_zh": "淡化潜在风险。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "expression": "medical community",
+        "school_level": "高中",
+        "surface": "the medical community",
+        "explanation_zh": "医学界。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "expression": "the number of",
+        "school_level": "初中",
+        "surface": "The number of opioid painkillers  prescriptions",
+        "explanation_zh": "……的数量。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "expression": "begin a crisis",
+        "school_level": "高中",
+        "surface": "beginning a crisis",
+        "explanation_zh": "形成危机。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "expression": "to understand why",
+        "school_level": "高中",
+        "surface": "To understand why",
+        "explanation_zh": "为了理解原因。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "expression": "slightly different",
+        "school_level": "初中",
+        "surface": "slightly different chemistry",
+        "explanation_zh": "略有不同。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "expression": "everything from A to B",
+        "school_level": "高中",
+        "surface": "everything from mood to normal bodily functions",
+        "explanation_zh": "范围从……到……。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "expression": "pronounced and widespread",
+        "school_level": "高中",
+        "surface": "more pronounced and widespread",
+        "explanation_zh": "更明显、更广泛。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "expression": "natural signaling molecules",
+        "school_level": "拓展",
+        "surface": "natural signaling molecules",
+        "explanation_zh": "天然信号分子。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "expression": "side effects",
+        "school_level": "高中",
+        "surface": "side effects",
+        "explanation_zh": "副作用。",
+        "cue_ids": [
+          "cue_00043"
+        ]
+      },
+      {
+        "expression": "loss of consciousness",
+        "school_level": "高中",
+        "surface": "loss of consciousness",
+        "explanation_zh": "意识丧失；需紧急医疗评估。",
+        "cue_ids": [
+          "cue_00046"
+        ]
+      },
+      {
+        "expression": "over time",
+        "school_level": "初中",
+        "surface": "Over time",
+        "explanation_zh": "随着时间推进。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "develop a tolerance",
+        "school_level": "高中",
+        "surface": "develop a tolerance",
+        "explanation_zh": "产生耐受性；非剂量建议。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "expression": "less responsive",
+        "school_level": "高中",
+        "surface": "less responsive",
+        "explanation_zh": "反应变弱。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "expression": "physical dependence",
+        "school_level": "高中",
+        "surface": "physical dependence",
+        "explanation_zh": "身体依赖，区别于使用障碍。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "expression": "basic bodily functions",
+        "school_level": "高中",
+        "surface": "basic bodily functions",
+        "explanation_zh": "基本生理功能。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "expression": "function normally",
+        "school_level": "高中",
+        "surface": "continue functioning normally",
+        "explanation_zh": "继续发挥正常功能。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "expression": "maintain balance",
+        "school_level": "高中",
+        "surface": "maintain the new balance",
+        "explanation_zh": "维持新的平衡。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "expression": "physically dependent on",
+        "school_level": "高中",
+        "surface": "physically dependent  on opioids",
+        "explanation_zh": "身体依赖；突然停药须由医护评估。",
+        "cue_ids": [
+          "cue_00061"
+        ]
+      },
+      {
+        "expression": "balance is disrupted",
+        "school_level": "高中",
+        "surface": "that balance is disrupted",
+        "explanation_zh": "平衡遭破坏。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "expression": "take much longer",
+        "school_level": "初中",
+        "surface": "the body takes much longer",
+        "explanation_zh": "身体需要更长时间。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "expression": "a period of time",
+        "school_level": "初中",
+        "surface": "a period of time",
+        "explanation_zh": "一段时间。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "expression": "be sensitive to",
+        "school_level": "高中",
+        "surface": "sensitive  to noradrenaline",
+        "explanation_zh": "对……敏感。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "expression": "withdrawal symptoms",
+        "school_level": "高中",
+        "surface": "withdrawal symptoms",
+        "explanation_zh": "戒断症状。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "expression": "muscle ache",
+        "school_level": "初中",
+        "surface": "muscle aches",
+        "explanation_zh": "肌肉酸痛。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "expression": "though temporary",
+        "school_level": "高中",
+        "surface": "Though temporary",
+        "explanation_zh": "虽然暂时。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "expression": "in serious cases",
+        "school_level": "高中",
+        "surface": "In serious cases",
+        "explanation_zh": "在严重的情形下。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "expression": "for days or even weeks",
+        "school_level": "初中",
+        "surface": "for days or even weeks",
+        "explanation_zh": "持续数天甚至数周，个体差异。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "expression": "risk losing",
+        "school_level": "高中",
+        "surface": "risk losing wages or even jobs",
+        "explanation_zh": "面临失去工资或工作的风险。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "expression": "take care of",
+        "school_level": "小学",
+        "surface": "take care  of them",
+        "explanation_zh": "照顾他们。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "expression": "at high risk",
+        "school_level": "高中",
+        "surface": "at particularly high risk  for overdose",
+        "explanation_zh": "面临严重过量风险；求助专业医疗。",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "expression": "since 1980",
+        "school_level": "初中",
+        "surface": "Since 1980",
+        "explanation_zh": "自1980年以来，原片历史时间。",
+        "cue_ids": [
+          "cue_00081"
+        ]
+      },
+      {
+        "expression": "around the world",
+        "school_level": "初中",
+        "surface": "around the world",
+        "explanation_zh": "世界各地。",
+        "cue_ids": [
+          "cue_00083"
+        ]
+      },
+      {
+        "expression": "closely regulated",
+        "school_level": "高中",
+        "surface": "more closely regulated",
+        "explanation_zh": "更严格监管。",
+        "cue_ids": [
+          "cue_00084"
+        ]
+      },
+      {
+        "expression": "among younger people",
+        "school_level": "初中",
+        "surface": "among younger people",
+        "explanation_zh": "在较年轻人群中。",
+        "cue_ids": [
+          "cue_00086"
+        ]
+      },
+      {
+        "expression": "middle-aged people",
+        "school_level": "初中",
+        "surface": "middle-aged people",
+        "explanation_zh": "中年人。",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "expression": "family members",
+        "school_level": "小学",
+        "surface": "family members",
+        "explanation_zh": "家庭成员。",
+        "cue_ids": [
+          "cue_00089"
+        ]
+      },
+      {
+        "expression": "beyond tighter regulation",
+        "school_level": "高中",
+        "surface": "Beyond tighter regulation",
+        "explanation_zh": "除加强管理之外。",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "expression": "reverse rates",
+        "school_level": "高中",
+        "surface": "reverse the growing  rates",
+        "explanation_zh": "扭转上升趋势；原片2020背景，近期统计已变。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "expression": "defense against",
+        "school_level": "高中",
+        "surface": "defense against overdose",
+        "explanation_zh": "应对过量的防护或救命措施。",
+        "cue_ids": [
+          "cue_00095"
+        ]
+      },
+      {
+        "expression": "stand-alone illness",
+        "school_level": "高中",
+        "surface": "stand-alone illness",
+        "explanation_zh": "独立存在的病症。",
+        "cue_ids": [
+          "cue_00099"
+        ]
+      },
+      {
+        "expression": "struggle with",
+        "school_level": "高中",
+        "surface": "struggling with a mental health condition",
+        "explanation_zh": "艰难应对心理健康问题。",
+        "cue_ids": [
+          "cue_00100",
+          "cue_00101"
+        ]
+      },
+      {
+        "expression": "mental health condition",
+        "school_level": "高中",
+        "surface": "mental health condition",
+        "explanation_zh": "心理健康问题。",
+        "cue_ids": [
+          "cue_00101"
+        ]
+      },
+      {
+        "expression": "inpatient and outpatient",
+        "school_level": "拓展",
+        "surface": "both inpatient  and outpatient programs",
+        "explanation_zh": "住院及门诊项目。",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "expression": "health services",
+        "school_level": "初中",
+        "surface": "health services",
+        "explanation_zh": "医疗服务。",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "expression": "long waiting lists",
+        "school_level": "高中",
+        "surface": "long waiting lists",
+        "explanation_zh": "长期等候名单。",
+        "cue_ids": [
+          "cue_00105"
+        ]
+      },
+      {
+        "expression": "before beginning treatment",
+        "school_level": "高中",
+        "surface": "before beginning treatment",
+        "explanation_zh": "治疗开始之前。",
+        "cue_ids": [
+          "cue_00107"
+        ]
+      },
+      {
+        "expression": "lose jobs and housing",
+        "school_level": "高中",
+        "surface": "losing jobs and housing",
+        "explanation_zh": "失去工作与住房。",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "expression": "aim to",
+        "school_level": "初中",
+        "surface": "aim  to address",
+        "explanation_zh": "旨在处理。",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "expression": "address obstacles",
+        "school_level": "高中",
+        "surface": "address some of these obstacles",
+        "explanation_zh": "解决一些障碍。",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "expression": "a combination of",
+        "school_level": "高中",
+        "surface": "a combination of medication and behavior therapy",
+        "explanation_zh": "药物与行为疗法的结合，具体医疗由医护评估。",
+        "cue_ids": [
+          "cue_00111",
+          "cue_00112"
+        ]
+      },
+      {
+        "expression": "a long way to go",
+        "school_level": "高中",
+        "surface": "a long way to go",
+        "explanation_zh": "还有很长的路要走。",
+        "cue_ids": [
+          "cue_00123"
+        ]
+      },
+      {
+        "expression": "make sense of",
+        "school_level": "高中",
+        "surface": "making sense of the treatment options",
+        "explanation_zh": "理解治疗选择。",
+        "cue_ids": [
+          "cue_00124"
+        ]
+      },
+      {
+        "expression": "someone you know",
+        "school_level": "初中",
+        "surface": "someone you know",
+        "explanation_zh": "你认识的人。",
+        "cue_ids": [
+          "cue_00125"
+        ]
+      },
+      {
+        "expression": "operate a helpline",
+        "school_level": "高中",
+        "surface": "operates a helpline",
+        "explanation_zh": "运营求助热线。",
+        "cue_ids": [
+          "cue_00127"
+        ]
+      },
+      {
+        "expression": "a database of",
+        "school_level": "高中",
+        "surface": "a database of more than",
+        "explanation_zh": "某类信息的数据库。",
+        "cue_ids": [
+          "cue_00128"
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "point_name": "ago时间状语",
+        "school_level": "小学",
+        "surface": "More than 3,000 years ago",
+        "explanation_zh": "ago表达过去时间。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "begin不定式",
+        "school_level": "初中",
+        "surface": "began to appear",
+        "explanation_zh": "begin后接to do。",
+        "cue_ids": [
+          "cue_00001"
+        ]
+      },
+      {
+        "point_name": "介词in地点",
+        "school_level": "小学",
+        "surface": "in Ancient Egyptian medical texts",
+        "explanation_zh": "表示在某文献中。",
+        "cue_ids": [
+          "cue_00002"
+        ]
+      },
+      {
+        "point_name": "both限定词",
+        "school_level": "小学",
+        "surface": "Both ancient civilizations",
+        "explanation_zh": "both表示两个都。",
+        "cue_ids": [
+          "cue_00005"
+        ]
+      },
+      {
+        "point_name": "not until强调结构",
+        "school_level": "高中",
+        "surface": "it wasn’t until the 19th century",
+        "explanation_zh": "与下文that组成强调句。",
+        "cue_ids": [
+          "cue_00009"
+        ]
+      },
+      {
+        "point_name": "一般过去时被动",
+        "school_level": "高中",
+        "surface": "was identified  and isolated",
+        "explanation_zh": "was加并列过去分词。",
+        "cue_ids": [
+          "cue_00010"
+        ]
+      },
+      {
+        "point_name": "一般现在时被动",
+        "school_level": "初中",
+        "surface": "are called opiates",
+        "explanation_zh": "are加过去分词。",
+        "cue_ids": [
+          "cue_00012"
+        ]
+      },
+      {
+        "point_name": "形容词短语作定语",
+        "school_level": "高中",
+        "surface": "similar to these opiates",
+        "explanation_zh": "similar to后置修饰。",
+        "cue_ids": [
+          "cue_00014"
+        ]
+      },
+      {
+        "point_name": "副词修饰被动",
+        "school_level": "高中",
+        "surface": "are collectively known",
+        "explanation_zh": "collectively修饰known。",
+        "cue_ids": [
+          "cue_00017"
+        ]
+      },
+      {
+        "point_name": "but并列转折",
+        "school_level": "小学",
+        "surface": "but they are also highly addictive",
+        "explanation_zh": "but连接转折。",
+        "cue_ids": [
+          "cue_00019"
+        ]
+      },
+      {
+        "point_name": "年代复数",
+        "school_level": "初中",
+        "surface": "In the 1980s and 90s",
+        "explanation_zh": "年代的表达方法。",
+        "cue_ids": [
+          "cue_00020"
+        ]
+      },
+      {
+        "point_name": "begin加不定式",
+        "school_level": "初中",
+        "surface": "began  to market",
+        "explanation_zh": "开始做某事。",
+        "cue_ids": [
+          "cue_00021"
+        ]
+      },
+      {
+        "point_name": "分词伴随状语",
+        "school_level": "高中",
+        "surface": "actively downplaying",
+        "explanation_zh": "分词补充伴随行为。",
+        "cue_ids": [
+          "cue_00022"
+        ]
+      },
+      {
+        "point_name": "both and连接名词",
+        "school_level": "初中",
+        "surface": "both the medical community  and the public",
+        "explanation_zh": "both and并列。",
+        "cue_ids": [
+          "cue_00023"
+        ]
+      },
+      {
+        "point_name": "the number of单数",
+        "school_level": "高中",
+        "surface": "The number of opioid painkillers  prescriptions skyrocketed",
+        "explanation_zh": "主语中心词number，区别a number of。",
+        "cue_ids": [
+          "cue_00024"
+        ]
+      },
+      {
+        "point_name": "so did倒装",
+        "school_level": "高中",
+        "surface": "so did cases of opioid addiction",
+        "explanation_zh": "so+助动词+主语，表示情况也一样。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "that定语从句",
+        "school_level": "初中",
+        "surface": "a crisis that continues today",
+        "explanation_zh": "that修饰crisis。",
+        "cue_ids": [
+          "cue_00025"
+        ]
+      },
+      {
+        "point_name": "目的不定式",
+        "school_level": "初中",
+        "surface": "To understand why",
+        "explanation_zh": "to do表示目的。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "why宾语从句",
+        "school_level": "高中",
+        "surface": "why opioids  are so addictive",
+        "explanation_zh": "why从句说明研究问题。",
+        "cue_ids": [
+          "cue_00026"
+        ]
+      },
+      {
+        "point_name": "each单数谓语",
+        "school_level": "初中",
+        "surface": "Each of these drugs  has",
+        "explanation_zh": "each of后复数而谓语单数。",
+        "cue_ids": [
+          "cue_00029"
+        ]
+      },
+      {
+        "point_name": "from to范围",
+        "school_level": "初中",
+        "surface": "from mood to normal bodily functions",
+        "explanation_zh": "表达范围。",
+        "cue_ids": [
+          "cue_00034"
+        ]
+      },
+      {
+        "point_name": "比较级more",
+        "school_level": "初中",
+        "surface": "more pronounced and widespread",
+        "explanation_zh": "程度比较。",
+        "cue_ids": [
+          "cue_00036"
+        ]
+      },
+      {
+        "point_name": "those指代",
+        "school_level": "高中",
+        "surface": "than those of the body’s",
+        "explanation_zh": "those代替effects。",
+        "cue_ids": [
+          "cue_00037"
+        ]
+      },
+      {
+        "point_name": "which非限制性定语",
+        "school_level": "高中",
+        "surface": "which influences wakefulness",
+        "explanation_zh": "which补充说明前项。",
+        "cue_ids": [
+          "cue_00042"
+        ]
+      },
+      {
+        "point_name": "like举例",
+        "school_level": "初中",
+        "surface": "like constipation",
+        "explanation_zh": "例如。",
+        "cue_ids": [
+          "cue_00044"
+        ]
+      },
+      {
+        "point_name": "start不定式",
+        "school_level": "初中",
+        "surface": "starts  to develop",
+        "explanation_zh": "start后接to do。",
+        "cue_ids": [
+          "cue_00047"
+        ]
+      },
+      {
+        "point_name": "may表不确定",
+        "school_level": "初中",
+        "surface": "may become  less responsive",
+        "explanation_zh": "may表示可能。",
+        "cue_ids": [
+          "cue_00049"
+        ]
+      },
+      {
+        "point_name": "关系代词that",
+        "school_level": "初中",
+        "surface": "a cycle that leads to physical dependence",
+        "explanation_zh": "that修饰cycle。",
+        "cue_ids": [
+          "cue_00052"
+        ]
+      },
+      {
+        "point_name": "could表可能",
+        "school_level": "初中",
+        "surface": "could impact  basic bodily functions",
+        "explanation_zh": "could表示可能。",
+        "cue_ids": [
+          "cue_00055"
+        ]
+      },
+      {
+        "point_name": "抽象名词主语",
+        "school_level": "高中",
+        "surface": "This increased sensitivity",
+        "explanation_zh": "主语是抽象名词短语。",
+        "cue_ids": [
+          "cue_00058",
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "allow宾语不定式",
+        "school_level": "初中",
+        "surface": "allows the body  to continue",
+        "explanation_zh": "allow+宾语+to do。",
+        "cue_ids": [
+          "cue_00059"
+        ]
+      },
+      {
+        "point_name": "become系动词",
+        "school_level": "初中",
+        "surface": "becomes dependent",
+        "explanation_zh": "become后接形容词。",
+        "cue_ids": [
+          "cue_00060"
+        ]
+      },
+      {
+        "point_name": "被动一般现在",
+        "school_level": "初中",
+        "surface": "that balance is disrupted",
+        "explanation_zh": "be+过去分词。",
+        "cue_ids": [
+          "cue_00062"
+        ]
+      },
+      {
+        "point_name": "much修饰比较级",
+        "school_level": "初中",
+        "surface": "much longer",
+        "explanation_zh": "much加强比较。",
+        "cue_ids": [
+          "cue_00064"
+        ]
+      },
+      {
+        "point_name": "there is存在句",
+        "school_level": "初中",
+        "surface": "there’s a period of time",
+        "explanation_zh": "单数存在句。",
+        "cue_ids": [
+          "cue_00066"
+        ]
+      },
+      {
+        "point_name": "when定语从句",
+        "school_level": "高中",
+        "surface": "when the body is too sensitive",
+        "explanation_zh": "when修饰period。",
+        "cue_ids": [
+          "cue_00067"
+        ]
+      },
+      {
+        "point_name": "一般现在时单数",
+        "school_level": "小学",
+        "surface": "This oversensitivity causes",
+        "explanation_zh": "主谓一致。",
+        "cue_ids": [
+          "cue_00068"
+        ]
+      },
+      {
+        "point_name": "including列举",
+        "school_level": "初中",
+        "surface": "including muscle aches",
+        "explanation_zh": "including引出列举。",
+        "cue_ids": [
+          "cue_00069"
+        ]
+      },
+      {
+        "point_name": "though省略从句",
+        "school_level": "高中",
+        "surface": "Though temporary",
+        "explanation_zh": "虽然，省略主语与be。",
+        "cue_ids": [
+          "cue_00070"
+        ]
+      },
+      {
+        "point_name": "in介词情形",
+        "school_level": "初中",
+        "surface": "In serious cases",
+        "explanation_zh": "在某些情况下。",
+        "cue_ids": [
+          "cue_00071"
+        ]
+      },
+      {
+        "point_name": "even强调",
+        "school_level": "初中",
+        "surface": "or even weeks",
+        "explanation_zh": "甚至。",
+        "cue_ids": [
+          "cue_00072"
+        ]
+      },
+      {
+        "point_name": "not necessarily部分否定",
+        "school_level": "初中",
+        "surface": "aren't necessarily using",
+        "explanation_zh": "并非一定。",
+        "cue_ids": [
+          "cue_00073"
+        ]
+      },
+      {
+        "point_name": "risk接动名词",
+        "school_level": "高中",
+        "surface": "risk losing wages",
+        "explanation_zh": "risk doing表示冒着……风险。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "while时间介词",
+        "school_level": "高中",
+        "surface": "while in withdrawal",
+        "explanation_zh": "缩略when/while从句。",
+        "cue_ids": [
+          "cue_00075"
+        ]
+      },
+      {
+        "point_name": "不定式修饰anyone",
+        "school_level": "初中",
+        "surface": "anyone to take care",
+        "explanation_zh": "说明可照顾的人。",
+        "cue_ids": [
+          "cue_00076"
+        ]
+      },
+      {
+        "point_name": "can表风险可能",
+        "school_level": "初中",
+        "surface": "they can be at particularly high risk",
+        "explanation_zh": "can表可能。",
+        "cue_ids": [
+          "cue_00078"
+        ]
+      },
+      {
+        "point_name": "can系表",
+        "school_level": "初中",
+        "surface": "can now be lethal",
+        "explanation_zh": "can+be+形容词表达风险。",
+        "cue_ids": [
+          "cue_00080"
+        ]
+      },
+      {
+        "point_name": "since与完成时",
+        "school_level": "高中",
+        "surface": "Since 1980, accidental deaths",
+        "explanation_zh": "与后续have grown说明历史变化；非当前趋势。",
+        "cue_ids": [
+          "cue_00081",
+          "cue_00082"
+        ]
+      },
+      {
+        "point_name": "while让步",
+        "school_level": "高中",
+        "surface": "While opioid painkiller prescriptions",
+        "explanation_zh": "while引出对照。",
+        "cue_ids": [
+          "cue_00084"
+        ]
+      },
+      {
+        "point_name": "进行时被动",
+        "school_level": "高中",
+        "surface": "are becoming more closely regulated",
+        "explanation_zh": "描述监管变化，原片历史叙述。",
+        "cue_ids": [
+          "cue_00084"
+        ]
+      },
+      {
+        "point_name": "especially范围",
+        "school_level": "初中",
+        "surface": "especially among younger people",
+        "explanation_zh": "强调某范围，实际年龄趋势需要数据。",
+        "cue_ids": [
+          "cue_00086"
+        ]
+      },
+      {
+        "point_name": "many of复数",
+        "school_level": "初中",
+        "surface": "Many of the early cases",
+        "explanation_zh": "many of后接复数。",
+        "cue_ids": [
+          "cue_00087"
+        ]
+      },
+      {
+        "point_name": "过去完成时被动",
+        "school_level": "高中",
+        "surface": "they had been prescribed",
+        "explanation_zh": "had been+过去分词。",
+        "cue_ids": [
+          "cue_00088"
+        ]
+      },
+      {
+        "point_name": "beyond介词",
+        "school_level": "高中",
+        "surface": "Beyond tighter regulation",
+        "explanation_zh": "表示除……以外。",
+        "cue_ids": [
+          "cue_00093"
+        ]
+      },
+      {
+        "point_name": "疑问词what",
+        "school_level": "初中",
+        "surface": "what can we do",
+        "explanation_zh": "什么办法。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "point_name": "不定式目的",
+        "school_level": "初中",
+        "surface": "to reverse the growing  rates",
+        "explanation_zh": "说明目的。",
+        "cue_ids": [
+          "cue_00094"
+        ]
+      },
+      {
+        "point_name": "过去分词后置修饰",
+        "school_level": "高中",
+        "surface": "A drug called naloxone",
+        "explanation_zh": "called修饰drug。",
+        "cue_ids": [
+          "cue_00095"
+        ]
+      },
+      {
+        "point_name": "rarely频率副词",
+        "school_level": "初中",
+        "surface": "is rarely a stand-alone illness",
+        "explanation_zh": "rarely表示很少。",
+        "cue_ids": [
+          "cue_00099"
+        ]
+      },
+      {
+        "point_name": "进行体be doing",
+        "school_level": "初中",
+        "surface": "are also struggling",
+        "explanation_zh": "现在进行时。",
+        "cue_ids": [
+          "cue_00100"
+        ]
+      },
+      {
+        "point_name": "there are复数",
+        "school_level": "小学",
+        "surface": "There are both inpatient",
+        "explanation_zh": "复数存在句。",
+        "cue_ids": [
+          "cue_00102"
+        ]
+      },
+      {
+        "point_name": "并列列举",
+        "school_level": "小学",
+        "surface": "medication, health services,  and psychotherapy",
+        "explanation_zh": "列出三项。",
+        "cue_ids": [
+          "cue_00103"
+        ]
+      },
+      {
+        "point_name": "of结构",
+        "school_level": "初中",
+        "surface": "many of these programs",
+        "explanation_zh": "许多项目中的。",
+        "cue_ids": [
+          "cue_00104"
+        ]
+      },
+      {
+        "point_name": "more比较级",
+        "school_level": "初中",
+        "surface": "the more affordable options",
+        "explanation_zh": "比较负担能力。",
+        "cue_ids": [
+          "cue_00105"
+        ]
+      },
+      {
+        "point_name": "often频率副词",
+        "school_level": "小学",
+        "surface": "They also often require",
+        "explanation_zh": "often表频率；该旧说法已订正。",
+        "cue_ids": [
+          "cue_00106"
+        ]
+      },
+      {
+        "point_name": "before加动名词",
+        "school_level": "高中",
+        "surface": "before beginning treatment",
+        "explanation_zh": "介词后接-ing。",
+        "cue_ids": [
+          "cue_00107"
+        ]
+      },
+      {
+        "point_name": "both and主语",
+        "school_level": "高中",
+        "surface": "Both the withdrawal period and the common",
+        "explanation_zh": "连接并列主语。",
+        "cue_ids": [
+          "cue_00108"
+        ]
+      },
+      {
+        "point_name": "who关系代词",
+        "school_level": "初中",
+        "surface": "people who risk",
+        "explanation_zh": "who修饰people。",
+        "cue_ids": [
+          "cue_00109"
+        ]
+      },
+      {
+        "point_name": "aim加不定式",
+        "school_level": "初中",
+        "surface": "aim  to address",
+        "explanation_zh": "目标表达。",
+        "cue_ids": [
+          "cue_00110"
+        ]
+      },
+      {
+        "point_name": "using分词方式",
+        "school_level": "高中",
+        "surface": "using a combination",
+        "explanation_zh": "说明采用方法，不涉及用药指导。",
+        "cue_ids": [
+          "cue_00111"
+        ]
+      },
+      {
+        "point_name": "need名词",
+        "school_level": "初中",
+        "surface": "doctors need a special waiver",
+        "explanation_zh": "need后名词宾语；该历史法规已经更改。",
+        "cue_ids": [
+          "cue_00118"
+        ]
+      },
+      {
+        "point_name": "even though让步",
+        "school_level": "高中",
+        "surface": "even though no specific training",
+        "explanation_zh": "让步连词；原说法需更新。",
+        "cue_ids": [
+          "cue_00119"
+        ]
+      },
+      {
+        "point_name": "is required被动",
+        "school_level": "初中",
+        "surface": "is required",
+        "explanation_zh": "be+过去分词。",
+        "cue_ids": [
+          "cue_00120"
+        ]
+      },
+      {
+        "point_name": "so that结果从句",
+        "school_level": "高中",
+        "surface": "can be so scarce",
+        "explanation_zh": "与后续that连接，原叙述的可及性情况。",
+        "cue_ids": [
+          "cue_00121"
+        ]
+      },
+      {
+        "point_name": "不定式修饰way",
+        "school_level": "高中",
+        "surface": "a long way to go",
+        "explanation_zh": "仍有许多工作要完成。",
+        "cue_ids": [
+          "cue_00123"
+        ]
+      },
+      {
+        "point_name": "for后动名词",
+        "school_level": "高中",
+        "surface": "for making sense of",
+        "explanation_zh": "介词后用-ing。",
+        "cue_ids": [
+          "cue_00124"
+        ]
+      },
+      {
+        "point_name": "if条件状语",
+        "school_level": "初中",
+        "surface": "If you or someone you know",
+        "explanation_zh": "if连接条件。",
+        "cue_ids": [
+          "cue_00125"
+        ]
+      },
+      {
+        "point_name": "三单谓语",
+        "school_level": "小学",
+        "surface": "operates a helpline",
+        "explanation_zh": "单数机构主语，谓语加s。",
+        "cue_ids": [
+          "cue_00127"
+        ]
+      }
+    ]
+  }
+}
