@@ -1,0 +1,44 @@
+{
+  "contentId": "C0013671",
+  "seriesId": "little-fox-nursery-rhymes-3-srv01028",
+  "episodeNumber": 35,
+  "requestedPublish": true,
+  "checkedAt": "2026-12-29T07:35:35.055Z",
+  "status": "published_without_video_verified",
+  "stages": [
+    {
+      "name": "r2_real_state_checked",
+      "episodeIndexExists": true,
+      "existingEpisodes": 34,
+      "latestEpisode": {
+        "episodeId": 34,
+        "title": "Hickory, Dickory Dock 2",
+        "contentId": "C0013673"
+      },
+      "targetExists": false,
+      "matchingEntries": []
+    },
+    {
+      "name": "official_song_read_word_verified",
+      "paragraphs": 6,
+      "episodeId": 35,
+      "video": false,
+      "caption": false,
+      "pdf": false,
+      "quiz": false
+    },
+    {
+      "name": "r2_patch_prepared",
+      "files": 5
+    },
+    {
+      "name": "backups_written"
+    },
+    {
+      "name": "r2_written_and_readback",
+      "objects": 5,
+      "videoStatus": "awaiting_user_video",
+      "quizStatus": "not_applicable"
+    }
+  ]
+}
